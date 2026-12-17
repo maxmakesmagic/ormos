@@ -161,7 +161,7 @@ But why red and green? My best guess is that we knew we wanted to focus the abil
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Seize the Day" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seize+the+Day"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Call of the Herd" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Call+of+the+Herd"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Seize the Day" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seize+the+Day"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Call of the Herd" src="https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Flashback in *Innistrad* was also focused in two colors, blue and red. The reason for this was that blue and red are the two colors that have the largest number of noncreature spells and it felt right to push the blue-red decks towards a spell-centered theme. (I should point out that the design handoff also had a lot of black flashback spells, but the vast majority of them made Zombie tokens as opposed to casting "spells." Design used flashback as another way to reinforce the growing Zombie horde feel. Erik and his development dialed back the black flashback Zombie-making cards both to lessen black's card advantage and to help bring focus to blue and red being the flashback colors.)
 

@@ -207,4 +207,4 @@ I've been having a blast making the comics, so if you enjoy the few posted here 
 See you in the funny papers.
 
   
-[![](http://wizards.com//mtg/images/daily/features/Banner_NPHArticleFooter_MTGOGeneric.jpg)](https://web.archive.org/web/20110527000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/8c/63/8c63036f342a6044a23299ccfa468b0de0b85cce9a05ac75f8affaae57012a5a.jpg)](https://web.archive.org/web/20110527000000/http://archive.wizards.com/Magic/Digital/MagicOnline.aspx)

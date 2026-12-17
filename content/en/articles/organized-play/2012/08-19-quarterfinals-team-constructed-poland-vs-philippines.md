@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
 
   
 [Quarterfinal  
@@ -79,7 +79,7 @@ Philippines
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
 
   
 [Quarterfinal  
@@ -99,7 +99,7 @@ This represents the highest finish for either the Polish or Filipino national te
 
 The Filipino squad is headlined by Gerald Camangon, an occasional pro making his fifth national team appearance. Camangon has been piloting Doran through Modern, helping carry his team into the Top 8. Andrew Cantillana will be behind [Delver](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) today in Standard while Zax Ozaki, like everyone, is on Jund in *Innistrad* Block.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PolPhil-Flags.jpg)  
+![](https://i.ormos.uk/c6/73/c673570d8088bbdd2a48ef026860986ff2850064ff3166a9aba006106bbb893b.jpg)  
 *Team Poland and Team Philippines face off in the Quarterfinals of the World *Magic* Cup, the furthest either team has ever advanced in an international team tournament.* 
 
  
@@ -129,7 +129,7 @@ Camangon's teammates joined him in winning their first games in short order as w
 
 And just like that, the Philippines were up a game across the board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/QF%20Philippines.jpg)  
+![](https://i.ormos.uk/48/87/4887367ddcc9df19fca8bad78d8458546f30fa50dd2ca8d6febf8e444aca6917.jpg)  
 *Team Philippines went ahead with an early one-game lead in all three matches.* 
 
  
@@ -160,7 +160,7 @@ That was when Zombies found a [Vampire Nighthawk](https://web.archive.org/web/20
 
 That meant there were two matches going to decisive Game 3s in what had turned from a potential rout into a very tight match.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/QF%20Poland.jpg)  
+![](https://i.ormos.uk/c6/e0/c6e0e4d5adb0cccb21e4f807eba85005bd04f4b27c6d0e4869777d73e3d05024.jpg)  
 *Team Poland battles back to force third games in two of their matches.* 
 
  
@@ -193,7 +193,7 @@ A [Blood Artist](https://web.archive.org/web/20120819000000/https://gatherer.wiz
 
 Both teams carefully plotted several complicated combat steps. Each player had at least four creatures in play and with life totals at 12–5 in favor of Zombies, there was little room for error. An attack left Cantillana at 4 life, but [Divine Offering](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Offering) off the top—targeted at the copy of [Blood Artist](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist)—gave him a window. Bubacz (truthfully, by now it was the entire Polish team) sacrificed a [Fume Spitter](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fume+Spitter) to kill his own [Blood Artist](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) in order to keep the Filipinos from gaining life (and it was truly the whole Filipino squad plotting every move as well) and to knock the [Delver](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) squad down to a meager 2 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PolPhilBoard.jpg)  
+![](https://i.ormos.uk/8f/d7/8fd71d6e45bb03e705c1ae1591c45f1dc3a7e23405d4be901e39e7d8360730a8.jpg)  
 *Every single player was involved in every single decision in this complicated deciding match.* 
 
  

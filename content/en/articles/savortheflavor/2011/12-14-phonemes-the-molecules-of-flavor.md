@@ -184,7 +184,7 @@ Here's [an interesting NPR article](http://www.npr.org/blogs/krulwich/2011/12/07
 In the quest to create mood and setting, it was interesting to hunt down words that sounded mysterious or spooky and at the same time were similar enough to give players a sense of place.  
  A great one I feel nailed it was "Ulvenwald."
 
-![](https://i.ormos.uk/a7/c1/a7c1eb1118d64b867e73a64563dc2d74dd6681dd8f44d613fd2426d1c9315ce0.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/a7/c1/a7c1eb1118d64b867e73a64563dc2d74dd6681dd8f44d613fd2426d1c9315ce0.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 [Ulvenwald Mystics](https://web.archive.org/web/20111214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Mystics) and [Ulvenwald Primordials](https://web.archive.org/web/20111214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulvenwald+Primordials) | Art by [Dan Scott](https://web.archive.org/web/20111214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Dan+Scott%22%5D)
 
@@ -194,7 +194,7 @@ The reason Ulvenwald hits the "mysterious, creep-out" button for me is locked in
 
 Another name I really liked that Doug came up with captured a feeling of "Germanic werewolves looking for trouble." Thus was born "The Krallenhorde."
 
-![](https://i.ormos.uk/8b/41/8b417ce56929a2f908d28eb52f7009df0d026b86c6b8796039c559b6c4eba324.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Static.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Active.png)
+![](https://i.ormos.uk/8b/41/8b417ce56929a2f908d28eb52f7009df0d026b86c6b8796039c559b6c4eba324.jpg)![](https://i.ormos.uk/5b/f5/5bf510983f79ae0113a287893db87668434f575c69bce09587d96809cdf3bfab.png)![](https://i.ormos.uk/b0/da/b0da8c6e9e5449192b980723a601177f8abca63c807297aa570981a073194ecd.png)
 
 [Krallenhorde Wantons](https://web.archive.org/web/20111214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krallenhorde+Wantons) and [Grizzled Outcasts](https://web.archive.org/web/20111214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzled+Outcasts) | Art by [Randy Gallegos](https://web.archive.org/web/20111214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Randy+Gallegos%22%5D)
 

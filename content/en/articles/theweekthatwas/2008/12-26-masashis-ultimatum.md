@@ -189,7 +189,7 @@ I quickly chatted Raph up for Five Questions about his attempt to dress up the P
 
 **1: Where did the idea for Suit Up in Berlin come from?**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a783.jpg)*Hall of Famer Raphael Levy.*
+![](https://i.ormos.uk/19/f3/19f34c4377bee652fa2d09ef62119896b45982052d54e6d19d2978bf73dbe4e4.jpg)*Hall of Famer Raphael Levy.*
 
 **Raph**: I first played in a suit on the day of my Hall of Fame induction and I wore it again in Dallas for the GP. I liked the feeling of actually being dressed up for a tournament. The game suddenly looks more serious and professional when you sit down at the table and take off your jacket. Players look like gentlemen and not like kids anymore (I have yet to see a girl wearing a suit at the tournament, but I'm sure the ladies qualified for the PT will find something nice to wear!). Players in suits always have this kind of awe around them.
 

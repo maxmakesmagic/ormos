@@ -90,7 +90,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_johnnyHandbook.jpg)
+![](https://i.ormos.uk/2a/06/2a060a339fb36ff8e6018472368c519feac7b69d9c867421b31028b846485e83.jpg)
 
 Hello all, and welcome to a very special theme week. I don't think I have to properly explain it, but just to keep everything straightforward for the moment: It's Johnny Week! Fresh off of the couple of months since [Timmy Week](https://web.archive.org/web/20090806000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/29) aired here on the site, everyone's favorite combo player gets his moment of glory this week.
 
@@ -102,21 +102,21 @@ Combo Gamin' in Real Life
 
 So what do I feel represents Johnny in one word? *Creativity.* To me, being a Johnny means having the appropriate thought process that enables multiple ways of looking at things. Plan A may be mapped out well and good, but what are possible Plan Bs, or Cs, or Ds? I'm not saying that the other player profiles are lacking in this trait, but as I see it, Timmies may approach a card and will admirably use it in a straightforward way, whereas a Johnny may dream up another way of using the same card.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_plans.jpg)  
+![](https://i.ormos.uk/8e/02/8e0275dd734c08f1ee13d049b9ea2eaa436fe46e95c9dfb634c8c564ff18cc0c.jpg)  
 
 An example card I will give is Door to Destinies. This *Morningtide* rare screams one thing only (at first): "TRIBAL TRIBAL TRIBAL!" Hidden, however, is the use of charge counters on the artifact. If you looked at [Door of Destinies](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies) and instantly thought of things like [Energy Chamber](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Chamber) or [Power Conduit](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit) to use alongside it, you have the same spark of Johnny creativity that I possess. This doesn't mean Door to Destinies is necessarily a Johnny card, but it definitely has more flexibility in terms of deckbuilding than [Coat of Arms](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms), for example.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_doorFlaked.jpg)  
+![](https://i.ormos.uk/e1/0d/e10d7abe164f60f9804c71cb3e988ae6f9661a3c8db03d0b99ad7c975606e673.jpg)  
 
 Creativity means a lot to me when I'm playing **Magic**, and I genuinely respect those I meet on the battlefield that share the spark of infinite possibility. And when I say infinite, I mean it. **Magic** is a game in which nearly any aspect can be customized.
 
 One common barb that I've seen used against Johnnies is the taunt against the four-or-greater-card combo. "Why assemble a machine made of five or six different parts when winning is easier with less?" is a typical question I'll receive. I've heard similar questions directed towards cards like [Mind Bend](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend) or [Artificial Evolution](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution), with some claiming that these cards are "all but useless."
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_useless.jpg)  
+![](https://i.ormos.uk/0f/b0/0fb04f258f0a73f77ac56f4c0ea978080b5394dee26e0a375134a0dd2ef21954.jpg)  
 
 My answer is to direct these questioners again to the notion of nigh-infinity that **Magic** represents. Is it possible to have [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ib+Halfheart%2C+Goblin+Tactician) sacrifice two [Plains](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) to create two 1/1 black Lizard tokens? *Yes.* And until you have tried doing so, how can you judge the level of efficiency that doing so holds, or the vastly more important level of fun? You can't know until you try.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_giveToJohnny.jpg)
+![](https://i.ormos.uk/18/c7/18c70a808d751648f676285ae1a33f7955c2457a3924cde959b9b3e2dc6b5fb7.jpg)
 
 This leads me to another key concept that I believe to be associated with Johnny: *Curiosity.* It is this characteristic that prompts a Johnny to ask, "What could that card be used for?" usually referring to a forgotten rare or uncommon, or a very out-of-place card of any sort. 
 
@@ -207,11 +207,11 @@ Robby found a great interaction with [Skill Borrower](https://web.archive.org/we
 > 
 > At the end of this, you're back where you started and your opponent is down 3 life. Repeat steps 1-5 until your opponent is dead.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_3Cards1.jpg)  
+![](https://i.ormos.uk/9c/9d/9c9d2af7440b0355a9371e22cb6b8ca93e319c194aa627d4259352c5baeb7589.jpg)  
 
 If you're lost, [Gaea's Blessing](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing) shuffles your graveyard into your library when it is milled, so you have the ability to "flip to" any card and have it on top, with enough Mesmeric milling.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Construct"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Voltaic+Construct"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gaea%27s+Blessing"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Construct"><img alt="" src="https://i.ormos.uk/73/ac/73accd77a8e5b060f57b3fb8a0a3c2e4e0cea996087e2f86c74ff593c5555e6c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing"><img alt="" src="https://i.ormos.uk/4d/0c/4d0c5adbe143460a65f0994682b4bc1376305832b547b1a8988949c5520c6ad4.jpg"></a></div></div></td></tr></tbody></table>
 
 Robby found a fast way to perform this online without as many clicks, and this route also explains the [Fatestitcher](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatestitcher)s as more than expensive Alchemists.
 
@@ -228,13 +228,13 @@ Robby found a fast way to perform this online without as many clicks, and this r
 
 Robby also notes the cool combo of [Information Dealer](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Information+Dealer) and [Skill Borrower](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skill+Borrower), especially when Kamahl on top, as in his words, "You can keep dancing him to the top and pinging for 3." With so many Wizards, I might swap the Pit Fighter for [Prodigal Sorcerer](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) in a possible build, keeping things blue and [Vedalken Æthermage](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+%C3%86thermage)-fetchable.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cinderhaze+Wretch"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kabuto+Moth"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch"><img alt="" src="https://i.ormos.uk/8f/46/8f461699eae56c67129e7865b65db67a8b0ca2bb4ebccbf3b6bc769fd22b373e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth"><img alt="" src="https://i.ormos.uk/ac/65/ac65930cd9098d83ecf087afeffc310593dce33406d305a605263946a79ddf9c.jpg"></a></div></div></td></tr></tbody></table>
 
 I also loved Robby's alternate suggestion of, instead of [Elvish Aberration](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Aberration) and [Voltaic Construct](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Construct), [Cinderhaze Wretch](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch) and [Kabuto Moth](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth). A more unlikely pair I've never seen! The Moth's extra toughness point boost will ensure the Borrower's survival amidst the Wretch's -1/-1 counters.
 
 First!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_firstComeSplash.jpg)  
+![](https://i.ormos.uk/80/bf/80bf060e6ee10639445c15e742984c4d469dd330ce0760c839b2808de114ada7.jpg)  
 
 Well, that's one deck down. Time to uncork one of my most recent silver-bordered concoctions. As we all know, *Unhinged* cards are broken in half, but some are just quirky for unique reasons. [First Come, First Served](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=First+Come%2C+First+Served) is one of these cards, being the only card to ever care about collector numbers—you know, those small-printed numbers on the bottoms of modern cards.
 
@@ -244,13 +244,13 @@ Well, that's one deck down. Time to uncork one of my most recent silver-bordered
 
 Fortunately, and most Johnnily, a perfect creature now exists to pair with the *Unhinged* enchantment. It's one that desperately desires first strike, and one with a conveniently low collector number.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_avenCloseUp.jpg)  
+![](https://i.ormos.uk/15/66/15669773885478a226adda6b7d8d157d81d0e4cb70664b55bef4c4947c58d913.jpg)  
 
 Think about it. By giving [Aven Mimeomancer](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mimeomancer) first strike in any combat situation, you can enable it to take out any creature with 3 toughness or less. Good thing, then, that the Mimeomancer can forcibly transform opposing creatures into 3/1s. Trade with any threat, and [First Come, First Served](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=First+Come%2C+First+Served) will ensure the trade pays off for you.
 
 Of course, we must load the rest of the deck with creatures that have low collector numbers. [Akrasan Squire](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akrasan+Squire) and [Aven Squire](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Squire) are cheap low costers that double as Soldiers. [Ballyrush Banneret](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ballyrush+Banneret) and [Avian Changeling](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avian+Changeling) help out any sort of Soldier shenanigans, and [Captain of the Watch](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Watch) blows the door open as a bombshell ***Magic** 2010* rare to have fun with, wacky *Unhinged*-*Alara Reborn* combos or not.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_3Cards2.jpg)  
+![](https://i.ormos.uk/c3/a2/c3a2b107c755282e2331860cb8c38e4316a9ee6bd59cc0665dde8db23c9b4e2d.jpg)  
 
 [Burrenton Bombardier](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burrenton+Bombardier) is another Soldier, as is [Aven Riftwatcher](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher), and [Benalish Commander](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Commander) is acceptable as another Soldier lord. All of these creatures happen to have low collector numbers. [Bushi Tenderfoot](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) is the wrong creature type, but it's hilarious to have him first strike past a feathered foe and flip into [Kenzo the Hardhearted](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kenzo+the+Hardhearted).
 
@@ -320,4 +320,4 @@ Notice I said *successfully attempts*. For me, and perhaps for other Johnnies, d
 
 I hope I've instilled at least a glimmer of why I'm a Johnny, and why being so is truly a great thing! See you next week when I can finally dive into ***Magic** 2010*!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl50_quote.jpg)
+![](https://i.ormos.uk/c6/52/c652ea7633d162a54e3e607d401012d2da61a3b26f8ed3b7ed5d82380233d052.jpg)

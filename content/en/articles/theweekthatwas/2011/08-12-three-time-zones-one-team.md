@@ -87,7 +87,7 @@ Aintrazi seemingly picked the perfect deck for the Top 8, where he defeated Caw-
 
 From those netdecking roots he quickly established a reputation as a rogue deck designer, with his SCG Open victory with TurboLand and then another Top 8 finish with a mono-blue [Grand Architect](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) deck. Aintrazi, who started playing **Magic** when he was 15, has been steadily climbing through the ranks at the professional level as well. He finished in the Top 64 of [Pro Tour San Diego](https://web.archive.org/web/20110812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome) and just last year finished 19th at the [World Championships](https://web.archive.org/web/20110812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome) in Chiba, Japan. With his win in Indy he is now a Level 4 Pro for the remainder of this season and throughout next year.
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/Winner.jpg)  
+![](https://i.ormos.uk/ff/7d/ff7d190aa5e1e3152fd582eae7014592bd548beda716ae760787833a00725b86.jpg)  
 
 "I'm gonna try and attend more tournaments. The next really big ones I have are Pro Tour Philadelphia and Worlds," said Aintrazi after his win—a win he didn't fully appreciate at first. "I didn't realize how huge it was until after I won. This is a big deal for me. I'm carrying a big weight on my shoulders. I'm not only playing for myself now, but also the United States. I'm gonna give it my all."
 
@@ -95,7 +95,7 @@ While Aintrazi is the captain of the team, he will have a seasoned veteran to le
 
 Ochoa, who has been playing since just before the release of *Homelands* when he was a high school student, has been playing competitively since a Pro Tour Qualifier for Chicago in 2000. With his finish in Indianapolis he has crossed the 100 lifetime Pro Point threshold and is on the shortlist of best players without a Pro Tour Top 8. If recent results are any measure, he should be crossing that line off his resume sometime very soon. He finished Top 16 at [Worlds in 2009](https://web.archive.org/web/20110812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome) and again at [Pro Tour San Juan](https://web.archive.org/web/20110812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/welcome), and that experience could go a long way to returning the World Team Championship to the US this year at Worlds.
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/SF%20ochoa.jpg)  
+![](https://i.ormos.uk/97/ca/97caeedb0f8c4ece1e49cafe4bfadd19d83590f9ec1e97f614b3ee2da3f23e8a.jpg)  
 
 "Yes, I know I'm old, and thankfully am a bit venerable to boot," deadpanned Ochoa when asked about the team and his role on it. "I'll be helping my team as best I'm able to. There's a lot of detail that goes overlooked regarding events that doesn't become apparent until the task at hand is upon you, and I'm sure that I'll be able to provide my knowledge as a valuable resource for handling whatever may arise."
 
@@ -105,13 +105,13 @@ Ochoa, who is one of the core members of ChannelFireball.com, was playing the sa
 
 Rounding out the team was longtime **Magic** player Haibing Hu. Like his Nationals teammates, Hu started playing the game in high school. He started attending Pro Tour Qualifiers and Grand Prix during Urza block and first qualified for Pro Tour Nice. Hu has posted a pair of Top 64 finishes in his career, at Chicago 2002 and [Kuala Lumpur](https://web.archive.org/web/20110812000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome). One of only three players to go 8-0, on Day One of Nats, Hu said that this past weekend was the most successful tournament weekend of his career—something he seemed quite ambivalent about.
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/SF%20Hu.jpg)  
+![](https://i.ormos.uk/07/cb/07cb1c49e1c23a57a13e459e33c7105c8d2b3844563a6dfd29c39aafcb69de09.jpg)  
 
 "I'm pretty excited to be representing the National team, but not as excited as I feel I should be. I'm not sure if that makes sense," Hu mused. "While there is a lot of skill involved with **Magic**, anyone who tells you that there's no luck is lying. You need both to go on this type of run. I've made Day Two at PTs and GPs before, but never ran as hot as I did over the weekend. There were a couple of matches I tried to throw away, but won anyways. There were a couple of matches my opponent flat-out threw away. It's weird how the weekend went."
 
 Having triumphed over more than three hundred other players, these three players with three very different levels of experience from three far-flung parts of the country—Aintrazi on the East Coast, Hu from Texas, and Ochoa in the Bay Area of California—now face the challenge of coming together as a team and winning the Team Championships at the World Championships in San Francisco.
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/Top%204.jpg)  
+![](https://i.ormos.uk/d5/fc/d5fc96cca1131493da7f846922e7d0ac0b88e793357d7b2fcddad21d71cc43cd.jpg)  
 
 Playing to the Nines
 
@@ -119,7 +119,7 @@ I received an agonizing but amazing tale from reader Jumin Lee of South Korea. J
 
 "I came in 9th at Nationals 2009, something I didn't give much thought to at the time," Jumin relayed to me by email. "It was a disappointment to be sure, but surely coming in 9th is just a bad break that happens to everyone at some point or another."
 
-![](http://archive.wizards.com/mtg/images/daily/twtw/twtw155_misstep.jpg)  
+![](https://i.ormos.uk/b2/9c/b29c0b4dec47a0bc17f11241bc1c980d8f0fbdeac28165c8688f0c801eb8da12.jpg)  
 
 Cut to Nationals 2010, where Jumin once again found himself a couple of wins away from the Top 8—and these are his words—"barring a disaster."
 
@@ -145,7 +145,7 @@ To answer this question I turned to the foremost expert on home drafts: none oth
 > 
 > We have a pile of different "Avatars," each corresponding to a player - they are magic cards (tho occasionally other cards) that correspond to the players - the only rule is that they should mock the player. For example, I'm the Kai Budde player card.
 > 
-> ![](http://archive.wizards.com/mtg/images/daily/twtw/twtw155_kai_budde.jpg)  
+> ![](https://i.ormos.uk/48/ec/48ec9bfb16237602724d6b0a4b20d2c4e57ace0a7bb44f363bdb3fb3dda1e7a7.jpg)  
 > 
 > We deal out the Avatars face down to determine seating, then afterwards shuffle them up again and deal them into 2 piles to determine teams. Then we separate, build decks, and play.
 
@@ -155,4 +155,4 @@ To answer this question I turned to the foremost expert on home drafts: none oth
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_OUTNOW_top.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_OUTNOW_ProductButton_Static.jpg)](https://web.archive.org/web/20110812000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2012/productinfo)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_OUTNOW_CardsButton_Static.jpg)](https://web.archive.org/web/20110812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=color+amp;action=advancedamp;output=spoileramp;method=visualamp;set=%7C%5Bamp;quot;Magic%202012amp;quot;%5D)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_OUTNOW_BottomRight.jpg)
+![](https://i.ormos.uk/4f/a8/4fa8231ec2586673f3e5dc0d10d94435751bf000ac92b54b7ac6d14e9501313f.jpg)[![](https://i.ormos.uk/7b/2d/7b2de18d996a9cae6d937e256511125b2e733bab99a19ec11f2c98675e9fce99.jpg)](https://web.archive.org/web/20110812000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/magic2012/productinfo)[![](https://i.ormos.uk/8e/ec/8eec93ba498805cca4189f7434d23083e8f060506de3579d34da3634f041b404.jpg)](https://web.archive.org/web/20110812000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=color+amp;action=advancedamp;output=spoileramp;method=visualamp;set=%7C%5Bamp;quot;Magic%202012amp;quot;%5D)![](https://i.ormos.uk/4e/ec/4eec049cd38c9b746f9e13596289399e3858ca0fa7f24a5155944220d51fbc2f.jpg)

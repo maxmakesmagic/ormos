@@ -213,7 +213,7 @@ But I will not give the god of death his satisfaction. I will not abide in darkn
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jennifer Clarke Wilkes](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jenniferclarkewilkes.jpg)**Jennifer Clarke Wilkes**  
+![Jennifer Clarke Wilkes](https://i.ormos.uk/51/75/5175531e741eec9c640431a60d5accadcefe6a7f303b40a493b4f7af266d190c.jpg)**Jennifer Clarke Wilkes**  
   
 [Email Jennifer](https://web.archive.org/web/20131023000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jennifer%20Clarke%20Wilkesamp;amp;headline=%5BTragedy%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131023000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jennifer%20Clarke%20Wilkes)  
   

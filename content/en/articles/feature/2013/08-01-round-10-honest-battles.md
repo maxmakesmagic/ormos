@@ -83,7 +83,7 @@ Wescoe, the Pro Tour *Dragon's Maze* champion who was sporting a 5-4 record at t
 
 With three rounds remaining and having an outside chance at the Top 4, the players needed every win they could get. The action was heating up, and quite literally, in fact. "My deck is literally hot," Wescoe said. "I am dripping sweat," Kibler mentioned. The players were referring not only to the bright lights that they were playing under but also as the uncharacteristically hot weather that Amsterdam was having today.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r10_kibler.jpg)  
+![](https://i.ormos.uk/21/ea/21ea0c3aca22c12d032000c58934393d1282aa9bca8cf3db4d7457450c15e2b9.jpg)  
 *Hall of Famer Brian Kibler, "shuffling" up.* 
 
  
@@ -114,7 +114,7 @@ While sideboarding for Game 2, the players laughed at all the useless cards that
 
 Kibler did mention that Wescoe's well-known preference for white creature decks encouraged him to put [Sword of War and Peace](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) in his sideboard. "I need something to beat Black-White tokens, because I knew that is what you were going to be playing", Kibler said. "[Sword of War and Peace](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) should be pretty good against you."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r10_wescoe.jpg)  
+![](https://i.ormos.uk/8f/af/8fafd4641891053fa6a7d3289bd2eceb4740744c6f7bfc00e225efa0c572c70a.jpg)  
 *Wescoe's deck attacks with lots of little white creatures, but funny enough, most of the cards in his deck aren't technically creatures.* 
 
  

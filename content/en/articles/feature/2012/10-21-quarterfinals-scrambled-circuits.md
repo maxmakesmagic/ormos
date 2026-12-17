@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf1)
 
   
 [Willy Edel  
@@ -90,7 +90,7 @@ Stanislav Cifka
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
 
   
 [Eduardo Sajgalik  
@@ -107,7 +107,7 @@ Of the players in the Brazilian testing house, all made Day two of the Pro Tour,
 
 His opponent is a Czech chess master whose performance in the tournament to this point has been nothing short of phenomenal. Prior to the final round on Saturday, he had lost a total of two games. While he didn't get the perfect run in the Swiss, he still romped into the Top 8 as top seed, a huge advantage for his Second Breakfast deck, a [Second Sunrise](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) combo that can win as early as the second turn, and is very consistent for a win on the fourth.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_cifka1.jpg) 
+![](https://i.ormos.uk/c3/01/c30129137a47d3ad17b0fff9a57642dfeb92b8f1daa3dd611b570c49e4d59574.jpg) 
 
 *Stanislav Cifka is ready to serve up some [Second Sunrise](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise)s in the Quarterfinals.* 
 
@@ -129,7 +129,7 @@ He sacrificed [Lotus Bloom](https://web.archive.org/web/20121021000000/https://g
 
 "You should have played better," laughed Cifka.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus%20Bloom)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus%20Bloom)
+[![](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus%20Bloom)
 
 Another [Reshape](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) got another [Lotus Bloom](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) for Cifka, who followed up with [Gitaxian Probe](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe). [Faith's Reward](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward) then got back three [Lotus Bloom](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), [Elsewhere Flask](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) and Chrmatoic Sphere.
 
@@ -169,7 +169,7 @@ Game 2 started with [Vault Skirge](https://web.archive.org/web/20121021000000/ht
 
 Cifka played a [Pyrite Spellbomb](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) on turn two, which along with [Chromatic Star](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) would be able to kill off [Vault Skirge](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge). There was an issue though. Carvalho had a [Relic of Progenitus](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus). Cifka's one win condition was [Pyrite Spellbomb](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb). He could not use it while the Relic was around, or he would not have a way to win the game. A [Grapeshot](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) sat in Cifka's sideboard, and it seemed likely that he would love to have a way of wishing for it in this game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_carvalho1.jpg)
+![](https://i.ormos.uk/bf/6c/bf6c9d27c05a33cf4c3239eb28a6b76b31d7ace783b2e9b4e9db220e6e5661f7.jpg)
 
 *Pedro Carvalho was ready with his robots after his first game against the Second Breakfast deck.* 
 
@@ -200,7 +200,7 @@ Carvalho played [Mox Opal](https://web.archive.org/web/20121021000000/https://ga
 
 Carvalho was lost in thought, looking for a way to get up to 10 poison. He sacrificed [Ornithopter](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and [Springleaf Drum](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) to make [Arcbound Ravager](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) a 3/3, the sacrificed it to put three counters on [Inkmoth Nexus](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). That was five poison, which would have to do.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_cifka2.jpg)
+![](https://i.ormos.uk/90/65/9065fbce35dbe2e0e56351b28172f5db3b4d2c6c62d71a084baa4881d0181dfe.jpg)
 
 *Cifka makes sure that he will survive in time for his [Lotus Bloom](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s to come into play.* 
 
@@ -234,7 +234,7 @@ Cifka cycled through stars, drawing more and more copies, before ultimately cast
 
 Once [Pyrite Spellbomb](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) came up, each loop of [Second Sunrise](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) would include two points of burn to Carvalho's head. At this point there were just copies of [Second Sunrise](https://web.archive.org/web/20121021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) left in Cifka's deck. Carvalho had done what damage he could, but against this combo deck, he hadn't quite drawn the answers he needed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_carvalho_cifka2.jpg)
+![](https://i.ormos.uk/f7/aa/f7aa2dacd72785156a31b73eec6124a4fe9e9182b06217dc79959de6734b3fe3.jpg)
 
 *Carvalho's robots got scrambled by Cifka's Second Breakfast.* 
 

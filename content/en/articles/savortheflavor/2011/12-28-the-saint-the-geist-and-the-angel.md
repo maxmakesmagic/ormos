@@ -139,7 +139,7 @@ He got on his horse and rode away, not knowing whether his message was clear.
 
 The angel had sensed the lie, but she also sensed the urgency in Traft's voice and trusted the saint's skill in battle. She did as he wished, and did not follow.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf160_alt.jpg)![](https://i.ormos.uk/91/c3/91c3d73fb741f89691906dc8a59b20fe9fc1fad14b11395e68708736345704c3.jpg)
+![](https://i.ormos.uk/b6/d0/b6d0eff3f427ba34826e6c72432daf8d3ee9b896795f3cc5d8ecd4b7164b8032.jpg)![](https://i.ormos.uk/91/c3/91c3d73fb741f89691906dc8a59b20fe9fc1fad14b11395e68708736345704c3.jpg)
 
 Concept art by [Vincent Proce](https://web.archive.org/web/20111228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent+Proce%22%5D)
 

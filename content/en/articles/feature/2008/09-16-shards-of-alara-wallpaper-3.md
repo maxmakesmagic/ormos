@@ -66,10 +66,10 @@ render_recovery: []
 ### Shards of Alara Wallpaper 3
 
 [![Wallpaper](https://i.ormos.uk/8b/2e/8b2ec673d8bc85b548cf04fe36ae1f698c8f94ec4edf11364be902a66810d027.jpg)  
- 800x600](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_2nuz89ra_800x600.jpg)
+ 800x600](https://i.ormos.uk/f9/24/f9246849887b5f540eabb7641af75d44f1a101d25353592fb1e460496481341b.jpg)
 
 [![Wallpaper](https://i.ormos.uk/b9/8d/b98dd94b72da43e6718fbf10df65e180b7fc0892c3754cc7b2452a923e50f535.jpg)  
- 1024x768](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_2nuz89ra_1024x768.jpg)
+ 1024x768](https://i.ormos.uk/04/57/045747dbca6c106f79ed6c6a9204859a67cb1a720381950dff501928af40a2d9.jpg)
 
 [![Wallpaper](https://i.ormos.uk/73/89/738971f2043b9dbd0e0d79562c89428a5270a02fec0fa5d0db4d43f055bd3a4e.jpg)  
- 1280x1024](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_2nuz89ra_1280x1024.jpg)
+ 1280x1024](https://i.ormos.uk/26/d3/26d377da5b5f62ee624f8d24cf6a8333863345065ec636a8258fc5bae339be6c.jpg)

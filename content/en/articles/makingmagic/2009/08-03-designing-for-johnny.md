@@ -95,7 +95,7 @@ Welcome to Johnny Week, part two of our series of player psychographic theme wee
 
 Here's Johnny
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_brain.jpg)
+![](https://i.ormos.uk/93/e9/93e9958545ab9f0765089871c589dc99d050cc989096b7e27a9493e845551d31.jpg)
 
 Before I can explain how we design for Johnny I want to start by making sure everyone knows who Johnny is. Johnny is one of the three player psychographics that **Magic** Ramp;D uses to design and develop cards. This, of course, leads to the question what is a player psychographic? A psychographic is a psychological profile that isolates different personality traits and behaviors to help the people using the profile (in this case Ramp;D) better understand what motivates a particular type of player to act a certain way. Learning what different players want out of **Magic** is important for a number of reasons. First, knowledge of which groups exist helps us understand what elements have to be included in each set. Second, knowing what players want helps us design those things into the cards.
 
@@ -107,7 +107,7 @@ Now that we've established what Johnny is, let me explain who he is. Here's the 
 
 Here's another way to think about Johnny. Johnny is an artist. Johnny lives to create. His thrill comes from the reaction of others to his art. Now what that art is will vary from Johnny to Johnny. Some Johnnies want to show off how their deck works. Others want to show off what their deck is trying to do. Certain Johnnies want to show off their deck's theme. Other Johnnies want to show off their deck's flavor. What all Johnnies have in common, though, is that they see **Magic** as a form of self-expression. Through the game they can demonstrate something about themselves.
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_sculptingSteel.jpg)
+![](https://i.ormos.uk/79/15/791541ec52b06a20ade10302d052d4f14f2fbcc2d3ad0cf443aa22e5f857fa21.jpg)
 
 As I explained during my Timmy Week column, I believe all players have some essence of each of the psychographics. Within every player is at least a little Johnny. You figure out something that you've never seen before but that you find very cool. You're proud of your discovery and you want to show it off. That's a Johnny sensibility. That desire to show what you've done just fuels Johnnies a little more than the Timmies and Spikes.
 
@@ -125,7 +125,7 @@ As I did with my Timmy column, I am going to explore how we design cards for Joh
 
 The What Is More Important Than the How Much
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_timmyJohnnyCross.jpg)  
+![](https://i.ormos.uk/02/22/022275b9dfff13ce2ba2693a443ff694b0e032d24176c0d7fd0fcc43d05de932.jpg)  
 
 Let me start by hitting the overlap between Johnny and Timmy. Johnny is looking for cards that inspire him. When he examines a card, his first thought is "What can I do with this?" Johnny is looking for potential. He is excited by cards that open up possibilities. Timmy, meanwhile, is searching for cards that he thinks will create enjoyable experiences. Timmy's question when first looking at a card is "Would I like to play with this?"
 
@@ -159,9 +159,9 @@ The Modular Squad
 
 Which brings us to a related point. Many years ago when *Mirrodin* was being released, I wrote a design article about a scale that examined how cards used synergy ([Come Together](https://web.archive.org/web/20090803000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mr92)). I named the two ends of the scale linear and modular. Linear cards are cards that beget the use of other cards. Modular cards, on the other hand, are cards that don't push a deck towards needing anything in particular. An example of a linear card would be [Goblin King](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King), while a typical modular card would be [Naturalize](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize). The [Goblin King](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) heavily encourages you to include Goblins, while the [Naturalize](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) does very little to defining the rest of your deck.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+King"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Naturalize"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King"><img alt="" src="https://i.ormos.uk/bc/a0/bca0a95cbe7dd4a0d3d4e28203e877d3489b091f2a10ed33963eef2e711a138b.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize"><img alt="" src="https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg"></a></div></div></td></tr></tbody></table>
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_legos.jpg)
+![](https://i.ormos.uk/bf/e3/bfe3639ee853295d70dea7a5ebc84b10133d277b9266eb5b4af61c7c239fbe7f.jpg)
 
 In my Timmy article, I explained that many Timmies are drawn to linear cards—that is they like cards that help give them definition. Johnnies, in contrast, seem to be pulled in the opposite direction, to modular cards. Johnnies like modular cards because they don't dictate a path. Johnnies want to discover their own way so they are less interested in cards that do the thing they were hoping to provide themselves. Another way to think of this is that Timmies like jigsaw puzzles while Johnnies like Legos. Timmies enjoy the act of doing what's been laid out for them (as long as it's something they inherently find fun). Johnnies, though, want to build their own thing so they want their cards to function more like interchangeable tools.
 
@@ -171,7 +171,7 @@ Combo Platter
 
 If the designers craft enough open-ended modular cards, combos should naturally evolve, but that doesn't mean designers can't push some of them along. An important part of making a set attractive to Johnny is ensuring that you overlap your themes, allowing for him to have fun mix and matching. Sometimes the designer will even go so far as to design two cards that specifically have synergy with one another and then put them in the set for the Johnnies to find. (This is by far the minority way in which combos get created, but as it does happen I felt I should point that out.)
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_peanutButterChocolate.jpg)  
+![](https://i.ormos.uk/18/39/18397da8fefe0d1f7ccfe9c711915c2add25e4354fb9ee05883d7f08e1e06ea9.jpg)  
 
 Please understand that most combos come about because the designers work hard to create cards that expand upon their basic themes allowing multiple cards to hinge around the same criteria. For example, if the set is built around the graveyard then there are numerous ways to interact with it. For example, some cards can get things into the graveyard, some cards can use the graveyard as a resource, and some cards can only work while in the graveyard. As the designer focuses on this one aspect, he or she increases the potential for connections.
 
@@ -179,7 +179,7 @@ Up to the Challenge
 
 Another popular design vein is cards that make you jump through a hoop or two. A classic example would be this card from *Mirrodin*:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leveler)](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)
+[![](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)
 
   
 
@@ -195,7 +195,7 @@ Which brings us to a completely different kind of **Magic** card—the "bad" car
 
 The classic example of this card comes from *Saviors of Kamigawa*:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+with+Nothing)](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
+[![](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)
 
   
 
@@ -237,7 +237,7 @@ In March of 2007, I ran a blurb at the end of [my column](https://web.archive.or
 
 Now let me introduce you to someone.
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_purvis.jpg)
+![](https://i.ormos.uk/83/d4/83d49c0e6a904cad6738222fb527dfaa9aeb22960dfd8dca03ab1352708252bf.jpg)
 
 This is Mark Purvis. Last week, Mark was promoted to Brand Manager of **Magic**. Mark was a reader of "Making **Magic**" that clicked through to the link and applied for the job above. People always ask me how they can get a job at Wizards. The answer is to pay attention to blurbs like this.
 

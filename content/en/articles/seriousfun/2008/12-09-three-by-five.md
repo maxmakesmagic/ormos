@@ -95,7 +95,7 @@ Howdy all! I've recovered from the storytelling bug I caught from Mark Rosewater
 
 The weekend before last was Thanksgiving here in the States, and apparently one of the things I was thankful for was more time to play **Magic**. Laura invited me and fellow far-from-home friends Nik and Rebecca to have Thanksgiving with her family, who are generous in taking in strays. All four of us play **Magic**, as does Laura's brother Matt. (Not to be confused with Laura's friend and classmate Matt, who's appeared in this column a few times.)
 
-![](http://wizards.com//magic/images/mtgcom/fcpics/serious/sf6_pentagon.jpg)  
+![](https://i.ormos.uk/6e/ef/6eef5d756db5c4e3fd55258cfa6af1480e3e388d509df59267d0d36a1dc2bb81.jpg)  
 
 The end result of all this was a lot of hours spent playing **Magic**. With five players, of course, the obvious choice was Star, which I [first wrote about](https://web.archive.org/web/20081209000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sf6) several months ago, and which has quickly become one of my favorite formats. You can get the full description in that article, but the basic rundown is that five players sit in a star, the two players across the star are your enemies, and the first player with no enemies left is the winner.
 
@@ -105,7 +105,7 @@ But you don't need monocolored decks to play color-based Star. You could easily 
 
 Ah, but there's another option—an idea that came to me, oh, right around the first time I saw *Shards of Alara*. The five three-color shards of Alara are each composed of one "center" color and its two allies. Put those on a star with each shard next to a shard centered on one of its center color's allies, and bam! Shard Star.
 
-![](http://wizards.com//mtg/images/daily/sf/sf16_diagram1.jpg)  
+![](https://i.ormos.uk/7e/04/7e0436266757bbbe888563e1b3b2f9ef2aeb88bfb856609c8bb36fecda3a45d5.jpg)  
 
 Shard Time on Planet Earth
 
@@ -468,13 +468,13 @@ In addition to playing shard decks, we instituted one optional rule for Star for
 
 We were a little worried that this turn order might prove confusing, so we grabbed a little help:
 
-![A swatch](http://wizards.com//mtg/images/daily/sf/sf16_swatch.jpg)  
+![A swatch](https://i.ormos.uk/82/fe/82fefcd53faf6abbbad93051ef4062f1844819d9af14baa1757c3fc77880831e.jpg)  
 
 That is, as I'm sure you've guessed, a sample swatch of neon-green leather that Laura's dad uses in his business as a clog-maker. (Yes, really! The man makes clogs.) This was our turn marker—our conch—and we faithfully passed it from person to person, across and to the left.
 
 Nik wanted to try out the Esper deck, and Rebecca took Jund on the basis that she would get to blow things up. More or less randomly, Laura grabbed Naya, I took Bant, and Matt shuffled up Grixis.
 
-![](http://wizards.com//mtg/images/daily/sf/sf16_diagram2.jpg)  
+![](https://i.ormos.uk/da/bc/dabca85b6ce7715dc260e58fb1a23343941eac87c05203017b57c2563f4e779f.jpg)  
 
 The first round of turns saw [Savage Lands](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Lands), [Arcane Sanctum](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Sanctum), [Jungle Shrine](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Shrine), and [Crumbling Necropolis](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Necropolis) come into play tapped. Everybody looked expectantly at me for that [Seaside Citadel](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seaside+Citadel) ... and I disappointed with a [Plains](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), and not even an [Akrasan Squire](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akrasan+Squire) to show for it. Sorry, guys!
 
@@ -488,7 +488,7 @@ Meanwhile, Nik's [Esper Battlemage](https://web.archive.org/web/20081209000000/h
 
 I played [Gift of the Gargantuan](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+the+Gargantuan) and saw no lands, but quite a spread of creatures.
 
-![Not bad!](http://wizards.com//mtg/images/daily/sf/sf16_gift.jpg)  
+![Not bad!](https://i.ormos.uk/75/5d/755db89e557fde4196ead85b850407e714932bd710d432f80826fe5451d10f68.jpg)  
 
 [Waveskimmer Aven](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waveskimmer+Aven), [Rhox War Monk](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk), and [Rafiq of the Many](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many)! I took Rafiq, of course, but if I'd been desperately in need of a flying blocker or more life, I would've had the option. I wasn't even that sad about putting [Clarion Ultimatum](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clarion+Ultimatum) on the bottom of my library, because I wouldn't have been able to play it for a while anyway. I slammed down the Bantian hero the next turn, cracking Matt with a 5/5 double striking [Sigiled Paladin](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Paladin), which he wisely opted to block with a Goblin token. 
 
@@ -498,7 +498,7 @@ Laura seemed to be focusing her attention on Nik, slamming down a [Bull Cerodon]
 
 On his turn, Nik mused aloud that he didn't mind painting a target on himself, playing not one but two [Master of Etherium](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium), both at 5/5, and getting in at Laura for 5 with one of them the following turn. When Laura [Naturalize](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)d one, he replaced it with a 3/3 flying [Windwright Mage](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windwright+Mage)—although Rebecca had gotten [Necrogenesis](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis) out, so she could put a stop to the flying shenanigans basically whenever she wanted. When Nik's [Windwright Mage](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windwright+Mage) attacked Laura—who was down to 7 at this point from combined attacks by Nik and Matt—Rebecca opted instead to [Branching Bolt](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt) it. She was considering [Esper Battlemage](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Battlemage) as her second target, but her ally Matt—also my enemy—helpfully pointed out that [Rafiq of the Many](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many) was a much more pressing concern. 
 
-![Look out, Mister Rafiq!](http://wizards.com//mtg/images/daily/sf/sf16_bolt.jpg)  
+![Look out, Mister Rafiq!](https://i.ormos.uk/8c/da/8cda31df19f255d8eae9ff7042a430136851cce5b591f119e39b28e89e138b5f.jpg)  
 
 Oh, well. The legendary knight of Bant later ended up being reprocessed into Saproling chow by [Necrogenesis](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis). And that's terrible.
 
@@ -508,7 +508,7 @@ Nik still had a [Master of Etherium](https://web.archive.org/web/20081209000000/
 
 She then passed the turn to Matt, who untapped and played a devastating [Fleshbag Marauder](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder).
 
-![Fleshbag Marauder! Marauding the fleshbags!](http://wizards.com//mtg/images/daily/sf/sf16_marauder.jpg)  
+![Fleshbag Marauder! Marauding the fleshbags!](https://i.ormos.uk/20/f2/20f228ed52f45fdef61abe7b5637b9489d586d39f512022294de1bf4dd3ab7df.jpg)  
 
 Five creatures hit the graveyard—a Goblin token for Matt, [Esper Battlemage](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Battlemage) for Nik, [Guardians of Akrasa](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guardians+of+Akrasa) for me, [Drumhunter](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drumhunter) for Laura, and [Elvish Visionary](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) for Rebecca. Ouch! And even more ouch—that brought Matt's [Scavenger Drake](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenger+Drake) to 7/7 and let Rebecca—who'd decided to focus on one of us after all—ping Nik down to 3.
 
@@ -516,7 +516,7 @@ Matt, however, soon realized that he didn't want Nik dead, and tapped Rebecca's 
 
 With Nik gone, Rebecca now passed the turn straight to Laura on her right, which only took a little getting used to.
 
-![](http://wizards.com//mtg/images/daily/sf/sf16_diagram3.jpg)  
+![](https://i.ormos.uk/bf/0a/bf0a856871e4ecaa7a409217c49303d969f07e83de935fc463012f03fcca58a9.jpg)  
 
 Now that one person was out, we entered that weird phase of a Star game where, although Matt's death was still on my list of victory conditions, I didn't want him to lose until I'd taken out Rebecca—otherwise, Laura would win. Rebecca, of course, was still at 20, with a steady stream of chump-blockers despite her mana-screw, and I was at 8 life.
 
@@ -526,17 +526,17 @@ I took out Rebecca's [Hissing Iguanar](https://web.archive.org/web/2008120900000
 
 That left me in the decidedly awkward position of playing two on one. My Paladin had died to a [Grixis Charm](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis+Charm), so my only creature was a freshly played [Stoic Angel](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Angel).
 
-![Go get 'em, Ray.](http://wizards.com//mtg/images/daily/sf/sf16_2on1.jpg)  
+![Go get 'em, Ray.](https://i.ormos.uk/21/b8/21b846fcf7125395d5743fc6dd392ca67a2b7ac6019f316535283dde8e5896b4.jpg)  
 
 Gulp.
 
 I did, however, have a glimmer of hope. I wasn't going to put up with this two-on-one stuff—I brought a friend. I brought Elspeth.
 
-![Elspeth and Kelly against the world!](http://wizards.com//mtg/images/daily/sf/sf16_elspeth.jpg)  
+![Elspeth and Kelly against the world!](https://i.ormos.uk/23/83/238329e0d0f273e4bacecbbca0fff91cc804eca03decf783ce8f8a0e1d7b7969.jpg)  
 
 Unfortunately, my 8 life and I were facing down a combined life total of 36 and two hands' worth of removal and ridiculous creatures. [Bone Splinters](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Splinters) took out my [Stoic Angel](https://web.archive.org/web/20081209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Angel), my steady stream of chump-blockers was quickly overwhelmed, and I succumbed to the inevitable. Still, I can take a little pride in the fact that this was the squad that finally took me out:
 
-![Goon squad!](http://wizards.com//mtg/images/daily/sf/sf16_squad.jpg)  
+![Goon squad!](https://i.ormos.uk/09/e4/09e42c16554833c0a38175a1627254cf28d11d1cb4c22097f74bba4feebe3423.jpg)  
 
 Rebecca and Matt were both still in the game with zero opponents remaining, so they shook hands on a mutual victory.
 

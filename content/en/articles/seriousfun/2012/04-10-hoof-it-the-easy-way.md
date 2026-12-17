@@ -121,11 +121,11 @@ Craterhoof Behemoth is a beast of a Beast, carrying an eight mana cost for *some
 
 Well okay. There's an ability too.
 
-![](http://archive.wizards.com/mtg/images/daily/sf/sf190_grhgi283nw.jpg)  
+![](https://i.ormos.uk/79/67/7967a83fe17dc0ce5c7a86329bbaa466668523d4edf494ade605ad861135e3c4.jpg)  
 
 That gives us this magnificent piece of nature:
 
-![](http://archive.wizards.com/mtg/images/daily/sf/sf190_fl4ol3id59.jpg)  
+![](https://i.ormos.uk/ea/92/ea9244479e4549f3ac029ec3ec27b5995b69e99215171d832b3b0b7b11eb0aa6.jpg)  
 
 A 5/5 with haste for eight mana might not light your fire, but it's certainly crossed the threshold of "Commander Sized" creatures. The obvious question is then, "What else does it do?"
 
@@ -133,9 +133,9 @@ Want to play a game?
 
 I'm going to give you three options—choices if you will—that you can make. If you guess correctly, the preview is yours to see in all its glory!
 
-![](http://media.wizards.com/images/magic/daily/sf/sf190_frgtdhfgmnkhjs_1_Static.jpg)![](http://media.wizards.com/images/magic/daily/sf/sf190_frgtdhfgmnkhjs_2_Static.jpg)![](http://archive.wizards.com/mtg/images/daily/sf/sf190_frgtdhfgmnkhjs_3_Static.jpg)  
+![](https://i.ormos.uk/d2/79/d279da86aca69ccdc337f11183024bbeb314861f5324ee24ba95b1834ab70d22.jpg)![](https://i.ormos.uk/57/c2/57c27bd6452a1c8012b5ccffff15069b069e1ea7bea44de3da4e4e1800aabf03.jpg)![](https://i.ormos.uk/10/5b/105bd0e6b064e6923cff3d00209c36eaff34f11dfbc9c09bde108242f0ec5546.jpg)  
 
-![](http://archive.wizards.com/mtg/images/daily/sf/sf190_fl4ol3id59.jpg)  
+![](https://i.ormos.uk/ea/92/ea9244479e4549f3ac029ec3ec27b5995b69e99215171d832b3b0b7b11eb0aa6.jpg)  
 
 Your sense of imagination and discovery leaves much to be desired. Craterhoof Behemoth is much more interesting that that!
 
@@ -145,11 +145,11 @@ Your sense of imagination and discovery leaves much to be desired. Craterhoof Be
 
 Try again!
 
-![](http://archive.wizards.com/mtg/images/daily/sf/sf190_2oife1mmcg.jpg)  
+![](https://i.ormos.uk/79/de/79de2d9492902a0af7d9dfac5d1c48ec9be830540df683e3dde398d5715be9c7.jpg)  
 
 This card *is* awesome. In fact, I would guess that it's *too* awesome. [Primeval Titan](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) is already an incredible force in Commander and Standard, and upping the land searching to three would only amplify the issues it creates. We already fight over the original—through copying, recurring, searching, stealing, and otherwise trying to trigger it as often as possible—so having a "second" copy that *does more* is not particularly exciting for me (as incredible as that trigger would be!)
 
-![](http://archive.wizards.com/mtg/images/daily/sf/sf190_titan.jpg)
+![](https://i.ormos.uk/23/51/2351fefd2402392ed4b057679a8eaffdb974edde27a2ae560a02aeaa80bb7081.jpg)
 
 [Primeval Titan](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) | Art by [Aleksi Briclot](https://web.archive.org/web/20120410000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Aleksi+Briclot%22%5D)
 
@@ -186,7 +186,7 @@ And thanks to our efforts toward token-focused decks, here's a snapshot of thing
 
 There are, of course, a few standout cards here and beyond that make the most of Craterhoof Behemoth.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endrek+Sahr%2C+Master+Breeder)](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder)
+[![](https://i.ormos.uk/36/db/36dba194ccd6f2bf1baab8bb25957cfde7c7c736c78f2bb66e83fa7fac0307cf.jpg)](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder)
 
   
 
@@ -210,7 +210,7 @@ With some card-drawing power (and a little luck) it's possible to completely sha
 
 Granting haste to tokens lets us make them the same turn we want to cast Craterhoof Behemoth. This is handy to dodge some of the battlefield shenanigans other players might be packing.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avenger+of+Zendikar"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ambush+Commander"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avenger+of+Zendikar"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander"><img alt="" src="https://i.ormos.uk/fc/57/fc57614d6a337c425d74eae99cc48e4b9dac5a84729e583b1b1e9e6cc97ef06d.jpg"></a></div></div></td></tr></tbody></table>
 
 If you have enough lands in play to cast [Avenger of Zendikar](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar), you'll make plenty of Plant tokens. If you make plenty of Plant tokens, you'll want to attack with them. If you want to attack with them, Craterhoof Behemoth gives you a way. Similarly, [Ambush Commander](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambush+Commander) turns lands into creatures straight up. If you've had them out for several turns, they won't need any haste added!
 

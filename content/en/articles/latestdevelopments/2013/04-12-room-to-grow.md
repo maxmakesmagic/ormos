@@ -131,9 +131,9 @@ Ultimately, this is one of the most exciting parts of being a **Magic** develope
 
 That's it for this week. Tune in next week when I have another preview card, and discuss mirror matches in **Magic**. 
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 
@@ -147,7 +147,7 @@ That's it for this week. Tune in next week when I have another preview card, and
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/rakdos_02.jpg)
 
-![Sam Stoddard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_samstoddard.jpg)**Sam Stoddard**  
+![Sam Stoddard](https://i.ormos.uk/10/d0/10d0efafaed92172c7bb146c04b6e71f82b6edbef0b7f8b7586ffbb4adaca9c1.jpg)**Sam Stoddard**  
 [@SamStod](https://twitter.com/SamStod)  
 [Email Sam](https://web.archive.org/web/20130412000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Sam%20Stoddardamp;amp;headline=%5BRoom%20to%20Grow%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130412000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Sam%20Stoddard)  

@@ -130,7 +130,7 @@ An interesting thing about this shift is that we came to realize that vast major
 
 To demonstrate this next point, let me start by showing you a card from *Ice Age*:
 
-![Balduvian Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Shaman)
+![Balduvian Shaman](https://i.ormos.uk/cf/a4/cfa42dbda8b3beef9200d02b1d936edf1047a5c4b08ccad13b0683e254348136.jpg)
 
   
 

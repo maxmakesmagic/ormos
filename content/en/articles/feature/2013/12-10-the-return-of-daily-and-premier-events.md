@@ -69,7 +69,7 @@ archive_source:
   sha256: 07463cb36be680199a7a99db63e7243e66dde8e2e4e8f15af19df9f7a72f579f
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download **Magic Online**](https://web.archive.org/web/20131210000000/https://accounts.onlinegaming.wizards.com/)
 

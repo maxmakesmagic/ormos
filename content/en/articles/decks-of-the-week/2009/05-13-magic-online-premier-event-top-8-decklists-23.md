@@ -189,7 +189,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scepter+of+Dominance)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+the+White+Orchid)
@@ -311,7 +311,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090513000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naya+Panorama)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
@@ -433,7 +433,7 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20090513000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Druid+of+the+Anima)
@@ -805,7 +805,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Vengeant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martial+Coup)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armillary+Sphere)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)

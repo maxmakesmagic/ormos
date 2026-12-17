@@ -120,7 +120,7 @@ What's amazing about Mindshrieker is its ability to target not just your opponen
 
 To swing with a lethal Mindshrieker, I'll need a deck loaded with high converted mana costs. The trick is they should be castable in the early game. The fallback answer to this deckbuilding conundrum since 2007 has been the evoke creatures. [Mulldrifter](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Shriekmaw](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), and [Æthersnipe](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thersnipe) provide basic game-play functions (bodies, cards, removal, bounce) with extra=high converted mana costs to boot.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Mulldrifter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mulldrifter"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Aethersnipe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aethersnipe"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Mulldrifter" src="https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Aethersnipe" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aethersnipe"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 While these cards give the deck some grease, I wanted bombastic Mindshriekers. I wanted one to swing for 21. After viewing the small pool of ten-mana cards, I settled on three [Deep-Sea Kraken](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken)s (which can be suspended early if need be) and a [Kozilek, Butcher of Truth](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek%2C+Butcher+of+Truth), which can cleanse your graveyard upon getting Mindshrieked.
 
@@ -300,7 +300,7 @@ Through what combining cards? After some time on [Gatherer](https://web.archive.
 
 I wanted to speed up my swaps, though. [Battle Rampart](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Rampart) could give a turn-four Tree haste. Better still was [Quest for Renewal](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Renewal). With all my tap-happy defenders ([Overgrown Battlement](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement), [Vine Trellis](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis), and [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opal-Eye%2C+Konda%27s+Yojimbo) (you heard me)) I could complete the spiritually cleansing quest in no time and visit the Tree of Redemption every upkeep.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Quest for Renewal" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Quest+for+Renewal"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Opal-Eye, Konda's Yojimbo" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Opal-Eye%2C+Konda%27s+Yojimbo"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Quest for Renewal" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Quest+for+Renewal"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Opal-Eye, Konda's Yojimbo" src="https://i.ormos.uk/2d/e2/2de2eaff6c5d93263e9eab29d12c863498dce71c5788ff68a8fb984b08f89202.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Interlocking glue cards were needed, and I went with a strange array. [Oracle of Nectars](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Nectars) could gain me tons of life potentially every turn (with the Battlements being their broken selves.) [Cradle of Vitality](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cradle+of+Vitality) could make my Tree even more massive. [Cathedral Membrane](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathedral+Membrane) finds a single slot to call home as a bizarre white source of 6 damage. I figure [Heal the Scars](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heal+the+Scars) on a marked-for-death Tree would cause me to burst into hysterics.
 
@@ -308,13 +308,13 @@ Interlocking glue cards were needed, and I went with a strange array. [Oracle of
 
 My favorite find for the deck was [Searing Meditation](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation). Renewal, Redemption, Meditation...this is deep stuff. Pour your defender and land mana into the Meditation for some damage.
 
-![Searing Meditation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Meditation)
+![Searing Meditation](https://i.ormos.uk/69/1c/691cb982fa19c743a466a7d05e2c011dc3183643d2e5b435321fbd316f33f7c7.jpg)
 
   
 
 I still needed a way to win, and [Test of Endurance](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) entered stage left. [Idyllic Tutor](https://web.archive.org/web/20110922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor)s followed quickly to keep my key enchantments within reach.
 
-![Test of Endurance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Test+of+Endurance)
+![Test of Endurance](https://i.ormos.uk/e5/ce/e5ce0ed8c7eb87fd88fd3461e489e1d03162ba44640015fb63f3124398d6b221.jpg)
 
   
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Jesper Ejsing's **[Fendeep Summoner](https://web.archive.org/web/20080208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fendeep+Summoner)** from the *Morningtide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1522_pic1_en.jpg)
+![](https://i.ormos.uk/ec/24/ec24bcd5eac82692c2cdf04b8acd8a448b401d23224d41117ad26584c8150504.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FendeepSummoner_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FendeepSummoner_1024x768.jpg)  

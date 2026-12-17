@@ -77,7 +77,7 @@ I will take a paragraph to froth about the set, if you'll indulge me. As a fan o
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azure+Mage)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Dragon)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon)
+[![](https://i.ormos.uk/9c/41/9c416964dc337fbb0b6d3ef865a4b2a3d63857aabc9e2aeb45a7ca5695f5fb56.jpg)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Dragon)
 
 Oh, my preview card? Longtime readers will remember my preview cards tend to swim in the bizarre end of the mana pool (such exhibits include [Hive Mind](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) and [Knowledge Pool](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool)). This one's no different, although it's not nearly as wordy as those two.
 
@@ -105,7 +105,7 @@ Of course, the new price is the rest of your turn, which seems counter-productiv
 
 Since this idea nugget involves Pacts, I reached for a card that makes them quite ridiculous. This card is none other than [Djinn Illuminatus](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus). With the giant replicating genie out, cast [Pact of the Titan](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+the+Titan) at your opponent's end step and replicate it 117 times. (Literally, Giant replicating.) During your upkeep, all those Pacts will demand 117 times 4R mana. Activate Sundial and end your turn right there, avoiding death.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Djinn+Illuminatus)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus)
+[![](https://i.ormos.uk/5c/fc/5cfc26179e88b0000886a8714632c47d684451b5e03f08a5fef94e589097160f.jpg)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus)
 
 This is sort of clunky, since it delays your final swing with 117 Giant tokens. Luckily you have [Pact of Negation](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) and other mean blue spells to protect them during your opponent's final turn.
 
@@ -164,7 +164,7 @@ Proliferate for this deck needs to be available on my opponent's turn. Mainstay 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contagion+Clasp)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle+Wire)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire)
+[![](https://i.ormos.uk/83/d6/83d653ade8f7fe33b7324eb4b48998a4fc9ac3e582bbc0fe1c11460dd8a44203.jpg)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire)
 
 The deck hinges on its artifacts, so I added an extra durability factor: [Leonin Abunas](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Abunas). The protective Cat Cleric gives all my artifacts hexproof. Setting everything up might take a while, but card draw and [Everflowing Chalice](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) should help.
 
@@ -245,7 +245,7 @@ Even more repeatable than those would be [Astral Slide](https://web.archive.org/
 
 In the end I decided to balance the cycling with permanents that liked to be blinked. I went with token-making things like [Cloudgoat Ranger](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger) and [Rise of the Hobgoblins](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Hobgoblins), which turned out to be my win conditions. [Marshaling Cry](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshaling+Cry) bridges the gap between the two angles quite nicely. Among other cyclers, the ever-useful [Eternal Dragon](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) fits in here, as does the inexpensive [Glassdust Hulk](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassdust+Hulk).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
+[![](https://i.ormos.uk/f6/22/f622d28d1a74079826f5b97e0a266b015abb549ebbd488743d69018e559463af.jpg)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rise+of+the+Hobgoblins)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Hobgoblins)
 

@@ -93,7 +93,7 @@ Welcome back to Perilous Research. Today, I'll be taking a look at another previ
 
 I started playing **Magic** a long time ago—I was nine or ten years old when I first started getting involved in the game. I played casually among friends for the most part, but I was hurled into the fiery chaos of competitive **Magic** when my brothers and I first started scouring the Internet for high-level deck concepts. Through the years, I've learned many lessons from specific cards. [Cruel Ultimatum](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) taught me patience; [Cabal Therapy](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) taught me to read my opponents; [Lin Sivvi, Defiant Hero](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero) taught me about card advantage; and [Mirari's Wake](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) taught me how to transition between attacking and blocking roles within a particular game. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lin+Sivvi%2C+Defiant+Hero"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirari%27s+Wake"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lin+Sivvi%2C+Defiant+Hero"><img alt="" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake"><img alt="" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -101,7 +101,7 @@ Everyone has cards that taught them interesting lessons over the years. Perhaps 
 
 For me, no card better taught me this lesson than [Jackal Pup](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup). I had just celebrated my twelfth birthday, and my mom bought me a *Tempest* Starter Deck and a few boosters to reward me for keeping my cool after getting ten injections at the allergist. I sifted through the cards and pulled three to the front. Two copies of [Jackal Pup](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) and a [Cursed Scroll](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll). At first glance, [Jackal Pup](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) seemed awful to me; sure, it was like a [Savannah Lions](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), a card I knew was very good, but dealing myself damage did not seem like something I wanted to be doing. What if I played against another red deck? Still, 2 power on the front end of a one-mana creature was something special and I knew it. Within a few days I had mustered up the courage to try my [Jackal Pup](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s. I found myself crushing people in games where I was on the play with a turn-one Pup. Blockers got [Incinerate](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)d and I even won a few games as early as the fifth turn, which was pretty unbelievable to me at the time. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)
+[![](https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg)](https://web.archive.org/web/20130912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)
 
   
 
@@ -252,9 +252,9 @@ Next weekend, we venture to *Theros*, a plane where heroes, monsters, and gods a
 
 Knowledge is power!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Details_Static.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_Prerelease_Minisite_Static.png)](https://web.archive.org/web/20130912000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
@@ -263,7 +263,7 @@ Knowledge is power!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20130912000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BLessons%20in%20Fire%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130912000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

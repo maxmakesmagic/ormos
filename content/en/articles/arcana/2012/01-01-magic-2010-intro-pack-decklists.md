@@ -72,7 +72,7 @@ Let's talk ***Magic** 2010* Intro Packs! As you remember, each Intro Pack contai
 
 ### We Are Legion
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/216_intropack5_3th6zybdzr.jpg)
+![](https://i.ormos.uk/db/49/db493d0340f8243148e5f5a7c3e71463a20277c134ff433f58e9f114aa895de4.jpg)
 
 The forces of order attack with righteous fury! Lightwielder Paladin leads your charge, flanked by Soldiers, Angels, Griffins, and Pegasus, while your spells power up your creatures and protect you from harm.
 
@@ -139,7 +139,7 @@ The forces of order attack with righteous fury! Lightwielder Paladin leads your 
 
 ### Presence of Mind
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/216_intropack2_o6mbc9cwj6.jpg)
+![](https://i.ormos.uk/64/68/646850a9672548c5e77c5d4ae10e730a8a392e6745cfcfaa7e7ce2f079f2fa82.jpg)
 
 Call upon the rare, flying Djinn of Wishes to fulfill your desires. Then play head games with your opponent using spells that let you see into the future, control any opposing army, counter spells, and copy your opponent’s best creatures.
 
@@ -206,7 +206,7 @@ Call upon the rare, flying Djinn of Wishes to fulfill your desires. Then play he
 
 ### Death's Minions
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/216_intropack1_ghzckxukwz.jpg)
+![](https://i.ormos.uk/10/09/1009c8c314b239bc8665e57457d17a9437f1f73f24d65ee5be0347f9e3efdf8e.jpg)
 
 Channel the power of Nightmare and command horrific abominations like Skeletons and Zombies that defy death. Keep up the assault with unnatural spells that attack your opponent’s mind and drain life from your opponent’s creatures.
 
@@ -268,7 +268,7 @@ Channel the power of Nightmare and command horrific abominations like Skeletons 
 
 ### Firebomber
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/216_intropack4_zf812bd10o.jpg)
+![](https://i.ormos.uk/1c/e2/1ce2a90d5ae55002029e1bb75f3d2040ea277af1364e8f84235ceb2b6bda1341.jpg)
 
 Fiery forces of destruction and frenzied creatures are the strengths of this deck. Spells like Lightning Bolt, Fireball, and Earthquake shake your opponent up, allowing creatures like Shivan Dragon to launch a fatal attack.
 
@@ -330,7 +330,7 @@ Fiery forces of destruction and frenzied creatures are the strengths of this dec
 
 ### Nature's Fury
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/216_intropack3_56jcua2xw6.jpg)
+![](https://i.ormos.uk/4a/52/4a52ce81763c8b21e92642a79d9262535bc2487e982eacf357e408f65d7e2545.jpg)
 
 Forest-dwelling humans and elves battle alongside savage creatures of nature, such as the rare Kalonian Behemoth, an enormous brute that can’t be targeted. Factor in spells designed to make creatures bigger and more overwhelming, and your opponent will see how truly devastating nature can be.
 

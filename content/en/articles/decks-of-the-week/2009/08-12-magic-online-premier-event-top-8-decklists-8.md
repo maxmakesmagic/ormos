@@ -169,7 +169,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrid+Leech)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
@@ -1005,7 +1005,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090812000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Vengeant)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bituminous+Blast)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiss+of+the+Amesha)

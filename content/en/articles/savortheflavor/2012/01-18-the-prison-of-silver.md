@@ -89,7 +89,7 @@ Tales of Demonkind
 
 Even before the time of [Sorin Markov](https://web.archive.org/web/20120118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) and his grandfather Edgar, before Innistrad's race of vampires existed, the people of Innistrad feared demons. Few of these demonic creatures ever made themselves manifest, to the point that some believed demons were mythical or long dead. But others knew the legends of wicked demon-spawn were true and they feared the day when the demons would return.
 
-![](https://i.ormos.uk/d5/b5/d5b5921e1c7b8e78aac7ac90ca9aafe233b2570636e220ff9a01fa8a568d217a.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/d5/b5/d5b5921e1c7b8e78aac7ac90ca9aafe233b2570636e220ff9a01fa8a568d217a.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Ravenous Demon and Archdemon of Greed | Art by [Igor Kieryluk](https://web.archive.org/web/20120118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Igor+Kieryluk%22%5D)
 

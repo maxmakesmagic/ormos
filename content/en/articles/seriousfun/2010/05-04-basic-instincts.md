@@ -87,13 +87,13 @@ Head Games
 
 Let's consider two very straightforward cards: [Essence Scatter](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) and [Doom Blade](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). What do these cards do? [Essence Scatter](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) stops a creature from entering the battlefield (countering it and sending it to the graveyard instead), [Doom Blade](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) kills a creature already on the battlefield (destroying it and sending it to the graveyard). In both situations, the creature ends up in the same place, the graveyard, but in very different times and ways. [Essence Scatter](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter) is proactive —saying "No" upfront—but isn't effective once a creature is already down; [Doom Blade](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) is reactive—saying "No" when it's time—but lets creatures have a chance to land.
 
-![](http://wizards.com//mtg/images/daily/sf/sf89_essence.jpg)  
+![](https://i.ormos.uk/64/40/6440d57d4a00258164da2f400785bf6c4518fc3453b826cc80f031f5ad1b5dd9.jpg)  
 
 While there is a lot of philosophy and discussion available between just the merits and drawbacks of those two cards, as well as the reasoning for why one uses which card, I chose them in order to highlight the difference in feel that different spells can create.
 
 Some spells, like [Essence Scatter](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), are more immediate and direct about stopping things from even happening. Those spells are like individuals who interrupt your train of thought, preventing you from finishing what you had started to do or distracting you from what you were trying to do. It can be a jarring, uncomfortable experience if it was something unexpected or new. The [Doom Blade](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) type spells are those that wait until a moment has triggered the player holding it to use it. Those reactive types of spells are like individuals who argue with you: you have your chance to say what you wanted to, but ultimately it may not matter at all, as they have a different, perhaps stronger, conclusion. Creatures will die, though, and it's not an uncommon event for a creature prowling around to take a dive for team.
 
-![](http://wizards.com//mtg/images/daily/sf/sf89_doom.jpg)  
+![](https://i.ormos.uk/e2/ae/e2ae9312960fb4be09399783f2f9c1eeabd58d3693a547c04ccb0ed08d63a28f.jpg)  
 
 These types of spells feel very different, both in terms of experiencing the business end of one as well as why you would use it yourself. It's not a matter of "this one is better than the other," but of the different experiences you seek to have fulfilled. Fun is a relative, personal feeling which has very different circumstances to be fulfilled dependent upon the person. Odds are good that you know someone who is absolutely thrilled by roller coasters, someone who is petrified of them, and someone else who likes them okay but doesn't go out of the way to get on one. **Magic** is no different in that everyone has slightly different expectations and desires to achieve "fun" through playing games. Understanding how you and your friends, family, or local players approach the game can head off a lot of unhappiness.
 
@@ -101,7 +101,7 @@ Goblin Game
 
 Have you ever played someone who seemed to do a lot of really annoying things? Maybe they played a lot of [Rampant Growth](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) effects and always had bigger, badder creatures. Perhaps they seemed to have every card with "Counter target spell" printed on it in their deck. Maybe they ran so many cheap creatures they always had more damage in faster than you could handle. Whatever their deck was, it was the deck that trounced yours. It was painful, unexciting, and unfun to play—for you. Their deck was probably something they found pleasant, thrilling, and enjoyable to play. They did what they had come to do.
 
-![](http://wizards.com//mtg/images/daily/sf/sf89_overrun.jpg)  
+![](https://i.ormos.uk/cf/52/cf528e8458f3e35fbea7ae27fcf2d72df88357338febe54a0e635aaef1ff4a24.jpg)  
 
 So where is the problem? Is it the deck your opponent brought to play, or the deck you brought to play? Is it cards you don't enjoy being used, or the cards you enjoy not seeing play?
 
@@ -113,7 +113,7 @@ So what do we do? We can't change what those around us like or don't like, but w
 
 Yes, I just heard the collective sound of "Huh?" across the Internet. It travels.
 
-![](http://wizards.com//mtg/images/daily/sf/sf89_frazzled.png)
+![](https://i.ormos.uk/f5/a9/f5a9d2818696dab6714691717ad952dbf265744559b1f313587f82e5970c4436.png)
 
 We can change the rules. In fact, players have been changing the rules since the game was first released, and haven't stopped as the game passed through years of minds and hands. **Magic** is a living, breathing game driven by the players. What players want or enjoy, players go for and, if it doesn't exist already, create of their own accord. **Magic** itself changes its rules: in most Draft and Sealed Deck (Limited) events, you may use any number of a particular card you have, in contrast to the Constructed rule that you may only play four copies of a card. [EDH](https://web.archive.org/web/20100504000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13), Godzilla as [explained last week](https://web.archive.org/web/20100504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/88), and Planar **Magic** (see [*Planechase*](https://web.archive.org/web/20100504000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/51)) all modify and "change the rules" by which players play the game.
 
@@ -131,6 +131,6 @@ A few weeks ago, before all of the *Rise of the Eldrazi* excitement began, I cov
 
 Which brings me to the ultimate point: *You* have to be willing to try new things. Leading by example not only lets you see what someone is so excited about but builds a factor of trust: a critical element if you're going to try bringing your own flavor of fun to someone new. At one point EDH, Cube, Godzilla, Group Game Draft, and every other way to play I've mentioned today was new, foreign, and probably quite strange (100-card decks with only one copy of each card? Huh?) but have become part of the ways I love to play.
 
-![](http://wizards.com//mtg/images/daily/sf/sf89_explore.jpg)  
+![](https://i.ormos.uk/d0/ca/d0caa183fe3326fc43c0a35449c9937792a8f9689b2fbf72f9312edcb94ce60e.jpg)  
 
 How have you learned to play recently? Every week I receive new submissions for variants and formats—some of which have only a few rules and restrictions and some which have so many dozens of rules that they look almost completely unlike **Magic** was we know it—and each one is shared in the same excited way. You guys know what you find fun; your challenge is to discover what others find fun. Show us what you've got in the forums, and share your love of the game with more than just me!

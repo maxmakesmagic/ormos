@@ -92,7 +92,7 @@ render_recovery:
 ---
 Grixis.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%2C+the+Purger)](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)
+[![](https://i.ormos.uk/98/0c/980c69df7b201f340246dfbdfe293d6c9c9d2ea64c545520f5e64f3f3d854103.jpg)](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger)
 
 Blue, black, and red. Three colors that strike terror into the hearts of Limited players everywhere. When you see an [Island](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), you know that your spells aren't safe. When you see a [Swamp](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), you know that your creatures aren't safe. When you see a [Mountain](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), you know that your creatures aren't safe AND your life total could vanish in the face of some intense direct damage.
 
@@ -110,7 +110,7 @@ Identity Crisis
 
 Right now we're experiencing a pretty odd thing, two of the three best common removal spells in the format, [Oblivion Ring](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) and [Branching Bolt](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt), cannot be played by a straight blue-black-red deck. This radically affects the way that I think about the format.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oblivion+Ring"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Branching+Bolt"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring"><img alt="" src="https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Branching+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Branching+Bolt"></a></div></div></td></tr></tbody></table>
 
 The fact that *Shards of Alara* is smaller than previous large sets magnifies the effect that each individual card has on the format. That coupled with the very existence of [Oblivion Ring](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) and [Resounding Silence](https://web.archive.org/web/20081021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Silence) means that someone playing a white-blue-green deck, without any other splashes, can have access to multiple pieces of awesome removal.
 

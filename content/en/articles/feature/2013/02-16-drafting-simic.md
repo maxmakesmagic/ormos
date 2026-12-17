@@ -67,7 +67,7 @@ Hall of Famer Zvi Mowshowitz was only too happy to set aside his Day Two draft d
 
 "Next up is curve. You want any number of [Cloudfin Raptor](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor)s. You want to start every game with one, and you're happy to go turn one Raptor, turn two Raptor, turn three evolve them both. Because of this you have to, and I mean you HAVE TO, have this." He gestured at his two drop slot, eight creatures deep. He's happy to have [Disciple of the Old Ways](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Old+Ways) and [Greenside Watcher](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenside+Watcher), anything to keep the count up
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/zvi_simic.jpg)  
+![](https://i.ormos.uk/c4/0e/c40e8b38f6cb70abcb4af91975f39034315c23b26096c0663d8adac837f33d5d.jpg)  
 *Hall of Famer Zvi Mowshowitz shows off the secret to a sweet Simic deck in *Gatecrash* Booster Draft.* 
 
  

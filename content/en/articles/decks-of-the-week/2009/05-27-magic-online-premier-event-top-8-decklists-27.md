@@ -504,7 +504,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grixis+Panorama)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bituminous+Blast)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire-Field+Ogre)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotting+Rats)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyxathid)
 
@@ -729,7 +729,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Qasali+Pridemage)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jhessian+Infiltrator)

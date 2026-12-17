@@ -95,7 +95,7 @@ Goblins have been tier one for far longer than anyone wants to admit. The lone p
 
 M12 brings Goblins to a whole new level, and it's all thanks to [Goblin Grenade](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade). [Goblin Grenade](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) is classically brutal. Five damage for a single red mana is terrifying if you're on the opposing end. I remember losing countless games to this card in the '90s when I played at the public pool. I knew [Goblin Grenade](https://web.archive.org/web/20110720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grenade) would be powerful in M12 before I sat down for my first game at the midnight Prerelease.
 
-![Goblin Grenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
+![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 
   
 

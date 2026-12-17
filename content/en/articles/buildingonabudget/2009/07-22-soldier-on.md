@@ -94,7 +94,7 @@ A lot of my readers opened up a [Captain of the Watch](https://web.archive.org/w
 
 When I first saw [Captain of the Watch](https://web.archive.org/web/20090722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Watch) I looked at its creature type, which seemed like it would be extremely relevant so long as *Lorwyn* block was Standard legal. Soldier seems like a pretty good creature type when you realize that [Preeminent Captain](https://web.archive.org/web/20090722000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preeminent+Captain) can just put the Captain into play for free.
 
-![Preeminent Captain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preeminent+Captain)
+![Preeminent Captain](https://i.ormos.uk/32/0b/320b98dca7023eeea99ffef00ad8f6ae4fe7befdbb4946b3c74c0e1a21b68fd2.jpg)
 
   
 

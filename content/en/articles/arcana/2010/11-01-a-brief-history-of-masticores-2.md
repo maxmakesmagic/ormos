@@ -127,7 +127,7 @@ Masticore | Art by [Paolo Parente](https://web.archive.org/web/20101101000000/ht
 
 After a brief stop in the art for Deep Analysis, the Masticore got a revamp in *From the Vault: Relics*, when Steven Belledin gave us a leaner version.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img src="http://www.wizards.com/global/images/magic/UD/Masticore.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Masticore" src="https://i.ormos.uk/7a/da/7adaf7347b8b76a659864fac30d3c4efce9a8fc50aca19c0f69b2fc20a2f3fd2.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img src="https://i.ormos.uk/3b/38/3b383ac8d200851aed8e38f6bc1a3e67cc1e7c96aeaf0ce5e8cf843d82d7041c.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Masticore" src="https://i.ormos.uk/7a/da/7adaf7347b8b76a659864fac30d3c4efce9a8fc50aca19c0f69b2fc20a2f3fd2.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ![](https://i.ormos.uk/5b/82/5b826c1245140b026bde00d0a5bf7bdd999ee826299eae7adbc065b7d0fe175a.jpg) 
 

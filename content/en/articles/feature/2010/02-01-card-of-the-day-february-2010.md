@@ -81,7 +81,7 @@ render_recovery: []
 
 **[Crusher Zendikon](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusher+Zendikon)** – *Worldwake* common. If you put a Zendikon on a land with an "enters the battlefield" ability, you get an extra bonus after the land returns to your hand. Your [Khalni Garden](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Garden) could generate a 0/1 Plant token, attack for 4, and then give you another Plant!
 
-![Avatar of Woe](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avatar+of+Woe)
+![Avatar of Woe](https://i.ormos.uk/1e/8f/1e8f7f57ad2f325e0d6b31a6ef7e5f9442cf7892541b91c832636fed4a9b4372.jpg)
 
 **[Avatar of Woe](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe)** – *Prophecy* rare. A [special alternate-art foil](https://web.archive.org/web/20100201000000/https://magic.wizards.com/en/articles/archive/avatar-whoa-2009-12-07) version of [Avatar of Woe](https://web.archive.org/web/20100201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe) will be given out (while supplies last) all weekend at Pro Tour–San Diego. And here's a coincidence: artist rk post will be at the event signing cards!
 

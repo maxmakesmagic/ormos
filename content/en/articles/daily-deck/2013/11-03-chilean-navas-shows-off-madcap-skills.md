@@ -62,7 +62,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/trophy.jpg)  
+![](https://i.ormos.uk/4e/a7/4ea77ef9ddbe5276e690569b36a497cb387661d0c040f6b565bfe02d6c9cfa35.jpg)  
 
 Just one year ago, Luis Navas was learning how to play **Magic**. Today, with his countrymen cheering and shouting and calling out his name, he can call himself a Grand Prix Champion. 
 
@@ -83,7 +83,7 @@ Cristian di SilvestroMatias SolerLius SalvattoLuis NavasCarlos MontenegroNicolas
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpsnt13/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -94,7 +94,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -781,7 +781,7 @@ Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/dai
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Luis%20Navas.jpg)
+![](https://i.ormos.uk/b1/c9/b1c90c65607fde9f9e9300ab3d9bcc85e7691b856e0fe04e8d32a76834450faf.jpg)
 
 Luis "Scott" Navas
 
@@ -815,7 +815,7 @@ Pride. This is a refreshing time for **Magic** here in Chile, and to win an even
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Vilmar%20Barbosa%20Detstri.jpg)
+![](https://i.ormos.uk/ea/30/ea308a1b7b76f788771eaae8bb4049948811b10ad311eddf034366795b311651.jpg)
 
 Vilmar Barbosa Destini Junior
 
@@ -849,7 +849,7 @@ I don't know how to explain it. Just making the Top 8 I wanted to cry.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Jonathan%20L%20Melamed.jpg)
+![](https://i.ormos.uk/d7/ca/d7ca28049494ca6cbc8533e4fdc1312d0aa8ef257e5befec7f02e35d5a631be7.jpg)
 
 Jonathan Zobo Melamed
 
@@ -883,7 +883,7 @@ No words to describe. I represent Brazil, my real life clan mates (Brasilia's on
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Carlos%20Davi%20Montenegro.jpg)
+![](https://i.ormos.uk/b7/6e/b76e0642e95aca71999de2d98ac2520e2c576031ace993b910433364ccb73834.jpg)
 
 Carlos Davi "Cisne" Montenegro
 
@@ -917,7 +917,7 @@ It would be incredible, because Brazil has a lot of good players and deserves it
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Luis%20A%20Salvatto.jpg)
+![](https://i.ormos.uk/f1/71/f171ddedc88b836f467904dc08685ea0b95430edcbec69d689e936f55f2599d6.jpg)
 
 Luis Salvatto
 
@@ -951,7 +951,7 @@ Pride!
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Nicolas%20De%20Nicola.jpg)
+![](https://i.ormos.uk/99/69/9969376e7e490df9d12c5c97a580ca07095507d3a2922dbd5df53db558d8436d.jpg)
 
 Nicolas Javier de Nicola
 
@@ -984,7 +984,7 @@ Pride.
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Cristian%20di%20Silvestro.jpg)
+![](https://i.ormos.uk/54/6c/546cfee9c997e2e5e0a398f9145a02ba9449e5476b8069cc23b9d10b5dd2a4d8.jpg)
 
 Cristian Di Silvestre Vidal
 
@@ -1018,7 +1018,7 @@ It would be the best, and it would be the biggest one I've won in **Magic**
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Matias%20M%20Soler.jpg)
+![](https://i.ormos.uk/ed/fb/edfba316bce78e207be099c12a35c735414b5edb92c9d18c5103a093deb825c7.jpg)
 
 Matios Soler
 
@@ -1067,7 +1067,7 @@ Two of those Mono Blue decks just happened to be paired in the first round, as t
 
 But now that he was here, it was anyone's Top 8 to win.
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Quarters%20di%20Silvestro.jpg)  
+![](https://i.ormos.uk/d1/1b/d11be942791c2807b3be76e0d91119f362192adcf0d23fa68ff7fa8039a1f593.jpg)  
  *Cristian di Silvestro* 
 
   
@@ -1082,7 +1082,7 @@ Game 2
 
 It was Destri's turn to start on the play, hopefully, for his sake, reversing the massive advantage Di Silvestro had enjoyed on the play.
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Quarters%20Destri.jpg)  
+![](https://i.ormos.uk/f5/9d/f59deaea9515ce256d8b6428e3e7f232bd256b40c3cb50fb1f5222410b99c7db.jpg)  
  *Vilmar Barbosa Destri Junior* 
 
   
@@ -1101,7 +1101,7 @@ Jonathan Melamed and Matias Soler are studies in contrasting styles. Melamed, a 
 
 Standing in his way was Soler, an Argentinian with no previous high-level experience and an aggressive Green Red Monsters deck full of the biggest, baddest creatures in Standard today.
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Quarters%20Soler.jpg)  
+![](https://i.ormos.uk/1e/f6/1ef6b1648361fc17206924ddba6467d8d9fc6b2d6a9fb9836ed6b29d0a92640c.jpg)  
  *Matias Soler* 
 
   
@@ -1118,7 +1118,7 @@ Game 2
 
 Now with plenty of mana and the play, Melamed seized the early initiative, tapping down an [Elvish Mystic](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) with [Tidebinder Mage](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) and following up with [Nightveil Specter](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) and a Nykthos, Shrine of Nyx. That, in turn, let Melamed zip ahead and out-mana the otherwise explosive Green Red deck. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Quarters%20Melamed.jpg)  
+![](https://i.ormos.uk/91/ca/91ca504b0ac3b2523c6155df07bba18ea259950cae67ffab1817f8d89d664ee5.jpg)  
  *Jonathan Melamed* 
 
   
@@ -1150,7 +1150,7 @@ Game 1
 
 The first game showed itself to be exactly that—an uphill battle. And like the Battle of Little Big Horn, the army on the bottom didn't so much win. Two early [Thoughtseize](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) came from Nicolas De Nicola, helping him dominate the early game, and sculpt a solid position for the mid-to-late game. Both [Master of Waves](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) and Sphinx's [Revelation](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation) were ripped from Salvatto's hand, and he sat despondently in his chair, trying not to let the Esper deck command the game. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/QF%20De%20Nicola.jpg)  
+![](https://i.ormos.uk/42/95/4295a4ee6ec7db61794df1fa1674dd1535c2d41a7c62dd1da0b0ffe1efc01ad9.jpg)  
  *Nicolas De Nicola* 
 
   
@@ -1167,7 +1167,7 @@ The second game was not much better for Salvatto, who had to mulligan to five ca
 
 An early [Gainsay](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) blunted [Nightveil Specter](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter), Salvatto's only gas, save an [Omenspeaker](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). Seemingly out of nowhere, all Salvatto had in his hand was a Sphinx's [Revelation](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revelation). If he could resolve that for a decent amount, he could completely negate the mulligans and start over from scratch, but De Nicola still had a large hand. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/QF%20Salvatto.jpg)  
+![](https://i.ormos.uk/90/cd/90cde9d8df4b5465961e4cbce7cfc60af48b9b51d5f639d3602271804d7219bd.jpg)  
  *Luis A Salvatto* 
 
   
@@ -1197,7 +1197,7 @@ This matchup was setting up to be the most exciting of the quarter finals. Luis 
 
 Carlos Davi Montenegro was sporting a mostly-mono-red deck, save some [Chained to the Rocks](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) in the maindeck, and [Assemble the Legion](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion)s in the sideboard for control. Though his deck is brutal, it sports less removal than Navas's deck, and fewer evasive creatures. [Exava, Rakdos Blood Witch](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exava%2C+Rakdos+Blood+Witch) would be particularly painful. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/QF%20Montenegro.jpg)  
+![](https://i.ormos.uk/00/cd/00cdefb0f2a064e7e4b65a30f0986a5e533a78ffdef721365c3dc9f501c017d1.jpg)  
  *Carlos Davi Montenegro* 
 
   
@@ -1218,7 +1218,7 @@ For Navas, the second game started just as well as the first. A [Tormented Hero]
 
 Montenegro's start was also very good, with two [Ash Zealot](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot)s and a [Frostburn Weird](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) to act as a wall. The totals were 18-18 when Navas again dropped his Exava again. Montenegro created an important-looking boardstall. Adding the unleash ability to his black-red witch without much thought, Navas had creatures charge into the red zone. Though the unleashed hasted Legend died shortly after to a [Mizzium Mortars](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars), the two Necromancers quickly turned the body into two Zombies keeping up the pace. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/QF%20Navas.jpg)  
+![](https://i.ormos.uk/ab/7f/ab7f9cd93c6ef8e64fcd1f6ac479b7459b401dd15bbf7ae2369a9a653fe1af47.jpg)  
  *Luis Navas* 
 
   
@@ -1258,7 +1258,7 @@ Game 1
 
 Di Silvestro put being on the play to good use, curving [Judge's Familiar](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge%27s+Familiar) into [Frostburn Weird](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) and [Tidebinder Mage](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) to lock down an otherwise strong start by Navas. A second [Frostburn Weird](https://web.archive.org/web/20131103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostburn+Weird) pretty much put the brakes on Navas' first three turns and left Di Silvestro at a healthy 18 life. 
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Semis%20di%20Silvestro.jpg)  
+![](https://i.ormos.uk/38/44/3844b0d4598d6f991937e188b96ba13b8e158247bd9556533c4f8492749cb397.jpg)  
  *Cristian di Silvestro* 
 
   
@@ -1287,7 +1287,7 @@ Eventually the [Cloudfin Raptor](https://web.archive.org/web/20131103000000/http
 
 Meanwhile, Navas was running out of gas. He had drawn six lands, an unusually high number for his 22 land deck.
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/Semis%20Navas.jpg)  
+![](https://i.ormos.uk/b7/83/b783787b46baf3d47bc8fd3c45fda456c3c1305d3509d4de3e09bfc405d5d97d.jpg)  
  *Luis Navas* 
 
   
@@ -1323,7 +1323,7 @@ One of the most painful aspects of Matias M Soler's deck against Nicolas De Nico
 
 But De Nicola's Esper deck had a decent game against just about everything in the field. If it got the right mix of discard, removal, and card draw, it would be easily able to take the match. Nicolas De Nicola cruised through the quarterfinals on his way here and he wasn't afraid to do it again.
 
-![](http://wizards.com//mtg/images/daily/events/gpsnt13/SF%20De%20Nicola.jpg)  
+![](https://i.ormos.uk/ae/b8/aeb8be3036df96e0b7bdc5a5bfc8e9eca3411530f02ba4033639b8932130caab.jpg)  
  *Nicolas De Nicola* 
 
   

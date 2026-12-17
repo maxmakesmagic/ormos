@@ -93,7 +93,7 @@ The other challenge is referencing the exiled card. *Mirrodin* established that 
 
 Chrome Mox
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)
+[![](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)
 
   
 
@@ -113,7 +113,7 @@ There was a little bit of internal strife about whether or not this card conform
 
 Duplicant
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant)
+[![](https://i.ormos.uk/a2/2b/a22b8dc55662f72fcb93f8e8a67392cb42485f19dec660f3f9d84b9750ccbbdc.jpg)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant)
 
   
 
@@ -121,7 +121,7 @@ This card is beautiful. It is clean and simple, and it's powerful enough to have
 
 Isochron Scepter
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
+[![](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
 
   
 
@@ -141,7 +141,7 @@ The most popular way to use [Mimic Vat](https://web.archive.org/web/201012030000
 
 Panoptic Mirror
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panoptic+Mirror)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror)
+[![](https://i.ormos.uk/30/5b/305be86d5736d62f371c6376e393abd11c45729c6611e48ae89fd829413ef198.jpg)](https://web.archive.org/web/20101203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror)
 
   
 

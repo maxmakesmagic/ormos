@@ -95,7 +95,7 @@ Schemes that aren't ongoing are simply put on the bottom of the scheme deck once
 
 Some schemes may ask you to pay some amount of mana to reap their full benefits:
 
-If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
+If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
 
 A few "hot seat" schemes let you put one of your opponents in a *very* awkward position by asking, "Self or others?"
 

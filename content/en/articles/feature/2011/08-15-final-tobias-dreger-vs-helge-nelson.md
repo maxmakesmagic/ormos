@@ -98,7 +98,7 @@ Dreger's sideboarding:
  +3 [Pyroclasm](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)  
  +3 [Mental Misstep](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep)
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/f_dreger.jpg"></div>&#10;&#10;			<div><i>Tobias Dreger</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1b/39/1b39e2df3cff020005036d2842fb86c25f82a9ff1fe0668ef615ea919f5aa42a.jpg"></div>&#10;&#10;			<div><i>Tobias Dreger</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### **Game Two**
 
@@ -122,7 +122,7 @@ Dreger had [Burst Lightning](https://web.archive.org/web/20110815000000/https://
 
 Tobias Dreger 1 – 2 Helge Nelson
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/f_nelson.jpg"></div>&#10;&#10;			<div><i>Helge Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a0/42/a0425dcdbae4160c140b5ef41eac9a81bcbabbba6edf83f1885b749074e77500.jpg"></div>&#10;&#10;			<div><i>Helge Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### **Game Four**
 
@@ -146,4 +146,4 @@ Dreger had [Burst Lightning](https://web.archive.org/web/20110815000000/https://
 
 **Tobias Dreger 2 – 3 Helge Nelson**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/gernats_winner_600.JPG"></div>&#10;&#10;			<div><i>Congratulations to Helge Nelson, the German National Champion 2011!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/73/29/7329cb2fe4242d77507434a2f994bacb515b8b228438c4a27d243bd918d04633.jpg"></div>&#10;&#10;			<div><i>Congratulations to Helge Nelson, the German National Champion 2011!</i></div>&#10;			</td>&#10;		</tr></tbody></table>

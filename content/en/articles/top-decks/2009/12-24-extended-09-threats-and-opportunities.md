@@ -119,7 +119,7 @@ In business we sometimes do what is called a SWOT analysis. SWOT stands for:
 > **O**pportunities, and  
 > **T**hreats
 
-![](http://wizards.com//mtg/images/daily/td/td20_Kresh-Swot.jpg)  
+![](https://i.ormos.uk/7d/19/7d198a49c7fb1531b856c7b2aa1e0bf606d8b5a90bad05d035a518ab9a4bb238.jpg)  
 
 Look at how I've graphed this:
 
@@ -131,7 +131,7 @@ The top row indicates *internal* points, the bottom row *external*.
 
 The left-hand side indicates *positives*, the right-hand side *negatives*. 
 
-![](http://wizards.com//mtg/images/daily/td/td20_Side-to-Side.jpg)
+![](https://i.ormos.uk/3b/73/3b73a026d142b4f5d8130fdcd25613d1808be350741a07f13543b53973d445f2.jpg)
 
 Put very simply, a *Strength* is both something that we are good at (positive), and something more-or-less under our control (so a Strength is both positive and internal); whereas a *Weakness* is something we are not good at, even though it maybe should be (or could be) under our control. In **Magic**, Weaknesses tend to come in two flavors: 1) unavoidable, and 2) addressable via sideboard; the latter often become Opportunities thanks to the dual magics of metagaming and opportunity cost. 
 
@@ -143,7 +143,7 @@ Let's analyze this particular nightmare:
 
 1) The Rock is a terrible matchup for us. We do things like recurse [Martyr of Sands](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands) with [Proclamation of Rebirth](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) ... things that get completely pooped on by a [Raven's Crime](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime) + [Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam). Moreover, we generate progressive card advantage and try to hit our land drops every turn. The Rock plays cards like [Death Cloud](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) that completely bury what we are trying to do ... and then recovers much more quickly using [Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam). It's terrible! Even if we try to out-think our opponent with [Ivory Mask](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask) or [Chalice of the Void](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void), that just gives him or her something interesting to do with [Crime // Punishment](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment), [Engineered Explosives](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives), and [Putrefy](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy). This is of course negative. It couldn't be more negative.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martyr+of+Sands"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Proclamation+of+Rebirth"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Martyr+of+Sands"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth"><img alt="" src="https://i.ormos.uk/20/6f/206fa76c0b8ce340a774edc0e9c2eadc2d9f7ce0a284a3b04fbdaeb32de7c1e7.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -157,7 +157,7 @@ Okay, let's go!
 
 All-In Red
 
-![](http://wizards.com//mtg/images/daily/td/td20_deus-demi-cross.jpg)  
+![](https://i.ormos.uk/6e/00/6e001f56c334815eff301e561371e45fb990569bda6cd42eae8e9f09207dbb8e.jpg)  
 
 <section class="archive-deck" data-deck id="petras_ratkeviciuss_all-in_red">
 <h2>Petras Ratkevicius's All-In Red</h2>
@@ -242,7 +242,7 @@ All-In Red doesn't have even a passing relationship with card advantage. In fact
 
 Perhaps more importantly, All-In Red is—how shall we say—All-In on whatever threat happens to be in its opening hand. The deck can present a 6/6 walking [Stone Rain](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) on the first turn ... but that will usually require something along the lines of a [Simian Spirit Guide](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), [Chrome Mox](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) (plus imprint), [Seething Song](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), and the [Deus of Calamity](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) itself. In a sideboarded game, as in any game, you would of course make this play turn one .... Just don't be surprised when the opponent who had this little one-mana spell in his sideboard for Elves demolishes you with a four-for-one.
 
-![](http://wizards.com//mtg/images/daily/td/td20_all-red-hand.jpg)  
+![](https://i.ormos.uk/fa/7f/fa7f2ced728ca5c200b2f2737cbfe13c7f1a0b28ab86b16873fef949f32a6ef4.jpg)  
 
 It's not going to happen all the time, but All-In Red is the definition of a high-risk, high-reward deck. When you're not getting rewarded, in this deck, you're usually getting owned.
 
@@ -348,7 +348,7 @@ The modern Zoo deck exists at the crossroads of a critical mass of awesome creat
 
 Strengths
 
-![](http://wizards.com//mtg/images/daily/td/td20_thought-wrath.jpg)
+![](https://i.ormos.uk/25/dc/25dc9ef53400f04da507bbd21d8a24ba7fe669a6580d53246ef606ed8be7aa52.jpg)
 
 Zoo draws Strength from three major branches of incentives.
 
@@ -439,7 +439,7 @@ The Lightning Bolt Deck
 
 How does the Lightning Bolt Deck work?
 
-![](http://wizards.com//mtg/images/daily/td/td20_lightning-bolt.jpg)
+![](https://i.ormos.uk/6e/e8/6ee87f7c22dcb27a4aee6f1ca7cbb50604e51b1b1fa5224b3aa17d75d663dda2.jpg)
 
 The [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Deck is a classic implementation of—or depending on how you look at most of the cards, potentially an upgrade to—what what has been termed [The Philosophy of Fire](https://web.archive.org/web/20091224000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtgcom/daily/mf3).
 
@@ -469,7 +469,7 @@ Opportunities
 
 Perhaps more than any other deck in the metagame, the [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) Deck is a deck of Opportunity. The first thing I want you to consider is the often mentioned flexible mana bases in Extended. For a deck that counts the opponent's life total toward a kind of card advantage (or at least to measure card economy), actions like the opponent voluntarily playing a [Flooded Strand](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) and breaking that land for an untapped [Steam Vents](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents)—with a total negative life delta of 3—is like drawing one to one-and-a-half extra cards!
 
-![](http://wizards.com//mtg/images/daily/td/td20_starting-at-14.jpg)  
+![](https://i.ormos.uk/95/cd/95cd203014490fe817f08f40c9b23fbd23f6a1e2e9a3f1b63bd7a5c3ddc4ad4d.jpg)  
 
 We joke that Zoo "starts at 14"... The [Lightning Bolt](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) deck will often have enough cards to win the game with just its opening hand!
 
@@ -558,7 +558,7 @@ So the question is to get these three creatures in play, and to get a steady str
 
 Elves typically finishes with one of three cards (but there are many variations... these are merely the most common).
 
-![](http://wizards.com//mtg/images/daily/td/td20_elf-finish.jpg)
+![](https://i.ormos.uk/4f/39/4f391da0663dcf4f15cd70ea56a5aa40411e090903a5f5bf3f3334b231fb43f6.jpg)
 
 1.  [Grapeshot](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot): This is the card Luis Scott-Vargas used to win Pro Tour Berlin. Essentially, the Elves deck plays so many Elves that the Storm count exceeds twenty, and then [Birchlore Rangers](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers) can produce ![Red mana](/assets/mana/red.svg) in the same way that Heritage Druid spent most of the game producing ![Green mana](/assets/mana/green.svg), and [Grapeshot](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) kills the opponent. This kill is particularly useful in that it can kill opposing [Essence Wardens](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Wardens) and [Wirewood Hivemasters](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemasters). When the opponent has too much life, a solo [Eternal Witness](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) can allow Elves to *more than* double up on storm damage.
 2.  [Predator Dragon](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon): This is probably the most common kill. Red can be produced, again, by [Birchlore Rangers](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers); alternately, Elves can look for the Predator with [Chord of Calling](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling), plopping it directly into play. Once [Predator Dragon](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon) is in play, it can gobble up any Elves and Insects in play to pump to 20 power or greater for a single lethal attack.
@@ -574,7 +574,7 @@ No matter how quick Elves is, it at some point comes down to being a creature de
 
 Opportunities
 
-![](http://wizards.com//mtg/images/daily/td/td20_vargas-jitte-ver2.jpg)
+![](https://i.ormos.uk/fe/d8/fed868eab45bcbd745c4ea321b1eec6526acd5712f81b02b5f7b79cbe8fffcde.jpg)
 
 Besides the fact that Elves will race any deck that simply doesn't kill it before Elves kills them, Elves is notable for both past and present strategic Opportunities. In Berlin, it is at least arguable that the metagame was un- or at least un*der*-prepared for Elves. Zoo decks lacked necessary one-mana removal spells to disrupt Elves, blue decks had the wrong response cards to stop the combo kills, and so on. As the new boogeyman, Elves simply does not enjoy this Opportunity any longer. However Elves can ride the boogeyman mystique to gain some sideboarding value. The opponent basically has to respect Elves as a combo deck, and will at least sometimes sideboard against "a combo deck." Elves can reposition and crush these opponents by transforming into a [Jitte](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jitte) aggressive deck... When this works, the opponent simply won't have the right cards to deal with Elves in its sideboarded configuration. Pro Tour–Berlin winner Luis Scott-Vargas said that he won the vast majority of his sideboarded games with Jitte in the Red Zone, rather than the repetitive actions that got him most of the Game 1s.
 
@@ -586,7 +586,7 @@ And after the Elves decks' success in Berlin, the cards that are good against th
 
 Faeries
 
-![](http://wizards.com//mtg/images/daily/td/td20_bitter-splash.jpg)  
+![](https://i.ormos.uk/65/c8/65c81d6333de4dda8cabcf3e7814250cc71552108fbbe55745c7af06e31a547c.jpg)  
 
 <section class="archive-deck" data-deck id="mark_herberholzs_faeries">
 <h2>Mark Herberholz's Faeries</h2>
@@ -691,7 +691,7 @@ The same line of reasoning can expose some of the Faerie deck's interactive vuln
 
 Affinity
 
-![](http://wizards.com//mtg/images/daily/td/td20_rav-splash.jpg)  
+![](https://i.ormos.uk/ec/c1/ecc142690e25921e6656577d434beedd5213e33420cab09bfe38cdccd91eea6f.jpg)  
 
 <section class="archive-deck" data-deck id="ben_wienburgs_affinity">
 <h2>Ben Wienburg's Affinity</h2>
@@ -780,7 +780,7 @@ Threats
 
 Affinity is almost uniquely, sometimes comically, vulnerable to the opponent's sideboard, each and every round. This is probably at least in some part a reaction on Ramp;D's part to the Affinity monster, but whatever the reason, Affinity has many enemies... and the flexible mana bases in Extended make it easy for any deck to play the Affintiy-hating card or cards of its choice. Red (with green) has [Ancient Grudge](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge), possibly the most popular of them all. Green (or white) has the dominating [Fracturing Gust](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust). White has the most difficult card to beat of them all in [Kataki, War's Wage](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage)... Kill it or do basically nothing while it kills you, 2 points at a time. Finally, blue has [Hurkyl's Recall](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall) (you know, the card no one ever remembers is in Tenth). Have you ever played this against Affinity? It's like an [Akroma's Vengeance](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) for two mana ... that you run at the end of the other guy's turn, preferably on the turn he has played [Thoughtcast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ancient+Grudge"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fracturing+Gust"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ancient+Grudge"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fracturing+Gust"><img alt="" src="https://i.ormos.uk/8c/99/8c99689cc4b13936e942f088de0c589e7fa4b6369b5400786dd32e9078fb3ab8.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -942,7 +942,7 @@ White-Blue 'Tron, Swans, and Elves.
 
 #### 3\. What decks are a cakewalk for The Rock / what is the major incentive to playing The Rock?
 
-![](http://wizards.com//mtg/images/daily/td/td20_gavin-pic.jpg)
+![](https://i.ormos.uk/a5/40/a540a0ff1a7ff5370e3122b4222d798ab53d5da7fa915242e3e0d939a27cfc40.jpg)
 
 By playing The Rock, you get to play with an extremely powerful engine in [Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), which used in conjunction with [Raven's Crime](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime) and [Death Cloud](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud), gives you a nigh-unbeatable endgame. Unlike the versions which prefer to use [Garruk](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk), this deck is more of a [Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) control deck than anything else. Because of your primary engines, control decks are mostly easy targets for you. After sideboarding, Mono-Blue Faeries is almost un-loseable. In playtesting, this version of [Death Cloud](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) went the complete 10-0 after sideboarding against the blue menace. [Darkblast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) is an absolutely absurd weapon against them, and makes cards like [Vendilion Clique](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) an absolute joke. What's more, if they cast [Vendilion Clique](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) you can [Darkblast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) it ... and then immediately dredge [Darkblast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) off of the [Vendilion Clique](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) draw to have it ready for the next spell they play! [Ghost Quarter](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) takes away their routes to even try and get back into the game by salvaging their 1-toughness creatures with [Riptide Laboratory](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Laboratory), and [Ancient Grudge](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) removes any faint glimmer of hope of [Jitte](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jitte)-fueled victories. Speaking of [Darkblast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), between [Persecute](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) and [Darkblast](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), Elves has difficulty winning. They can either play out their Elves and have them crumble one by one to an endless supply of -1/-1, or they can hold them back and lose them all to the [Persecute](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) you have waiting in the wings. Additionally, more traditional non–[Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)[Death Cloud](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) decks fall prey for this deck unless they have an extremely quick [Garruk](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk). [Death Cloud](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) is a much less profitable card to play when your opponent has [Life from the Loam](https://web.archive.org/web/20091224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) and you don't.
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
 
   
 [Quarterfinal  
@@ -79,7 +79,7 @@ Poland
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
 
   
 [Quarterfinal  
@@ -95,14 +95,14 @@ Hungary
 
 Out of the eight players involved with this Semifinals match, only one was qualified for Pro Tour Return to Ravnica before winning in the last round. Puerto Rico, who had triumphed over a stacked Croatian team, was already living the dream, and the players had no intention of letting it end any time soon. With Affinity in Modern and Jund in Block Constructed, Puerto Rico was squaring off against Team Poland, who had RUG control for Modern, black-red Zombies in Standard, and Jund in block.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PR-Poland-Flags.jpg)  
+![](https://i.ormos.uk/f8/ff/f8ff85e2f0e415574801faf65993b6d5aa5a8503ffa00227d90b4f8c9b91e975.jpg)  
 *Puerto Rico and Poland face in the first Semifinals matchup of the first-ever World *Magic* Cup.* 
 
  
 
 In the Standard match, Adam Bubar of Poland was stuck with a double mulligan—not the start he might have hoped for. Gabriel Nieves of Puerto Rico, meanwhile, had a hugely explosive beginning with the Affinity deck. [Inkmoth Nexus](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), [Mox Opal](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and [Springleaf Drum](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) on turn one, then [Signal Pest](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Steel Overseer](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) on turn two, up against a lone [Delver](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver). While that [Delver of Secrets](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) did flip, the Puerto Ricans were still well ahead on the board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Poland1.jpg)  
+![](https://i.ormos.uk/72/91/72912d7d82e03ea0793e84a9d7b4757b44ba9b9e2a3980e94f83f9fdc672c004.jpg)  
 *Poland contemplates its opening hand.* 
 
  
@@ -117,7 +117,7 @@ A [Delver of Secrets](https://web.archive.org/web/20120819000000/https://gathere
 
 Just moments later, Puerto Rico earned the sweep in Game 1s with a [Bonfire of the Damned](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) for 7 off the top coming from Cesar Soto, to take the lead in the Block Constructed match as well. It didn't seem that being the lower seed held any fear for Puerto Rico, winning in spite of being on the draw.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PuertoRico1.jpg)  
+![](https://i.ormos.uk/69/71/6971a110825f110257a51215cd701a58fde91104602e3cd512e31a7e97ac9e3c.jpg)  
 *Puerto Rico sweeps the first games of all three matches in their Semifinals against Poland.* 
 
  
@@ -138,7 +138,7 @@ The Standard match saw two mulligans in Game 2, as it did in the first, although
 
 It took a little time, but Poland got the match back on track as Zombies punched back through a spotty defense to make the match 1–1 in all formats.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Poland2.jpg)  
+![](https://i.ormos.uk/80/41/804182e48a342eac626a9f4e49a75f7481bda576b53cef372c0b04d1cb60b597.jpg)  
 *Down but not out, Poland struggles back to even-up the series across all formats.* 
 
  
@@ -155,7 +155,7 @@ A [Cranial Plating](https://web.archive.org/web/20120819000000/https://gatherer.
 
 At that point, Cesar Soto defeated Tomasz Pedrakowski in the Block Constructed match. Suddenly the stakes were a great deal higher. If Kopec couldn't find a way out of the spot he was in, team Poland would be done for the tournament.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/PuertoRico2.jpg)  
+![](https://i.ormos.uk/2b/a6/2ba668a761c44dbe0bd329fe4241b6d5112f25e0363028ef4b7c79581e5e5c4d.jpg)  
 *Puerto Rico contemplates their options.* 
 
  

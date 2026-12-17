@@ -95,33 +95,33 @@ Naya: Geography
 
 If I were heading to the shards of Alara, Naya would be the first place I'd plop down my spark-awakened self. It's a plane overrun with lush, tropical jungle that boasts the most varied forms of life of all the shards. A permanent, pale mist known as the Whitecover hangs over the rainforest, punctured by ranges of steeply sloped mountains. Naya is Alara's cradle of life, a world so fertile and abundant that the process of living is barely even a challenge—the overwhelming biodiversity of the jungle provides everything a human or elf or pip fawn could need. There are certainly dangers on Naya, but by and large, life's good here. To many planeswalkers, it's a paradise without peer.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_NayaBasicLand1.jpg)
+![](https://i.ormos.uk/ec/f7/ecf76020f43b010c61d3c7a1dd07fe626605561dba79133548e132255091810b.jpg)
 
 The Humans: Exuberant Hedonists
 
 Humans enjoy a much better life on Naya than those poor, extinction-threatened wretches on Grixis. Human life here is about pleasure—pleasure of the hunt, pleasure of the body, pleasure of celebration, pleasure of competition. Drumhunters hunt in packs, using the sonic properties of the jungles' buttressing roots to communicate over long distances. Exuberants are humans who celebrate life in all its forms, caring little and usually wearing even less, spending their days in their sandstone ziggurats and jungle cities. Some humans compete at a wrestling game called *matca*, the rules of which involve grappling one's opponent until submission. Wide-open matca arenas draw huge crowds of exuberants, who are happy to eat, watch sport, and participate in any number of other activities under the warm sun.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_HumanConcept1.jpg)
+![](https://i.ormos.uk/db/1f/db1f4473b49f28c71f51b9e698b5124d96d330eb1f0b0de4ad0d402ada72e82c.jpg)
 
 Humans sometimes fall victim to the huge beasts of this realm, as the beasts give as much thought to humanity as humanity gives to insects. But when a gargantuan or thoctar pummels one of their vine-covered ziggurats into sand, or smushes a hapless party of drumhunters on their way back from an expedition, the good-natured exuberants of Naya simply shrug, give solemn respect to the jungle, and move on with their lives. They rebuild in the footsteps of behemoths, content to tolerate the overwhelming natural forces that they have no hope of changing.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_HumanHabitat.jpg)
+![](https://i.ormos.uk/4c/b4/4cb43c0f035a38689947d4940dbaf2fe719687052fc28c7b3a7761b3d3426c6d.jpg)
 
 The Elves: Behemoth Worshippers
 
 The elves are Naya's spiritual center. Gathered around dewcups where the morning mist collects in huge leaves in the jungle canopy, the elves drink deep of arboreal existence. They call themselves the Cylian elves after the beautiful Cylia, the first elvish high priest, who they believe witnessed something known as the "breaking of the world," which some planeswalkers know as the Sundering of Alara into its five shards. Each generation of elves since Cylia's time has been overseen by a female elf high priest called the Anima, the spiritual and prophetic heart of elf society. Mayael, the elves' current Anima, reads the signs of the forest as prophecy, believing that the ancient hydra god Progenitus slumbers below Naya and delivers symbolic, omen-laden visions to her people. When she sees into the mists of divination, her eyes go white, a phenomenon known as the Whitecover Gaze.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_ElfConcept.jpg)
+![](https://i.ormos.uk/f1/45/f1454dcd17376f62c59d9c3b63b6025688a6e2b66d5ee4547d9661fb45b0e5d4.jpg)
 
 The huge beasts who lumber throughout the plane of Naya, called behemoths or gargantuans, occupy a special place in the culture of the Cylian elves. The elves believe the *gargantuans* are sacred creatures, pure manifestations of the carnivorous ferocity of the jungle, and worship them as gods. Elves known as godtrackers keep tabs on the movements of these massive mammals, making sure that elf travelers stay out of their way, and reading their movements as signs of what is to come.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_ElfHabitat.jpg)
+![](https://i.ormos.uk/76/58/76589fab94db2841172c28aff7615a1f8cb686e625b1b2c96fd0e49ca88c4045.jpg)
 
 The Nacatl: Prides Divided
 
 The cat-people known as leonin can be found on many planes, including Mirrodin and Naya. The leonin of Naya are ferocious jungle warriors called the Nacatl, grouped into prides who dwell in dens set into the high reaches of the mountains. The Nacatl don't revere the gargantuans as the elves do, although they respect the huge beasts' power. The main influence on Nacatl culture over the last few generations has been the Breaking of the Coil.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_NacatlConcept.jpg)
+![](https://i.ormos.uk/c5/c7/c5c73b537ddb532efba210c29a16ccb1e12a48f1a9e2115281a5f9276bb57aaa.jpg)
 
 The Nacatl were once one great empire, a civilized culture guided by a set of laws and strictures called the Coil. The laws of the Coil were inscribed in a great wall of white stone and governed their enlightened civilization for centuries.
 
@@ -131,13 +131,13 @@ The division between the [Wild Nacatl](https://web.archive.org/web/2008110500000
 
 The planeswalker [Ajani Goldmane](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) is native to Naya, and is part of a [Wild Nacatl](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) pride. It was during a Festival of Marisi that Ajani Goldmane's brother, Jazal, was murdered. You can find out more in the [Flight of the White Cat web comic](https://web.archive.org/web/20081105000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1694) — but you'll learn even more in my novel, which comes out in early May 2009, right around the time of the *Alara Reborn*[launch parties](https://web.archive.org/web/20081105000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/arcana/1702). I'm excited to tell you about it in a future column.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_NayaBasicLand2.jpg)
+![](https://i.ormos.uk/db/d9/dbd9eb165159e80c3d2eccb858473ddbca80c619dacfe4fe4a6b25113a430dda.jpg)
 
 The Gargantuans: Terrestrial Gods
 
 If the humans, elves, and Nacatl are the lifeblood of Naya, the beastly behemoths of Naya are its pounding heart. The mana-nourished ecosystem of Naya's jungles so overflows with life energy that the plane supports carnivores and herbivores of outrageous size. The fearsome thoctars, rakeclaws, cerodons, spearbreakers, mosstodons, almighty godsires, and other humongous world-shakers of the shard inspire reactions from awe to reverence, from trepidation to grudging respect, from the hunter's longing to the shaman's immediate and overwhelming urge to retreat. The gargantuans are the embodiment of Naya's natural laws, the avatars of its soul. In an earnest world with almost no guile or power-lust, pure size rules the day.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_BehemothConcepts1.jpg)
+![](https://i.ormos.uk/49/ef/49ef2ec5376bca9745a62cb67472d3eef27d38836915817aa38f1f06afcc6b4f.jpg)
 
 Letter of the Week
 
@@ -164,7 +164,7 @@ I'd say that our modern understanding of the heliocentric solar system, with Ear
 
 On the other hand, the **Magic** Multiverse has distinct planar boundaries. A plane might contain a tiny nugget of land or a vast galaxy of worlds inside of it, and yet there's always an answer as to whether you're still within that plane or not. If you had to planeswalk and pass through the Blind Eternities to get to your next destination, then you've left it. Otherwise, you haven't.
 
-![](http://wizards.com//mtg/images/daily/stf/stf11_ALAPlains.jpg)
+![](https://i.ormos.uk/5d/9c/5d9c11d0d15552754a5e69bfe3fdcc788f71106d8e7f0d794e8e77b270c17dd0.jpg)
 
 So, what if some enterprising Esperite built a spaceship made of etherium (natch) and flew straight up into Esper's grid-divided night sky? Hard to say. There are clearly stars in Esper's sky, so would you keep going, and see some kind of medieval conception of deep space splayed out on swiveling celestial spheres, like the dome of a clockwork planetarium? Would you see a whole universe, with the starlight coming from actual distant gas giants? Or would you see something more magical, like the glowing spirits of long-dead sphinx Hegemons, drifting forever just above Esper's cloudy heavens? Or would you experience something very strange, a bending of space that deposited you somehow right back where you started?
 

@@ -221,7 +221,7 @@ Special Preview Aside
 
 Speaking of taking iconic *Ravnica* block things and revamping them for *Return to Ravnica* block, I want to show off my preview card for today. The guildmages were famous two-drops from *Ravnica* block. What was another famous two-drop? This card:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watchwolf)](https://web.archive.org/web/20120917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)
+[![](https://i.ormos.uk/57/f8/57f8846de5cf104d146eb0ce84b61c611401c93a9bae60ec03003e1d39633d67.jpg)](https://web.archive.org/web/20120917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)
 
   
 

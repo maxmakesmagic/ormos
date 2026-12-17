@@ -74,7 +74,7 @@ Shenhar himself had thought he would end up red-blue until the middle of pack th
 
 As for Willy Edel, the blue-based archetypes are his favorites in *Modern Masters*, so he was happy to see lots of blue cards in the middle of the first pack. He wound up with what he called a "pretty good" version of Blue-Green Tempo, an archetype he thinks is underestimated. "I drafted this deck a lot during *Time Spiral*. It's pretty much the same here," he said. Although he would've liked to have more suspend cards, he said it had a good chance of pulling out a 2-1 performance.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r2_edel_shenhar.jpg)  
+![](https://i.ormos.uk/de/12/de125b7b4f0476739d54d9e0617d5664fd3c12de597c3cd48aa000e290b07e08.jpg)  
 *Willy Edel's Blue-Green Tempo strategy was solid even with Shahar Shenhar having taken a lot of cards Edel could have played. All of those blue cards ended up in Shenhar's sideboard so that the young pro could play his very deep mono-red deck.* 
 
 ### The Games
@@ -87,7 +87,7 @@ Between games, Edel marveled at all the blue cards Shenhar had drafted but wasn'
 
 "Hey, I was blue at the time!"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r2_shenhar.jpg)  
+![](https://i.ormos.uk/2d/34/2d34bb1e677650d6eea968cecc3497c07def31771d3f8827e1966fb80f4d713a.jpg)  
 *Shenhar's sporting not one, not two, but three copies of [Thundercloud Shaman](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman).* 
 
 Edel got the jump on Shenhar in the second game, opening up with suspended [Errant Ephemeron](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron) and [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) after Shenhar put out [Runed Stalactite](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Stalactite). Shenhar had nothing to do but play out [Stinkdrinker Daredevil](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkdrinker+Daredevil) and a discounted [Thundercloud Shaman](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman) that claimed no victims. Edel took a couple hits from the 4/4 while Shenhar bought time with [Stingscourger](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stingscourger)s, first on [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) then on the Ephemeron after it crashed in for 4.
@@ -96,7 +96,7 @@ This set up a turn where Shenhar was able to make it look like a close one. He a
 
 The bad news for Shenhar was that Edel had been sitting on [Incremental Growth](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth) this whole time, and so simply untapped, pumped his creatures to a lethal 9 damage, and attacked.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r2_edel.jpg)  
+![](https://i.ormos.uk/b5/b2/b5b237025267bede7b30551922ab2255c6353bc20e45d0b7d1518880441a39d0.jpg)  
 *Edel's deck had plenty of power to back up its massive suspend spells.* 
 
 For the deciding game, Edel played out his ideal opening: [Æther Spellbomb](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Spellbomb), suspended [Errant Ephemeron](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron), watched as Shenhar fails to draw a third land, and then [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator). Shenhar was only stalled for a turn, but still had no play on three mana. Luckily for him, Edel had no play on four mana and Shenhar found yet another [Mountain](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) waiting for him to enable [Tar Pitcher](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tar+Pitcher).

@@ -155,7 +155,7 @@ Oh, that's not fair. Which card is it?
 
 WHO SAID I WAS SHOWING A CARD?
 
-![Ethersworn Canonist](http://wizards.com//mtg/images/tcg/products/shardsofalara/o0qbu3yot8_EN.jpg)  
+![Ethersworn Canonist](https://i.ormos.uk/95/9e/959edaf23ac6eb4007b365acbe5259bc3caaf3395799b493739de2fd2400ed49.jpg)  
 
 Come on. You're showing them one right now, aren't you? You and the readers are staring right at it while you're talking to me in the past. Jerk.
 
@@ -181,7 +181,7 @@ Sigh. Okay.
 
 YOU GO DO WHATEVER YOU NEED TO DO SO THAT YOU GUYS ARE HAPPY WITH THE SETTING, AND I'LL BE SURE THAT THE READERS DON'T HAVE TOO LIMITED A VIEW OF WHATEVER ENDS UP COMING OUT. SOUND OKAY?
 
-![Master of Etherium](http://wizards.com//mtg/images/tcg/products/shardsofalara/hf1jpdmasg_EN.jpg)  
+![Master of Etherium](https://i.ormos.uk/2a/1c/2a1ca97805d62c901f799a107c637ca6668249fd247e065129c1fdade999336f.jpg)  
 
 Yeah, okay. So... how will you do that?
 
@@ -261,7 +261,7 @@ Letter of the Week
 
 Hi Andrey, great question. I'm excited to get into some deeper on the shards, after what feels like a year of writing brief summaries to introduce people to the setting. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf4_slx49r12.jpg)
+![](https://i.ormos.uk/1b/b8/1bb82314875c65a28825495c7ca18af0ef438f2fc5254fe19fee5de6a1d5a062.jpg)
 
 You're exactly right that the shards don't have any contact with one another (other than the secretive travel of planeswalkers), and yet Bant is shown full of knights, paladins, armored soldiers, and battle angels, not to mention high-walled castles and citadels.
 

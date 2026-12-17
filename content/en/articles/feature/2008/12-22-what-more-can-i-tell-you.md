@@ -133,7 +133,7 @@ Lesson number two: Simple is good. In a team effort, you stand a pretty good cha
 
 Yes, that's [Scar](https://web.archive.org/web/20081222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar). Word for word. Groundbreaking in its originality? Not one bit. But it's got that thing you keep hearing about called "elegance," and in my case, it's the first card I submitted that went through wire-to-wire with only a single piece of information changed: the name.
 
-![Scar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scar)
+![Scar](https://i.ormos.uk/e3/27/e32727b7ce377f9344fa2240f8b9d9866e0302fb515ede7e5bb80498aabd3d01.jpg)
 
 Another example of "simple" carrying things a long way would be my "Artisan" cycle.
 
@@ -145,7 +145,7 @@ Another example of "simple" carrying things a long way would be my "Artisan" cyc
 
 As submitted, each was a throwback to [Ivory Cup](https://web.archive.org/web/20081222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ivory%2BCup) old-school players would recognize. At the time, I knew almost nothing of *Time Spiral*, so it hadn't even occurred to me that these cards would probably been better, as-is, in that block. Mark Rosewater liked the way the homage to some of the earliest "color matters" cards fit into *Shadowmoor*, though, so with a little bit of tweaking, the "Initiate" cycle had its roots. Mark proposed giving each Initiate a different ability based on the traditional tricks from each color, and five of my submissions landed in the "keep" pile.
 
-<table><tbody><tr><td><div><div><img alt="Apothecary Initiate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Apothecary+Initiate"></div></div></td><td><div><div><img alt="Smolder Initiate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Smolder+Initiate"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Apothecary Initiate" src="https://i.ormos.uk/72/a6/72a62d121688f30ab26661c1491f69838f8f05b2d31d5ca908dc716aea8c6523.jpg"></div></div></td><td><div><div><img alt="Smolder Initiate" src="https://i.ormos.uk/92/a3/92a35607e4468f47c07002ef105bcd4275c47bc900109ad2e22ba56d9b9cdf08.jpg"></div></div></td></tr></tbody></table>
 
 Sometimes simple is the basis that's necessary for something deeper to be built on. Consider this one I submitted:
 
@@ -156,7 +156,7 @@ Sometimes simple is the basis that's necessary for something deeper to be built 
 
 When I offered it up, it felt like a simple way of blending two abilities in different colors that wouldn't normally cross color-pie lines, done so that they still made sense in a hybrid environment. I wasn't even thinking that it might be something that could be repurposed for something more exciting. But with some minor surface tweaks and the addition of conspire—which came well after my involvement had ended, so my compliments to whomever added it—it becomes [Aethertow](https://web.archive.org/web/20081222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aethertow).
 
-![Aethertow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aethertow)
+![Aethertow](https://i.ormos.uk/32/a0/32a005ada510bed88abc3478a38a3c85905cfd3353e0c0ea0b5f84056127b140.jpg)
 
 Other times, simplicity was good, but it was sheer novelty that kept my submissions moving. One of my earliest concepts was a card made just for my wife. Before we moved away from New Hampshire, we had a chipmunk that lived in a hole in our lawn. Every few days, Heather would spot the chipmunk running around or ducking back underground, and it made her grin. So as I ground out lists of card concepts for *Shadowmoor*, Heather asked goofily if I'd make a happy little chipmunk card for her. And I did.
 
@@ -174,9 +174,9 @@ Gottlieb particularly loved that thing... said it was an auto-include in anythin
 
 Eventually I caught word from MaRo that *Shadowmoor* was incorporating a mechanic called "persist." I believe the concept started with something Devin had proposed, and was tweaked to make the -1/-1 counter theme in the set run a little deeper. Heather's Chipmunk, with the life gain ability that triggered twice, was a prime candidate for becoming a persistent creature. Instead of gaining life when it came into play and when it died, it now only needed the first half, since that half would almost always happen twice.
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
-![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)
+![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)
 
 Just a few weeks ago, I got an email from my friend Ben, back in NYC. "*[Kitchen Finks](https://web.archive.org/web/20081222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)*! The second I saw that card name, I knew it was something you'd designed!"
 

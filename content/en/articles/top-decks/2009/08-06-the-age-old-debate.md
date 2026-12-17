@@ -256,7 +256,7 @@ Check out Brian Kibler's take on Five-Color Control:
 
 Of all people to turn down a Dragon, Kibler—long heralded as the DragonMaster for his first Pro Tour Top 8 sporting the ravaging [Rith, the Awakener](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener)—chose to go with [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s over the more established Dragon set. While Brian did not follow up his [Pro Tour–Honolulu](https://web.archive.org/web/20090806000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/main) Top 8 with another historic finish at Nationals, he did open up the tournament with a flawless 4-0 Constructed salvo behind this [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) build.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Oversoul of Dusk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oversoul+of+Dusk"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Reveillark" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reveillark"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Oversoul of Dusk" src="https://i.ormos.uk/19/3a/193aa9f0e14a4e75448dccd1e6f8ef395de19422488028ec53541558ce6f14d4.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Reveillark" src="https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 According to Brian, and especially going into U.S. Nationals, [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) had more potential "to win games that were otherwise unwinnable" than did [Broodmate Dragon](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon). Even in the situation where one of Brian's opponents immediately had a removal spell—if that spell were [Path to Exile](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)—it could ramp him directly to [Cruel Ultimatum](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) mana (from five to seven provided Brian had a land in hand). And the games where the opponent did not have the removal spell? Kibler considered it not up for debate whatsoever. [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) allowed him to shrug off [Oversoul of Dusk](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversoul+of+Dusk) (typically a hard critter—or god—to beat for anyone save [Reveillark](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), once resolved) to [Anathemancer](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anathemancer) (historically poison for Five-Color Control decks). And heads-up, unopposed? Angel obviously has the edge over [Broodmate Dragon](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon) there.
 
@@ -331,7 +331,7 @@ A fair number of the Twitter respondants copped out, saying they would play "bot
 
 One clever nonconformist (we'll call him Jonny, in light of the theme week) dodged entirely. While a Dragon (and potentially meat at the end of [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)'s sword), he advocated [Bogardan Hellkite](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite). The Hellkite is only trumped if the opponent can get [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) in play, and with the Hellkite, a Five-Color Control player can hang back, and play all-instants, you know, no better than Fae.
 
-![Bogardan Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)
+![Bogardan Hellkite](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)
 
  
 
@@ -341,13 +341,13 @@ On the other end of the spectrum, there are those who will point to the impressi
 
 Does [Baneslayer Angel](https://web.archive.org/web/20090806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) top this tournament flagship?
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
  
 
 How about this one?
 
-![Cloudgoat Ranger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)
+![Cloudgoat Ranger](https://i.ormos.uk/f6/22/f622d28d1a74079826f5b97e0a266b015abb549ebbd488743d69018e559463af.jpg)
 
  
 

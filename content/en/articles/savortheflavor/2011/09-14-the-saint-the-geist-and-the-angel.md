@@ -129,7 +129,7 @@ He got on his horse and rode away, not knowing whether his message was clear.
 
 The angel had sensed the lie, but she also sensed the urgency in Traft's voice and trusted the saint's skill in battle. She did as he wished, and did not follow.
 
-![](http://archive.wizards.com/mtg/images/daily/stf/stf160_alt.jpg)![](https://i.ormos.uk/91/c3/91c3d73fb741f89691906dc8a59b20fe9fc1fad14b11395e68708736345704c3.jpg)
+![](https://i.ormos.uk/b6/d0/b6d0eff3f427ba34826e6c72432daf8d3ee9b896795f3cc5d8ecd4b7164b8032.jpg)![](https://i.ormos.uk/91/c3/91c3d73fb741f89691906dc8a59b20fe9fc1fad14b11395e68708736345704c3.jpg)
 
 Concept art by [Vincent Proce](https://web.archive.org/web/20110914000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Vincent+Proce%22%5D)
 
@@ -207,4 +207,4 @@ See you next week!
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Button01_Static.jpg)](https://web.archive.org/web/20110914000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)
+![](https://i.ormos.uk/fb/c4/fbc4ec842d117bc0e1d2beb771c8d285b99ef14fe2e300114efc6489dc3981e4.jpg)[![](https://i.ormos.uk/58/3d/583deafdbc74e69fe24a858729aece1e9a6b026ffe3c13c1c574d2de92f2e5ea.jpg)](https://web.archive.org/web/20110914000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)

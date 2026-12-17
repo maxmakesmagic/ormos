@@ -122,7 +122,7 @@ That's me. Before *Dark Ascension,* I led the development of *Masters Edition II
 
 Mark Gottlieb
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_MarkGottlieb.jpg)
+![](https://i.ormos.uk/2c/91/2c91c356c244bac703be5454524033ba3e82399c4aa0766ca588b15370ade280.jpg)
 
 Mark Gottlieb has worn many hats. For years, he served as the Rules Manager. When his brain threatened to melt down, he joined the development team instead. Mark led the design for *Mirrodin Besieged*. The main thing you need to know about Mark, though, is that he is bananas. To get an idea about how bananas he is, I suggest you go back through [his archive](https://web.archive.org/web/20120113000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) on this very site. He wrote the Johnny deck-building column for a long time and he brought to *Dark Ascension* the same creativity he brought to that column. When I needed a clever line of text to solve a problem or a wild card to fill a rare hole, Mark was almost always there for me.
 
@@ -140,7 +140,7 @@ I recently had the privilege of being on the ***Magic** 2013* development team, 
 
 Dave Humpherys
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_DaveHumpherys.jpg)
+![](https://i.ormos.uk/ef/72/ef720e25ac1b4ff1389d81c9977841b7deca7e5cf8d15df7528af1b3635b7ad0.jpg)
 
 Dave manages the **Magic** Ramp;D development team. Dave brought a rare pedigree with him when he joined Wizards, as he has both an extensive card-game production background and a **Magic** Pro Tour Hall of Fame ring. Dave tended toward the quiet side during *Dark Ascension* development meetings, as he was still somewhat new to Wizards at the time, but he always had dynamite and incisive opinions about technical decisions when I needed his input. You'll see Dave's first solo work in *Avacyn Restored,* for which he was the lead developer.
 
@@ -148,7 +148,7 @@ Dave manages the **Magic** Ramp;D development team. Dave brought a rare pedigree
 
 Ken Troop
 
-![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_KenTroop.jpg)
+![](https://i.ormos.uk/53/cb/53cb3757a5225463b4a53d3cac1735d5ccfa834fff92c7e0521368ee6a877a65.jpg)
 
 Ken manages the digital side of **Magic** Ramp;D, which creates products like **Duels of the Planeswalkers** and the [mobile app](https://web.archive.org/web/20120113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/879). Ken was placed on my development team to learn more about paper **Magic** Ramp;D processes. He wasn't an experienced card-game developer at the time, but he's managed a lot of game products, knows when something isn't working, and isn't afraid to call you on it. That often helped me figure out what I was supposed to work on next.
 
@@ -158,7 +158,7 @@ Dark Ascension Ascending
 
 Small sets present different problems to **Magic** designers and developers than big sets. The big set defines creative, mechanical, and environmental direction for an entire block. *Innistrad* has gothic horror flavor, flashback, and an environment that allows for weird and plodding graveyard decks, so *Dark Ascension* has to follow that up in a satisfying way.
 
-![](https://i.ormos.uk/02/ee/02eed815e4c672806f74f34b5f861a637f6fc4b52a286c1b9b2d4bc79e2dc4f5.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/02/ee/02eed815e4c672806f74f34b5f861a637f6fc4b52a286c1b9b2d4bc79e2dc4f5.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Soul Seizer and Ghastly Haunting | Art by [Lucas Graciano](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Lucas+Graciano%22%5D)
 
@@ -188,7 +188,7 @@ As I mentioned before, we put double-faced cards with non-creature faces into *D
 
   
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld177_chalicA.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/74/64/7464a9602452cd1812ea198fb1c1267cf521c2de09cd4f2f5511dd4fa6108641.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Chalice of Life and Chalice of Death | Art by [Ryan Yee](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Yee%22%5D)
 
@@ -196,7 +196,7 @@ We also have several cards with new and idiosyncratic transformation mechanics t
 
 However, a happy accident during development showed me another space double-faced cards could move into. A month or so into *Dark Ascension* development, I felt the set was missing some pizzazz in the mythic rare slot. I'm not much of a pizzazz mythic rare guy, though, so I pulled Aaron Forsythe and Mark Rosewater into Mishra's Workshop for an hour and a half. We riffed back and forth on random ideas, eventually creating several of the mythic rares that ended up in the final set.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld177_catharA.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/43/4e/434e4ff865d6fb6484dc8cc37bed42dfe86568362cd33579304ddf93192f4fd0.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Loyal Cathar and Unhallowed Cathar | Art by [Ryan Pancoast](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Pancoast%22%5D)
 
@@ -204,13 +204,13 @@ I wanted to get a mythic rare werewolf out of that meeting, as it would be a pit
 
 While this card has a heavy dose of mechanics, it reads reasonably to me. Aaron was not thinking so small when he made my preview card. The card you're about to see has 96 words between its two text boxes. That's more words than the Oracle wording of [Ice Cauldron](https://web.archive.org/web/20120113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cauldron). It's a monster.
 
-![](http://archive.wizards.com/mtg/images/daily/ld/ld177_wolfA.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/11/79/1179c0c5cebd59933a2b605fa74dbc5aa382103597a4bf11bf0a6b3cf7b8d416.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Afflicted Deserter and Werewolf Ransacker | Art by [David Palumbo](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Palumbo%22%5D)
 
 Funny things happen when I put a card like this into a file. First, people forget the front face by the time I get to the back face. Then they laugh, because there is poetic humor to the design. Then I put it in the file. Then people leave Multiverse comments about how crazy this is, hoping that I'll just take it out. Then they realize that I'm serious, actually playtest it, and realize that we got the numbers completely wrong because there are so many moving pieces. Oops.
 
-![](https://i.ormos.uk/48/f2/48f2ed486bc0c15c84a36de20e2eee2f62478f18f522b3948702e074c863b87b.jpg)![](http://archive.wizards.com/mtg/images/daily/ftl/Sun_ArtTransformButton_Active.png)![](http://archive.wizards.com/mtg/images/daily/ftl/Moon_ArtTransformButton_Static.png)
+![](https://i.ormos.uk/48/f2/48f2ed486bc0c15c84a36de20e2eee2f62478f18f522b3948702e074c863b87b.jpg)![](https://i.ormos.uk/12/8c/128c6cad6313219a9482def50a4f64a73b1698f6a79524844226cf86b26c2ec3.png)![](https://i.ormos.uk/44/47/4447e272404cd40b541f6568cacf366d47a5214fa2f88105bc56ad53a04700a5.png)
 
 Huntmaster of the Fells and Ravager of the Fells | Art by [Chris Rahn](https://web.archive.org/web/20120113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Eric+Deschamps%22%5D)
 

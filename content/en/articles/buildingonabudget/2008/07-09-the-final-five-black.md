@@ -125,7 +125,7 @@ Which is better, [Nameless Inversion](https://web.archive.org/web/20080709000000
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nameless Inversion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nameless+Inversion"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Last Gasp" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Last+Gasp"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Nameless Inversion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nameless+Inversion"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Last Gasp" src="https://i.ormos.uk/5f/f9/5ff941f0e8d153a90b0c72e2c3546ad53e9a3aa478e51cc1601de1be1d041392.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 So let's tie together the essence of black with the essence of rarity and the interaction of convergent cards. Rare cards tend to be the biggest, splashiest effects in a set. Again, this does not mean objectively more powerful, but it does usually mean more complicated (more lines of text, more rules involvement). Rares tend to be more flavorful than commons, because often commons are doing the grunt work—be a creature with one keyword, destroy an artifact or enchantment, no frills asked. If you're stuck for a place to start a deck, usually you'll look to your rares (or uncommons, in some cases—there are a lot of build-around-me uncommons in **Magic**) more than your commons for inspiration.
 
@@ -249,7 +249,7 @@ So you may ask "Ben, this is a completely random deck lacking in any cohesion, a
 
  
 
-![Horobi, Death's Wail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%2C+Death%27s+Wail)
+![Horobi, Death's Wail](https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg)
 
 I get down Chainer and [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horobi%252C%2BDeath%2527s%2BWail). Bluevictorious gets down a bunch of Golems, drops [Mycosynth Golem](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem), plays double [Brass Herald](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass+Herald) for free, puts down four more Golems (including [Bosh, Iron Golem](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem)) and swings for a zillion on the following turn. If only I had a way to target creatures!
 
@@ -348,7 +348,7 @@ Record: 1-4
 
  
 
-![Cemetery Puca](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Puca)
+![Cemetery Puca](https://i.ormos.uk/f3/9f/f39f049b54c8b7fc228f2ac47bb5623468fd15d4cecad3e10c327e1b42b8b183.jpg)
 
 All right, that's my first win! So far, my deck still has a lot of big, clunky creatures, but some of the flyers are quite decent—just a lot to play. I make my next cut of rares that aren't exactly synergistic in this deck and add in four [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)s and a [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) as removal.
 

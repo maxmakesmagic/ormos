@@ -81,7 +81,7 @@ render_recovery: []
 
 **[To Arms!](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=To+Arms%21)** – *Guildpact* uncommon. [To Arms!](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=To+Arms%21) is contained in the card names [Call to Arms](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Arms) and [Farewell to Arms](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farewell+to+Arms), except for the exclamation point. Those things make all the difference!
 
-![Tomorrow, Azami's Familiar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tomorrow%2C+Azami%27s+Familiar)
+![Tomorrow, Azami's Familiar](https://i.ormos.uk/ab/8a/ab8a4dadd74c0df085cc3908535735316ddbf6a613a1c306df6a63fd4a7331ee.jpg)
 
 **[Tomorrow, Azami's Familiar](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomorrow%2C+Azami%27s+Familiar)** – *Betrayers of Kamigawa* rare. [Azami, Lady of Scrolls](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls) is the [head librarian](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/chk/azami) of the largest library on Kamigawa. So it makes sense that her familiar has an ability reminiscent of [Sylvan Library](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library).
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Incoming!"](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incoming%21%22+)** – *Unglued* rare. The boot prints in the text box for [Incoming!](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incoming%21) were left there by the person standing in the art. When he saw how many enemies he'd be facing, he naturally ran away.
 
-![Mirrodin's Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
+![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
 **[Mirrodin's Core](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)** – *Darksteel* uncommon. Want to see more of Mirrodin's Core? Check out [this Arcana from 2004](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/style-guide-mirrodins-interior-2004-03-17), which shows the core of Mirrodin as portrayed in the *Mirrodin* Style Guide.
 
@@ -109,7 +109,7 @@ render_recovery: []
 
 **[Decimate](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decimate)** – *Odyssey* rare. From the [Gatherer rulings](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=31798): You no longer need four distinct targets for Decimate. If the spell or ability uses the word target in multiple places, the same object or player can be chosen once for each instance of the word "target." For example, you could choose [Tree of Tales](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales) for both the artifact and the land. You still need an enchantment and a creature to target.
 
-![Blastoderm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blastoderm)
+![Blastoderm](https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg)
 
 **[Blastoderm](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm)** – *Nemesis* common. In *Planar Chaos*, [Blastoderm](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) was color-shifted into white and appeared as [Calciderm](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm). It looked a little different from most color-shifted cards, because "fading 3" was changed to the nearly-identical "vanishing 4". (How are they different? Well, [Calciderm](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm) has an extra turn where proliferate could happen...)
 
@@ -121,7 +121,7 @@ render_recovery: []
 
 **[Fear](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear)** – *Tenth Edition* common. When the ability "cannot be blocked by any creatures other than artifact creatures and black creatures" got named "fear," it created a self-referential card. It worked the other way with [Lifelink](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifelink), which became a keyword and *then* a card.
 
-![River of Tears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=River+of+Tears)
+![River of Tears](https://i.ormos.uk/60/1b/601bb4618615200e34f11dd7d4c2112dba620949d6b836bf07ab0445a9cea386.jpg)
 
 **[River of Tears](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+of+Tears)** – *Future Sight* rare. Because the "future-shifted" cards in *Future Sight* came from many possible futures, there was no need to make perfectly symmetrical cycles. So there were [five types of dual land](https://web.archive.org/web/20100901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&name=%7C%5B%22Nimbus%20Maze%22%5D%7C%5B%22River%20of%20Tears%22%5D%7C%5B%22Graven%20Cairns%22%5D%7C%5B%22Grove%20of%20the%20Burnwillows%22%5D%7C%5B%22Horizon%20Canopy%22%5D), of which only one has been so far been reprinted.
 
@@ -129,11 +129,11 @@ render_recovery: []
 
 **[Kentaro, the Smiling Cat](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kentaro%2C+the+Smiling+Cat)** – *Betrayers of Kamigawa* rare. The entire Kamigawa block is full of Legends. And legends. By that, we mean to say that most of the Legendary cards have legends about them. Look, [here's a story about Kentaro](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/bok/kentaro), okay?
 
-![Solemn Simulacrum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
+![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
 **[Solemn Simulacrum](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)** – *Mirrodin* rare. When Jens Thoren won the [2002 **Magic** Invitational](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/mi02), the card he designed as his prize was just like its final version. Except that it was called "Forestfolk" ... and it cost ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg). Yeah, R&D made it a bit better.
 
-![Korlash, Heir to Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)
+![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
 **[Korlash, Heir to Blackblade](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)** – *Future Sight* rare. Most of our [wallpapers](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23) are based on cards' regular art. But when we did [wallpaper based on Korlash](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-korlash-heir-blackblade-2007-04-20), we used the [alternate Prerelease card art](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/future-sight-prerelease-card-2007-04-16).
 

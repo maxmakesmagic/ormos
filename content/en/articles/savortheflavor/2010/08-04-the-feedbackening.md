@@ -213,4 +213,4 @@ Letter of the Week
 
 Just kidding! That's all the Feedback I've got oozing out of me for now. Thanks to everyone who sent in emails over the last few weeks—sorry I couldn't get to them all today. And thanks to all of you who send in your letters *every* week. Remember, you help fuel the monstrous Feedbackenstein, which, in its own lurching, saliva-dripping way, is just trying to be friends.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDayM11ArticleBanner.jpg)](https://web.archive.org/web/20100804000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/00/57/0057da3f159ea8e4f37155a41c4377dcb3922ed39982100d0fc461fb2294b971.jpg)](https://web.archive.org/web/20100804000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

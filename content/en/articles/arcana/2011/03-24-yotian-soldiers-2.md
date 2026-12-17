@@ -67,7 +67,7 @@ The first [Yotian Soldier](https://web.archive.org/web/20110324000000/https://ga
 
 [Yotian Soldier](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) | Art by [Christopher Rush](https://web.archive.org/web/20110324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Christopher+Rush%22%5D)
 
-![Yotian Soldier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
+![Yotian Soldier](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)
 
   
 
@@ -79,4 +79,4 @@ So how could this creature show up in the *Mirrodin* set when it's native to Dom
 
 [Yotian Soldier](https://web.archive.org/web/20110324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) | Art by [Luca Zontini](https://web.archive.org/web/20110324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Luca+Zontini%22%5D)
 
-![Yotian Soldier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
+![Yotian Soldier](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)

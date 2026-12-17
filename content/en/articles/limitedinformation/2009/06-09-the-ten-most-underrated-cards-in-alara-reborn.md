@@ -91,9 +91,9 @@ But not all underrated cards turn out to be incredible first picks. Sometimes un
 
 But enough about the past. Let's take a look at some of the most underrated cards in *Alara Reborn*.
 
-![](http://wizards.com//mtg/images/daily/li/li42_10a.jpg)
+![](https://i.ormos.uk/74/30/743051395fa6c773d33de4c051032060c072d00b6f48f40c15bf2a1378df610a.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_10b.jpg)
+![](https://i.ormos.uk/2f/6c/2f6ccd75208bfc34bd212d4e7f9188aaf309c0d16b07dad3b674b14db624ca50.jpg)
 
 This card gets a pretty bad rap. And understandably so—it's a very mana intensive piece of Equipment that doesn't actually protect the creature it's equipping. This means that you're going to have to reequip [Demonspine Whip](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonspine+Whip) quite a few times before the end of most games.
 
@@ -105,7 +105,7 @@ A lot of the time [Demonspine Whip](https://web.archive.org/web/20090609000000/h
 
 Unlike many of the other cards on this list, I don't think that [Demonspine Whip](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonspine+Whip) is severely undervalued during the drafting portion (it really shouldn't go before 9th pick or so in anything but extreme situations) but there are plenty of times when players should be including it as their twenty-third card, or as one of the first cards that gets swapped in for Games 2 and 3.
 
-![](http://wizards.com//mtg/images/daily/li/li42_09a.jpg)
+![](https://i.ormos.uk/52/bb/52bbcd9b87e43a22544556eae422b7a8dac637c211ce8d14edb98baa6ead4df9.jpg)
 
 ![](http://wizards.com//mtg/images/daily/li/li42_09b.jpg)
 
@@ -125,9 +125,9 @@ If you have the right deck for [Drastic Revelation](https://web.archive.org/web/
 
 Hopefully it won't be that easy to get [Drastic Revelation](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drastic+Revelation)s 12th pick soon.
 
-![](http://wizards.com//mtg/images/daily/li/li42_08a.jpg)
+![](https://i.ormos.uk/e3/7e/e37e223c40a4700ffc1c6e71a007fef60c3ff3d37d50f898a5b6a4a6cc4b62f4.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_08b.jpg)
+![](https://i.ormos.uk/06/90/0690bd062729eb2457d39daab5f64d7f33713db73094d1a09efb0bd992170256.jpg)
 
 [Etherwrought Page](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherwrought+Page) is a very solid role player. It often acts as a [Honden of Cleansing Fire](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Cleansing+Fire) would, gaining you 2 life a turn as you lock up the board and make quick work of your opponent with evasion creatures.
 
@@ -139,9 +139,9 @@ And being able to hit your opponent for 1 life a turn can be exactly what you ne
 
 If you have good enough mana to reliably cast [Etherwrought Page](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherwrought+Page) on turn four or five, it should probably be in your deck. Because it is three colors and not particularly powerful, it does make sense that [Etherwrought Page](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherwrought+Page) will often go 8th pick or later, but it shouldn't be going 13th. More importantly, it shouldn't be rotting in sideboards nearly as often as it does.
 
-![](http://wizards.com//mtg/images/daily/li/li42_07a.jpg)
+![](https://i.ormos.uk/56/a9/56a980f66b2c802ce99087a9b9f5a0bb76be028ed5636f98c18ba789689a9e5d.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_07b.jpg)
+![](https://i.ormos.uk/e1/3d/e13d301453eca2fe389dffce995c7fbd02fa6877f1a85d59d877698a809ee6ec.jpg)
 
 [Kathari Bomber](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kathari+Bomber) is a racer's dream. If it connects twice (once naturally and once off of unearth), you get 4 damage and four 1/1 tokens. If you are complementing that with additional evasion creatures and/or burn spells then you are often going to be sitting pretty, especially if your opponent is playing an exalted deck or a Naya fatty deck.
 
@@ -149,9 +149,9 @@ While it might appear as though you are downgrading your 2/2 flier into two 1/1 
 
 While I generally don't want to take a [Kathari Bomber](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kathari+Bomber) in my first few picks, I'm more than happy to pick it up 4th through 6th.
 
-![](http://wizards.com//mtg/images/daily/li/li42_06a.jpg)
+![](https://i.ormos.uk/94/30/9430cca74effb9172f1a6b01a970d97d4609a529b8688d7d940ce47af6f88354.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_06b.jpg)
+![](https://i.ormos.uk/a5/de/a5de9cf81b5e13a5eb81f9109cdaa0dea1e16cddbd8483d195e92323de00a8e2.jpg)
 
 [Leonin Armorguard](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Armorguard) lets you hit hard without missing a step in your board development.
 
@@ -161,9 +161,9 @@ On an early turn where both players have a couple of comparable creatures, [Leon
 
 You should feel completely comfortable taking [Leonin Armorguard](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Armorguard) early if you have the mana to reliably cast it on turn four.
 
-![](http://wizards.com//mtg/images/daily/li/li42_05a.jpg)
+![](https://i.ormos.uk/14/c4/14c40b33b89a486085780bd81ba55c5e725ed277e19d3f39c80893b8eb205e54.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_05b.jpg)
+![](https://i.ormos.uk/77/a1/77a18e76c4d2c6210d90da20dfc01d0aecf7c49e4f71c7e4c3e823f9d530b4e3.jpg)
 
 The fact that [Skyclaw Thrash](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyclaw+Thrash) is blue-red severely limits the number of decks that can play it. But it's good—really good. And there's no reason why it should be tabling in drafts.
 
@@ -173,9 +173,9 @@ At first I severely underrated this card too. All that I could think to myself i
 
 Half of the time [Skyclaw Thrash](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyclaw+Thrash) will attack as a 5/5 flier, but it's always going to be a 4/4 monster. A card with those credentials is worth taking somewhere during the early to middle stages of the draft and should never rot in your sideboard if you can cast it.
 
-![](http://wizards.com//mtg/images/daily/li/li42_04a.jpg)
+![](https://i.ormos.uk/e4/4e/e44e218bb95f17a3cdcfb222a39d5bacf964e0b1607aec5e826f117874bcd0cd.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_04b.jpg)
+![](https://i.ormos.uk/17/29/1729e2bfa6a342031ca45c93b9e54b584f996b1c5e7ca8fe40593d11b12eccbd.jpg)
 
 The amplify creatures in *Legions* were highly sought after draft picks and those required an even more specific set of cards to be in your deck than simply "artifacts." 
 
@@ -185,9 +185,9 @@ In a deck with 15+ artifacts, [Arsenal Thresher](https://web.archive.org/web/200
 
 This is actually one of the few times where I just don't know understand why a card doesn't get more love. In an artifact-heavy deck, [Arsenal Thresher](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arsenal+Thresher) is roughly equivalent to [Rhox Brute](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Brute) in a red-green deck. [Rhox Brute](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Brute) is a pretty early pick, and [Arsenal Thresher](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arsenal+Thresher) should be too.
 
-![](http://wizards.com//mtg/images/daily/li/li42_03a.jpg)
+![](https://i.ormos.uk/93/c0/93c0286167d5784d8991de13f6524e4f337801f5806efc2679ad0975e79447de.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_03b.jpg)
+![](https://i.ormos.uk/15/44/15440824abcc35e7e303768562ac63306c32d06323b982a39c9d80cd7e170a06.jpg)
 
 Often times when you play a trick during the early to midgame to win a creature combat, you get a fairly equitable deal. And while you will often get an apparent mana advantage because your trick is cheaper than your opponent's creature that you just stomped all over, that mana advantage will be irrelevant unless you have another low-cost play to make that turn.
 
@@ -199,7 +199,7 @@ Whenever I resolve [Colossal Might](https://web.archive.org/web/20090609000000/h
 
 If I have the mana to support it, and I already have a good number of creatures, I will feel perfectly comfortable taking [Colossal Might](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossal+Might) over anything but the top bombs and removal spells in *Alara Reborn*.
 
-![](http://wizards.com//mtg/images/daily/li/li42_02a.jpg)
+![](https://i.ormos.uk/4d/24/4d24000e7992f49564f13628ef9005be7537d55ca855cfa65240e76c3013efee.jpg)
 
 ![](http://wizards.com//mtg/images/daily/li/li42_02b.jpg)
 
@@ -209,9 +209,9 @@ In decks that can take full advantage of it, [Thopter Foundry](https://web.archi
 
 It becomes so difficult for your opponent to kill you if you have [Thopter Foundry](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry), giving you all the time in the world to kill them with evasion creatures—many of which might have been made by your [Thopter Foundry](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) itself ...
 
-![](http://wizards.com//mtg/images/daily/li/li42_01a.jpg)
+![](https://i.ormos.uk/06/a7/06a74ee312b2e8fac53b89fdccb68b01ea713ebc25c3f588aa35623e895e914b.jpg)
 
-![](http://wizards.com//mtg/images/daily/li/li42_01b.jpg)
+![](https://i.ormos.uk/fa/bb/fabbb856e537adfcfb8bcf4f1c57e40f6c9c821ff65530e78a2f4bf1fa8a3516.jpg)
 
 [Ethersworn Shieldmage](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Shieldmage) is without a doubt in my mind the most underrated card in *Alara Reborn*. I will frequently see [Ethersworn Shieldmage](https://web.archive.org/web/20090609000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Shieldmage)s as late as 6th or 7th. This simply shouldn't happen.
 

@@ -118,9 +118,9 @@ Worth Wollpert
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131213000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131213000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -130,7 +130,7 @@ Worth Wollpert
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Worth Wollpert](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_WorthWollpert.jpg)**Worth Wollpert**  
+![Worth Wollpert](https://i.ormos.uk/5e/cb/5ecb145b4cd3459eb86badbf217480f00306753220cd9577f3d88c52c8a8db25.jpg)**Worth Wollpert**  
 [@mtgworth](https://twitter.com/@mtgworth)  
 [Email Worth](https://web.archive.org/web/20131213000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Worth%20Wollpertamp;amp;headline=%5BMagic%20Online%E2%80%94The%20Executive%20Summary%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131213000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Worth%20Wollpert)  
   

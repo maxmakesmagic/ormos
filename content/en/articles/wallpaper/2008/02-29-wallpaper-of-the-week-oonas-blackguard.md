@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **[Oona's Blackguard](https://web.archive.org/web/20080229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%27s+Blackguard)** from the *Morningtide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1537_pic1_en.jpg)
+![](https://i.ormos.uk/25/64/2564ac4671e2fb9676041647bbdaed12106ce5ed6ba719766f721a08d0cf1d3e.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OonasBlackguard_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OonasBlackguard_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_OonasBlackguard_800x600.jpg)
 
-![Oona's Blackguard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oona%27s+Blackguard)
+![Oona's Blackguard](https://i.ormos.uk/73/d7/73d78a30c354ed02f51c88cff3ba84ac885816851ea4191d9d5290c7fa36d243.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080229000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

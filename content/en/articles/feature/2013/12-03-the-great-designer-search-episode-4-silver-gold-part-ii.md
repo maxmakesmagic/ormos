@@ -66,20 +66,20 @@ This week, I'm listing my scores of all the applicants' submissions so far, lead
 
 ### MARK GLOBUS
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_mark-globus_picMain_en.jpg)
+![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg)
 
 **Demonic Tutored**  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Human Wizard  
  0/1  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), 1/2![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Search your library for a card, then shuffle your library and put that card on top of it.  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), 1/2![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Draw a card.
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), 1/2![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Search your library for a card, then shuffle your library and put that card on top of it.  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), 1/2![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Draw a card.
 
 Picture: A wizard (from Apprentice Wizard) stands over a dead demon (from Demonic Tutor) with a stiletto in its chest. The wizard holds the spell book that the demon held in Demonic Tutor. They are in a dark library, and out a window can be seen a volcano erupting. The Phyrexian Librarian floats by in the background, oblivious to the scene.  
  Flavor Text: "I guess I graduated."
 
 **Experimental Brain Surgery**  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Remove your library from the game. Replace it with another deck you own.
 
@@ -87,7 +87,7 @@ Art: Urza is a Deranged Hermit, enjoying his squirrels with a loopy expression o
  Flavor text: "After Urza's operation was complete, he was a much happier planeswalker. Really."
 
 **The First Dragon**  
-![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Legendary Creature - Eldest Dragon  
  8/8  
  At the beginning of each upkeep, reveal a dragon creature card from outside the game. The First Dragon gains all of the abilities of the revealed card.
@@ -96,7 +96,7 @@ Picture: A huge dragon is stretching, as if waking from a long nap. The dragon h
  Flavor Text: "I am so out of here." - Norin the Wary
 
 **Line Item Veto**  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Instant  
  Remove one sentence from the rules text of target card.
 
@@ -105,11 +105,11 @@ Picture: Drawn in the style of editorial cartoons, a president is sitting at a d
  Flavor text: "This flavor text intentionally left blank."
 
 **Spike Feeder**  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Spike  
  0/0  
  Spike Feeder comes into play with 2 +1/+1 counters on it.  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif), remove a +1/+1 counter from Spike Feeder: put a +1/+1 counter on target creature.  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif), remove a +1/+1 counter from Spike Feeder: put a +1/+1 counter on target creature.  
  Remove a +1/+1 counter from Spike Feeder: target players loses X life and you gain X life where X is the number of Pro-tour points that player has.
 
 Picture: Use the original Spike Feeder art as a model, but replace the apple with Kai Budde and Jon Finkel hanging from the tree branch, looking rather scared. Make the Spike more menacing and larger, slightly pushing out of the card frame.  
@@ -117,20 +117,20 @@ Picture: Use the original Spike Feeder art as a model, but replace the apple wit
 
 I used this opportunity to make cards that answer interesting magic questions in fun ways. How do you let a creature tap for abilities twice? Make each activation only cost half of a tap! I can see this idea of 1/2 tapping being a mechanic throughout the set. How can you reduce the sting of a bad match-up? Allow players to change decks mid-game! How can you make a card that is better against more competitive players? Use their pro-tour experience against them! What would the ultimate dragon look like? And, most importantly, what is the craziest thing that can happen by simply removing one line of text from a card?
 
-**Devin:** For me, Globus has scored 8,1,7 leading up to this week. This week, I liked Experimental Brain Surgery a lot - it's cool, a clean simple concept, short in text, never-before-seen, and will play well. Great design. Demonic Turnaround is a cool concept with half-tapping, though the execution is not quite right. The combination of the two abilities is a little too obvious, in that you'd never use the black ability twice in a turn - you'd only ever tutor then draw, or double draw. I also don't like 0/1 creatures except in very justifying circumstances. They don't feel enough like creatures. Turnaround is still overall a hit for me. The First Dragon is way too similar to TSP's Scion of the Ur-Dragon, and this won't play that well - how many times can you activate this ability before you kill them? With just "Dragon Tyrant, kill you" on the first attack, or even "Any 2 dragons" there's no time to build up a really cool monster. A Goblin that does this would be a much better design. Line Item Veto is a good idea. It's a fairly obvious place to go in Un-sets, and when we've tried it before it has not worked out, but Globus could not have known that. Spike Feeder is a bad idea, in that when it does what it's supposed to do, it just says "![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) An opponent loses 20+ life and you instantly win the game." Overall Globus earns a 5 this week, taking him to 8,1,7,5 = 21 (5 this week).
+**Devin:** For me, Globus has scored 8,1,7 leading up to this week. This week, I liked Experimental Brain Surgery a lot - it's cool, a clean simple concept, short in text, never-before-seen, and will play well. Great design. Demonic Turnaround is a cool concept with half-tapping, though the execution is not quite right. The combination of the two abilities is a little too obvious, in that you'd never use the black ability twice in a turn - you'd only ever tutor then draw, or double draw. I also don't like 0/1 creatures except in very justifying circumstances. They don't feel enough like creatures. Turnaround is still overall a hit for me. The First Dragon is way too similar to TSP's Scion of the Ur-Dragon, and this won't play that well - how many times can you activate this ability before you kill them? With just "Dragon Tyrant, kill you" on the first attack, or even "Any 2 dragons" there's no time to build up a really cool monster. A Goblin that does this would be a much better design. Line Item Veto is a good idea. It's a fairly obvious place to go in Un-sets, and when we've tried it before it has not worked out, but Globus could not have known that. Spike Feeder is a bad idea, in that when it does what it's supposed to do, it just says "![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) An opponent loses 20+ life and you instantly win the game." Overall Globus earns a 5 this week, taking him to 8,1,7,5 = 21 (5 this week).
 
 **Aaron:** Globus had one card that actively made me laugh out loud: Experimental Brain Surgery. Not only did it read well, it would probably play well. Demonic Tutored introduces a nifty new concept, and Line Item Veto is a nice, clean Un-style card that I'm sure many players would hope we'd make someday. The First Dragon doesn't do it for me-if nothing else, it feels like Scion of the Ur-Dragon II-and Spike Feeder probably never does anything. I don't think Un-sets are aimed at people with lots of Pro Tour points. A "LOL" is worth a lot in my book, though, putting Mark in my top third this week.
 
 **Gleemax:** These cards look cool and neat. Then you play them and they suck.
 
-**Mark:** Mark's submission was a mixed bag for me. I felt like he had some interesting ideas but that his execution was far from ideal. The best example is Demonic Tutored. Mark came up with the idea of half tap as a cost. The concept is very cool but I feel how he used it fell flat. For all intents and purposes, the card just says "![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif),![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Demonic Tutor". The half tap doesn't really mean anything. Now if he had included a third ability with a half tap that was synergistic with the first two, then the half tap becomes much more interesting. You would get to mix and match two abilities each turn. Mark's high point was Experimental Brain Surgery and low point was Spike Feeder (which by the way breaks one of the only rules *Un* -sets can't break - cards with the same name are allowed in tournaments and Spike Feeder, the original, is one of the *Time Spiral* timeshifted cards).
+**Mark:** Mark's submission was a mixed bag for me. I felt like he had some interesting ideas but that his execution was far from ideal. The best example is Demonic Tutored. Mark came up with the idea of half tap as a cost. The concept is very cool but I feel how he used it fell flat. For all intents and purposes, the card just says "![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif),![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Demonic Tutor". The half tap doesn't really mean anything. Now if he had included a third ability with a half tap that was synergistic with the first two, then the half tap becomes much more interesting. You would get to mix and match two abilities each turn. Mark's high point was Experimental Brain Surgery and low point was Spike Feeder (which by the way breaks one of the only rules *Un* -sets can't break - cards with the same name are allowed in tournaments and Spike Feeder, the original, is one of the *Time Spiral* timeshifted cards).
 
 ### GRAEME HOPKINS
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_graeme-hopkins_picMain_en.jpg)
+![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg)
 
 **Angel of Death** (rare)  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Legendary Creature - Angel Demon  
  5/5  
  Flying  
@@ -140,7 +140,7 @@ I used this opportunity to make cards that answer interesting magic questions in
  First off, this has the most gratuitous babe art that would be possible to print. The effect of the entire card is to make something extremely pleasing that draws the eye, because of course...you're not allowed to look at it (unless it's yours)! The figure will be more beautiful angel than demon, but with dark contrasts of white/black. Art will be full-card size, with text overlay. The frame will be designed white, black, sleek and sexy, not the standard gold border. Obsidian and diamond would look nice. I think RK Post would do this one well. (See attached graphic)
 
 **Proxy** (rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  When you play Proxy for the first time, write the name of another **Magic** card on it. Proxy permanently becomes a copy of the named card. (This effect doesn't end at end of game)
 
@@ -148,16 +148,16 @@ I used this opportunity to make cards that answer interesting magic questions in
  Picture a card without the art, the name dropped down right above the type. Then put a second one, blank, on top of it. The idea is you write the chosen card info on the top half. Because it is becoming any other card (and there is little room), there is no formal art, so I'm moving the "art" to the frame. This card is a treasure, to be coveted, as it is "the perfect" card for anyone. The frame can remain mainly gold, but should be very fancy, such as shiny metal and brightly colored jewels. (See attached graphic)
 
 **Call of the Pro** (rare)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Choose a random Pro Tour card you own from outside the game and put that card into play. That card is a red and green champion creature token with power and toughness equal to its PT Top 8s.  
- Flashback ![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)
+ Flashback ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
 
 /"In response, I Slay Darwin Kastle."/  
  Which pros are going to show up this time? Who knows? Several ideas for art: bunch of known players crashing through the forest, ala Call of the Herd; goblin with Julien Nuijten's head; someone holding many trophies, who is also much bigger than everyone else. Include the Pro Tour logo on the card. It'd be cool to have this packaged as a double-card, with a Jeroen Remie as a value-added buddy to get you started (a special one would appear in any pack that Call of the Pro is in). Needs better flavor text, but I like the general idea.
 
 **Goodnight Badmoon** (rare)  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment  
  At the end of your turn, reveal the top card of your library, say "Goodnight..." and that card's name, then remove it from the game face down.  
  At the beginning of your upkeep, if your opponents can't name all cards removed from the game with Goodnight Badmoon, put those cards in your hand.
@@ -165,7 +165,7 @@ I used this opportunity to make cards that answer interesting magic questions in
 Think creepy and cute. Art is simplistic, like a children's book, with solid colors. It shows the corner of a room, shadowed, with a fireplace and a window, through which the Badmoon lurks. An evil-looking old-lady bunny sitting in a chair holds a finger to her lips. Focus is on the room rather than any of these things. The card's boxes and frames are all hazy, dreamlike, fuzzing into each other. The subtly implied "evil" is calmly waiting for you to fall asleep and forget about it.
 
 **Quantum Leap** (rare)  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Each player removes the top X cards of his or her library from the game. Then, starting with you, players take turns choosing any one of the removed cards and playing it without paying its mana cost. Continue this until all removed cards that can be played, have been. (You can't play spells without legal targets)
 
@@ -194,10 +194,10 @@ Quantum Leap - The rules run away screaming from this. I think it's grokkable en
 
 ### ALEXIS JANSON
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_alexis-jansen_picMain_en.jpg)
+![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg)
 
 **Division of Labor**  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Enchantment  
  (permanents can't change sides while in play)  
  <- Whenever a creature you control on the left deals damage to a player, draw a card.  
@@ -208,7 +208,7 @@ Illustration of two lines of creatures- this is where a planeswalker's grunts li
  Artist name should be laid out like a fraction. (first name over last name)
 
 **Getting a Head**  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Remove from the game any portion of your library, permanents, and hand.  
  Another player joins the game as your teammate with those resources.  
@@ -218,7 +218,7 @@ Illustration of two lines of creatures- this is where a planeswalker's grunts li
 Illustration of a **Magic** player (not necessarily human) in the act of playing, with a new head (preferably a different species) being sewn on. The hand doing the graft should be coming from "outside" the card art, overlapping the card border. The card itself should also be many pieces stitched together- most should be gold, green, or black, but there will be an off-color piece, a piece of **Magic** card back, a couple pieces of skin, etc. The two black mana symbols should be stiched together. The artist should be two artist names hyphenated. (eg: Ron-Rebbeca Guay-Spencer)
 
 **Out with the Old**  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  Destroy all permanents with the old **Magic** card face.  
  Remove all cards with the old **Magic** card face in all graveyards from the game.  
@@ -227,7 +227,7 @@ Illustration of a **Magic** player (not necessarily human) in the act of playing
 Illustration of MaRo. (the real one or the Creature - Elemental, depending on whether using the real MaRo is deemed appropriate) He is using His Great Powers to destroy all manner of old magic icons that have surrounded him, such as Moxes, the old Counterspell art, Juzam Djinn, Leviathan, the original Serra and Sengir, etc. Card face (the new card face, of course) should be slightly exagerrated and extra pristine, to subtley draw attention to it.
 
 **Double, Double, Toil and Trouble**  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Witch Witch  
  2/2  
  You may announce sorceries, instants and abilities using rhyming poetry - You may then play a copy.  
@@ -237,7 +237,7 @@ Illustration of MaRo. (the real one or the Creature - Elemental, depending on wh
 Two matching witches with matching bubbling cauldrons. Art layout should be reminiscent of classic shapeshifter cards, where one side is almost a mirror of the other. Each cauldron contains "classic" spell ingredients (eyes, frogs, mana symbols, magic cards, etc.) and should be visibly producing the same spell. (A "fireball" or some other choice of magical effect) Artist name should contain a rhyme, of course.
 
 **Executive Decision**  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Enchantment  
  Executive Decision comes into play with X paper clips.  
  Remove a paper clip from Executive Decision: Reveal two cards in your hand with the same card type. Paper clip them together. Treat them as a single card, with combined cost, power, toughness, types, and abilities. (they remain clipped unless they enter your library)
@@ -264,29 +264,29 @@ Entire card resembles a wooden desktop. Text box is a parchment blotter pad- the
 
 ### CHRIS LUHRS
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_chris-luhrs_picMain_en.jpg) Thanks for letting me out to play! Chris will probably be back on his medication by next week.  
+![](https://i.ormos.uk/56/09/56096b9818cde394f966839b062c662cd691b1f991f379130ead1630943bd5bc.jpg) Thanks for letting me out to play! Chris will probably be back on his medication by next week.  
  -chris's evil twin
 
 Rare Drafter  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Human Rogue  
  2/2  
  Protection from non-rares  
  Rare Drafter comes into play with a first-pick counter on it.  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif), remove a first-pick counter from Rare Drafter: Reveal cards from target library until a rare is revealed. If it is a land put it into play under your control. Otherwise, play it without paying its casting cost. That library's controller then shuffles his library.
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), remove a first-pick counter from Rare Drafter: Reveal cards from target library until a rare is revealed. If it is a land put it into play under your control. Otherwise, play it without paying its casting cost. That library's controller then shuffles his library.
 
 The card shows a young thief sitting at a table, greedily hording figurines of dragons, and other iconic rare types. They should look as shiny and valuable as possible. One of his hands grabs for his own enlarged gold expansion symbol. If it can be made to look good, all of the card's text should be in some bright golden font. Possibly, replace the normal mana symbols with gems of the appropriate color.
 
 **Spork**  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
- When you cast Spork, Spork becomes a copy of target spell except that colored mana in its mana cost may be paid for with ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif) or ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) instead. This effect lasts FOREVER. (This effect doesn't end upon resolution, end of turn, at the end of the game, or ever.)
+ When you cast Spork, Spork becomes a copy of target spell except that colored mana in its mana cost may be paid for with ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) or ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) instead. This effect lasts FOREVER. (This effect doesn't end upon resolution, end of turn, at the end of the game, or ever.)
 
 The artwork is a Ravinica insignia style watermark of a spork upside down on a white background. There should be blanks to fill in for mana cost, name, power/toughness, and type, so that the card looks like a **Magic** card when held upside down. The idea is the player should be able to record the information of the spell he copies and have it look like that card when held upside down.  
 **Flavor text:** "The 'S.P.' stands for 'Super Permanent!'" - Zalandrin, Izzet Guildmage
 
 **Counter Insurgency**  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  Until end of turn all counters on permanents you control are 1/1 creatures under your control. (They're still counters.)
 
@@ -294,17 +294,17 @@ The picture shows an army of dice, coins, and scraps of paper with arms and legs
  Flavor text: "Bah, cautious bean counters! I say just throw everything at them and see what explodes!" - Jaya Ballard, Task Mage.
 
 **Changemonger**  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Creature - Elf Merchant Countershaper  
  2/3  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): If target counter or token is a coin replace that coin with two coins of combined equal or lesser value. Those coins are counters or tokens of the same type.
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): If target counter or token is a coin replace that coin with two coins of combined equal or lesser value. Those coins are counters or tokens of the same type.
 
 The picture shows an elf in a suit sitting in a bank being given a coin with +1/+1 written in large text on it on it and giving back two smaller coins that also have +1/+1 written on them. Behind him are shelves with various types of counters and tokens used throughout **Magic** history:  
  miniature statues of elephants and goblins, a plaque that says FATE on it, maybe some spores...  
 **Flavor text:** "The concept of money was foreign to the elves. They never understood why you couldn't always give more than you receive."
 
 **Boon-doggle** (Rare)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  Gain 3 life or prevent 3 damage from being dealt to a single target!  
  Add 3 black mana to your mana pool.  
@@ -327,7 +327,7 @@ Thanks to Alex Werner for listening to all my crazy ideas, leaving me with only 
 
 ### KENNETH NAGLE
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_kenneth-nagle_picMain_en.jpg) I purposefully begin each of my cards with the layout description so when the reader gets to the card text, everything clicks and makes sense.
+![](https://i.ormos.uk/b1/45/b145e8cd19a638de96f5866db343e7773e90157c9dbf5611141fadc8acf53075.jpg) I purposefully begin each of my cards with the layout description so when the reader gets to the card text, everything clicks and makes sense.
 
 I have attached crude, incomplete mockups of my cards. These mockups are for demonstration purposes only; I feel cards are far more exciting in image form than in text form. Due to my technical and time limitations, I have placeholder art, imperfect templating, and missing joke elements in the mockups. The final Spike card I envision should be my two mockups meeting somewhere in the middle.
 
@@ -336,7 +336,7 @@ Thanks for letting me be a part of this contest.
 -----
 
 **Muscle Memory**  
-![4 Mana](http://archive.wizards.com/images/Symbols/Symbol_4_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Sorcery  
  As an additional cost to play Muscle Memory, turn any number of cards in play you control face down.  
  For each face down card you control, target opponent guesses its name then turns it face up.  
@@ -346,39 +346,39 @@ Thanks for letting me be a part of this contest.
 Layout: Ravenous apes run amok. A gamer flees for his life. The apes are pounding (and possibly feasting) on human brains that used to belong inside gamers' skulls. A dead gamer lies near his dunce cap. An overly smart-looking professor calmly observes. The rules text box is outlined like a brain. A small pile of feces lies in the frame bottom.
 
 **Spike, Tourney Winner**  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Legendary Creature - Human Gamer  
  5/6  
  Broken (This card is broken. It has proven itself unbalanced in tournament play and is currently banned or restricted.)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif): Search up your sleeve for a Broken card, reveal it, then put it in your hand.  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif): Search up your sleeve for a Broken card, reveal it, then put it in your hand.  
  "**Magic** was sooo much better with ante..."
 
 Layout: The subject has spikey hair, triangular lens sunglasses, a tiny bit of bling-bling, and headphones to his MP3 player. His shirt reads, "my rating &gt; yours". He has Lotus Petal, Necropotence, Ancient Den, and Hermit Druid amongst his pockets and hands. He has his passport visible and a laminated Pro Tour Competitor badge drapped around his neck.The card frame and llustration bleed like a Pro Player Card. There is a paperclipped news headline to the card that reads, "DCI Alert: Spike has been emergency Restricted in All Formats."
 
 **Izzet My Turn?!**  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Instant  
  During your draw step, if I am in your hand, you must reveal me saying, "Izzet My Turn?!"  
- When you have both ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif) in your mana pool and me in your hand, you must play me.  
+ When you have both ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) in your mana pool and me in your hand, you must play me.  
  Draw a card for each draw step that you revealed me from your hand.  
  "What a second, who's playing with who here?"
 
 Layout: This card is anthropomorphic; it is actually trying to cast itself despite the player being in control of it. It has bloodshot eyes, sweat beads, and clenched, straining teeth. It has cartoon-like hands and feet poking in. It is pushing aside two other barely visible cards (Electrolyze and Fire // Ice) in an effort to leap out of the player's hand onto the table. The edges are 'worn' from 'seeing too much play'. Has a typical Izzet watermark, but the dragon has ?! over its head instead of a crown.
 
 **Big Blind**  
-![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  All players play one hand of No-Limit Texas Hold 'em Poker using their life points as chips, your library as the shoe, the five colors of **Magic** as suits, and each card's converted mana cost as its rank. You are the dealer and the big blind is two life. Redeal any colorless cards. The winner gains the pot in life. Afterwards, shuffle all cards that were dealt during Big Blind back into your library.
 
 Layout: This card looks like a Queen of Spades with a pseudo-mirror-fold along the diagonal. The normal frame border is missing. The upper-right half shows Braids filling in as our Queen of Black, indicated as a 'Two of Black'. Jaya, upside-down at bottom-left, is our Queen of Red as a 'Two of Red'. Braids and Jaya are in equal emphasis, shooting each other a look. The title box appears both on the top half (Braids) and upside down on the bottom half (Jaya). The rest of the card info is centered along the diagonal. I've included a rough image.
 
 **Smith N. Wesson, Vigilante**  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  A Creature of whom *Legends* are told  
  2/3  
  Aliases: the Dwarf, the Rogue, the Assassin  
-![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Put six bullet counters on Smith N. Wessen, Vigilante if there are no bullet counters on him.  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif), remove a bullet counter from Smith, ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Smith deals 1 damage to target creature or player. Untap Smith.  
+![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Put six bullet counters on Smith N. Wessen, Vigilante if there are no bullet counters on him.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif), remove a bullet counter from Smith, ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Smith deals 1 damage to target creature or player. Untap Smith.  
  Whenever Smith deals damage to a creature, that creature falls to the ground in agonizing pain (turn it face down as a 2/2 creature).  
  "My bullets teach humility. My gun preaches justice."
 
@@ -404,7 +404,7 @@ Big Blind - (Audience) Almost cut for grokkability, but it nails its audience wi
 
 Smith N. Wesson, Vigilante - (Flavor) Breaks **Magic's** flavor rules for a true Alaborn gunslinger. Wow, his bullets HURT! I love this card.
 
-**Devin:** Nagle comes in with 8,4,6, a good array of scores. This week I found Big Blind a good design. Poker matches well to the attributes of Magic cards, and the games' cultures have run together in some areas. On Smith N. Wesson, I liked the flavor of "![6 Mana](http://archive.wizards.com/images/Symbols/Symbol_6_mana.gif),![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Reload 6 counters" and "![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif),use a counter: Ping something" a lot. I didn't understand why a creature hit with a bullet would turn into a morph though - the "agonizing pain" flavor was a miss for me. Overall, the card was neither a hit nor a miss for me. Spike Tourney Winner is a good example of a card that is kind of funny to read, but just plays horribly. Un-cards have to be played and have to be fun to play, and a one-per-deck ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) 5/6 with no other drawbacks is a bad idea even in silver-bordered world. Muscle Memory had the germ of a good idea, in a concentration style game, but the execution means that when you announce it your opponent could look and memorize everything, than guess them all correctly. If you shuffled the face-downs before guessing it would play a lot better. A slight miss for me. The draw trigger card did not seem very interesting to me, and was also a miss. With only one hit and three misses this week, this was a tough week for Nagle. 2 out of 10. 8,4,6,2=20 (2 this week). I'd love to see Nagle send in more 8's!
+**Devin:** Nagle comes in with 8,4,6, a good array of scores. This week I found Big Blind a good design. Poker matches well to the attributes of Magic cards, and the games' cultures have run together in some areas. On Smith N. Wesson, I liked the flavor of "![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif),![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Reload 6 counters" and "![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif),use a counter: Ping something" a lot. I didn't understand why a creature hit with a bullet would turn into a morph though - the "agonizing pain" flavor was a miss for me. Overall, the card was neither a hit nor a miss for me. Spike Tourney Winner is a good example of a card that is kind of funny to read, but just plays horribly. Un-cards have to be played and have to be fun to play, and a one-per-deck ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) 5/6 with no other drawbacks is a bad idea even in silver-bordered world. Muscle Memory had the germ of a good idea, in a concentration style game, but the execution means that when you announce it your opponent could look and memorize everything, than guess them all correctly. If you shuffled the face-downs before guessing it would play a lot better. A slight miss for me. The draw trigger card did not seem very interesting to me, and was also a miss. With only one hit and three misses this week, this was a tough week for Nagle. 2 out of 10. 8,4,6,2=20 (2 this week). I'd love to see Nagle send in more 8's!
 
 **Aaron:** Big Blind got a big LOL from me, and I'm not even a poker player. The mana cost of black and red was icing on the cake. There were a couple misses, though-Spike is so overpowered as to be lame, and Izzet My Turn?! feels too easily breakable-just play it in a mono-red deck with a handful of Coldsteel Hearts for the minimum blue mana requirement. Muscle Memory has promise, and Smith N. Wesson is a nice top-down card, although I hated the guns in *Portal: Second Age* so much that I'd be loathe to revisit them, even in parody. Kenneth was safely in my middle third this week.
 
@@ -412,16 +412,16 @@ Smith N. Wesson, Vigilante - (Flavor) Breaks **Magic's** flavor rules for a true
 
 **Mark:** Kenneth, I was a bit torn by your submission. On one hand, you clearly took my advice from last week to heart. I stressed you needed to work on your execution and you did. Pluses for that. On the other hand, I was less impressed with your overall work than I have been in other weeks. These cards seem like cards that could be in an *Un*-set, but not the ones that would be memorable. My favorite was Big Blind (something you don't know is that *Unglued II* had a card very similar to this, an artifact called Poker Table - if you've seen the dogs playing **Magic** art from the FNM version of Mise, this is the card it was commissioned for).
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearch_episode4b_picMain_en.jpg)
+![](https://i.ormos.uk/c8/bb/c8bb61212d544d4dd840840d48eea1f5ac02823956c9e3d4fa3f6d4dcc8ef834.jpg)
 
 Smith N. Wesson, Vigilante is about as flavorful as an *Un*-card can be. I wish the play value was as awesome as the way it's templated. Muscle Memory was very solid. I felt Spike, Tourney Winner was kind of obvious and not horribly original (note that it's the kind of card we might make, it just isn't a great audition design). Izzet My Turn? puzzles me because it seems like it's a card that wants to go in a deck that doesn't play red and blue, allowing you to splash the color right when you want to draw a large number of cards. The trick now is to get the two designers in you to make cards together.
 
 ### RYAN SUTHERLAND
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_ryan-sutherland_picMain_en.jpg)
+![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg)
 
 **Abyssal Datekeeper** (Rare)  
-![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature - Avatar  
  4/4  
  Flying  
@@ -432,7 +432,7 @@ Smith N. Wesson, Vigilante is about as flavorful as an *Un*-card can be. I wish 
 Abyssal Datekeeper's theme is the calendar, so I'd like Abyssal Datekeeper's art and layout to resemble a day calendar as much as possible. The picture itself should be a parody of the old Abyssal Gatekeeper but he should be attached to a giant Phyrexianesque calendar. He should be using one of his many arms to read a day planner. His power and toughness box should be changed to look like a day calendar entry. The flavor text should be written in like a note on a calendar page.
 
 **Izzet Roulette** (Online Rare)  
-![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Remove from the game a copy of a random instant or sorcery with converted mana cost X. At any time this game you may play that spell as though it was in your hand without paying its mana cost.  
  Buyback - Discard a basic land.  
@@ -441,7 +441,7 @@ Abyssal Datekeeper's theme is the calendar, so I'd like Abyssal Datekeeper's art
 I'd like this card to look like an ode to Niv-Mizzet himself much in the same style as the Izzet signet. Card frame should be sculpted for Niv's beauty. The art would have Niv Blindfolded casting a deadly spell on a poor Izzet goblin (Tik). In the background of the art I'd like to see a charred picture of Momir Vig's avatar, since it was obviously Niv's inspiration.
 
 **Unopposable Force** (Offline Rare)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature - Elemental  
  5/5  
  Unopposable Force may not be equipped.  
@@ -451,7 +451,7 @@ I'd like this card to look like an ode to Niv-Mizzet himself much in the same st
 Unopposable Force's picture should focus on a large elemental with fingers that do not have thumbs. The force should be trying to hold things but keep dropping them to the ground and right out of the card art, where they would be falling through the text box and an assortment of equipments would be littered on the bottom boarder including swords, Bonesplitters, Jittes, etc.
 
 **Graw, the Epistemophobe** (Online Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Legendary Creature - Cyclops  
  25/25  
  Graw, the Epistemophobe gets -1/-1 for each card in your library.  
@@ -460,7 +460,7 @@ Unopposable Force's picture should focus on a large elemental with fingers that 
 I'd like to see Graw coming out of his art box with a look of terror on his face looking at a wise looking wizard in the bottom corner of his art. The wizard himself should look fairly harmless and terribly dwarfed in comparison to the Cyclops but should be trying to instruct Graw with a blackboard. The comparisons between the two should be fairly reminiscent of an elephant and a mouse.
 
 **Token Victory**  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  Sorcery  
  Put a white and green enchantment token named "Token Victory" into play with  
  "At the beginning of your upkeep, if you control ten token permanents and no non-token permanents, you win the game."  
@@ -471,7 +471,7 @@ Token victory should look like a token and will also have loose change or beads 
 
 The major problem I had with *Unhinged* was that it was exclusively offline. I do the majority of my magic playing online, so I figured it was online player's turn. So I dub this week's submission Unline. I realized that an online only set would alienate offline players, so I came up with this solution: Have a core Unline set of 100 or so "core" cards that would be available offline and online. Then with 40 cards that would be offline only (Unopposable Force) and 40 online only (Roulette & Graw) you get the best of both worlds. Once I decided on this direction the ideas started pouring out, since there is so much untapped design space with online-only cards, especially Unline only. These cards are obviously only the tip of the proverbial ice berg, but I wanted to have some traditional Un-cards along with the new world.
 
-**Devin:** Sutherland has earned 10,7,8, our best array so far. This week was very disappointing. Token Victory was way too close to The Cheese Stands Alone. Unopposable Force was too similar to Gluetius Maximus, but plays much worse since it's a ![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) 5/5 - totally game-ruining if it doesn't trigger, and fairly game-ruining if it does trigger. I did enjoy the "can't be equipped" joke. Graw doesn't read well, and a reward for mostly decking yourself is fine, but this does not feel like a reward for decking yourself that makes sense. Abyssal Datekeeper was a little boring and didn't really do anything. Izzet Roulette is not a good implementation of Momir Vig's avatar, in that a random 3 mana creature almost always attacks and blocks, but there are tons of 3 mana spells that would do nothing, or that you'd never want to cast. In a pretty bizarre contrast to previous success, this submission was 5 misses this week. 2 out of 10. 10,7,8,2=27 (2 this week). This was troubling. Hopefully, Un-cards are just a weak spot.
+**Devin:** Sutherland has earned 10,7,8, our best array so far. This week was very disappointing. Token Victory was way too close to The Cheese Stands Alone. Unopposable Force was too similar to Gluetius Maximus, but plays much worse since it's a ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) 5/5 - totally game-ruining if it doesn't trigger, and fairly game-ruining if it does trigger. I did enjoy the "can't be equipped" joke. Graw doesn't read well, and a reward for mostly decking yourself is fine, but this does not feel like a reward for decking yourself that makes sense. Abyssal Datekeeper was a little boring and didn't really do anything. Izzet Roulette is not a good implementation of Momir Vig's avatar, in that a random 3 mana creature almost always attacks and blocks, but there are tons of 3 mana spells that would do nothing, or that you'd never want to cast. In a pretty bizarre contrast to previous success, this submission was 5 misses this week. 2 out of 10. 10,7,8,2=27 (2 this week). This was troubling. Hopefully, Un-cards are just a weak spot.
 
 **Aaron:** Ryan really fumbled this week. His two online cards don't begin to explore what could be done in an online-only card set. They are way, way too tame-I wanted to see more of the iceberg, as I've already seen the tip thanks to Vanguard Avatars like Akroma, Jaya Ballard, and Momir Vig. His three non-online cards weren't original enough to bail his submission out, putting Ryan surprisingly in my bottom third.
 
@@ -481,10 +481,10 @@ The major problem I had with *Unhinged* was that it was exclusively offline. I d
 
 ### SCOTT VAN ESSEN
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_scott-vanessen_picMain_en.jpg)
+![](https://i.ormos.uk/a0/37/a03717ebea4049ebddbeddbabba3335c2a190a95c3793cd0b51b431c3b7123d2.jpg)
 
 **Yank into the Void** (Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Instant  
  Remove target player from the game until end of turn. (While removed from the game, players may not lose life, be the target of spells or abilities, or be enchanted. They may not attack, block, play any spells or abilities, take any actions, or make any decisions).  
  "Have you been avoiding me?"
@@ -494,15 +494,15 @@ Card description:
 
 **Mind Trick** (Rare)  
  Enchantment  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif): Target opponent searches your library and chooses a card, then you may guess its converted mana cost. If you are right, put the card into your hand, otherwise remove it from the game. Then shuffle your library.  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif): Target opponent searches your library and chooses a card, then you may guess its converted mana cost. If you are right, put the card into your hand, otherwise remove it from the game. Then shuffle your library.  
  "Pick a card, any card"
 
 Card description:  
  The art shows two wizards. One has the confident air of someone who has just guessed right. The other is holding a card at arms length. He is cringing because the top half of the card is in the process of transforming into a full blown tidal kraken, in mid pounce. Scattered over the rest of the card, we see small cards, some face down, some face up; the detritus of incorrect guesses.
 
 **Turn of the seasons** (Rare)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Enchantment  
  CARDNAME comes into play with any orientation.  
  At the beginning of your upkeep, rotate CARDNAME one quarter turn clockwise to the next season.  
@@ -516,7 +516,7 @@ Card description:
  The top 30% of this card contains the title bar, type bar, and main text box, leaving a large square area below. Centered in this square is the card art, surrounded by four small text boxes containing the season specific rules. When a box is on top, its text is right side up. Seasons flow in their natural order. The art shows a fisheye view of a neutral outdoor scene with a continuum of seasons wrapping around, matching the seasonal rules boxes. In the art and on the card, we see woodland animals being born, frolicking, and then dying.
 
 **Psych** (Rare)  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Sorcery  
  You may play CARDNAME only if no opponents have played a spell since your last turn.  
  Look at target player's hand. You may play a non-land card in it without paying its mana cost.
@@ -525,14 +525,14 @@ Card description:
  The back of this card has the words "Go ahead, I double dare you." superimposed on a normal card back. On the front, the art shows a red mage with hands aflame as though he had started a spell, but decided to hold back. Before him, he sees an illusory blue/black mage threatening a counterspell. In reality, she is behind him siphoning a spell out of his head. The card looks as though a sticker is being peeled off revealing this card. Through the translucent back of the "sticker", we see that it is a counterspell called "Double Dare".
 
 Mark Rosewater (Rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Legendary Creature - Human Designer  
  2/2  
-![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Until end of turn, remove any keyword or phrase from the text of target permanent or spell.  
+![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Until end of turn, remove any keyword or phrase from the text of target permanent or spell.  
  "Elegance is the art of doing more with less"
 
 Card description:  
- The art shows Mark Rosewater seated at a desk. In front of him is a miniature Akroma firing a beam of magic energy. Mark is erasing the beam. On the wall behind him is a "to do" list. It has two items: "Destroy **Magic**" and "Save **Magic**". Beside him is a list of ideas, including "New card: Yawgmoth's Time Mox"\* and "Roseanne themed block". The text block has a number of additional abilities, including "flying", "first strike", "trample", and "![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Draw a card". All of them are readable but have been obviously crossed out or erased.
+ The art shows Mark Rosewater seated at a desk. In front of him is a miniature Akroma firing a beam of magic energy. Mark is erasing the beam. On the wall behind him is a "to do" list. It has two items: "Destroy **Magic**" and "Save **Magic**". Beside him is a list of ideas, including "New card: Yawgmoth's Time Mox"\* and "Roseanne themed block". The text block has a number of additional abilities, including "flying", "first strike", "trample", and "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Draw a card". All of them are readable but have been obviously crossed out or erased.
 
 I'm aiming for a range of out of the box designs. "Yank into the Void" and "Mind Trick" are just over the line. "Yank into the Void", much like "Mindslaver", could be printed in normal **Magic** with rule's support. "Mind Trick" is even closer, but with the exception of "Liar's Pendulum", guessing games seem to be taboo in normal **Magic**. "Turn of the Seasons" is simple, but devilish to represent normally. I hope "Mark Rosewater" is as open ended as "R&D's Secret Lair". "Psych" requires that the set contain at least one other card with the same back. One of them should be a counterspell called "Double Dare". "Yank into the Void" uses an "until end of turn" effect rather than an "at end of turn" trigger to avoid problems if the return effect is countered.
 
@@ -552,10 +552,10 @@ Yank Into the Void was my favorite and ironically Mark Rosewater (I did really l
 
 ### NOAH WEIL
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_noah-weil_picMain_en.jpg)
+![](https://i.ormos.uk/66/d5/66d5583324f2f1c62a7989204c4106f7494eace6b858c0f09e5f9e24aed76063.jpg)
 
 **Is it Show and Tell?** (rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Choose a card in your hand and place it on the table face down. Your opponent gets ten yes/no questions about the face down card, which you must answer truthfully. At the end of the questions if your opponent guesses the face down card correctly, put it in your graveyard. Otherwise you may play that card without paying its mana cost.  
 *In the next Limited Information: why you shouldn't play guessing games against people with Telepathy.*
@@ -563,7 +563,7 @@ Yank Into the Void was my favorite and ironically Mark Rosewater (I did really l
 Concept: Focus on an Orgg, sitting at a table counting on his (four) hands, looking befuddled and lost in contemplation. Encircling his head are floating symbols: Scimitar expansion, "?", "X"-mana, "?", "Black mana", a gumdrop. In the lower left corner of the text box is a picture of Ragamuffyn thinking (in a thought bubble) ?I'll never tell...?
 
 **Respectify** (rare)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Sorcery  
  Each player draws cards equal to the number of mulligans they've taken during the match. If instead during the match a player has audibly complained about luck, bad beats, ridiculous topdecks, or any other misfortunes that has happened to *every single player that's ever played the game*, then this card does nothing for them. Actually that player has to sacrifice a land, the whiner.  
 *Hear that? That's the sound of a classy tournament player. And crickets.*
@@ -571,7 +571,7 @@ Concept: Focus on an Orgg, sitting at a table counting on his (four) hands, look
 Concept: A player sitting on side of the table, looking purple in the face and ranting. He hasn't noticed his young opponent has replaced himself with a straw doll, and is off in the corner playing videogames. The young opponent has a little blood trickling down his ear.
 
 **Revenging Power Stakes** (rare)  
-![1 Mana](http://archive.wizards.com/images/Symbols/Symbol_1_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Sorcery  
  Engage target opponent in a contest of wits as you each search your libraries for a land, creature, or artifact and remove it from the game face down. The contest is decided by land beating artifact, artifact beating creature, and creature beating land.  
  Each player reveals their card at the same time. The winner of the contest draws three cards (*no one wins a tie)*.  
@@ -580,7 +580,7 @@ Concept: A player sitting on side of the table, looking purple in the face and r
 Concept: A gigantic coliseum/arena. In the middle are two minotaurs sitting at a table, each holding a fist or a hoof aloft. The arena is filled to the brim with screaming fans and monsters. In the bottom of the text box, Rock Lobster, Paper Tiger, and Scissors Lizard are lighting a menorah.
 
 **The Great Designer Besmirch** (rare)  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Creature- Judge Jury Executioner  
  2/2  
  Very Scary Fear (*This creature can only be blocked by two or more black and/or artifact creatures.)*  
@@ -590,7 +590,7 @@ Concept: A gigantic coliseum/arena. In the middle are two minotaurs sitting at a
 Concept: A smiling imp in a powdered wig holding a large set of scales. On one side, 3-4 obvious R&D members. On the other side is a teeming mass of **Magic** players overflowing their side of the scales. The R&D side is much heavier.
 
 **The Sky is Falling Again** (rare)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
  When you play The Sky is Falling Again, if it's the year 2055, everyone wins.  
  Otherwise, choose two: Counter target silver spell, or destroy target silver creature or sliver creature , or target player takes damage equal to the number of people watching your game, or put a 3/3 Pink Elephant into play, or all creatures target opponent controls can't do anything this turn (*anything includes everything)*.  
@@ -610,30 +610,30 @@ This was a fun challenge, perhaps too fun. I had lots of ideas for humor, my fav
 
 ### AARON WEINER
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_aaron-weiner_picMain_en.jpg)
+![](https://i.ormos.uk/8e/4b/8e4b3baedb0a3b1fb8f9fc5bd65fb2f1a131fc23397e49e7e060764f761755d1.jpg)
 
 ### UNPLUGGED!
 
 **Save Point** (rare)
 
 Paper version:  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Enchantment  
  When Save Point comes into play, record each player's life total.  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif), sacrifice Save Point: Return each player's life total to its recorded value. If a player no longer in the game gains a positive life total this way, that player may rejoin the game with a new hand of 7 cards.
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif), sacrifice Save Point: Return each player's life total to its recorded value. If a player no longer in the game gains a positive life total this way, that player may rejoin the game with a new hand of 7 cards.
 
 Online version:  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Enchantment  
  As Save Point comes into play, save the game state. *(This includes everything about the game. Players can't see information saved this way.)*  
-![3 Mana](http://archive.wizards.com/images/Symbols/Symbol_3_mana.gif): Return the game to its saved state, except this card is removed from the game.
+![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif): Return the game to its saved state, except this card is removed from the game.
 
 The art: A cursor selecting Reload Game from a computer game menu screen. The other options are New Game, Save Game, and Richard Proposes to Lily. There is a Shandalar screenshot in the background.
 
 **Jackie, Paper Fugitive** (paper rare, not sold online)
 
 Paper version:  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Legendary Creature-Human Rogue  
  5/1  
  When Jackie, Paper Fugitive comes into play, it deals 5 damage to target opponent.  
@@ -650,14 +650,14 @@ The online version can't be owned or put into decks. At the beginning of each pl
 **Bug** (rare)
 
 Paper version:  
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Creature-Insect  
  6/1  
  Whenever a player plays a spell or ability targeting Bug, that player must swat Bug within 5 seconds or it's countered. You may slide Bug around on the table to try to prevent this.  
 *I said make it into a FEATURE not a creature!-Richard Garfield*
 
 Online version  
-![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)  
+![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  Enchantment-Aura  
  Flash, Enchant spell *(Play this in response to the spell.)*  
  As Bug comes into play, choose a random instant or sorcery card in online **Magic**. Enchanted spell is now a copy of that card. *(If it is now a targeted spell with no legal targets chosen, it's countered on resolution.)*  
@@ -680,22 +680,22 @@ The paper version should look like a card does online: simply rendered, not the 
 **OH MY GOD!** (rare)
 
 Paper version:  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
  Instant  
- Gain 3 life. Draw 3 cards. Add ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) to your mana pool. OH MY GOD! deals 3 damage to target creature or player. Target creature gets +3/+3 until end of turn.  
+ Gain 3 life. Draw 3 cards. Add ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) to your mana pool. OH MY GOD! deals 3 damage to target creature or player. Target creature gets +3/+3 until end of turn.  
  At any time in a game with silver-bordered cards, you may reveal the top card of your library. If it's OH MY GOD!, you may play it this turn without paying its mana cost. Otherwise, you lose the game. *(Don't look at it. Just slam it.)*
 
 Online version:  
  \* \*  
  Instant  
  As OH MY GOD! is put into anywhere from your library, choose 2 different colors at random. OH MY GOD!'s mana cost becomes one of each of those colors.  
- If white was chosen, gain 3 life. Blue, draw 3 cards. Black, add ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif) to your mana pool. Red, OH MY GOD! deals 3 damage to target creature or player. Green, target creature gets +3/+3 until end of turn.
+ If white was chosen, gain 3 life. Blue, draw 3 cards. Black, add ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) to your mana pool. Red, OH MY GOD! deals 3 damage to target creature or player. Green, target creature gets +3/+3 until end of turn.
 
 The art: The head from Ancestral Recall, set against the background from Alpha Healing Salve's art, being hit by the Alpha Lightning Bolt and growing like the guy in 7th Edition Giant Growth, with the cold fire of Alpha Dark Ritual swirling around it.
 
 The online version during a game should look like this, or the equivalent, when drawn:  
  OH MY GOD! (rare)  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
  Instant  
  Gain 3 life. Draw 3 cards.  
  With no other text.
@@ -703,13 +703,13 @@ The online version during a game should look like this, or the equivalent, when 
 **Protection Racket** (rare)
 
 Paper version:  
-![2 Mana](http://archive.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment  
  At the beginning of your upkeep, each opponent chooses "Pay" or "Don't Pay." Gain 5 life for each opponent who chose "Pay." Double all life loss this turn by players who chose "Don't Pay."  
 *Nice lands you've got here. Be a shame if flaming rocks were to fall on them.*
 
 Online version:  
-![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)  
+![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  Enchantment  
  At the beginning of your upkeep, target opponent loses 1 life and you gain 1 life.  
  During games of Pong, your paddle is indestructible.  

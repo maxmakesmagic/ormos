@@ -63,32 +63,32 @@ render_recovery: []
 ---
 ### What are the biggest differences between individual Sealed and Team Sealed in *Return to Ravnica* block?
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/UnitedStates.jpg)  
+![](https://i.ormos.uk/21/c2/21c2f186578294434a96769a8a1a96d01385ec102d033b6d7fd2d5f8b2f86c92.jpg)  
 *Team United States* 
 
 Your decks wind up looking like draft decks. Really good draft decks. The format's a lot faster than individual Sealed so your curve is much more important. You also get so many gates that you can often build a really sick Five Color deck, with [Hold the Gates](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hold+the+Gates) and [Crackling Perimeter](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Perimeter) being awesome.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/England.jpg)  
+![](https://i.ormos.uk/f5/3d/f53d6a116d0f7d1a2d577018d6f6c0f828ee6fc9b011974efd313c8b37dbfc38.jpg)  
 *Team England* 
 
 It's much more important that you play all your best cards. In individual Sealed you'll often have to leave some bombs out of your deck because of mana concerns or a lack of playable cards in that color. In this, if more than three of your best cards aren't in your decks, then you ought to rebuild your decks.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Ireland.jpg)  
+![](https://i.ormos.uk/64/15/6415ca1cbf0cfbbc0b40691d080961c6e31326420cbeaeb433d8a34a5acf346b.jpg)  
 *Team Ireland* 
 
 On your own you just need to figure out which of your cards you're going to play, but in teams you have to figure out how where each card should go. Because of the mana fixing, you have so many options on how to spread your colors, and you have to do at least some overlapping. For example, in **Magic** 2014 you'd make a white deck, but here you can divide your white into aggro and control cards, and split them between decks that can better use each group.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Singapore.jpg)  
+![](https://i.ormos.uk/13/7f/137fd36ea692311b6a53ef22359229330e0469d46c8e550c670aebe11221fdc8.jpg)  
 *Team Singapore* 
 
 It's very messy. You have way more options and many different possible decks. It's most important to share your removal. Divide your colors so that every deck has some.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Australia.jpg)  
+![](https://i.ormos.uk/c1/ee/c1ee88d0c73405aeda29f64d5f74b97d5156da4c4620de1f90ba099e52fdb499.jpg)  
 *Team Australia* 
 
 It's most important to ensure that your decks are powerful and consistent. Don't be afraid to leave out your expensive bombs - the format is often too fast for them. For instance, we were able to build a very good 16 land Boros Aggro deck because we chose to leave out [Molten Primordial](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Primordial) and [Boros Battleshaper](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Battleshaper).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/Belgium.jpg)  
+![](https://i.ormos.uk/45/1b/451b21e773b5a1591eced04809833d8666348313d0095f37abd9275d962ea44e.jpg)  
 *Team Belgium* 
 
 In individual Sealed your deck is often dictated by your mana and your bombs, but that's not the case here. You can build your decks many different ways. In particular, it's important to wind up with three good decks. Sometimes the cards will try to tell you to make two insane decks and one not-so-good one, but that's a losing strategy.

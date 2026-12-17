@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)
 
   
 [Semifinal  
@@ -78,7 +78,7 @@ Joe Finkel
 Brian Kibler  
 (Wolf Run Ramp)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/final)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/final)
 
   
 [Finals  
@@ -97,7 +97,7 @@ The last time that Jon Finkel and Brian Kibler were in a Pro Tour Top 8 together
 
 More than a decade has passed since Chicago, and this time around Finkel and Kibler, two of the game's all time greats, are the juggernauts that nobody wants to face in the Top 8. And now, in the semifinals, the two juggernauts clash, in what is sure to be nothing short of epic.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_finkel_vs_kibler.jpg)
+![](https://i.ormos.uk/83/35/833545c4646eefc8a351089a9b7e6ca308fba4f17d75ee707f2df2029e44608e.jpg)
 
 *The two Pro Tour juggernauts clash in the semifinals.* 
 
@@ -113,7 +113,7 @@ Now out of counterspells, Finkel tapped out to cast a [Drogskol Captain](https:/
 
 Finkel had a [Dungeon Geists](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) to tap down his opponent's Titan, but a second [Inferno Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) made short work of the 3/3 flier.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_kibler2.jpg)
+![](https://i.ormos.uk/b3/95/b395fd16b53979e1c508f09e12b63c19f88da8906354390f6663e18fd908678d.jpg)
 
 *[Inferno Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) #2 smokes [Dungeon Geists](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists), freeing up his first titan for a big turn.* 
 
@@ -161,7 +161,7 @@ Even with things straightened out, Finkel still needed to deal with the [Inferno
 
 Finkel drew a [Ponder](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and immediately cast it. After doing some quick math, Finkel decided that the first three cards he saw weren't going to be enough, so he decided to shuffle his library in hopes of finding something better.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_finkel2.jpg)
+![](https://i.ormos.uk/46/c9/46c989848083e7667be0f1352122c5dd3586e9cb5522aef2ef37f5be296cf830.jpg)
 
 *The **Magic** legend contemplates what he needs to draw in order to pull out a victory.* 
 
@@ -185,7 +185,7 @@ Finkel was certainly gaining ground, but he still had a lot to overcome.
 
 When Huntmaster transformed into [Ravager of the Fells](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) which, along with an [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), allowed Kibler to take out the [Dungeon Geists](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists), it was clear that Finkel again needed to draw something good if he was going to take the third game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_finkel1.jpg)
+![](https://i.ormos.uk/7b/e0/7be0710a7057e7426460cc1e6ee39e1cf0b5aa2c5678d7d4fdeda0784a162176.jpg)
 
 *Finkel agonizes over what he needs to pull ahead.* 
 
@@ -211,7 +211,7 @@ Finkel's third turn [Lingering Souls](https://web.archive.org/web/20120212000000
 
 But when [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) got tapped down by a [Dungeon Geists](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists), and a [Huntmaster of the Fells](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) got outclassed by [Drogskol Captain](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) and a [Phantasmal Image](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) (that came into play as a [Drogskol Captain](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain)), suddenly Kibler was the one in need of a miracle to get himself back into the game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_kibler1.jpg)
+![](https://i.ormos.uk/6b/26/6b265ddd60f51a74a7e5b1c3fe1b5172f0636628e2322d8599d06b701864e122.jpg)
 
 *Down two games to one, Kibler needs a miracle from his deck if he wants to bring the match to a final game.* 
 
@@ -231,7 +231,7 @@ Game 5
 
 Finkel's first turn [Gitaxian Probe](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) revealed a hand of [Galvanic Blast](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast), [Combust](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combust), [Huntmaster of the Fells](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells), [Green Sun's Zenith](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith), and lands. And after a number of turns with no plays, Finkel got on the board with a [Lingering Souls](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), while Kibler pushed a [Huntmaster of the Fells](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) past a [Mana Leak](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) with [Autumn's Veil](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Autumn%27s+Veil).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/sf_finkel_vs_kibler2.jpg)
+![](https://i.ormos.uk/6c/ad/6cad439a1ff925987ea682684faadd5eed1b7fa22f25d5bd6721b3b6e3154165.jpg)
 
 *Kibler fires away with some Huntmasters while Finkel fills the skies with spirits in the exciting final game of the semifinals.* 
 

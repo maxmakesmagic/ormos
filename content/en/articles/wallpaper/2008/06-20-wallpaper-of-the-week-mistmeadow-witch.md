@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Greg Staples's **[Mistmeadow Witch](https://web.archive.org/web/20080620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Witch)** from the *Shadowmoor* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1616_pic1_en.jpg)
+![](https://i.ormos.uk/56/21/5621919f650a311a14685bd87574c0b25f201b0c3ed9f62d613690ed5f3066a3.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MistmeadowWitch_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MistmeadowWitch_1024x768.jpg)  

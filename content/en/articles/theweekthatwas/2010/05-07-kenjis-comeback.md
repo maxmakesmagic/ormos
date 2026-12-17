@@ -94,13 +94,13 @@ In [yesterday's Top Decks](https://web.archive.org/web/20100507000000/http://arc
 
 One event that was not included in Mike's wrap-up was a late-breaking Japanese PTQ that was won by one-time Player of the Year, future Hall of Fame contender, and one of **Magic**'s certifiable rock stars, Kenji Tsumura, who will be making a return to the Pro Tour in Amsterdam. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw89_kenji.jpg)
+![](https://i.ormos.uk/55/ec/55ecd05b0c609e7b0fa611ab454b0026ed5cde04197316ecf4d87007b3218c24.jpg)
 
 Kenji, who has six Pro Tour Top 8s and twelve Grand Prix Top 8s (with two wins), won't even be eligible for the Hall of Fame for another two seasons, but even if he never played on the Pro Tour again he would be a slam dunk on my ballot (along with his good friend Masashi Oiso). Kenji took time off from the Pro Tour to finish school, although that did not stop him from picking up his sixth Top 8 at [Worlds 2008](https://web.archive.org/web/20100507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome) post-retirement. Kenji played in [Grand Prix–Yokohama](https://web.archive.org/web/20100507000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpyok10/welcome) and announced his return to the Pro Tour with the intention of qualifying for San Juan. Kenji played in that Extended tournament with a creatureless blue-black control deck that featured [Night of Souls' Betrayal](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal) to deal with Thopter Depths decks and a removal package to deal with Zoo. Kenji squeaked into Day Two by winning his final match in extra turns—while placing a counter on his opponent's deck so he would not accidentally lose to a Pact in those extra turns—but fell short on Day Two. 
 
 Cut to the [Pro Tour–Amsterdam Qualifier season](https://web.archive.org/web/20100507000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-qualifiers) and the release of *Rise of Eldrazi*. Kenji was looking over the new set and evaluating the impact that the new cards would have on the Standard format.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw89_2Cards1.jpg)  
+![](https://i.ormos.uk/4c/e3/4ce3c39fd255212445621e780baa2bf8095de514fbb3f42ed4bb9d76b0f58788.jpg)  
 
 "Jund got [Sarkhan the Mad](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+the+Mad)—some of my friends said it's the best card in the mirror match and it is also good against [Polymorph](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph)," said Kenji of the format's most persistent deck. "[Wall of Omens](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) seems good for blue-white control but in my opinion, I don't like it because it can't stop [Putrid Leech](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech) and [Raging Ravine](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine)—which is the most important problem for blue-white."
 
@@ -187,7 +187,7 @@ In fact, Kenji took two shots at the PT invite last weekend, finishing third in 
 
 Kenji was familiar with the deck previous to the introduction of *Rise of Eldrazi*, but the additions of [Emrakul](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) and [Awakening Zone](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) pushed the deck over the top for him. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw89_emrakul.jpg)  
+![](https://i.ormos.uk/c9/d5/c9d5f48ff0b805c8d1ae42e145f5a9b0ae8c24fb406107cf456c7e326bc83fbc.jpg)  
 
 "There are only a few cards to remove [Emrakul](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) and I can counter those cards with [Negate](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s," he continued. "[Awakening Zone](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) is awesome. It gives me tokens for my [Polymorph](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph), give me a lot of mana and give me enough chump blockers. Sometimes I would lose some games after resolving my [Polymorph](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph). If my opponent has enough creatures to kill me, [Emrakul](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) or Iona cannot attack but [Awakening Zone](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) gives me a lot of chump blockers so finally I can move to attack—I think [Awakening Zone](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone) made this a tournament-level deck." 
 
@@ -205,11 +205,11 @@ One of the knocks against [Polymorph](https://web.archive.org/web/20100507000000
 
 I asked him about the story that was relayed to me by Mat Marr from Grand Prix–Yokohama about Kenji placing a counter on his opponent's deck so he would not forget to pay for his Pact as the elimination match was heading toward extra turns. In a competitive environment like a Grand Prix, players look for any edge, will good-naturedly fist-pump at an opponent's mulligan, and would happily take a free win from an operational lapse like forgetting to pay for a [Slaughter Pact](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) or [Pact of Negation](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation). 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw89_pact.jpg)  
+![](https://i.ormos.uk/6e/1e/6e1e8a12b2e7e05900fcd3afaabc2ed5cbff6a4c65516f4f28d9bdd9c8b8314c.jpg)  
 
 "It is true that I put a counter on his deck because that kind of win means nothing for me and I want to be Kai Budde," said Kenji, who was inspired by watching Kai win the first Pro Tour Kenji ever played in. "I just want to be strong. I don't need a win by luck. If was I playing against LSV or Tomoharu Saito, I would feel it is a good challenge and a good chance to beat the best player in the world. If I lose normally I can think, 'Sure, he is the best' and enjoy the game but if I lose by such a foolish thing like forgetting to pay for Pacts—can you feel good about that?" 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw89_kenji2.jpg)
+![](https://i.ormos.uk/c1/e9/c1e995fbad1072094f48323516cff41b7eda57eb9acef3831eb02d18141d4e09.jpg)
 
 Despite his amazing career Kenji does not view himself as an elite player like Kai. He does recognize that he is well-regarded by the **Magic** community and would never want to tarnish that reputation. 
 
@@ -516,4 +516,4 @@ In California Matt Sperling riffed off of a winning list from a German National 
 
 If you have not already bookmarked the [deck lists page](https://web.archive.org/web/20100507000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/decklists) in the Event Coverage section, you should do so now. You will find deck lists from National Qualifiers, PTQs, and all sorts of online events. It is an amazing resource for anyone trying to qualify for the Pro Tour, attend their National Championships, or just trying to win the foil [Cloudpost](https://web.archive.org/web/20100507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) being given away this month at [Friday Night **Magic**](https://web.archive.org/web/20100507000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/fnm). 
 
-![](http://archive.wizards.com/mtg/images/daily/events/fnm/fnm_may10_300.jpg)
+![](https://i.ormos.uk/ec/df/ecdf7fd02a655bcd25782432bafb34ea217be770b6ed07c075f95cb6f9c0afde.jpg)

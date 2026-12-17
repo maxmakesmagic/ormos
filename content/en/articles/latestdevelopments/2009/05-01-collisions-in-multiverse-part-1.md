@@ -85,7 +85,7 @@ A*lara Reborn* tells the story of Alara's five shards colliding and the disastro
 
 [Stormcaller's Boon](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormcaller%27s+Boon)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_boonArt.jpg)  
+![](https://i.ormos.uk/e7/1a/e71a9368d8ef7bf6a53ad3c3a62eb9a1c89f518d588202c140b8b36dbc0a01ae.jpg)  
 
 As we go along, I'll introduce everyone in the comments to you. Here, "AJ" is Great Designer Search winner and *Alara Reborn* developer Alexis Janson, "MP" is *Alara Reborn* lead developer Matt Place, "Del" is **Magic** editor Del Laugel, and I am "TML." "Spin" is the playtest name for cascade.
 
@@ -106,7 +106,7 @@ In the end, we decided to change the individual cascade cards to make them feel 
 
 [Talon Trooper](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+Trooper)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_talonArt.jpg)  
+![](https://i.ormos.uk/c0/75/c07536e61b848937da51c410ba4447f49774e28db46b2edb716fa2df274a2e23.jpg)  
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talon+Trooper)](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+Trooper)
 
@@ -121,7 +121,7 @@ Exchanges like this make me love working here a little bit more every time I rea
 
 [Architects of Will](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Architects+of+Will)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_willArt.jpg)  
+![](https://i.ormos.uk/e1/33/e133ad0aaa77cfb9eb00fdeaed87d8f51e4a3470064b37b51f97dd4c56914015.jpg)  
 
 [Sage Owl](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl) is a card that we debate endlessly in the Pit. Is it for Timmy or Spike? Is it a casual card? What does casual even mean in that question? We know definitively that new players enjoy casting [Sage Owl](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl), and we also know that rearranging the top cards of an opponent's library is something that griefers love to do. [Architects of Will](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Architects+of+Will) is fascinating to me in that it can do both of those things, and its comment field is very interesting to me in hindsight. Here, "BR" is Wizards of the Coast Vice President of Ramp;D Bill Rose, and "AF" is Director of **Magic** Ramp;D Aaron Forsythe.
 
@@ -139,7 +139,7 @@ After plenty of playtest drafts with [Architects of Will](https://web.archive.or
 
 [Singe-Mind Ogre](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singe-Mind+Ogre)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_singeArt.jpg)  
+![](https://i.ormos.uk/89/4a/894acaa8ea11869928dbb8dfc5df1aceca9a83990351471f7f70eea55eaa458b.jpg)  
 
 The Tuesday **Magic** meeting that happens right after lunch is usually the one time each week when all of **Magic** Ramp;D comes together. We often use it to talk about big picture issues like I talked about in [this article](https://web.archive.org/web/20090501000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/27). A few times a year, we use that Tuesday meeting for what we call "The Slideshow." At this event, we go card-by-card through a set that we are about to hand off to production. The slideshow often feels like a big party because we are celebrating the results of months of hard work. However, it also allows us to make a final check on the cards. Each slideshow usually results in a few cards changing in small ways, and [Singe-Mind Ogre](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singe-Mind+Ogre) was one such card.
 
@@ -155,7 +155,7 @@ When the slideshow was complete, the developers convened in the Pit. We had alre
 
 [Rhox Brute](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Brute)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_bruteArt.jpg)  
+![](https://i.ormos.uk/33/2d/332df68e79b7afde17d4c62868a6464ab24c2689f0c3714a4aadda0853b35613.jpg)  
 
 This card was called "Square" in playtesting, and I drew a single square in the empty art box of each playtest copy I ever played with. I am sad that my collection of amusing playtest cards does not contain a Square with my own original art.
 
@@ -165,7 +165,7 @@ This card was called "Square" in playtesting, and I drew a single square in the 
 
 [Leonin Armorguard](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Armorguard)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_armorguardArt.jpg)  
+![](https://i.ormos.uk/96/bb/96bb8efaa4b09b3c133e1afafc706cef43e0f207869a98da28806f5015d78755.jpg)  
 
 Developers care first and foremost that a card set is fun to play with. However, we also try to make sure that each card's concept, which includes the art and tentative name, matches its mechanic. We do our very best to avoid last-minute creative problems like what happened with [Singe-Mind Ogre](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singe-Mind+Ogre). Sometimes we're not sure if a card concept makes sense with a mechanic, so we ask creative to let us know if a card's mechanic and concept match. Thanks to Multiverse, many of these discussions are recorded for posterity. For example, here are the development comments from [Leonin Armorguard](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Armorguard). The card was playtesting wonderfully, but a sketch of the card's art prompted me to question our mechanic.
 
@@ -183,7 +183,7 @@ Savor the Flavor columnist Doug Beyer's amused comments here made it clear that 
 
 [Arsenal Thresher](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arsenal+Thresher)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_thresherArt.jpg)  
+![](https://i.ormos.uk/89/c2/89c234002d747d46cda47ec8515b7859fcb7c7fce76c4de8c0387db6943979c4.jpg)  
 
 One part of the developers' job is to identify things that make games unfun because they are too powerful. However, another important part of our job is to protect things that are both fun and powerful at a reasonable level. We often use Multiverse to let each other know about cards that are especially fun so that they can be protected. 
 
@@ -200,7 +200,7 @@ Lead developers of sets are always happy to hear positive feedback about their c
 
 [Zealous Persecution](https://web.archive.org/web/20090501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Persecution)
 
-![](http://wizards.com//mtg/images/daily/ld/ld36_zt.jpg)  
+![](https://i.ormos.uk/e1/63/e16354ffe147655207a0745d69d5de01982304dc2ec5d86bf7125f892ff3df31.jpg)  
 
 Unfortunately, I'm out of time, and I only got through the commons. I'll do another column going through fun comments from the rest of the cards sometime soon. I'm proud of the work that everyone in **Magic** Ramp;D did on *Alara Reborn*. This weekend local stores all around the world are holding *Alara Reborn* Launch Parties, which are your first chance to buy *Alara Reborn* cards. (Usually these start on Friday, but this time they started on Thursday due to the May Day holiday.) Find one near you [here](https://web.archive.org/web/20090501000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtgcom/events/releases)!
 
@@ -213,4 +213,4 @@ This Week's Poll
 <table><tbody><tr><td><div><b>Are you attending, or have you attended, an <i>Alara Reborn</i> Launch Party this weekend?</b>YesNo</div></td></tr></tbody></table>
 
   
-[![](http://wizards.com//mtg/images/daily/ads/ARB_ArticleBanner_Launch2.jpg)](https://web.archive.org/web/20090501000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)
+[![](https://i.ormos.uk/b1/aa/b1aa6266a659fa922bf3d12e2d3ce18ab26091f50fe98d98e2e8776e53ca29d7.jpg)](https://web.archive.org/web/20090501000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

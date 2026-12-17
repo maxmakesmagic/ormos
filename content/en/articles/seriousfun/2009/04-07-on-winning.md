@@ -85,7 +85,7 @@ render_recovery:
 ---
 Nicol Bolas is impressive by any measure. As an [Elder Dragon Legend](https://web.archive.org/web/20090407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Dragon+Legend), he was easily the best of his brethren, slamming hands into the graveyard with ease. As a [planeswalker](https://web.archive.org/web/20090407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=planeswalker), he is truly formidable, offering tremendous board control, a punishing ultimate, and a huge 8 loyalty out of the gate if you immediately use his +3 ability. He remedies Grixis's lack of a planeswalker in spectacular fashion.
 
-![](http://wizards.com//mtg/images/daily/sf/sf33_cross1.jpg)  
+![](https://i.ormos.uk/ad/5b/ad5b526f68ffe63d09e09cdd0185f9487d7493fb8376d9deb6e3d8f4dbe60d0a.jpg)  
 
 As interesting as both Nicol Bolas cards are, there's not much I can add to the discussion. Both Bolases are big, expensive, and nasty. Both are black-blue-red. You already know what sort of deck to put them in. You already know broadly what to do with them once they're in play. They're awesome, intimidating, and, as far as casual deck-building goes, almost entirely straightforward. If you've got 'em, play 'em—you don't need me to tell you that.
 

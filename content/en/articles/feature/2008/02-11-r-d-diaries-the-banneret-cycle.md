@@ -319,7 +319,7 @@ Maybe now you're intrigued.
 
 But not so intrigued you forget to check out your rare:
 
-<figure class="card-frame"><a><img alt="Vengeful Firebrand" src="http://wizards.com/global/images/magic/general/Vengeful_Firebrand.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Vengeful Firebrand" src="https://i.ormos.uk/8d/45/8d454571e3ea65dd8fb7232108e650f965cf10139758a81739cd0cd6ce2c90d8.jpg"></a></figure>
 
 Score!
 

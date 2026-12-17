@@ -197,7 +197,7 @@ Why? Because I knew it was what my audience wanted. My job as a magician was to 
 
 My pick for *Ravnica* block was me taking this idea to the extreme.
 
-![Doubling Season](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)
+![Doubling Season](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)
 
   
 

@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -90,7 +90,7 @@ Bruce Pai
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm15)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm15)
 
   
 [Matthew Costa  
@@ -108,7 +108,7 @@ In Juza's words, Stanislav Cifka is "running so hot this tournament". Despite ac
 
 His opponent this round is Bruce Pai, from Chinese Taipei. Pai has had almost as successful a run here at Pro Tour *Return to Ravnica*. He has had only one loss and one draw so far in this tournament. Now it is up to him to take his Jund deck up against the only remaining undefeated player and knock him from his pedestal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r14_sifka_pai.jpg)
+![](https://i.ormos.uk/88/d1/88d1ab1db1c73954714cef1b5983dc0e6e8d74df005c27a351959189881b1a19.jpg)
 
 *Stanislav is looking to keep serving up beats with Second Breakfast, his brutal and undefeated [Second Sunrise](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) deck. His opponent, Bruce Pai, is hoping to finally crack his opponent's winning streak.* 
 
@@ -120,7 +120,7 @@ Cifka's Bloom ticked down to one counter left. He played and sacrificed a [Misty
 
 The Bloom hit the table. Cifka began his combo. First, he used a [Ghost Quarter](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) to kill his own [Island](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), placing two lands into the graveyard to increase his mana when they came back from the graveyard. He sacrificed his [Chromatic Sphere](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) for mana and used [Reshape](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) to sacrifice his [Elsewhere Flask](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) for a [Lotus Bloom](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), which he also sacrificed for mana. He then played a second [Ghost Quarter](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) and replaced one more of his [Island](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s. With that done, and his graveyard full for the initial burst, he cast [Second Sunrise](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise), returning the four lands and all of the artifacts to play. He once again began replacing his own lands with [Ghost Quarter](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter), fetching a [Plains](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and an [Island](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). He used another [Reshape](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) to turn the [Elsewhere Flask](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) into a [Lotus Bloom](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). At this point, he began to sacrifice all of his artifacts for mana, eventually hitting six white and one blue mana before casting a second [Second Sunrise](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r14_sunrise.jpg)
+![](https://i.ormos.uk/c1/f5/c1f547aab622f5257c7235306674a0795f6bca2281024483e615c2031012ab9c.jpg)
 
 *And it begins.* 
 
@@ -136,7 +136,7 @@ Every deck in Modern has a method of dealing with graveyard recursion, either be
 
 Pai chose to go first, this time keeping his initial hand. Cifka had a [Leyline of Sanctity](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity) to protect himself before the game began, ensuring that he would be safe from the player-targeted effects from Pai's deck. Again, Cifka began setting up his big turn on the very first one, using a [Sleight of Hand](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand) to search up a [Lotus Bloom](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), immediately suspending it. Pai's open was a little more aggressive than the last, this time using a [Tarmogoyf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) to beat down instead of the [Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). A [Kitchen Finks](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) added two points of meaningless life, but three power of meaningful attacker to the table. Cifka continued digging, using a [Serum Visions](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) to sift before adding a [Chromatic Star](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) and a [Conjurer's Bauble](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble) to his side before Reshaping for a [Lotus Bloom](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and passing the turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r14_sifka.jpg)
+![](https://i.ormos.uk/ce/8d/ce8d10f25060a101c8d33a3b198419944b227121d44e6a0efc9621969d830ac3.jpg)
 
 *Cifka's combos have been crushing opponents all weekend.* 
 

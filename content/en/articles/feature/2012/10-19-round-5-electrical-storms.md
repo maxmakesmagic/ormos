@@ -74,7 +74,7 @@ At least that gives you incentive to win...
 
 Apparently, Gaudenis Vidugiris and Shiels had used that incentive well, jumping out to quick 3-1 records. Both American players have great resumes, with a title at Grand Prix Dallas/Ft. Worth for Shiels and three titles for Vidugiris, in addition to a second place finish at Pro Tour *Dark Ascension*. Vidugiris had the advantage of preparing for this tournament as a member of team SCG Black, with the likes of Hall of Famers Jon Finkel, Gabriel Nassif, and Jelger Wiegersma; brewer extraordinaire Sam Black; and Grand Prix San Jose winners Matt Sperling and Paul Rietzl.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r5_shiels_vidugiris.jpg)
+![](https://i.ormos.uk/c1/9f/c19fd04e6f11c8423704484a47b7713853b1088b6d0b473364c4d2eb1e68ebb1.jpg)
 
 *David Shiels was happy to land himself in a comfortable chair for the fifth round. Gaudenis Vidugiris was looking to kick him out of that chair as quickly as possible.* 
 
@@ -86,7 +86,7 @@ Shiels started the first game off down a card on the draw.
 
 "Not very exciting," Shiels admitted as he fanned a hand with [Snapcaster Mage](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Mystic Gate](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Gate), two [Island](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, and two [Celestial Colonnade](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade). "I have been second guessing my keep this whole time."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r5_vidugiris.jpg)
+![](https://i.ormos.uk/3a/43/3a4356569b3c238c398d6a46d803921fe5ca4e51e15e66261501ea1c501eaf08.jpg)
 
 *Vidugiris leans over to see what his [Gitaxian Probe](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) has revealed to him.* 
 
@@ -134,7 +134,7 @@ He knew he was in dire straits. By the time Vidugiris hit the second [Pyromancer
 
 "I'm not quite dead yet," Shiels figured aloud. "I'm probably less than 5% to win this game, but if the [Grapeshot](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) is one of the last two cards in your library, I'm still alive."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r5_shiels.jpg)
+![](https://i.ormos.uk/5e/38/5e38a4de7c52f5359cdcf0d69eb3c90b8cfa23476ac6756f0c8bf4df9ae23e92.jpg)
 
 *Shiels checks to see if there is some hope that he can weather the storm.* 
 

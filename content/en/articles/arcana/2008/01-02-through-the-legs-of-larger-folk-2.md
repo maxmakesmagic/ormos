@@ -69,7 +69,7 @@ The first kithkin in **Magic**, [Amrou Kithkin](https://web.archive.org/web/2008
 
 This established a pattern of kithkin being unaffected by "big stuff." *Future Sight's* [Mistmeadow Skulk](https://web.archive.org/web/20080102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Skulk) has a new look at that same flavor, with its protection from high converted mana costs. 
 
-![Mistmeadow Skulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistmeadow+Skulk)
+![Mistmeadow Skulk](https://i.ormos.uk/80/a5/80a5a8955b34d125ade8a7d8ea3bf531c91693f4ed566813ce3de3cb24787c17.jpg)
 
 In *Lorwyn*, the kithkin legend Gaddock Teeg also captures some of that flavor, and puts an exclamation point on it—he makes it impossible to cast noncreature spells with high mana costs at all!
 

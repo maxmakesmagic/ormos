@@ -166,7 +166,7 @@ Cycling is a modular mechanic. If you like any random cycling card you can just 
 
 That thought led directly to this card:
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
 Usually, a good sign that you are expanding into interesting territory is that the new cards make the player want to build a different kind of deck with the mechanic than he or she did with the old cards. This both expands how the mechanic will get used and helps with the perception that the mechanic has changed in a fundamental way.
 

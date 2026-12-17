@@ -145,7 +145,7 @@ And that is why the Izzet cards in *Guildpact* were designed that way.
 
 Finally, a few pop culture references to add the dash of controversy that I enjoy in many of my columns:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr217_picMain_en.jpg)
+![](https://i.ormos.uk/2c/21/2c21c274d2744e58dde59554f4f535f2828a3d28cde4639de4af08ae19306f39.jpg)
 
 **Doc Brown (from *Back to the Future*)** - Inventors in general (and the absent-minded professor archetype in particular) fall into the Red/Blue camp. Doc Brown shows all the signs of Red/Blue. He's a thinker and a scientist, yet highly prone to emotional outbursts. His greatest invention, the time flux capacitor, was the result of a burst of impulse.
 

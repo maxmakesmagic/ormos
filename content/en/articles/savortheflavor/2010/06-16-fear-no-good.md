@@ -85,7 +85,7 @@ Listen. I know what you're going through. I know how hard it can be, all those f
 
 Take heart. You're not alone. You're an *archenemy*, and you deserve victory far more than any of those nearsighted chicken-brains.
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_logo.jpg)  
+![](https://i.ormos.uk/19/49/19498d7abbb7825940b4d510592087c292f0c50d3146c85082f8d260d9ad1049.jpg)  
 
 You're already on the right path. You know in your gut what it will take to bring your utter supremacy to fruition. You just need a bit of guidance. That we can provide.
 
@@ -101,7 +101,7 @@ The villain holds a special place in our cultural consciousness. He or she has a
 
 The names of *Archenemy* schemes build on this cultural expectation. When the *Archenemy* design team devised these special scheme cards, Creative team manager Brady Dommermuth began concepting the cards with placeholder names like "This Is But a Taste" (later called "Behold the Power of Destruction") and "Look Skyward and Despair" (that one—well that one made it all the way to print). We found that the over-the-top villainous feel of these card names was infectious; playtesters in the villain seat were gleefully intoning the placeholder names as they flipped over their scheme cards. That naming style added another dimension to the already (from the heroes' perspective) dread-inducing experience of witnessing the schemes going off, and served to conjure a tone and flavor that helped define *Archenemy*. That's basically my favorite thing in the world: flavor that perceptibly adds fun to gameplay while giving the cards a unifying, characteristic feel. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_pathetic.jpg)
+![](https://i.ormos.uk/66/fc/66fc9923e19c7cb13ef3812aac5f74e92165be80cfd491e939fddbc6c83c6249.jpg)
 
 Dance, Pathetic Marionette | Illustration by [Steve Prescott](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Bsteve%5D+%5Bprescott%5D)
 
@@ -123,7 +123,7 @@ Monologuin'
 
 As you'll see at the [Release Events](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts), the first-person, directed-at-the-hapless-heroes tone of the scheme names spills over into the tone of *Archenemy* flavor text. After a bit of the flavor text was in place, we decided that *every* piece should be a quote from the perspective of the archenemy, as if they were all taken from an extended evil-doer's diatribe that was spread across the scheme cards. Villains *love* diatribes.
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_dragon.jpg)
+![](https://i.ormos.uk/4b/d4/4bd4f560954619f2a09c57c115f9560eaba96771ec05c56146962a78b4de4a08.jpg)
 
 My Crushing Masterstroke | Illustration by [Alex Horley-Orlandelli](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Balex%5D+%5Bhorley-orlandelli%5D)
 
@@ -135,7 +135,7 @@ The Undepicted Villain
 
 The art of *Archenemy* schemes is vertically-aligned, sort of like creature tokens or Planeswalker cards, with some fancy transparency in the frame, like the Eldrazi cards. Many of the schemes show heroic mages being the victims of some horrible effect, which is only proper—schemes very often victimize the heroes. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_display.jpg)
+![](https://i.ormos.uk/2a/65/2a65e81340a13932debf4393607f8efe61f095314f773b702c56284882be66de.jpg)
 
 A Display of My Dark Power | Illustration by [Jim Nelson](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Bjim%5D+%5Bnelson%5D)
 
@@ -152,7 +152,7 @@ Assemble the Doomsday Machine
 
 As you pick up [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/462), you'll become a visionary (not "mad"—we villains don't use that word) artificer obsessed with constructing a vast device with many artifact components. Your magical arsenal is thick with artifacts that combine in devastating ways and clockwork contrivances that will keep you alive until your doomsday machine is complete. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_nothing.jpg)
+![](https://i.ormos.uk/a9/08/a90816340bad80c1fe65c8f952a0adb847d02bbb75d0818ff7c5631d577d959a.jpg)
 
 Nothing Can Stop Me Now | Illustration by [Jesper Ejsing](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Bjesper%5D+%5Bejsing%5D)
 
@@ -162,7 +162,7 @@ Bring About the Undead Apocalypse
 
 Shuffle up [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/464) to become a devilishly ambitious (again, not "mad") necromancer who seeks to rule by the power of undeath. Your deck is Zombies, reanimation spells, massive monsters to revive from the grave, and a host of other socially-repugnant methods of triumph, and your game plan is to overrun the world of the living with your undead creations.
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_rotted.jpg)
+![](https://i.ormos.uk/8d/54/8d542d1a5342b45f2ce68cc7257cb737205803c8518c09f301282203beb46d77.jpg)
 
 Rotted Ones, Lay Siege | Illustration by [Steve Prescott](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Bsteve%5D+%5Bprescott%5D)
 
@@ -172,7 +172,7 @@ Trample Civilization Underfoot
 
 For [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/467), you take on the role of a wild, instinct-driven (for the last time, you are not "mad"!) druid bent on ripping down the dismal overindulgences of "civilized" life. Your deck is monstrous Beasts, Elementals, Treefolk, and like-minded Shamans who form your natural army, alongside a grimoire full of spells that let you rise up and punish civilization for its excesses. And what better way to punish society than to stomp hoof-marks into its collective face?
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_verySoil.jpg)
+![](https://i.ormos.uk/90/b7/90b7fa3783dcff0bb583ec197725ddcdeebabb6f2af88e8a8774f50a40df3cc0.jpg)
 
 The Very Soil Shall Shake | Illustration by [Val Mayerik](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Bval%5D+%5Bmayerik%5D)
 
@@ -182,11 +182,11 @@ Scorch the World with Dragonfire
 
 Truth be told, the world is pitifully underscorched. Fortunately there's [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/469)—your means to wreak dragon-based mayhem. Here you play the role of a passionate (okay, fine, *mad*) Dragon Master (meaning either that you're a master *of* dragons or that you're a masterful *dragon*—up to you) with a very easy-to-understand yet hard-to-stop game plan. Your playbook is essentially this: 
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_note.jpg)  
+![](https://i.ormos.uk/52/51/52510467da2882368163cc51596a02a6cdf854e5e9b82253e39c7bbe20a6642c.jpg)  
 
 The art of "Scorch the World with Dragonfire" depicts—you guessed it—weasels. Skyfull after skyfull of fire-breathing ... weasels ... Look, just see Rule One.
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_look.jpg)
+![](https://i.ormos.uk/67/28/672883e3203cbb1261f303c9ab4b8c4563b937d0782734aaeb3cfc2638d89e06.jpg)
 
 Look Skyward and Despair | Illustration by [Todd Lockwood](https://web.archive.org/web/20100616000000/http://gatherer.wizards.com/pages/search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5Btodd%5D+%5Blockwood%5D)
 
@@ -209,7 +209,7 @@ Letter of the Week
 >  Sincerely,  
 >  -Brandon
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_smite.jpg)  
+![](https://i.ormos.uk/bc/b4/bcb41bb982e4a5d924c6fc4bb2b14999b7e1804c30afaf1d4d0925e19e287d92.jpg)  
 
 Thanks for your question, Brandon, and welcome back. Here's an unreleased passage from the kor section of the *Zendikar* style guide, which should enlighten you about the *Rise of the Eldrazi* printing of [Smite](https://web.archive.org/web/20100616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite):
 
@@ -217,7 +217,7 @@ Thanks for your question, Brandon, and welcome back. Here's an unreleased passag
 
 That was fun. Let's do another, shall we?
 
-![](http://wizards.com//mtg/images/daily/stf/stf95_book.jpg)
+![](https://i.ormos.uk/b2/99/b299d333dd8577a94c1a8d5fdc8ef62491bd12519e35bfdac756c27c4e8ad007.jpg)
 
 > Dear Doug Beyer,  
 >  Regarding your article: [Frakkin' Zounds](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/19)
@@ -235,4 +235,4 @@ Awesome example, thanks Zach! I've received fun (and sometimes eye-poppingly vul
 
 See you next week!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/archenemyBannerWednesday.jpg)](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts)
+[![](https://i.ormos.uk/91/5b/915bbb81491a1f2c772282e10963f0d5808521a837bd76b8843b3f07d9f5869c.jpg)](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts)

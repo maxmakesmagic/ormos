@@ -138,7 +138,7 @@ How would **Magic** be different if Ancestral Recall were called "Ancestral Memo
 
 You remember Demonic Attorney, right? It looks like this:
 
- ![Demonic Attorney](http://www.wizards.com/global/images/magic/general/Demonic_Attorney.jpg) 
+ ![Demonic Attorney](https://i.ormos.uk/86/00/8600bfce41f7a0830fedf9522d249223aa4833365df1c0615a65262c292a8076.jpg) 
 
 Technically, this is part of one of the few first-turn kills in Alpha (Swamp, Black Lotus, Demonic Attorney, opponent concedes rather than ante another card—okay, it's a bit of a cheat) but the really interesting part is the sentence that got cut from the playtest card. "The game will now count double" didn't really mean anything back before a "match" was defined as "best two out of three games," but it would be fascinating now!
 

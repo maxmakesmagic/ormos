@@ -133,7 +133,7 @@ The chat field can now be expanded to show several rows of text, and performance
 
 ### The Road to One Client
 
-![Parallel Thoughts](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallel+Thoughts)
+![Parallel Thoughts](https://i.ormos.uk/32/fb/32fbf75ed3094ec44a93ee8b3463f9f2452b038fa5c2432ac7dcc6785464648b.jpg)
 
   
 

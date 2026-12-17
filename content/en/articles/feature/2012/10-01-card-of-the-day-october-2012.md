@@ -85,7 +85,7 @@ render_recovery: []
 
 **[Batterhorn](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterhorn)** – *Return to Ravnica* common. [Batterhorn](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterhorn) is kind of the Ravnican version of the phrase "A bull in a china shop." It's risky to have open-market bazaars when there are giant monsters wandering around the city.
 
-![Haunted Crossroads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunted+Crossroads)
+![Haunted Crossroads](https://i.ormos.uk/9a/73/9a7338bf02cb9aeb7f99476e9eef90fbeee092984068509a634deda3205b572b.jpg)
 
 **[Haunted Crossroads](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Crossroads)** – *Mercadian Masques* uncommon. Traditionally, burying someone at a crossroads is supposed to keep them from rising from the grave. With [Haunted Crossroads](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Crossroads), that's been turned on its head. Which is actually another traditional way to keep people from rising from the grave!
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)** – *Mirrodin* common. You think you're good at making decks? Mark Gottlieb once spent [an entire column](https://web.archive.org/web/20121001000000/https://magic.wizards.com/en/articles/archive/impudence-2004-04-08) making decks that made good use of [Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)!
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 **[Hideous Laughter](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter)** – *Champions of Kamigawa* uncommon. If you've ever wanted to see what it would look like if several ratfolk were driven mad by magic laughter, look no further than [Hideous Laughter](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter).
 
@@ -137,7 +137,7 @@ render_recovery: []
 
 **[Captain Sisay](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25976)** – *Invasion* rare. Sisay was the original captain of the *Weatherlight*, but when she was abducted by Volrath, Gerrard took over the ship to lead the crew on a rescue mission. These events formed the basis of the *Weatherlight* saga.
 
-![Seed Spark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seed+Spark)
+![Seed Spark](https://i.ormos.uk/9a/6b/9a6b5785c25624b44063a60ed81054f97164c2b26607f4888e176a5c93e2e1d2.jpg)
 
 **[Seed Spark](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+Spark)** – *Ravnica: City of Guilds* uncommon. [Seed Spark](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+Spark) originally gave its caster X tokens, where X was the converted mana cost of the artifact or enchantment it destroyed. This turned out to be so good that people were afraid to play artifacts at all, so it was toned down a little.
 

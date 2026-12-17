@@ -105,7 +105,7 @@ Why is it called milling? Well, now we get to peek behind the scenes of **Magic*
 
 The first card to "mill" was an artifact from *Antiquities*:
 
-![Millstone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Millstone)
+![Millstone](https://i.ormos.uk/17/20/1720a3f7005968c890b719c795ed625ee91dc5ab7fc06652f0c5f79911d594aa.jpg)
 
  
 
@@ -123,7 +123,7 @@ The history of milling actually starts before Millstone was printed. Even in the
 
  
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Timetwister" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Timetwister"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Swords to Plowshares" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Swords+to+Plowshares"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Timetwister" src="https://i.ormos.uk/ef/fe/effef5704451cac3ff6495e46c53f454ed95f1170c5dd6d2ac13126407a12a10.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Swords to Plowshares" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Swords+to+Plowshares"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 This brings up the first question about milling. Why did Richard Garfield make you lose the game when you ran out of cards in your library (known in **Magic** slang as "decking")? Any guesses? As with any good design, the reason is quite simple. It was the easiest answer to the question "What happens if I run out of cards?" Remember, barring Charlie's deck, most games back then that came to decking dod so because they ran long. The decking rule helped keep the long games from running any longer.
 

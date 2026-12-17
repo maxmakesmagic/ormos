@@ -108,7 +108,7 @@ I flipped my lid when I first started playing **Magic** and opened a [Gaea's Lie
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gaea's Liege" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gaea%27s+Liege"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stasis" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stasis"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Gaea's Liege" src="https://i.ormos.uk/8e/e2/8ee27a84ffd8b30e41dbd8ee026880bebd55c43ba8fdd0839d6378d8ef817024.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stasis" src="https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The Grixis team attacked this challenge in a few ways. One is the keyword they designed, unearth, a graveyard mechanic that doesn't lead to turn-three wins like some of the mistakes of the past. Those who spend any time in R&D quickly learn that I hate overpowered graveyards that beat the hell out of players, like dredge. (In my defense, I was new when that one slipped past me, but I I promise to fight against that sort of thing better in the future!)
 

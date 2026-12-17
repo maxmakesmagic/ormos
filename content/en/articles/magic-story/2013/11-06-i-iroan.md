@@ -132,9 +132,9 @@ Brows bent, we pray, as Thou Anax
 
 [Temple of Triumph](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Triumph) | Art by [Jason Felix](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Jason+Felix%22%5D)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131106000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131106000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -144,7 +144,7 @@ Brows bent, we pray, as Thou Anax
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jennifer Clarke Wilkes](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jenniferclarkewilkes.jpg)**Jennifer Clarke Wilkes**  
+![Jennifer Clarke Wilkes](https://i.ormos.uk/51/75/5175531e741eec9c640431a60d5accadcefe6a7f303b40a493b4f7af266d190c.jpg)**Jennifer Clarke Wilkes**  
   
 [Email Jennifer](https://web.archive.org/web/20131106000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jennifer%20Clarke%20Wilkesamp;amp;headline=%5BI%20Iroan%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131106000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jennifer%20Clarke%20Wilkes)  
   

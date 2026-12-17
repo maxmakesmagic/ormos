@@ -184,7 +184,7 @@ How about one of these:
 
 You [Ponder](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and see [Island](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), Terminus, and Temporal Mastery. Zing!
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ponder"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=244326"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=244326"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder"><img alt="" src="https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=244326"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=244326"></a></div></div></td></tr></tbody></table>
 
 You have already drawn your card for the turn, so you don't have a lot of incentive to put any miracles immediately on top. You happily give yourself the [Island](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), arranging like this:
 
@@ -196,7 +196,7 @@ So you rip the [Island](https://web.archive.org/web/20120419000000/https://gathe
 
 Now on your opponent's turn you quickly put that [Island](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to use and tap it (and a buddy) for [Think Twice](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice). Zing!
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
+[![](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
 
   
 

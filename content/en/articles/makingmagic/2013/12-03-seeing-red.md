@@ -77,7 +77,7 @@ In addition, while black is very solitary, red can be very social. Red follows i
 
 In the end, red's ultimate goal is freedom. Red wants everyone free to act however they wish. And red is more than willing to take action to ensure that this happens.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr133_picMain_en.jpg)
+![](https://i.ormos.uk/34/ed/34ed285de65829d85a67d5c1543017fa0a29269d21d0bf8b45420270b12f34f3.jpg)
 
 ### What means does the color use to achieve these ends?
 
@@ -111,7 +111,7 @@ Emotion (particularly the highly fueled ones such as Aggression, Rage, Passion, 
  Hedonism  
  Barbarism
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr133_pic1_en.jpg)
+![](https://i.ormos.uk/ab/a0/aba05209c28b8f42dea52a2cf9de3af184d58ba603a3cb5483d03f333b45ad7c.jpg)
 
 ### What does the color despise? What negatively drives the color?
 
@@ -135,7 +135,7 @@ Green understands impulsiveness. Sure, it calls it instinct, but whatever. Green
 
 Red's greatest strength is its ability to act quickly and overwhelm the opponent. In addition, it's good at “blowin' stuff up”. Plus, its unpredictability makes it a dangerous foe. The downside of red's approach is that it gets itself in trouble if its quick strike doesn't work. Red doesn't tend to have an “end game”. If red's opponents can survive its initial onslaught, red's usually in big trouble.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr133_pic2_en.jpg)
+![](https://i.ormos.uk/e4/bb/e4bbb1b2109ed926b24a93930256c1211b6944db01a7fa8eac5e924f023f8f65.jpg)
 
 ### In the Red
 

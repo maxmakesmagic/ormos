@@ -74,7 +74,7 @@ That right there should be enough to get you actively seeking out [Kingpin's Pet
 
 So you can imagine our delight when the stars aligned in the second draft of the weekend and Stark happily slipped right into Orzhov.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/stark_draft.jpg)  
+![](https://i.ormos.uk/ce/13/ce131d80bc3778f843a6beb10f863876a8364f8b50526d5a296f6ab533fa694e.jpg)  
 *Ben Stark is great at adapting to what is open in a Booster Draft, but his preference for Orzhov showed during Day Two.* 
 
 [Unlike Paul Rietzl](/en/events/2013/ptgtc13/drafting-boros-with-paul-rietzl), Stark doesn't set out to draft the syndicate. He considers it, along with Boros, among his preferred guilds, but Stark has always been about reading the draft and fitting into a position he can take advantage of. But he clearly shows a preference for Orzhov.

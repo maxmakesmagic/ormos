@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
 
   
 [William Jensen  
@@ -90,7 +90,7 @@ Geoffrey Siron
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm5)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm5)
 
   
 [David Shiels  
@@ -113,7 +113,7 @@ Calcano seemed un-phased in either case. He had a [Thoughtseize](https://web.arc
 
 Calcano had suggested during the player's party on Thursday night that he had a pretty sweet deck for this event, and when he cast a [Loxodon Smiter](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) on turn three, it certainly met a raised eyebrow from his opponent.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r4_calcano.jpg)*Christian Calcano's Doran deck had a few new cards that were good at catching its opponents off guard.* 
+![](https://i.ormos.uk/f1/e1/f1e14c25657de60f03de0e12af61ec9c04e0d98b4dafead15dd8a38b149fe4d6.jpg)*Christian Calcano's Doran deck had a few new cards that were good at catching its opponents off guard.* 
 
 Siron had a fine answer though, playing his third Tron piece on turn three, and dropping [Karn Liberated](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) onto the board. The planeswalker ate Calcano's [Overgrown Tomb](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb), leaving the American with just a pair of copies of [Treetop Village](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) as lands and a [Noble Hierarch](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) as to round out his mana. Calcano still had enough to cast a [Kitchen Finks](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), keeping his board advancing.
 
@@ -137,7 +137,7 @@ Calcano was on the play for game 2, and looking to put things away without the i
 
 When Siron fetched [Eye of Ugin](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin) at the end of turn on Calcano's turn three, it met a smile from the New Yorker. "This can't be good..." he said. Siron had his Urzatron and a [Wurmcoil Engine](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) to cast for his turn. This shut down the Calcano offense, which had only grown with [Thalia, Guardian of Thraben](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) joining the ranks.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r4_siron.jpg)*Geoffrey Siron's Tron deck can power out some powerful monsters with its colorless mana.* 
+![](https://i.ormos.uk/aa/68/aa6836e19279a6904c6168253d7e8c5764beff3d810316ba83cefe3fdf18cc7e.jpg)*Geoffrey Siron's Tron deck can power out some powerful monsters with its colorless mana.* 
 
 [Path to Exile](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) came from Calcano, effectively clearing a route for his team to attack, as the assault took Siron to 12. Siron kept the hits coming with [Karn Liberated](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated). The hefty planeswalker removed Thalia from the game. Calcano had a [Tarmogoyf](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and a [Thoughtseize](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to get rid of [Magma Jet](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet). It also revealed two more copies of [Karn](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn) in Siron's hand. Suddenly it seemed that there was a clear and present danger of Calcano losing a lot of permanents.
 

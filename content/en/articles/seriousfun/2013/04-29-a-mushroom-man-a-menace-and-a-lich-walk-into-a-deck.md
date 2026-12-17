@@ -234,7 +234,7 @@ I look forward to next week, where you will see a Prerelease unlike any you've s
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20130429000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BMushroom%20Man,%20a%20Menace,%20and%20a%20Lich%20Walk%20into%20a%20Deck%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130429000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

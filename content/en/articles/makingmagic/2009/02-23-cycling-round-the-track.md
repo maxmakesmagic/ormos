@@ -123,7 +123,7 @@ In the Beginning
 
 So where did cycling come from?
 
-![](http://archive.wizards.com/company/images/richard.jpg)  
+![](https://i.ormos.uk/37/b3/37b3fadee1a61a5e150492cd6a861878227c6dc54be3e96df887ecefc97222ed.jpg)  
 
 This guy.
 
@@ -135,25 +135,25 @@ He's famous for playing [the first game ever of **Magic**](https://web.archive.o
 
 This is the set where cycling premiered. In a freaky sense of premonition, we made the conscious choice to do the absolute bare minimum with the mechanic we could. See this:
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_cyclingText.jpg)  
+![](https://i.ormos.uk/6b/d4/6bd4362c0af68315e54bd63bc211af41b707c89aac2dfe57e26bf122b82d9ee5.jpg)  
 
 That's all *Urza's Saga* did—thirty-four times. The cards we put cycling on was carefully chosen such that they were cards you wanted some of the time. These broke down into a few categories:
 
 **Conditional Answers**
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clear"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Clear"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Scrap"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clear"><img alt="" src="https://i.ormos.uk/7b/64/7b647d924d80f345d83973e656bb378c38f7aa82233bf105997b13896cbc5fea.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrap"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Scrap"></a></div></div></td></tr></tbody></table>
 
 Some cards were answers that you sometimes needed. These kinds of cards don't always make decks because they too often sit idly by. These cards proved great with cycling because they allowed you to put them into your deck. When you didn't need them you cycled them. And when you did, it was amazing that you had them.
 
 **Small Creatures**
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandbar+Merfolk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sandbar+Merfolk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Dogs"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wild+Dogs"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandbar+Merfolk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sandbar+Merfolk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Dogs"><img alt="" src="https://i.ormos.uk/49/3f/493fa834c50962882385681222bf5bdef9b73848ad09ebe14cee36d326aef173.jpg"></a></div></div></td></tr></tbody></table>
 
 Some cards were things you were happy to see on turn one but not so much on turns five and six. Cycling allowed you to play them when they were relevant and trade them in when they weren't.
 
 **Large Creatures**
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Djinn"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drifting+Djinn"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandbar+Serpent"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sandbar+Serpent"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Djinn"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Drifting+Djinn"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandbar+Serpent"><img alt="" src="https://i.ormos.uk/31/9d/319df0ce72e3728c24f326d53e0bc3c56e4144beef1272f0aad7af5d5f1006d2.jpg"></a></div></div></td></tr></tbody></table>
 
 Other cards were the reverse. You wanted them in the late game but they were useless to you in the early game.
 
@@ -181,17 +181,17 @@ The goal of the initial cycling cards was to get cards into players' decks that 
 
 While *Urza's Legacy* had ten more cards with cycling, it added nothing new to the mix. Every card had cycling ![2 generic mana](/assets/mana/colorless2.svg) and nothing else in the set referred to cycling.
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_urzasLMoreThanTwo.jpg)  
+![](https://i.ormos.uk/d1/09/d109a70a57b23787c7675ff1a6df3c25311cb2d2c3d49e3408e25c342e1194ad.jpg)  
 
 *Urza's Destiny*
 
 The word "cycling" only show up three times in *Urza's Destiny* on these three cards:
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_urzasDMoreThanTwo.jpg)  
+![](https://i.ormos.uk/10/72/1072c17d8ea8292a61abc5dbc1bf81d0e9a423876c6400ed4a81e95671bb4ea3.jpg)  
 
 But unlike *Urza's Legacy*, design (in this particular case being me as I was the entire *Urza's Destiny* design team) tried expanding upon the boundaries of cycling. If you've just looked back at the three cards to see what innovation they hold you'll be scratching your head. The cycling innovation actually appeared on seven other cards in the set. These seven other cards to be exact:
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_urzasD2MoreThanTwo.jpg)  
+![](https://i.ormos.uk/db/2f/db2fc40485a3b4ac6ed35aa3fbabfb2ae767964bc025b5cb516678b5947ccf40.jpg)  
 
 The idea behind these cards was "cycling from play." You pay ![2 generic mana](/assets/mana/colorless2.svg), lose the card from the zone in questionm and then draw a card. These cards followed a similar theme from the original cycling cards. They went onto cards whose importance can change over time. [Heart Warden](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Warden), for example, is great in the early game when you need the mana but can become useless later when you have tons of lands in play and what you need is an answer to break through a stalemate. Three of the cards ([Marker Beetles](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marker+Beetles), [Plague Dogs](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Dogs) and [Yavimaya Elder](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder)) cross with another theme of the set, "leaves play" effects.
 
@@ -203,13 +203,13 @@ During *Onslaught* design we spent some time searching for a cycling-like mechan
 
 **Cycling Costs Other Than ![2 generic mana](/assets/mana/colorless2.svg)**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_onslaughtMoreThanTwo.jpg)  
+![](https://i.ormos.uk/8d/60/8d608116bc5dec19678f425705580996e24212bf40bc56d4b0ca834b27b68ce4.jpg)  
 
 This first advancement was merely us taking the obvious step that everyone assumed we were going to in *Urza's Legacy*: cycling costs other than ![2 generic mana](/assets/mana/colorless2.svg). This included cycling costs with colored mana in them. Note that we still restricted ourselves to cycling cost involving mana. (Non-mana costs as we will see comes later.)
 
 **Cycling that Comes with Effects**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_onslaught2MoreThanTwo.jpg)  
+![](https://i.ormos.uk/37/f4/37f4343161a2dcaaa5ed7a1104a6e81abe05550e7cbba9ed210665902a495af3.jpg)  
 
 The next evolution was adding effects that happened only if you cycled the card. In general these were created to be smaller versions of the card's effect. No longer did you have to choose between an effect and a card. Now you could choose between the size of the effect, the smaller one essentially being a cantrip. It's interesting to note that at this point design was still holding firm to the idea that the cycling was the lesser effect of the card.
 
@@ -217,7 +217,7 @@ Another interesting story is that when we first came up with cycling effects, we
 
 **Cards that Trigger off of Cycling**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_onslaught3MoreThanTwo.jpg)  
+![](https://i.ormos.uk/3c/c5/3cc5bd639d00ee3d3ba50eeae0b171119e7e0645de4fe94f318ea56a53d15698.jpg)  
 
 This last innovation was only on five cards (few people noticed that it was an uncommon cycle) but its presence was felt strongly. These cards did not cycle, they merely had an effect when another card cycled. These "cycling enablers" allowed player to build cards centered around having a lot of cycling cards. In the case of two of them, [Astral Slide](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) and [Lightning Rift](https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), they spawned tournament-level decks.
 
@@ -227,7 +227,7 @@ As we look over the sets, it is clear that certain sets include a lot more advan
 
 *Legions*' only cycling innovation, and it was a slight one, was the Gelmpalm creatures:
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_legionsMoreThanTwo.jpg)  
+![](https://i.ormos.uk/a7/2d/a72dd4f88571cf0c9b86002de21dcd934bc7c62b4f4d692f41a941c8e332eed2.jpg)  
 
 This cycle had creatures that had a variable effect when cycled. The variant was based on how many of this creature's type were in play. The effect either boosted each creature of that type or created an effect that scaled based on the creatures' numbers. These cards linked the cycling effect through the creature type of the cycling card rather than the effect it created. Not a major advancement, but it definitely advanced cycling closer to some of the things that were coming.
 
@@ -237,7 +237,7 @@ This cycle had creatures that had a variable effect when cycled. The variant was
 
 **Landcycling**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_scourgeMoreThanTwo.jpg)  
+![](https://i.ormos.uk/63/40/6340d0faf8b421f30eb8e158e09481c3a2296b63542a31ef3ac80ccbb05d5f3d.jpg)  
 
 The first was what I consider the big one. Instead of just drawing a random card, this mechanic allows you to control what you get. True, it's limited to basic land, but the mere idea that you could control what you "draw" was a huge step forward. This begins what I think of as the "tutor" vein of cycling design space. Originally, by the way, when Brian Tinsman (the design lead for *Scourge*) came up with this mechanic it wasn't tied to cycling in any way.
 
@@ -245,7 +245,7 @@ My contribution was that I had been burned by the "cycle from play" cards in *Ur
 
 **The Decrees**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_scourge2MoreThanTwo.jpg)  
+![](https://i.ormos.uk/92/dc/92dce1e4a81e4b6fdc8cd8c59c846470634bf0ecdb58dc7c8578615b4e6efb25.jpg)  
 
 One of *Scourge*'s themes was "size (a.k.a. converted mana cost) matters." As such, Brian was finding places to put big-costing spells into the set. Why not, he thought, also put some on cycling costs? The original Decrees were normal cards that had huge cycling costs with huge effects. To make them feel more like cycling (which traditionally was the lesser half of the effect) and to allow design to make more cards with even larger mana costs, Brian changed the spells such that they had a base effect even larger than the huge cycling effect.
 
@@ -283,7 +283,7 @@ The lesson of these cards is that cycling works well with discard- and graveyard
 
 **Typecycling**
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Homing+Sliver"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Aethermage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Aethermage"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver"><img alt="" src="https://i.ormos.uk/d2/e1/d2e1ab7e1735fc7e2f8f98135050b00a6bf8203ea2e583dc227b931b267768e8.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Aethermage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Aethermage"></a></div></div></td></tr></tbody></table>
 
 *Scourge*'s plainscycling and the ilk have definitely opened the door for cycling to have a pseudo-tutoring quality. *Future Sight* messed around with creature types but really any subset of cards shows potential merit.
 
@@ -293,7 +293,7 @@ The lesson of these cards is that cycling works well with discard- and graveyard
 
 **Megacycling**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_shardsMoreThanTwo.jpg)  
+![](https://i.ormos.uk/e1/f2/e1f2f5b2d9650be70b4f5fa8560c297555989a59aec73e3ab6b069a087397ecf.jpg)  
 
 The Resounding cycle played around with something Tinsman had fiddled with back in *Scourge* with the Decree cycle: cards where the big part of the spell was the cycling effect. This cycle gives cycling a kickeresque quality in that you can choose to pay more to enlarge the effect. To keep this in theme and to ensure that the effects aren't used until the late game, all the megacycling costs require eight mana including three different colors. The biggest danger from a design sense is making sure that we don't cross the streams too much with cycling and kicker. If mechanics become too much like the other each can lose their identity. This is why I believe we are going to be extra careful moving forward with cycling effects that are larger than their base effect.
 
@@ -311,7 +311,7 @@ As we keep seeing, one of cycling's best attributes is its ability to synergize 
 
 **Basic Landcycling**
 
-![](http://wizards.com//mtg/images/daily/mm/mm27_confluxMoreThanTwo.jpg)  
+![](https://i.ormos.uk/31/93/31932927f7b1cb4f4cddf84420d33c37662c0c4d9716a97e01044b53142dfc57.jpg)  
 
 These cards continue the tutoring line of cycling design as a different form of mana fixing. As I explained in my column when I first [talked about basic landcycling](https://web.archive.org/web/20090223000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/23), this is definitely us bleeding the color pie. By default this is green's domain and we have to be careful only to push into it when we have heavily colored sets with significant mana-fixing issues such as *Conflux* with its five-color subtheme.
 

@@ -71,6 +71,6 @@ This week's wallpaper features Howard Lyon's [Crusade](https://web.archive.org/w
 [2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_2560x1600.jpg)  
 [320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_crusade_320x480.jpg)
 
-![Crusade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crusade)
+![Crusade](https://i.ormos.uk/51/d9/51d9f235139f6b01d6cddb8f824b566ec6bd25b7fccfc85ae07be373095cf93e.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

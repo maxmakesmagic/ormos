@@ -89,7 +89,7 @@ I had not seen the card prior to today, and I audibly gulped at the sight of itâ
 
 I was already looking at adding more token generating creatures to my deck to deal with Rashad, and Scott has made it clear that I am going to have to overhaul or get overwhelmed by their insidious plans. I have been searching for my [Deranged Hermit](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Hermit)s and possibly even breaking out the old [Vesuvan Shapeshifter](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) / [Thelonite Hermit](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit) morph action in my [Momir Vig](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) deck that I [wrote about](/en/articles/theweekthatwas/2011/04-29-getting-to-the-core-of-commander-or-cheating-to-jin) in April.
 
-![Momir Vig, Simic Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momir+Vig%2C+Simic+Visionary)
+![Momir Vig, Simic Visionary](https://i.ormos.uk/12/99/1299234fba08b6075a55b76c23c505087d1ecc9eed8994b80e275f2b7cb6db05.jpg)
 
   
 

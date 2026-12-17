@@ -391,7 +391,7 @@ You can find all the Top 8 lists from that event [here](/en/events/2008/honolulu
 
 ### *Conflux* in Standard
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/top8_saito.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cd/a1/cda1d7db36bb5bd80a91cc35209d8aba9c6f1055842fda2458f05066982fb243.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 [Pro Tour–Kyoto](/en/events/2009/kyoto09/pro-tourkyoto-event-information) is only one week away and this coming weekend will provide an advance look at the two relevant formats. The second day and Top 8 of [Grand Prix–Rotterdam](/en/events/2009/rotterdam09/grand-prixrotterdam-event-information) will be *Shards* / *Shards* /*Conflux* draft, which is going to represent six rounds of the main event in Kyoto. Be sure to tune into the Tournament Center all weekend long to find out what cards you should be first-picking when you open a *Conflux* pack. *(Editor's note: It was erroneously reported here that the Top 8 for Kyoto would be Booster Draft. It is Standard. We apologize for the error.)*
 

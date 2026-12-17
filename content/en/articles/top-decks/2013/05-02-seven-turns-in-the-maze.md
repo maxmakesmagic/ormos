@@ -210,7 +210,7 @@ Speaking of Reanimator, I think [Blast of Genius](https://web.archive.org/web/20
 
 Now, obviously, the default reaction to this card is unlikely to be "tool for Reanimator" but I do think that the potential is there, in particular for some new-fangled version with lots of colors. If you are going to try to do something crazy with [Obzedat's Aid](https://web.archive.org/web/20130502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obzedat%27s+Aid), for instance? There is an implication playing with [Omniscience](https://web.archive.org/web/20130502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) that you might want blue mana for hard-cast and red mana for [Nicol Bolas](https://web.archive.org/web/20130502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas). Junk Rites, unlikely (but they already have a midrange Plan B). New guy? Maybe.
 
-![Tidings](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidings)
+![Tidings](https://i.ormos.uk/13/f5/13f5a6ea704ac0fb9791a5fe4063239eb7da7ec0ea4e8fcfbff7883d02552bfe.jpg)
 
  
 

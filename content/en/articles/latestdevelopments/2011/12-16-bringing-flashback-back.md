@@ -127,7 +127,7 @@ Here is the actual text of the flashback mechanic, with all the rules baggage re
 
 This is not a metaphor, by the way. I am not about to explain how getting to re-buy your spell is so similar to drawing another card that for all intents and purposes it might as well say "draw a card" or whatever. I mean literally that every card with flashback has no other text than the actual line "draw a card" on it. When you cast [Firebolt](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), you are casting "![Red mana](/assets/mana/red.svg); Sorcery; Deal 2 damage to target creature or player. Draw a card."
 
-![Firebolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
+![Firebolt](https://i.ormos.uk/77/67/7767d544abaf71ee5807fb15adfddd92d442ba9c5770d8dc21afbb64abccb165.jpg)
 
   
 

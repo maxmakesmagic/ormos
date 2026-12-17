@@ -64,7 +64,7 @@ With this in mind, here are ten general steps I follow when I'm building a Seale
 
 Lay each color out in a column so that you can see at least the name of each card.
 
-![Sift](http://archive.wizards.com/magic/images/cardart/9ED/Sift.jpg)
+![Sift](https://i.ormos.uk/ef/b7/efb7b748d9c194f80113fd920942961ea86240e781fccfe12e1a337cf95297cf.jpg)
 
 **2\. Filter out the junk:** We want to look at the important cards. Set aside all the cards that seem like junk, and even the cards that are merely mediocre. Don't worry, nothing's final, we'll come back to these later, but for now we want to focus on the good stuff.
 
@@ -80,7 +80,7 @@ The main thing you're doing right now, though, is making a general assessment.
 
 Here are some of the things you will want to think about:
 
-![Index](http://archive.wizards.com/magic/images/cardart/9ED/Index.jpg)
+![Index](https://i.ormos.uk/fb/da/fbda3e62064d53bc5fd927a1f420bcd88d6f5a0d91648304796a24535d649ea4.jpg)
 
 *   How strong is each color? Are any colors must-plays (plenty of cards, and good top-tier cards)? Are any colors unplayable as a main color (few cards)? In that case, would any cards in that color make a good splash if we need it (a few top-tier cards, able to be cast even in a third color)?
 *   Are there any obvious synergies? Specific powerful card combinations are not something to base a deck on, but are certainly something to think about. If you know you're going to be playing blue and lots of flyers, does white happen to have a bunch of ground-stall cards that would fit in nicely?
@@ -99,7 +99,7 @@ A mana curve is another method of organization. It's used because it makes a dec
 
  
 
-![](http://archive.wizards.com/global/images/mtgcom_academy_15_picMain_en.jpg)
+![](https://i.ormos.uk/92/10/92109c8ded290314ad4fa66a9f78ee1435e7bec822a5b148c23423d58c493011.jpg)
 
  
 
@@ -146,7 +146,7 @@ This is a good opportunity to flip through your rejects pile and see if a card t
 
 Considering what might not have worked in the first pool, brainstorm other possible color configurations that might work better.
 
-![Battle_of_Wits](http://archive.wizards.com/magic/images/cardart/9ED/Battle_of_Wits.jpg)
+![Battle_of_Wits](https://i.ormos.uk/85/64/856459ea1582c4dc269c2f9668dcf08b257edf577d9472d3e3d22ba2de117690.jpg)
 
 **7\. Second pass at decks:** Try everything out – or as much as you have time for. Remember to add and take out color-combination specific cards along the way (white's defenders go well with blue flyers, but probably wouldn't be worth playing with green fatties).
 
@@ -172,13 +172,13 @@ Otherwise, you've done the best you can. Remember, you can always work on your d
 
 Last week, we approached the Sealed Deck mana base in more general terms. There's the simple method of looking the deck over, throwing in the mana you think should work, and then double-checking to make sure it's the best you can do (by asking yourself if you'll have enough mana to cast most of your spells for their appropriate turns). If, however, you'd like to try another technique, here are a couple – skip ahead if you don't want to get too complex just yet:
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/global/images/mtgcom_academy_15_pic1_en.jpg"><br><i>Not all double-color costs are created equal.</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/42/9b/429b2758f3775c4211afd42e67519d375cc87029361124beedadac90bc215c36.jpg"><br><i>Not all double-color costs are created equal.</i></td>&#10;		</tr></tbody></table>
 
 One way newer players consider their color requirements is to tally up all the colored mana symbols in the top right corner of the cards, and then use those as proportions to distribute mana. This method is flawed for two reasons.
 
 Firstly, the amount of colored mana symbols in the top right corner of a card does not adequately represent how much land that spell requires to be played regularly. Foul Imp is much more demanding (motivates the inclusion of more Swamps) than Plague Wind. Secondly, direct proportions do not suit our purpose: in a game, any more than one or two of a given land is usually redundant. Even if I have ten black spells in my deck and only one red one, I'd probably prefer a Mountain after the first two Swamps. To be able to play our spells as regularly as possible we have to keep *both* of these considerations in mind. In short, a mana base is a balance between hitting the proper proportions and getting the minimum amount of each land to be able to satisfy the color requirements of every spell in your deck.
 
-A more functional method of this exercise, one that will give a general sense of a deck's necessary proportions, can be done as follows. Instead of tallying up a color's actual mana symbols, tally up a modified value for each one. If it's important that you play a card early, increase the symbols. Instead of valuing a powerful early play like Hypnotic Specter at just ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif), I would count it as ![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif)![Black Mana](http://archive.wizards.com/images/Symbols/black_mana.gif). Conversely, for everything that costs more than 4, or is off the mana curve, take off a mana symbol, or half a mana symbol, from the cost (Mahamoti Djinn? ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif), maybe ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif) and a half). Tallying this modified number will give us a much more accurate picture of the proportions we should consider.
+A more functional method of this exercise, one that will give a general sense of a deck's necessary proportions, can be done as follows. Instead of tallying up a color's actual mana symbols, tally up a modified value for each one. If it's important that you play a card early, increase the symbols. Instead of valuing a powerful early play like Hypnotic Specter at just ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), I would count it as ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). Conversely, for everything that costs more than 4, or is off the mana curve, take off a mana symbol, or half a mana symbol, from the cost (Mahamoti Djinn? ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), maybe ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) and a half). Tallying this modified number will give us a much more accurate picture of the proportions we should consider.
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Hypnotic Specter" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Hypnotic%20Specter&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Mahamoti Djinn" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mahamoti%20Djinn&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

@@ -64,7 +64,7 @@ Let's take a look at [Soliton](https://web.archive.org/web/20101013000000/https:
 
 Normally at this point, we'd show you some previous 3/4 Artifact Creature that [Soliton](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton) references. And today is no exception! It turns out that [Soliton](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton) is a descendant of a card from *Darksteel*. In the distant past, [Soliton](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton) was part of something that had four arms and four legs. But when it split in two, half of it got lost and half of it became [Soliton](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton).
 
-![Gemini Engine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemini+Engine)
+![Gemini Engine](https://i.ormos.uk/47/d6/47d6ed6db80b3e04be0713d6bd4678fee669cab86129a18662a3e22e1802f57c.jpg)
 
   
 ![](https://i.ormos.uk/9d/89/9d8939bcd0da89c7fa4d40580ef376e5cd4f076065ea33e3541ac6db354574e5.jpg)

@@ -97,7 +97,7 @@ Anyway, I thought that for Multikicker Week, I'd follow the same formula that I 
 
 **The Multikicker List**
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl79_kickerCross.jpg)  
+![](https://i.ormos.uk/9a/5a/9a5a25125511536c6a4cdd86313224ce611914bfea8dc4ac3bd09e1cc55b98ef.jpg)  
 
 **[Apex Hawks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apex+Hawks):** This is one of a couple of multikicker creatures on this list that are vanilla compared to the others. In the case of [Apex Hawks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apex+Hawks), you've got a choice between a simple 2/2 flyer or a more expensive, bigger one. Pretty basic stuff.
 
@@ -119,7 +119,7 @@ Anyway, I thought that for Multikicker Week, I'd follow the same formula that I 
 
 **[Marshal's Anthem](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshal%27s+Anthem):** Finally, the first deck of the day! [Marshal's Anthem](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshal%27s+Anthem) was one of the first *Worldwake* cards that I had pegged from the get-go as a combo piece. Any permanent that enters the battlefield with a [Resurrection](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection) is certainly Johnny-worthy, and the +1/+1 bonus is nice as well.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl79_anthemSplash.jpg)  
+![](https://i.ormos.uk/a2/9a/a29a477a65035dec12dceede53545fab73e043984602d8ffceb2f583c068527b.jpg)  
 
 Obviously, I want to attempt to cast [Marshal's Anthem](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshal%27s+Anthem) multiple times in a turn, characteristic of the "One Big Turn" deck, an always-fun casual archetype. If I want to return a ton of creatures to the battlefield from the graveyard, I'll need a ton of mana, as well as a way to get the creatures back into the graveyard for repeated fun.
 
@@ -131,7 +131,7 @@ Follow me on this. The main creatures I want to return are some combination of [
 
 Now let's say we also have a [Riftwing Cloudskate](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) in the grave as well. ([Æthersnipe](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86thersnipe) or even [Drake Familiar](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Familiar) could work too.) Now we need twelve mana to cast a [Marshal's Anthem](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marshal%27s+Anthem) kicked four times, but once we can accomplish that, we'll have thirteen creatures on the battlefield and the Anthem back in hand. From there it's a short jump to sacrificing everything for thirteen white mana and repeating the cycle, gaining one mana each time (and it doesn't even have to be white, either). Or sacrifice everything but a random Kithkin token (from [Cloudgoat Ranger](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)) to get twelve mana, and wind up with infinite 2/2 Kithkin tokens.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Riftwing+Cloudskate"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Buried+Alive"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Riftwing+Cloudskate"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive"><img alt="" src="https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg"></a></div></div></td></tr></tbody></table>
 
 [Buried Alive](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) can help us fill our graveyard appropriately. Card drawers and discarders such as [Merfolk Looter](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter) can help as well. [Coalition Relic](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic) and the storage lands from *Time Spiral* can ramp us to twelve mana in no time.
 
@@ -202,7 +202,7 @@ That list could definitely be tinkered with. I'm thinking [Shriekmaw](https://we
 
 **[Rumbling Aftershocks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Aftershocks):** "But this card doesn't even have multikicker!" Doesn't matter. This is the red card I've been waiting all list for to pair [Deathforge Shaman](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathforge+Shaman) and [Comet Storm](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) with. In fact, I'm going to steal [Skitter of Lizards](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skitter+of+Lizards) from directly under me and use it here as well.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl79_rumblingSplash.jpg)  
+![](https://i.ormos.uk/2e/0c/2e0ca3fecc4ce27427bde394acd74efda6ba7cddabf53e07d78bbaea9b9dd9a9.jpg)  
 
 This insane *Worldwake* enchantment is one only two cards in **Magic** that directly encourages a kicker deck to be built around it. The amount of redness that floods my brain when I imagine a [Deathforge Shaman](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathforge+Shaman) kicked three times with [Rumbling Aftershocks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Aftershocks) on the battlefield is equivalent to about a case of Red Bull, some furious punk music, and a John Woo movie. 
 
@@ -212,7 +212,7 @@ Of course, that little trick is going to cost a boatload of red mana, and there'
 
 [Rumbling Aftershocks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Aftershocks) just adds that much to your already potent [Burst Lightning](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning)s and [Unstable Footing](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Footing)s. It reminds me of [Tok-Tok, Volcano Born](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tok-Tok%2C+Volcano+Born): It's tough to get one (flipping an [Akki Lavarunner](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Lavarunner) isn't the easiest task), but once you do, it adds a little kick (ha!) to each of your burn spells. Of course, the multikicker spells create the most Aftershocks. Shelling out seven mana to create a 4/4 hasty [Skitter of Lizards](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skitter+of+Lizards) while burning away a [Vampire Nighthawk](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) sounds like terrific fun to me.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl79_3Cards1.jpg)  
+![](https://i.ormos.uk/23/76/237611ddac97fba9dc72bbb7a2f873835004277ae37825c9ab5d43d476ab4860.jpg)  
 
 [Everflowing Chalice](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) has a home here. Early, it can ramp you into a [Rumbling Aftershocks](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Aftershocks), and late you can cast it for eight, both [Flame Javelin](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin)ing something and tapping for four colorless. [Braid of Fire](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braid+of+Fire) sneaks in as well. If you play one early and leave it unnoticed for a while (since the mana it creates can't pass to your main phase) you can surprise your opponent when suddenly it has nine age counters and you pull a giant [Comet Storm](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm) out of nowhere. [Gemstone Array](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Array) (a fun singleton) can help both of the above cards, by turning Chalice colorless mana to red mana, and by bringing some Braid mana to the main phases.
 
@@ -287,7 +287,7 @@ The dream is to land one or even two Aftershocks and do insane things with [Come
 
 **[Strength of the Tajuru](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+the+Tajuru), [Wolfbriar Elemental](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfbriar+Elemental):** I smell a deck. If ever there was a home for [Saproling Infestation](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Infestation), this is it.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl79_cross2.jpg)  
+![](https://i.ormos.uk/27/62/2762b6c099a71e427e398adb7eb7ec9756fb09ca8c5d9a72564499448419d568.jpg)  
 
 Now, kicking a [Strength of the Tajuru](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+the+Tajuru) won't actually let you put counters on the resulting Saprolings—you'll have to already have an army to pump up to build up your army for the next time you pump things. Fortunately, you've got an army handy thanks to [Wolfbriar Elemental](https://web.archive.org/web/20100225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfbriar+Elemental). Cast it kicked four times, and you'll get four Saprolings along with your four Wolves.
 
@@ -363,4 +363,4 @@ How are we getting all this green mana again? Elves, of course! And [Joraga Warc
 
 Until next week!
 
-[![](http://wizards.com//mtg/images/daily/ads/WWK_Game_Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100225000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)
+[![](https://i.ormos.uk/5e/32/5e3290dee782c9ac8ca5a482206365d0efc643773751b5072579572723f1f8d4.jpg)](https://web.archive.org/web/20100225000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts%20)

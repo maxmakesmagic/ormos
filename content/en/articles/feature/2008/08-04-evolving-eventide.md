@@ -243,7 +243,7 @@ If you can find them, more copies of [Divinity of Pride](https://web.archive.org
 
 ![Puncture Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puncture+Blast)
 
-![Greater Gargadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)
+![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
 If you're looking for rares to add, you might be able to find a few [Greater Gargadon](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)s that will go really well with your [Dominus of Fealty](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dominus+of+Fealty) and your [Unwilling Recruit](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unwilling+Recruit)s. I'm going to stress that you need to have at least 20 creatures again, because it's probably more important in a deck like this where you're running 3 [Clout of the Dominus](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clout+of+the+Dominus)—super-powerful Auras that are super-terrible if you don't have targets for them.
 
@@ -310,7 +310,7 @@ If you're looking for rares to add, you might be able to find a few [Greater Gar
 
 ![Cankerous Thirst](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cankerous+Thirst)
 
-![Gift of the Deity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gift+of+the+Deity)
+![Gift of the Deity](https://i.ormos.uk/66/6b/666b767ca91bec1e398aaea70f20820fd5710b1dd3d361ce211f6fb285235da5.jpg)
 
 I'd want to play a lot of hybrid creatures in my Death March upgrade and play a full 4 [Gift of the Deity](https://web.archive.org/web/20080804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+the+Deity); If your opponent's strategy depends at all on an interactive combat step, then you're in for a lot of blowouts in your favor.
 

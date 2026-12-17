@@ -121,13 +121,13 @@ The creatures in Fantasy Pro Tour are broken into three categories based on conv
 
 Given the large number of small creatures that make it into Modern decks, this will likely be a category with a high point potential. It also means the best small creatures are going to show up in a wide variety of decks, so you want to find a broadly relevant creature as opposed to a powerful-but-narrow card like [Glistener Elf](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf)—unless, of course, you are convinced that the infect deck is going to be the breakout deck of the tournament.
 
-<table><tbody><tr><td><div><div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div></div></td><td><div><div><img alt="Dark Confidant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dark+Confidant"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div></div></td><td><div><div><img alt="Dark Confidant" src="https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg"></div></div></td></tr></tbody></table>
 
 ### Medium Creature: 3 Points
 
 When you move into the three- and four-mana creatures that make up the Medium Creature category, you are looking more for the top end of aggressive strategies and creatures that work into combo strategies. The rules of the Small Creature category still apply, though; there are some medium creatures that are powerful in a wider variety of decks, and those are the creatures that will likely produce the top scores.
 
-<table><tbody><tr><td><div><div><img alt="Kitchen Finks" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kitchen+Finks"></div></div></td><td><div><div><img alt="Bloodbraid Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bloodbraid+Elf"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Kitchen Finks" src="https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg"></div></div></td><td><div><div><img alt="Bloodbraid Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bloodbraid+Elf"></div></div></td></tr></tbody></table>
 
 ### Large Creature: 3 Points
 
@@ -151,7 +151,7 @@ Like artifacts, enchantments tend to show up most in Modern as sideboard tech or
 
 The "go cheap or go home" mentality is probably most important in the Instant and Sorcery categories. Three mana can seem like ten in a format where you are trying to actively advance your game plan and leave some mana to disrupt your opponent's. Accordingly, the top performers in the Instant category are probably going to be creature removal and counterspells that cost no more than two mana, while sorceries are going to include discard spells and library-manipulation spells that are almost never printed at instant speed. You might also consider the suite of "mana burst" spells—such as [Desperate Ritual](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual)—that are four-ofs in the [Pyromancer Ascension](https://web.archive.org/web/20121008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) deck, which wants to go off on one big turn, or the ramp spells that help the decks going big find the lands they need.
 
-<table><tbody><tr><td><div><div><img alt="Desperate Ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Desperate+Ritual"></div></div></td><td><div><div><img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Desperate Ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Desperate+Ritual"></div></div></td><td><div><div><img alt="Mana Leak" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></div></div></td></tr></tbody></table>
 
 ### Nonbasic Land: 2 Points
 

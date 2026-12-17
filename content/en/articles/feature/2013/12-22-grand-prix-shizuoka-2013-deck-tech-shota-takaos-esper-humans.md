@@ -63,7 +63,7 @@ Finishing 4-0 in a Magic Online daily event one week before, Shota Takao decided
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d2_deck_takao1.jpg)
+![](https://i.ormos.uk/36/02/36028f15a95c883968f4feb61819a68d450a0b393e1fd0378edb952ac78abbd6.jpg)
 
   
 *Shota Takao*
@@ -76,7 +76,7 @@ Takao explained that adding a third color did not make his mana too much worse. 
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d2_deck_takao2.jpg)
+![](https://i.ormos.uk/20/07/2007275d0cad551cfd863b16f30589e5a6c79d89a9512f4db6c044c9b05b9a22.jpg)
 
   
 *Shota Takao explaining his his 3rd color decision.*
@@ -95,7 +95,7 @@ Similarly, he had a hard time deciding which removal spell would be best, hence 
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d2_deck_takao3.jpg)
+![](https://i.ormos.uk/63/9f/639f291b08ab621e7b2516634cd1d6882beeb9e43d60d51838dbaa33f20b755d.jpg)
 
   
 *Shota Takao*
@@ -108,7 +108,7 @@ Being a lock for top eight here at Grand Prix Shizuoka, Takao had his eyes on th
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpshi13/d2_deck_takao4.jpg)
+![](https://i.ormos.uk/fb/6e/fb6eb682caf2f2a779ba107a68deb52e4cd09d559517a30b3d2e89e3b9ed1572.jpg)
 
  
 

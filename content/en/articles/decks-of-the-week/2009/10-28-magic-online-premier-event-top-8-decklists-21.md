@@ -183,10 +183,10 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20091028000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodmate+Dragon)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrid+Leech)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+*   ![](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maelstrom+Pulse)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodmate+Dragon)
@@ -284,7 +284,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)
+*   ![](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burst+Lightning)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burst+Lightning)
@@ -378,7 +378,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20091028000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plated+Geopede)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burst+Lightning)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
@@ -833,11 +833,11 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20091028000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+*   ![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Thrinax)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burst+Lightning)
 

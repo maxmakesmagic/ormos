@@ -1111,7 +1111,7 @@ There's one other thing that Swirling Spriggan is good for. For an extra two man
 
 ### The Future of House of Cards
 
-![](http://www.wizards.com/magic/images/mtgcom/authorpics/authorpic_NoeldeCordova.jpg)
+![](https://i.ormos.uk/52/54/5254db0583ec07ade3f909bd922c9223f0b6c7befd6b0c206e0ce54ad413c732.jpg)
 
 Now that the fun part is over, let's get serious for a minute. I'm somewhat sad to report that next week will be my last week here at House of Cards. "Sad," because I will surely miss the weekly thrill of seeing my article go up and the rush of getting instant feedback from all the great Johnnies out there, but "somewhat" because I've been doing this for a long time now and, frankly, I need a break.
 

@@ -76,7 +76,7 @@ The key early moment was when Duke attempted to get an Umezawa's Jitte going. Sn
 
 But Snell also had a [Daze](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) to follow up, hoping to catch Duke off-guard. Instead, Duke used [Knight of the Reliquary](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary) to search up a [Wasteland](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and find the requisite mana to pay. Duke couldn't equip Jitte that turn, but it resolved without him expending any more resources.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r4_snell.jpg)
+![](https://i.ormos.uk/b7/5c/b75c07c8678dc0d277dddf9e31688979a4401d2728251e7443082dc38232a1f9.jpg)
 
   
 *Reid Duke gave Allen Snell plenty to [Ponder](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) in Game 1.* 
@@ -111,7 +111,7 @@ Duke, however, worked his way to a [Knight of the Reliquary](https://web.archive
 
 Meanwhile, Snell was clearly not happy with his draws. [Ponder](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) shuffled away useless spells, but the shuffled didn't offer much help as Snell simply loaded his board with more Nimble Mongeese—smaller creatures equally unable to attack into the ever-growing Knights.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r4_duke.jpg)
+![](https://i.ormos.uk/01/21/01218c2b55ae0365904dcadfbdef70ebea79bd0af6e8dd9d61b2930a729b881a.jpg)
 
   
 *With a Legacy Open already under his belt with [Bant](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant), Duke was on his way to staking an early lead at GP DC as well.* 

@@ -146,7 +146,7 @@ I took my cards and found a table. It was time to see what I'd bought. What were
 
  
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stasis" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stasis"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Darkpact" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darkpact"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stasis" src="https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Darkpact" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darkpact"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 I don't remember everything in my first pack but I do remember that the color that leapt out at me was green. For starters, it had Craw Wurm, clearly the most awesome thing in my starter. It also had War Mammoth and Giant Spider. My green creatures were so much bigger than everything else that I knew they must be the best. Remember, I still didn't know how to play yet. The one other thing I remember was that I thought the artifacts looked really cool. I didn't have many, as Alpha had no common artifacts.
 
@@ -156,7 +156,7 @@ Once I had my cards, I decided it was time to learn how to play. Luckily, there 
 
 My favorite memory of the lesson was this: When teaching me how to lay out my cards, Stu stressed that I had to keep my cards spread far apart from one another. When I asked why, he explained that he had heard of a card that destroyed any card it touched. He had never seen it (obviously the card Chaos Orb, as I would later learn), but word had spread of its infamy.
 
-![Chaos Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos+Orb)
+![Chaos Orb](https://i.ormos.uk/01/47/01479a1b63732763305f91a728ea0e707439d62b6430698d83d823b1a8b11c2f.jpg)
 
  
 
@@ -176,7 +176,7 @@ I knew nobody who played **Magic**. The Alpha Rulebook was to be my only teacher
 
 The rulebook taught me most of what I needed to know, but there were trouble spots. As an example, for the life of me I couldn't figure out what mana burn did. When would you have extra mana in your mana pool? If you couldn't count? A month or two later, I would see Mana Flare for the first time and finally get it. (More on mana burn in a column a few weeks from now.)
 
-![Mana Flare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Flare)
+![Mana Flare](https://i.ormos.uk/35/b0/35b045392cd7c719e86a5029ec0c3c9bcea9b2b3671c5caa72fdb2d535554aa1.jpg)
 
  
 
@@ -208,7 +208,7 @@ As for myself, to keep me from ripping everything open, I set a limit. I got to 
 
 Of all the cards I opened up, what excited me the most?
 
-![Thicket Basilisk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thicket+Basilisk)
+![Thicket Basilisk](https://i.ormos.uk/ca/a2/caa24cd5dc1b47877411c0d0e3dd3236c05c176e90471a0fe73e630f8f92eee7.jpg)
 
  
 

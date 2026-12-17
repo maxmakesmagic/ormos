@@ -238,7 +238,7 @@ Main deck, I'd rather just try and make the Sliver angle as strong as possible a
 
 Similar to [Creeping Renaissance](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Renaissance), it's a nice countermeasure against board sweepers. However, the other two modes aren't that exciting to me: this deck already has a Sliver for double strike, and once you amass your Sliver army the 4 points will seldom make the ultimate difference. I really want to play as many creatures as I can here and, so, while this is a reasonable sideboard card, I'd rather cut it for some more creatures. 
 
-![Door of Destinies](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Door+of+Destinies)
+![Door of Destinies](https://i.ormos.uk/12/73/127389343c876fc1825115070e48fba5bb58cb1f452e60955c4f817f73b65092.jpg)
 
 The Door can be quite powerful if put into the right tribal deck. Suddenly, your creatures are growing to absurd heights. However, oddly enough, Door isn't quite as potent with Slivers as with some other tribes.
 

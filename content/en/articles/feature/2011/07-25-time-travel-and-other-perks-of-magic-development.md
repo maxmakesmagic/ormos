@@ -178,7 +178,7 @@ Yeah, that lasted about a week.
 
 Tom, suspicious of the Hooded One's intentions, peered into the future, looking over tournament results both from the real world and from the Future Future League and talking at length with other developers. It didn't take long for him to reach his conclusion: [Jace, the Mind Sculptor](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) was not a card we wanted in Standard for another year. Out came "big Jace"... but what would take his place?
 
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
  
 
@@ -196,7 +196,7 @@ And that's how M12 development came to feature Jaces past, present, and future.
 
 When Mark Rosewater revealed on Twitter that [Oblivion Ring](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) was in ***Magic** 2012*, I saw a few people demanding to know why we had bothered to reprint [Oblivion Ring](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) when the chief problem planeswalker—the aforementioned [Jace, the Mind Sculptor](https://web.archive.org/web/20110725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)—had been banned in Standard about a month previous. Rather like closing the barn door after the horse is out, isn't it?
 
-![Oblivion Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 
  
 

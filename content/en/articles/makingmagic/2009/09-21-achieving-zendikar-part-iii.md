@@ -89,7 +89,7 @@ We then worked with the creative team to come up with a world that made sense wi
 
 The Third Piece
 
-![](http://wizards.com//mtg/images/daily/mm/mm57_EmeriatheSkyRuin.jpg)  
+![](https://i.ormos.uk/02/47/024768ed74c7aa2e2de0587472d6398d464cf87ed4a84fb0483e64aee520ba19.jpg)  
 
 Once upon a time, mechanics were seen as a disposable item. This philosophy can most tangibly be seen on the Reserved List. Each year for quite some time, we were allowed to save a small percentage of cards that we would be able to reprint; the rest went on the list. Did we ever save cards with keyword mechanics (other than evergreen ones)? We didn't, because those were not thought of as repeatable.
 
@@ -97,7 +97,7 @@ During *Onslaught* design we were trying desperately to find a mechanic that fil
 
 With a few suggested twists, I convinced the others to repeat cycling. When the repeat of cycling in *Onslaught* went over well with the players, it really made us rethink how we use mechanics. Rather than being disposable, we began thinking of our mechanics as tools that could be reused when the need called for it.
 
-![Gatekeeper of Malakir](http://wizards.com//mtg/images/tcg/products/zendikar/glf2hjr9x2_EN.jpg)
+![Gatekeeper of Malakir](https://i.ormos.uk/78/db/78dbbfb4331149a06ff7ffe21a0dda440eea7709cd1d2096028e00cff13a0316.jpg)
 
 Then during *Shards of Alara* design, cycling would again be the mechanic that made us question how we used old mechanics. Bill Rose (VP of Ramp;D) felt that cycling would help him achieve the design he wanted for the block. Moreover, Bill had come to the conclusion that repeating mechanics wasn't something we should merely be able to do, it was something we should actively seek out. While **Magic** design is deep, it is finite. One of the ways to help preserve it is to make the active choice to bring back mechanics more often. 
 
@@ -111,7 +111,7 @@ With that in mind, we set out to make some memorable cards with kicker. At rare,
 
 Click here.
 
-![Rite of Replication](http://wizards.com//mtg/images/tcg/products/zendikar/at9we52gco_EN.jpg)  
+![Rite of Replication](https://i.ormos.uk/6d/47/6d47189327c87c0b19db7e9100ffa8038ac3a9094d15b91a67b1153e23423df2.jpg)  
 
 Note that the kicker is more than the converted mana cost of the spell. You don't get this effect until you have nine mana, but wow is it a large effect. We costed the cards so that you might still play them without kicking them, especially if you have need of them earlier in the game. This, by the way, is the general philosophy to most kicker designs: you want both halves of the spell to be useful.
 
@@ -121,7 +121,7 @@ Land Ho
 
 During Part I, I talked a lot about how we created landfall, but there was another vein of land design that also led to material that would end up in *Zendikar*, albeit not as a keyword. Interestingly enough, though, it did start with a keyword. We called it manabond, and here's how it worked. A spell with manabond could be exiled from your hand in exchange for a land token that could tap to produce a colorless mana. Essentially, any manabond card doubled as a land that produced colorless mana.
 
-![](http://wizards.com//mtg/images/daily/mm/mm57_KazanduRefuge.jpg)  
+![](https://i.ormos.uk/3e/12/3e127c3a0e283213ef0081709c0b602330995570cf0fa9b8a88b8f5b8fa6b9d6.jpg)  
 
 The idea was that we were essentially creating split cards in which half of the card was a land and the other was a spell. We tried a number of incarnations, including the wacky split card I just talked about. That didn't work because having instants and sorceries on the battlefield would cause the space/time continuum to collapse according to Mark Gottlieb (**Magic** rules manager). Another version we tried had you able to play the card face down on the battlefield as a colorless-producing land. That didn't work, as the game already defines a face down card in play as a colorless 2/2 creature thanks to morph.
 
@@ -139,7 +139,7 @@ Deadly Bog was a black kill spell that doubled as a [Swamp](https://web.archive.
 
 Here is a valuable design tip. It doesn't matter how you meant for something to be used. It is how it is used that matters. The card as presented was causing unfun games as players were unconsciously mana-screwing themselves. And to be fair, the issue went beyond skill level. Even when I had Deadly Bog in my hand, played in my deck counting it as mostly a spell so that I was not mana screwed by it, I still felt bad when I had to play it as just a tapped [Swamp](https://web.archive.org/web/20090921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). Yes, the intellectual side of me found it silly as the land ability was merely a bonus added to the kill spell, but the emotional side of me felt bad doing it. The card created a bad feeling.
 
-![](http://wizards.com//mtg/images/daily/mm/mm57_NeedlebiteTrap.jpg)  
+![](https://i.ormos.uk/91/3a/913aa6924d4955985370fb3f117c2ccd25ba614150616927735f4a546c509dae.jpg)  
 
 Valuable design tip #2: Things that force your players to do something in the game that makes them feel bad are mistakes. This isn't to say you can't have tension or occasionally force your players to make tough decisions, but if the spell routinely causes ill will when they have to play it in a certain way, it is a mistake to print. Our job is to entertain the players and help them have fun. Purposely creating ill will does not advance either agenda.
 
@@ -147,19 +147,19 @@ We liked the lands though, so we decided what we would do was reduce them to jus
 
 During development, it was decided that even the one mana effects at uncommon were causing moments of frustration, so we just left the free common cycle.
 
-![Teetering Peaks](http://wizards.com//mtg/images/tcg/products/zendikar/uti0giv28g_EN.jpg)  
+![Teetering Peaks](https://i.ormos.uk/aa/1c/aa1c85a9fb020dacd75f2419ad116e5e89ae981e2d522d82dbd931fa3688fdb8.jpg)  
 
 One of the reasons the development team felt that the uncommon cycle could go was that we had, in parallel design, created a cycle of lands that also had an "enter the battlefield" effect—the uncommon duals. 
 
-<table><tbody><tr><td><img alt="Graypelt Refuge" src="http://wizards.com//mtg/images/tcg/products/zendikar/1nbspwiidm_EN.jpg"><br></td><td><img alt="Sejiri Refuge" src="http://wizards.com//mtg/images/tcg/products/zendikar/83fm1nqy8p_EN.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Graypelt Refuge" src="https://i.ormos.uk/5a/8d/5a8ddef132564cecc37a2d8151699dcf1fc195ea0ff64bd31e30b34ba599ad23.jpg"><br></td><td><img alt="Sejiri Refuge" src="https://i.ormos.uk/e7/c5/e7c559cb06620898cd36fe153a7474420276a76b9ad58602811c299104c1792b.jpg"><br></td></tr></tbody></table>
 
 During design, because we had so many lands that had "enter the battlefield" effects, we had numerous cards that allowed you to put lands onto the battlefield. As such, when we were looking for an uncommon dual cycle, we were interested in finding dual lands that could have some small effect. When the idea (proposed by Erik Lauer) came up to have "enters the battlefield tapped" dual lands that gave you life, I stuck them right in the file. We had learned during *Invasion* that "enters the battlefield tapped" dual lands were slightly on the weak side, so allowing an ETB effect seemed like the perfect choice.
 
 The rare land cycle has its own story. 
 
-<table><tbody><tr><td><img alt="Emeria, The Sky Ruin" src="http://wizards.com//mtg/images/tcg/products/zendikar/07pwxsctos_EN.jpg"><br></td><td><img alt="Oran-Rief, the Vastwood" src="http://wizards.com//mtg/images/tcg/products/zendikar/iew4op884r_EN.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Emeria, The Sky Ruin" src="https://i.ormos.uk/d7/0c/d70c0f771db4eecef7d141b691e58e6ab806799a50d2040b3ea9b9eec2b24917.jpg"><br></td><td><img alt="Oran-Rief, the Vastwood" src="https://i.ormos.uk/9b/1c/9b1cec2ce2199000d71119cbdb49992c3262bb775eb1a3d9a6173d4e1c2b1404.jpg"><br></td></tr></tbody></table>
 
-<table><tbody><tr><td><img alt="Crypt of Agadeem" src="http://wizards.com//mtg/images/tcg/products/zendikar/ubtdx0q542_EN.jpg"><br></td><td><img alt="Valakut, the Molten Pinnacle" src="http://wizards.com//mtg/images/tcg/products/zendikar/j4bs111vpy_EN.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Crypt of Agadeem" src="https://i.ormos.uk/57/90/57904272339ea7b7c77d6bba48b0b24a390e02a99f2093b799fd5cb7b87c12f7.jpg"><br></td><td><img alt="Valakut, the Molten Pinnacle" src="https://i.ormos.uk/64/8c/648cdebed4c22272ef2615559e9d416b8a38ad755b0423da193edbe8bb20392e.jpg"><br></td></tr></tbody></table>
 
 The earliest version of the cycle had each one creating an effect when the appropriate land was played. As an example:
 
@@ -185,17 +185,17 @@ When last we left, I explained that the **Magic** Brand team (led by Elaine Chas
 
 The best analogy I can give is that of a house under construction. Imagine the buyer (the **Magic** brand team) walking in while all the work is being completed. As the person overseeing all the work (the general contractor in this analogy), I have a pretty good sense of how the house is coming together, plus I'm the person who made sure all the different builders communicated so that they worked together. The buyer has a huge investment in the outcome but may not see where the overall vision is going. It can be very disconcerting. Brand was invested in Ramp;D building a beautiful house. At the time, it was a little scary because so many of the pieces were still coming together.
 
-![](http://wizards.com//mtg/images/daily/mm/mm57_egy23c1txu.jpg)  
+![](https://i.ormos.uk/67/b7/67b7d400d0b82794659fca5c02b7850ea2971b8ccd5a3a94b5d6f67a08a83585.jpg)  
 
 The first thing we did was get the brand team to play the set. One of our goals during all the land-themed playtesting was to get land based mechanics that felt good when you played them. This paid off in the first playtest with the brand team. While they admitted they were still nervous, they said their apprehension was reduced. As the pieces slowly came together, we kept them in the loop. We'd show off cool art as it came in, or we'd let them join us in playtests as we fine tuned different mechanics. 
 
 Another thing that happened over time was that we kept coming up with new ways to reinforce our theme. During one Tuesday **Magic** meeting (a group meeting we have once a week for everyone in Ramp;D who works on **Magic**), for example, Brady Dommermuth pitched the idea of doing *Un*-set-style extended-art basic lands. "If the land matters in this set," he said, "Let's really make it matter."
 
-<table><tbody><tr><td><img alt="Mountain" src="http://wizards.com//mtg/images/tcg/products/zendikar/een0upo7p9_EN.jpg"><br></td><td><img alt="Island" src="http://wizards.com//mtg/images/tcg/products/zendikar/n8ipuzjnqd_EN.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Mountain" src="https://i.ormos.uk/f8/b6/f8b6aa0bf844d7cd46b9ce28d1a57e4a094cfd51083eb45e0ad1a8f4ee0be7bf.jpg"><br></td><td><img alt="Island" src="https://i.ormos.uk/fb/36/fb36fd985f5172b7cfb9fea0daa41cf435b6e403d66de7192951c353f92e3824.jpg"><br></td></tr></tbody></table>
 
 Aaron Forsythe (director of **Magic** Ramp;D) pushed the idea of bringing back the enemy fetch lands. We knew players had been asking about them for a long time, and they fit perfectly with the landfall mechanic. With each improvement, the set got better and better. It was my job as the lead designer (and then Henry Stern's job as lead developer) to keep "walking the brand team through the house" so they could see as the different elements started taking on their final form.
 
-<table><tbody><tr><td><img alt="Misty Rainforest" src="http://wizards.com//mtg/images/tcg/products/zendikar/48uutg1a1n_EN.jpg"><br></td><td><img alt="Marsh Flats" src="http://wizards.com//mtg/images/tcg/products/zendikar/q5mno2adv4_EN.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Misty Rainforest" src="https://i.ormos.uk/8d/32/8d32f126ba5428ffe1da7fdf72f1e4fafc9e730490a8218d68922b1ff586ae89.jpg"><br></td><td><img alt="Marsh Flats" src="https://i.ormos.uk/5a/29/5a2966b1a4956db17623fdb002b2b5832b294ff5a25cd1ecb7a6ccb4e6918e55.jpg"><br></td></tr></tbody></table>
 
 At the end of the design and development process, we use a Tuesday meeting to have a slide show with the completed cards where we show off what we've done. At the end of this, Elaine came up to me and said, "Okay, now I like it."
 
@@ -213,7 +213,7 @@ Brand New Day
 
 A little over a month ago, I ran a blurb at the end of [my column](https://web.archive.org/web/20090921000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/50) about an open position on the **Magic** brand team. For those who applied, or missed applying, that position is no longer open. So why are you reading this? Because another position has opened up.
 
-![](http://wizards.com//mtg/images/daily/mm/mm50_purvis.jpg)
+![](https://i.ormos.uk/83/d4/83d49c0e6a904cad6738222fb527dfaa9aeb22960dfd8dca03ab1352708252bf.jpg)
 
 You remember Mark Purvis. He read a blurb much like this one, clicked the link, and eventually became a **Magic** brand manager.
 
@@ -221,4 +221,4 @@ The **Magic** brand team is looking for someone who understands both **Magic** a
 
 Mark took the plunge, and now he has his dream job. You could be next.
 
-[![](http://wizards.com//mtg/images/daily/ads/zen_Pre.jpg)](https://web.archive.org/web/20090921000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/f5/d2/f5d2351effafc4036062c01c861e22090bf6bdb9ec724eb31794629038e43392.jpg)](https://web.archive.org/web/20090921000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

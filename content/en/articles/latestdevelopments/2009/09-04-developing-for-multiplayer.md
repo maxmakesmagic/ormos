@@ -119,7 +119,7 @@ Sometimes we make minor changes to cards that don't change their mechanics very 
 
 We also sometimes change cards to be more multiplayer-friendly even if there are costs that we must pay to do it. The first version of graft, *Dissension*'s blue-green mechanic, allowed you to move +1/+1 counters only to your own creatures. I was not here during *Dissension* development, but I can only assume that the conversation about how graft would work were very similar to the conversation we had about [Merfolk Sovereign](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Sovereign). We saw an opportunity to make the cards with the graft mechanic work better in multiplayer (and also enable the unusual design of [Cytoplast Manipulator](https://web.archive.org/web/20090904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Manipulator)), and after some discussion the costs to the change were deemed to be worth it.
 
-![Cytoplast Manipulator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytoplast+Manipulator)
+![Cytoplast Manipulator](https://i.ormos.uk/84/b0/84b056dd83889a55cce6fdce626fb34533a7e698be42f93742753ed0266b6178.jpg)
 
  
 

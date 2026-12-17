@@ -100,7 +100,7 @@ So what now?
 
 Now that the DCI has made it official, if you want to win this last weekend, my recommendation is to have [Stoneforge Mystic](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Jace, the Mind Sculptor](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) in your deck. And though the latest results have the first-place winners for the Philadelphia PTQ season (which includes a fair amount of pre-*New Phyrexia*) looking like this...
 
-![](http://wizards.com//mtg/images/daily/td/td148_chart.jpg)  
+![](https://i.ormos.uk/fa/ef/faefb5dc5c76ba4787f09cd6be5f6aef806c750a23fe5c378a296ddcf11b511d.jpg)  
 
 ... I would actually not recommend straight White-Blue Caw-Blade, but Twin Blade.
 
@@ -520,4 +520,4 @@ It's a strange world; about to get stranger. Let's keep it that way.
 
   
 
-![](http://wizards.com//mtg/images/daily/features/CMD_ArticleFooter_Top_OutNow_04.jpg)[![](http://wizards.com//mtg/images/daily/features/CMD_ArticleFooter_Button1_Static.jpg)](https://web.archive.org/web/20110623000000/http://archive.wizards.com/magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo%20)[![](http://wizards.com//mtg/images/daily/features/CMD_ArticleFooter_Button2_Static.jpg)](https://web.archive.org/web/20110623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/732)[![](http://wizards.com//mtg/images/daily/features/CMD_ArticleFooter_Button3a_Static.jpg)](https://web.archive.org/web/20110623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;set=%7C%5B%22Magic%3a+The+Gathering-Commander%22%5D)![](http://wizards.com//mtg/images/daily/features/CMD_ArticleFooter_UnderButtonsFrame.jpg)
+![](https://i.ormos.uk/50/62/50627d38880fd1cd365a8ca57eed923ce4ef0da7f31fede39e9a7329ded974ee.jpg)[![](https://i.ormos.uk/e1/39/e13946c9f68e3085a8aaa4926a45a73225e31a0204d3d7261bebe1ea291c53d7.jpg)](https://web.archive.org/web/20110623000000/http://archive.wizards.com/magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo%20)[![](https://i.ormos.uk/85/a7/85a7d9e4604432405c5e268627de46a400fb14542150d71d0fac36d5d70f9110.jpg)](https://web.archive.org/web/20110623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/732)[![](https://i.ormos.uk/c3/2f/c32fb5f3428875ffad57dc59c33b406441c6ea843025d3c834d012f56800306a.jpg)](https://web.archive.org/web/20110623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;set=%7C%5B%22Magic%3a+The+Gathering-Commander%22%5D)![](https://i.ormos.uk/81/77/8177cd4f78fc82160b505abdf36b91827e049f049103f23fd3e52030c677c35d.jpg)

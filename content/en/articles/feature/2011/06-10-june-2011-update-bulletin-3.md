@@ -107,7 +107,7 @@ There was a fierce internal debate as to what the name of this keyword should ul
 
 Unfortunately, due to... (spins Wheel of Blame)... the rain, I inadvertently stripped both Praetors of their printed creature type (Avatar) when Praetor was introduced as a creature type in *New Phyrexia*. Now, their type lines read Creature — Avatar Praetor. And before you ask, we looked at [Hand of Justice](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Justice). We sympathize, but it's not a Praetor.
 
-<table><tbody><tr><td>&#10;							<div><div><img alt="Ebon Praetor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ebon+Praetor"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Sanguine Praetor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sanguine+Praetor"></div></div>&#10;						</td>&#10;					</tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div><div><img alt="Ebon Praetor" src="https://i.ormos.uk/b4/ad/b4ad03bd051e798024389018bf2bc1a2005377e36f8191a7bac2a9121b039a45.jpg"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Sanguine Praetor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sanguine+Praetor"></div></div>&#10;						</td>&#10;					</tr></tbody></table>
 
   
 

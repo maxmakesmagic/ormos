@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf2)
 
   
 [Pedro Carvalho  
@@ -90,7 +90,7 @@ Lee Shi Tian
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
 
   
 [Kelvin Chew  
@@ -127,7 +127,7 @@ By virtue of being the higher seed, Lee won the right to choose to play. Lee was
 
 "Play! Come on, no one draws in this format," he derisively responded.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_sajgalik_lee1.jpg) *Eduard Dajgalik's white-blue control deck goes up against Lee Shi Tian's explosive [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck in the Quarterfinals.* 
+![](https://i.ormos.uk/75/b0/75b08d90f9db8ff0db82922b9fd5b26a0cd870c5f836335cd5037b3031421109.jpg) *Eduard Dajgalik's white-blue control deck goes up against Lee Shi Tian's explosive [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) deck in the Quarterfinals.* 
 
 ### Game 1
 
@@ -153,7 +153,7 @@ Despite a good shuffle from both players, Sajgalik was still dissatisfied with h
 
 Sajgalik quickly kept his four card hand, remarking that it was still the best hand he'd drawn yet. The first few turns passed with both players simply playing lands and passing the turn. Sajgalik tried to make a [Geist of Saint Traft](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) on the third turn, but a [Remand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) was going to force him to try again on the following turn. Rather than try, he simply passed the turn back to Lee with four lands available, including a [Tectonic Edge](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge), and four cards in hand. When Lee played his fifth land and passed the turn to Sajgalik, the English player used the opportunity to set a [Restoration Angel](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) on the table. Once again, Lee had [Remand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), this time off of a [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), and the board remained clear. With Lee down to one untapped land, Sajgalik used the opportunity to stick his 3/4 flier.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_sajgalik1.jpg) *Sajgalik laughs off a mulligan to four.* 
+![](https://i.ormos.uk/6a/07/6a07e5d7b556ca0345d8d58c2aea42039353e06ded38bcf2af6e0a0de0b8fc2d.jpg) *Sajgalik laughs off a mulligan to four.* 
 
 Lee drew his card and put his forehead in his hand, thinking deeply about which play to make. He held six cards and was a couple of lands from being able to safely [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) combo Sajgalik out. He played his sixth and used a [Search for Tomorrow](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) to grab the seventh. He was almost ready to try and end things. With enough mana available to cast [Cryptic Command](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), Lee ended his turn.
 
@@ -179,7 +179,7 @@ Sajgalik opened with a [Celestial Colonnade](https://web.archive.org/web/2012102
 
 Sajgalik had something in store to see what Lee had arranged, however, using a [Vendilion Clique](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) after Lee's draw to spy on his hand. He saw a hand of [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), [Izzet Charm](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm), and [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). He wasted little time in writing the cards down and choosing to wash away the eponymous [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). Lee drew to replace it and then searched out a pair of lands from his deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_lee1.jpg)
+![](https://i.ormos.uk/ba/11/ba112fed263ec3110c24176adecdf7226c4c566caaa11a6a88fdfb2a2c6f50fb.jpg)
 
 *Lee sits comfortably behind a large number of lands, which are a lot more threatening when [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) is looming.* 
 
@@ -205,7 +205,7 @@ Lee began to build his mana. His [Search for Tomorrow](https://web.archive.org/w
 
 With Lee at 8, Sajgalik tried to end the game, playing a [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage). Lee tried to use a [Remand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) to stop it, but a second [Snap](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster threatened to [Spell Snare](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) the [Remand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand). This would also give Sajgalik a third creature to go along with his [Mutavault](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), lethal with Lee at 8. Sajgalik let them both resolve, spelling doom on the following turn. With Sajgalik on one untapped land, Lee used [Beast Within](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within) on one of his lands to get a blocker and stay alive. Sajgalik attacked Lee down to two and then aimed a third [Tectonic Edge](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) at Lee's [Breeding Pool](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_sajgalik2.jpg)
+![](https://i.ormos.uk/70/9e/709e874607c4499c23e5aebea54ac99060e572aedc864a6898fd8d70cc8a2614.jpg)
 
 *Sajgalik's deck runs a lot more effectively with a seven card hand in the third game.* 
 
@@ -227,7 +227,7 @@ Surprisingly, both players yet again kept their openers. Lee began with a [Halim
 
 The reason soon became apparent, as Lee attacked with his Clique and added an [Obstinate Baloth](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obstinate+Baloth) to his team. He'd gone aggro, and he was bringing a big fighter to bear. Sajgalik found a fourth land, but his [Seachrome Coast](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seachrome+Coast) came into play tapped. There would be no [Restoration Angel](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) chain this turn. Lee attacked with his team, dropping Sajgalik to 9. When Sajgalik tried to cast a [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to fight back, Lee used a [Cryptic Command](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to counter it and return the [Celestial Colonnade](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) to his hand, trying to pin Sajgalik to three lands once more. Unfortunately for him, Sajgalik drew his card, snapped an [Island](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) into play with a smile, and sent his Geist over. Lee blocked the Geist with his Elder and sacrificed it, taking 4 from the Angel token. After combat, Sajgalik used a [Restoration Angel](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) to untap the Geist, ready for the follow-up attack from Sajgalik.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_lee2.jpg)
+![](https://i.ormos.uk/0c/5e/0c5e884ec463b2d0e9fa7e6f5e32fc2627709f376ed9e0c59f552992851876ee.jpg)
 
 *Lee carefully plots out his aggressive play in the fourth game.* 
 
@@ -235,7 +235,7 @@ And attack he did, sending in both his Clique and the Baloth, undeterred. The An
 
 Now it was Lee's turn to think. He managed to decide to attack with his Baloth before the judges broke out their cattle prods, forcing Sajgalik to go to 1, though he was forcefully unhappy about it, worried that Lee might have [Volcanic Fallout](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout). Once he realized that he didn't, he became visibly relieved. Heavily visibly relieved, breathing so deeply you'd have thought he just finished a marathon. After combat, play resumed its glacial pace. At the end of Lee's turn, Sajgalik slowly dropped a [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) into play, hands shaking.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling%20Time)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling%20Time)
+[![](https://i.ormos.uk/f8/97/f897e48a0b4257409e1999d969ae8613acbc2011ff8a58923454f88fc05f2d82.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling%20Time)
 
 Lee's face showed a mixture of concern and curiosity. In response to the [Snap](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster, Lee tapped two mana and simply sat there staring at Sajgalik's board. At this point, the Head Judge stepped in to inform the players that the pace of play was unacceptable, and any future comments from the judges would be accompanied by penalties. With the warning out of the way, Lee set about casting and resolving his [Telling Time](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time). In pieces. One card went straight to the bottom of the deck. The other two sat in a sort of limbo for 30-45 seconds before the Head Judge stepped in to issue the first warning for slow play, informing Lee that he would be given a game loss should the pace of play continue to be so slow.
 
@@ -277,7 +277,7 @@ And then, for some reason, after a [Mana Leak](https://web.archive.org/web/20121
 
 Lee had done it: he had the [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift). He cast it, sacrificing six lands and fetching enough [Mountain](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s to finish Sajgalik off. With the triggers on the stack, the Head Judge came over for a little conference with the players about the possibility that Lee had improperly tapped his lands to cast the pair of [Cryptic Command](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)s on the previous turn. After a consultation with the table judge and both players, it was determined that even if he had (which I firmly remember him doing), he clearly had enough to properly afford it, thus the play stands. At one point during the discussion, there was an almost imperceptible "Oh..." from Sajagalik as his gaze dropped to the Clique in play. From my perspective, it seemed as though he had just realized that both players had somehow missed that trigger. In any case, the triggers resolved and Sajgalik ended up on the wrong end of eighteen damage, giving the final game of the match to Lee.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/qf_sajgalik_lee2.jpg)
+![](https://i.ormos.uk/a1/98/a19896b9c97f50c323e6aba2d27d641e6226027d1ba2329302e3f63bf26fac96.jpg)
 
 *Both Sajgalik and Lee discuss with the judge over the brutal missed [Vendilion Clique](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) trigger.* 
 

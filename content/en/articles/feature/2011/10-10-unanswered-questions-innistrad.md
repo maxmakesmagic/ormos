@@ -286,7 +286,7 @@ Flip cards fared very poorly in our market research. The player base didn't like
 
 Why do I believe the flip cards were received badly? I don't believe it's the mechanics, because we've done other "cards fundamentally change into another card" mechanics, and none of those did as badly as flip cards. What I believed did flip cards in is that they just look ugly.
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
  
 

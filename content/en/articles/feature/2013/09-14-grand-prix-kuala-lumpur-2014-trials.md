@@ -52,7 +52,7 @@ archive_source:
   sha256: 7c087f1da6673960bfefa818f3ec34c108c872d71cfccec0ca6e3414beefa7b2
 render_recovery: []
 ---
-<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/grandprix.png"><p>Find a Trial Near You!</p></div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png"></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/grandprix.png"><p>Find a Trial Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 
 Grand Prix Kuala Lumpur Trials will be run at Asia Pacific and Japan WPN locations from November 2, 2013 to January 12, 2014. Each awards the winner a two-round bye to Grand Prix Kuala Lumpur.
 

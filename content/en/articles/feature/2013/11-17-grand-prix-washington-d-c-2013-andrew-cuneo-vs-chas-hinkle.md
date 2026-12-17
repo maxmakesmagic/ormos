@@ -84,7 +84,7 @@ And when he found [Emrakul, the Aeons Torn](https://web.archive.org/web/20131117
 
 And it was, but not how you would think.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r12_hinkle.jpg)
+![](https://i.ormos.uk/fa/a4/faa4036efae51b42127c15d11a5cd0ccea610951404e6d0324c289870676075d.jpg)
 
 *Chas Hinkle seemed to have it all: fame, power, turn one 15/15 Eldrazi. Everything. Until he met a Wurm he couldn’t match.*
 
@@ -110,7 +110,7 @@ Hinkle actually drew well, finding a land and a [Lotus Petal](https://web.archiv
 
 However, they let Cuneo play Magic during those first few turns when Hinkle was doing nothing. True story. He used that time well, casting a few elves and firing off a small [Glimpse of Nature](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) on his third turn to get ahead. Still, it looked like Hinkle might get his opening to activate [Sneak Attack](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack).
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r12_cuneo.jpg)
+![](https://i.ormos.uk/34/2c/342cce507f6735c543399530369966692d48c96fcf355562b56a3cf6d1b8e6cb.jpg)
 
 *Andrew Cuneo. You wouldn’t like him when he’s Green. (Yes you would, Andrew Cuneo is an exceptionally likeable guy. He’s just difficult to defeat.)*
 

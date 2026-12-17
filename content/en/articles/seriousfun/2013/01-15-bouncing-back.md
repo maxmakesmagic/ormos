@@ -315,7 +315,7 @@ If you play [Karador, Ghost Chieftain](https://web.archive.org/web/2013011500000
 
 If you play [Myojin of Night's Reach](https://web.archive.org/web/20130115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Night%27s+Reach) or [Anowon, the Ruin Sage](https://web.archive.org/web/20130115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anowon%2C+the+Ruin+Sage), opponents' graveyards will end up filled with targets for you. Throw in [Persecute](https://web.archive.org/web/20130115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) for full effect. (Do so at your own risk.) 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Myojin of Night's Reach" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Myojin+of+Night%27s+Reach"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Anowon, the Ruin Sage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Anowon%2C+the+Ruin+Sage"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Myojin of Night's Reach" src="https://i.ormos.uk/1b/37/1b37348232baa6bcf9aa6dba179a86691c09e00d5288390c4d8cb12698afbf88.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Anowon, the Ruin Sage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Anowon%2C+the+Ruin+Sage"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 And that's all I have to say about Sepulchral Primordial in Commander. Let's move on to the rest of the card.
 

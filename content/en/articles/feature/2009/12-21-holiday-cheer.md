@@ -71,7 +71,7 @@ render_recovery:
 "Ho, ho, ho! Midgets! Er—Readers! You have all heard the rumors—Kris Kringle is out with a mysterious back injury. Sources very close to Borborygmos's social club confirm that this is true. That is why I, Borborygmos, will be delivering the presents this year! I have Elves. I have toys. I have snow. I even have a sleigh! I know when you are sleeping, when you are awake, when you are running in terror from the might of Borborygmos. Spreading holiday cheer does not seem so difficult! Happy Holidays!"  
  –Borborygmos
 
-![Borborygmos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Borborygmos)
+![Borborygmos](https://i.ormos.uk/14/b0/14b03501180e8824fbce090a266aa1b9c403bfd302d7a53bb77cc080dd0ba34e.jpg)
 
   
 

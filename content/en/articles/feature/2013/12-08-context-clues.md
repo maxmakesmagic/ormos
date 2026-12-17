@@ -151,7 +151,7 @@ For example, here is an image I printed out and pinned to my desk to constantly 
 
 That said, there are two areas where abbreviations can be useful. The first is mana abilities. Adding mana to your mana pool is such a frequent occurrence that we can abbreviate "Add \[color symbol(s)\] to your mana pool" as "Add \[color symbol(s)." Second, abilities where the player chooses a mode (which we call modal abilities) can lose some of their "and/or" text and punctuation, and be presented as a full ability. For example, Bow of Nylea could be written as:
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_colorless_1.png)![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_green_color.png), ![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png): Choose one—
+![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_colorless_1.png)![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_green_color.png), ![](https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png): Choose one—
 
 *   Put a +1/+1 counter on target creature.
 *   Bow of Nylea deals 2 damage to target creature with flying.

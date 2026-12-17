@@ -70,7 +70,7 @@ Cuneo started off dropping some, well, Elves, into play, as Spiess did his best 
 
 Though the Symbiote decided to take up farming, Cuneo used it to start cycling his Elvish visionary, pulling ahead as Spiess was unable to do much more than draw lands and stare at a pair of [Force of Will](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) in his hand.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r7_spiess.jpg)
+![](https://i.ormos.uk/8c/7d/8c7d4beed8586b3897ebbe31515305fc69159c6be0727ed4838cab3312d092f4.jpg)
 
   
 *Kurt Spiess is a local ringer, but found himself flooded out early against Andrew Cuneo.* 
@@ -97,7 +97,7 @@ Cuneo, meanwhile, started digging out of the Jitte-induced hole with three Elvis
 
 But it was really all he needed to do, as Spiess drew land after land after land. His first nonland card was, awkwardly enough, a [Thoughtseize](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). It revealed a hand full of goodies on Cuneo's side, accomplishing, in essence, little more than helping to kill Spiess faster.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/r7_cuneo.jpg)
+![](https://i.ormos.uk/c4/15/c4152a7fae330148d3c40f53d82fe509ac1dfcfd84bb22a0424250f11036be1f.jpg)
 
   
 *Cuneo was anything but Green with envy in the second game. And other puns about Elves.* 

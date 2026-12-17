@@ -78,7 +78,7 @@ As we celebrate the New Year and the year recently past it's hard not to be awar
 
 And yet, at the same time, it's also hard to escape the feeling that time is cyclical, almost repetitious. The big storylines of 2008 feel like throwbacks to earlier years. The return of The Perfect Storm to the top of the Vintage metagame and the restoration of [Time Vault](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Vault) are echoes of the past, different eras converging in the present. The murder of [Gush](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) and company was a repeat execution for a repeat offender. 
 
-<table><tbody><tr><td><div><div><img alt="Time Vault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Time+Vault"></div></div></td>&#10;					<td><div><div><img alt="Gush" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gush"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Time Vault" src="https://i.ormos.uk/f3/54/f354f4d5df286d9ca8ac47772ba870c971f89bcf318daefe54443c830a50fb51.jpg"></div></div></td>&#10;					<td><div><div><img alt="Gush" src="https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg"></div></div></td>&#10;				</tr></tbody></table>
 
   
 
@@ -166,7 +166,7 @@ David Beduzzi smashed through a hundred a fifty players piloting a devastating, 
 
 Not since the restriction of [Trinisphere](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) have prison decks so quickly locked their opponent's out of the game. At the same time, David's deck uses [Metalworker](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) to fuel [Triskelion](https://web.archive.org/web/20090112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Triskelion) and [Karn, Silver Golem](https://web.archive.org/web/20090112000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%252C%2BSilver%2BGolem) equipped with enormous hardware like [Sword of Fire and Ice](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice). It also abuses an old favorite from Standard and Extended, [Arcbound Ravager](https://web.archive.org/web/20090112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Ravager and Trike are used in tandem for a faster goldfish, often porting counters to Trike, bulking him up to Hulk-sized proportions for instantaneous victory.
 
-<table><tbody><tr><td><div><div><img alt="Triskelion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Triskelion"></div></div></td>&#10;					<td><div><div><img alt="Arcbound Ravager" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcbound+Ravager"></div></div></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Triskelion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Triskelion"></div></div></td>&#10;					<td><div><div><img alt="Arcbound Ravager" src="https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg"></div></div></td>&#10;				</tr></tbody></table>
 
   
 

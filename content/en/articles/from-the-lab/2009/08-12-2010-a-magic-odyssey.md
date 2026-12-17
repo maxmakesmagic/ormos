@@ -79,7 +79,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_helloNoel.jpg)
+![](https://i.ormos.uk/62/5e/625eabce7bf757727bedc3c4733ab9af9c057568ff2fde75e08828b3ca0265a1.jpg)
 
 If this were the alternate reality of [**Space: The Convergence**](https://web.archive.org/web/20090812000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391), I could go right ahead and improve that pun in the title. However, as things stand now, I prefer this reality, where ***Magic** 2010* is the stuff of articles and combos. No, this isn't a column about a fictional Standard consisting of ***Magic** 2010* and *Odyssey* block. (That would definitely be cool, though. I'd definitely have to use both versions of [Haunting Echoes](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes)!) Instead, I'm just going to pick three juicy rares from ***Magic** 2010* and have a massive build-around session. You know, like I usually do when I'm not busy with contests and theme weeks.
 
@@ -95,7 +95,7 @@ Well, it's two years later, and ***Magic** 2010* has a couple of these as well. 
 
 [Open the Vaults](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) + [Time Sieve](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Sieve)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_cross1.jpg)  
+![](https://i.ormos.uk/56/6d/566d2580ee91c978c558145355366627ce5339609acbb5b82cc147af82ac2ef9.jpg)  
 
 This combo does technically require more than those two cards, but the core of the combo is there. Besides, [Time Sieve](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Sieve) requires more than just itself anyway, and for good reason! Pop the Sieve and other artifacts (cantripping ones or not) to take another turn. [Open the Vaults](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults) can bring them all back, and on your new turn you can advantage of things like [Arcbound Crusher](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher) and [Disciple of the Vault](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). Jacob Van Lunen [wrote about](https://web.archive.org/web/20090812000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/boab/50) a budgetary version, in which he used [Tezzeret the Seeker](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker) as the Standard pool's win condition.
 
@@ -105,7 +105,7 @@ Here's another weird marriage. I don't know what the offspring of a Scarecrow an
 
 [Vampire Nocturnus](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nocturnus) + [Painter's Servant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_cross2.jpg)  
+![](https://i.ormos.uk/a6/c6/a6c61d53acc0e73c2eb38827fe56b25b6fecb18d3d6c31bbfa7d8764f24a7e94.jpg)  
 
 If you name black with [Painter's Servant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painter%27s+Servant), then your Vampires will always have the bonus, even if a [Swamp](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) is on top. Another Vampire that works well with the helpful Scarecrow is [Repentant Vampire](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire). Since each creature is black, a thresholded [Repentant Vampire](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire) will always have a target to waste. Amongst other ***Magic** 2010* cards, turning all spells black smells like a swelling boost to [Mold Adder](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mold+Adder), while [Lightwielder Paladin](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightwielder+Paladin) and [Celestial Purge](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) will be happy to hose down a newly black [Snapping Drake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake).
 
@@ -115,7 +115,7 @@ Our last marriage today is an all–***Magic** 2010* one.
 
 [Goblin Artillery](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery) + [Harm's Way](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harm%27s+Way)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_cross3.jpg)  
+![](https://i.ormos.uk/bf/3c/bf3c379aa980c7bc1b723dee422ec8217eaaed754b647bad3f71fcb75e17621d.jpg)  
 
 [Harm's Way](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harm%27s+Way) was a card that immediately caught my eye in the spoiler. I thought, "My, my, it's a white [Shock](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)!" Of course, the 2 damage has to be going your way first, but besides that, yep. So proactively creating some self damage seems good here, and [Goblin Artillery](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery) is a good way to do that. Combine these two and [Goblin Artillery](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery) has "![White mana](/assets/mana/white.svg), ![Tap](/assets/mana/tap.svg): [Goblin Artillery](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Artillery) deals 4 damage to target creature or player and 1 damage to you" for a turn. [Isochron Scepter](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) makes the combo a bit pricier but repeatable as well. [Urza's Armor](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Armor) (which has ALWAYS reminded me of the Defend Plus badge from *Paper Mario*) can even neutralize that singular point of damage. (But seriously now: Not only do they both reduce damage by 1, but the Armor also costs ![6 generic mana](/assets/mana/colorless6.svg) to play, just as the Defend Plus costs 6 Badge Points to wear. [Conspiracy](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)? Or does Urza live in Shy Guy's Toybox? We'll never know. Rats.)
 
@@ -123,7 +123,7 @@ Our last marriage today is an all–***Magic** 2010* one.
 
 Where Wolf? There Wolf.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_masterSplash.jpg)  
+![](https://i.ormos.uk/c6/03/c60399361b083d3fd9d19271b64deed66880cd2e6c7fadfc5110228651b349ee.jpg)  
 
 All right, onto some juicy decks. [Master of the Wild Hunt](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt) is a splendid green mythic rare that seems ripe for the building. The Master pumps out Wolf tokens, and when he has enough, he sics them on an unsuspecting target.
 
@@ -185,11 +185,11 @@ It's a shame there are no actual Wolf creatures in Standard, so I'll have to mak
 
 Ideas Bound
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_lurkingSliver.jpg)  
+![](https://i.ormos.uk/fa/86/fa864d4caae54ed920c64e1c5926ad8326a0fe9718e2cd233bf81495a5ee1add.jpg)  
 
 Before my next sentence offends anyone, I'd just like to say that I love having the honor of previewing awesome cards like [Hive Mind](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind) and [Master Transmuter](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter). With that being said, I hate building around someone *else's* preview card when they've already exhausted much of the potential from it. This conundrum comes up most recently with [Lurking Predators](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Predators), which Kelly Digges [analyzed more than sufficiently](https://web.archive.org/web/20090812000000/http://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/sf/46). Of course, I haven't let this stop me from playing around with [Where Ancients Tread](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Where+Ancients+Tread) and Broodmother Dragon, but I still feel bad claiming ideas that have already been documented.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_3Cards1.jpg)  
+![](https://i.ormos.uk/25/19/2519d180762b5e1f9fa1090fd2a8e452b11904acd54ea43f5f1a2821ae2fbe01.jpg)  
 
 I'm not going to let it stop me contributing to general combo-nation, though. My big idea (before I realized it was already Kelly's big idea) was to use creatures that counter spells when they hit the battlefield to stop the incoming spell, such as [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake), for example. Then, a creature such as [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Apprentice) or [King Crab](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Crab) (for weird points, the latter) could nestle it back on top on my turn for a soft lock.
 
@@ -203,7 +203,7 @@ In order:
 
 For the uncounterables, I used [Venser, Shaper Savant](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+Shaper+Savant) as [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)s 5-6. [Volcanic Fallout](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) sure isn't unbounceable!
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Volcanic+Fallout"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Momentary+Blink"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Volcanic+Fallout"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink"><img alt="" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></div></div></td></tr></tbody></table>
 
 To answer burn on [Sunscape Apprentice](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Apprentice): [Momentary Blink](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) was [Mystic Snake](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake)'s best bud from *Time Spiral* for a reason. Simply go to that combo, and counter the burn spell with a Blink of an eye.
 
@@ -286,7 +286,7 @@ Let's say you played a turn-six [Novijen Sages](https://web.archive.org/web/2009
 
 [Sage of Fables](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Fables) says hi from Standard, by the way. Sure, it's not as explosive, but it's cheaper, and I might as well run both. [Plaxcaster Frogling](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxcaster+Frogling) (Doug's selection of protection) can shroud the Hydra and the Sages.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_2Cards1.jpg)  
+![](https://i.ormos.uk/33/20/3320e1e7f657577866ba77464df1cd0a3e74175b1a3ec23e448a4015df02f551.jpg)  
 
 Now that we're firmly in blue, let's use a new ***Magic** 2010* card that Doug alluded to in his article: [Alluring Siren](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alluring+Siren). Letting [Protean Hydra](https://web.archive.org/web/20090812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hydra) taste the red zone is bad news bears for your opponent.
 
@@ -345,4 +345,4 @@ Hmm .... drawing cards, protecting growing threats, +1/+1 counters, green and bl
 
 Next week I might encounter a farmer of riots. (What?) Until then, bye!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl51_quote.jpg)
+![](https://i.ormos.uk/88/ab/88ab82c1ccb21a18e719141871b9252fb62db74a0fb02f12f4048c23bf4d3f13.jpg)

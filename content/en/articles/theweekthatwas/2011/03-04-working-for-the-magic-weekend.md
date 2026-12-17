@@ -131,7 +131,7 @@ I caught up with the two players to talk to them about their **Magic** Weekend e
 
 **Matthias:** Our **Magic** club would usually make the half-hour trip from St. Olaf College to the Twin Cities for States and Regionals. While I would say that I became one of the more seasoned players at my college, none of us really did well at larger events. In 2008, I played a red-green Ramp deck—without [Chameleon Colossus](https://web.archive.org/web/20110304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), because I didn't own any—and made the Top 4 of Regionals off a string of good match-ups and good luck. Although I went 6-8 at Nationals that year, the experience encouraged me to start going to FNMs and weekly drafts at local stores.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chameleon+Colossus)](https://web.archive.org/web/20110304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus)
+[![](https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg)](https://web.archive.org/web/20110304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus)
 
   
   

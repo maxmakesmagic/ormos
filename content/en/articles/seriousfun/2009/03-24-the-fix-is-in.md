@@ -91,7 +91,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![](http://wizards.com//mtg/images/daily/sf/sf31_cliffrunner.jpg)
+![](https://i.ormos.uk/4d/43/4d43af2961f2629c4dcbb47a6330efb2c70172a5701eba44aa9b8cc8ba22119b.jpg)
 
 Ahh, another theme week. Like Noel deCordova over on From the Lab, I love theme weeks because of the direction they provide. Sometimes I'm not quite sure what to write about, but then I check the schedule and discover that it's Prosthetic Forehead Week or whatever, and I'm set.
 
@@ -105,7 +105,7 @@ I went through my collection, drawing on ideas I'd been setting aside for a whil
 
 Imminent Domain
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_cross1.jpg)  
+![](https://i.ormos.uk/fc/a2/fca27dd3869a43d882a8738baa4b7a0c1bb4cb41d940e3d4036bd32379ded676.jpg)  
 
 With *Conflux* still minty-fresh, domain was the first thing I thought of when I sat down to brainstorm. I've been wanting to make a domain deck for a while. At first I reached for *Conflux* cards like [Armillary Sphere](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere) (which, although I know what an armillary is, I keep wanting to call Armadillo Sphere) and [Shard Convergence](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Convergence) that put lands into your hand. As Chris Millar showed in his [feature article](https://web.archive.org/web/20090324000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/31) Monday, there's plenty to be done with cards like that.
 
@@ -115,13 +115,13 @@ I quickly realized, however, that a big part of what I like about green's mana f
 
 What are those, you might ask? After some deliberation, I settled on [Farseek](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), [Search for Tomorrow](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), and [Exploding Borders](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders), with backup on the fixing front from [Shard Convergence](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Convergence) and [Terramorphic Expanse](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse). [Farseek](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) gets *Ravnica* dual lands, which have two basic land types, which is awesome. Most of my *Ravnica* duals are tied up in other decks right now, but the two I was able to muster, combined with four copies of [Farseek](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), made for some exciting starts. [Search for Tomorrow](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) can't get *Ravnica* duals, but it makes up for that by putting lands into play untapped and switch-hitting, making a great one-drop early on and fixing on the fly for three-but-really-two later on. [Exploding Borders](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders) is a card I like probably more than I should.
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_explodingBordersCard.jpg)
+![](https://i.ormos.uk/6a/76/6a76743bd9f526ab99872b9215edaa0fb26b20bc4572891b2f19e1debbafbf91.jpg)
 
 Quick Wizards insider story: I sort of designed [Exploding Borders](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders). Why sort of? Well, when I designed it, it was in *Shards of Alara*, it cost ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg), and it dealt damage to target player equal to *the number of lands* you control. Like Mark Rosewater, I submitted the card because it was interesting, with no thought of whether it was fairly costed (hint: not even close). The card went to ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg), then ![2 generic mana](/assets/mana/colorless2.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg), then ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg). It left the file entirely shortly thereafter when it became clear that there was no cost at which the card could both do its job as a [Rampant Growth](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and be remotely fair compared to other [Lava Axe](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Axe) variants from the past.
 
 By that time, though, *Conflux*'s domain theme was taking shape, and several people remarked that Rampant Axe (or Lava Growth or whatever dumb thing I called it) would make a fun, fair domain spell. When *Conflux* needed a new red-green common spell, it was Alexis Janson who suggested using the domain version of the card to fill the hole. As a bonus, the card got some of my favorite art in the set.
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_explodingBordersSplash.jpg)  
+![](https://i.ormos.uk/a4/40/a440bc239be782f6d2c90020ec0b504bc587b9beaa071956f15b338908a426c0.jpg)  
 
 Anyway, back in the present, or at least the much more recent past: with my mana-fixing suite in place and the rest of the 60 rounded out with domain cards, I shuffled up for some "goldfish" games (solitaire practice games to see how the deck does against an opponent who does nothing) to see what I could do.
 
@@ -199,17 +199,17 @@ While writing this article, I remembered my previous idea of using [Utopia Mycon
 
 Eye Spy
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_cross2.jpg)  
+![](https://i.ormos.uk/d4/4f/d44f318d8a3139bb4408b3b6f49bd212086722dbcfbe107fd0c2d7902b7a580f.jpg)  
 
 Tracking back to another idea I touched on briefly, I finally put together a deck centered on [Skyward Eye Prophets](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets) and [Coiling Oracle](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle). The effect those cards share—the Oracle as a "comes into play" ability, the Prophets as a tap ability—just makes me feel good. Like [Faerie Mechanist](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Mechanist) or [Gift of the Gargantuan](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+the+Gargantuan), I'm rapping the top of my deck and hoping for a match. But unlike a lot of other similar spells, even if the result isn't the "ding ding ding!" of a land hitting play, I still get to keep the card.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyward+Eye+Prophets"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coiling+Oracle"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyward+Eye+Prophets"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle"><img alt="" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></a></div></div></td></tr></tbody></table>
 
 If I recall correctly from *Ravnica* block Limited, hitting a "bounceland" on turn two off of a [Coiling Oracle](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle) was the sickest thing in the history of things. It was like resolving [Kodama's Reach](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) on turn two—one extra land into play, one into your hand—so you have four mana available on turn three, usually in three or four different colors. Good times. Bouncelands are also good for more traditional mana fixing, something this three-color deck was going to need. In went the bouncelands.
 
 I'd recently opened up two [Giltspire Avenger](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giltspire+Avenger)s in rapid succession. It's the right colors for this deck, its exalted goes well with my relatively small collection of competent attackers, and it shares another quality with [Skyward Eye Prophets](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets): a tap ability. That part didn't really tug at me until I was randomly flipping through my *Lorwyn* cards for the previous deck and hit upon my two copies of [Thousand-Year Elixir](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand-Year+Elixir)](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir)
+[![](https://i.ormos.uk/67/fc/67fcb9b1c4e8c2ee7ff03fb32f48fa4273d98fdf47372ec18ac94e5adae61e1f.jpg)](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir)
 
   
 
@@ -217,7 +217,7 @@ Oh, now this is getting exciting. Add in the single [Knight of the Reliquary](ht
 
 Realizing that this deck was potentially going to ramp up to ridiculous amounts of mana, I put in two copies of [Martial Coup](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup). It's sort of a shame to imagine losing my accelerator to my [Wrath](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) effect ... but that's why I'd already set aside [Shield of the Oversoul](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul). The Shield turns [Skyward Eye Prophets](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyward+Eye+Prophets) into a much better attacker that also survives [Martial Coup](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup), and it can do the same for [Giltspire Avenger](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giltspire+Avenger), [Rhox War Monk](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+War+Monk), or [Knight of the Reliquary](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary). I also threw in [Steel of the Godhead](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) to make the Prophets a different kind of awesome attacker.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+the+Oversoul"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steel+of+the+Godhead"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+the+Oversoul"><img alt="" src="https://i.ormos.uk/34/09/3409ba6607915b6f5e2226e0306a7b011190362eba5be55f02b41a6451b17d2c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead"><img alt="" src="https://i.ormos.uk/ff/51/ff5110a3acbbff260166cf103cd9af288cad521586c09cbf0bce364d51c63f78.jpg"></a></div></div></td></tr></tbody></table>
 
 <section class="archive-deck" data-deck id="step_three_prophet">
 <h2>Step Three: Prophet</h2>
@@ -290,7 +290,7 @@ The resulting deck is pretty fragile—built as it is around a rickety mana base
 
 Five on Three
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_cross3.jpg)  
+![](https://i.ormos.uk/62/d7/62d77a6d0cc90e722f466bc2923ad97d3453002efa88e8c13ac1d3cb9bd8c0c3.jpg)  
 
 Speaking of "concept," this next deck is a little bit loose, and it's definitely not a multiplayer deck. The idea is to get up to ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) as quickly as possible, slam down something ridiculous, and cross your fingers. Because the mana fixing is all one-shot, you're really banking on one or two big dumb things to win the game for you.
 
@@ -354,7 +354,7 @@ The result is not for the faint of heart.
 
 The [Firespout](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout)s are a concession to some kind of back-up plan, with the added bonus that all of the beaters in this deck either survive a [Firespout](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout) or come back after one. [Etched Oracle](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle) is the deck's only meaningful way to reload, so I wouldn't ever want to get greedy and play it for less than four colors—I need those cards.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Firespout"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Etched+Oracle"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout"><img alt="" src="https://i.ormos.uk/7f/55/7f552ddad5a0d0cab6561a900a930392948a4207eb88929aeb564d27f5ed1431.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Etched+Oracle"></a></div></div></td></tr></tbody></table>
 
 I say this isn't a multiplayer deck because it does pretty much the exact opposite of what you want a multiplayer deck to do. Charging out of the gate is liable to get you killed at the multiplayer table, where you can't possibly kill all your opponents before they kill you. And ideally, your multiplayer deck has a plan for the endgame and some sort of staying power.
 
@@ -362,7 +362,7 @@ Don't let me stop you from going out in a blaze of glory, though. This would be 
 
 Quick Draw
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_cross4.jpg)  
+![](https://i.ormos.uk/07/35/07350e3201b1937d38403bf29c0914ed6e9ce68095159ac1f2480c5edd342a2d.jpg)  
 
 While we're on the subject of blazes of glory, we might as well discuss this fourth deck I built. It's hybridized from two concepts for artifact aggro decks. The first is one I've discussed before, as an idle curiosity—the combination of [Salvage Titan](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvage+Titan) and cheap artifacts that replace themselves to get a really fast 6/4 on the table without using up a lot of cards. In that, it's similar to the previous deck. The second concept, though, takes a bit of the long game into account, with [Esperzoa](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esperzoa) recurring cheap (or free) artifacts while doing its swing-for-4-in-the-air thing.
 
@@ -426,7 +426,7 @@ The surprise all-star of the deck is [Glaze Fiend](https://web.archive.org/web/2
 
 Table This
 
-![](http://wizards.com//mtg/images/daily/sf/sf31_goldfish325.jpg)
+![](https://i.ormos.uk/25/d0/25d05092801bde39f865818611b058d3497aae6c7a86eed6ce77e6aa470c9028.jpg)
 
 I've opened a lot of *Conflux* recently, and along with building these decks, I've been able to beef up my [Spiteful Visions](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Visions) deck with another [Kederekt Parasite](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kederekt+Parasite) and two more [Font of Mythos](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Font+of+Mythos), as well as rounding out the full four [Sigil of the Empty Throne](https://web.archive.org/web/20090324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) for my enchantment deck.
 

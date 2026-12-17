@@ -80,7 +80,7 @@ The Devotion Mechanic
 
 Devotion is a mechanic that scales endlessly. Nearly any X spell (such as [Fireball](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)) is a good example of a scaling spell. The amount of damage [Fireball](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) deals is only limited by the amount of mana you are willing to spend. Scaling cards are interesting because they allow you to play different-powered effect depending on the state of the game. Like other scaling cards, cards with devotion are similarly unlimited. Instead of available mana, a card with devotion counts the mana symbols on your permanents. Devotion is different than most scaling mechanics because many of your cards can count multiple times toward your scaling mechanic. A creature that costs ![1 generic mana](/assets/mana/colorless1.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) counts for two devotion, so it is difficult to plan on a certain amount of devotion. This makes developing devotion cards very tricky, as we want cards to be fun in the most amount of situations possible. 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fireball"></a></td><td><a href="https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+the+Fates"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Agent+of+the+Fates"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball"><img alt="" src="https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg"></a></td><td><a href="https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+the+Fates"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Agent+of+the+Fates"></a></td></tr></tbody></table>
 
   
 
@@ -381,9 +381,9 @@ Adam Prosak
   
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131205000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131205000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=[%20Theros%20])
 
@@ -393,7 +393,7 @@ Adam Prosak
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Adam Prosak](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamprosak.jpg)**Adam Prosak**  
+![Adam Prosak](https://i.ormos.uk/c0/a9/c0a94240f34bb8dddfba6ac5e334cbf89cb606c22e021336d1e084422d82ffe9.jpg)**Adam Prosak**  
 [@Adam\_Prosak](https://twitter.com/adam_prosak)  
 [Email Adam](https://web.archive.org/web/20131205000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Adam%20Prosak%1Aamp;amp;headline=[Developing%20Devotion] "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131205000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Prosak)  
 [Uncharted Realms Archive](https://web.archive.org/web/20131205000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Uncharted%20Realms%1Aamp;description=Uncharted%20Realms)  

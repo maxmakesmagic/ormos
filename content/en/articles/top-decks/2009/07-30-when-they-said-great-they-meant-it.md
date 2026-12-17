@@ -115,7 +115,7 @@ The performing Five-Color Control decks seem to be currently enjoying an environ
 
 In general the Five-Color Control decks seem to have adopted a mix of [Volcanic Fallout](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) and [Hallowed Burial](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Burial) to replace the loss of [Wrath of God](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God). In some cases you will see something like seven copies of these sweepers main deck; essentially all of the decks played redundant copies of sweepers (in some cases spreading out to [Infest](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) and [Firespout](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout)) in their sideboards.
 
-<table><tbody><tr><td><div><div><img alt="Infest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Infest"></div></div></td><td><div><div><img alt="Firespout" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Firespout"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Infest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Infest"></div></div></td><td><div><div><img alt="Firespout" src="https://i.ormos.uk/7f/55/7f552ddad5a0d0cab6561a900a930392948a4207eb88929aeb564d27f5ed1431.jpg"></div></div></td></tr></tbody></table>
 
 The jury seems to be in / back / quite stably decided on the matter of [Cruel Ultimatum](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum); looking at this Top 8, Todd Anderson is the odd mage out with only two copies of the devastating seven-mana sorcery. The other three players all packed three copies main deck. 
 
@@ -436,7 +436,7 @@ You can find the rest of the [U.S. Top 8 decks](https://web.archive.org/web/2009
 
 Luca Ravagli's win at [Italy Nationals](https://web.archive.org/web/20090730000000/https://magic.wizards.com/en/events/coverage/ravagli-ravages-italy) with yet another Five-Color Control deck did little to shake the apparent dominance of the archetype we described in the U.S.-focused section. Many of the same themes appear in Ravagli's deck, including [Great Sable Stag](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag), a heavy reliance on sweepers, and three main-deck copies of [Cruel Ultimatum](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) (some might "blame" reigning Player of the Year and newly minted [Japan National Champion](/en/articles/event-coverage/2009/07-17-coverage-of-japan-national-championship) Shuhei Nakamura for these developments).
 
-<table><tbody><tr><td><div><div><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Baneslayer+Angel"></div></div></td><td><div><div><img alt="Bogardan Hellkite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bogardan+Hellkite"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Baneslayer+Angel"></div></div></td><td><div><div><img alt="Bogardan Hellkite" src="https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg"></div></div></td></tr></tbody></table>
 
 Interestingly, Ravagli tapped into a variety of different threats for his offense. [Baneslayer Angel](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) is the most obvious and powerful for its cost. On the flip-side, [Bogardan Hellkite](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)—exactly the kind of expensive Dragon [Baneslayer Angel](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) is proof against—shares deck space with the sleek new white weapon.
 
@@ -581,7 +581,7 @@ Italy's results point to perhaps the once and future next best deck (and the rea
 
   
 
-<table><tbody><tr><td><div><div><img alt="Mistbind Clique" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mistbind+Clique"></div></div></td><td><div><div><img alt="Lightning Bolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Mistbind Clique" src="https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg"></div></div></td><td><div><div><img alt="Lightning Bolt" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></div></div></td></tr></tbody></table>
 
 You can find the rest of the [Italy Top 8 decks](https://web.archive.org/web/20090730000000/https://magic.wizards.com/en/events/coverage/ravagli-ravages-italy) in the coverage.
 
@@ -820,7 +820,7 @@ I bet that sub-head had most of you pegging this section on Hall of Famer Olivie
 
 **The World's Most Awkward (And Currently Only) Diabolic Edict**
 
-![Warren Weirding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warren+Weirding)
+![Warren Weirding](https://i.ormos.uk/7d/2d/7d2dd79f72987bdb8c844a6231ffafacd6faa1aa71bfa8fdc47585f10a82675e.jpg)
 
   
 
@@ -917,7 +917,7 @@ The second half is new floor general [Open the Vaults](https://web.archive.org/w
 
 The rest of the time the deck operates much like a conventional [Fog](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) deck, using [Howling Mine](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) and [Jace Beleren](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) to draw sufficient [Fog](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) effects to "not die" even as the opponent expends energy, cards, and little bits of his soul (maybe even future years of his life, doubtlessly stress-filled ones) to kill the frustratingly slippery [Fog](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) player.
 
-<table><tbody><tr><td><div><div><img alt="Howling Mine" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Howling+Mine"></div></div></td><td><div><div><img alt="Jace Beleren" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace+Beleren"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Howling Mine" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Howling+Mine"></div></div></td><td><div><div><img alt="Jace Beleren" src="https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg"></div></div></td></tr></tbody></table>
 
 So if there is one thing we can draw from this past week's big tournament results (besides the unbelievably surprising efficacy of [Great Sable Stag](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag) in the U.S.), it is that there is *still* a tremendous number of viable decks that you can choose to try to win a Standard PTQ. If it is true that Five-Color Control is a far-and-away winner in the metagame, you may want to try one of the [Blightning](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) Beatdown decks that did well in France. [Anathemancer](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anathemancer) is a solid main-deck card in a default Five-Color metagame, and [Banefire](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banefire) (as seen in Antoine Menard's deck) tears right through the Five-Color Control defense, along with the hard-to-deal-with and positively (and we mean *positively*) confusing [Demigod of Revenge](https://web.archive.org/web/20090730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge).
 

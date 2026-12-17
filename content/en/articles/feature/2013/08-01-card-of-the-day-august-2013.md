@@ -86,7 +86,7 @@ render_recovery: []
   
  **[Young Pyromancer](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)** – ***Magic** 2014*. Before we jump in *Theros* previews this weekend, we wanted to shine a spotlight on ***Magic** 2014*'s focus Planeswalker, Chandra Nalaar. What better way than with one of her biggest fans? A few weeks ago, Hall of Fame Elect [Luis Scott-Vargas](https://web.archive.org/web/20130801000000/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Luis%20Scott-Vargas) [wrote about a deck](/en/articles/daily-deck/2013/08-13-the-dryads-secrets) wherein [Young Pyromancer](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer) was a central element. What kinds of decks have you built with this Human Shaman?
 
-![Starke of Rath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Starke+of+Rath)
+![Starke of Rath](https://i.ormos.uk/cc/f6/ccf6e50a825a9adc56e9a469dc27ae6e1e4c1a31eaca7443140db44c5ab85dc1.jpg)
 
   
  **[Starke of Rath](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starke+of+Rath)** – *Tempest*. In his article "[Rosewater Rumble](/en/articles/makingmagic/2013/03-11-the-rosewater-rumble)," Mark Rosewater says, "*Tempest* shifted how we made \[blocks\]. It was the first set to really interconnect story with mechanics. It was the first set to start to tie together the different mechanical components synergistically. It was a big leap forward." [Read even more about this influential set](/en/articles/feature/2008/11-24-tempest-archive)!

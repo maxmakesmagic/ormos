@@ -84,7 +84,7 @@ Finally, we'll take a quick dip into the PT results. My good friend Paul Jordan 
 
 Let's go!
 
-![](http://wizards.com//mtg/images/daily/td/td93_chart1.jpg)  
+![](https://i.ormos.uk/e0/05/e0054d3e266019fb5709c7bc9c659f48951507db02953f892ab7a067909caee8.jpg)  
 
 Once again, Jund looks to be the deck to beat—the most plane tickets to Amsterdam (damn!), as well as the most Top 8 appearances. 
 
@@ -158,7 +158,7 @@ Check out how Michael Lampert's version turned back the clock!
 
 We still have [Vengevine](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) as the centerpiece of a 28 creature deck, but Michael eschewed the [Ranger of Eos](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) / [Wild Nacatl](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) package for some higher impact threats ... Not only did he give [Ajani Vengeant](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) another home in the format (besides Red-White-Blue Planeswalkers, where Ajani is the lone card that makes the entire deck different), but he brought back [Woolly Thoctar](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar)!
 
-![](http://wizards.com//mtg/images/daily/td/td93_back.jpg)  
+![](https://i.ormos.uk/db/bb/dbbbb9594fb7312b56549472a68f8b3cbbb3c342c5c3c95159e3901ffd47ac18.jpg)  
 
 Great shades of Coimbra, Batman!
 
@@ -226,7 +226,7 @@ Great shades of Coimbra, Batman!
 
 Tristan Case came within one match of a trip to Amsterdam with the deck that all of us have had scribbled in the back of our idea notebooks. When [Ball Lightning](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) was spoiled last summer, many players had the Dave Price classic as a natural partner to the already popular [Bloodbraid Elf](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf). Tristan finally laced the two—or shall we say eight?—haste creatures alongside *twelve* more little beaters who ignore summoning sickness. Only [Plated Geopede](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) is the slow poke in this beat down deck (but what a slow poke it is). 
 
-![](http://wizards.com//mtg/images/daily/td/td93_cascade.jpg)  
+![](https://i.ormos.uk/c0/d4/c0d49c660828d34b440adda4511f7c78bf3a6dc22e3d51778f0f9110296a9029.jpg)  
 
 Case ran even more haste-ology in the sideboard, the better part of the [Devastating Summons](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastating+Summons) + [Goblin Bushwhacker](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) combo, alongside [Goblin Ruinblaster](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster).
 
@@ -313,7 +313,7 @@ Whatever you like, I guess!
 
 Pulling back [Martial Coup](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup) or [Mind Spring](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) layers "I win" over "I win" and even just putting a [Negate](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) or [Deprive](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) back in your hand can hold a game that you are already winning (mayhap one where you've played [Martial Coup](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martial+Coup) or [Mind Spring](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) already). 
 
-![](http://wizards.com//mtg/images/daily/td/td93_wallFlanked.jpg)  
+![](https://i.ormos.uk/8c/48/8c48bddbe34f1798b5fe560792916d3f4bcc073c0e10cacb66af6ba4e9a51409.jpg)  
 
 It will be interesting to see if the style of White-Blue Control like Wise's will pick up popularity or the predominantly permission-less, more mana efficient, strategy will continue to be the white-blue flavor of choice.
 
@@ -664,7 +664,7 @@ Next Level Bant's best matchup is White-Blue Control and its kin; Tom played aga
 
 The deck is designed to grind out a White-Blue deck with [Vengevine](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) card advantage, but can also match a White-Blue deck's top end with essentially the same planeswalker suite—[Elspeth, Knight-Errant](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant), [Gideon Jura](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), and [Jace, the Mind Sculptor](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)—keeping even with the best part of the opponent's game. 
 
-![](http://wizards.com//mtg/images/daily/td/td93_3Cards1.jpg)  
+![](https://i.ormos.uk/6f/15/6f1516ec32beb01866b11305491d682e216997058d13880f6fecd4e03d88b03f.jpg)  
 
 Given the spread of the cards, Next Level Bant can obviously play a variety of different game plans.
 
@@ -1150,7 +1150,7 @@ Jeremy Neeman's deck is reminiscent of so many different decks ... his colors an
 
 But the [Stoneforge Mystic](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) / [Adventuring Gear](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) / [Kor Duelist](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Duelist) portion of the deck are almost White Weenie in their outlook. And then out of the sideboard, we have the Naya-like [Cunning Sparkmage](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) + \[single\] [Basilisk Collar](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk+Collar) combo! Any red deck can technically play this better-than-[Royal Assassin](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) combination, but once again [Stoneforge Mystic](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) is setting up the necessary equipment. 
 
-![](http://wizards.com//mtg/images/daily/td/td93_korFlanked.jpg)  
+![](https://i.ormos.uk/a5/9c/a59c3cccd3641107be35d4b63f489ae29de2bf6291a2ee50fc59ac6d9d0b5fca.jpg)  
 
 [Kor Skyfisher](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher) combines with both [Stoneforge Mystic](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Sea Gate Oracle](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) for more and more 187 action.
 
@@ -1228,7 +1228,7 @@ Daniel Gardner laced together two of the formats popular options: White-Blue Con
 
 But with four copies of [Eldrazi Temple](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple), it is *also* an impressive Eldrazi machine! The deck can start off "low" with [All Is Dust](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Is+Dust) supplementing on the [Day of Judgment](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) side at a "mere" seven mana ... but Gardner gets actually big with the ten and eleven mana "I win" cards on the back of the Temple. This hybridization seems to me a fine place to mine as a Standard mirror-breaker.
 
-![](http://wizards.com//mtg/images/daily/td/td93_3Cards2.jpg)  
+![](https://i.ormos.uk/c3/94/c394a55bbfa022c30a273af0dc556bab77b28f0d15b06b27da0c71f31fb75184.jpg)  
 
 These are just a few of the dozens of different Block decks that you can check out in the Pro Tour San Juan coverage [here](https://web.archive.org/web/20100602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/blockdecklists); marvel at the modifications from [Emeria Angel](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) in White-Blue to the simple-but-splendid straight red decks (more-or-less what you can play in Standard; plus [Kiln Fiend](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend), minus [Lightning Bolt](https://web.archive.org/web/20100602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)). 
 

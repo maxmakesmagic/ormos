@@ -149,7 +149,7 @@ I took an inventory of the things I liked about the deck:
 > *   [Kabira Evangel](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Evangel) makes a modest board of Allies hit like a sniper's shot.
 > *   [Ghostway](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway) creates incredible shenanigans by flickering the team in together—every Ally sees the others entering the battlefield too!
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Evangel"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kabira+Evangel"></a></td><td><a href="https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ghostway"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Evangel"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kabira+Evangel"></a></td><td><a href="https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway"><img alt="" src="https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg"></a></td></tr></tbody></table>
 
 I also knew a few things I didn't like:
 
@@ -387,4 +387,4 @@ Join us next week when things go pro. Catch you then!
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_LeftOfButton.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_LeagueCOMING_Button_Static.jpg)](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)
+![](https://i.ormos.uk/f5/6f/f56f088096a0eacb72b3cb08c55505c390ad4269754d803c1bf34c59e27359da.jpg)![](https://i.ormos.uk/8c/07/8c071717cc42b6789bc091444ba564239afbe1af9a9d1c132e77c8fe35988646.jpg)[![](https://i.ormos.uk/6d/c5/6dc55509f6682dcb059306ec6b057da238af54abdbe40803e92ee5c661795558.jpg)](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/league-facts)

@@ -81,32 +81,32 @@ render_recovery: []
   
  **[Tidehollow Sculler](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler)** – *Modern Masters* uncommon. A [scull](http://www.merriam-webster.com/dictionary/scull) is "an oar used at the stern of a boat to propel it forward." Thus, a sculler is clearly someone who uses a scull. But what of Tidehollow? It's a region of the Alara shard of [Esper](/en/articles/savortheflavor/2008/11-19-perfection-through-etherium), back when Alara was in shards, prior to it being reborn.
 
-![Echoing Truth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Truth)
+![Echoing Truth](https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg)
 
   
  **[Echoing Truth](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)** – *Modern Masters* common. It's a little hard to see what's going on, but according to the original *Darksteel* art description, that's a [Furnace Dragon](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon) "flying above the sea while beams of quicksilver metal shoot up from the ocean to destroy the flying creature." The location, as you probably guessed if you know the plane of *Mirrodin*, is the Quicksilver Sea.
 
-![Sporoloth Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sporoloth+Ancient)
+![Sporoloth Ancient](https://i.ormos.uk/dc/da/dcdaa8d01e1eab41af62af43320f9e39a42844acdc2b73e52a385dacd52fbb52.jpg)
 
   
  **[Sporoloth Ancient](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sporoloth+Ancient)** – *Modern Masters* common. Let's break down this big Fungus to see what it (or at least it's name) is made of. The combining form "[sporo](http://www.merriam-webster.com/dictionary/sporo)" means "seeds or spores." Since we're talking Fungus here, let's go with "spores." And "[loth](https://web.archive.org/web/20130603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5Bloth%5D)?" It's a combining form used in **Magic** to denote, basically, "big creature." It is most commonly seen as "Baloth."
 
-![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)
+![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 
   
  **[Squee, Goblin Nabob](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%2C+Goblin+Nabob)** – *Modern Masters* rare. Squee's name gives us a clue as to what he's all about. The "Goblin" part is pretty obvious, right? Yup! But "Nabob?" Is that some kind of goblin word? Nope! The word "[nabob](http://www.merriam-webster.com/dictionary/nabob)" entered English via the Urdu language, where it meant a deputy or regional ruler in India. Later, its meaning expanded to encompass someone of wealth and importance.
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
   
  **[Kokusho, the Evening Star](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star)** – *Modern Masters* mythic rare. Ever notice the clouds of gas being expelled from Kokusho's body? Maybe that's why the Kamigawans used the name "Kokusho" to describe this denizen of Takenuma—*koku* (黒) in Japanese means "black," and the *sho* here (瘴) means "miasma" or "polluted gas." (Special thanks to Ron Foster, premier play TO manager \[formerly Japan territory manager\], for today's entry.)
 
-![Errant Ephemeron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Errant+Ephemeron)
+![Errant Ephemeron](https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg)
 
   
  **[Errant Ephemeron](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)** – *Modern Masters* common. While it certainly might look like "Ephemeron" is a name created by modifying the ending of "[ephemera](http://www.merriam-webster.com/dictionary/ephemera)" (that is, something with no lasting significance), the word itself is in English as [something short-lived or transitory](http://en.wiktionary.org/wiki/ephemeron). Given that our *Errant Ephemeron* here is an Illusion, that makes sense!
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
   
  **[Reveillark](https://web.archive.org/web/20130603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)** – *Modern Masters* rare. This card's name is made up of the words "[réveil](http://en.wiktionary.org/wiki/r%C3%A9veil)" (French for "awakening," from which we get our word "[reveille](http://www.merriam-webster.com/dictionary/reveille)") and "[lark](http://www.merriam-webster.com/dictionary/lark?show=0&t=1370905992)" (being both a bird and a source of harmless fun, hence the flying and the bright art containing feathery wings).

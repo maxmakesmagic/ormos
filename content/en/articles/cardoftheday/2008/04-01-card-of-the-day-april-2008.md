@@ -195,7 +195,7 @@ render_recovery: []
 
 #### Surge of Strength
 
-*Alliances* uncommon. Like its much later cousin Blazing Shoal from *Betrayers of Kamigawa*, Surge of Strength lets you "use up" a card in your hand that matches its color(s) to give a creature +X/+0. (Granted, with Surge of Strength, you never have to pay ![X Mana](https://magic.wizards.com/images/Symbols/X_mana.gif), although you always have to lose the card.) Weirdly, though, the power increase from Surge of Strength is based not on any property of the discarded card, but on a property of the creature being targeted—any card will do, provided that it's red and/or green. 
+*Alliances* uncommon. Like its much later cousin Blazing Shoal from *Betrayers of Kamigawa*, Surge of Strength lets you "use up" a card in your hand that matches its color(s) to give a creature +X/+0. (Granted, with Surge of Strength, you never have to pay ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif), although you always have to lose the card.) Weirdly, though, the power increase from Surge of Strength is based not on any property of the discarded card, but on a property of the creature being targeted—any card will do, provided that it's red and/or green. 
 
 **Card of the Day - vendredi 4 avril 2008** 
 

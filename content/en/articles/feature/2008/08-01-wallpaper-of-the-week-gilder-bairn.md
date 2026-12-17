@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Nils Hamm's **[Gilder Bairn](https://web.archive.org/web/20080801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn)** from the *Eventide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1646_pic1_en.jpg)
+![](https://i.ormos.uk/8a/95/8a95f94c685af5251955e2a110032d40695a65d3bbcd9652562d4a1e7852359b.jpg)
 
 [1280x1024 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GilderBairn_1280x1024.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GilderBairn_1024x768.jpg)  

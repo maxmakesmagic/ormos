@@ -168,7 +168,7 @@ Spreading Seas Is a Real Card (More or Less)
 
 I know that we mentioned the "Spread 'Em" strategy [last week](https://web.archive.org/web/20091210000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/67), but with Ben Tash's victory in Kentucky (and additional Top 8 performances elsewhere), I figured that it might be worth a more in-depth look at this frustrating, sometimes silly—but again sometimes really effective—control strategy.
 
-![](http://wizards.com//mtg/images/daily/td/td68_seas.jpg)  
+![](https://i.ormos.uk/53/be/53bed54ace0c82f4b43855d83fa3e0d1c39504cddfd0572a55b7c84a2fb0d61e.jpg)  
 
 Spread 'Em plays twelve Cascade cards: the ubiquitous [Bloodbraid Elf](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), its common sidekick [Captured Sunlight](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captured+Sunlight), and Extended staple [Ardent Plea](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea). [Bloodbraid Elf](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and [Captured Sunlight](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captured+Sunlight) can *only* cascade into [Ardent Plea](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea) or one of the two-mana spells; [Ardent Plea](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea) can only cascade into one of the two-mana spells. So a 3/2 body, 4 life, or an Exalted enchantment are all there essentially as redundancies funneling the Spread 'Em draw into those two-mana spells.
 
@@ -188,7 +188,7 @@ I know it looks a bit silly, but a two-mana spell that replaces itself—regardl
 
 That's how mana denial works, after all.
 
-![](http://wizards.com//mtg/images/daily/td/td68_mirageOverSavage.jpg)
+![](https://i.ormos.uk/7e/8a/7e8a9bd86b13ea50490fc0733383542efcfa9389491e6b80d3a3212ee0540ade.jpg)
 
 If you put a [Convincing Mirage](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convincing+Mirage) on, say, a tapped [Savage Lands](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Lands) on your second turn (lucky you, you went first), your Jund opponent has almost no opportunity to make a play on the second turn, land lying fallow. Now you cast another on a [Mountain](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) or whatever, and still no plays from your opponent, with a hand is full of [Putrid Leech](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech)es, Bloodbraid Elves, [Broodmate Dragon](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodmate+Dragon)s ... all cards that require more than one color of mana. By denying one color of mana, you might be cornering your opponent into an unenviable [Mind Twist](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) situation, where he or she might *think* that hand is full of cards ... but has no capability to play any of them.
 
@@ -275,7 +275,7 @@ The unique feature of this deck is the presence of [Mesa Enchantress](https://we
 
 [Journey to Nowhere](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere) and [Oblivion Ring](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) have proven themselves to be playable in other decks in this environment. Players run them all the time as flexible answers to different kinds of permanents, or proxies for [Path to Exile](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) with no drawbacks. In the context of a [Mesa Enchantress](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesa+Enchantress) deck, these enchantments go from being *about* good enough to being consistent card advantage.
 
-![](http://wizards.com//mtg/images/daily/td/td68_3Cards1.jpg)  
+![](https://i.ormos.uk/10/66/106657a98e095a23925d37d919623b75b058a3302da4417d1f5612a57dde6675.jpg)  
 
 [Luminarch Ascension](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension) is not so much "good enough" to play as a legitimate breaker. There are a good many decks in this format that shake and shiver at the thought of a turn-two Ascension. Again, in this deck, the turn two looming threat is *also* a kind of cantrip.
 
@@ -375,7 +375,7 @@ Shaheen claims this deck is a shredder of beatdown decks, and it is easy to see 
 
 One of the things I find positively charming about this build is how much life gain is built into it. [Kabira Crossroads](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads) and [Sejiri Refuge](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sejiri+Refuge)*on top of* the [Baneslayer Angel](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s and Walls? For its part, [Kabira Crossroads](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabira+Crossroads) is almost as good as a *spell.*
 
-![](http://wizards.com//mtg/images/daily/td/td68_3Cards2.jpg)  
+![](https://i.ormos.uk/5e/09/5e0968b36f96b9c8fb371ebd240364100b880aa9cb802799b902db7a1610d74e.jpg)  
 
 As a strict white-blue deck, this one has no single haymaker on the order of a [Cruel Ultimatum](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum), but between [Elspeth, Knight-Errant](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant); [Baneslayer Angel](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel); [Mind Spring](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring); and the corner-case [Iona, Shield of Emeria](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iona%2C+Shield+of+Emeria), it looks to make do.
 
@@ -453,11 +453,11 @@ Top of the Molten Pinnacle
 
 It's like [Doom Blade](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) Guy says ... [Oracle of Mul Daya](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) might as well have fear, because she is one of the scariest motherlovers in all the planes of the multiverse.
 
-![](http://wizards.com//mtg/images/daily/td/td68_oracle.jpg)  
+![](https://i.ormos.uk/36/e9/36e9d0a9913aabb33718b12e6897d5042c1b23c2d7cb952c3f2ef34412d15de3.jpg)  
 
 Nick Stadmiller's deck is one that can harness the power of the Oracle for tremendous card advantage and Tinker-like expensive effects.
 
-![](http://wizards.com//mtg/images/daily/td/td68_3Cards3.jpg)  
+![](https://i.ormos.uk/f9/de/f9de74cb84aa00b06d9cbdb5533ab0cc4a66ae1e20a1e2464a0b136b82cf1f37.jpg)  
 
 With shuffle plays like [Harrow](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow), [Rampant Growth](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), and [Terramorphic Expanse](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse), Nick can get fresh looks to put more, different, lands in play. The most important of these, of course, is [Valakut, the Molten Pinnacle](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle). Valakut with the [Mountain](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s found by the Oracle and [Harrow](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) especially make for a lockdown long game. Every additional [Mountain](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) is dangerous, and the lives of individual creatures hang by a thread, especially with more than one copy of Valakut on the battlefield; the double Valakut board gives even [Baneslayer Angel](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) pause.
 

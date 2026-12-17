@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
 
   
 [Greece  
@@ -75,7 +75,7 @@ vs.
 Poland  
 (Team Contructed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
 
   
 [Ukraine  
@@ -85,7 +85,7 @@ Poland
 
 Andrew Morrison, Scotland's National Champion, was up against Mateusz Kopec, the Polish National Champion, in Modern, but their match wasn't the first to start.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Pol-Scot1.jpg)  
+![](https://i.ormos.uk/f5/94/f594b110b115773aeb0b63dcdd98fcc4521fb3f7343124422db9d713c2416228.jpg)  
 *More than just national pride was on the line for Poland and Scotland.* 
 
  
@@ -102,7 +102,7 @@ Just as Barclay was losing his first game, countryman Stephen Murray was winning
 
 In the center, Andrew Morrison was locked in a battle against Mateusz Kopec, whose RUG Next Level Blue deck was proving adept at slowing down a Jund assault. The Pole had won Grand Prix Vienna with just such a deck and seemed supremely confident to use [Vedalken Shackles](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) to devastate attack steps once more. While it took Kopec a while to really take control, those [Shackles](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shackles) were enough to get there eventually, meaning that Poland had a small edge going into the second games.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Pol-Scot2.jpg)  
+![](https://i.ormos.uk/5e/78/5e78eae77d6c9a246f66a1af13b5e8a87f1c192a061e592162f2e35aeafc6640.jpg)  
 *The Scots wear their national flag proudly across from their Polish opponents.* 
 
  
@@ -115,7 +115,7 @@ Somehow, it was White-Blue [Delver](https://web.archive.org/web/20120818000000/h
 
 Scotland 1, Poland 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Pol-Scot3.jpg)  
+![](https://i.ormos.uk/33/56/33561c9c57f2d0ca818a67d6d2a0644c3915053c29c8db18ba41bc78ae160c73.jpg)  
 *Team Scotland was the first side to win a match.* 
 
  
@@ -126,7 +126,7 @@ With [Garruk, the Veil-Cursed](https://web.archive.org/web/20120818000000/https:
 
 Scotland 1, Poland 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Pol-Scot4.jpg)  
+![](https://i.ormos.uk/c8/c9/c8c90476269dc0c5059e1c7c0010788fa0cef80643caad2c14ea73c06073283a.jpg)  
 *Team Poland battles to a split with Scotland, putting all the pressure on the third match.* 
 
  

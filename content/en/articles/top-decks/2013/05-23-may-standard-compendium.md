@@ -529,7 +529,7 @@ Naya Humans is still the most explosive competitive aggro deck. This deck seems 
 
 I chose this Jund list over some 4–0 lists because it looks like the perfect version to test against if you're looking for maximum resistance. The list is weaker against Junk Rites, but it punishes creatures hard in the first game and its post-board control plan is very strong. The deck is strong against Act 2 and aggressive decks, reasonable against most control decks, and weakest to Junk Rites in most cases. Jund is malleable enough that some versions will shore up weaknesses by sacrificing dominance in other matchups.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Olivia Voldaren" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Olivia+Voldaren"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Putrefy" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Putrefy"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Olivia Voldaren" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Olivia+Voldaren"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Putrefy" src="https://i.ormos.uk/5a/03/5a030475ee3ce8e64a4ca9d68a2cbc0fc068c743fa729f29cafd3c9eec1e8826.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 <section class="archive-deck" data-deck id="itsnotmes_borzhov_midrange">
 <h2>itsnotme's Borzhov Midrange</h2>

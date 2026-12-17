@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_8)
 
   
 [Samuele Estratti  
@@ -75,7 +75,7 @@ vs.
 Ben Stark  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
 
   
 [Josh Utter-Leyton  
@@ -91,7 +91,7 @@ Ben Stark
 
 Juza had come this far in the event with his teammate's help, but now he'd be left to his own devices to try to beat the Limited mastermind that was Stark.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r9_juza_vs_stark.jpg)
+![](https://i.ormos.uk/10/d4/10d4e6bba5e1aa3a8da40be3094fab58297021a444d0865cc5ecefd790ff34ab.jpg)
 
 *Teammates Martin Juza and Ben Stark are paired against each other in the first round of Saturday.* 
 
@@ -105,7 +105,7 @@ Champion of the [Pariah](https://web.archive.org/web/20120211000000/https://gath
 
 A second copy of [Travel Preparations](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Travel+Preparations), once again with flashback, the following turn left Juza's head spinning. "I have to chump block on turn *four*?" He cried, before adding after some math, "I'm just dead..."
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r9_juza.jpg)
+![](https://i.ormos.uk/8e/24/8e24aec28e6440f1257c08e41c0ada192c28781f7619f13e5d356ee662351fa7.jpg)
 
 *Is it over yet? Can I look now?* 
 
@@ -141,7 +141,7 @@ Juza spent the opening of the final game in the match agonizing over whether he 
 
 [Thraben Sentry](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Sentry) expanded Stark's team, though he had only [Plains](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) on the field and no [Forest](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s to cast any of his [Travel Preparations](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Travel+Preparations). A [Sever the Bloodline](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sever+the+Bloodline) from Juza took care of the Heretic without triggering his opponent's Sentry and for a moment Juza seemed to have stabilized.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r9_stark.jpg)
+![](https://i.ormos.uk/56/25/56256f2a1795a0110b6f34acfc1582e5f777e098ef484d03c8dfe610ef6c6f09.jpg)
 
 *Stark tries to find a path to victory without any [Forest](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s.* 
 

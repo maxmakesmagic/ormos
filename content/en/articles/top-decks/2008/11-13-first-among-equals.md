@@ -168,7 +168,7 @@ So why did I play this deck?
 
 In a roundabout way of answering that question, I am pretty sure this is a trap:
 
-![It's a ... well, you know.](http://wizards.com//mtg/images/daily/td/td12_gamestate.jpg)
+![It's a ... well, you know.](https://i.ormos.uk/b8/72/b8727cdf049187d116e5c837c9af4a129223f22394a68cccb939a763f3285e5a.jpg)
 
 Yeah, it's a complete and utter trap!
 
@@ -758,7 +758,7 @@ If you look at our New York State Championships breakdown, above, you will see t
 
 All these decks played [Jace Beleren](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), either in the main deck or in the sideboard. Jace isn't quite the lost [Ancestral Vision](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), but he is a powerful card drawing machine that can be a very serious problem for certain decks, in particular creature-poor versions of the Five-Color Control strategy.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace+Beleren"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Agony+Warp"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren"><img alt="" src="https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Agony+Warp"></a></div></div></td></tr></tbody></table>
 
 [Agony Warp](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agony+Warp) looks to be shaping up to be the most important new card for the Fae. It provides a tool that can slow down the Red Deck—possibly generating card advantage—and can be instrumental in an uphill battle in the mirror when the bad guys have [Bitterblossom](https://web.archive.org/web/20081113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) and you ... um ... don't.
 
@@ -889,7 +889,7 @@ Rob Johnson of OMG! Games and Collectables and some other TOs have linked arms t
 
 *Tell us about the event...*
 
-![](http://wizards.com//mtg/images/daily/td/td12_omglogo.jpg)
+![](https://i.ormos.uk/38/9b/389b4588318c2a63c78baf77634b26df1960a2ab67d0b5bbf195aff7d3e82741.jpg)
 
 As an advanced event organizer and store owner (OMG! Games and Collectibles in Barrie, Ontario Canada), I saw \[the recent\] Organized Play program restructuring as an opportunity. Wizards was telling us TOs that it was time for us to step up and take an active role in the development and cultivation of new and existing players. After talking to Pete Hoefling (of Star City Games), I decided to put together an event that celebrated **Magic** in all its forms and really gave players something that they could sink their teeth into. I was lucky enough to be able to bring John Fernandez (Untouchables Sports Cards amp; Gaming) and Marvin Paguirigan (Skyfoxgames) into the event, making it one of the largest independently run events that Ontario has ever had.
 

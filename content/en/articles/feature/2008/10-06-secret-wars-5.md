@@ -422,7 +422,7 @@ render_recovery:
 ---
 After two rounds with the contentious CCC format, we were moving on to new affairs. Once again our evil mastermind had envisioned a fusion of old world and new. This time we were forced to deal with the almost unfathomable combination of *Onslaught* block with *Lorwyn*. Tribal-Hybrid, or "Tribrid," worked similarly to the gold draft from before.
 
- ![Crested Craghorn](http://www.wizards.com/global/images/magic/general/Crested_Craghorn.jpg) 
+ ![Crested Craghorn](https://i.ormos.uk/bd/75/bd755fb25aafbd40efe2d24761f9ef74bf986b26f3e5cb3d05005fea240de618.jpg) 
 
 Of course Goblins and Elves would be the strongest tribes to draft, but just as certainly they would be in highest demand. I really didn't know how to approach things, except to believe that the changelings would play awfully well. 
 

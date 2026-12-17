@@ -175,7 +175,7 @@ Recently, decks using [Demonic Consultation](https://web.archive.org/web/2009052
 
 A one-mana spell which both tutors for a card and puts it into your hand is an efficient enabler for degenerate combination decks. [Demonic Consultation](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) is in some ways more efficient than [Demonic Tutor](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor), [Imperial Seal](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperial+Seal), and [Vampiric Tutor](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), which are already on the restricted list. [Demonic Consultation](https://web.archive.org/web/20090522000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) will join them this June.
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
  
 

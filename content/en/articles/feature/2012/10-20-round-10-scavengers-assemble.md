@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -80,7 +80,7 @@ Jun'ya Iyanaga
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
 
   
 [John Cuvelier  
@@ -96,7 +96,7 @@ Frank Karsten, one of a number of Dutch Hall of Fame members, came along to Pro 
 
 Karsten's opponent Jun'ya Iyanaga of Japan, has had something of a roller coaster ride of *Magic* in the last year or so. He won the World Championships in San Francisco in 2011, and was in Seattle recently at the *Magic* Players Championship to defend his title.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r10_karsten_iyanaga.jpg)
+![](https://i.ormos.uk/bc/e8/bce88579cacec2f95ec39a239aa0952046a65355ced8b21184890fe0bdf7947f.jpg)
 
 *Hall of Fame member Frank Karsten clashes with 2011 World Champion Jun'ya Iyanaga.* 
 
@@ -116,7 +116,7 @@ When Iyanaga played a [Plains](https://web.archive.org/web/20121020000000/https:
 
 Iyanaga leaned on his elbow, lost in thought. He played a Carnival Helsteed without unleash, in order to get another blocker. Karsten's life total had only gone up (thanks to Daggerdrone Imp), while Iyanaga was now on just 6 life. Shields were most definitely up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r10_iyanaga.jpg)
+![](https://i.ormos.uk/66/f8/66f87ec53d038b3fc255beccd629598a95405961515bc2e140cca3112c92ce56.jpg)
 
 *Iyanaga contemplates how to survive Karstan's Golgari onslaught.* 
 
@@ -132,7 +132,7 @@ Frank Karsten 1, 0 Jun'ya Iyanaga
 
 For the second game, Iyanaga chose to be on the draw, potentially a choice motivated by his four color mana base. Both players kept their openers, and Karsten kicked things off in the second with an unleashed [Grim Roustabout](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Roustabout). A [Dead Reveler](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Reveler) soon followed, in what was a swift start from Karsten. [Sewer Shambler](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewer+Shambler) came from Iyanaga, which he was hesitant to want to block with, given the value of swampwalk in the matchup.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r10_karsten.jpg)
+![](https://i.ormos.uk/b0/f7/b0f7f804f06e3ffd27e2e0cb436fe6965a7f9cfb82444254e58c810b453a8d0d.jpg)
 
 *A renowned deck-builder, Karsten is playing more single copies of cards in his Modern deck than in his draft deck.* 
 

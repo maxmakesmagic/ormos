@@ -81,14 +81,14 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/stf/stf38_worldlyCounselSplash.jpg)  
+![](https://i.ormos.uk/13/03/13036b7094ef9cc0c7d1e143233d9bde80b2ad048577cb53945ff6039cafbd73.jpg)  
 
 By the time the style guide for a plane is complete, my brains have become saturated with that world. I can't stop thinking about its ins and outs, the whys and the wherefores. 
 
 > > *Reality is merely an illusion, albeit a very persistent one.*  
 > >  —Albert Einstein
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_cross1.jpg)  
+![](https://i.ormos.uk/0b/36/0b361bb8b1d5d5a903fa606fd488a75a422b648d08c7c0094b8a94f2b7a007b7.jpg)  
 
 It's not just a collection of scribblings from the world-building writers, or the sum of the weird-doesn't-begin-to-cover-it discussions from our creative team meetings; it's an *experience* of a truly new world, the totality of the style guide, cards, flavor text, books and comics, and my own thoughts weaving silklike interconnections among my neurons, to the point where the place feels as real as Earth to me. I've come to know it like I know my own hometown—that chunk of fallen marble near where Marisi delivered his first, stirring war-speech; that rune-scratched tower where Crucius first developed the formula for etherium; that dusty arena where [Rafiq of the Many](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+Many) saw blood on the edge of a blade for the first time. It's a place that is distinct from any one person's ideas, and therefore strangely real to all of them.
 
@@ -120,7 +120,7 @@ I kid! I kid. Sort of.
 > > *This is a work of fiction. All the characters in it, human and otherwise, are imaginary, excepting only certain of the fairy folk, whom it might be unwise to offend by casting doubts on their existence. Or lack thereof.*  
 > >  —Neil Gaiman
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_cross2.jpg)  
+![](https://i.ormos.uk/f0/65/f065b2f2e792269dd93db1aa4e0c0c584da7941c836ce316e0e9a45830c1a1b9.jpg)  
 
 Like most of **Magic**'s style guides, the style guide for Alara had tons of detail all set to go for the first set, a good grounding for what would happen in the second set (*Conflux*), and not much more than some cool ideas of what might happen in the third set. When we were printing bound copies of the style guide for artists, *Alara Reborn* was just a glimmer on the horizon. We had no concept art for what a [Filigree Angel](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Filigree+Angel) might look like. We had no thought yet about how a [Jund warrior's](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+warrior%27s) costuming might look if she joined up with a corps of Bant crossbow-snipers. The art and creative text of *Alara Reborn* is more of a speculative application of the principles set down in *Shards of Alara* and *Conflux* than a preplanned timeline. It's an evolution of the world we had come to know over the first two sets. If *Shards of Alara* and *Conflux* were about setting up a huge master control panel for the world of Alara, *Alara Reborn* was about seeing what cool results we could get by flipping switches.
 
@@ -132,7 +132,7 @@ Take a look at a representative *Alara Reborn* art description.
 >  Focus: The elf explorers  
 >  Mood: A heroic struggle to bring life to this dead world
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_cross3.jpg)  
+![](https://i.ormos.uk/8b/07/8b07cb35a116d9c87b2b8c9a79897a5d58fb8edf9039e9bba3d85d82f8067355.jpg)  
 
 Many, many *Alara Reborn* cards quote more than one shard like this. [Naya Sojourners](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naya+Sojourners) represents Naya elves journeying through the rotting land of Grixis. [Zealous Persecution](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Persecution) shows Grixis undead assaulting a Bant stronghold. And instead of developing concept art for how each of these new matchups would look, we let our intuitions about the setting guide us—and relied on the talent of our artists. We pointed to the elements in the style guide that should be warring, fusing, or otherwise interacting, and let the artists' creativity solve the problems of how to combine them. 
 
@@ -141,17 +141,17 @@ Many, many *Alara Reborn* cards quote more than one shard like this. [Naya Sojou
 
 The artists really came through. As an all-multicolor set, *Alara Reborn*'s theme is fusion—each card a fusion of colors, the world a fusion of shards, the ensuing war a fusion of cultures, magics, and ideas. We wanted the art and creative text to reflect that, too. Art like this tells that kind of story:
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_sagesoftheAnima.jpg)*Art by Kev Walker*  
+![](https://i.ormos.uk/12/4c/124c5a66d779fba7abad6075342061dd52a0ebc96803f1883538daaf53499168.jpg)*Art by Kev Walker*  
   
 
 **[Sages of the Anima](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sages+of+the+Anima):** Elvish seers from the jungles of Naya find new monster-gods to worship on the other shards—for example, this leviathan or sea serpent off the coast of Esper. See a kind of reverse of that same scene on [Vectis Dominator](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vectis+Dominator), in which an Esper mentalist takes command of the brains of a Naya behemoth.
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_gorgerWurm.jpg)*Art by Parente*  
+![](https://i.ormos.uk/c6/d4/c6d47f1732ccca1dbd006005f286260d063549dc78f280e34c01134511c14a1c.jpg)*Art by Parente*  
   
 
 **[Gorger Wurm](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorger+Wurm):** A Jund wurm makes itself at home in the lush, green jungles and stone ruins of Naya. I particularly like the contrast of colors here—the wurm looks incredibly fish-out-of-water. And yet you get the sense that Mr. Wurm doesn't care about his surroundings, as long as there are tasty elves and leonin to gobble up in place of its usual goblins and viashino.
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_traceofAbundance.jpg)*Art by Dave Kendall*  
+![](https://i.ormos.uk/5f/6c/5f6c8b4cf5850eda8c5894e9516e10e21f6fe2c9fada560e6844e733b686f112.jpg)*Art by Dave Kendall*  
   
 
 **[Trace of Abundance](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trace+of+Abundance):** Take a look at the art description for this card. We never decided what the overlap of Naya and Grixis might look like, but Dave Kendall helped us out.
@@ -167,7 +167,7 @@ The artists really came through. As an all-multicolor set, *Alara Reborn*'s them
 > > *No man will be found in whose mind airy notions do not sometimes tyrannize, and force him to hope or fear beyond the limits of sober probability.*  
 > >  —Samuel Johnson
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_cross4.jpg)  
+![](https://i.ormos.uk/13/7a/137a2cb519afe2e96818078871033fb1aaec8cf519509e23d98379a2070daf62.jpg)  
 
 Even card names in *Alara Reborn* contribute to the fusion feel. Props to the *Alara Reborn* creative text team for coming up with these cool shard-fusion-evoking names.
 
@@ -206,11 +206,11 @@ A few quickies this week.
 
 Great question, Matyas. There are examples of both. In many cases, the artist is given a reference for the card's previous printing. When working on *Dissension* cards, for example, artist Ralph Horsley was given jpegs of Chris Moeller's [Seal of Fire](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) and [Seal of Doom](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) to work from, but was also given freedom to reinterpret those Seals to make sense in Ravnica. Similarly, *Time Spiral* Block, with its nods to earlier cards, had tons of past-card-referencing. *Planar Chaos's*[Calciderm](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm), for example, quotes the original [Blastoderm](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) art directly.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Calciderm"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blastoderm"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciderm"><img alt="" src="https://i.ormos.uk/45/31/4531366acbcfde0f6b271de8d897c0269dcf7864dbef5366540cf714a34c77d2.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm"><img alt="" src="https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg"></a></div></div></td></tr></tbody></table>
 
 In other cases, a whole new art description gets written when a card is reprinted, with no reference to earlier printings. Cards like [Colossus of Sardia](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Sardia) and [Wall of Swords](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords) from *Tenth Edition* got reconcepted from the ground up, and we didn't give the artists a specific past illustration to work from (although everybody has access to [Gatherer](https://web.archive.org/web/20090513000000/http://gatherer.wizards.com/Pages/Default.aspx)!). What we do on any individual card depends on the look of the setting and the goals of the reprint.
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_alaraUnbrokenCTA.jpg)  
+![](https://i.ormos.uk/a9/14/a914e063b54bf4dbf3a646e77973567ef65a935b840310ebda187417f2108c6d.jpg)  
 
 > Dear Doug Beyer,  
 >  Regarding your article "[The Day a Vedalken Exploded](https://web.archive.org/web/20090513000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/37)":
@@ -229,6 +229,6 @@ Things look bad, don't they? But come on, Robert, do you really think I'm going 
 
 In most cases, when you see a 7/7 or even a 13/13, we do think of these massive beasts as being *from* ecosystems on their own worlds. They grow and evolve just like organisms on our own world—think of 100-ton whales in our seas, or the 80-foot-long Brachiosaurus of our Cretaceous past. Some large creatures ([Illusory Demon](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusory+Demon), say, or [Phyrexian Soulgorger](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Soulgorger)) are created entirely by the work of magic, but most of the time, they're natural beasts who just happen to occupy a particularly enormous part of the ecosystem.
 
-![](http://wizards.com//mtg/images/daily/stf/stf38_cross5.jpg)  
+![](https://i.ormos.uk/ce/e5/cee575e96586b8d9c80b0d11130a146dac0abfe5c806cba599b66e12c6f340b7.jpg)  
 
 [Krosan Cloudscraper](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Cloudscraper), for his part, is the product of the Krosan [Forest](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), a forest whose out-of-control growth is due largely to the magic of the [Mirari](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). So while beasties in Krosa are already nasty-huge, his size is almost certainly magically augmented even further. Where does he go when he wants a private moment? He sticks out over the tops of the tallest trees and fills the deepest chasms—so I'm not even sure he notices the other teensy organisms around him, Trey. He probably only gets really mad when he gets used as [Sutured Ghoul](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul) fodder!

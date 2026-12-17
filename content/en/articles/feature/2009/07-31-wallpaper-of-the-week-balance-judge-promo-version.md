@@ -71,6 +71,6 @@ This week's desktop wallpaper features Kev Walker's amazing [Balance](https://we
 [2560x1600 pixels](https://i.ormos.uk/12/09/1209a770fb0b09ad7a84c08963a221bb485a2f19260f1e85cf48a8f6eb5d5f3d.jpg)  
 [320x480 pixels (iPhone)](https://i.ormos.uk/a9/e8/a9e89923a0ce5f3d79a357e2f3074252444241f6d9a631189fb3ffa136830891.jpg)
 
-![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20170818202603/http://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

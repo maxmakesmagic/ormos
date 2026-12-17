@@ -145,7 +145,7 @@ I love [Fresh Meat](https://web.archive.org/web/20130416000000/http://gatherer.w
 
 [Sprout Swarm](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) and [Armada Wurm](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armada+Wurm) are two ways to get tokens going, and using Rhys or something similar to double up tokens created by [Nacatl War-Pride](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nacatl+War-Pride) is a devastating combination. What makes this selection interesting is that [Sprouting Phytohydra](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Phytohydra) is usually a solid token-making choice, but it *doesn't* work with Emmara, who prevents damage from being dealt to it. Conversely, preventing damage to 0/1 Eldrazi Spawn tokens seems phenomenal—stop the baddie, keep your token, and make more mana? Deal. 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sprout+Swarm"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armada+Wurm"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armada+Wurm"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm"><img alt="" src="https://i.ormos.uk/63/f2/63f2ebd1e8a8f0b908c9d0edaa32581ec82add4decaa53fcd74a243446477e4c.jpg"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armada+Wurm"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Armada+Wurm"></a></td></tr></tbody></table>
 
   
 
@@ -177,7 +177,7 @@ Recovery was a theme in choices from Michael:
 
 Some familiar faces appear in Michael's list, but it's the clever [Caller of the Claw](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw) that steals the show as the predecessor to [Fresh Meat](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fresh+Meat). As token makers go, things like [Decree of Justice](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) and [White Sun's Zenith](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) (two other cards many of you mentioned) will ring as stronger, but none will draw as many laughs as [Flock of Rabid Sheep](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flock+of+Rabid+Sheep). 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Caller+of+the+Claw"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=White+Sun%27s+Zenith"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw"><img alt="" src="https://i.ormos.uk/1c/ef/1cef1b763406d614c36620e6e2598dfee80a9b969cc280adb652abf12a4269ff.jpg"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=White+Sun%27s+Zenith"></a></td></tr></tbody></table>
 
   
 
@@ -210,7 +210,7 @@ I, too, am a fan of [Aura Mutation](https://web.archive.org/web/20130416000000/h
 
 [Night Soil](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Soil) is the ancestor to the *Shards of Alara* standout, [Necrogenesis](https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis), but it works in a similar fashion to keep graveyards, and those who would make the most of them, in check. Interestingly, two quiet cards from the *Time Spiral* era were called out, but they're explained well: slow to start, but quick to take off if they pal around together. 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Soil"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Night+Soil"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necrogenesis"></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Soil"><img alt="" src="https://i.ormos.uk/5e/aa/5eaa7e8e7f21f1946428dc6736990a0dd3a541c2d6ef418957023b57125b637f.jpg"></a></td><td><a href="https://web.archive.org/web/20130416000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necrogenesis"></a></td></tr></tbody></table>
 
   
 
@@ -256,9 +256,9 @@ Making tokens, and including a few things to do with them, are important for Emm
 
 Join us next week when we finish dredging through submissions and recycle our way into a complete deck. See you then!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 

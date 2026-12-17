@@ -83,7 +83,7 @@ render_recovery:
 ---
 It has been a year of change for the **Magic** Organized Play programs as resources have been shifted around to create the Wizards Play Network, a new grassroots Organized Play program designed to acquire a broader player base. The changing tournament scene has also led to an entrepreneurial surge on the part of North American tournament organizers, bringing about the return of State and Provincial Championships in North America, spawning abundant tournaments with prize pools up to $5,000, and christening a cruise concept that will set sail just in time for the *Conflux* release. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw9_helene.jpg)
+![](https://i.ormos.uk/cf/40/cf400fb17566a40380681a655e187062922449c0c1602d1998824f855dd1b6b9.jpg)
 
 "It was very exciting to see tournament organizers contacting us spontaneously to discuss ideas like the **Magic** cruise, $5ks or States," said Senior Marketing Manager Helene Bergeot. "After examining the ideas that were shared with us, we identified that they would nicely complement the events Wizards of the Coast organizes directly. This is a great opportunity to offer an even greater variety of tournaments to **Magic** players.
 
@@ -99,11 +99,11 @@ Rob Dougherty is a Hall of Fame **Magic** player, owner of Your Move Games, a to
  Headquarters: Somerville, MA  
  Web site: [www.yourmovegames.com](http://www.yourmovegames.com/)
 
-![](http://wizards.com//sideboard/images/ptno03/980.jpg)  
+![](https://i.ormos.uk/9a/88/9a88d549c55318e95ffe927caa848e5d373cf274ec46d9366bedb7a05d54d50f.jpg)  
 
 I was at the Gen Con where Wizards launched **Magic**. At the time I thought the game sounded terrible. *"The more you spend the more game pieces you have access to. That game can't be good!"* It was only after a friend twisted my arm that I gave the game a try. I never looked back.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw9_hoefling.jpg)
+![](https://i.ormos.uk/ad/44/ad44013cfb0988427b79ad53523cec7e03c1902a29d2655f21545f3c1beddb19.jpg)
 
 **Pete**: Company name: StarCityGames.com  
  Headquarters: Roanoke, Virginia  
@@ -115,13 +115,13 @@ A group of kids came into my comic book store and asked if we carried the game. 
  Headquarters: Madison, WI (serving WI, MN and the Dakotas)  
  Website: [www.legionevents.com](http://www.legionevents.com/)
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw9_port.jpg)  
+![](https://i.ormos.uk/da/c5/dac5ac9d166325b0d5f25dfc103d4886fffb2cf65482da824f7cd47d1a66a931.jpg)  
 
 I was playing in a Blood Bowl league (sort of a board game version of football with elves and dwarves and orks) that I had organized with a couple friends and one of my friends was a co-owner in a comic/game store in the suburbs of Milwaukee. I had heard about **Magic** and asked him to bring me enough packs to get me playing so I could see what it was like. We started playing it before/after league each week and my good friend and eventual co-conspirator in organizing events, Chris Boles, got hooked hard. We'd be up playing against each other till 2-3 a.m. Then we'd get up at 6-7 a.m. to go do our jobs and work all day. Just couldn't make ourselves quit.
 
 ***BDM:** How did you get involved in running **Magic** tournaments? Was it pre-PTQs and if so, what kind of tournaments were you running back then?*
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw9_port2.jpg)
+![](https://i.ormos.uk/cd/bc/cdbcd4fb1910b26cd973949e831ad97988106981112e76563b043881b08bcb49.jpg)
 
 **Steve**: Wes Beshears was a guy in Sun Prairie (just outside of Madison) who was involved in some little league clubs and such and had been playing **Magic** with his son. He organized a local **Magic** tournament that I heard about, played in, and—I think—took second in, losing to a good friend whose deck I also built. After the event we all got together and talked about organizing a local card club. Wes knew some folks at the city and we were able to get the community center to meet at every week. So we began meeting there every week on Saturday nights. It started with six or seven of us and quickly grew to 30-40, even 60 some nights. We started running events a couple times a year at the local VFW where I knew some guys and got a great rental rate as a "non-profit" so that we could fund cool stuff for our club. I'd go around to all the local stores and get $10-$15 worth of stuff from them to put in a prize pool and in exchange put their store info on flyers spread all over the Midwest.
 
@@ -151,7 +151,7 @@ In January 2001 I opened my first store in Madison after a couple other local ga
 
 ***BDM:** How have you created/branded your own tournament programs?*
 
-![](http://wizards.com//global/images/mtgcom_daily_bd245_picMain_en.jpg)
+![](https://i.ormos.uk/d4/42/d442e9ab62d9b0bd9f81c1eed5cc26062f096ef15353253b41afc439c4e7fb1a.jpg)
 
 **Pete**: We've actually launched multiple large-scale tournament series supporting the Vintage, Legacy, Two-Headed Giant and Standard formats. Several of those tournament series are currently being redesigned, but our next StarCityGames.com $5,000 Standard Open takes place this weekend in Richmond, Virginia.
 
@@ -169,7 +169,7 @@ In January 2001 I opened my first store in Madison after a couple other local ga
 
 ***BDM:** Are there any tournament programs that have not worked out as well as you would have liked?*
 
-![](http://wizards.com//magic/images/tournamentcenter/hof/dougherty_pthon06.jpg)
+![](https://i.ormos.uk/07/9b/079bd8307664188bdaacfc5c95bd9c37017a7c10f53755a252f1a271e6c4d004.jpg)
 
 **Rob**: Back in the day, when Wizards was considering switching to the Paris mulligan rule, Wizards asked me to run an event to test the new rule. So I put up a big cash prize, rented a big hall in Boston, advertised the event, and Mark Rosewater even flew out. Unfortunately, more casual players assumed the pros would break the new rule so they didn't bother to try, and the pros couldn't break the new rule so they weren't very interested in coming either! We ended up with 40 players in a hall that could seat 200. 
 
@@ -197,7 +197,7 @@ The cruise does that with an even larger area. We've sprinkled "Cruise Qualifier
 
 The '**Magic** Icons' we're bringing along on the cruise also cover the whole spectrum. Patrick Chapin is great for the competitive (especially Constructed) players who are either already doing the PTQ/PT thing, or for those who want to get into it more actively. Evan Erwin hits the casual player base a bit more, and provides a lot of great commentary to go with it. Michael Turian will be incredibly interesting to all **Magic** players, as he is lead designer on *Conflux*, so that will be a great opportunity for everybody to chat with him about his thoughts on the set. And hopefully Scott Larabee will be there to get all EDH guys their fixes as well.
 
-![](http://wizards.com//mtg/images/daily/events/gpkc08/Godard.jpg)
+![](https://i.ormos.uk/89/ea/89ea6ec2c01f3bb21ddc215e20c3f7b5724248f415b5d86b3b3a5fa3b76a46c6.jpg)
 
 ***BDM:** Bill Stark just did a [profile on Glenn Godard and the return of States](https://web.archive.org/web/20081024000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkc08/welcome#4) in the Grand Prix–Kansas City coverage. Are you running any of the new States tournaments? What expectations do you have for these events?*
 
@@ -219,7 +219,7 @@ When Glenn volunteered to be the spearhead for organizing all the TOs into a coh
 
 Speaking of States
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw9_card.jpg)  
+![](https://i.ormos.uk/a5/28/a5284d1c787661b3601f7b8465663c35e6f0dc5d665cab231daf6d077a38c847.jpg)  
 
 States has long had a tradition of tournament organizer enhancement. Years ago, Mike Guptil of Professional Event Services (and it may even precede his reign there) offered winners of his States Championships free entry into the coming year's events. For players who were regularly grinding away in PTQs, Regionals, and Grand Prix Trials, this was no small prize and was highly coveted. While many TOs would eventually adopt this prizing, not everyone did. 
 

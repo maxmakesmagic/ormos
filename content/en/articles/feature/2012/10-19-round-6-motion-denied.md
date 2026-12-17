@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm5)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm5)
 
   
 [David Shiels  
@@ -81,7 +81,7 @@ Pascal Maynard
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm7)
 
   
 [Reid Duke  
@@ -99,7 +99,7 @@ Cuvelier was very happy with his deck. "I think I was the only Golgari drafter a
 
 Maynard had been less constrained in his color choices, dipping into both Izzet and Azorius. However, the deck most certainly appears to favor one guild in play style than the other. See if you can't figure out which one by the end of this report.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r6_cuvelier_maynard.jpg)
+![](https://i.ormos.uk/25/52/25525790984bfc664c457f83206be22cf912bd10c851c70dc4f006156750823c.jpg)
 
 *John Cuvelier and Pascal Maynard battled it out in a classic matchup of chaos (Rakdos) versus mostly order (Azorius, with a touch of Izzet).* 
 
@@ -113,7 +113,7 @@ Maynard [Soul Tithe](https://web.archive.org/web/20121019000000/https://gatherer
 
 Cuvelier could only scratch his head as he tried to find a way out of this pickle, finally summoning a replacement Jailbreaker. Maynard shrugged, and was content to sit back and let the committee go through the requisite paperwork required to satisfy their Alternate Win Condition (forms signed in triplicate, and delivered no later than close of business).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r6_maynard.jpg)
+![](https://i.ormos.uk/ad/01/ad01c715fe10024ca7b47fe8d608538b0f0f9e5466cb931fa3de91bb71344472.jpg)
 
 *Your motion has been denied per section 5.29 of the Azorius guidelines, lines 27 through 31. Good sir.* 
 
@@ -133,7 +133,7 @@ The Rhino crashed in again, dropping Maynard to 13, before being joined by an un
 
 Cuvelier finally made the first move with a [Launch Party](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Launch+Party) on the Skywatch, but Maynard had a [Mizzium Skin](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Skin) for it. Cuvelier untapped, and gave the Staticaster a [Stab Wound](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stab+Wound). Maynard considered keeping it around, but finally elected to direct it to shoot itself, to prevent any blood getting all over his life total.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r6_cuvelier.jpg)
+![](https://i.ormos.uk/33/a4/33a4fcd66c56608a4a0228038b4d86a8588d8ac590fb557c844c18e548ee18ac.jpg)
 
 *Cuvelier attempts to throw a few stones, along with some pointy objects, at his Azorius opponents.* 
 

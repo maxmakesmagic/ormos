@@ -163,7 +163,7 @@ The [Crystal Shard](https://web.archive.org/web/20080617000000/http://gatherer.w
 
 [Echoing Truth](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) is one of those cards I don't play with enough, and I should. For two mana, it dispatches multiple threats simultaneously, sometimes yanking a whole army up off the field at once.
 
-![Eternal Witness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
+![Eternal Witness](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)
 
 Jerry has this to say about the deck:
 
@@ -235,7 +235,7 @@ This one's based off of a deck idea by Mister [Benjamin J. Bleiweiss](https://we
 
 Essentially, the deal is that you drop out an early evasion creature like [Ornithopter](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) or [Arcbound Stinger](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger), then attack someone with little or no defense to get your Ninja on. Whoops! Out comes [Ninja of the Deep Hours](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) to get you some cards, or [Throat Slitter](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throat+Slitter) to kill their guys, or [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) to steal someone's best critter from their graveyard.
 
-<table><tbody><tr><td><div><div><img alt="Shrieking Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shrieking+Drake"></div></div></td><td><div><div><img alt="Ninja of the Deep Hours" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ninja+of+the+Deep+Hours"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Shrieking Drake" src="https://i.ormos.uk/d9/90/d990554a7c7dc8a49686d91f74a4c02f23d27821f94d661215914bf79c6cb13c.jpg"></div></div></td><td><div><div><img alt="Ninja of the Deep Hours" src="https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg"></div></div></td></tr></tbody></table>
 
 The [Shrieking Drake](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Drake) and [Crystal Shard](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) allow you to recycle your Ninja action (and, in the case of [Crystal Shard](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard), to get them the heck out of harm's way when some global destruction comes to town—this deck's fairly vulnerable to large [Wrath of God](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) effects). 
 
@@ -243,7 +243,7 @@ The [Cranial Plating](https://web.archive.org/web/20080617000000/http://gatherer
 
 This isn't quite as good as the Snake deck, mainly because it doesn't have the ability to power-play out some monstrous turns. As I said earlier, "I attack you with six 3/3 snakes and draw a card for each of them that hits you" allows for a game-sealing thunder... and Ninjas still have to work one hit at a time. The deck is potent, like I said, able to do good amounts of damage and card-drawing, but Ninjas? Not known for their explosive capability.
 
-![Springleaf Drum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)
+![Springleaf Drum](https://i.ormos.uk/64/5b/645b440831ecd9af0be65431302af53a68ab9f80b1ceac55948c55f035fac102.jpg)
 
 On the other hand, the deck is also very cheap and very flexible in that you can change a lot of the cards in the deck and still have it work. (I myself am not sure about the [Springleaf Drum](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum)s, and would probably swap them out for something like [Aether Spellbomb](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aether%2BSpellbomb) or [Lightning Greaves](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves).) And it's also a *lot* of fun to play... which is, of course, the most important thing about any deck.
 

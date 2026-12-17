@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper showcases the *Shadowmoor* Fat Pack wraparound art by Adam Rex. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1562_pic1_en.jpg)
+![](https://i.ormos.uk/08/fd/08fdfa869934228481235a7fecc20345f9d162a5f488cccb446c51d49a189ea1.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SHMFatPack_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SHMFatPack_1024x768.jpg)  

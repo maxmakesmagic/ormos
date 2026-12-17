@@ -69,7 +69,7 @@ render_recovery: []
 
  **[Deathpact Angel](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathpact+Angel)** – *Gatecrash* mythic rare. The Deathpact inexorably links these powerful Orzhovian angels with the clerics of a secretive and legendary order within the Syndicate. Read more about them, their bound clerics, and the Deathpact in Adam Lee's short story, "[Behind the Black Sun](/en/articles/feature/2013/03-27-behind-the-black-sun)."
 
-![Pillory of the Sleepless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillory+of+the+Sleepless)
+![Pillory of the Sleepless](https://i.ormos.uk/23/51/235162930be3f05838b8d12fb31af262fb57c7da86f36277880347d02bbc07a6.jpg)
 
  **[Pillory of the Sleepless](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless)** – *Guildpact* common. A pillory is a punishment device that secures the prisoner's head and hands within a wood, metal, or (in this case) magical frame, for the purpose of public humiliation. Pilloried prisoners were often pelted by an assortment of unpleasant things. It's no wonder a person held within couldn't sleep!
 
@@ -85,7 +85,7 @@ render_recovery: []
 
  **[Breathstealer's Crypt](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breathstealer%27s+Crypt)** – *Visions* rare. Long before we first arrived on Ravnica and learned of the guilds, [Breathstealer’s Crypt](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breathstealer%E2%80%99s+Crypt) was doing exactly what Dimir’s current guildmaster wants. If you play Commander with [Lazav](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lazav), definitely look to include this card as a tool to help your opponents make the right decision about every creature they draw.
 
-![Circu, Dimir Lobotomist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circu%2C+Dimir+Lobotomist)
+![Circu, Dimir Lobotomist](https://i.ormos.uk/b7/99/b7998d2e16f2fd6f4bc40d954f598047075ac461625bd9a27dd0b5b2c9bc72cd.jpg)
 
  **[Circu, Dimir Lobotomist](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circu%2C+Dimir+Lobotomist)** – *Ravnica* rare. Circu was the Dimir Champion during the original *Ravnica* block. What happened to him since [Szadek](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Szadek) fell and Dimir reorganized? Is he still around? If so where is he in the Dimir? He'd have aged some but I imagine he can still lobotomize with the best of them.
 
@@ -105,7 +105,7 @@ render_recovery: []
 
  **[Millennial Gargoyle](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millennial+Gargoyle)** – *Gatecrash* common. All of the [Gargoyles](https://web.archive.org/web/20130301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&block=%7C%5B%22Ravnica%20Block%22%5D&subtype=+%5B%22Gargoyle%22%5D) in the original Ravnica Block had abilities in addition to the flying that comes with being a gargoyle. But none of them are still around, are they? Maybe if you want to last a thousand years, you want to keep it simple.
 
-![Thousand-Year Elixir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand-Year+Elixir)
+![Thousand-Year Elixir](https://i.ormos.uk/67/fc/67fcb9b1c4e8c2ee7ff03fb32f48fa4273d98fdf47372ec18ac94e5adae61e1f.jpg)
 
  **[Thousand-Year Elixir](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir)** – *Lorwyn* rare. [Thousand-Year Elixir](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) does not actually grant haste, which means that it won't let creatures attack on the same turn they entered the battlefield. But that's not really a problem, because what it's usually doing is enabling some sort of crazy combo.
 
@@ -125,11 +125,11 @@ render_recovery: []
 
  **[The Lady of the Mountain](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1689)** – *Legends* uncommon. Many of the cards in *Legends* were based on the **D&D** game of *Legends* designer Steve Conard. Back in 2002, he provided stats for [The Lady of the Mountain](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Lady+of+the+Mountain). [Enjoy](/en/articles/arcana/2002/03-08-magic-meets-d-d)!
 
-![Giant Solifuge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)
+![Giant Solifuge](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)
 
  **[Giant Solifuge](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)** – *Guildpact* rare. A "solifuge" is an actual thing. It's also called a camel spider, a wind scorpion, or a sun spider. Even in the real world, they're kind of giant and scary.
 
-![Borborygmos](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Borborygmos)
+![Borborygmos](https://i.ormos.uk/14/b0/14b03501180e8824fbce090a266aa1b9c403bfd302d7a53bb77cc080dd0ba34e.jpg)
 
  **[Borborygmos](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos)** – *Guildpact* rare. According to the flavor text on [Borborygmos](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos), the only orders the guild leader gives are "Crush them!" and "We eat!" He says the first one on [Wreak Havoc](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wreak+Havoc) and the second one on [Protean Hulk](https://web.archive.org/web/20130301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk).
 

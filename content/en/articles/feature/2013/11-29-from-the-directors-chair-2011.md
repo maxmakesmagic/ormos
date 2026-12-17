@@ -86,7 +86,7 @@ We made the change to solve two problems. First, draft environments often got bo
 
 The second set of 2012 was the culmination of the *Scars of Mirrodin* block and story arc, *New Phyrexia*. In order to keep the outcome of the Mirran-Phyrexian war in doubt in players' minds, we pulled a bit of a stunt by [keeping the name of the set secret](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/599) until just weeks before the release date, going so far as to create fake logos and packaging for the decoy set *Mirrodin Pure*.
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/599_logo1_sx5a7eb9ql.jpg)![](http://archive.wizards.com/mtg/images/daily/arcana/599_logo2_sx5a7eb9ql.jpg)
+![](https://i.ormos.uk/ff/b9/ffb9f7470efb6cf0ee8e8c0dca47603e6eff0d74ab8d41d10d6254aeef276e49.jpg)![](https://i.ormos.uk/f6/7a/f67a7ada6d443d1ecf796885f25c11f90eff8dbb8b499b48d297da2e224507c0.jpg)
 
 ![](https://i.ormos.uk/96/06/9606eca8148463e99a0dba204f97eb85e58313e14a9a12f2ff2ea9f0fd81fde4.jpg)
 
@@ -176,7 +176,7 @@ There were some flaws in the initial deployment of the system, specifically arou
 
 The crown jewel of 2011 is, without a doubt, [the *Innistrad* set](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/157a). To me, *Innistrad* is the total package: robust limited environment, great additions to constructed metagames, and incredible resonant top-down flavor. It should be the gold standard of sets for years to come and looks poised to break all records as the most popular and best-selling set of all time.
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature176a_isd.jpg)
+![](https://i.ormos.uk/1a/85/1a8537b6a8cb7d2d1947a7a3e9d88ecf6a5662dc530194d27a62576630afe265.jpg)
 
  
 

@@ -79,7 +79,7 @@ Duke seemed pretty happy to be flying the flag of Izzet. Both his Constructed de
 
 It was Duke's turn to mulligan for the second game, while Rachid kept his hand. Knowing that he was up against Rakdos likely played on Duke's mind. Speculative hands look a lot worse when you know there is the potential to be facing down a very aggressive draw from your opponent.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r7_duke.jpg)
+![](https://i.ormos.uk/ac/d3/acd3160bd0b6d32d1a02ca7e32622cb8b03366e00f9ce8b57c946730666b560e.jpg)
 
 *Reid Duke pushes hard with his powerful Izzet deck.* 
 

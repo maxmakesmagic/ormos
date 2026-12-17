@@ -79,7 +79,7 @@ Historically, "Outperforming Martin Juza" has a high correlation with excellence
 
 If you haven't been playing close attention, you might think of Eric Froehlich as just another of the game's better Pro Tour regulars. He may be a member of the old guard, but his return to the Pro scene in 2010 came with a new dedication, and the fact is he's playing the best *Magic* of his career. Try this on for size: His last three Pro Tour finishes are 10th, 4th, and 27th. Hey may be soft-spoken and reserved, but he has a real passion for the game. Some are already talking about him as a serious Hall of Fame contender.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r4_cifka_froehlich.jpg)  
+![](https://i.ormos.uk/79/9b/799b2937045782816ab0929b2ed78a0e04231160d058f7bdd5c70da3a54e0807.jpg)  
 *Stanislav Cifka, International Master of chess, was very active with body language in his matches. By contract, Pro Tour *Gatecrash* Top 4 competitor Eric Froehlich was stone cold at the table, his experience with cards giving him the ability to hold back any motion that could give off information to his opponent.* 
 
  
@@ -92,7 +92,7 @@ Froehlich, by contrast, becomes nearly a statue. His features betray no emotion,
 
 Game 1 started out very well for Froehlich. Cifka had kept a hand of [Glacial Fortress](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress)es with no way to turn them on, so while he plodded out his mana, Froehlich was free to [Farseek](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) into [Huntmaster of the Fells](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). Cifka had [Azorius Charm](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) to send the Huntmaster to the top of Froehlich's deck, keeping Froehlich off of five mana. Froehlich replaced the threat with [Lifebane Zombie](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) and it gave him good news, as the cards Cifka had to go with his three [Glacial Fortress](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress)es in play were [Desolate Lighthouse](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolate+Lighthouse), [Dissipate](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate), [Sphinx's Revelation](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), [Jace, Architect of Thought](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Architect+of+Thought), [Pillar of Flame](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame), and [Ætherling](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86therling).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r4_froehlich.jpg)  
+![](https://i.ormos.uk/23/b1/23b176a9ca0890594da8edc05fa3574a870fed299ce6f4be7de5aa58388f23b0.jpg)  
 *Whether ahead or dead, Froehlich will not let his opponent sense weakness or strength from his actions.* 
 
  
@@ -101,7 +101,7 @@ Cifka played Jace, upped his loyalty, and passed. Froehlich attacked him down to
 
 For Game 2, Efro again had the turn two [Farseek](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek). Cifka passed back to him with [Island](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Sacred Foundry](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) untapped. Froehlich dropped [Underworld Connections](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) on an untapped land and passed. All Cifka could do was [Think Twice](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), then untap and [Detention Sphere](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) it, giving Froehlich a free card. Froehlich summoned [Huntmaster of the Fells](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and passed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r4_cifka.jpg)  
+![](https://i.ormos.uk/5d/d4/5dd4ca4e4d340382484f23f9f4b2ec652a00f9529a7d6a3e99f52ba296ba9053.jpg)  
 *Cifka, despite being very expressive in his matches, acted with a strong, calm, calculating mind.* 
 
  

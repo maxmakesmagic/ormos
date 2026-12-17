@@ -169,7 +169,7 @@ Last weekend was *Worldwake* Game Day, and more than 15,000 players came togethe
 
 *   [Top 8 Decks](https://web.archive.org/web/20100312000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/worldwakegameday/athens)
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw81_kaissaLogo.jpg)](http://www.kaissa.gr/)
+[![](https://i.ormos.uk/8a/3f/8a3f0a020aa62a4f4201a4d341db23504fef957059f092928c2df46d4c13db21.jpg)](http://www.kaissa.gr/)
 
 [Kaissa Amarousiou](http://www.kaissa.gr/) owner and Tournament Organizer Nikos Skarentzos has been selling games since 1996 and running sanctioned **Magic** events since March 9th, 1998. This season's Game Day came a couple days after he had been running events for a dozen years. In addition to Friday Night **Magic** they run regular events on Mondays and Thursdays and host Game Days, Prereleases, Launch Parties, and Grand Prix Trials.
 
@@ -177,13 +177,13 @@ Last weekend was *Worldwake* Game Day, and more than 15,000 players came togethe
 
 Nikos relied on two methods to promote the tournament beforehand.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_kaissaStore1.jpg)  
+![](https://i.ormos.uk/de/d0/ded0bccb3f1591891c9f15794a18d966b0d6af6130ce29e453ee284bd7708f55.jpg)  
 
 "We try to announce all the events we run to the community forums, but we believe that the word of mouth is the best marketing and we try to inform every player individually," said Nikos, who was expecting between 30 and 40 players for the event. His store can accommodate well above 50 if they utilize their outdoor play space. He explained that the weekend of the tournament it was very windy out and the goal was to keep the players inside if possible.
 
 "The event attendance was very close to our prediction," Nikos explained. "37 players is ideal for the 18 tables that we have inside the store, and it is a normal number for a Game Day."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_kaissaStore2.jpg)  
+![](https://i.ormos.uk/b5/05/b505e966b0608285507c74b3e9ffc9b3f603e97832c1f7bb65aed12416ceb8ec.jpg)  
 
 Nikos went through all the normal pregame rituals, from preparing deck lists, checking table numbers, tidying up the play area, and making sure he had singles on hand for players looking to tune up their deck lists. He estimated that two-thirds of the field played decks based off of the most succesful archetypes from [Pro Tour–San Diego](https://web.archive.org/web/20100312000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome), including the mighty Jund, Zvi's Mythic, and the Boss Naya deck that allowed Luis Scott-Vargas to sweep the Swiss rounds in San Diego.
 
@@ -260,7 +260,7 @@ Nikos went through all the normal pregame rituals, from preparing deck lists, ch
 
 Store owner and Tournament Organizer Andrzej Cieslak has a similar story to Nikos in that his store has been in business since 1996 and has been running **Magic** events for close to a dozen years. He signed on with the Wizards Play Network at the very first opportunity and has been running FNM even longer than that. Like Nikos, he is a dedicated hobby game store and has a very specific guideline for the products he carries.
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw81_gamelordLogo.jpg)](http://gamelord.pl/index.php?option=com_frontpageamp;Itemid=1)  
+[![](https://i.ormos.uk/36/7a/367ae42d7650ae9f1adae3ea131fe372692aca1bd03af17f4339d3929c6c0731.jpg)](http://gamelord.pl/index.php?option=com_frontpageamp;Itemid=1)  
 
 "I sell all kind of games that do not require electric current," laughed Andrzej. He went on to explain that the game that is most important to his store, and him personally, is **Magic**.
 
@@ -268,7 +268,7 @@ Store owner and Tournament Organizer Andrzej Cieslak has a similar story to Niko
 
 [GameLord](http://gamelord.pl/index.php?option=com_frontpageamp;Itemid=1) has had record attendances in Poland for FNM, PTQs, National Qualifiers, and Prereleases. He has even organized his own city championship. GameLord goes the extra mile when it comes to reporting on their events, which includes video coverage of event finals, music videos, and even a web comic called "[Your Turn](http://forum.gamelord.pl/galeria/TT01/)."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_gamelordComic.jpg)  
+![](https://i.ormos.uk/bc/de/bcde80e6284646dd2224b728b48e2eece5065ded8d44474aa88a9ed6bf819e7d.jpg)  
 
 "**Magic** is my life," said Andrzej. "I have tried many ways to popularize this game."
 
@@ -276,12 +276,12 @@ While Jund was the most played archetype in the event it was not the winner at G
 
 "That situation is almost impossible in his deck," said Andrzej who broke down the field by archetype.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_gamelordReaction.jpg)  
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_chart.jpg)  
+![](https://i.ormos.uk/fb/2e/fb2eff6844d9080e35364c448d7f39c93b8c3261fb4a04cfa7b332555f96a842.jpg)  
+![](https://i.ormos.uk/ea/de/eade698d1548a3d96e20d3eebe70aa604ea020f1a3dfea0e99c074ce239346a3.jpg)  
 
 Andrzej said that most of the usual suspects from *Worldwake* were selling well, but added: "If you had [Jace, the Mind Sculptor](https://web.archive.org/web/20100312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), you ruled!"
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_gamelordWinner.jpg)  
+![](https://i.ormos.uk/f4/22/f42235726046f9a6cc8de4fd6adade65b6370ff5d3122924d4807eb6d415675e.jpg)  
 
 **Venue:**[Pat's Games](http://www.patsgames.com/)  
 **Location:** Austin, Texas  
@@ -364,7 +364,7 @@ Andrzej said that most of the usual suspects from *Worldwake* were selling well,
 
 *   [Top 8 Decks](https://web.archive.org/web/20100312000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/worldwakegameday/austin)
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw81_patsBaby.jpg)](http://www.patsgames.com/)
+[![](https://i.ormos.uk/ab/0a/ab0aa3bb99220f67c815117c9b6fd952dbb6cce1084c2d867efeced7ea1ff9d2.jpg)](http://www.patsgames.com/)
 
 I love the story behind [Pat's Games](http://www.patsgames.com/), which began a dozen years ago as a store selling Beanie Babies. In 1997 store owner Patricia Johnson was in a toy store with her son, and he asked her to buy a *Portal* starter deck for him and his sister.
 
@@ -384,7 +384,7 @@ Pat's Beanies and More was becoming increasingly about the "more" in its name an
 
 "I found a lot with an old house (built in 1945) and a neighboring lot with a falling down six-car garage," she continued. "I bought the properties, had Habitat for Humanity tear down the old garage. I hired an architect and a builder, found a picture of a castle in England and had my **Magic** castle built. The picture of the building is seen by everyone on my website [www.patsgames.com](http://www.patsgames.com/)"
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_patsCastle.jpg)  
+![](https://i.ormos.uk/a1/77/a177d5950f64d51e70e2a7280f6efb055660221d4ab5f449d233ca28021457e1.jpg)  
 
 "The beanies went away in 2000 and we changed our name to Pat's Games. We only do **Magic** tournaments and sell **Magic** singles and accessories. My daughter became one of the top players in Austin. My son played in Nationals in San Diego for the super scholarship series. This year I Top 4ed in a Sealed event in PT–San Diego. I guess my kids really did teach me **Magic** tricks. They taught me a game that has become a successful business and one of the joys of my life."
 
@@ -472,7 +472,7 @@ Her attendance for this season's Game Day was impacted by a PTQ in Houston that 
 
 [Games of Berkeley](http://gamesofberkeley.com/) is about to celebrate its 30th anniversary as a game store. Their focus is on popular board games like Apples to Apples and Scrabble, but they also carry roleplaying games like the **Dungeons and Dragons** line, miniatures games, and—of course—**Magic: The Gathering**.
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw81_berkLogo.jpg)](http://gamesofberkeley.com/)  
+[![](https://i.ormos.uk/1d/eb/1deb61fe82cea5ed4143632cb26568e02deee0f38ce96fae5485275a54f5c76e.jpg)](http://gamesofberkeley.com/)  
 
 "I've been running sanctioned **Magic** tournaments at Games of Berkeley for the past 7 years," said Tournament Organizer Ralph Colby. "Before I worked there, they had unsanctioned tournaments. We became WPN as soon as Wizards started the WPN program and we've been a Wizards Premier Store ever since. We run drafts 3 days a week. FNM at 5pm on Fridays, Saturday Morning **Magic** at 11am on Saturdays and often again at 3pm, and Monday Night **Magic** at 5 on Mondays. On Sundays one of our players, Freddy Hsu, runs Standard at 1pm."
 
@@ -488,7 +488,7 @@ According to Ralph there were a number of people playing White Weenie and White-
 
 "Sadly, said Ralph, "I didn't take any photos of the event. Here's a picture of our store though:" 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_berkStore.jpg)  
+![](https://i.ormos.uk/47/de/47de2c439e39e616a0ae99cacb09313fc7f8fff29edbb7d45ad38714ac8225d6.jpg)  
 
 **Venue:**[Guardian Games](http://www.guardiangamesportland.com/)  
 **Location:** Portland, Oregon  
@@ -581,7 +581,7 @@ According to Ralph there were a number of people playing White Weenie and White-
 
 *   [Top 8 Decks](https://web.archive.org/web/20100312000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/worldwakegameday/portland)
 
-[![](http://wizards.com//mtg/images/daily/twtw/twtw81_guardLogo.jpg)](http://www.guardiangamesportland.com/)
+[![](https://i.ormos.uk/b5/64/b564a5eb08cb78ccc0c6a2cb6e55b57847c162a6704eaa6883e679dc997dc35a.jpg)](http://www.guardiangamesportland.com/)
 
 Compared to other stores we have featured so far, [Guardian Games](http://www.guardiangamesportland.com/) is a babe in the woods, opening in 2005. They sell just about every kind of game you can imagine, from vintage video games to everyone's favorite card games. A big feature of their store is an event space that can accomodate up to 100 players, and they have made sanctioned **Magic** events a big part of their business since day one of operations.
 
@@ -589,7 +589,7 @@ Compared to other stores we have featured so far, [Guardian Games](http://www.gu
 
 I asked Angel how a tournament organizer goes about marketing an event like FNM or Game Day.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_guardStore1.jpg)  
+![](https://i.ormos.uk/52/73/52734c511e657fe07bb6ff0cb92d818c9afe78e46ddda3e92f6124c0071109b2.jpg)  
 
 "I post art of the promo cards on Facebook via our fan and business pages," said Angel. "I use Twitter to inform players about their deck lists being published. All of this info also makes it to our front page on our website. We also take advantage of getting the promo cards a couple of weeks early, by putting them in our singles case next to an ad flyer for Game Day with a note about how to get the promo cards. As far as the event goes, we keep the entry fee low, and therefore get to see some of our casual players enter the mix. I would say they see it as a special event."
 
@@ -597,7 +597,7 @@ I asked Angel how a tournament organizer goes about marketing an event like FNM 
 
 There were 27 players in attendance, which was above average according to Angel.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw81_guardStore2.jpg)  
+![](https://i.ormos.uk/ed/35/ed358962b37595785fb3987c546d467515da0de8dd16b3ea19eb5fc9520aeda9.jpg)  
 
 "The fact we have our Top 8 Game Day deck lists published really helps us get a few more players than the other stores in our region. The players can't resist a couple seconds of fame."
 

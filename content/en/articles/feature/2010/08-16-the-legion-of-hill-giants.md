@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Since the dawn of **Magic**, the term for a vanilla 3/3 that costs ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg) has been "[Hill Giant](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant)."
 
-![Hill Giant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hill+Giant)
+![Hill Giant](https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg)
 
 There have been numerous creatures at that power, toughness, and precise cost that also had abilities like [Lord of Shatterskull Pass](https://web.archive.org/web/20100816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lord%2Bof%2BShatterskull%2BPass), [Ogre Gatecrasher](https://web.archive.org/web/20100816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ogre%2BGatecrasher), and, um, [Ancient Kavu](https://web.archive.org/web/20100816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BKavu), but the noble tradition of the vanilla 3/3 has lived on. Behold!
 
@@ -71,7 +71,7 @@ There have been numerous creatures at that power, toughness, and precise cost th
 
 Some would call [Hill Giant](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) the Trope Namer. It was in every core set other than *Sixth Edition*, ***Magic** 2010*, and ***Magic** 2011*.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hill+Giant"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hill+Giant"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hill+Giant"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hill+Giant"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td colspan="2">&#10;			<div>&#10;			<div><img alt="Hill Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hill+Giant"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hill Giant" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td colspan="2">&#10;			<div>&#10;			<div><img alt="Hill Giant" src="https://i.ormos.uk/e7/db/e7dbde8a30d10c4e4f9c5195994c5b703edf922171ac0535c54c006c10137da0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Tor Giant
 

@@ -83,7 +83,7 @@ Now we can finally unleash it all. Feels good.
 
 Ready?
 
-<table><tbody><tr><td>&#10;			<div><img alt="This spell costs BBRRRGG." src="http://media.wizards.com/legacy/mtg/images/daily/features/3_a1sm9bth.jpg" title="This spell costs BBRRRGG."></div>&#10;&#10;			<div><i>Art by Raymond Swanland</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img alt="This spell costs BBRRRGG." src="https://i.ormos.uk/58/48/5848a50df5b4c19abe7109b5c52ec64f3a61e84d15e80fbc3053a7568ac821f8.jpg" title="This spell costs BBRRRGG."></div>&#10;&#10;			<div><i>Art by Raymond Swanland</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 *"I believe now that Alara was once a single, huge plane. How it happened I can't be sure. I can't well understand what powerful being could have wrought such a spell, or why this caused the shard-worlds to shear off from one another as they did. All I know is that where once there was one, now there are five."*
 
@@ -95,7 +95,7 @@ During a deep shamanic trance, Sarkhan Vol made contact with the spirit of an an
 
 *"Each of the shards of Alara has access to only three of the colors of mana, not five. As far as I can tell, the mana triads of each shard are composed of a dominant center color and its two allies. Each shard-world has thrived around these three mana aspects, twisted together like the blood-braids of the clan-lord Kresh."*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_c7m98m6p.jpg)
+![](https://i.ormos.uk/91/44/9144d9e9d72944ad0ebef54c8e1f3ffd5439c49655448e08ea288f698763a986.jpg)
 
 After many years of searching the planes, he found Jund, an ash-choked world where dragons rule as the apex predators. He found its skies filled with dragons, and its lands scoured by dragonfire. He has met many dragons—but most of them, he found, did not possess the spirit he longed for. Some of them he challenged—and killed. It has been nearly two years that he's remained in Jund, still searching for a dragon worthy of his fierce devotion.
 
@@ -115,7 +115,7 @@ Sarkhan's intelligence is keen but he disdains the ivory tower of theory and abs
 
 To date, Sarkhan has not found that ultimate dragon, that spirit with whom he longs to commune. Until then, his search continues.
 
-![Sarkhan Vol](http://media.wizards.com/legacy/mtg/images/tcg/products/shardsofalara/oe6ua5909k_en.jpg "Sarkhan Vol")
+![Sarkhan Vol](https://i.ormos.uk/81/24/8124e80380de18b1ec8218f009970cf646cfb6e8fe601cc349cf22b0de2bcf8a.jpg "Sarkhan Vol")
 
 Sarkhan Vol is a planeswalker. Summon him to your side and he'll fight alongside you, casting useful spells at your command as long as he still has loyalty remaining.
 
@@ -143,41 +143,41 @@ But you might consider just activating Sarkhan Vol's first ability a few times. 
 
 Sarkhan's been on Jund a while. He knows his dragons.
 
-<table><tbody><tr><td>&#10;			<div><img alt="Sarkhan makes these—and so does another card in the set." src="http://media.wizards.com/legacy/mtg/images/daily/features/3_token.jpg" title="Sarkhan makes these—and so does another card in the set."></div>&#10;&#10;			<div><i>Shards of Alara Dragon token art by Vance Kovacs</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img alt="Sarkhan makes these—and so does another card in the set." src="https://i.ormos.uk/f8/b8/f8b85bdf42ecce283ed40223ff227c71da6f3791683e9e76fd2c7ad88856756e.jpg" title="Sarkhan makes these—and so does another card in the set."></div>&#10;&#10;			<div><i>Shards of Alara Dragon token art by Vance Kovacs</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Meet the Shards
 
 Now let's take a quick look at each shard individually. You've already seen some amazing wallpapers in Magic Arcana that show off the look of each shard, and you'll see much more as we get nearer to the prerelease. Here's a lightning overview of each shard to whet your whistle.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_0sudpuzf.jpg)**Bant – gWu**
+![](https://i.ormos.uk/23/ed/23ed07a79b3276512ccfde6e9851cc8aee49449f2c119b62fb3428891af3486d.jpg)**Bant – gWu**
 
 Ruled by the hierarchy of angels that fill its crystal blue heavens, Bant is a natural and cultural utopia. [Castle](https://web.archive.org/web/20080909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle) spires rise majestically over golden fields. The sun reflects repeatedly in the polished armor of rows of knights. A rigid caste system determines the role of every member of society, yet corruption is nowhere to be found. Bant is a plane where true community has found a home.
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_u9r4hhr2.jpg)**Esper – wUb**
+![](https://i.ormos.uk/6b/5f/6b5fbd98c04a2ef13466cb41da11708f7fea96f00b6fbf43e2ba21385c556c2b.jpg)**Esper – wUb**
 
 Esper is a world where powerful magic has trumped nature. Human and vedalken mages control almost every aspect of life here, from the tides and winds to the shortcomings of the flesh. An agency called the Ethersworn have made it their mission to infuse a magical alloy called etherium into every living creature on the plane, following the doctrine of the plane's enigmatic sphinxes.
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_n10s9lb1.jpg)**Grixis – uBr**
+![](https://i.ormos.uk/ac/52/ac52db0436101f605af51ee361bff7874b8640c94a5d506fc541a8211071f4c3.jpg)**Grixis – uBr**
 
 Grixis is a hellscape of decay and madness, where necromancers command swarms of undead and demons walk the earth. Humanity is nearly extinct here; the survivors cower in hermitages, defending their life essence from rampaging horrors. Rampant death magic and demonic influence make Grixis an abominable destination best avoided by most.
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_2me5x3vr.jpg)**Jund – bRg**
+![](https://i.ormos.uk/c9/6e/c96e1f4a8b4c5752f28ae50a988ff78cb37958b46b2a1276e47a294f5d5af870.jpg)**Jund – bRg**
 
 Jund is a plane-spanning web of predation crowned by dragons. Nature is in its rawest, most treacherous state here, devouring all not prepared for its dangers. Whether you face Jund's human warrior tribes, its packs of viashino hunters, its mighty dragons, or simply its carnivorous flora, your survival skills will be tested to their fullest. It's saying something that feisty goblins, who cling desperately to the bottom of Jund's food chain, are the safest foes you'll face there.
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/3_f8kphpfs.jpg)**Naya – rGw**
+![](https://i.ormos.uk/19/4f/194f77a138eb3a016d5b4ece4834eef7e8fc1af4d473672a137cb286cd664e5c.jpg)**Naya – rGw**
 
 As a tropical jungle-plane peopled with perfect specimens of the human, elvish, and leonin races, Naya seems like a paradise. But don't let its exuberant cultures fool you; Naya tremors with peril. Behemoths taller than buildings lumber through Naya's rainforests, crushing acres of vegetation—or civilization—casually underfoot. Yet somehow, Naya's sentient races revere these gargantuans, relegating them to the pinnacle of their religious beliefs and ascribing to them a sacred ineffability.
 

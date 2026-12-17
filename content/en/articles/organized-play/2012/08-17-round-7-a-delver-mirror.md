@@ -70,7 +70,7 @@ render_recovery:
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
 
   
 [Justin Cheung  
@@ -87,7 +87,7 @@ Denniz Rachid
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
 
   
 [Netherlands  
@@ -105,7 +105,7 @@ Paulo won the roll and elected to play first. It was a careful consideration whe
 
 Only then, after team rankings had been discussed thoroughly, did discussion come to personal performances and how they did in the two formats for the day.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM7%20Rachid-PV.jpg)
+![](https://i.ormos.uk/ec/82/ec82d2e64763f960a50bfaceee18d71190abce00846352afad98900ed838d370.jpg)
 
 *Paulo Vitor Damo da Rosa of Brazil and Denniz Rachid of Sweden discuss the performance of their respective nations.* 
 
@@ -145,7 +145,7 @@ Denniz had two Augurs, a [Snapcaster Mage](https://web.archive.org/web/201208170
 
 Casting a new Pike, Paulo equipped and swung into Denniz's untapped Augur. With a point of life in disadvantage, Denniz opted to block and save himself the damage, killing an [Augur of Bolas](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM7%20Rachid.jpg)
+![](https://i.ormos.uk/ba/1f/ba1f3cc64611602697d7c523a8bfab69ef33ae9f964eb5791240e8bf66f93698.jpg)
 
 *Denniz Rachid considers his options in Game 2.* 
 
@@ -165,7 +165,7 @@ Paulo chose to play, they drew their seven and they both kept. Paulo played [Isl
 
 [Island](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Invisible Stalker](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) came down on Paulo's turn. Denniz [Ponder](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)ed before dropping an [Island](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and a [Delver](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver). Paulo's turn came and he swung for 1, then dropped a [Glacial Fortress](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Fortress) and played [Geist of Saint Traft](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). Denniz kept the card, flipped [Delver](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver), and cast [Gitaxian Probe](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) by paying 2 life, thus putting him down to 17. Paulo's hand revealed two Pikes and a [Restoration Angel](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel). Denniz played [Phantasmal Image](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) to kill the [Geist of Saint Traft](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). The play moved very quickly as the players knew the decks' interplay so well; Denniz took damage in combat and went to 14 with Paulo at 15.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM7%20PV.jpg)
+![](https://i.ormos.uk/4f/16/4f1629449063a4de6356ed5b5efe51181c8520da12419aa4b8a726802215743c.jpg)
 
 *Paulo Vitor Damo da Rosa of Brazil check his options.* 
 

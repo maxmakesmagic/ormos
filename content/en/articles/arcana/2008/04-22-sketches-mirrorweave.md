@@ -112,4 +112,4 @@ The final version adds some shadows and ominous coloring, as well as making it c
 
 Here is the card as you can see it in booster packs.
 
-![Mirrorweave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrorweave)
+![Mirrorweave](https://i.ormos.uk/ff/14/ff1438fb5356e7e7d3aee215144fd283515fb9d4fc5360b5eff2e617a6a2ac9a.jpg)

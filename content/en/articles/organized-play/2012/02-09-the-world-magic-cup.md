@@ -64,7 +64,7 @@ In December of this year, Wizards of the Coast announced changes to their Organi
 
 Luis Scott-Vargas is a player who needs no introduction, certainly one of the game's very elite and always in the discussion for current best in the world. But he faces a challenge under the new system: calling the United States home means he's competing to be the best in a nation with dozens of the game's elite. "It's not clear who the best player in California is," Scott-Vargas explained when I asked him about the system. California is the state Scott-Vargas calls home, but unfortunately for his hopes of becoming captain of the nation it's also home to some of his teammates who are also in the lead, players like David Ochoa, Brian Kibler, and Josh Utter-Leyton.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/worldcup1.jpg)
+![](https://i.ormos.uk/7f/bd/7fbdab6470faadec9df3e86189e23d2c096f1a86028e57f1ce328b6e3ad496f1.jpg)
 
 *Luis-Scott Vargas is one of the many American players who is playing for a chance to represent their country at the World *Magic* Cup.* 
 
@@ -74,7 +74,7 @@ I asked Scott-Vargas for his thoughts on the honor in general. "It'd be a cool t
 
 One of the players many people assumed was a lock for his team's captain slot was Paulo Vitor Damo da Rosa (PV). While his home nation of Brazil has produced a previous world champion in Carlos Romao, there's no doubt in anyone's mind that PV is the most successful Latin American player in the history of the game. He's also a perennial Pro Tour star, and likely will have the most Pro Points headed into the World *Magic* Cup season. But what many forget is that, like the United States, Brazil is a massive country.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/worldcup2.jpg)
+![](https://i.ormos.uk/b9/ce/b9ce2b5c0a34176c2431a8b36f81b9178431e377acf99a3db6d47e85a3f75168.jpg)
 
 *Paul Vitor Damo da Rosa, or PV, stands a good chance of coasting into the team event.* 
 
@@ -88,7 +88,7 @@ He directed me to one of his nation's current points leaders, Michael Milis to g
 
 To get a second perspective on the European scene I spoke with Hall of Famer Raphael Levy, who hails from France. Levy has been on a tear this season traveling the world to lock up Platinum level in the Pro Player's Club and ripping off a big early lead despite having the likes of the Ruel brothers to compete with from his home.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/worldcup3.jpg)
+![](https://i.ormos.uk/c0/b9/c0b9b7f4aa398dd75771abe4a287e386542d71cf8d9ae5630f6e64535fe6dd0e.jpg)
 
 *Raphael Levy has been on fire recently, and the World *Magic* Cup is only feeding his hunger to travel and play.* 
 

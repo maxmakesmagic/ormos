@@ -101,4 +101,4 @@ In the end, Jason took the bottom sketch and filled it out nicely, as you can se
 
 Here is the card as you can see it in booster packs.
 
-![Wilt-Leaf Liege](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wilt-Leaf+Liege)
+![Wilt-Leaf Liege](https://i.ormos.uk/71/86/718634ab8f7f56d125876fba01366e09787e1c0187c19534b143633042120768.jpg)

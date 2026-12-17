@@ -181,7 +181,7 @@ Boros
 
 [Boros Keyrune](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Keyrune) really shows us a lot about what Boros is trying to achieve here in *Gatecrash*. Small, potent creatures swarm the opponent and eventually run him or her over. Boros is fast, and capable of winning a game quickly. Access to haste and abilities like first strike or double strike can make Boros a handful to deal with.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyknight+Legionnaire"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boros+Elite"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire"><img alt="" src="https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boros+Elite"></a></div></div></td></tr></tbody></table>
 
 [Skyknight Legionnaire](https://web.archive.org/web/20130123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire) is an old favorite for many drafters. I wasn't drafting when it was originally released in *Ravnica: City of Guilds*, but I am told it was a fan favorite. It's easy to see why, as an aggressively costed flyer with haste, it's capable of bashing your opponent quickly.
 
@@ -236,9 +236,9 @@ I am especially looking forward to Simic. It seems to have a really awesome set 
 
 Maybe BDM [had it right](https://web.archive.org/web/20130123000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/230) the whole time...
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_GTC_ArticleFooter_Prerelease_Top_2.jpg)
 

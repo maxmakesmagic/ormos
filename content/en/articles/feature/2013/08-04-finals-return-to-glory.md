@@ -61,7 +61,7 @@ archive_source:
   sha256: e6c41066e52e267bf0eccafb2de31d2f4a001b6069304c8a080429a7762dceed
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland)
 
   
 [Team France  
@@ -80,7 +80,7 @@ For Thomas Nagy, returning captain of Team Hungary, and teammate Gabor Kocsis, t
 
 France has no shortage of accolades. After all, it has produced four Hall of Famers, including returning team captain Raphaël Lévy. There is only one trophy they've failed to bring home in their long and storied history: The World Teams title. Stephane Soubrier, acting as advisor in Top 8, also returns from last year's National Team, and their performance this weekend has erased the disappointment of last year's Top 16 finish. Now they're one match away from glory.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/finals_france_hungary.jpg)  
+![](https://i.ormos.uk/c3/c6/c3c69036098245f1eebf35d6a94d60a598d1acd6203fa4c9efff71624b890dd8.jpg)  
 *For France, a win here would mean the claiming of the only title that has evaded France in **Magic** history. For Hungary, a win here would mean redemption after a semifinals exist in 2012.* 
 
 ### Yann Guthmann (Blue-White Control) vs. Gabor Kocsis (Green-White Tokens)
@@ -95,7 +95,7 @@ I asked Kocsis about the matchup.
 
 I asked him how it felt to know his team was one match win away from victory.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/finals_hungary.jpg)  
+![](https://i.ormos.uk/23/02/2302410b249cc408e98b4ea2f0c6092b80b1caccee629688751d5a33078c253b.jpg)  
 *Hungary sees a win within their grasp.* 
 
 "It feels great. It was actually very important that I win my match. My teammates have the two best decks - Blue-White-Red and Jund. I've been advocating to play this deck. They wanted me to play Mono-Red but I insisted. And I haven't won a match all weekend. I told them 'Don't worry guys, I'll win in the Finals,' and I'm so happy I did."
@@ -116,7 +116,7 @@ Ah, the Jund Mirror. **Magic**'s equivalent of a knock-down, drag-out street fig
 
 Game 1 looked great for Korbl early. Simonot had a hand full of great spells but was stuck on three land. Korbl was able to capitalize with a [Rakdos's Return](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) for four, leaving Simonot with just two cards. Still, Korbl was flooding slightly and threat-light. Simonot finally found himself a fourth land and summoned [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren), opening the door for a comeback. Korbl went one better. He untapped, drew, and played an Olivia of his own. With five mana left over, just enough to steal the enemy Olivia and sacrifice her to the new Legend Rule. Simonot's deck coughed up a blank, and Korbl took the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/finals_france.jpg)  
+![](https://i.ormos.uk/98/5f/985f1d52bd1091a5aaf366f59f5620d87a2c24cb11cea17e9a85c2abed153868.jpg)  
 *Down in a game in the final match of the tournament, Timothee Simonot sought to fight back for his countrymen.* 
 
 The second game passed its first few turns quietly. Korbl summoned [Chandra, Pyromaster](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster) to his side, but Simonot went one better and contracted the services of [Garruk, Primal Hunter](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter). Korbl didn't have an easy way to get rid of it. Garruk's beasts took down Chandra then turned on Korbl. His life total was falling rapidly. He had [Rakdos's Return](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) for four to leave Simonot empty-handed, but Garruk survived at one loyalty and continue to make beasts.
@@ -141,10 +141,10 @@ Simonot rapped the top of his deck. All six of finalists teammates leaned in clo
 
 He put it in front of himself face down, then turned it up so that his teammates could see it.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/finals_topdeck1.jpg)  
+![](https://i.ormos.uk/cc/cb/cccb2b26e47029d2c8f246431dd67db08b04ea17dd626895d6c3ef38e3e464a2.jpg)  
 *Immediately they started cheering.* 
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/finals_topdeck2.jpg)  
+![](https://i.ormos.uk/98/30/98305c4afc441f75223270c3087b5be0176ed29c3d13917d0f8c7baa86682103.jpg)  
 *He turned it over for all to see.* 
 
  ![Rakdos's Return](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Rakdos%27s%20Return&options=)
@@ -155,5 +155,5 @@ Applause and cheers rang out from the audience.
 
 ### France 2 – Hungary 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/francewins.jpg)  
+![](https://i.ormos.uk/a0/70/a070ee21803066cc2a8c10f74d1a58e5c39989cb9c69d8e3059c73ce764f95c3.jpg)  
 ***Congratulations to Team France, the 2013 World **Magic** Cup champions!***

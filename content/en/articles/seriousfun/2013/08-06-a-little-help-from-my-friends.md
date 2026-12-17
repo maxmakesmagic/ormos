@@ -81,7 +81,7 @@ I asked each alumni a pretty open question: **"What was your goal while writing 
 
 When Serious Fun launched, the good people at Wizards offered the inaugural column to me with the instruction that I was in charge of "Timmy"—the [generally well-known metaphor](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) for the player who cares more about splashy, big cards and crazy formats than in meticulous combinations (Johnny) or tyrannical efficiency (Spike). No borders are absolute, and they gave me plenty of freedom to explore and write just about anything I wanted, bless them. To the extent anyone remembers my **Magic** writing at all, most would remember the [Multiplayer](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500) [Hall](/en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three) of [Fame](/en/articles/seriousfun/2004/10-05-multiplayer-hall-part-three-of-three) cards. I based my choices for the Hall on several animal elements, the most important of which was the "rattlesnake"—the card (usually a permanent) that warned off attention so that opponents would focus elsewhere. I found this to be a far more strategically reliable and emotionally healthy angle to multiplayer than either (a) hiding your head under your ass and hoping no one noticed you until your eighteen-piece combo fired off or (b) whining incessantly whenever someone dared to poke you in the back seat of the car ("He touched me!..." "She's holding his finger really close to my face!..." "He's looking at me!").
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Chimeric Egg" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chimeric+Egg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Possessed Portal" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Possessed+Portal"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Chimeric Egg" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chimeric+Egg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Possessed Portal" src="https://i.ormos.uk/06/9d/069d58b15f2ce2ac875e1c820527aa08192dd0e51c5489895d3ec4503bca0920.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### The Ferrett
 
@@ -93,7 +93,7 @@ He was drunk with power, trash-talking, cocky. I laughed along with him, saying 
 
 "Cast this [Sudden Shock](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock)," I replied.
 
-![Sudden Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)
+![Sudden Shock](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)
 
  
 
@@ -177,7 +177,7 @@ There is still something undeniably gleeful about cladding up your little guys i
 
 Your creatures will die. It happens, and it's hard to avoid. While duels are often filled with spells like [Doom Blade](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) and [Murder](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder), multiplayer tends to favor the [Supreme Verdict](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) and [Gaze of Granite](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+Granite)-type cards: slower, broader ways to handle multiple creatures.
 
-![Lightning Greaves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)
+![Lightning Greaves](https://i.ormos.uk/70/92/7092c5139b3afa706298d11f37203dbf350cd97926b60965d39ef7bab4f7f234.jpg)
 
  
 
@@ -213,7 +213,7 @@ I like basic lands. [Rampant Growth](https://web.archive.org/web/20130806000000/
 
 Cheap, at just two mana, it's the backbone for nearly every ramp deck (when you count its cousins [Kodama's Reach](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), [Cultivate](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate), [Sakura-Tribe Elder](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and at least a dozen other twists), and when I see it cast on turn two in a multiplayer game, my warning sirens start firing. If you want to shortcut to the powerful, late-game spells of any color, [Rampant Growth](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) is where you start.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Rampant Growth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rampant+Growth"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Kodama's Reach" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kodama%27s+Reach"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Rampant Growth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rampant+Growth"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Kodama's Reach" src="https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### 10\. [Jace Beleren](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren)—Bruce Richard
 
@@ -253,7 +253,7 @@ This card can do everything:
 
 When you want to accumulate a lot of things quickly, as you are wont to do in multiplayer, [Doubling Season](https://web.archive.org/web/20130806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) is an amazing season to be in.
 
-![Doubling Season](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)
+![Doubling Season](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)
 
  
 
@@ -269,7 +269,7 @@ No card blends the "rattlesnake" and "gorilla" with more ease and precision, wit
 
 I would rather lose a fun game than win a dull one, and I know I'm not the only one. And one of the things that makes a multiplayer game fun is when everyone gets a chance to do things and interact. You get to make use of the extra land drop right away, and everyone gets closer to drawing and casting their awesome stuff faster. Will their awesome stuff beat my awesome stuff? It's entirely possible. Will somebody draw the card, play the land, and then blow it up before anybody else gets to play. Oh, sometimes.
 
-![Rites of Flourishing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rites+of+Flourishing)
+![Rites of Flourishing](https://i.ormos.uk/55/98/5598ec6a8dbd42f742b4dd5d9f5eadffb8af8d935b1177b27a61be2c390aa808.jpg)
 
  
 

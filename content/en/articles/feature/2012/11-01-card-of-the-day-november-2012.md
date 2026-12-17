@@ -61,7 +61,7 @@ archive_source:
   sha256: de070836bb739fa3330834cc05f8744c7254a36ba3d8acc86c673116c1f14fc4
 render_recovery: []
 ---
-![Iname as One](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iname+as+One)
+![Iname as One](https://i.ormos.uk/02/89/028927251dd474d9e89324e2a33f0fb28c2b5157a71a5e0f49fab2329bf7e7c4.jpg)
 
 **[Iname as One](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname+as+One)** – *Saviors of Kamigawa* rare. [Iname as One](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname+as+One) is a combination of [Iname, Death Aspect](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect) and [Iname, Life Aspect](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Life+Aspect) from *Champions of Kamigawa*: the casting cost, power, and toughness are all literally the sum of the other two cards. But the ability was new!
 

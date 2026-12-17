@@ -93,25 +93,25 @@ After some investigation, you discover that the humans aren't the only race mobi
 
 Welcome to ***Magic** 2010*.
 
-![](http://archive.wizards.com/mtg/images/daily/td/td44_m10Header.jpg)
+![](https://i.ormos.uk/b3/ca/b3caa7b2fb6ddd3f0ddc350fecca0e4e513f2e199954c3b191f82e311675bc1a.jpg)
 
 ***Magic** 2010* is the first core set since Alpha to contain new cards. This let us make exactly the cards that we felt should represent the baseline of **Magic** without being constrained by the past. In some ways, ***Magic** 2010* is a creative reboot. We want **Magic** cards to feel like resonant and recognizable fantasy. To accomplish this, we chose cards with resonant concepts and made new cards to represent ideas we liked that had not yet been made into cards. In other ways, ***Magic** 2010* is a design and development reboot. We included cards that had mechanics that we loved and had good concepts. Where we found cards that had effects that we felt represented **Magic** in the way we wanted but had poor fantasy concepts, we changed the concepts and made a new version. We also made some cards that we have wanted to make before but did not have room for in previous sets.
 
 Those of you who have been with us for along time are likely used to core sets having no new cards, and you will still notice many familiar faces. In fact, half the cards in the set are reprints. Some of these cards are great concepts that have clean mechanics that we love. For example, [Clone](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) perfectly expresses the concept of the shapeshifter, and it also has clean mechanics to match. It was in *Tenth Edition*, and we're keeping it for ***Magic** 2010* because it does exactly what a [Clone](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) should do.
 
-![Clone](http://archive.wizards.com/mtg/images/tcg/products/magic2010/5ajw65d64i_EN.jpg "Clone")
+![Clone](https://i.ormos.uk/7b/c0/7bc00786151e128499b58815adfae7a2aa8e662ab2111ff880ea353a689fa85c.jpg "Clone")
 
 The heroic knight is another classic idea in fantasy. There's something appealing about the idea of a lone hero going off to fight evil. Of course, sometimes there's a corresponding champion of evil running around, and when that hero meets him there is going to be a fight. Neither first strike nor very strong cheap creatures are things that we often give black these days. However, for a card as resonant as [Black Knight](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight), we were willing to make an exception even though it hasn't seen print in many years.
 
-![Black Knight](http://archive.wizards.com/mtg/images/tcg/products/magic2010/xzzk13rm76_EN.jpg "Black Knight")
+![Black Knight](https://i.ormos.uk/7f/ec/7fecced6c51e47a672c7945b35eb8f8ac5c2cc258615ebbfcf84b5470a58a012.jpg "Black Knight")
 
 Other old cards made it because they are executions of mechanics that **Magic** designers and developers love that also happen have good enough flavor. For example, we know that many players love gaining life and love creatures. This overlap makes [Soul Warden](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden) a card we love to print. It was in *Tenth Edition*, and it's coming back again for ***Magic** 2010*.
 
-![Soul Warden](http://archive.wizards.com/mtg/images/tcg/products/magic2010/ojdaaql3y2_EN.jpg "Soul Warden")
+![Soul Warden](https://i.ormos.uk/3d/09/3d09c73c3c04dbac2d0435c080d6f15da5506971ba7b135151fd23c4cfae2229.jpg "Soul Warden")
 
 A card we love for similar reasons is [Lightning Bolt](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). The card is powerful and appealing, and it also has a spot-on resonant concept. We know that [Lightning Bolt](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) is stronger than any burn spell we've printed in a while, and we're okay with that. Just like [Black Knight](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight), we've chosen to make a bit of an exception for a fun card with a great name and concept.
 
-![Lightning Bolt](http://archive.wizards.com/mtg/images/tcg/products/magic2010/wyzszlbal5_EN.jpg "Lightning Bolt")
+![Lightning Bolt](https://i.ormos.uk/ae/6e/ae6eec43b68132d7d42fecc4948432ba2dbe51424f6051e92e27b6e78e772ba7.jpg "Lightning Bolt")
 
 Other times, the evocative card that we wanted to print simply didn't exist. Under our previous model, we had to struggle to fit simple and evocative cards we wanted for core sets into expansion sets whose creative worlds did not support them. For example, it would make little sense to put a small humanoid vampire into the *Shards of Alara* block. The only vampires there are gigantic and scary flying creatures, so it just didn't make sense to do this from a creative standpoint.
 
@@ -123,19 +123,19 @@ One great example of this is vampires, a classical fantasy trope that has a rich
 
 ***Magic** 2010* gave us the freedom to make the vampires we wanted to make. Here is one of them.
 
-![Child of Night](http://archive.wizards.com/mtg/images/tcg/products/magic2010/v1cx3ok4fz_EN.jpg "Child of Night")
+![Child of Night](https://i.ormos.uk/dd/3f/dd3f6e8930f8504d3c83a35a8c2299544d0e5ef7ad5da73ba8e15ae3ceb7f67f.jpg "Child of Night")
 
 This isn't the only vampire that ***Magic** 2010* has to offer. Also, we aren't just bringing vampires to **Magic**; we're bringing **Magic** to vampires. Many of **Magic**'s humanoid races have had lords going all the way back to Alpha, and the vampires in ***Magic** 2010* also come with their own lord. Here he is.
 
-![Vampire Nocturnus](http://archive.wizards.com/mtg/images/tcg/products/magic2010/ra334crv70_EN.jpg "Vampire Nocturnus")
+![Vampire Nocturnus](https://i.ormos.uk/29/fc/29fc9c42192669e2aa8e0478114e8d7685ad32ef118480c1bec0cfb2e4fa9e83.jpg "Vampire Nocturnus")
 
 Times will be dark indeed for your opponent when the top card of your deck is black. Of course, no fantasy story full of frightening monsters like vampires is complete without a protagonist who bravely fights against the darkness. Therefore, we made just such a hero to fight them.
 
-![Undead Slayer](http://archive.wizards.com/mtg/images/tcg/products/magic2010/6h2su15dkd_EN.jpg "Undead Slayer")
+![Undead Slayer](https://i.ormos.uk/9c/eb/9ceb1c734e14a11323115f430ec2be412c1777e285e74558e5fcd7ebf0ca79b5.jpg "Undead Slayer")
 
 Other cards in ***Magic** 2010* are top-down designs that are unconnected to any kind of larger story but are clean cards that express an understandable concept. For example, what would an ooze dangerous enough to destroy anything it touches look like when translated into a **Magic** card? Well, it probably looks a lot like this:
 
-![Acidic Slime](http://archive.wizards.com/mtg/images/tcg/products/magic2010/1l47ldvcbh_EN.jpg "Acidic Slime")
+![Acidic Slime](https://i.ormos.uk/8a/6e/8a6e51a5aa6955263f181106103b3a4e98a8456c24ddf1d94c0451a64174de59.jpg "Acidic Slime")
 
 Child of Night, Vampire Nocturnus, Undead Slayer, and Acidic Slime are all great top-down cards that would be out of place in most **Magic** blocks. However, they still make great **Magic** cards. We're excited that we now have a place to put them.
 
@@ -143,7 +143,7 @@ Of course, not every new card was built with a top-down concept in mind. We need
 
 For ***Magic** 2010*, we wanted powerful new dual lands that experienced players and new players alike could love. Here's what we came up with.
 
-<table><tbody><tr><td>&#10;			<div><img alt="Glacial Fortress" src="http://archive.wizards.com/mtg/images/tcg/products/magic2010/y7y5yb1n3k_EN.jpg" title="Glacial Fortress"></div>&#10;			</td>&#10;			<td>&#10;			<div><img alt="Drowned Catacomb" src="http://archive.wizards.com/mtg/images/tcg/products/magic2010/tjfu0stil9_EN.jpg" title="Drowned Catacomb"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img alt="Glacial Fortress" src="https://i.ormos.uk/7e/03/7e03afde9e42c9a619949e4683642b1b7f1310752f88e28a8654fd6997a9bc6b.jpg" title="Glacial Fortress"></div>&#10;			</td>&#10;			<td>&#10;			<div><img alt="Drowned Catacomb" src="https://i.ormos.uk/07/5b/075b5dda1169d7fcf32cb3fd13b57b1f57992d9a99a267e43cc441ac1e10a5f5.jpg" title="Drowned Catacomb"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It is true that these lands do not come into play untapped on the first turn. That doesn't mean that they aren't powerful. I have played these lands in many decks that had sufficient basic lands that the lands rarely came into play tapped. You can get around the drawback almost entirely by having all of your one-drops come from one color. I also find Glacial Fortress and friends to be more pleasant to play with than painlands. I played a bunch of painlands while I was gunslinging at [Grand Prix–Seattle/Tacoma](https://web.archive.org/web/20090629000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsea09/welcome), and I found it very fidgety to adjust my life total every time I wanted to cast a spell after not having to do that for a while in Constructed playtesting. We expect that new players may not understand why their experienced friends desire these lands so much, but they will understand why the lands are worth playing.
 
@@ -151,11 +151,11 @@ Dual lands are not the only cards that received upgrades due to design and devel
 
 We decided to make new tribal lords for ***Magic** 2010*. They all pump only your own creatures, and they all do extra things on top of the tribal power and toughness bonus. My preview card today is the new goblin lord. Meet Goblin Chieftain.
 
-![Goblin Chieftain](http://archive.wizards.com/mtg/images/tcg/products/magic2010/k6o9gqxzjv_EN.jpg "Goblin Chieftain")
+![Goblin Chieftain](https://i.ormos.uk/4f/20/4f2006132fc0b5787467a741ac8f333710e24d2eab731172253b6be6ae682003.jpg "Goblin Chieftain")
 
 Exciting, no? Keep in mind that [Siege-Gang Commander](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) is also sticking around from *Tenth Edition* to make sure that this guy is never without friends. [Lightning Bolt](https://web.archive.org/web/20090629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) will also be a constant companion of both of these cards for the next fifteen months. Of course, we didn't just make a saucy goblin lord; there's a whole cycle. At the end of ***Magic** 2010* development, Ken Nagle remarked that he didn't know if a more appealing elf lord could be made. You will meet that card soon as well.
 
-![Siege-Gang Commander](http://archive.wizards.com/mtg/images/tcg/products/magic2010/bjeewxop00_EN.jpg "Siege-Gang Commander")
+![Siege-Gang Commander](https://i.ormos.uk/59/25/592599aec69b513bf0b8e9297e70e1503dd85f940a6b75307b968494ac08bdf2.jpg "Siege-Gang Commander")
 
 Your first opportunity to get ***Magic** 2010* cards will be the ***Magic** 2010* Prerelease weekend. Prereleases will be held at local stores all around the world on July 11 and 12. I'm a little biased because I was on the development team, but I think ***Magic** 2010* is the best core set Limited environment we've made yet. The ability to make new cards let us sculpt the flavor of the set, but it also let us tune the Sealed Deck and Draft environments much more precisely than we could with *Tenth Edition*. I'm proud of the work that we did to make ***Magic** 2010* Limited awesome, and I'm sure that anyone who goes to the Prerelease will have a great time.
 
@@ -163,4 +163,4 @@ Today is only the first day of two weeks of ***Magic** 2010* previews. Stay tune
 
 * * *
 
-[![](http://archive.wizards.com/mtg/images/daily/ads/m10_Pre1.jpg)](https://web.archive.org/web/20090629000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/68/ec/68ec07851d2d15bbd56f585b153259cae53ded2aa093340e0d5ed77c51a5ebda.jpg)](https://web.archive.org/web/20090629000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

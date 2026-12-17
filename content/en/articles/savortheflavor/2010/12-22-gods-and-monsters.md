@@ -91,11 +91,11 @@ render_recovery: []
 
   
 
-![](http://wizards.com//mtg/images/daily/stf/roePWGuideHeader_ver1.jpg)
+![](https://i.ormos.uk/47/9f/479f52874e67e1be8b872f35969b968b36821f93ff2e2b2dbe4d935de96d4aa0.jpg)
 
   
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_w.png)
+![](https://i.ormos.uk/23/e1/23e190de0589e33be14be3c95e324e0653c359aafa5303c10cf6450ce20774e7.png)
 
 hat if everything you knew was an insidious lie?
 
@@ -111,7 +111,7 @@ Today we're talking about the spiritual beliefs of some of the races of Zendikar
 
 As the creative team was putting together the style guide for *Zendikar*, a sort of world-building miracle happened. My teammate Jenna Helland and I each independently wrote about a trio of gods worshipped by Zendikar humanoid races—she wrote about the deities of the merfolk, and I wrote about the deities of the kor. That wasn't so crazy in itself; it felt right for both of those races to have a spiritual belief system, and three happens to be a comfy, comfy, comfy number for groups of things. But it felt like a discovery—clearly Zendikar had three of *something*, and something preternaturally important. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_windborne.png)  
+![](https://i.ormos.uk/01/c8/01c8f05d720532a9da08e0a300de51ece02adf210671b8d1be2a1a3e7efe6f98.png)  
 
 "That's interesting," we said. "Maybe what the merfolk call Emeria, Ula, and Cosi are the same supernatural entities that the kor call Kamsa, Mangeni, and Talib."
 
@@ -121,11 +121,11 @@ But I'm getting ahead of myself. Let's go into the merfolk beliefs first.
 
 The merfolk of Zendikar divide up the world into three realms, each of which they believe is ruled by a divine being. You may even be familiar with the names of their deities already: Ula, god of the sea's depths; Emeria, goddess of the sky and wind (once called simply "Em" in parts of the *Zendikar* style guide); and Cosi, the trickster god, ruler of the land and earth.
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_3Cards1.png)  
+![](https://i.ormos.uk/bf/e0/bfe09523a5bb29d7b4b4ec5e38cdc680d9ff266e91f30e693abd3372cf4bbca6.png)  
 
 The merfolk recognize these divinities as the forces that drive the world, usually adopting the creed of one of the three as their own. Emeria, also the name used to refer to the ruined floating castle in Tazeem believed to be where the goddess once dwelt, brings an ethereal wisdom to her devotees. While merfolk are not native to Emeria's sky realm, they connect with her airy mysticism, many of them following her creed and striving to learn ways to restore her to rule in her floating castle once again.
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_emeria.jpg)
+![](https://i.ormos.uk/be/42/be42445d30fc81c6c25dc6b7b2f762963b8be778b127fc6d0b63d58d067abc18.jpg)
 
 [Emeria, the Sky Ruin](https://web.archive.org/web/20101222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin) | Art by [Jaime Jones](https://web.archive.org/web/20101222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BJaime%5D+%5BJones%5D)
 
@@ -133,7 +133,7 @@ The merfolk recognize these divinities as the forces that drive the world, usual
 
 Followers of Ula, the water-realm deity, pride themselves on being blunt and straightforward in their dealings with others. Ula-creed merfolk operate the famed research facility at the Lighthouse at Sea Gate and make excellent navigators and ruin scholars.
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_seaGate.jpg)
+![](https://i.ormos.uk/b1/8d/b18d5512cd0232a025e7c1fafd4c5d3473706241683b85490b8ddd4f266c6e48.jpg)
 
 [Sea Gate Loremaster](https://web.archive.org/web/20101222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Loremaster) | Art by [Dave Kendall](https://web.archive.org/web/20101222000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BDave%5D+%5BKendall%5D)
 
@@ -145,7 +145,7 @@ Almost no one admits to being an adherent of Cosi, the trickster. Blamed for the
 
 The kor worship a small, simple pantheon of deities, each one based on an aspect of nature. Kamsa, the goddess of the wind, called "the breath of the world," fills the kitesails of the kor and fills the skies with game such as windrider eels. Mangeni, god of the sea, "blood of the world," fills the canyons and streams with pure, rushing water, but also punishes the stagnation of misguided builders who attempt to set down overly permanent roots in one place. Talib, the god of the earth, "body of the world," crushes the unworthy in rockslides and gravity wells but also provides herbs and fungi to forage along the kor pilgrimage routes. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf82_cross1.png)  
+![](https://i.ormos.uk/9d/81/9d81ab2c0b79eaa732f64600b6b350fa8b15799beb486a1ce8e73bd763f1322d.png)  
 
 **Gods in the Details**
 
@@ -214,7 +214,7 @@ Yes, they match up. Yes, the Eldrazi legends belong on the same tripartite chart
 
 Religion is thousands of years old on Zendikar. But the Eldrazi came first.
 
-![](http://wizards.com//mtg/images/daily/stf/roePWGuideFooter.jpg)
+![](https://i.ormos.uk/14/2c/142c761601655f21d1d3d3d9c781f9e83719eb54122f7c59bed1d751cdaf2082.jpg)
 
   
 

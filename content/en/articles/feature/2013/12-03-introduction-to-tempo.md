@@ -64,7 +64,7 @@ Hello again class, Professor Knutson here. Much like certain movies and songs, s
 
 * * *
 
- ![Sluggishness](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_sluggishness.jpg) Between playing this game since the days of *Arabian Nights* and Antiquities, competing with the world's best for many years on the Pro Tour, and also being the editor or producer for a **Magic** website for something like seven years now between Mindripper, Brainburst, and **magicthegathering.com**, I think it's safe to say I've read a *lot* of strategy articles on **Magic**. The best have opened my eyes to various aspects of the game that I either misunderstood or just didn't appreciate in the first place. Despite how many articles like that I've read now over the years, there's still one major area that seems drastically under-explored, particularly given how crucial it is to the game. So, while I've read what feels like near endless articles on card advantage, I've read almost nothing *comprehensive* on tempo.
+ ![Sluggishness](https://i.ormos.uk/1e/38/1e386da32accea78e463affd5b3cce6eca5c1d3e8b41f7b8377abf42800204a8.jpg) Between playing this game since the days of *Arabian Nights* and Antiquities, competing with the world's best for many years on the Pro Tour, and also being the editor or producer for a **Magic** website for something like seven years now between Mindripper, Brainburst, and **magicthegathering.com**, I think it's safe to say I've read a *lot* of strategy articles on **Magic**. The best have opened my eyes to various aspects of the game that I either misunderstood or just didn't appreciate in the first place. Despite how many articles like that I've read now over the years, there's still one major area that seems drastically under-explored, particularly given how crucial it is to the game. So, while I've read what feels like near endless articles on card advantage, I've read almost nothing *comprehensive* on tempo.
 
 The thing that's always puzzled me is that the articles I've read on tempo don't feel like the whole story. There are whole areas of tempo that I don't remember reading about anywhere, and there are also areas where I just disagree with what's out there. With all that in mind, this article isn't an attempt to write the definitive piece on tempo. Instead, this is just a look into how *I* see tempo. I often see examples of people misunderstanding tempo in articles, playing decisions, and even deck building, so I'm going to share how I look at and think about tempo. By showing you my system, I'm going to focus on what I consider the most important (and under-explored) aspect of tempo: *measuring* it. Some of this will almost surely be review for some of you, but I'm guessing that most of you will find a thing or two that you maybe didn't quite think about in the way I'll present it, or will even gain appreciation for some new concept you may not have noticed before.
 
@@ -74,7 +74,7 @@ All set?
 
 ### What is Tempo
 
- ![Last-Ditch Effort](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_lastditcheffort.jpg) Simple question right? Turns out the answer is anything but. In fact, the term "tempo" gets used for so many different things in **Magic** writing that I think that's part of why discussing it is so difficult, since writers using the word are sometimes talking about very different things.
+ ![Last-Ditch Effort](https://i.ormos.uk/ea/39/ea39d182ed73e592248aa24298444b463ae45fd3e896efed69e038c855138660.jpg) Simple question right? Turns out the answer is anything but. In fact, the term "tempo" gets used for so many different things in **Magic** writing that I think that's part of why discussing it is so difficult, since writers using the word are sometimes talking about very different things.
 
 For this article, when I use the term tempo, I'm referring to the damage race on the board. There's a lot more to it than that of course, but once you get the fundamentals of the damage race, you've got the tools to discuss the more advanced aspects of tempo. So, for now, we're focusing on the race to drop your opponent from 20 to 0. To do that, I'll be focusing mostly on Limited, because the kinds of scenarios you see in Sealed Deck or draft are the clearest to work with, and Limited formats are more commonly about the creature race. I'll be starting with just the very basics, so that we can really take a look at how things work. From there we'll use those tools to touch on other areas, but given how cloudy discussion of tempo has been, I want to make things as clear as possible in this article. With that in mind, I'll be using whichever creatures and spells most easily illustrate what I want to show. Forget about distractions like format or environment for now. Don't fall into the trap of "but I don't play with those specific cards he mentioned." Learn the principles underneath and I guarantee your game will improve.
 
@@ -82,7 +82,7 @@ For this article, when I use the term tempo, I'm referring to the damage race on
 
 So, please allow me to introduce the cast of characters that will be lending me a helping hand today.
 
-![Grizzly Bears, Gray Ogre, Hill Giant, Giant Growth, Shock](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_5cards.jpg)  
+![Grizzly Bears, Gray Ogre, Hill Giant, Giant Growth, Shock](https://i.ormos.uk/c4/88/c488923fd0ff32b2fe0489016f6497d6037b0a4804189830e8ac36504cfdf5bd.jpg)  
 *Grizzly Bears, Gray Ogre, Hill Giant, Giant Growth, Shock*
 
 I did warn you that I was breaking it down to the basics right? These cards and their relatives form the benchmark for how Limited formats get looked at, so they're perfect for examining something like tempo. By removing things like abilities and other complexities (for now), we can focus in on the fundamentals. So, for now if I refer to a "bear" I'm talking about a 2/2 creature for 2 mana (though a 2/1 will often work too). For "ogre" I'm talking about a 2/2 for 3 mana, and for "giant" I'm talking specifically about a 3/3 for 4 mana.
@@ -91,7 +91,7 @@ Tired of hearing why we need to start with the basics? Me too. Let's get started
 
 ### The Clock is Running
 
- ![Blood Clock](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_bloodclock.jpg) When we talk about tempo, we're talking about how each player is doing in the race to deal 20 damage to each other without dying in the process. The key to understanding that race lies in finding a way to measure how you're doing in that race. For me, the big breakthrough came when I started thinking about this race in terms of *beats*.
+ ![Blood Clock](https://i.ormos.uk/57/b4/57b435ad97281aa1db1d8ef557f50fe6e5a5c55b73ac94bcfd55f4c9a7fd56a6.jpg) When we talk about tempo, we're talking about how each player is doing in the race to deal 20 damage to each other without dying in the process. The key to understanding that race lies in finding a way to measure how you're doing in that race. For me, the big breakthrough came when I started thinking about this race in terms of *beats*.
 
 Just like music or theater, a beat is a unit of time. Each action you take in a turn is one beat, same for your opponents. Assuming the beats are relatively equal in power, the key to pulling ahead in the race is by finding ways to get more beats than your opponent.
 
@@ -111,17 +111,17 @@ What happens?
 
 If you're answer was "who goes first?" you're on the right track. Let's start with Grizzly Bears on the play. Take a moment and think about how this game will play out, then click here when you're ready.
 
-![4 Grizzly Bears vs. 2 Gray Ogres](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_bearsogres1.jpg)
+![4 Grizzly Bears vs. 2 Gray Ogres](https://i.ormos.uk/dc/a8/dca85128b8a9553596c789c5a4b5ca984a4209ab6497570900eaabe1db21a3df.jpg)
 
  
 
-![9 Grizzly Bears vs. 5 Gray Ogres](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_bearsogres2.jpg)
+![9 Grizzly Bears vs. 5 Gray Ogres](https://i.ormos.uk/08/97/08978d43cad063fbb67fbcfc77928e0530faec66ee57e6c2b47728f34ef5642f.jpg)
 
  
 
 ### Not All Beats Are Created Equal
 
- ![Rivalry](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_rivalry.jpg) The example above is easy because each card does exactly the same thing. The only important difference between Grizzly Bears and Gray Ogres in that example is that one costs two mana while the other costs three. Once in play, they each do the same thing, so the beats are all equal. Normally, however, cards are not that equal.
+ ![Rivalry](https://i.ormos.uk/a3/71/a3715810bd847b984df5ce91337fa048d030b247708bc7eac76314cb94f8f8b6.jpg) The example above is easy because each card does exactly the same thing. The only important difference between Grizzly Bears and Gray Ogres in that example is that one costs two mana while the other costs three. Once in play, they each do the same thing, so the beats are all equal. Normally, however, cards are not that equal.
 
 Beats are somewhat subjective, because as the game progresses what counts as a full beat will change. On the second turn, playing a bear is a perfectly good beat. Doing so on turn five without anything else is clearly sub-par. So, the trick is that beats need to be re-evaluated based on the game state. A 2/2 for 2 is pretty good, but if they made a Hound of Konda on turn 1, you're playing catch up. If the table starts flooding with 4/4s and 5/5s around the fifth turn, you're going to have to discount how important some of those earlier beats are. We'll come back to this in a bit, but the important thing to keep in mind for now is that while beats are subjective, being able to get a feel for where each player is in the damage race is still useful. It just won't always be as clear as the ogres vs. bears example above.
 
@@ -151,7 +151,7 @@ The scenario above is a common one (using a combat trick like Giant Growth), but
 
 *Bounce*
 
- ![Vacuumelt](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_Vacuumelt.jpg) With that in mind, it's a great time to talk about bounce spells (boomerang, unsummon, etc). There is a perception out there that "tempo" just means using up your cards to race. That's part of it, but it doesn't take beats into account. That's the reason so many people just generically think of bounce as "tempo cards" even though their impact on tempo will depend completely on beats!
+ ![Vacuumelt](https://i.ormos.uk/d2/6b/d26b9ae276604b59989b93e662d19db7bff74c20527c16e1bdade322a79939d4.jpg) With that in mind, it's a great time to talk about bounce spells (boomerang, unsummon, etc). There is a perception out there that "tempo" just means using up your cards to race. That's part of it, but it doesn't take beats into account. That's the reason so many people just generically think of bounce as "tempo cards" even though their impact on tempo will depend completely on beats!
 
 Time for an example. With you on the play, you each make a bear on turn two. On turn three you spend two mana to boomerang their creature, then swing in with your guy to do two damage. On their turn three they replay their bear.
 
@@ -201,7 +201,7 @@ Now, tempo maintenance is a different story. If you are up three guys to one and
 
 ### Immediate beats and invested beats
 
- ![Time Stretch](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_timestretch.jpg) But, and this is the part I had to gloss over earlier, there's actually a bit more to it than that, and it's another critical element to this equation: removing blockers is different from making new attackers. Why is that true? The short answer is: "Attackers are later, but blockers are now." It's so important that I'd like to take a look at that earlier line again.
+ ![Time Stretch](https://i.ormos.uk/87/87/87876a597203e6980f3ad32afa242d380522d3ac923361b8e193d39bf133ad71.jpg) But, and this is the part I had to gloss over earlier, there's actually a bit more to it than that, and it's another critical element to this equation: removing blockers is different from making new attackers. Why is that true? The short answer is: "Attackers are later, but blockers are now." It's so important that I'd like to take a look at that earlier line again.
 
  
 
@@ -241,7 +241,7 @@ While we're here, note also that using edt's system he would have said you lost 
 
 Now that we've got a feel for how gaining advantage in beats can affect the game, we can start using that knowledge to look at some more advanced aspects of tempo. That brings us to a critical concept that I call "virtual tempo". Tempo doesn't exist in a vacuum; it is just one ingredient in a complex mix. Card quality comes into the equation as well, and in this case I mean card quality in terms of *the current game situation*. Time for a scenario: They bear, you nothing, they ogre, you ogre, they ogre, you 2/4.
 
-![Grizzly Bears and 2 Gray Ogres vs. Scathe Zombies and Foot Soldiers](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_footsol1.jpg)
+![Grizzly Bears and 2 Gray Ogres vs. Scathe Zombies and Foot Soldiers](https://i.ormos.uk/56/2a/562a23349bc7cb74ce71781ab580f444c1252e6c9f44e4e56904b846d3293cf3.jpg)
 
 So, your opponent was on the play and you've each had four turns. What's the tempo situation in this scenario?
 
@@ -249,7 +249,7 @@ You're actually down a beat (2 creatures to 3) and yet you aren't behind in temp
 
 But, despite having stabilized the board, you're still actually down a beat in this position. To show why that matters, let's take a more extreme example. In this one you even whiffed on your third turn, doing nothing until the Foot Soldiers on turn four. Here's how the board looks after 4 turns.
 
-![Grizzly Bears and 2 Gray Ogres vs. just Foot Soldiers](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_footsol2.jpg)
+![Grizzly Bears and 2 Gray Ogres vs. just Foot Soldiers](https://i.ormos.uk/5f/03/5f03f20aa575c7b4a0003ac3400f25f6a268be8ffc5a0b5d3a3ad6e545392647.jpg)
 
 In that position, you're down two beats. For now, the situation has stabilized, but that doesn't change that you're down two beats, it just means that it's harder for your opponent to get to you despite the tempo advantage he has because you've stabilized the board. What you've achieved is virtual tempo. Even though you're down two beats on this board, the card you've played has trumped the beats in play on the other side.
 
@@ -291,7 +291,7 @@ I call this effect a "forced pause" because you're taking an attack step away fr
 
 ### O and D
 
- ![Azorius Ploy](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/334_azoriusploy.jpg) That leads to another related topic, offensive and defensive tempo. So far we've been focusing on just two offensive decks racing each other, but that's not how all **Magic** games work, particularly once you move to constructed formats. When you're on offense, playing something that helps offense will help your tempo. Defense can have tempo too, often with the intention of stabilizing - getting to another stage of the game where the more defensive deck has superiority.
+ ![Azorius Ploy](https://i.ormos.uk/b3/47/b3470338953448c52525b2696c073754b1299f7f45b02dbea4f4400dcd9149a1.jpg) That leads to another related topic, offensive and defensive tempo. So far we've been focusing on just two offensive decks racing each other, but that's not how all **Magic** games work, particularly once you move to constructed formats. When you're on offense, playing something that helps offense will help your tempo. Defense can have tempo too, often with the intention of stabilizing - getting to another stage of the game where the more defensive deck has superiority.
 
 So, in these tempo races, you have to adjust your evaluation of beats based on the match-up. An offensive deck playing against a pure control deck may pick up some beats on turns one and two by deploying some quick beaters, but if it has to pause on turn three to cast something like Carven Caryatid, it's a lost beat if the opposing deck doesn't have any creatures that would have come through on the ground anyway.
 

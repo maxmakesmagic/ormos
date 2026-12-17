@@ -923,7 +923,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20130305000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BBeastmaster%20Bloodrush%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130305000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  

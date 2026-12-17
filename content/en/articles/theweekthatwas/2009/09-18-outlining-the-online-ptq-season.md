@@ -83,7 +83,7 @@ render_recovery:
 ---
 A couple of weeks back I interviewed DCI program manager Scott Larabee about the [2010 Pro Tour schedule](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/other/081109a)—a schedule which indicated that there would be PTQs taking place on **Magic Online** for the first time in the history of the Pro Tour. Scott was unable to provide more detail about the PTQs at that time but the final detail were just released and can be found in the form of a fact sheet [here](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/events/ptqmtgo/sandiego10). I caught up with Michael Gills—who you have undoubtedly met if you have been to a premier event this year and tried to get into one of the **Magic Online** Live Series Championships—to discuss the details of the MTGO PTQ season for San Diego.
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_mikegills.jpg)
+![](https://i.ormos.uk/66/b2/66b2f34d929e490524116a6065589e9555f351c9877805e0e435ecc37530ab28.jpg)
 
 "My job title is Digital Games Program Manager, which basically means that I am in charge of designing and running all of the various programs that support **Magic Online**—and other games," said Gills by way of introduction. "This covers all events, championships, programs—like **Magic Online** Player Rewards—and prize support."
 
@@ -95,7 +95,7 @@ Many players speculated that there would only be one or two slots available when
 
 "After pleading with Scott Larabee, that is the number we were able to get," joked Gills, when asked about how they came to arrive at the number of slots for the San Diego season. "On a more serious note, we wanted to be able to offer players this opportunity throughout the entire PTQ season, and sixteen seemed about right."
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptq_300.jpg)
+![](https://i.ormos.uk/3d/de/3dde4650c9f7df3175d360728236c7e99416c1ab98f68ed878d6346cb1b1f658.jpg)
 
 As you look through the dates of the events you will notice that for the most part they do not conflict with either Friday Night Magic or the traditional Saturday PTQ schedule. According to Gills, that was not a coincidence.
 
@@ -105,7 +105,7 @@ This is a Sealed Deck PTQ season that will utilize *Zendikar* throughout the phy
 
 "Once the event starts," Gill began to explain, "You will be given the six sealed M10 boosters to open and will have 30 minutes to build your deck. You don't need to worry about having sufficient basic lands, as you can add those to your deck as needed. Once the 30 minutes has passed—or everyone has submitted a deck in your shootout—the first round begins where you will be randomly paired against an opponent to play a best-two-out-of-three match. You will have a total of 25 minutes on your match clock, so make sure you play in a timely manner. This means that whenever you have priority, your clock is running. If you ever run out of time in your match, you lose. Otherwise, the normal rules apply; Swiss pairing for later rounds, the cards you didn't add to your deck are your sideboard, etc."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw56_Double_Negative.jpg)
+![](https://i.ormos.uk/6e/cd/6ecdc456f284714bafafefcb760ad079929dbaa2a7765c585a82d07c298a538b.jpg)
 
 "Each shootout will run for six rounds," he continued. "At the end of these six rounds, all players who finished 5-1 or 6-0 will advance to the PTQ Finals Tournament that will be set up an hour or so after all shootouts have completed where they will get a new set of sealed product and begin again. In the end only one player will earn the PT–San Diego invitation as well as the Superdraft invite, though there are plenty of digital booster prizes for other high finishes."
 
@@ -129,7 +129,7 @@ Looking over the PTQ schedule, the Thanksgiving weekend at the end of November a
 
 FFfreaKing Out for PTQs: Five questions with Brad Nelson
 
-![](http://wizards.com//mtg/images/daily/events/pthon09/r1fm_nelson.jpg)
+![](https://i.ormos.uk/af/ad/afad562d9988508679189e425c664204e343c4633eff2500b5917ad4de2302f4.jpg)
 
 The last few months have been quite a whirlwind for Brad "FFfreaK" Nelson. After being one of the more dominant MTGO players for years, he broke out at [Pro Tour–Honolulu](https://web.archive.org/web/20090918000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/welcome) with a 9th-place finish. As commentator Randy Buehler pointed out, his finish would have been a Top 8 on MTGO, where you cannot intentionally draw. Since that event he went to [Nationals](https://web.archive.org/web/20090918000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat09/welcome), where he again finished one heartbreaking spot away from the glory. He made the Top 4 of the event, but lost the 3rd/4th playoff and is the alternate for the U.S. team. He has also been attending North American Grand Prix and $5K tournaments. Ironically, he has barely had time to play in any of the **Magic Online** Championships and is concerned that his MTGO playing time is down to "only" 30 or 40 hours per week. I could think of no better player to get a reaction from about the new online PTQs than Brad, who will be eligible to play in these until he racks up some more Pro Points or earns an invite through some other means.
 
@@ -147,7 +147,7 @@ The last few months have been quite a whirlwind for Brad "FFfreaK" Nelson. After
 
 ***BDM:** What impact do you think opening up the Pro Tour to more of the top online players could mean?* 
 
-![](http://wizards.com//mtg/images/daily/events/usnat09/SF_Nelson3.jpg)
+![](https://i.ormos.uk/89/67/8967a87a5bcb467c7f137296902e0909a810310954132d06094a4772b92dd0fa.jpg)
 
 **Brad:** This is a tough question to answer. There are some really good \[**Magic Online**\]-only players out there. The best thing we have going for us is the passion and drive that keeps us grinding.
 
@@ -163,4 +163,4 @@ Firestarter: Sound Off About Online PTQs
 
 What do you think about the Online PTQ schedule? What about the formats? Head to the forums and share your opinions on this huge announcement.
 
-[![](http://wizards.com//mtg/images/daily/ads/zen_Pre.jpg)](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/f5/d2/f5d2351effafc4036062c01c861e22090bf6bdb9ec724eb31794629038e43392.jpg)](https://web.archive.org/web/20090918000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

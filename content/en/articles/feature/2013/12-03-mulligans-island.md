@@ -135,19 +135,19 @@ In this section I'm going to cover some of the specific types of hands you will 
 
 *Mana Flood*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand1.jpg)
+![](https://i.ormos.uk/4e/14/4e1402427ab969f706d3f7be74ef7e99f48c2b503e0c57228157b7776cbe999c.jpg)
 
 This hand is not as sketchy as they come, but it's clearly a mulligan. It's nice that you drew a Llanowar Elves as a mana accelerator, but you have nothing to accelerate in to. Paris.
 
 *Mana Screw*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand2.jpg)
+![](https://i.ormos.uk/fc/10/fc10a116a9bd6d2c2756e09c334ae8de67c679084a8e1b0d9f1c72976b3d1fb3.jpg)
 
 What we have here is a classic case of mana screw. You can't cast any of the spells in your hand, and only drawing a Forest would allow you to cast anything on turn two. You also need to draw another land after that to cast any of your other cards. The odds are not with you and this fish stinks – throw it back.
 
 *Color Screw*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand3.jpg)
+![](https://i.ormos.uk/74/4f/744f787cb14cfb2c5f73670bd6d95d58c5e6f9e9e7c5df9264197873095a739a.jpg)
 
 How many spells in this hand can you cast? What do you need do draw in order to make the rest of your spells castable?
 
@@ -155,13 +155,13 @@ The answer to the first question here is "one." The answer to the second is "two
 
 *Mana and Mana Accelerators, but No Action*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand4.jpg)
+![](https://i.ormos.uk/e7/74/e7744497be9ddb0a7713a654f6dd8303b88e4d3cf4f4ab7f129b81cc3004018a.jpg)
 
 Look Ma, lands and spells! Not so fast, my friend. To me, this hand is an easy mulligan. Once again, while it's nice that you have some mana acceleration, that's all you have. If you want to win, Llanowar Elves beatdown probably isn't going to get the job done, and you still can't cast Verdant Force until turn six at the earliest. Throw this hand back and search for a better six cards.
 
 *All burn, no creatures*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand5.jpg)
+![](https://i.ormos.uk/b4/ee/b4ee80ab384d2ff8b0f3ca3bcafd4cdf18ce08449bb3c3366ac783e48115f78f.jpg)
 
 Our Red/Green deck is an aggressive creature deck with burn spells like Shock and Volcanic Hammer to clear the way for our creatures or to help finish off opponents. While it's nice to draw your burn spells early, it's not as nice when you don't have creatures in play to go along with them. Trade Llanowar Behemoth for a Grizzly Bears and this decision becomes a lot closer – to the point where I'd really like to know what type of deck my opponent is playing or at least whether I am playing or drawing before I make the decision.
 
@@ -169,7 +169,7 @@ Also know that this hand would be a reasonable keeper against a deck you know li
 
 *No Early Action*
 
-![](http://archive.wizards.com/magic/images/academy/10_hand6.jpg)
+![](https://i.ormos.uk/21/5b/215b5ea7983f1ba74e0203d238c6557895b71e52a071c25cc349ba93983dcb00.jpg)
 
 This is probably the closest hand of the bunch, since it features both colors of mana, some strong creatures, and even a removal spell for the early game. However, it is still a hand that I would throw back, and I'll tell you why.
 
@@ -193,7 +193,7 @@ I'm going to give you guys some homework today that you should discuss with your
 
 You are on the play against what your friend told you was "a control deck," but he wouldn't elaborate on the details. This is your opening hand:
 
-![](http://archive.wizards.com/magic/images/academy/10_hand7.jpg)
+![](https://i.ormos.uk/a5/7b/a57bbc83ee28481471cb5638ebb7ad253c9a1415fd737cf4a597add72e7d7060.jpg)
 
 Do you keep this or choose to send it back?
 
@@ -201,7 +201,7 @@ Do you keep this or choose to send it back?
 
 You are on the draw against an unknown deck. This is your opening hand:
 
-![](http://archive.wizards.com/magic/images/academy/10_hand8.jpg)
+![](https://i.ormos.uk/04/a7/04a70339ba4a9c12041f12d9d82dd8a8a62154e352a9886d7d57041ff42ce22b.jpg)
 
 Knowing that you have 15 Forests and 4 Llanowar Elves left in your deck, do you keep or Paris?
 

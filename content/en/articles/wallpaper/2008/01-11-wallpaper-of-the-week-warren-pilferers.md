@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Wayne Reynolds's **[Warren Pilferers](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Pilferers)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1502_pic1_en.jpg)
+![](https://i.ormos.uk/17/13/1713582ec517cd488f43a8457bd2211116ad06d7ef2963718d690192cf024964.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WarrenPilferers_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WarrenPilferers_1024x768.jpg)  

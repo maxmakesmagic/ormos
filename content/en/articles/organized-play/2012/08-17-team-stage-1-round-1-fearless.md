@@ -64,7 +64,7 @@ render_recovery: []
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -80,7 +80,7 @@ Uruguay
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm2)
 
   
 [Singapore  
@@ -92,7 +92,7 @@ Uruguay
 
 Of all of the ninety-six players playing today, only one of them has a Team Sealed Pro Tour win on his resume: Jelger Wiegersma—long held as one of the most consistent, scary players to face in the history of the game. Facing down the Hall of Famer when this is your first Pro Level event can be even scarier. Yet Nicolas Righetti was all smiles as he sat down across the table. In fact, all of team Uruguay was bright and cheery in their sweet suits and powder blue ties. They couldn't be more excited to be here, and couldn't be happier to get to face one of the *Magic* players most people want to avoid. It was like David versus Goliath... if David were to ask Goliath for his autograph before spanking him. It was great to watch.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Uru-Ned2.jpg)
+![](https://i.ormos.uk/9a/76/9a764c651c6b0c530836188bb4ceb06e8fff2c0393a0b02612af39c22cd2c02e.jpg)
 
 *With flags raised, Uruguay and the Netherlands face off on Day Two.* 
 
@@ -110,7 +110,7 @@ Righetti wasn't out yet, though. He untapped his lands (not his creatures) and d
 
 Wiegersma 1, Righetti 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Uru-Ned4.jpg)
+![](https://i.ormos.uk/4f/08/4f08f1894e39950f62189b90323cd86b9d7bd64cd6c1a54bf7fc604398712786.jpg)
 
 *Wiegersma and Righetti in their central Team Captains' match.* 
 
@@ -134,7 +134,7 @@ Over the next few turns, though, a definite rift occurred. Wiegersma was stalled
 
 Wiegersma 1, Righetti 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Uru-Ned3.jpg)
+![](https://i.ormos.uk/28/6e/286eda0c47a11a81daab9f1e1bf2b83db87746b6ec96474073c52c06f86a64de.jpg)
 
 *Wiegersma looks on as Van Etten faces Castillo.* 
 
@@ -152,7 +152,7 @@ Wiegersma continued to draw land after land, holding four in his hand, while wat
 
 Righetti 2, Wiegersma 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Uru-Ned1.jpg)
+![](https://i.ormos.uk/c6/bf/c6bfee7a572678d3105568e01e203c8fb177a4c4c54af484d57155391bdcfcb8.jpg)
 
 *Team Uruguay looks on as Bigalli faces De Haan.* 
 

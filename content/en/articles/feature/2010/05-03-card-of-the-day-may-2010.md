@@ -69,7 +69,7 @@ render_recovery: []
 
 **[Angus Mackenzie](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angus+Mackenzie)** – *Legends* rare. Although [Prodigal Sorcerer](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) has historically had the nickname "Tim," it seems to us that [Angus Mackenzie](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angus+Mackenzie) is much more like the enchanter John Cleese plays in [Monty Python and the Holy Grail](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monty+Python+and+the+Holy+Grail). He looks a lot more like the movie's Tim, and judging from his name, he's almost certainly Scottish!
 
-![Fist of Suns](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fist+of+Suns)
+![Fist of Suns](https://i.ormos.uk/ea/e2/eae275dfa32f0691d8450d63f2aabad1e9da245031d9919e1d330a931852c99a.jpg)
 
 **[Fist of Suns](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns)** – *Fifth Dawn* rare. If you have a sunburst card with a mana cost less than five (like [Etched Oracle](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle) or [Suntouched Myr](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntouched+Myr)), you can use [Fist of Suns](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fist+of+Suns) to still get five counters on it as you play it. Exciting!
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Tempest Efreet](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet)** – *Fourth Edition* Rare. One of the primary rules of **Magic** is that you never put a card someone else owns into your hand. Unless you have a card [Tempest Efreet](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet), which actually changes a card's ownership in the middle of a game. Although it doesn't involve ante, [Tempest Efreet](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet) is still considered an "ante card" for purposes of banning it from tournament play. You can see why.
 
-![Quarum Trench Gnomes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quarum+Trench+Gnomes)
+![Quarum Trench Gnomes](https://i.ormos.uk/07/2c/072c123baed55c6fdda1468aefae8ab2c809962a28c83b92c11ed07f2dfdf734.jpg)
 
 **[Quarum Trench Gnomes](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarum+Trench+Gnomes)** – *Legends* Rare. The original printing of [Quarum Trench Gnomes](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quarum+Trench+Gnomes) contains this mysterious instruction: "Use counters." Is it a recommendation for a way to remember which [Plains](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) have been targeted or a deckbuilding suggestion? You decide!
 
@@ -113,11 +113,11 @@ render_recovery: []
 
 **[Leviathan](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan)** – *Time Spiral* timeshifted. [Leviathan](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan) costs nine mana, of which four have to be blue. It's a 10/10 trampler with two drawbacks. It's an interesting comparison to *Rise of the Eldrazi*'s [Artisan of Kozilek](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan+of+Kozilek).
 
-![Upwelling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upwelling)
+![Upwelling](https://i.ormos.uk/88/f1/88f15977b3ec013d284b612d2dc0f223f63aedab0b6956525e83b6bc364b612b.jpg)
 
 **[Upwelling](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upwelling)** – *Tenth Edition* rare. Brian Tinsman created [Upwelling](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upwelling) for *Scourge* after looking through the Comprehensive Rules and realizing that rule 300.4 had never been broken before. Its wording has been changed to match up with [Omnath, Locus of Mana](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omnath%2C+Locus+of+Mana).
 
-![Leveler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leveler)
+![Leveler](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)
 
 **[Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)** – *Mirrodin* rare. If you zoom way in on [Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler), you can see a legend. Which one? [This arcana](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/leveler-art-secret-2005-03-16) from 2005 gives the answer!
 
@@ -129,7 +129,7 @@ render_recovery: []
 
 **[Gideon Jura](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura)** – *Rise of the Eldrazi* mythic rare. Although [Gideon Jura](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) is an accomplished mage, he prefers to wade into battle personally, using his *sural* (a unique bladed whip) rather than hide behind his spells.
 
-![Mothdust Changeling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mothdust+Changeling)
+![Mothdust Changeling](https://i.ormos.uk/35/70/357001b1a678ec3520312e75be5a6b552e0f1daa795fc115c6d5386ddbcc6099.jpg)
 
 **[Mothdust Changeling](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling)** – *Morningtide* common. At some point, we might refer to "the smallest Eldrazi" or something. This is just a reminder that we're not counting Changelings or [Mistform Ultimus](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) when we do that. Even though the title of "smallest Eldrazi card" [Amoeboid Changeling](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amoeboid%2BChangeling) [Fire-Belly Changeling](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fire-Belly%2BChangeling) [Mirror Entity](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mirror%2BEntity) [Shapesharer](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shapesharer)-[Skeletal Changeling](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skeletal%2BChangeling) [Mothdust Changeling](https://web.archive.org/web/20100503000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mothdust%2BChangeling).
 

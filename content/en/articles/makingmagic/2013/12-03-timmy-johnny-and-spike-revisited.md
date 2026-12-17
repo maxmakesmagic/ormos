@@ -170,7 +170,7 @@ Like Timmy and Johnny, Spike has his own subgroups. What separates these subgrou
 
 **Innovators**
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr220b_picMain_en.jpg)
+![](https://i.ormos.uk/ed/2f/ed2fe27e13232151da7112935801847382529341b3468ad9930b081a35266a15.jpg)
 
 This group is the closest thing Spike has to Johnny sensibilities. (Although I should point out the Innovator Spike wants to win first and foremost; he doesn't feel any need to be novel or unnecessarily different.) Innovator Spike prides himself on his ability to judge new cards. His goal is to find the next broken thing. Innovator Spike's dream is to spawn the next dominant deck. He wants to break the game. And like Johnny, he wants credit.
 
@@ -218,7 +218,7 @@ Timmy/Johnny/Spike wants it all. He wants to prove that he can win while being i
 
 ### Vorthos
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_vorthos.jpg)
+![](https://i.ormos.uk/b2/87/b287a541199435ad5a910938ab519afe64b429520582ffa1134c7f99bf5e1848.jpg)
 
 The last thing I feel obliged to touch upon is the “fourth” player type introduced by Matt Cavotta in his column on the creative side of **Magic** (“[Taste the Magic](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc18)”). In his column, Matt explained that he felt there was a missing fourth player type who he named Vorthos. Rather than paraphrasing, why don't I just quote Matt:
 

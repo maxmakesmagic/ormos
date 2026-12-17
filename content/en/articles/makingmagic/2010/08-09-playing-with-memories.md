@@ -146,11 +146,11 @@ How many merfolk were in *Alpha*? One—[Merfolk of the Pearl Trident](https://w
 
 With only one merfolk though, there wasn't really a deck. (Okay, up until the four-of rule was instituted in January of 1994 you could play a deck of [Island](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, [Lord of Atlantis](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) and [Merfolk of the Pearl Trident](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+of+the+Pearl+Trident).) How long before there was even enough cards to physically make a merfolk deck? The answer was a year and a half. *Fallen Empires* brought six merfolk to the game (*The Dark* had added one.)
 
-![Merfolk of the Pearl Trident / Lord of Atlantis](http://wizards.com//global/images/mtgcom_daily_mr53_pic3_en.jpg)
+![Merfolk of the Pearl Trident / Lord of Atlantis](https://i.ormos.uk/02/d6/02d690f9e2005fe1956cdfed2f742fb486f9977f3a1147c9927ce15557ac5c84.jpg)
 
 How long before there was enough merfolk to have some actual choices in building your merfolk deck? The answer is about four years. *Tempest* is the set I'd tag as the one that got merfolk up to twenty.
 
-![Spread](http://wizards.com//global/images/mtgcom_daily_mr53_pic4_en.jpg)
+![Spread](https://i.ormos.uk/6b/be/6bbe0890cbb90783dd68b49630098f5957488b2f51c4019f78a716b246c084cd.jpg)
 
 How long before a merfolk deck showed up in competitive play? For example, what was the first Pro Tour Top 8 deck with merfolk as a major component? The first to have any merfolk component would be this deck:
 
@@ -291,7 +291,7 @@ As I explained above, this is how memory works. The brain remembers pieces and t
 
 #2 – Remembering Hearing What You Wanted To Hear
 
-![Dumbing Down the Game](http://wizards.com//global/images/mtgcom_daily_mr53_pic5_en.jpg)
+![Dumbing Down the Game](https://i.ormos.uk/90/a2/90a2551b7478c0fbf95442f6b402541f29541c5307abe5f329bf250475a62850.jpg)
 
 Back in 1999 with the release of *Sixth Edition*, we made a major revamp to the rules. This revamp, known as the *Sixth Edition* Rules Change, met with a lot of resistance from the player base. The number one concern was that Ramp;D, in making these changes, were "dumbing down the game". That is, that we were making **Magic** less strategic. To offset this concern, Bill Rose, the Lead Designer, wrote a [letter to the public](https://web.archive.org/web/20100809000000/http://archive.wizards.com/magic/advanced/6e/6e_letter.asp) explaining the reasoning behind the change. In the letter, Bill specifically spelled out how we were not "dumbing down the game" and walked through our reasoning for the different changes.
 
@@ -305,7 +305,7 @@ Here's what happened. The players (and I really mean some of the players, as the
 
 I began working for Wizards of the Coast in 1995. As such, I was in Ramp;D during the summer of 1996. That summer is probably better known by its nickname given to it by the players at the time—the Black Summer (also known as Necro Summer). There have been a couple dark times in **Magic** constructed. One such time was the Black Summer when constructed **Magic** was taken hostage by a card called [Necropotence](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). (The other low-point, for those that care, occurred during *Urza's Saga* block which was lovingly referred to as Combo Winter.)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
+[![](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)](https://web.archive.org/web/20100809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)
 
 Even back in 1996 I was one of the higher profile Ramp;D members. I wrote for *The Duelist*, I attended all the Pro Tours and I was a frequent contributor to the Usenet (the then equivalent to modern day bulletin boards). Players who wanted to complain often would complain to me. It was a bad time and the players were unhappy—very, very unhappy. 
 
@@ -317,7 +317,7 @@ Here's a different example of the same principle. When I was in Rio de Janeiro f
 
 Don't Forget
 
-![Was it eggs and butter, or eggs and milk?](http://wizards.com//global/images/mtgcom_daily_mr53_pic6_en.jpg)  
+![Was it eggs and butter, or eggs and milk?](https://i.ormos.uk/ab/2b/ab2b73704e21ca84e6b1519caa56feb4042b362b008cf4c787ce1bc3b562f969.jpg)  
 *Was it eggs and butter, or eggs and milk?*
 
 So memories are faulty and players don't always remember things correctly. What does that have to do with game design? I explained at the beginning of this article that part of understanding game design is understanding people. It is very easy to want to dismiss things because they don't logically make sense. How can players be upset about something you didn't do or never said? 

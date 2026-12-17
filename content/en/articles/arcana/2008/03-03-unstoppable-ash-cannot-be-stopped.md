@@ -73,7 +73,7 @@ render_recovery:
 
 It's easy to see how Unstoppable Ash got its name:
 
-<figure class="card-frame"><a><img alt="Unstoppable Ash" src="http://www.wizards.com/global/images/magic/general/Unstoppable_Ash.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Unstoppable Ash" src="https://i.ormos.uk/ad/66/ad66f516e3d99a0a11a9e952a2af42a81a917d3823f32f347eab1e7f704c8b6d.jpg"></a></figure>
 
 That boggart in its branches never had a chance, right? But the Ash has gone through a lot to get where he is. Here's the description given to the artist:
 

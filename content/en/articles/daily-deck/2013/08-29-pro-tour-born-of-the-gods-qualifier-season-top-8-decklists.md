@@ -51,7 +51,7 @@ archive_source:
   sha256: 593c01bc65120a9ea37879be9e865cba2055c4d80bf06686a2feb743b17f09f3
 render_recovery: []
 ---
-![](http://wizards.com//mtg/images/daily/events/ptq_2012.jpg)
+![](https://i.ormos.uk/3d/90/3d90a348d4be6750ba03bbe13702113c7137cf8269bac132a0809d2e7bbe8736.jpg)
 
 The Pro Tour Qualifier season for Pro Tour *Born of the Gods* is under way. This is your chance to test your Sealed Deck and Booster Draft skills, because invitations and tickets to Pro Tour *Born of the Gods* go to PTQ winners! 
 
@@ -59,7 +59,7 @@ Look through the events below for Top 8 Booster Draft decklists. You can test ea
 
 Decklists will be updated weekly during the PTQ season. The new season runs August 17, 2013 - December 1, 2013. For more information about the PTQ season, [click here](https://web.archive.org/web/20130829000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/protour/qualifiers/valencia14). You can also [qualify on **Magic Online**](https://web.archive.org/web/20130829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/tcg/events/ptqmtgo/romans)! 
 
-<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/PTQ.png"><p>Find an Qualifier Near You!</p></div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png"></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img src="http://archive.wizards.com/mtg/images/widgets/storelocator/PTQ.png"><p>Find an Qualifier Near You!</p></div><img src="https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png"></div></td></tr></tbody></table>
 
 August 25: [**Magic Online** Event #5866279](https://web.archive.org/web/20130829000000/http://archive.wizards.com/magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/5866279)  
 

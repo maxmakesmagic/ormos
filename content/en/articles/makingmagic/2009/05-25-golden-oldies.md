@@ -161,7 +161,7 @@ I liked this card so much that the first time we had reason to reprint it (in *I
 
 Just as a person is shaped by experiences in childhood, so too are **Magic** designers by cards that affected them in their early years. [Mirari's Wake](https://web.archive.org/web/20090525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) owes its existence to my love of an artifact from Alpha:
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mirari's Wake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mirari%27s+Wake"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Gauntlet of Might" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gauntlet+of+Might"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Gauntlet of Might" src="https://i.ormos.uk/33/ac/33ac6082c4a9cd80f96e3be363e05407f638f747304a692901ce774637fe643b.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I had multiple different decks built around this card. One used [Mana Flare](https://web.archive.org/web/20090525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare)s and burn spells. One used Kobolds. I even had a deck where I animated it and turned it red just so I could deal 5 with it directly. All players have pet cards. The only difference for me was that I could use my love for this card to bring it back from the dead. (Okay, creepy-sounding, I know.)
 

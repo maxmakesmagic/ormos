@@ -69,7 +69,7 @@ render_recovery:
 ---
 ### October 20-22, 2006: Jan-Moritz Merkel Wins Pro Tour–Kobe
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Finals_Trophy.jpg) 
+![](https://i.ormos.uk/a6/07/a60701036be4d87b3f69dc50552d6a57cdd96f5256f746eaa06c34cf46c8a54f.jpg) 
 
   
 

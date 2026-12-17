@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm2)
 
   
 [Vincent Lemoine  
@@ -77,7 +77,7 @@ Toni Portolan
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm4)
 
   
 [Brian Kibler  
@@ -92,7 +92,7 @@ Toni Portolan
 
 Gaudenis Vidugiris has seen a fair number of headlines directed his way recently, winning Grand Prix Denver last year, as well as Grand Prix Atlanta this year. For both of those events, Vidugiris did so under the US flag. For this event, however, Vidugiris chose to represent Lithuania, the country where he was born and raised. His opponent this round, Toni Portolan, is on his third tour of duty as a member of the Croatian national team. In fact, he managed an incredibly impressive 17th-place performance at Worlds 2010 in Chiba.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM3%20Vidugiris-Portolan.jpg)
+![](https://i.ormos.uk/de/70/de7069c1da6b550ac0dddff24200f240057394bc4db3df2808eddc8f2b2a23dd.jpg)
 
 *No strangers to the world stage, Gaudenis Vidugiris of Lithuania and Toni Portolan of Croatia face off in Round 3* 
 
@@ -104,7 +104,7 @@ Portolan began with a first-turn [Duty-Bound Dead](https://web.archive.org/web/2
 
 Vidugiris took advantage of Portolan's trepidation to marshal some more troops, adding a [Centaur Courser](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Courser) and an [Arbor Elf](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) over the next couple of turns. Vidugiris matched this on the other side with a [Rummaging Goblin](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin) and a [Zombie Goliath](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Goliath). In the midst of this arms race, the players exchanged blows, Vidugiris eventually coming out on top, 12–16. After his attack, Vidugiris dealt with the main advantage Portolan had—a [Rummaging Goblin](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rummaging+Goblin)—with an [Encrust](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Encrust) before adding a [Ring of Kalonia](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Kalonia) to his board and giving it to a soon-to-be-larger Centaur.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM3%20Vidugiris.jpg)
+![](https://i.ormos.uk/0f/c0/0fc017ac9540e967575d4fd2adfc5ab59003433ee5f13c68b746fa46f4a113ac.jpg)
 
 *Gaudenis Vidugiris works over his opponent's board.* 
 
@@ -118,7 +118,7 @@ Toni Portolan 1, Vidugiris 0
 
 Vidugiris was forced to mulligan his first hand, nodding his head to the second after a slight pause. As if Vidugiris being down a card on the play wasn't bad enough, Portolan put his foot down quickly. His blazing start included a trio of [Duty-Bound Dead](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duty-Bound+Dead) and a [Servant of Nefarox](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Servant+of+Nefarox), demonstrating how well exalted can take a bunch of statistically unimpressive creatures and merge them into some sort of Devastator-esque amalgam. Their powers combined, they were Captain Planet.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM3%20Portolan.jpg)
+![](https://i.ormos.uk/82/d1/82d1cf0a479d79a6f16574977c0892fde3a676c4da4b072b696efb1d5b20cb51.jpg)
 
 *Toni Portolan's side of the table comes together.* 
 

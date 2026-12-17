@@ -64,7 +64,7 @@ render_recovery: []
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
 
   
 [Quarterfinal  
@@ -81,7 +81,7 @@ Chinese Taipei
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
 
   
 [Finals (Standard)  
@@ -95,7 +95,7 @@ Yu Min Yang
 
 On paper, Chinese Taipei versus Hungary looked like a slate of mirrors across the board. Zombies in Standard, Jund in Block, and Blue-White decks in Modern.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/CT-Hun-Flags.jpg)  
+![](https://i.ormos.uk/e5/75/e575ef408054e266da7e855ebd037b893790c0d45a71b26d4b28fb88a74502b9.jpg)  
 *Chinese Taipei and Hungary face off in the World *Magic* Cup Semifinals.* 
 
 A closer examination reveals that each team has its own tweaks on the decks. The Hungarian Standard player, Tamas Glied, has adopted Zombie Pod, while his teammate Gabor Kocsis has adopted an aggressive White-Blue [Delver](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) deck in Modern that dipped into red for [Lightning Bolt](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Lightning Helix](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix).
@@ -104,7 +104,7 @@ Jund, though, was still Jund.
 
 So we followed the Modern match, which had the added bonus of letting us take a look at Tzu-Ching Kuo, who appears on the cusp of Pro Tour stardom, having gone 7–0 on Day One and has more than 150 Pro Points to his name, most recently adding to his total with a 10th-place finish at Pro Tour *Avacyn Restored* in Barcelona. He also had blue and white mana in his deck, but stuck with just those colors to leverage counterspells with flash creatures and the power of [Tectonic Edge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/CT-Hun1.jpg)  
+![](https://i.ormos.uk/2e/70/2e709663add01f3c35e280a61869af24c6aff7f0954ee90f04221f28f6830dba.jpg)  
 *Team Hungary and Team Chinese Taipei begin their matches on the main stage.* 
 
 ### Game 1
@@ -139,7 +139,7 @@ But then Kuo revealed his master plan: After tapping Kocsis low, [Path to Exile]
 
 While that game had taken a while, the other matches were well under way, with Chinese Taipei coming out strong. Yu Min Yang had won his Standard Zombies near-mirror, while Tung-Yi Cheng had won the first Block match. However, in a quick second set, Hungary had roared back in Block to even up the Jund match at a game each.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/SF%20ChineseTaipei.jpg)  
+![](https://i.ormos.uk/fc/c0/fcc053cc6da1a14f023a70f2d4f19bed7bde36afbe6240c8251a82841ecbb4db.jpg)  
 *Team Chinese Taipei rushed to early first wins across the board.* 
 
 ### Game 2
@@ -156,7 +156,7 @@ Meanwhile, Kocsis was still missing land drop after land drop, even if Kuo could
 
 And for those of you following along at home, life totals stood at 16–9 in favor of the Hungarian player.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/SF%20Hungary.jpg)  
+![](https://i.ormos.uk/54/95/54953239aa54ed2874e94149de820fb595c8bc4bd5e31733246d4c6595b823d4.jpg)  
 *Team Hungary considers its options in its Semifinal matches.* 
 
 Kuo, looking to end the Semifinals in a hurry—his teammate had just finished winning the Standard match, meaning a win here would put Chinese Taipei in the Finals—played a [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) without flashing anything back, just to get some pressure.
@@ -177,5 +177,5 @@ That, however, opened the door for Kuo to play [Dismember](https://web.archive.o
 
 And with that, Chinese Taipei advanced to the finals of the World *Magic* Cup!
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/CT-Hun-end.jpg)  
+![](https://i.ormos.uk/f2/48/f2488dae67d400eec491c953a11d68180bf87cf5b137a95152bde2db2303d6c0.jpg)  
 *Chinese Taipei and Hungary shake hands after their matches as Chinese Taipei advances to the Finals.*

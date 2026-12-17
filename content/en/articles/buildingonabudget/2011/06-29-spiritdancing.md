@@ -141,7 +141,7 @@ Luckily for us, a few readers recently contacted me and asked if I could start w
 
 [Mana Leak](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is one of those cards that seems like it just fits everywhere. I know that isn't true, but I find myself including it a lot more often than one might expect. [Valakut](https://web.archive.org/web/20110629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) and Exarch Twin are forced to play different games if you have a few counterspells in your deck. You can force people to play differently even though you only use two slots in your deck to make room for countermagic. After sideboarding you can up your amount of countermagic and punish them for making the assumption that you don't have a lot of it.
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
   
 

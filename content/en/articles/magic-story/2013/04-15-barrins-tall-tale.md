@@ -184,9 +184,9 @@ Barrin woke the next day.
 
 ![](https://i.ormos.uk/ec/27/ec2749a2fcdab2eb97fdb6c28c030aa5736d59f85cface0091d59e5b85e0de01.jpg)  
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 
@@ -200,7 +200,7 @@ Barrin woke the next day.
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/selesnya_02.jpg)
 
-![Adam Lee](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamlee.jpg)**Adam Lee**  
+![Adam Lee](https://i.ormos.uk/24/06/2406e2ec701d1bd5594d048381f2906d3921a5ff21cc2a17f605b56c8828a458.jpg)**Adam Lee**  
   
 [Email Adam](https://web.archive.org/web/20130415000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Adam%20Lee%1Aamp;amp;headline=[Barrin%27s%20Tall%20Tale] "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130415000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Lee)  
 [Uncharted Realms Archive](https://web.archive.org/web/20130415000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Uncharted%20Realms%1Aamp;description=Uncharted%20Realms)  

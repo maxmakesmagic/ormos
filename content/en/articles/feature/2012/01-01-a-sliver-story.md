@@ -73,7 +73,7 @@ To answer that question, we first delve into their murky history. Like everythin
 
 ### The Influence of Volrath
 
-![Volrath (concept sketch)](http://archive.wizards.com/global/images/mtgcom_feature_199_pic2_en.jpg)
+![Volrath (concept sketch)](https://i.ormos.uk/19/d6/19d6af0c679d39ca0e086eb72e8c0a09112f9ae94475a915b14856533ecfd1b2.jpg)
 
 However, we can't ignore one major figure who may have had a big role in the story of the Slivers: Volrath. Volrath had a sadistic hobby: experimenting on live beings without the benefit of anesthesia. Like another famous ethically-challenged doctor, Victor Frankenstein, he used some of these experiments to create new creatures of his own, usually enslaved to his twisted will. Could Volrath have resisted plying his trade on those interesting beings nesting under his very Stronghold? Probably not. We know of one confirmed Volrath intrusion into the Sliver colony: the Metallic Slivers. But would he have stopped there, with mere artifact creatures, without even trying to further bend the colony's will? Again, probably not.
 
@@ -85,7 +85,7 @@ When Karn finally meets up with the Sliver Queen, he's able to reason with her, 
 
 ### The First Wipeout
 
-![A sliver hive (concept sketch)](http://archive.wizards.com/global/images/mtgcom_feature_199_pic1_en.jpg)
+![A sliver hive (concept sketch)](https://i.ormos.uk/00/ec/00ece89ade8d5a28c276a50ac1f65c25e428eceb0854cdbb5e86665f83280bb4.jpg)
 
 Speaking of the *Weatherlight* encounter, the crew makes a key discovery during this attack: they must divide and conquer if they want to have any chance of defeating the Slivers. Slivers have always been very big on unity. There is an early concept sketch that shows a huge group of them clinging to a stalactite, huddled together like a swarm of bats (*see right*). They were concepted as *mesomorphs*, or shapeshifters. This is how they are able to, say, suddenly grow wings when a Winged Sliver is around. They also share a hive mind, as if all Slivers were using a communal brain. While they are not telepathic, they can “read” other Slivers with complete accuracy. Each individual is born with certain qualities or powers, and when another Sliver “reads” this Sliver, it can share those powers. Proximity, though, is very important. Slivers can't “read” each other over great distances, which was key to the *Weatherlight's* survival in the Furnace.
 

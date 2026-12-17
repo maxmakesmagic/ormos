@@ -117,7 +117,7 @@ That's when [Dream Twist](https://web.archive.org/web/20111122000000/https://gat
 
 If you spend your first two turns casting, and flashing back, [Dream Twist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist), then spend your third and fourth turns casting a [Stitched Drake](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake) and a [Makeshift Mauler](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mauler), the fact that you "wasted" a card on your [Dream Twist](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Twist) won't be all that apparent since your creatures will be so much better than your opponent's. And if you hit any flashback cards like [Think Twice](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) or [Feeling of Dread](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread), then you'll find that you've more than made up for the card that you spent to fill up your graveyard.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
+[![](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)](https://web.archive.org/web/20111122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice)
 
   
 
@@ -218,4 +218,4 @@ After all, the reason you wanted to hold your [Bonds of Faith](https://web.archi
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Button_Static.jpg)](https://web.archive.org/web/20111122000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)
+![](https://i.ormos.uk/f9/9e/f99e9a9d3c6a1d2420eada2e123cc6abea4a7b2f7c5947e92803e3be0a880153.jpg)[![](https://i.ormos.uk/4b/b4/4bb4bddab2ce635541e9d126179678afbafeb42ccc3186be8f8db7b3c785a7a3.jpg)](https://web.archive.org/web/20111122000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)

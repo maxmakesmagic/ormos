@@ -87,7 +87,7 @@ What's the flavor of a Planeswalker's mana cost?
 
 Even when they become enshrined on a card, planeswalkers are not marble idols, frozen in time, gathering dust on their immutable magely shoulders. They're living people, able to grow, learn, and change, able to appear in different forms on different cards. Each card is a snapshot of a time in their lives, a portrait of their personal attitudes and magical aptitudes during some pivotal moment.
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_topsOfcards1.jpg)  
+![](https://i.ormos.uk/7e/30/7e302530c48c021a323929ed87a4d44fee94d8af097455e8fec79e6e4bb53dee.jpg)  
 
 Four planeswalkers have had two versions so far: Ajani, Jace, Chandra, and Sarkhan. Eyebrow-archingly, all of their second versions had different mana costs from their first versions. Hmm. 
 
@@ -96,7 +96,7 @@ Four planeswalkers have had two versions so far: Ajani, Jace, Chandra, and Sarkh
 *   Ajani: Added red in his second version; remained the same converted mana cost
 *   Sarkhan: Remained red, but swapped out green for black in his second version; added +1 converted mana cost
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_topsOfcards2.jpg)  
+![](https://i.ormos.uk/42/f9/42f937fd3b3e0556dc140f084d5147059e314f1e1e0742d5bb8eb50652132c57.jpg)  
 
 What's the meaning of all this? Last week we were discussing leveling up—are these mana costs supposed to reveal these planeswalker characters' wizardly development?
 
@@ -108,7 +108,7 @@ A planeswalker card's *converted mana cost*, though, tends to be up to design an
 
 But the important thing about planeswalker CMC, from our perspective, is that it's not a strict indication of power level. It's tempting to look at that number as a guide to how far the character has progressed in the spell-hurling biz; it only makes sense that the more powerful the planeswalker, the more mana it takes to summon that planeswalker to your side, and therefore the chronologically later Jace must be more powerful than his previous version. Certainly Jace has learned some new tricks since we first met him, but we don't consider his converted mana cost to be important in reflecting that. In fact, one of these days I expect we'll see a planeswalker's new version with a *lower* converted mana cost than its previous version, without it meaning that the planeswalker has "lost power," or forgotten where he left his grimoire, or something. Up till now planeswalker CMCs have only stayed the same or gone up, but that's not intended to be seen as a trend or rule. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_comicImage.jpg)  
+![](https://i.ormos.uk/0e/41/0e41d3f06d55600a6feb317c6d7404aa91eb5b68a66a2302ed1e21521830a8e6.jpg)  
 
 That's partly because, if we continued the logical trend of continuously developing planeswalker characters, converted mana costs would swell past the point of fun and playability. The lofty costs of Eldrazi aside, many games of **Magic** end before seven- or eight-mana spells start happening. So what good would a (hypothetical) twelve-mana Chandra be to anyone, however accurately it may (again hypothetically) represent her (both hypo and thetical) future progress as a fire mage? 
 
@@ -120,19 +120,19 @@ Do planeswalkers make locals irrelevant?
 
 **Magic** moves from world to world each year, and planeswalkers are the bridge that spans them. They're the stable of protagonists that show up on the scene, figure heavily in the plots of the year's stories, and run the show. That repeated exposure to world after world gives planeswalkers importance—you see them year in and year out, so you know they're significant parts of **Magic**–but it also gives them *perspective*. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_jaceWalking.jpg)  
+![](https://i.ormos.uk/ec/69/ec696f4f2977ba105e313644b58cda873cb202e47b5d8ae9c751e5da16716542.jpg)  
 
 Planeswalkers have access to way more information than the local denizens of the worlds to which they travel. They can collect lore and magic and mana bonds from every plane they visit, and compare the lessons of one world to those of another in a way that Joe Sparkless can't. In a story context, that makes planeswalkers naturally suited to be the movers and shakers of the plot, naturally suited to be instrumental in the highest-stakes conflicts in the story (which is, of course, what we want to happen). But it has other effects.
 
 Planeswalkers can tend to outshine minor conflicts and minor characters. There are innumerable non-planeswalkers in the Multiverse, and they just kind of get the short shrift in many **Magic** stories as planeswalkers zip around and handle the Big Bad. We mitigate that through the style guide and the cards—each card is a window on hundreds or thousands of lives from that setting, from the nameless Vithian holdouts on Grixis, to the expeditions lost to the wake of the [Kozilek](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek) lineage, to the brave souls caught in whatever drama unfolds next year. Plus, we weave important non-planeswalker characters—the Rafiqs and [Ob Nixilis](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis)es of the world—to give their own depth to the story, even if we sadly leave them behind when we move on. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_cross1.jpg)  
+![](https://i.ormos.uk/4c/f5/4cf50d0b4e38c2b5a4611963e5eec71345230d830e26c24da04ab85e4126ea6b.jpg)  
 
 The plane-spanning stature of planeswalkers has another effect. As planeswalkers aren't connected to any one world, they have less investment in what's happening there. If we aren't vigilant, that can make planeswalkers remote, uncaring, and unrelatable. That's part of why Elspeth has such a fierce instinct to protect the peoples of Bant. That's part of why Jace has an all-consuming curiosity. That's part of why Liliana's ambition levels are through the roof. These characters have an intrinsic ability to *escape* whatever problem they're dropped into, so it's crucial that their motivations connect them firmly to the conflict at hand. There probably are planeswalkers out there who skim the surface of planar plots, never forming deep attachments to any particular person or place, planeswalking away when things get hard, uncomfortable, or dangerous. Nothing's really stopping that from happening; the whole point is that planeswalkers get to go where they will. But we don't hear about those unmotivated, risk-averse guys, and the reason is that because they're *boring jerks*. 
 
 BONUS QUESTION! What's it take to be a professional fantasy illustrator?
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_ad.jpg)
+![](https://i.ormos.uk/55/e3/55e3ab5aa40f7ba73c8b58889d8a40e05ff1e1c7a7f38c816133e6fa86466216.jpg)
 
 This is not a question about planeswalkers, but it's a question that makes its way into my inbox often. I wanted to direct you to the [blog of **Damp;D** art director Jon Schindehette](http://artorder.blogspot.com/), a fantastic resource for would-be artists. If you are an artist who is at all interested in the ins and outs of the professional fantasy illustrator biz, you should not "check out" his blog—you should insert it *directly into your neural pathways*, fusing it with the very matter of your art-brain. He tells it to you straight with no BS, and uses real examples right from his job (and the advice is applicable to **Magic** illustration, too). Here are some posts of his that I find especially good for starters.
 
@@ -156,7 +156,7 @@ Two quickies today.
 
 I can see where you're coming from, Evan. At card size, this Onduan big game hunter does seem to have the classic Kor chin barbels, plus his washed-out skin resembles the traditionally pale complexion of the Kor. But I think you'll see in the high-res art that the "barbels" are actually just the braids in his grizzled beard. And I guess he spends so much time in the dense forests of Turntimber that he doesn't get much sun. Thanks for your question!
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_graypelt.jpg)
+![](https://i.ormos.uk/8d/6f/8d6f4a26c93a6eb25da06a929fd0599d386477f9ab453674992f779fc4703593.jpg)
 
 [Graypelt Hunter](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graypelt+Hunter) | Art by [Svetlin Velinov](https://web.archive.org/web/20100519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;artist=+%5BSvetlin%5D+%5BVelinov%5D)
 
@@ -165,9 +165,9 @@ I can see where you're coming from, Evan. At card size, this Onduan big game hun
 >  I ask because I run a deck with [Emrakul](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) in it, and I like to refer to Emmy with female pronouns. (I personally see [Emrakul](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul) as female and [Ulamog](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog) and [Kozilek](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek) as male.) Is this correct? Does it even matter? Please enlighten me as I wish to be flavorfully correct.  
 >  --Charlotte
 
-![](http://wizards.com//mtg/images/daily/stf/stf91_birth.jpg)
+![](https://i.ormos.uk/e9/d9/e9d9f2743ac5df97d3a7ade581ed787a29e91445634c99f0ee125f9cf27ba50d.jpg)
 
 Great question. Although Zendikar's merfolk and kor ascribed gender to their "[deities](https://web.archive.org/web/20100519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/82)" that were inspired by memories of [Emrakul](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul), [Ulamog](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog), and [Kozilek](https://web.archive.org/web/20100519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kozilek), Eldrazi are very much genderless "its." And it does matter, because their asexual reproduction lets us not try to imagine what it might be like for Eldrazi to \*ahem\* intertwine their knuckly tentacles and go on long strolls by Sea Gate together. For them it's more of an Athena, forehead-of-Zeus kind of situation, the very otherworldly wrongness of the progenitors' predatory presence causing the brood lineages to spring into existence. I like the idea that the humanoids of Zendikar would continue to use gendered pronouns, though, as you have—that memories of the goddess Emeria or the sea-god Ula still linger and mingle within their thinking about the Eldrazi titans. I get the feeling that Emmy, in her/its destructive, world-parasitic, inscrutable way, would approve.
 
   
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDay_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100519000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/55/42/5542f7913e06798b484716ef2c1b6239cdf5b0dc5d23ed54cebe944e5980ada2.jpg)](https://web.archive.org/web/20100519000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

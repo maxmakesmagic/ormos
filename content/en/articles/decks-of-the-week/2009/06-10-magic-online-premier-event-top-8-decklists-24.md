@@ -596,7 +596,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090610000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maelstrom+Pulse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Thrinax)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightning)
@@ -700,7 +700,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodmate+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Thrinax)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)

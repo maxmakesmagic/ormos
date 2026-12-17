@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Chippy's **[Wanderbrine Rootcutters](https://web.archive.org/web/20080509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderbrine+Rootcutters)** from the *Shadowmoor* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1587_pic1_en.jpg)
+![](https://i.ormos.uk/9f/c5/9fc531d1ecea2cb83e35469581eca9ad15ac9f4861cd961289f06a1a1a8404d2.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WanderbrineRootcutters_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_WanderbrineRootcutters_1024x768.jpg)  

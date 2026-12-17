@@ -87,7 +87,7 @@ The first thing I like to do at the beginning of an Extended season is examine a
 
 I like using [Gatherer](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Default.aspx) and searching for rares. Usually you find at least a few cards that never seemed strong in Standard, but have a great deal of potential when exposed to more cards. The best current example I could find of this is [Mimic Vat](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat). [Mimic Vat](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) is a very powerful card in a vacuum, but the card pool in the current Standard prevents it from achieving its full potential. In Extended, however, you still have access to the evoke mechanic from *Lorwyn* block. [Mimic Vat](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) reaches a level of absurdity when you can easily play it alongside cards like [Reveillark](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), [Mulldrifter](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter), [Shriekmaw](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw), [Nevermaker](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevermaker) and [Fulminator Mage](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fulminator+Mage). I'll further explore this concept next week.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Mulldrifter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mulldrifter"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Shriekmaw" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shriekmaw"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Mulldrifter" src="https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Shriekmaw" src="https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Another card that never reached its fullest potential during its time in Standard is [Master Transmuter](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter). *Scars of Mirrodin* gives us a lot of new toys that work beautifully with my favorite rare from *Conflux*. [Precursor Golem](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) seems pretty strong when you can transmute him for another pair of 3/3s. [Prototype Portal](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prototype+Portal) becomes insane when you imprint [Tidehollow Sculler](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler). [Grand Architect](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) makes the deck faster and more resilient than it used to be. 
 
@@ -105,7 +105,7 @@ I'll start by explaining each card and the reason for its inclusion.
 
 [Master Transmuter](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Transmuter) is a rock star. Transmuting artifacts is exceptionally powerful and it seems reasonable to assume that I'll be playing four copies of this card. Its power level may not be obvious upon first glance, but its applications are boundless. I'm sure you'll be impressed with the many layers of awesome provided by this card if you read the game reports below. Returning the artifact back to your hand is part of the cost of the Master's ability, so you don't have to worry about a player responding with a removal spell. 
 
-![Thousand-Year Elixir](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thousand-Year+Elixir)
+![Thousand-Year Elixir](https://i.ormos.uk/67/fc/67fcb9b1c4e8c2ee7ff03fb32f48fa4273d98fdf47372ec18ac94e5adae61e1f.jpg)
 
   
 
@@ -129,7 +129,7 @@ I'll start by explaining each card and the reason for its inclusion.
 
 [Silver Myr](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) is essentially [Everflowing Chalice](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) numbers five through eight. We don't have [Mind Stone](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone+) anymore, but [Silver Myr](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) makes up for its squishiness by tapping for blue. This is surprisingly relevant when you're transmutation is only limited by the number of blue sources available. 
 
-![Trinket Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
+![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
   
 
@@ -141,13 +141,13 @@ I'll start by explaining each card and the reason for its inclusion.
 
 [Grand Architect](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) really pushes the limits of this type of strategy. It accelerates us into all the exciting things we want to be doing and pumps our [Trinket Mage](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)s and other artifacts to make us more resilient against early pressure. 
 
-![Grim Poppet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Poppet)
+![Grim Poppet](https://i.ormos.uk/9b/81/9b81578689d2302d99e1a16ab0542e03209a17954bb2684d21a67e9fda93af02.jpg)
 
   
 
 [Grim Poppet](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Poppet) is a really nice card to fetch up against aggressive decks. It can be bounced in and out of your hand quite easily to decimate an opponent's board in no time at all. 
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
   
 
@@ -159,7 +159,7 @@ I'll start by explaining each card and the reason for its inclusion.
 
 [Precursor Golem](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) gives the deck a powerful win condition. You can transmute the [Precursor Golem](https://web.archive.org/web/20101124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) repeatedly to put more and more 3/3s onto the battlefield. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Precursor Golem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Precursor+Golem"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Voltaic Key" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Voltaic+Key"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Precursor Golem" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Precursor+Golem"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Voltaic Key" src="https://i.ormos.uk/e5/ea/e5eaca9a08e32023e5d507b348b9d6838fd1eceeac56c285bc768769f40a2b91.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Here's what the deck looks like when I hammer out the numbers. 
 

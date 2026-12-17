@@ -61,7 +61,7 @@ archive_source:
   sha256: 6ad1659c4a84da145d9c65a84a84cebeb20ea74d7e8f227dacb4ed6f9dc51a98
 render_recovery: []
 ---
-![Garruk Wildspeaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Wildspeaker)
+![Garruk Wildspeaker](https://i.ormos.uk/c5/2b/c52bc9bbd5aefcaf7c67af6ac08f186b611e4d547837e2495b9cb702b8a6af45.jpg)
 
 Congratulations, you've found Garruk Wildspeaker. 
 

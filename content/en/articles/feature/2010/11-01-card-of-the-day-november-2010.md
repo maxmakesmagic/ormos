@@ -61,11 +61,11 @@ archive_source:
   sha256: 38f2da3460b2188966036cd0f8ba60cb7a04d28030c03ec286c4313ddda47e7e
 render_recovery: []
 ---
-![Teferi's Imp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Imp)
+![Teferi's Imp](https://i.ormos.uk/a6/9f/a69f7903bcb1368ab0f20185d820cb5dafb118b619f781060dd275b69bef7113.jpg)
 
 **[Teferi's Imp](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Imp)** – *Mirage* rare. Cards that phase out do not go to the exile zone. Instead, the game treats them as though they do not exist. They can’t affect or be affected by anything else in the game except for rules and effects that specifically mention phased-out permanents.
 
-![Urza's Blueprints](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Blueprints)
+![Urza's Blueprints](https://i.ormos.uk/a0/28/a02851fb7a54c2217986136b10d1fe567a3f872343c514fbded788f04cd3893a.jpg)
 
 **[Urza's Blueprints](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Blueprints)** – *Urza's Legacy* rare. The blueprints in [Urza's Blueprints](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Blueprints) are for the creation of the [Skyship Weatherlight](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyship+Weatherlight). When Urza had built it, he needed the perfect captain, so he started a long-term breeding plan that eventually produced [Gerrard Capashen](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard+Capashen).
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 **[Whippoorwill](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whippoorwill)** – *The Dark* uncommon. Despite its name, creature type, and art, [Whippoorwill](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whippoorwill) does not have flying.
 
-![Hunting Moa](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Moa)
+![Hunting Moa](https://i.ormos.uk/83/4a/834ae013ef7a6a2914dabb364d2f4fd731978c23c0cf4bf114d2294d79247352.jpg)
 
 **[Hunting Moa](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Moa)** – *Urza's Destiny* uncommon. According to [Wikipedia](http://en.wikipedia.org/wiki/Moa), the moa were eleven species of flightless birds endemic to New Zealand. They're said to have gone extinct by around six hundred years ago, although some cryptozoologists believe there are still a few out there.
 
@@ -101,7 +101,7 @@ render_recovery: []
 
 **[Tor Giant](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tor+Giant)** – *Ice Age* common. Although [Hill Giant](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) has appeared in almost every core set, it was replaced with the identical [Tor Giant](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tor+Giant) in *Ice Age*. Even the name is a functional reprint, since a "tor" is a "high craggy hill."
 
-![Frankenstein's Monster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frankenstein%27s+Monster)
+![Frankenstein's Monster](https://i.ormos.uk/a3/6b/a36b6e1a3c1f30be0e1bcdc41ddeaf0ecb1e2d542d77b716db767da68eeeeecb.jpg)
 
 **[Frankenstein's Monster](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster)** – *The Dark* rare. [Frankenstein's Monster](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster) combines two things that no longer happen on **Magic** cards: direct references to the real world and combining different kinds of counters. What a weird card.
 
@@ -121,7 +121,7 @@ render_recovery: []
 
 **[Vampire Aristocrat](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Aristocrat)** – ***Magic** 2010* common. [Vampire Aristocrat](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Aristocrat)'s specific type of aristocracy is left undefined, so it's not clear if it's a Duke, a Marquess, or even a traditional Count. Considering the stats, though, it's doubtful that the [Vampire Aristocrat](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Aristocrat) outranks [Baron Sengir](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir).
 
-![Frazzled Editor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frazzled+Editor)
+![Frazzled Editor](https://i.ormos.uk/3c/89/3c89f3291165986ff1bfe02c16af29cc62bacd0426d050c5fc89cdcd8a70e547.jpg)
 
 **[Frazzled Editor](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor)** – *Unhinged* common. Although it's printed as "Creature — Human Bureacrat," [Frazzled Editor](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frazzled+Editor) is actually a Bureaucrat. The editor in the art just hasn't gotten up to the type line yet. Unfortunately, other [Aysen Bureaucrats](https://web.archive.org/web/20101101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aysen%2BBureaucrats) aren't bureaucrats anymore, so it doesn't really matter either way.
 
@@ -129,7 +129,7 @@ render_recovery: []
 
 **[Spellbook](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbook)** – ***Magic** 2010* uncommon. [Spellbook](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbook) was originally designed as a "cleaned up" version of the Alpha card [Library of Leng](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Leng). They kept the easy-to-understand part and got rid of the complicated second clause. Much better!
 
-![Cursed Scroll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)
+![Cursed Scroll](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)
 
 **[Cursed Scroll](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)** – *Tempest* rare. [Cursed Scroll](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) was designed to have a mini-game feel, with a built-in moment of tension as its controller activates it and hopes to pull the named card. Like many such cards, of course, it was at its best and most efficient when the mini-game was rigged. Thus, most memories of [Cursed Scroll](https://web.archive.org/web/20101101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) involve not fun and tension, but repeatable burn to the face.
 

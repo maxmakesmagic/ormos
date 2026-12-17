@@ -61,15 +61,15 @@ archive_source:
   sha256: 5c312cffbc1b1e6bafd47f321edf0a5b730c37e62f3634ff645a364f83ea5ae8
 render_recovery: []
 ---
-![All Hallow's Eve](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=All+Hallow%27s+Eve)
+![All Hallow's Eve](https://i.ormos.uk/ce/88/ce88dfd99bc7285d19a9700dac477f51e1750705ca8b336213c73e91098b8f0a.jpg)
 
 **[All Hallow's Eve](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve)** – *Legends* rare. Happy Halloween! Here's a scaaaary tidbit that's been resurrected from the dead (by which we mean "March 2002", when it was already used as Card of the Day): "[All Hallow's Eve](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+Hallow%27s+Eve) is one of a very few cards to be printed with the wrong card type. It says "Sorcery," but has been officially errataed to "Enchantment" since it remains in play for two turns." It's since been made back into a Sorcery, thanks to the technology behind the Suspend mechanic!
 
-![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)
 
 **[Buried Alive](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive)** – *Weatherlight* uncommon. In 1997, decks featuring [Buried Alive](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) and [Ashen Ghoul](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen+Ghoul) were extremely powerful. Even Jon Finkel, piloting a Counterpost deck specifically designed to beat that strategy, lost at the United States Nationals to Brian Kibler's Buried Alive deck, thanks to Kibler's secret sideboard tech: [Armageddon](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon), which devastated Finkel's [Thawing Glaciers](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thawing+Glaciers)-enhanced mana base.
 
-![Fallen Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fallen+Angel)
+![Fallen Angel](https://i.ormos.uk/d7/a0/d7a07d7878961a845ebeabfe1d98cbd4acfa65c9fba9604d38387875468335e4.jpg)
 
 **[Fallen Angel](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel)** – *Legends* uncommon. After appearing in *Legends* and *Chronicles*, [Fallen Angel](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Angel) was in every core set from *Fifth* to *Eighth Edition*. It had a shot at being in *Tenth Edition*, but the Selecting *Tenth Edition* vote went for [Nantuko Husk](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) instead.
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 **[Freyalise Supplicant](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freyalise+Supplicant)** – *Ice Age* uncommon. Freyalise was a planeswalker back in the *Ice Age* storyline, where she appeared in four card titles and twelve pieces of flavor text (11 in *Ice Age* and one in *Alliances*). Since then, she's also showed up in [*Coldsnap*](https://web.archive.org/web/20081001000000/http://ww2.wizards.com/gatherer/index.aspx?term=Freyalise&Field_Flavor=on&setfilter=Coldsnap&output=Spoiler), [*Time Spiral* Block](https://web.archive.org/web/20081001000000/http://ww2.wizards.com/gatherer/index.aspx?term=Freyalise&Field_Flavor=on&setfilter=Time%20Spiral%20Block&output=Spoiler), and even a few times in [*Invasion* block](https://web.archive.org/web/20081001000000/http://ww2.wizards.com/gatherer/index.aspx?term=Freyalise&Field_Flavor=on&setfilter=Invasion%20Block&output=Spoiler).
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 **[Loxodon Warhammer](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)** – *Ninth Edition* rare. When it was originally printed in *Mirrodin*, [Loxodon Warhammer](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) was an uncommon. But when it was put into *Ninth Edition*, it was bumped to rare, largely because of its effect on drafts.
 
@@ -141,7 +141,7 @@ render_recovery: []
 
 **[Moonhold](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonhold)** – *Eventide* uncommon. The art for [Moonhold](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonhold) shows time completely stopping. As the area inside the circle has magically frozen, a rip in reality has been created. Luckily for these goblins, things return to normal shortly. But what does "shortly" mean to the one inside the frozen time?
 
-![Iname as One](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iname+as+One)
+![Iname as One](https://i.ormos.uk/02/89/028927251dd474d9e89324e2a33f0fb28c2b5157a71a5e0f49fab2329bf7e7c4.jpg)
 
 **[Iname as One](https://web.archive.org/web/20081001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname+as+One)** – *Saviors of Kamigawa* rare. The two versions of Iname in *Champions of Kamigawa* are the incarnations of [Iname, Life Aspect](https://web.archive.org/web/20081001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iname%252C%2BLife%2BAspect) and [Iname, Death Aspect](https://web.archive.org/web/20081001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Iname%252C%2BDeath%2BAspect). And what happens when That Which Brings Life and That Which Takes Life are combined? Well, pretty much both cards at once. Instead of paying ![4 generic mana](/assets/mana/colorless4.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) and ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) for two 4/4s that provide spirits from your library and graveyard, you pay ![8 generic mana](/assets/mana/colorless8.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) for an 8/8 that does it!
 

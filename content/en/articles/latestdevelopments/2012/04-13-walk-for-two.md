@@ -93,7 +93,7 @@ The marginal return on your fifth potentially format-defining two-drop is obviou
 
 You're hardly out of the clear, though, because there's a two-mana card that's been a staple of red decks for most of **Magic's** history that happens to be Standard-legal at the same time your Planeswalker is going to be released:
 
-![Incinerate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
+![Incinerate](https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg)
 
   
 

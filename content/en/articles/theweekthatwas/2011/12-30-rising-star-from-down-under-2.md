@@ -91,7 +91,7 @@ Once upon a time there was a young **Magic** player from Australia who could eas
 
 I am talking about last weekend's [Grand Prix Brisbane](https://web.archive.org/web/20111230000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbri11/welcome) winner Jeremy Neeman. Will the 21-year-old student from Canberra, Australia go on to post six more PT Top 8s over the next half decade? I don't know but his early career and geographic isolation certainly bears more than a passing resemblance to that of the winner of [Pro Tour San Juan](https://web.archive.org/web/20111230000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/welcome)—coincidentally, the first Pro Tour where Neeman got to stride upon the Sunday stage.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbri11/Finals_Neeman.jpg)  
+![](https://i.ormos.uk/fc/22/fc224067b49908e84f0ac21e3ac5ae150fed4faf91969d787b32d40dcc8fb489.jpg)  
 
 Neeman has been playing **Magic** for a full two-thirds of his life, starting with a dragon sighting in 1997.
 
@@ -177,7 +177,7 @@ With a berth on the national team and another PTQ win in his pocket he was quali
 
 It took a while for Neeman to develop his confidence. He felt like he did not play well in Hollywood despite a terrific finish as well as a handful of strong Grand Prix finishes. It was seeing someone else do well that made him realize he could not only replicate his success from Hollywood but improve upon it.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsyd10/T4_Neeman.jpg)  
+![](https://i.ormos.uk/b6/e9/b6e9342b2f4afc0105bb5a79a3ad9851d5d22faa2d3eee1f0ad5beeb750cb06e.jpg)  
 
 "A local player, John-Paul Kelly, who I'd known for years, came 10th in PT Austin, and I thought, 'If he can do that, why not me?'" recalled Neeman. "Going into San Juan I actually believed I could win the tournament, and I was genuinely a little disappointed to only finish 8th. I think that level of confidence is critical if you want to do well—although I'm wise enough and know enough about randomness these days that I would never again be disappointed with that result."
 
@@ -197,7 +197,7 @@ I have always gotten the impression from coverage of Australian Grand Prix that 
 
 Many of the best players in Australia cannot afford to take advantage of qualifications that come from something other than a PTQ win. With flights costing upwards of $2,000 to go almost anywhere, players like 2010 National Champion Adam Witton, who finished 9th at Worlds in the individual category and 2nd in the Team Championships, find themselves not taking advantage of a Level 4 membership in the Player's Club in 2011.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbri11/Finals_Handshake.jpg)  
+![](https://i.ormos.uk/d0/17/d017174be9d992257b04ec7d9753d2d49df1a04a367231609e47f052e238c21a.jpg)  
 
 Neeman credits a Melbourne shop—Meta Games owned by Isaac Egan—as being his own personal living room where he was able to meet other top players and hone his game. One of those players was fellow Brisbane Top 8 competitor Daniel Unwin, whom Neeman calls one of the best players and deckbuilders in Australia.
 
@@ -342,7 +342,7 @@ The blue-black deck gave Jeremy all the tools he needed to win the Grand Prix. A
 
 It is hard to be disappointed with a 40th-place finish at a Pro Tour, but Jeremy could not feel anything but after starting Pro Tour Nagoya with a 5-0 record and going 2-1 in both of his draft pods. He needed only three wins out of the last five rounds to make the Top 8. He went 1-4 and could not close out the event. Despite the disappointment, he would come back stronger in Philadelphia playing the [Empty the Warrens](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) combo deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpbri11/winner618.jpg)  
+![](https://i.ormos.uk/46/f6/46f68639167bef5e572e26699c584d9832ca008899fc85f4ce5d16620807867f.jpg)  
 
 "I think PT Philadelphia was the best I've ever played in a **Magic** event," said the increasingly confident Neeman. "I'd learned from last time, and done a ton of preparation for both Modern and draft, and I genuinely believe we had the best deck in the room. Storm was an absolute machine; it killed a turn faster than any of the other combo decks, so your combo matchups were great, and on top of that it was highly consistent. Most decks in the field needed to draw both cards X and Y to kill you. All Storm needed was a single [Empty the Warrens](https://web.archive.org/web/20111230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) and bang, sixteen Goblins on turn two, what are you going to do about it? That's how I killed LSV in our feature match. We seem to play at least once in every major event over the last year, and I'm currently 4-2 up, which gives me the distinctive honor of being his 'neemesis.' I finished 10th there, missing out on Top 8 by a few percentage points."
 

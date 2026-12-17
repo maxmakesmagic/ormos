@@ -64,4 +64,4 @@ If you purchase [**Duels of the Planeswalkers** 2012](https://web.archive.org/we
 
 People who buy the game via Steam for their PC will get Frost Titan, people on Xbox LIVE® Arcade will get Grave Titan, and PlayStation® 3 users will get Inferno Titan!
 
-![](http://archive.wizards.com/mtg/images/digital/dotp/EN/promotitans.jpg)
+![](https://i.ormos.uk/1d/c0/1dc082febae581ab99da31e73718669f8229c38d0304fd2a364c7906bc90253d.jpg)

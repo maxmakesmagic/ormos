@@ -84,7 +84,7 @@ Polimine even found a Loadstone Golemn the following turn to make Droggitis’s 
 
 But Jace did what Jace does and eventually delivered, digging up enough land to let Droggitis start playing spells. He made what seemed like an odd play, however, when he used Snapcaster and [Swords to Plowshares](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) to remove the Titan when he could have just played True-Name Nemesis to block it indefinitely. In the process, he cost himself two lands, though he was able to get the board back at a state relatively in his favor. Especially once Polimine was forced to simply play lands and pass every turn with something around 40 mana at his disposal.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpwas13/r10_droggitis.jpg)
+![](https://i.ormos.uk/e6/ea/e6ea213f8463dd2cf15ed43d8368a480870cd66e6ddf461c6595d91bba7f6bd0.jpg)
 
 *Jace and Dustin Droggitis teamed up to take down Game 1.*
 
@@ -104,7 +104,7 @@ Sometimes you have to comb through a game to find a key turning point, an import
 
 And sometimes MUD plays turn one [Chalice of the Void](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) on one and follows up with a [Trinisphere](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) and a [Lodestone Golem](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Golem) and their opponent doesn’t play a single spell.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpwas13/prison.jpg)
+![](https://i.ormos.uk/da/3f/da3fba59d41680fcf932e866e469780c2fc54679d66591313cc67ab6fcdba5c3.jpg)
 
 *So that happened.*
 
@@ -120,7 +120,7 @@ Now pressed for time, both players hurried to avoid a tie. Polimine was forced t
 
 The [Spell Pierce](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce)s were unfortunate cards in this matchup. Necessary to try and stop early plays like Chalice or [Trinisphere](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere), they quickly became dead cards as the match moved to the mid- and late-game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpwas13/r10_polimine.jpg)
+![](https://i.ormos.uk/4a/2a/4a2afa852e008fb6613335d16ab2223d86bf4e9a3fba5f672413d9547ef5d5ff.jpg)
 
 *Even a mulligan to five couldn’t stop Wayne Polimine’s artifact monsters from taking Round 10.*
 

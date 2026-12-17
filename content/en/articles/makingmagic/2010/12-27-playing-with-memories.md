@@ -192,7 +192,7 @@ This leads into the next lesson:
 
 Lesson #5: Sweat the Details
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr53_pic5_en.jpg)
+![](https://i.ormos.uk/90/a2/90a2551b7478c0fbf95442f6b402541f29541c5307abe5f329bf250475a62850.jpg)
 
 A lot of people think of creative execution as one large singular action. The artist spends time contemplating what he wants to do and then in a fit of inspiration he or she performs the action that completes the art. The truth is anything but. True creative execution is a series of tiny actions strung together. Metaphorically, you might want to think of it as a chain. Yes, they string together to form something substantial but when you look closely you realize that it is the result of tons of little tiny connections.
 

@@ -67,11 +67,11 @@ At Pro Tour *Dark Ascension* we went from one day of coverage to covering all th
 
 For Pro Tour *Avacyn Restored*, we are debuting our completely new coverage set, an evolution of our own coverage landscape. No longer is it just the two-man team in the booth. Now our video coverage team is six people, and the set they broadcast from looks like this.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/coverage2.jpg)
+![](https://i.ormos.uk/d0/a4/d0a413932381f11930508ec314aee6b7fdfd5aee7b340681a369a715ddab0ef4.jpg)
 
 *The feature match area is ready for the big weekend.*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/coverage3.jpg)
+![](https://i.ormos.uk/87/1f/871f86ad91c56a4562995623ce95a9e04b929ac4bff477e8bab6246e28fd7fd3.jpg)
 
 *The Pro Tour's news desk is the place for event updates, analysis, and deck techs.*
 
@@ -85,7 +85,7 @@ I also got the chance to show the new set to our newest broadcaster: Marshall Su
 
 Marshall will be broadcasting alongside Brian David-Marshall, Rich Hagon, Sheldon Menery, Rashad Miller and, oh yeah, Zac Hill, Developer of R&D, author of Latest Developments, and ex-Pro Tour competitor himself.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/coverage1.jpg)
+![](https://i.ormos.uk/bb/79/bb797e4652403e83e8e3c2d3faa83490604138f7a90b6f5781cc4ff346e66728.jpg)
 
 *Our broadcasters are ready to bring you live updates and discussion on the latest developments here in Barcelona!*
 

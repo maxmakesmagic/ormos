@@ -63,7 +63,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r3FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r3FeatureMatch)
 
   
 [Team Czech  
@@ -76,7 +76,7 @@ vs.
 Team Estonia  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFHungaryAustria)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFHungaryAustria)
 
   
 [Team Hungary  
@@ -90,7 +90,7 @@ Their opponents had a little less than a quarter of the Pro Points that Kerem ea
 
 And then they just kept winning. After Stage 1, they found themselves in the Top 16. Three rounds later, and they were in the Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_estonia_iceland.jpg)  
+![](https://i.ormos.uk/53/4a/534ac364cdeb571603159e43ebc5cf0e437bab81918342a9170b8a7599c5a02b.jpg)  
 *Estonia and Iceland face off in a Quarterfinal match featuring a team with faces from last year on one side and a team that was just happy to be here on the other.* 
 
  
@@ -107,7 +107,7 @@ The second game went even faster, with Kaasik having to mulligan into a six-card
 
 The Blue-White-Red Flash mirror, as expected, took some time, with Haroldsson and Robberts both building up their lands and dancing around in single-digit life totals. It was all in a fight to see who would resolve a [Sphinx's Revelation](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), which culminated to a large turn where Robberts was at 6. When Robberts attempted a [Warleader's Helix](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix) to gain some life and drop Haroldsson a little closer to 0, Haroldsson fought over it with his own [Warleader's Helix](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix), and a counterwar ensued at the end of Haroldsson's turn, resulting in no real change in life total and Haroldsson tapped out.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_iceland.jpg)  
+![](https://i.ormos.uk/c1/46/c14666e7ebbb21b91f45fc7fa6c833f05e730a1e0fefe84753acfa6faad46327.jpg)  
 *Iceland's Hedinn Haroldsson settles in for the long haul in his first game.* 
 
  
@@ -128,7 +128,7 @@ The second game featured a showdown between dueling [Scavenging Ooze](https://we
 
 Hellride from Raidma wasn't enough, and Estonia's future in the tournament became grim when [Blood Artist](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) appeared on the next turn, going well with Sigurdsson's already in-play [Cartel Aristocrat](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat) and spirit token. Despite that, Sigurdsson played conservatively, attacking with only his 1/1 token each turn until he built up a board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_estonia.jpg)  
+![](https://i.ormos.uk/37/14/3714617631acf132aaa82d0e58fde83b3df8c2bec1179428d99f73abf59300ec.jpg)  
 *Estonian coach Hannes Karem watches to see if any of Rauno Raidma's draw steps yield a solution to their opponent's growing board.* 
 
  
@@ -137,7 +137,7 @@ Voice of Resurgence a turn later, and then another creature to sacrifice to his 
 
 A second [Hellrider](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) came on the final turn, but it was too little too late, with their Icelandic opponent at a comfortable life total thanks to [Blood Artist](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and the [Scavenging Ooze](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze). Sigurdsson's [Blood Artist](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and [Cartel Aristocrat](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat) could combine to end the game should Raidma attack, and the two Estonia players offer Sigurdsson the handshake, dead to rights on the next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_icelandwin.jpg)  
+![](https://i.ormos.uk/07/3a/073aa5c4e6a8f0a343f3e350e67f257c3fc60244395f2618ed23071e10d3e4ff.jpg)  
 *Iceland's dream of a World *Magic* Cup win lives on.* 
 
  

@@ -150,7 +150,7 @@ Attention from the templating team is a little scary, as it means that your card
 
 While the Bear was cute, I was interested in doing a little more color pie pushing. Each Illusion creature in the file was designed to match a non-Illusion creature elsewhere in the file; what if one of the illusions was a version of a card that blue didn't normally get? I saw [Youthful Knight](https://web.archive.org/web/20110729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Youthful+Knight) in white and got an interesting idea.
 
-![](http://wizards.com//mtg/images/daily/ld/ld153_mortallity2.jpg)  
+![](https://i.ormos.uk/a8/54/a85441bfe61180cae6ee75d129f8f1d14faae54fa724650e0925d78b9c53c482.jpg)  
 
 > TML 4/14/2010: Was U 2/2. Trying crazier U 2/1 first strike for more color bleeding.
 
@@ -223,4 +223,4 @@ This Week's Poll
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_button_Static.jpg)](https://web.archive.org/web/20110729000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_MTGO_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/c6/17/c617e5598e47128480771c97136f8761ad6b126cdefb862c25340baf8c4de470.jpg)[![](https://i.ormos.uk/b3/cd/b3cdcfe51cee2ee7bfe9cf66f0d9db4d2dc779ceb7f9a5579e3d9285b8412185.jpg)](https://web.archive.org/web/20110729000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)![](https://i.ormos.uk/e8/2f/e82f4a9d74b7161dee79b5d9e81ed2ee7dc7376b8bc1b871be37586dac6b7fe7.jpg)

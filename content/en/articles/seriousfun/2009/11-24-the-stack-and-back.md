@@ -85,7 +85,7 @@ The "stack" is the magical zone where spells and abilities reside, in order, whi
 
 There's another stack of cards in **Magic**. It's called, unimaginatively, Stack, and it's something special to me. Stack is more than just "a pile of cards" and is a means to an end: the simultaneous expression of awesome fun and unique game play. You see cards like [Kokusho, the Evening Star](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho%2C+the+Evening+Star) and [Vindicate](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) next to cards like [Endrek Sahr, Master Breeder](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder) and [Spinal Embrace](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinal+Embrace), cards like [Capsize](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize) and [Miraculous Recovery](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Miraculous+Recovery), cards like [Chameleon Colossus](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) and [Herald of Leshrac](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Leshrac); everything that's fun, thrilling, big, bold, and just interesting—all of it—in one central spot.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_cards.jpg)  
+![](https://i.ormos.uk/de/8c/de8c44eeeeb2ba2f4ef646c5ff74cc0588c1d5aba6358b7223daad04b744f350.jpg)  
 
 If you thought [Elder Dragon Highlander](https://web.archive.org/web/20091124000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13) was interesting and different, Stack will bring new meaning to the age old Magic question "Ready for a new game?"
 
@@ -105,7 +105,7 @@ The general rule for effects that trigger or result in more than one player simu
 
 While your initial knee-jerk reaction to Stack may be "This is just a [Cube](https://web.archive.org/web/20091124000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/nw54)!" I want to argue that the similarities are only on the surface (single cards hand-picked for inclusion). Cubes are, generally speaking, trying to answer the question "What are the *very best* cards in the history of **Magic**?" which is deep, very involved question with many answers being debatable in one context or another. Stacks, however, are trying to answer a question that's equally subjective but immensely more concrete in answers: "What are the cards I find the *most fun* in the history of **Magic**?"
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_boxing.jpg)  
+![](https://i.ormos.uk/24/52/24528572856e12a352c72b0e8cdd7312981a5ed21447406157262604dfcf6cd7.jpg)  
 
 Cubes are, again with general terms, structured and balanced to perform much like a set in **Magic** (think *Zendikar* but with 500-1000 different, unique cards). Stacks *neednot* be balanced, structured, or even tuned, though working at maintaining some of all three can certainly improve things in terms of the Stack being consistently fun. With Stack there are few rules, and those are your rules to make.
 
@@ -113,7 +113,7 @@ A History Lesson
 
 While I would love to have really defined something as awesome as the Stack I most certainly did not. Chris H., one of the many very sharp players local to the store I play at every Thursday, introduced this to others at the store and it was one of *those* players who introduced me to it and it, in turn, led me back to Chris.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_circularlogic.jpg)  
+![](https://i.ormos.uk/f0/c3/f0c3506beb2f216098fa08ac0a92cad7a826662a45805887a4be25381b15f7ee.jpg)  
 
 I asked Chris H. to share the story of how the Stack came about and this is what he had to say:
 
@@ -136,7 +136,7 @@ Guess Whose Stack
 
 In order to get the story and rules cleared up I met up with Chris H. and much of the rest of the original Stack crew (Chris J., Hans, and Paul) to play. Chris H. has the following stacks: the "A Stack" which is virtually all foil, mostly artist signed and altered, and contains many very valuable and old versions of cards, the "B Stack" which is not foiled, does not contain many of the highly valuable cards, and has more than a few differences in terms of the cards contained, and a very special one called the "Aggro Stack" which requires some further explanation later. Hans and Paul, meanwhile, still have the "Original Stack," in terms of the continued organic evolution to its current state.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_originalstack.jpg)  
+![](https://i.ormos.uk/68/25/68250ff6e985717e9d675fdc7ac081fd5c4b6e93476d5f096cd86f684e2c8438.jpg)  
 
 All of these Stacks are a fair mystery to me, despite playing all of Chris H.'s Stacks at least once each. With the A Stack being the premium option, as well as the presence of the Original Stack meant that I was in for a very nice ride indeed. Virtually every card was a surprise—not just for me, but for everyone—and I think you'll find a few of these surprising too.
 
@@ -148,23 +148,23 @@ He didn't have one, and the unblocked [Hearth Kami](https://web.archive.org/web/
 
 Knowing that I wanted to keep an "ace-in-the-hole," so to speak, I held onto him, and as a reward for taking out the not-too-easy-to-take-out Chris H. I was asked to sign the [Hearth Kami](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami), forever securing its place in the Stack.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_hearthkami.jpg)  
+![](https://i.ormos.uk/ac/72/ac72e3df14c7cb25e0ccfb58c85704e6f220d31fc96b5e969554b07d53a7f9f2.jpg)  
 
 After getting the formal introduction to the Original Cube, we switched gears to something that is very much distinct from Hans and Paul's nebulous, organic Stack: Chris H.'s "A" Stack: a tuned, analyzed, well-tested, foiled, artist signed and altered, double-sleeved über-Stack. It was his baby and it was another awesome play experience.
 
 Chris H. uses spreadsheets to organize a fair amount of data about what's all in his Stack. While I didn't want any part of the data (in order to maintain the mystery of what he has been doing with his), you can see that he's spent quite some time "upgrading" his cards and truly loves the Stack experience.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_stackmatandcards.jpg)  
+![](https://i.ormos.uk/f1/d9/f1d90469c9792c8617199853d653cc9ae10abfebec42b680fee3c96105497174.jpg)  
 
 Another friend, Tim, had shown up midway through our game using the Original Stack and he gladly joined in for the A Stack goodness. Sadly, though, he was knocked out first and left before the pictures were taken.
 
 The game took well over two hours, with six players using seemingly random cards (like [Skarrgan Skybreaker](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Skybreaker)), making amazing plays (I cast [Biomantic Mastery](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biomantic+Mastery) for a total of eight cards getting copied by Tim's Mischievous Quanar), and seeing only a handful of board-clearing effects will make games last a long time. (Chris H. dropped an [Ixidron](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron) off of his [Mirari's Wake](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) after which I cast a [Fire Covenant](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Covenant) to deal 2 damage each to the three face down creatures and 1 to [Ixidron](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron) itself for the low, low cost of 7 life—a four-for-one!) However at no point did the game devolve into a board-locking combo. Everyone had things to do and the subtle pressures of finding the right offence and keeping the right defense kept the "biggest threat" hat shifting around between all of us. Eventually, [Elspeth, Knight-Errant](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) and [Rancor](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) teamed up for Hans to start bringing the mad beats (at least I clearly remember Hans knocking *me* out)—but Paul's [Garruk Wildspeaker](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker), in conjunction with drawing into [Shelter](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter) and [Wildsize](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildsize), ensured him victory.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_stackgroupshot.jpg)  
+![](https://i.ormos.uk/52/5b/525bf0f98f1a5e0c3a15c18b808ab0b8991cb72c793dc926e92d6fd9c9db424c.jpg)  
 
 Along the way, cards like [Memory Plunder](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Plunder); [Bösium Strip](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=B%C3%B6sium+Strip); [Dralnu, Lich Lord](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord); and [Phyrexian Grimoire](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Grimoire) kept some modest recursion going, forcing us to remove a hundred cards or so from the bottom of the graveyard—twice! However it was a [Seedborn Muse](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) that really stole the show. Chris H. dropped it initially, but with his [Mirari's Wake](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) the table forced it to die, only to come back under Tim, Chris J., and myself all at different points, some multiple times. Additionally, she it the target of several [Rise from the Grave](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) type effects only to be shifted or preempted by other players. We were all strangely grateful when it finally became exiled.
 
-![](http://wizards.com//mtg/images/daily/sf/sf66_seedbornmuse.jpg)  
+![](https://i.ormos.uk/a4/fb/a4fb8b846dd2a9ab68b04a3b61df04a870215fdbe06f70087200b8d23d125ba3.jpg)  
 
 Apparently, untapping your permanents during each player's untap step means a lady like that sure knows how to treat a planeswalker—or at least get a few to compete for her affection.
 

@@ -67,7 +67,7 @@ Tomorrow, there will be some more very special rings shared of a different kind,
 
 Paul isn't here this weekend. Understandably, he has other things on his mind right now. However, Luis Scott-Vargas, one of his best friends and a member of the wedding party, is currently playing as part of Team [Channel](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)[Fireball](https://web.archive.org/web/20121019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). Right now he's in Seattle, and on Sunday, he would need to be in Los Angeles.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/LSV_PTRTR.jpg)
+![](https://i.ormos.uk/ec/67/ec67397c2094d1acc57d8898ed1e0d9cd282850df0650df5927c010fe4033f45.jpg)
 
 *Luis Scott-Vargas is going to have a magical Sunday no matter what. If he ends up losing a few matches today, he will be heading down to Los Angeles so he can see Paul Cheon, American Magic player and one of Scott-Vargas's best friends, get married.*
 

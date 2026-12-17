@@ -67,7 +67,7 @@ Want to see the chaos that ensues when a bunch of pros, who are otherwise advers
 
 Well look no further than the Draft Viewer from Table 1 of Draft 1 at Pro Tour Philadelphia to find out!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureDraftingGreen.jpg)
+![](https://i.ormos.uk/08/29/08293769e088c78136054c07bbef63e47867b626b34f459ee00ad3c32ebb6848.jpg)
 
 *Up the left side of the table: Conley Woods, Ricky Sidher, and Luis Scott-Vargas took similar positions on drafting green.*
 

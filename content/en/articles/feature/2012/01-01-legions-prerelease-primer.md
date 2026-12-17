@@ -75,7 +75,7 @@ And this is all before you even play!
 
 So, you’ve decided to go to a prerelease. Now what? Let me walk you through what you can expect at a typical event.
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td><img alt="Prerelease Product" src="http://archive.wizards.com/global/images/mtgcom_feature_123_pic2_en.jpg"><br>&#10;			<i>What your entry fee gets you: an Onslaught tournament pack, three Legions boosters, and a promo card.</i></td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td><img alt="Prerelease Product" src="https://i.ormos.uk/1c/39/1c39ad0582f0e3d0094f1aaaaddc532a792d23a8922bff75ecaf7392fba4da0a.jpg"><br>&#10;			<i>What your entry fee gets you: an Onslaught tournament pack, three Legions boosters, and a promo card.</i></td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 ### A Day in the Life
 
@@ -87,7 +87,7 @@ You have paid your entry fee and are registered for the tournament. Your foil pr
 
 Time to build your deck. Once you have been given the cards you will be playing with you will have an announced amount of time to construct a 40-card minimum deck. The tournament organizer will provide you with additional basic lands to build your deck if you need them. Some organizers will collect all of the basic lands and then redistribute them based on what each player needs to build his or her deck.
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td><img alt="Sealed Deck" src="http://archive.wizards.com/global/images/mtgcom_feature_123_pic3_en.jpg"><br>&#10;			<i>What a typical prerelease sealed deck will look like: 17 lands, lots of creatures, and a few good spells.</i></td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td><img alt="Sealed Deck" src="https://i.ormos.uk/cd/86/cd86595760092bd0c5211308cd4f2934e65f11cecaf45c0ef44b60e6f2a21a44.jpg"><br>&#10;			<i>What a typical prerelease sealed deck will look like: 17 lands, lots of creatures, and a few good spells.</i></td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 ### Building and Playing
 

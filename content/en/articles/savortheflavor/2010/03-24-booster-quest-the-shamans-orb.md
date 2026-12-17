@@ -83,7 +83,7 @@ render_recovery:
 ---
 If there was a knock at your private study door, you failed to hear it. You had been on Zendikar for months, studying the runes of a strange stone hedron, and the artifact's ancient gouges had just begun playing at the borders of legible. The minotaur's kick, regardless of its prior announcement status, tears the hinges and splinters the iron-reinforced oak as if the door had been nothing but a decrepit kitesail.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_mystery.jpg)  
+![](https://i.ormos.uk/8f/28/8f2871aeef24bc823756709f2c897cc6bc9439d26cd7b0bc4b70b27d003d4768.jpg)  
 
 Thankfully, you determine it's no attack—though the minotaur's eyes are frantic, his breath comes in great nasal snorts, and he holds a massive war maul in his hand, he doesn't advance past the threshold that is now fully unobstructed by a door. The beast stands there, struck for words. You raise your eyebrows, wondering what news could possibly justify such a mistreatment of wood.
 
@@ -100,7 +100,7 @@ You will need:
 *   An unopened (or newly opened) booster pack of any **Magic** set, including the basic land and token if applicable.
 *   A regular six-sided die (d6)
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_packAndDie.jpg)  
+![](https://i.ormos.uk/70/95/70950d06eeb17f42477c055795d7b69b04a66287b04cfe98dabddb2e1b77958a.jpg)  
 **Challenges**  
  A game of Booster Quest is a series of challenges that represent your progress through an arduous quest. Each challenge is a situation in which you'll roll your d6, attempting to get as high a result as possible. In order to win, you must fail a maximum of *one* challenge along the quest, and you *must* succeed at the *last* challenge of the quest. It'll be tough, but luckily, you'll have a trusted ally with you on your journey: your booster pack. Your booster is your magical arsenal that will help you overcome the challenges and complete your quest.
 
@@ -130,7 +130,7 @@ Got all that? Okay! Find a booster (opened or unopened, doesn't matter) and a si
 
 Booster Quest A: Why Did it Have to Be Huge Flying Lizards?
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_searingBlaze.jpg)  
+![](https://i.ormos.uk/5b/c7/5bc7b8239e7f54ae962c4db5612e3f7a18b5a24f986b980633bfdd5249bfd6dc.jpg)  
 
 **Challenge A1: The Dragon's Exhalation**
 
@@ -139,7 +139,7 @@ It's not that often that your planeswalker status is known when you travel from 
 *   To succeed at this challenge, roll a 3 or greater on your d6.
 *   If your booster contains a card with the word "prevent," "counter," or "shroud" in its rules text, you succeed at this challenge automatically.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_elementalAppeal.jpg)  
+![](https://i.ormos.uk/54/28/54280dc0e935956c7324e423219171750ea387a10b457a9ba50b6eacfa801124.jpg)  
 
 **Challenge A2: Return Lightning**
 
@@ -156,7 +156,7 @@ Direct hit. Your blast of electrical mayhem tore a nasty hole right through the 
 *   To succeed at this challenge, roll a 4 or greater on your d6.
 *   If your booster contains a card with the word "haste," "flash," or "copy" in its rules text and/or the word "Time" in its name, get a +4 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_aetherTradewinds.jpg)  
+![](https://i.ormos.uk/da/9b/da9b25250c79d82d7ad97928eb0a1e00fe5a34e2120de4526dc5a84b0d96bbe1.jpg)  
 
 **Challenge A4: Hot Pursuit**
 
@@ -166,7 +166,7 @@ The village is safe; now it's time to track down that dragon. You and your minot
 *   If your booster contains an enchantment, get a +2 on your roll.
 *   If your booster contains a Wizard, get a +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_mordantDragon.jpg)  
+![](https://i.ormos.uk/c0/0e/c00e1ad1932ae78e9119fca942a15bb488ada7813456698a6472f34ff73939a6.jpg)  
 
 **Final Challenge A5: The Dragon Imbued**
 
@@ -182,7 +182,7 @@ If you succeeded at this final challenge, and failed a maximum of one of the oth
 
 Booster Quest B: The Trail of the Orb
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_cryptRipper.jpg)  
+![](https://i.ormos.uk/54/be/54beef1eba4f46afdc0efd1ea9c7ccf6c5bccd1f769557f4166116a4907f8b05.jpg)  
 
 **Challenge B1: Death Perception**
 
@@ -191,7 +191,7 @@ You and your minotaur companion have taken down the [Mordant Dragon](https://web
 *   To succeed at this challenge, roll a 3 or greater on your d6.
 *   If your booster contains a Spirit, a black creature, or a [Swamp](https://web.archive.org/web/20100324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) card, get a +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_merfolkWayfinder.jpg)  
+![](https://i.ormos.uk/f1/19/f11904f299f859f1640a9186e19b3a4beef2339c95472c8863fe9ab9014ad34c.jpg)  
 
 **Challenge B2: Following a Vision**
 
@@ -200,7 +200,7 @@ The necromantic spell brings you a murky vision of the closing chapter of the dr
 *   To succeed at this challenge, roll a 4 or greater on your d6.
 *   If your booster contains a creature with flying, haste, or islandwalk, you succeed at this challenge automatically.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_archmage.jpg)  
+![](https://i.ormos.uk/27/37/273740a4856d8edfb1d6d1c21a9206fa2db86b667bd98190e4340a42f85475d6.jpg)  
 
 **Challenge B3: The Enclave's Lyceum**
 
@@ -209,7 +209,7 @@ The merfolk agree to grant you access to their archives, but they warn you that 
 *   To succeed at this challenge, roll a 5 or greater on your d6.
 *   For each card in your booster that has the word "draw" and/or the word "search" in its rules text, get a +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_hedronRover.jpg)  
+![](https://i.ormos.uk/6c/f2/6cf20c950e30d83df41c8c67350a6e5e1016b03b70a56d26d897670c9310da50.jpg)  
 
 **Challenge B4: Braving the Hedron Fields**
 
@@ -219,7 +219,7 @@ Your brain feels a little like an over-soaked sponge, but you've found the clue 
 *   If your booster contains a creature of power 4 or greater, get a +2 on your roll.
 *   If your booster contains a Shaman or a card that can destroy a 4/4 [Hedron Rover](https://web.archive.org/web/20100324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Rover), you succeed at this challenge automatically.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_stoneforge.jpg)  
+![](https://i.ormos.uk/43/99/439929dc4bc913af2db43d6ab18735f068fcdebe139665b61ec018b855dd4a82.jpg)  
 
 **Challenge B5: The Forger of Stone**
 
@@ -229,7 +229,7 @@ The hedron-creature behind you, you set out again to find the kor artificer. You
 *   For each instant card in your booster, get a +1 on your roll.
 *   If your booster contains an Equipment or a card with "strike" in its rules text, get an additional +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_novablast.jpg)  
+![](https://i.ormos.uk/11/25/11251100732398aaaad4f3563de3d9f689b692309bcccc538ecdc32b40f756f5.jpg)  
 
 **Final Challenge B6: The Omnivorous Adversary**
 
@@ -246,7 +246,7 @@ If you succeeded at this final challenge, and failed a maximum of one of the oth
 
 Booster Quest C: The Master Revealed
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_ruinousMinotaur.jpg)  
+![](https://i.ormos.uk/4c/d3/4cd3136195f694f90fc35270448b74a627409843e79b0bbc0f57580cede5ddcf.jpg)  
 
 **Challenge C1: Betrayed!**
 
@@ -256,7 +256,7 @@ You have defeated the [Novablast Wurm](https://web.archive.org/web/2010032400000
 *   To succeed at this challenge, roll a 3 or greater on your d6.
 *   If your booster contains an Illusion or enchantment card, or a card that can destroy an enchantment, get a +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_dragonmaster.jpg)  
+![](https://i.ormos.uk/ec/32/ec32d5350cd8ba59faed658bed9ae68a63138415a23f34ccc883c3321ce36833.jpg)  
 
 **Challenge C2: Unmasked!**
 
@@ -271,7 +271,7 @@ The first thing you'll need to do is recover your mana and magical defenses befo
 *   If your booster contains an artifact or an Elf, get a +2 on your roll.
 *   If your booster contains a land or a Druid, you succeed at this challenge automatically.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_pyromancer.jpg)  
+![](https://i.ormos.uk/32/0f/320fb7227dbef33ab9b8bd20295aad1b46bd04d5ad61b52b7cd6c461b83044f3.jpg)  
 
 **Challenge C3: The Opening Salvo**
 
@@ -281,7 +281,7 @@ The dragonmaster arcs a blast of caustic fire at you from her staff, but you man
 *   If your booster contains a card with "destroy," "damage," or "loses" in its rules text, get a +2 on your roll.
 *   If your booster contains a card with an X in its cost or rules text, get an additional +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_relicCrush.jpg)  
+![](https://i.ormos.uk/9d/28/9d28cfb93b50dd97102b615256c99483a3e01ef278ef8a90b943d52346dc7cd1.jpg)  
 
 **Challenge C4: Crushing the Staff**
 
@@ -291,7 +291,7 @@ As the dragonmaster reels from your blast, you concentrate on separating her fro
  To succeed at this challenge, roll an 8 or greater on your d6.  
  If your booster contains a Beast, a Berserker, or a card that can destroy an artifact, get a +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_hellkite.jpg)  
+![](https://i.ormos.uk/ae/0f/ae0fb8ac7d4381406b6cbac230f642b55d2ab0f6c7dc41f1d0150ff83664d86f.jpg)  
 
 **Challenge C5: Mago a Mago**
 
@@ -302,7 +302,7 @@ The dragonmaster's staff is separated from her, and probably destroyed—but the
 *   If your booster contains a token creature card, or a card with "token" in its rules text, get a +2 on your roll.
 *   If your booster contains a rare or mythic rare creature, get an additional +2 on your roll.
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_ragingRavine.jpg)  
+![](https://i.ormos.uk/8d/4b/8d4b17b77210dd872e3294f58bd9d5cdf78cd69b469e8661188751b23c40cce6.jpg)  
 
 **Final Challenge C6: Zendikar's Aid**
 
@@ -315,7 +315,7 @@ As your creatures clash into one another, it's time to go for the throat—to de
 
 This is the final challenge of this quest—if you succeed at it and failed no more than one other challenge, you succeed at this quest. But if you're up for it, there's one more challenge that faces you. Can you defeat it too?
 
-![](http://wizards.com//mtg/images/daily/stf/stf83_pathrazer.jpg)  
+![](https://i.ormos.uk/8f/86/8f86d1381a88dff609144806549dc47e107f60439ad93041e7b1b63c7977688b.jpg)  
 
 **Bonus Challenge C7: A Fragment of Dread Ulamog**
 

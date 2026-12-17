@@ -250,10 +250,10 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20091028000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ball+Lightning)
+*   ![](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)
+*   ![](https://i.ormos.uk/6f/36/6f368c542dab242a49ebb6f6cd35ab0a911284a9a51f901662c4eb82793038e8.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthquake)
+*   ![](https://i.ormos.uk/36/c8/36c88c47a49e83c53d1edde681509c9e3a14e341706506c8b5cfe3442371a0b0.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellspark+Elemental)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellspark+Elemental)
@@ -948,9 +948,9 @@ Sort by:
 
 [Deal Another Hand](https://web.archive.org/web/20091028000000/https://magic.wizards.com/en)
 
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+*   ![](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+*   ![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Crab)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hedron+Crab)
@@ -1172,7 +1172,7 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blightning)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonskull+Summit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+*   ![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maelstrom+Pulse)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)

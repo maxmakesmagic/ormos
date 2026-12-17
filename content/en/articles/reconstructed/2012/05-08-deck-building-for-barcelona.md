@@ -304,7 +304,7 @@ Where [Dissipate](https://web.archive.org/web/20120508000000/http://gatherer.wiz
 
 Even against creature-based decks like Jund, there's plenty to do. Your opponents' [Cavern of Souls](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) won't always be on the right type. If they Cavern to resolve their Huntmasters, that might mean their [Vorapede](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorapede)s or [Wolfir Silverheart](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart)s are plenty counterable. Planeswalkers are also great cards to [Dissipate](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)
+[![](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)](https://web.archive.org/web/20120508000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate)
 
   
 
@@ -814,4 +814,4 @@ Gavin
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_PT_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_PT_LeftOfButton01.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_PT_Button01_Static.jpg)](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_PT_LeftOfButton02.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_PT_Button02_Static.jpg)](https://www.facebook.com/MagicTheGathering/app_319401148097860)
+![](https://i.ormos.uk/4b/34/4b3477822e19593b589e5b93776eca2251bd5b10dd2aa3fe3f96f6bc761eb47d.jpg)![](https://i.ormos.uk/df/61/df611ad0ed336b9565fc635bea15ac9a7a8c6d60e918e58ecd9562515cf816fb.jpg)[![](https://i.ormos.uk/fd/29/fd29e51ccdbbf6d392306cd2be6b28493bcb568103b80358028e249a87361fd5.jpg)](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)![](https://i.ormos.uk/c2/11/c211478485a90976d6470fe44514a141d70db0f304a0af66d0e68c2f8868e84e.jpg)[![](https://i.ormos.uk/27/4d/274dbce7b732de802b903a685361973374479c32b7c2f33826d919021bfc3d19.jpg)](https://www.facebook.com/MagicTheGathering/app_319401148097860)

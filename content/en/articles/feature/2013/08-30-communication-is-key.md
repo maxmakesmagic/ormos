@@ -67,17 +67,17 @@ Unlike in individual events where players must keep their thoughts to themselves
 
 In order to take advantage of their freedom to advise their teammates – players here are spending as much time out of their chairs, as they are in them...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/melissadelia.jpg)  
+![](https://i.ormos.uk/33/b1/33b1f1ec1a913bb9debad04a8e703b2bce1c4a9a78fb24a1b8bbd090f5d9d13b.jpg)  
 *Egashira giving advice to Tom Delia and Melissa DeTora.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/turiangibbons.jpg)  
+![](https://i.ormos.uk/f7/0e/f70e26961ebf56ecd0dd80894fd7f22982dd0a238193ae6ff81522ab3ff70275.jpg)  
 *Mike Turian (left) and Sean Gibbons (right) combining their powers.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/sharpe.jpg)  
+![](https://i.ormos.uk/fc/a6/fca6eb90dda75e067d68e51ebbf041410879b4ebd6640135a473d357fef77942.jpg)  
 *Even with the freedom to give each other advice, Fblthp and Lee Sharpe are still [Totally Lost](https://web.archive.org/web/20130830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totally+Lost).*

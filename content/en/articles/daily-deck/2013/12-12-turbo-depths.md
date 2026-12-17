@@ -188,7 +188,7 @@ Because [Swords to Plowshares](https://web.archive.org/web/20131212000000/https:
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Luis Scott-Vargas](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_luisscottvargas.jpg)**Luis Scott-Vargas**  
+![Luis Scott-Vargas](https://i.ormos.uk/d1/ee/d1eef54981c8c7080b1847ba9b8326a41540131916b71901c1ab48d455f40043.jpg)**Luis Scott-Vargas**  
 [@lsv](https://twitter.com/lsv)  
 [Email Luis](https://web.archive.org/web/20131212000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Luis%20Scott-Vargasamp;amp;headline=%5BTurbo-Depths%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131212000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Luis%20Scott-Vargas)  
   

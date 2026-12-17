@@ -76,7 +76,7 @@ render_recovery:
 
 **[Orzhova, the Church of Deals](https://web.archive.org/web/20090203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhova%2C+the+Church+of+Deals)**
 
-![Orzhova, the Church of Deals](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhova%2C+the+Church+of+Deals)
+![Orzhova, the Church of Deals](https://i.ormos.uk/5b/e0/5be0b22afb2778a0c957cda1d99402135ff2a279b31ec1d6a67fdc38552b2795.jpg)
 
   
 

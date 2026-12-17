@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
 
   
 [Quarterfinal  
@@ -77,7 +77,7 @@ vs.
 Hungary  
 (Team Contructed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
 
   
 [Quarterfinal  
@@ -95,7 +95,7 @@ Croatia
 
 One way of getting a place in the spotlight is simply to keep on winning, and that is the route that Team Scotland has taken throughout the World *Magic* Cup. Top seed of each of their groups in both Team Sealed and Team Constructed, their combined performances over the weekend have them seeded 2nd for the Top 8, meaning that they will be going first in every match until at least the Semifinals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Scotland1.jpg)  
+![](https://i.ormos.uk/55/c7/55c73d11071b95dfa0139e0fbfe3798bf9f4ebece681240cf549db85cc3b24f9.jpg)  
 *Scotland's strong play kept them at the top of seeding on Saturday and brought them into Sunday as the 2nd seed.* 
 
  
@@ -104,7 +104,7 @@ Just to be sure, Stephen Murray and Andrew Morrison were wearing kilts on Sunday
 
 In talking to the team about their matchup against Hungary, the Scots were a little cagey. They knew that team Hungary had gone 3–0 in the constructed pool, and there were a few matchups there with the potential to prove difficult.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/HunScotFlags.jpg)  
+![](https://i.ormos.uk/24/9c/249cd0f223f8b30ca2e75b6dc4744cd218985a5f9a043e91a7f634a18d20a84e.jpg)  
 *Team Hungary and Team Scotland face off in the Quarterfinals of the World *Magic* Cup.* 
 
  
@@ -117,7 +117,7 @@ The Block Constructed match is a virtual Jund mirror, but it is worth pointing o
 
 "Because you were so nice yesterday and let us through to play today, we would like to let you all go first," smiled Gabor Kocsis of Hungary. Without Scotland having gone 3–0 in the Team Sealed, Hungary's 1–2 finish in Sealed Deck would not have been good enough. As it was, Hungary sneaked through Limited on tiebreakers, to then 3–0 Constructed and make the Top 8. As 2nd seed, Scotland was allowed to go first anyway, of course, but the Scots had a good laugh as they shuffled up for Game 1.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Hungary1.jpg)  
+![](https://i.ormos.uk/c4/de/c4de0c62692ccc53d332dd72e5506d6cb33af9145bd3bdee47161a8aedf27c85.jpg)  
 *Hungary struggled a little in Limited, but came back strong in Constructed to earn their berth in the Top 8 on Sunday.* 
 
  
@@ -136,14 +136,14 @@ It didn't seem that the Hungarian was keen on that plan, and used it to block wh
 
 Glied cast a [Phantasmal Image](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image), which was hit by [Mana Leak](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Another came, copying [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and allowing [Tragic Slip](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) to kill off a Spirit token. Murray was unconcerned. He cast an end-of-turn [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to allow a flashed back [Gut Shot](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot), killing the Illusion and setting up attacks to put Glied at 2 life. That [Birthing Pod](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) had done nothing all game thanks to some canny Scots play, and Glied was forced to scoop up his cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/HunScot.jpg)  
+![](https://i.ormos.uk/99/8c/998c5dc40156c61c9437cec008d574f77832fb077e6614de3b10aa6315dede4b.jpg)  
 *Team Hungary and Team Scotland in the Top 8 at the World *Magic* Cup.* 
 
  
 
 In the Modern match, Andy Morrison was taking advantage of Gabor Kocsis's mulligan and smashing in with [Tarmogoyf](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Treetop Village](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), and [Kitchen Finks](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) for a win. It was only Tamas Nagy who was a game up, in the Jund mirror from Block Constructed, where he'd used [Devil's Play](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devil%27s+Play) and [Garruk, the Veil-Cursed](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+the+Veil-Cursed) to lock up the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Scotland2.jpg)  
+![](https://i.ormos.uk/b0/b8/b0b84b1c39278fdeaf8ff6cfee6d820122cde091e0fd1128d75ea3cc02a3c0cf.jpg)  
 *The Scots put their heads together to consider a play.* 
 
  
@@ -162,7 +162,7 @@ While Glied had his [Thragtusk](https://web.archive.org/web/20120819000000/https
 
 Murray played an end-of-turn [Restoration Angel](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), getting a [Gut Shot](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) off his flickered [Augur of Bolas](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas). Glied attacked, then cast [Geralf's Messenger](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger). In response to the trigger, Murray used [Snapcaster Mage](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to flash back [Celestial Purge](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) on the Zombie. This left him tapped out, allowing a [Phyrexian Metamorph](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph) to resolve, copying [Restoration Angel](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), and allowing a flicker on [Thragtusk](https://web.archive.org/web/20120819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Hungary2.jpg)  
+![](https://i.ormos.uk/c5/d9/c5d90d7e956d7d207b195289ca61e8604e18a6eae7aca83688ba5d95573027fe.jpg)  
 *The Hungarians watch the Standard game underway.* 
 
  

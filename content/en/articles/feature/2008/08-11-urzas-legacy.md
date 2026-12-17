@@ -61,7 +61,7 @@ archive_source:
   sha256: 5b10d8e54bf77d4ccd0c75ee038df95efc0ce1266ed0947e0780274f7b81007f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/UL_Logo.jpg)  
+![](https://i.ormos.uk/3c/6b/3c6be100572ff6bc533ea51614e349d2ea9bd7ff7465a7cc1228ebc3bdfb7c68.jpg)  
 
 ### Collector's Highlights
 

@@ -71,7 +71,7 @@ In the last three days, he has been something of a drafting machine, hammering o
 
 Meanwhile, some of the members of the StarCityGames teams had found themselves doing much of their testing in "real life" drafts. Brad Nelson has drafted 50 or so times thus far, along with some online drafts, and feels happy that he is about as prepared as he can be for this draft part of the day. Reid Duke, the reigning *Magic Online* World Champion, has somewhat bizarrely not done a single online *Return to Ravnica* draft... yet. With a big live testing team, Reid has been making the most of a whole mess of drafts using actual cards, though he chuckled a little at the idea of his efforts being rewarded in the weeks and months to come when he is playing online.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/duke_ptrtr.jpg)
+![](https://i.ormos.uk/40/ac/40acd24690782932bcc94789191717e073318df932b53ed6224b719d117f3be7.jpg)
 
 *Surprisingly, Reid Duke has not yet gotten any drafts done with *Return to Ravnica* on* Magic Online *yet. But he's done plenty of prep in real time and is looking forward to putting his skills to use both at the Pro Tour and online in the coming weeks.* 
 

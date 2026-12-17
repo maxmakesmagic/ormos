@@ -108,7 +108,7 @@ The difference between a couple of aces like [Disciple of the Vault](https://web
 
 Because without a big gang of artifacts backing them up?
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Frogmite"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Myr+Enforcer"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite"><img alt="" src="https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer"><img alt="" src="https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -232,9 +232,9 @@ I told Trick that I don't know if I can quite hit "[Who's the Beatdown?](http://
 
 Next Week: The Last Top Decks
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
 
@@ -247,7 +247,7 @@ Next Week: The Last Top Decks
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
-![Mike Flores](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikeflores.jpg)**Mike Flores**  
+![Mike Flores](https://i.ormos.uk/16/05/16053b7b64b9e7e5aa81d46a9f7443e364df99c959f8bc26ce8f2d50e0a65053.jpg)**Mike Flores**  
 [@FiveWithFlores](https://twitter.com/FiveWithFlores)  
 [Email Mike](https://web.archive.org/web/20130711000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20Floresamp;amp;headline=%5BPardon%20the%20Imposition%E2%80%A6%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130711000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20Flores)  

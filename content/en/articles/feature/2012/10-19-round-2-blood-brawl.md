@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm1)
 
   
 [Kenji Tsumura  
@@ -90,7 +90,7 @@ Conley Woods
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
 
   
 [William Jensen  
@@ -105,7 +105,7 @@ Modern is the perfect playground for a brewer the caliber of Conley Woods. Risin
 
 His opponent this round is Ivan Floch, the quietly fearsome two-time Slovakian national champion coming fresh off a Top 4 finish at Grand Prix San Jose last weekend.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r2_floch_woods.jpg)
+![](https://i.ormos.uk/66/ae/66ae1fad8c2050dd36f7a3830c7b9418b70e9abd923e5215c5a784c017ddd317.jpg)
 
 *Ivan Floch and Conley Woods clash in a battle of two different decks featuring two similar colors. Floch's RUG looks to out-tempo opponents, while Woods has chosen the brutally powerful Jund deck.* 
 
@@ -115,7 +115,7 @@ A first-turn [Inquisition of Kozilek](https://web.archive.org/web/20121019000000
 
 Floch tried to stay afloat. Woods was racking up the advantage with his [Dark Confidant](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), grabbing a [Deathrite Shaman](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) and a land over the first couple of turns. Floch used a [Snapcaster Mage](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to recast his [Serum Visions](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), also providing him a blocker to trade with the Messenger on Woods's side.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r2_woods.jpg)
+![](https://i.ormos.uk/2f/15/2f1531a8d4077e5c6227d20976bc61d55cc09abdf288500447ac015f64b40142.jpg)
 
 *Woods has a devastating line-up of creatures to cast in his Jund deck.* 
 
@@ -137,7 +137,7 @@ Needless to say, he was puzzled when Floch gave the creature to him.
 
 "Do you have [Threads of Disloyalty](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty)?" Woods asked as he dropped the creature into play. While Floch didn't have the Threads, he did have a massive haymaker in the form of [Vedalken Shackles](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles). He also had a [Blood Moon](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) to lock Woods down to [Mountain](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s and a lone [Swamp](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). Woods simply used [Lightning Bolt](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to hit Floch before attacking for 3 and casting a [Dark Confidant](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). That was all the attacking Woods was going to get to do. The [Shackles](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shackles) took the Goyf, and Floch used a [Lightning Bolt](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) to kill the Confidant, leaving Woods with no board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r2_floch1.jpg)
+![](https://i.ormos.uk/1d/dd/1ddd5c527aa2bcfb40f36f72ac15bcb6167577de7adac8fa098ddc220c94e498.jpg)
 
 *Floch battles back to leave his opponent short on threats.* 
 

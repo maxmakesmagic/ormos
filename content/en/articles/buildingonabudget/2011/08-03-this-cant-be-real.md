@@ -125,7 +125,7 @@ I wasn't comfortable only playing twelve Illusions in the deck, but I didn't wan
 
 [Summoner's Bane](https://web.archive.org/web/20110803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Bane) is a card that most people have probably forgotten about. I know that I was confused when it showed up on a [Gatherer](https://web.archive.org/web/20110803000000/http://gatherer.wizards.com/Pages/Default.aspx) search for "[Illusion](https://web.archive.org/web/20110803000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&type=+%5Billusion%5D%7C%7Csubtype=+%5Billusion%5D%7C%7Ctext=+%5Billusion%5D&format=%7C%5B%22Standard%22%5D)." This "fixed" [Mystic Snake](https://web.archive.org/web/20110803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) gives us a token that gets pumped by eight cards in our deck. Cards like this will allow the deck to function as an aggro-control strategy. Curving out with a pair of lords and landing this when your opponent tries to play a four-drop is especially brutal.
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
  
 

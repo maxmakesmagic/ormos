@@ -153,7 +153,7 @@ What's the flavor of a mummy? Well, they're desiccated undead that have been emb
 
 Yeah, I think it's safe to say that I've been obsessed with summoning whatever well-read demon it was who lets you cast [Demonic Tutor](https://web.archive.org/web/20110713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor). This illuminated manuscript of a fiend fills your mind with dark thoughts just by his very presence. I think it was during an M12 Sealed playtest that I first saw a [Rune-Scarred Demon](https://web.archive.org/web/20110713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Scarred+Demon) tutor up another [Rune-Scarred Demon](https://web.archive.org/web/20110713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Scarred+Demon) and realized how powerful the creature version of this card would be.
 
-![](http://wizards.com//mtg/images/daily/stf/stf151_break.jpg)  
+![](https://i.ormos.uk/3a/b3/3ab33048328e87b5802160c4b1083775ec5b1c5467db45a1a1fb2cf91f9b3538.jpg)  
 
 That's it for this week—I'll have to get to the tales of the rest of M12's new cards in a future column. I hope you get a chance to bust open some M12 and enjoy the flavorful goodies lying in store there. I think you'll find that our vision of the core set as a sanctuary for the familiar themes of classic fantasy is alive and well.
 
@@ -200,4 +200,4 @@ Thanks for the great question, Fabio!
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_LAUNCH_top_ver1.jpg)[![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_LAUNCH_button_Static.jpg)](https://web.archive.org/web/20110713000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012)![](http://wizards.com//mtg/images/daily/features/M12_ArticleFooter_LAUNCH_BottomRight_ver1.jpg)
+![](https://i.ormos.uk/12/97/12975105668105f72bd7dfb74bf1a93094b1c28f4462d223ef3ceba69cd52630.jpg)[![](https://i.ormos.uk/30/98/3098dfc299ad60b7f21377efdd61c427b70e036a9c05d34acd257ada3537f584.jpg)](https://web.archive.org/web/20110713000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012)![](https://i.ormos.uk/f2/ec/f2eca437b72bec7254656b06f9fabae81ab0c8f8a59cd4f1c82ecca43780858e.jpg)

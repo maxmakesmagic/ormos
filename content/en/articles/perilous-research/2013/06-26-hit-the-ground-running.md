@@ -559,9 +559,9 @@ Knowledge is Power!
   
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
 
@@ -573,7 +573,7 @@ Knowledge is Power!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20130626000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BHit%20the%20Ground%20Running%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130626000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

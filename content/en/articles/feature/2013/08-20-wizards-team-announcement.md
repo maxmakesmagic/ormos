@@ -162,7 +162,7 @@ I dabbled in *Magic* off and on starting with Beta way back in 1994, but *Odysse
 
 [Gifts Ungiven](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) — an extremely powerful, instant-speed tutor with gorgeous art in blue. What's not to like? (Besides the fact that it's banned in Commander.) :(
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts%20Ungiven)](https://web.archive.org/web/20130820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts%20Ungiven)
+[![](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)](https://web.archive.org/web/20130820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts%20Ungiven)
 
 **What format do you consider your "specialty?"**
 
@@ -368,7 +368,7 @@ I picked the game up in 1993 right after it came out, lucky for me. I was in a c
 
 Favorite card ever is probably [Eternal Dragon](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon), mostly due to the handsomeness / intelligence / suaveness level of the human who made it.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal%20Dragon)](https://web.archive.org/web/20130820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Dragon)
+[![](https://i.ormos.uk/df/ff/dfffa845c1601932931a9864c222ea0b94bb9a3b1a83177b6c0563ce3dcf980e.jpg)](https://web.archive.org/web/20130820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal%20Dragon)
 
 **What format do you consider your "specialty?"**
 

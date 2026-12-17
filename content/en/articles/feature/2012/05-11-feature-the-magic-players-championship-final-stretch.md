@@ -65,7 +65,7 @@ With Round 1 of Pro Tour *Avacyn Restored* underway, the hourglass has been upen
 
 Since only sixteen players earn the right to compete in this elite tournament, strict qualifications are imposed to ensure that the only the top players of the season are represented. First, the reigning Player of the Year, the self (and other)-described "luckiest man in *Magic*", Owen Turtenwald, has earned himself a slot in the Players Championship by virtue of simply having an astounding year of *Magic*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/owen.jpg)
+![](https://i.ormos.uk/ed/da/edda1d3060ada5e2195c295a5dc41c5f6e20e5c313e000d81352f8e06d2890ee.jpg)
 
 *Owen Turtenwald earned himself a slot in the Magic: The Gathering Players Championship with his amazing run in the 2011-2012 season.*
 
@@ -73,13 +73,13 @@ At literally every event he played in last year, Turtenwald was a favorite to wi
 
 In addition to the reigning Player of the Year, the winners of both the previous year's World Championships and *Magic* Online Championships are issued invites, going to Jun'ya Iyanaga and Reid "reiderrabbit" Duke respectively after their dominating performances at those events. Next, the individual winners of the Pro Tours for the previous season are issued invites. This year, invites went to Samuele Estratti for winning Pro Tour Philadelphia and Brian Kibler for winning Pro Tour *Dark Ascension*, including a semifinal win over the legendary Jon Finkel in one of the most thrilling matches of *Magic* ever captured on film. Seriously, check it out, it's incredible. The final Pro Tour winner will obviously be decided here this weekend, but it isn't the only slot up for grabs in this event. The points gained (or not gained as the case may be) in this event will decide virtually all of the remaining slots up for grabs here in Barcelona.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/kibler.jpg)
+![](https://i.ormos.uk/2d/15/2d15dac82299aa08633896f4ef5af3f12e12ccb2be87f25c3551c868600a2ceb.jpg)
 
 *Brian Kibler locked up his slot in the Player's Championship with his win at Pro Tour *Dark Ascension*.*
 
 Of the slots available due to Pro Points accumulated, the first group belongs to the regional representatives: the players from each geographic region with the highest number of Pro Points gained throughout the season. Of those slots, only one is locked up as of right now, and that belongs to the Latin American representative Paulo Vitor Damo da Rosa. Currently two points behind the Pro Player co-leaders Brian Kibler and Yuuya Watanabe, and in the stratosphere of *Magic* as he always seems to be, Damo da Rosa has distanced himself not only from any potential challengers from Latin America, but from most other *Magic* players as well. It is no surprise that he is commonly in the discussion of "best *Magic* player in the world" right now. Damo da Rosa is an utter machine, posting a 65% match win percentage at Pro Level events, making nine Pro Tour Top 8s, twelve Grand Prix Top 8s, and one win a piece. He is eligible for the Pro Tour Hall of Fame this year, and is seemingly a lock to make it in on the first ballot.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/pv.jpg)
+![](https://i.ormos.uk/41/21/41219875b7de1a5256bab861a7b04b746366259a0554f59954fe783bf7fceeab.jpg)
 
 *Paul Vitor Damo da Rosa is the only player to have a virtual lock for the Magic Players Championship as a representative of his region.*
 
@@ -98,7 +98,7 @@ For the rest of the regional slots, things get a little muddy. Considering that 
  Craig Wescoe – 37  
  Ben Stark – 33
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/wrapter.jpg)
+![](https://i.ormos.uk/96/df/96dfdf1fad6d8b87d7817f4050382c181dd621c8a9f7af9ddcbbcc8136a20e22.jpg)
 
 *His teammate Luis Scott-Vargas might be ahead right now, but Josh Utter-Leyton is only one point behind in the race to be the North American representative for the Players Championship.*
 
@@ -125,7 +125,7 @@ The top of the North American region is a veritable who's who of American *Magic
  Andrejs Prost – 24  
  Ruben Snijdewind – 24
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/juza.jpg)
+![](https://i.ormos.uk/fd/87/fd878c27a969643d220f48cf8b70ab2f5b9589c47110881cce215412ac1fa0c0.jpg)
 
 *Martin Juza doesn't have his invitation to the Players Championship locked up yet, but going into this event, he is the current Pro Tour Points leader in Europe with 45.*
 
@@ -136,7 +136,7 @@ Europe has a bit more of a break between its top players. The globetrotting Mart
  Shuhei Nakamura – 45  
  Shoota Yasooka – 38
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/yasooka.jpg)
+![](https://i.ormos.uk/5d/32/5d328914d4cbc15ba315c945c240e660fafa398ef3debf7453f2801c852d6e95.jpg)
 
 *Yasooka might have a ways to go to catch up with Yuuya Watanabe in the race for a Players Championship invitation, but the underrated Japanese pro still has a chance if he does well this weekend.*
 

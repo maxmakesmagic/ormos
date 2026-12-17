@@ -61,7 +61,7 @@ archive_source:
   sha256: 192a326489231d8a3be079106c3a94118785f4dfae8b50f44f34c2d0a4bfbe0c
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
 
   
 [Jon Finkel  
@@ -76,7 +76,7 @@ Naoki Shimizu
 Gaudenis Vidugiris  
 (Geists)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf4)
 
   
 [Denniz Rachid  
@@ -89,7 +89,7 @@ Naoki Shimizu took his seat for the Quarterfinals with nervous excitement writte
 
 His opponent is no stranger to the bright lights of the Sunday stage. Gaudenis Vidugiris Top 8'd the last Block Constructed Pro Tour nearly a year ago in Nagoya, losing in the quarterfinals in a tight match against Fabien Thiele. He's looking to improve on that here. He's playing what could very well be the deck of the tournament, the White-Blue-Green deck created for Team SCGBlack by mastermind Sam Black. [Invisible Stalker](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), [Geist of Saint Traft](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), [Wolfir Silverheart](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), [Spectral Flight](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Flight), and [Increasing Savagery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Savagery) give the deck explosive power matched by few decks in the format.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_shimizu_vs_vidugiris.jpg)
+![](https://i.ormos.uk/31/24/31243d11d9c617e564d455538ef472322a2a60ad9e82dc937f34c17129408d41.jpg)
 
 *Naoki Shimizu and Gaudenis Vidugiris have both made their return to the Sunday stage of the Pro Tour.*
 
@@ -121,7 +121,7 @@ They matched openers of [Forest](https://web.archive.org/web/20120513000000/http
 
 Obviously Shimizu was short on action. He played a forest and passed the turn to flip his Villager. Vidugiris dropped [Hinterland Harbor](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinterland+Harbor) and [Geist of Saint Traft](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), and with Shimizu so far behind on cards was happy to trade it away when Shimizu attacked the following turn. Shimizu had no follow-up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_vidugiris.jpg)
+![](https://i.ormos.uk/6b/a2/6ba202e7fbd7cc1f05e74a2d693ac4bbf26da97236de3cd29c1cc5cfa64ece38.jpg)
 
 *Vidugiris presses his advantage, while Shimizu stumbles on a rough hand for the second game.*
 
@@ -171,7 +171,7 @@ Vidugiris led with [Forest](https://web.archive.org/web/20120513000000/https://g
 
 With no fourth land, Vidugiris decided to take to the air, slapping [Spectral Flight](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Flight) on the Avenger and hitting for 5. He played an [Avacyn's Pilgrim](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) and gave it back to Shimizu, who cast a [Restoration Angel](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) before untapping. He played [Pillar of Flame](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame) on the Pilgrim, hit for 4 and cast [Scorned Villager](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorned+Villager).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_shimizu.jpg)
+![](https://i.ormos.uk/1b/92/1b92136c7cc9f692095bf7bc89ccf0d35ae03fe8cdbbf81d10900776afcf2240.jpg)
 
 *Shimizu's [Restoration Angel](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) action makes a close match against Vidugiris a nail-biter as the two players trade blows in the fifth game.* 
 

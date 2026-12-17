@@ -177,7 +177,7 @@ Matthew Burt shared the most detailed description of how it works:
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Knight of the Reliquary" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+the+Reliquary"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Shield of the Oversoul" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+the+Oversoul"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Knight of the Reliquary" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+the+Reliquary"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Shield of the Oversoul" src="https://i.ormos.uk/34/09/3409ba6607915b6f5e2226e0306a7b011190362eba5be55f02b41a6451b17d2c.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 But Matt wasn't alone in sharing this format: Devin Gillogly shared a very different Noble deck:
 

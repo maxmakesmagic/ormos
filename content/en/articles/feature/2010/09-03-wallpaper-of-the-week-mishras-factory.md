@@ -71,6 +71,6 @@ This week's wallpaper features Scott Chou's [Mishra's Factory](https://web.archi
 [2560x1600 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_2560x1600.jpg)  
 [320x480 pixels (iPhone)](http://media.wizards.com/images/magic/daily/wallpapers/wp_mishrasfactory_320x480.jpg)
 
-![Mishra's Factory](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%27s+Factory)
+![Mishra's Factory](https://i.ormos.uk/02/83/0283b1535c3f80b3e678e02095e0d8b381528ac0ab380e2a72fbebaf3d988d98.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

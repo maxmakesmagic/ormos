@@ -377,7 +377,7 @@ But when I looked at the choices of Gods for Commander it wasn't [Thassa, God of
 
 Burn decks—decks that pack every version of [Lightning Bolt](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Lightning Strike](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike) they can—are a classic archetype in **Magic**. Nick's take on Purphoros isn't quite a burn deck but it works similarly, thanks to the God of the Forge's triggered ability. That little bit of text is something that led most of the submissions that came in to be Purphoros-based. There's just something about watching the world burn that plenty of you are on board with. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Strike"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Strike"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -623,7 +623,7 @@ When I think of white-blue Commander decks, I think about "flickering" effects t
 
 Geoff's deck is the Commander equivalent of the Limited version of white-blue, pushing an evasive creature across the battlefield to cut down any enemies. Suiting up [Daxos of Meletis](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daxos+of+Meletis) makes all the sense in the world. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Mantle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Holy+Mantle"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Whispersilk+Cloak"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Mantle"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Holy+Mantle"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak"><img alt="" src="https://i.ormos.uk/29/f0/29f020717d27cb5100feee9c2576da66f4218efd3b200b6846adf869eaebd887.jpg"></a></div></div></td></tr></tbody></table>
 
   
 

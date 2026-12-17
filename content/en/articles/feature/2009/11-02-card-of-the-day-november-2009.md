@@ -61,7 +61,7 @@ archive_source:
   sha256: ece95292cbd89258688036d8f57bd4264e4a5649c9707947b6571f90ad8e8c19
 render_recovery: []
 ---
-![Steamflogger Boss](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steamflogger+Boss)
+![Steamflogger Boss](https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg)
 
 **[Steamflogger Boss](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss)** – *Future Sight* rare. If you're like most people, you probably haven't spent much time looking at the art of [Steamflogger Boss](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss). And that means you've missed something really cool hidden in the art! [This arcana](/en/articles/arcana/2007/05-03-rigger-xs-and-rigger-os) has the scoop.
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Windbrisk Raptor](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Raptor)** – *Shadowmoor* rare. The [Windbrisk Raptor](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Raptor) was concepted as a roc, a giant bird that swoops down on its prey. If you look carefully, you can see a horse by one of its talons. That's a large bird!
 
-![Muraganda Petroglyphs](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Muraganda+Petroglyphs)
+![Muraganda Petroglyphs](https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg)
 
 **[Muraganda Petroglyphs](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs)** – *Future Sight* rare. A petroglyph, as you are no doubt aware, is a carving or line drawing on rock, especially one made by prehistoric people. What does this tell us about the mysterious land of Muraganda? Not much, really. But we do get to see Muraganda itself in the *Planechase* card [Feeding Grounds](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeding+Grounds).
 
@@ -85,7 +85,7 @@ render_recovery: []
 
 **[Winds of Rath](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winds+of+Rath)** – *Tempest* rare. Pro Tour–Los Angeles 1998 was *Tempest* Constructed, which meant that the only "wrath effect" in the format was [Winds of Rath](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winds+of+Rath). This goes a long way toward explaining why the key card in David Price's tournament-winning deck was [Giant Strength](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Strength)!
 
-![Mirrodin's Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
+![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
 **[Mirrodin's Core](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)** – The art of [Mirrodin's Core](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) shows the mycosynth core of the plane of Mirrodin. The core of Mirrodin is also depicted on other cards such as [Mycosynth Lattice](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice), [Mycosynth Golem](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem), and the *Planechase* plane [Panopticon](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panopticon). In the storyline, the plane's core was a sight seen by very few, the hidden lair of the plane's mad warden, [Memnarch](https://web.archive.org/web/20091102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch).
 

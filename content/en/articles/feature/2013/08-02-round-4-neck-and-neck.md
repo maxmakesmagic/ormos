@@ -61,7 +61,7 @@ archive_source:
   sha256: c8c0ebaa716143f5cd638fd69e8dbb707c41bfee8a1985c5b3266606d97bd24a
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/Round1FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/Round1FeatureMatch)
 
   
 [Team China  
@@ -74,7 +74,7 @@ vs.
 Team Ireland  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/Round5FeatureMatch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/Round5FeatureMatch)
 
   
 [Team Australia  
@@ -92,7 +92,7 @@ Their opponents are Team Ireland, with all but David Tuite having some Pro Tour 
 
 Despite their status as relative "underdogs" in this match, Ireland blasted through the **Magic* 2014* Team Sealed rounds unscathed, and have come well prepared for the weekend's Unified Standard rounds. Given that Ireland's best finish in the Worlds team events was 14th in Sydney 2002, when John Larkin was on the team, many in Ireland are closely following their countrymen to see if their spotless record continues to grow in wins.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/r4_austria_ireland.jpg)  
+![](https://i.ormos.uk/e0/f0/e0f09c35798e41b7d1b83492a329b6c797331a3c70e1c0716fd606d31a55ad43.jpg)  
 *Both Austria and Ireland were 3-0 going into the Team Unified Standard rounds. Which team would emerge with a 4-0 record?* 
 
 ### Danninger vs. FitzGerald
@@ -105,7 +105,7 @@ In the second game, FitzGerald had [Farseek](https://web.archive.org/web/2013080
 
 The third game showed the resiliency the new Domri Gruul had against the likes of [Lifebane Zombie](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), when FitzGerald cast the **Magic* 2014* rare and exiled nothing out of Danninger's hand, revealing lands, [Burning Earth](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth), and [Zealous Conscripts](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/r4_austria.jpg)  
+![](https://i.ormos.uk/7c/5f/7c5febc092be02f1b0b11ecd93a4f4066f5ded1d137fa9f42add64d1314602d1.jpg)  
 *Austria's team featured a collection of Pro Tour regulars alongside rookie Manuel Danninger, who was fighting through Unified Standard with his Domri Gruul deck.* 
 
 The enchantment came down on the next turn, somewhat mitigated by FitzGerald's two Swamps. [Zealous Conscripts](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) let Danninger push his opponent from 18 to 9, but Huntmaster the Fells came from the Jund player on the next turn. When Danninger's draw steps going entirely flooded in the last three turns, Austria was caught red-handed, unable to keep the Huntmaster from transforming.
@@ -120,7 +120,7 @@ In Game 2, Garruk made another turn three appearance for Tuite, but this time he
 
 However, the damage was done, and enough cards were drawn. Tuite played out all of his creatures before unleashing [Craterhoof Behemoth](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craterhoof+Behemoth), which proved to be well more than lethal in the second game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/r4_ireland.jpg)  
+![](https://i.ormos.uk/69/dd/69dd57a9cb64f927d86bb976ce99e77069f28e35ea86da41a3693d046ea14ecb.jpg)  
 *Coming off of a 3-0 finish in Team Sealed, Ireland brought with it a very interesting deck in Seat B.* 
 
 The third game had Reitbauer off with a fast start involving [Doomed Traveler](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler), [Gather the Townsfolk](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk), and [Xathrid Necromancer](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer). Tuite however had a third turn [Kalonian Hydra](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Hydra), which grew to an 8/8 when it attacked in. [Orzhov Charm](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm) the turn after dropped Reitbauer to a scant 2 life, but his board was well positioned to survive combat. Attacks from his opponent over two turns knocked the board down to just two zombies on Reitbauer's side and a [Voice of Resurgence](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) on Tuite's side.

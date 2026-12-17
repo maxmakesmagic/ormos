@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Jesper Ejsing's **[Aerie Ouphes](https://web.archive.org/web/20080718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes)** from the *Eventide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1636_pic1_en.jpg)
+![](https://i.ormos.uk/02/f1/02f161dbfa0e4217640e4058ac18f1778cb9dac0b629814217dedb1ef4f8a0e2.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AerieOuphes_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AerieOuphes_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AerieOuphes_800x600.jpg)
 
-![Aerie Ouphes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aerie+Ouphes)
+![Aerie Ouphes](https://i.ormos.uk/8f/0d/8f0da9b17952b0bfbfbc559c3a400a2bad74b2f6d988c626d5c382bb238b6eed.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080718000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

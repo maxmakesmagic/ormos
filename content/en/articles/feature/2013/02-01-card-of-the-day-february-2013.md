@@ -81,11 +81,11 @@ render_recovery: []
 
 **[Edric, Spymaster of Trest](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edric%2C+Spymaster+of+Trest)** – *Commander* rare. In the port city of Trest, nothing escapes Edric's network of spies, thought couriers, and familiars. Even the empress of Kinnesta is wise enough to consult with Edric before she conducts maneuvers along the coast. Yet some say that a secret from his youth, over four centuries ago, still eludes him.
 
-![Experiment Kraj](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+Kraj)
+![Experiment Kraj](https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg)
 
 **[Experiment Kraj](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experiment+Kraj)** – *Dissension* rare. Yesterday, we said that [Momir Vig](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig) had created a "savage, instinct-driven being, based on cytoplastic technology." This is that being!
 
-![Momir Vig, Simic Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momir+Vig%2C+Simic+Visionary)
+![Momir Vig, Simic Visionary](https://i.ormos.uk/12/99/1299234fba08b6075a55b76c23c505087d1ecc9eed8994b80e275f2b7cb6db05.jpg)
 
 **[Momir Vig, Simic Visionary](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momir+Vig%2C+Simic+Visionary)** – *Dissension* rare. Momir Vig was the leader of the Simic Combine in the original *Ravnica* block. As an elvish bionmancer, he oversaw all the work done and determined the general direction Simic scientists took. But he also has his own work: a savage, instinct-driven being, based on cytoplastic technology.
 

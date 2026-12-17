@@ -94,7 +94,7 @@ If you have been following the PTQ results coming into the Tournament Center ove
 
 I talked with the two PT champions about how they came to play **Magic**, win a Pro Tour, and then fight their way back onto it through the PTQ circuit. First up was Osyp, who has been off the Pro Tour for a little over a year since starting a full time job as a marketing analyst, although he is quick to point out that he did not fall off the train due to any atrophy of his skills.
 
-![](http://archive.wizards.com/sideboard/images/ptven03/765.jpg)
+![](https://i.ormos.uk/99/ce/99ceaca14cd7c64fafaa7866613f0037ec358fdd339bfbb8f77182433b4104e8.jpg)
 
 "I never felt like I was bad and fell off the Tour," explained the [Pro Tour–Venice](https://web.archive.org/web/20090320000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptven03) winner. "I fell off the train because I could not go to as many events looking for a job and then starting work. When I fell off I had 19 points and I only went to three events. I just made a conscious decision that I couldn't go to as many events. I don't think you ever stop liking **Magic**. Other things occupy your time and you can't play as much. I have been doing that for over a year now. It is a little more stable."
 
@@ -189,7 +189,7 @@ From there Osyp decided to check the Pro Tour out first hand at [Pro Tour–New 
 
 As any PTQ player can tell you, wanting to be on the Pro Tour and getting there are two very different things. It was not until Osyp began assembling a group of players around him that would become the foundation of Team TOGIT that his luck began to change—although it may not be fair to put it all on luck. 
 
-![](http://archive.wizards.com/sideboard/images/gpphi08/Congrats%20Fabiano.jpg)
+![](https://i.ormos.uk/1e/21/1e218dc93aef3e090d0992495cea46c7c5d977807649e4b17555163a9cafca4b.jpg)
 
 "I tried to make my way by building my own decks. Then one year I met Gerard Fabiano at States and we sort of became friends. He sort of just said, 'Do you want to get together and test?'" said Osyp of the turning point in his PTQ career. "I never got together to test before. I usually just built the deck the morning of the tournament and went there. Gerard invited me over to Russ Harnew's house and we started testing. Then all of a sudden I realized that helped."
 
@@ -203,7 +203,7 @@ They may not have been qualified but they had a secret weapon in Eugene Harvey w
 
 I had a chance to watch Osyp firsthand through that period as he played regularly at Neutral Ground in New York and was always near the top of the standings in the weekly Grudge Match tournaments. His irreverent humor and sarcasm were already well developed at that point, and it was not long before he became a **Magic** celebrity. What was interesting to me throughout that period was despite his irreverence in all other areas Osyp always seemed open to new ideas and players when it came to **Magic**. 
 
-![](http://archive.wizards.com/sideboard/images/worlds05/b_osyp.jpg)
+![](https://i.ormos.uk/2c/6d/2c6db0420fd2cb67f11c9ff21439ceb8adca57b0f027932f55a95cab6154a5f3.jpg)
 
 "You really can't be dismissive," agreed Osyp when I brought this up. "That's the one thing that I learned that takes a lot of time for people. **Magic** players tend to sarcastic and dismissive but you have to take the good with the bad and filter through to find what's good. Otherwise you are going to miss a lot of stuff. Even a bad article can give you a good idea. I read random strategy forums a lot. I soak up a lot of information now—more than I did before—because I don't have a testing group. I have to do more research on my own and that just means that you can't be dismissive."
 
@@ -282,7 +282,7 @@ Block Constructed was a recurring theme throughout our interview. It was the for
 
 Preparation is a topic that reared its head again and again throughout our conversation, and when I mentioned that to Osyp, he once again looked back to when he first saw Zvi playing in Secaucus. 
 
-![](http://wizards.com//magic/images/tournamentcenter/hof/mowshowitz_1.jpg)
+![](https://i.ormos.uk/5e/37/5e3763f918492e096808dac9e46df3f9f7e4f7dbfa672d4bfedaa79a82de2ef5.jpg)
 
 "I remember reading an article that Zvi wrote after making the Top 8 with his [Fluctuator](https://web.archive.org/web/20090320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fluctuator) deck. He said that you could see how that preparation affected a Pro Tour because everyone who played his deck—their success was directly relational to how much they prepared. He prepared the most and made the Top 4. I think he said Gary Wise prepared the next most and he made the Top 16. You could actually see what level of preparation people had put in based on their level in the standings. That really resonated with me in the beginning."
 
@@ -385,7 +385,7 @@ For Osyp one of the exciting aspects of the Pro Tour will be seeing old friends 
 
 The week that Osyp qualified he clashed with another New Jersey PTQ winner in the closing rounds of the Swiss. He and Chris Lachmann were about to draw themselves out of contention when the [PT–San Diego](https://web.archive.org/web/20090320000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptsdg07/welcome) champion conceded to Osyp, who would go on to win. Chris was playing Elves at that tournament and knew that deck was not as dead as many prognosticators believed. Just this past weekend the little green men got him back on the Pro Tour at a 220-person PTQ in Philadelphia. 
 
-![](http://wizards.com//magic/images/tournamentcenter/2007/sd_champs.jpg)
+![](https://i.ormos.uk/2d/40/2d407cd8c4f3d7463f6729c98db9a7142d5d4aa71f043e82e700c3b886a44416.jpg)
 
 Like Osyp, Lachmann had to walk away from the Pro Tour for work reasons in the middle of last season. He took a job in Curaçao that he has only recently returned from, and he immediately thought about requalifying. I spoke with him and he recounted his start in **Magic** as a casual player back in the days of *Ice Age* and throughout middle and high school playing with his friend and co-champion Jake Van Lunen, now the author of Building on a Budget. 
 

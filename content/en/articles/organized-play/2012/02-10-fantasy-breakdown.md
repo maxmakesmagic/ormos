@@ -102,7 +102,7 @@ Weenie creatures were the most popular type here in Honolulu, but the third most
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana%20Leak)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=ManaLeak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=ManaLeak)
 
 As we move from creatures to non-permanents it should surprise no one that the top winner was blue. [Mana Leak](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) took top honors here, and historically has been a popular inclusion at Pro Tours. Even a decade ago during the card's first printing in *Stronghold* you could find pros unable to afford three additional mana for their important spells and placing them in the graveyard instead of on the battlefield. In second place was [Vapor Snag](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag), a card that is a bit surprising. It was a popular "removal" spell for Delver players, explaining its success.
 
@@ -110,7 +110,7 @@ As we move from creatures to non-permanents it should surprise no one that the t
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
+[![](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)
 
 The top sorcery was [Ponder](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), but it played almost the same role as [Gitaxian Probe](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) which came in second. Both helped players smooth out their draws and dig to relevant threats with the tradeoff that [Ponder](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) could dig deeper while [Probe](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Probe) cost less and could give you important information about your opponent's plans.
 
@@ -118,7 +118,7 @@ The top sorcery was [Ponder](https://web.archive.org/web/20120210000000/https://
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion%20Ring)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20120210000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
 
 With all of the creatures running rampant at this Pro Tour it's no surprise that the top enchantment is a removal spell. [Oblivion Ring](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) can fix whatever ails you (unless said ailment is an [Inkmoth Nexus](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) being pumped by [Kessig Wolf Run](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)) and plenty of players here in Hawaii took that medicine in the hopes of winning the championship trophy. [Honor of the Pure](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) was second, useful for pumping Humans and [Spirit](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit)s alike in the White Weenie decks.
 

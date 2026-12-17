@@ -147,7 +147,7 @@ But how early do you take them?
 
 Early in the draft, before you have a clear sense of how heavily into your colors you are, it's worth it to be a bit optimistic about [Tendrils of Corruption](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) and [Seismic Strike](https://web.archive.org/web/20090728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Strike), because even if you don't end up playing much black or red, they are still going to be pretty good.
 
-![Consume Spirit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
+![Consume Spirit](https://i.ormos.uk/43/e1/43e16c5c96ae28727879e04750b92961b669d19748a5d733ee5115a789484327.jpg)
 
   
 
@@ -191,7 +191,7 @@ If you're getting near the second half of pack 2 and your deck is sorely lacking
 
 <table><tbody><tr><td><div><div><img alt="Coral Merfolk" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Coral+Merfolk"></div></div></td><td><div><div><img alt="Runeclaw Bear" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Runeclaw+Bear"></div></div></td></tr></tbody></table>
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
   
 

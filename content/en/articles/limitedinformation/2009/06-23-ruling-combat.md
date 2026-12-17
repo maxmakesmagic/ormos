@@ -83,7 +83,7 @@ render_recovery:
 ---
 Ready or not, the [***Magic** 2010* rules changes](https://web.archive.org/web/20090623000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/42a) go into effect on July 11. The rules changes mean that some cards will get better (toughness enhancing cards like [Kabuto Moth](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) are better now than they used to be, as people have to order blockers before you choose what to pump) and some cards will get worse (cards that are commonly activated after lethal damage was stacked, such as [Mogg Fanatic](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and [Thopter Foundry](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry), take big hits). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kabuto+Moth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thopter+Foundry"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth"><img alt="" src="https://i.ormos.uk/ac/65/ac65930cd9098d83ecf087afeffc310593dce33406d305a605263946a79ddf9c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thopter+Foundry"></a></div></div></td></tr></tbody></table>
 
 But that's just the way **Magic** works: it evolves.
 
@@ -99,7 +99,7 @@ You are playing in a *Shards* / *Conflux* / *Reborn* draft. [***Magic** 2010* ru
 
 **Question #1**
 
-![](http://wizards.com//mtg/images/daily/li/li43_question1.jpg)  
+![](https://i.ormos.uk/91/43/9143f02e3dea3cc39b0de43b8cdbb545ecc947f80ed7679fcadaaf6a126ff419.jpg)  
 
 You're attacking with a [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) that is being blocked by [Canyon Minotaur](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) and [Cylian Elf](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf). You and your opponent are both at 20 life.
 
@@ -131,7 +131,7 @@ Let's move onto the next one!
 
 If your opponent has a [Giant Growth](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) effect, he or she could just block with [Canyon Minotaur](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur), then pump it, never giving you the chance to trade your [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) for a [Cylian Elf](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf) + [Canyon Minotaur](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) (or pump spell). 
 
-![](http://wizards.com//mtg/images/daily/li/li44_detailOne.jpg)  
+![](https://i.ormos.uk/d4/23/d423dc90e865ce3fb29035961804c4cd8994f3a93a35b845a7a15d90845ea527.jpg)  
 
 Taking this into account, the first question that you have to ask yourself in a situation like this is why your opponent would double block.
 
@@ -167,7 +167,7 @@ Before I give my answer to this question, let's take a brief look at Question #2
 
 **Question #2**
 
-![](http://wizards.com//mtg/images/daily/li/li43_question2.jpg)  
+![](https://i.ormos.uk/b5/09/b5096759d83cc27c4952ce629b73cc5747c3760c3252ceef02902e956dd8bf90.jpg)  
 
 You're attacking with a [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar) that is being blocked by [Canyon Minotaur](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) and [Cylian Elf](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf). You and your opponent are both at 20 life.
 
@@ -195,7 +195,7 @@ This might lead your opponent to cast a pump spell, allowing you to destroy him 
 
 But how much risk would your opponent actually be taking?
 
-![](http://wizards.com//mtg/images/daily/li/li44_detailTwo.jpg)  
+![](https://i.ormos.uk/dd/a1/dda1f10123442192f05371b74a1a04b21b2edd7d32afa3b178a9b9194d1d4b5c.jpg)  
 
 Assuming neither your opponent nor you do anything, then your opponent is going to get two-for-oned. That's guaranteed.
 
@@ -211,7 +211,7 @@ If, on the other hand, I'm playing against someone I do know, then I'll mix it u
 
 **Question #3**
 
-![](http://wizards.com//mtg/images/daily/li/li43_question3.jpg)  
+![](https://i.ormos.uk/1a/c6/1ac632da2dda65c29e57ca6f077e3a27b4152552d96f67c8202c3bfc0c8661db.jpg)  
 
 You're being attacked by [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar). You are at 5 life and your opponent is at 28.
 
@@ -237,13 +237,13 @@ If your deck does have a fourth basic land type in it, then I would block with t
 
 If your deck does not have a fourth basic land type in it, then I would once again single block with [Canyon Minotaur](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) and [Sigil Blessing](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+Blessing) it before damage resolves. In this scenario you have a wealth of pump spells, so you can afford to risk getting two-for-oned (not that you have much of a choice in the matter), but you can't afford to put both of your creatures at risk. 
 
-![](http://wizards.com//mtg/images/daily/li/li44_equation.jpg)  
+![](https://i.ormos.uk/2e/f4/2ef43cd1bad7ff14541a32f462d88c11ee4ad84ccd02a16d1bc7fed9448fbbb7.jpg)  
 
 It's better to cast [Sigil Blessing](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+Blessing) than [Might of Alara](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Alara) in this scenario because you might draw a land and need to cast both [Might of Alara](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Alara) and [Gleam of Resistance](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleam+of+Resistance) in a single turn. 
 
 **Question #4**
 
-![](http://wizards.com//mtg/images/daily/li/li43_question4.jpg)  
+![](https://i.ormos.uk/17/13/17135c0197dfbe15f06d2b059c6cae9b207cc06e063ec9bf66c605b6057753d4.jpg)  
 
 You're being attacked by [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar). You are at 5 life and your opponent is at 28.
 
@@ -265,13 +265,13 @@ We're struggling in this scenario. We don't have much life, and we don't really 
 
   
   
-![](http://wizards.com//mtg/images/daily/li/li44_detailThree.jpg)  
+![](https://i.ormos.uk/33/90/339039ccb28a248afbdffd156de835c463b902a4ebc424572ddecc43285f6d19.jpg)  
 
 If our opponent has something to put us further behind, we'll have some shot at staying in the game thanks to our [Cylian Elf](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Elf) and whatever our draw steps might bring us. But if our opponent does not have anything, and we are able to trade our [Sigil Blessing](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+Blessing) for our opponent's [Woolly Thoctar](https://web.archive.org/web/20090623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar), then we might suddenly find ourselves ahead in a game that we were monstrously behind in only moments before.
 
 What Do these Questions Teach Us?
 
-![](http://wizards.com//mtg/images/daily/li/li44_m10Pack.jpg)
+![](https://i.ormos.uk/09/d5/09d5ba5c43a815763c71933803fc474667457a604cb9921853535b8af1ab2e2c.jpg)
 
 Questions #1 and #2 are endlessly complex and interesting questions that don't really have definite answers to them. There are so many additional levels that I could take my analysis of these scenarios, but I have to save them for another day. I would encourage people to continue discussions about these questions (or questions like them) in the forums. There's a lot going on here.
 

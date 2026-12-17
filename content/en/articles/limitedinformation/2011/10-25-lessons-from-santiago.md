@@ -163,7 +163,7 @@ While some of these questions may have very straightforward solutions to them on
 
 But just because [Typhoid Rats](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats) isn't the flashiest card doesn't mean that it isn't important. It can punch in a few points of damage early and it give you something to do with your mana while you're pulling ahead on cards with things like [Forbidden Alchemy](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Alchemy) and [Think Twice](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice).
 
-<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Forbidden Alchemy" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Forbidden+Alchemy"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Think Twice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Think+Twice"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Forbidden Alchemy" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Forbidden+Alchemy"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Think Twice" src="https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
 
 If you don't have cheap defensive cards such as [Typhoid Rats](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Typhoid+Rats) or [Sensory Deprivation](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensory+Deprivation) in your blue-black control deck, you're going to get overrun by players with aggressive decks.
 
@@ -179,7 +179,7 @@ Juza, fully aware of the fact that Pinto had a [Bloodline Keeper](https://web.ar
 
 Juza played a second [Island](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) on his third turn and passed the turn to Pinto with all of his mana up. Pinto then played his fourth land, and seeing that Juza was clearly representing [Dissipate](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate), decided not to cast the [Bloodline Keeper](https://web.archive.org/web/20111025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodline+Keeper) in his hand—instead playing a spell that was in no way essential to his game plan.
 
-![Dissipate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
+![Dissipate](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)
 
  
 

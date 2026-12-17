@@ -69,4 +69,4 @@ It's Timmy Week, so what could be more appropriate? This week's desktop wallpape
 [Widescreen (2560x1600 pixels)](https://i.ormos.uk/ac/c6/acc6b272f6ea4f9143d47e901810d3199426a10a112e33f5521bc321db6d14bc.jpg)  
 [iPhone (320x480 pixels)](https://i.ormos.uk/6b/98/6b98689ef0fa1a6f9fe4639a8b247d09b130a2c6461ec13d15bb4495b61282c1.jpg)
 
-![Timmy, Power Gamer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timmy%2C+Power+Gamer)
+![Timmy, Power Gamer](https://i.ormos.uk/42/6e/426e1ead300fc18957f8a6e419282dec8c620cf0c613d7a74accddd457c95031.jpg)

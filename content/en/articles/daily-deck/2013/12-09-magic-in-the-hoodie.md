@@ -68,7 +68,7 @@ Something else we wanted to mention: if you order $50 or more on [MTGMerch.com](
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Mike McArtor](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_mikemcartor.jpg)**Mike McArtor**  
+![Mike McArtor](https://i.ormos.uk/a8/00/a8004e42f8987318384cfc633ceb2317f018391e9e35cd2a330d6f9a40fa39c9.jpg)**Mike McArtor**  
 [@MKMEdits](https://twitter.com/MKMEdits)  
 [Email Mike](https://web.archive.org/web/20131209000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Mike%20McArtoramp;headline=%5BMagic%20in%20the%20Hood%E2%80%A6%20ie%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131209000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20McArtor)  

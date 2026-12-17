@@ -125,7 +125,7 @@ Most of the players here this weekend should be aware of this by now, but let th
   
   
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second%20Sunrise)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second%20Sunrise)
+[![](https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second%20Sunrise)
 
 *We saw Second Sunrise win a number of games for Stanislav Cifka this weekend that seemed nearly impossible for the Pro Tour Return to Ravnica champion to win. For that, we rank Second Sunrise as the number one card from the Pro Tour.*
 

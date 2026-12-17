@@ -73,7 +73,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/sf/sf35_fieldGuide.jpg)
+![](https://i.ormos.uk/85/5f/855f198c738596388392b7cba3fcc268b341e3f33c96ad0b8dd35d35144fa644.jpg)
 
 O*h, hello! Thanks for joining me.*
 
@@ -87,7 +87,7 @@ O*h, hello! Thanks for joining me.*
 
   
   
-![](http://wizards.com//mtg/images/daily/sf/sf35_woollythoctar.jpg)  
+![](https://i.ormos.uk/0c/26/0c26536ada6a01e765ad11e6eb83a0cf87bb989872af295809ac3132b3976a5e.jpg)  
 
 *Gorgeous! What a handsome specimen. Don't get too close, though—those tusks are sharp!*
 
@@ -95,13 +95,13 @@ O*h, hello! Thanks for joining me.*
 
 *All right, big fellow. Easy there. We're moving on now.*
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_thoctarless.jpg)  
+![](https://i.ormos.uk/a3/db/a3dba22503de6dd887f2a61ae9d2e81c358b61a8da09096f66e3eaac4d81b9f6.jpg)  
 
 *This is our lucky day! I know, it looks like an ordinary cave. But caves like this one are often home to the most elusive members of the thoctar family. And if we're very, very lucky—*
 
 *—ah yes! There we are!*
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_thoctarFilled.jpg)  
+![](https://i.ormos.uk/37/8a/378ace079bc8c5a33b55769589c6147673cf2debe1f1d5051c34a7af12aedd86.jpg)  
 
 *Doesn't this beauty look angry! And with reason—*no one *should* ever *get this close to a dangerous wild thoctar.*
 
@@ -109,7 +109,7 @@ O*h, hello! Thanks for joining me.*
 
 *Moving on, you'll notice the jungle here is getting a bit thicker and darker. Likely we're headed into what used to be Jund. But with the former shards now rejoined as the plane of Alara, animals—and people—from any of the five shards might be found just about anywhere.* 
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_h0c4szc3sj.jpg)  
+![](https://i.ormos.uk/d6/d1/d6d1c030c3ab111bf11a05a3dc4eba2d8bee69419a5ac014e6d3b49c19533886.jpg)  
 
 *Shhhh—Hear that?*
 
@@ -117,7 +117,7 @@ O*h, hello! Thanks for joining me.*
 
 *Now ... now it sounds like something's moving around. There's some kind of scuffle, goblins maybe, and—screaming? Lots and lots of ... screaming. Oh ... dear.*
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_1uywx7x6kw.jpg)  
+![](https://i.ormos.uk/6a/68/6a68fe24cb637a8c076171ed128d470356423d3e8fc1f6c6157cfb42ab9f116d.jpg)  
 
 *Yes! This is it! This is our new species! And what a lovely creature she is, too.*
 
@@ -127,7 +127,7 @@ O*h, hello! Thanks for joining me.*
 
 Well, that was educational, wasn't it? Let's see what all the fuss was about!
 
-![](http://wizards.com//mtg/images/tcg/products/alarareborn/b0ct3qshcw_EN.jpg)  
+![](https://i.ormos.uk/ec/24/ec241a43eae2460ba79301f2f061901b4602b36270dd7465da74a16cbba64eee.jpg)  
 
 That ... is ... bonkers. Now, it's not the biggest creature in *Alara Reborn* by a long shot—at least, not to begin with. Having seen [Scavenger Drake](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenger+Drake)s attack for 30, I can certainly attest that this sort of ability can make a creature absolutely huge.
 
@@ -147,7 +147,7 @@ As it turns out, when you combine this ...
 
 ... you get something that acts more like ... this:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)
+[![](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)
 
   
 
@@ -159,11 +159,11 @@ Given that it deals with +1/+1 counters and creatures going to the graveyard, De
 
 In terms of flavor, Deathbringer Thoctar spans all three of the former shards that feature red mana—it's a thoctar from Naya that got zombified in (or by mages from) Grixis and now prowls what was once Jund.
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_shardsCross.jpg)  
+![](https://i.ormos.uk/14/77/1477dadab9b8e4cbccfed78635e031dbb25eeadcd428b1ae44f43e671708d6c1.jpg)  
 
 In terms of mechanics, it's a one-beast wrecking crew that will dominate just about any table. Dragon Broodmother, from last week, changes the shape of a multiplayer game by spitting out an army. Deathbringer Thoctar will change the course of the game by *killing* armies. As soon as there's even one counter on this thing, the massacre begins. Pesky 1/1s got you down? Pew pew pew! Creatures hitting the graveyard en masse anyway? Nom nom nom. Plenty of counters, but nothing that needs killing? *Clonk*, take 12.
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_alaCarte.jpg)
+![](https://i.ormos.uk/73/88/7388a0a23cdc43faf5e0342b2a2be0f72b681b2d2888747ac609b6a0a9306ee4.jpg)
 
 Beyond those basic musings, here are a couple different angles that come to mind with Deathbringer Thoctar.
 
@@ -173,11 +173,11 @@ Have a deck with red and black mana in it? Odds are Deathbringer Thoctar would b
 
 Case Study #2: Sacrifices Must Be Made
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_pilesOfCards1.jpg)  
+![](https://i.ormos.uk/b1/b8/b1b87ecf0f8a273a6221d45288df7de09dd6b4c00f78725a94ee114523bde931.jpg)  
 
 In this scenario, you stock your deck with lots of cards that make sure lots of creatures are going to the graveyard. That could mean effects such as [Barter in Blood](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood), [Death Cloud](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud), [Grave Pact](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact), [Fleshbag Marauder](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder), or [Malfegor](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) that force everyone to sacrifice creatures. It probably also means other ways of sacrificing creatures—[Nantuko Husk](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) or its relatives, perhaps [Fallen Ideal](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Ideal) for the Thoctar itself, [Plagued Rusalka](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka), or maybe something old school like [Goblin Bombardment](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment) or [Tooth and Claw](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Claw). [Greater Gargadon](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) is a monster in its own right, and something like [Carrion Feeder](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder) or [Scarland Thrinax](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarland+Thrinax) could be an additional hook for a +1/+1 counter theme—as could devour creatures, of course.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nantuko+Husk"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Bombardment"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk"><img alt="" src="https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Bombardment"></a></div></div></td></tr></tbody></table>
 
 In this scenario, you'll probably also want plenty of creatures to sacrifice, so [Genesis Chamber](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber), [Mogg War Marshal](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal), [Goblin Assault](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Assault), and other token generators such as [Sek'Kuar, Deathkeeper](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sek%27Kuar%2C+Deathkeeper) and [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ib+Halfheart%2C+Goblin+Tactician) start to look pretty good (just as they did last week; in fact, with a dash of black, last week's deck would love to bring in Deathbringer Thoctar).
 
@@ -187,7 +187,7 @@ In this scenario, you'll probably also want plenty of creatures to sacrifice, so
 
 Case Study #3: Tireless Tribal
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_grixisDTCross.jpg)  
+![](https://i.ormos.uk/12/e2/12e2ec76f89f5946cbe8f549cac74bcd8f8c107b8e5a27c8ec17c6a777229304.jpg)  
 
 Deathbringer Thoctar is a Zombie. This is a great creature type to have, especially on a creature that wants things to die. [Boneknitter](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boneknitter) can keep the zombie thoctar from getting dead, and [Gravespawn Sovereign](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravespawn+Sovereign) can make sure it doesn't stay that way. [Undead Warchief](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Warchief) makes it cheaper and bigger, which really can't be bad, and [Noxious Ghoul](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul) finds a kindred spirit in its quest to kill everybody.
 
@@ -207,7 +207,7 @@ Weirdly, I can think of a few other tribal decks that would happily welcome Deat
 
 Case Study #4: Count on Counters
 
-![](http://wizards.com//mtg/images/daily/sf/sf35_countersCross.jpg)  
+![](https://i.ormos.uk/12/72/12724d5ba81dfdff8768c11461e5f787c3c04eef09a9dffe420ae4dac0be878f.jpg)  
 
 If you want, and particularly if you're willing to stretch to other colors, you can really go nuts with the +1/+1 counters. [Doubling Season](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) once again goes great here, letting you "get ahead" on counters, as does [Gilder Bairn](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn). One-shot counter sources like [Hunting Triad](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad) and [Shape of the Wiitigo](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shape+of+the+Wiitigo) can give you a burst of damage output, and repeatable effects like [Cradle of Vitality](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cradle+of+Vitality) or [Shambling Shell](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) can help you build up over time. (For fun with [Cradle of Vitality](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cradle+of+Vitality), try giving your Thoctar lifelink somehow.)
 
@@ -219,7 +219,7 @@ Unlike its robot predecessor [Triskelion](https://web.archive.org/web/2009042100
 
 [Forgotten Ancient](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) is absolutely awesome in conjunction with Deathbringer Thoctar, and [Vigor](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor), weirdly, allows Deathbringer Thoctar to "donate" counters to any of your other creatures or go infinite with [Doubling Season](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season). (Remove a counter to damage itself, which instead puts a counter on it, which instead puts two counters on it. Whee!)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Forgotten+Ancient"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vigor"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient"><img alt="" src="https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vigor"></a></div></div></td></tr></tbody></table>
 
 Speaking of infinite—and with the understanding that we are getting into territory where you may get four-letter words rather than accolades—Deathbringer Thoctar can step in for [Triskelion](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) in pairing with [Mephidross Vampire](https://web.archive.org/web/20090421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mephidross+Vampire). Every time the Thoctar (or Trike) deals damage, it gets a counter, so it can deal more damage ... repeat until everyone is dead.
 
@@ -231,4 +231,4 @@ I'll be gunslinging at the Seattle Prerelease (which—Seattleites take note—i
 
 Above all, have fun!
 
-[![](http://wizards.com//mtg/images/daily/ads/ARB_ArticleBanner_Pre2.jpg)](https://web.archive.org/web/20090421000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/b9/2c/b92ccb9ba6888cf71f17ee503bab119e86bfe1f710c1e2857e344fdf9d5c5dfe.jpg)](https://web.archive.org/web/20090421000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

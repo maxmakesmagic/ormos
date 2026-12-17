@@ -156,7 +156,7 @@ Vulnerability is a powerful thing. Commander's high starting life total is meant
 
 It's easy to think of blue as just [Counterspell](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s. Commander has access to all of the best ways blue can stop spells cold, and when you see Islands on the battlefield you can usually count on it. I once made [a mono-blue Commander deck](https://web.archive.org/web/20131212000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/170) around [Sakashima the Impostor](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor) that specifically eschewed countermagic for copy and steal effects. Marshall's idea is a sound one from everything I've played, and cards like [Rite of Replication](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) can certainly bring you up to speed in a moment's notice. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sakashima+the+Impostor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rite+of+Replication"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor"><img alt="" src="https://i.ormos.uk/5f/9d/5f9d8d0d1ebc25af972a7127ff755b644c948172267aa35225f1b229e864f282.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rite+of+Replication"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -222,9 +222,9 @@ Enjoy the break and see you in the new year!
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131212000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131212000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 

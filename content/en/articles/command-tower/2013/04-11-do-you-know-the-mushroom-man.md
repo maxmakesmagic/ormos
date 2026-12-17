@@ -225,7 +225,7 @@ In a different way, there are several strong creatures in their own right that w
 *   [Spiritmonger](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger)
 *   [Yeva, Nature's Herald](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yeva%2C+Nature%27s+Herald)
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Yeva, Nature's Herald" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Yeva%2C+Nature%27s+Herald"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chameleon Colossus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chameleon+Colossus"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Yeva, Nature's Herald" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Yeva%2C+Nature%27s+Herald"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chameleon Colossus" src="https://i.ormos.uk/bf/16/bf1637adaf7db7923936c4a498364d744df3021d518f2187283c3409de43ba6a.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 All three of these are efficient from a scavenge perspective, but they come with other abilities as well. Yeva makes half your deck instantly faster, while the Colossus and [Spiritmonger](https://web.archive.org/web/20130411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) become fatties far too quickly for most opponents to handle.
 

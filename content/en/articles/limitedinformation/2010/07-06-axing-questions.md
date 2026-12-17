@@ -183,4 +183,4 @@ This weekend I'll be in West Chester, PA taking on all challengers at the [Gray 
 
 Oh, and if you do end up playing a Warlord's Axe, be sure to axe your opponent some tough questions.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PrereleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/60/c8/60c852c400d9fbe775708fbd01d92e843e51c781c01d7375f2d78c82ab1446f3.jpg)](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)

@@ -133,7 +133,7 @@ My blue deck was filled big fliers like [Ephemeron](https://web.archive.org/web/
 
 My white deck was a [Preacher](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preacher) / [Worthy Cause](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worthy+Cause) deck and also had four each of [Archangel](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel) and [Serra Angel](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) as well as [Herald of Serra](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Serra). Again, **Magic** R&D—take heart that all of those references you make to old cards really, really work on susceptible people like me. [Herald of Serra](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herald+of+Serra) was not a good card, but I played four of it anyway just because I loved the idea of a Serra-themed Angel army. 
 
-<table><tbody><tr><td><div><div><img alt="Preacher" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Preacher"></div></div></td><td><div><div><img alt="Worthy Cause" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worthy+Cause"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Preacher" src="https://i.ormos.uk/5b/bd/5bbd62970f6e7581bddaa02450078455d3d22314d4305a124adf8673d664c902.jpg"></div></div></td><td><div><div><img alt="Worthy Cause" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worthy+Cause"></div></div></td></tr></tbody></table>
 
 Four years later you could have named a card Yawgmoth's Sengir Sliver and I probably wouldn't have played it unless Pat Sullivan told me it was a strictly better version of [Ancestral Recall](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). Designers have a small window to work this particular sort of magic on a new player before he or she wises up and fills every deck with [Sensei's Divining Top](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s.
 
@@ -177,7 +177,7 @@ It was a dark age. The tournaments held infrequently at my local store were call
 
 I went where any sane person would go if they wanted to learn to stomp on others: the Internet. There, I armed myself with the tools necessary to ruin the fun for everyone but myself. The deck that got me started in being unfair was ProsBloom as played by Hall of Famer Mike Long. I found it by searching tournament report archives, where in between stories of extra [Muscle Sliver](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver)s and enthusiastic dudes gushing about [Demonic Consultation](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) I lived vicariously through each first person account. The first thing I did was crib the best Standard deck out there, and in learning to play it, I made a wonderful discovery that many players make and revel in: a deck is like a piano. You can fumble around with it, or you can learn to play it well. And if you learn to play it well, it's exponentially more fun.
 
-![Cadaverous Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cadaverous+Bloom)
+![Cadaverous Bloom](https://i.ormos.uk/75/4b/754b66e5dc194039b02d9416ad1004b46535a8b364f3be1fd00dcc94921644ed.jpg)
 
   
 
@@ -287,7 +287,7 @@ I think it was probably 2004 or 2005 before I resigned myself to waving at the g
 
 Back to 2003. My first attempt at really contributing to **Magic: The Gathering** design was a flavor text submission for [Crucible of Worlds](https://web.archive.org/web/20091123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) during the "You Make The Card 2" design contest. It made the short list of votable choices but ultimately did not win. I was stung, because I thought it was really good. I logged back onto **Magic Online** and forgot about it, telling myself that taking down another 8-4 was more important than getting some silly text published.
 
-![Crucible of Worlds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
+![Crucible of Worlds](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)
 
   
 

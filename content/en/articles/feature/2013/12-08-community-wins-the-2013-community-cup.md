@@ -67,7 +67,7 @@ The formats for the Community Cup included:
 
 There's [more Community Cup 2013 coverage](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/welcome) over on the Daily MTG.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mtgoccup13/closing.jpg)
+![](https://i.ormos.uk/cb/7e/cb7e7ac1bd15e6291ddebc6f0047609a0934e0a20377e03fb240b4b1e161d12f.jpg)
 
 Congratulations to the Community on their victory! The combined efforts of the Community Team and community players who took part in events against Wizards participants in **Magic Online** earned every **Magic Online** player who logged in during the Community Cup between Friday, August 30, at 10 AM PDT and Saturday, August 31, at 7 PM PDT, a premium foil Sliver Queen promo card and a Rakdos Cackler Friday Night **Magic** promo card!
 
@@ -77,7 +77,7 @@ Congratulations to the Community on their victory! The combined efforts of the C
 
 Join in for the R&D Challenge This Friday, September 6
 
-Think you can beat Magic R&D at their own game? Well now is your chance to find out, and have a chance to win a **Magic Online** *From the Vault: Twenty.* Next Friday, September 6, bring your best Modern deck and see what happens. Play against current and former R&D members, including: ![](http://archive.wizards.com/mtg/images/digital/magiconline/img_package_ftv20.png)
+Think you can beat Magic R&D at their own game? Well now is your chance to find out, and have a chance to win a **Magic Online** *From the Vault: Twenty.* Next Friday, September 6, bring your best Modern deck and see what happens. Play against current and former R&D members, including: ![](https://i.ormos.uk/f4/f9/f4f924969fcfcfeb71a2087fd386fae5d491345041b2be56d1daa05838cc05d5.png)
 
 *   Ian Duke
 *   Tom LaPille
@@ -107,7 +107,7 @@ Note: **Magic** R&D members are not eligible to win prizes, but their matches wi
 
 Entry to the event is either 15 Event Tickets, OR 6 Event Tickets and 15 Phantom Points. If any event fails to fill 64 seats, refunds will be fulfilled within two business days.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/card-MOCS-sn10-promo-undergroundsea.png)
+![](https://i.ormos.uk/98/5c/985c99b44d2ee4f9afe91adf8697eea648b184ed8840bb8150b330841bd1b58e.png)
 
 Prizes:  
  1st: 300 Phantom Points, 1 *From the Vault: Twenty,* 6 Qualifier Points  
@@ -122,7 +122,7 @@ Starting September 4 and until October 2, all Qualifier Points earned go towards
 
 *Duel Decks: Heroes vs. Monsters* Arrives This Friday!
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/img_package_ddl.png)It's almost here! *Duel Decks: Heroes vs. Monsters* offers a glimpse into our upcoming new setting of Theros, a **Magic** view of the tropes and concepts of Greek mythology.  
+![](https://i.ormos.uk/e6/53/e653dbe5704fa3c07daf4a519b9d0b9fa4c88b71b5d20083de0802487a759608.png)It's almost here! *Duel Decks: Heroes vs. Monsters* offers a glimpse into our upcoming new setting of Theros, a **Magic** view of the tropes and concepts of Greek mythology.  
   
 
 Get the [scoop on the new Duel Decks](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261) coming out Friday, September 6, 2013.

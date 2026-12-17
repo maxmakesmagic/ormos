@@ -174,7 +174,7 @@ Unfortunately, she really doesn't fit this deck's low-mana, speed-focused game p
 
 Bam! This is one of the key new cards in the deck. With all of the Auras you have access to in this strategy, Armor can quickly provide titanic—and lethal—bonuses. They only get better in multiples, so four copies it is!
 
-![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
 [Rancor](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) is in an elite class of Auras that are good enough to play on their own. For only a single mana, +2/+0 and trample is a gigantic boost—and it comes back when it goes to the graveyard. It's a fantastic fit for the deck, and a card I definitely want to keep all four of. 
 
@@ -302,7 +302,7 @@ With all of that said, here's where the deck ended up:
 
 The sideboard for something like this is extremely metagame dependant, but if you're running into trouble with removal or board sweepers I would recommend [Rootborn Defenses](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootborn+Defenses) and some countermagic like [Dispel](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) or potentially [Negate](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate). If you can just protect your [Fencing Ace](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fencing+Ace), you're usually set up to kill fairly easily. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Dispel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dispel"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Dispel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dispel"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Against decks with a lot of creatures, and especially tokens, [Detention Sphere](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) makes for a solid removal spell that also kicks up your [Ethereal Armor](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor)s. If you find you need to go bigger, [Sigarda, Host of Herons](https://web.archive.org/web/20121023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigarda%2C+Host+of+Herons) is worth considering as a sideboard finisher. 
 

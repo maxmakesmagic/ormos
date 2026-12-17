@@ -80,7 +80,7 @@ render_recovery: []
 ![](https://i.ormos.uk/91/c4/91c4b174b553d30abfe0c59df28cc0fc8a30e1f310f886dce69bde03533df665.jpg)  
  **[Black Lotus](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)** – MTGO Holiday Cube. You can play [Black Lotus](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) on **Magic Online** starting on December 19 by participating in the Holiday Cube ([more details](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/11272012d)). And you can get a wallpaper of the great new art in [today's Arcana](https://web.archive.org/web/20121203000000/https://magic.wizards.com/en/articles/archive/wallpaper-day-black-lotus-2012-12-17)! 
 
-![Tsabo Tavoc](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tsabo+Tavoc)
+![Tsabo Tavoc](https://i.ormos.uk/b3/e0/b3e02c11da9f1818b37ca56138caf5ac5c19408e888edd06066d2755970b0f11.jpg)
 
  **[Tsabo Tavoc](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc)** – *Invasion* rare. In the storyline, [Tsabo Tavoc](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc) gets killed by [Gerrard Capashen](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26793). That doesn't work perfectly in card form, because [Tsabo Tavoc](https://web.archive.org/web/20121203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc) is pretty good at fighting other Legendary Creatures.
 

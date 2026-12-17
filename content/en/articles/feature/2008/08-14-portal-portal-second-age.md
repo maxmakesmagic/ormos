@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](https://media.magic.wizards.com/image_legacy_migration/magic/starter/portal/images/Portal_II_Mockup.gif)  
+![](https://i.ormos.uk/19/84/19845731846c9ddfe70b71ce557287aaf9d1980b5900ed3f0a2f4648c554a695.gif)  
 
 P*ortal* and *Portal The Second Age* where the first two releases of the **Magic: The Gathering** introductory level game set. The latest release of this product is now called *Starter*. 
 

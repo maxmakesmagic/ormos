@@ -65,7 +65,7 @@ One of the problems with doing metagame analyses on Eternal formats is the sheer
 
 To help me wade through these so called "pillars" of Vintage, I enlisted the help of one of the most prolific Vintage strategy writers on the planet, the 2007 Vintage Champion, Stephen Menendian. Menendian literally wrote the book on Vintage, compiling years of writings on the history of Vintage into a published compilation about the history of *Magic*'s oldest format.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/menendian_pillars.jpg)
+![](https://i.ormos.uk/bf/99/bf99ac2094508b1f17a81d4da2ca026311ed1d68ee53b7945dfc5741cfa5ccf5.jpg)
 
   
 *Stephen Menendian* 

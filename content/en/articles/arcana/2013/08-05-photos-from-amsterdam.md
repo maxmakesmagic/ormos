@@ -73,7 +73,7 @@ render_recovery: []
 ---
 What an awesome week last week was. Five days of **Magic** from Amsterdam, the Netherlands, culminating on Sunday with the crowning of Team France as the World **Magic** Cup Champion, and Shahar Shenhar as the new World Champion.
 
-![](http://staging.wizards.com/mtg/images/daily/events/wmc13/trophy.jpg) 
+![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg) 
 
   
  ![](http://media.wizards.com/images/magic/daily/arcana/arc1291_craiggibson.jpg)

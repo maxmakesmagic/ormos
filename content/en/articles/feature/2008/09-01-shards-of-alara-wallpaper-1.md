@@ -68,10 +68,10 @@ Coming September 3rd!
 ### Shards of Alara Wallpaper 1
 
 [![Wallpaper](https://i.ormos.uk/64/cc/64cccf3383333810b2713c4f27b03706d2dc00e2fe5c26ad84b8033fc7154365.jpg)  
- 800x600](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_tfm8wyz3_800x600.jpg)
+ 800x600](https://i.ormos.uk/26/aa/26aa6a54bb893b881607f051023ac51b38fe5f40613e8c8e253ebe7a20dc9eb5.jpg)
 
 [![Wallpaper](https://i.ormos.uk/f4/f7/f4f765a57cb8ff64f3e949f554a4d976de7db1fd3eef50f85955a5f18751d4fa.jpg)  
- 1024x768](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_tfm8wyz3_1024x768.jpg)
+ 1024x768](https://i.ormos.uk/76/92/769245234a8d686710019697780d783ca651af0bc007085eb8e8aa42a9ccf0a0.jpg)
 
 [![Wallpaper](https://i.ormos.uk/b7/c6/b7c692e39f7cb1cb84baeb0ca74f29a44d820b167b46af65ea96c5640e7d9fe9.jpg)  
- 1280x1024](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/ALA_tfm8wyz3_1280x1024.jpg)
+ 1280x1024](https://i.ormos.uk/78/71/78719c9558883271bd08e1bd2e88621ccc6ad357a2c3bd5ae89564de917131d7.jpg)

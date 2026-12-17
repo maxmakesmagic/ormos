@@ -78,7 +78,7 @@ You've been around for years. What's changed in 2011?
 
 "There is less pressure on me. By that I mean I'm putting less pressure on myself. I used to travel around with (Pro Tour London Champion) Geoffrey Siron, and Bernardo De Costa Cabral—they were the best Belgian players and they were always winning things, or making Top 8 at big events. They always told me that I was as good as they were, but I never seemed to win and I just put myself under massive pressure to live up to what they said about me, so I would feel like I deserved to be with them. I was very young and I thought *Magic* was everything, and I just made it impossible for myself.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureLemione_Vincent%20Lemione.jpg)
+![](https://i.ormos.uk/0d/c2/0dc2db8f5a102497ddd07bde39c6d498e1a917921b8ca31b60bb905bbb3ee70c.jpg)
 
 *Vincent Lemoine and his [Overgrown Battlement](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement)s*
 

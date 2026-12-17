@@ -121,7 +121,7 @@ While Jon's article has been interpreted to mean that you might be able to apply
 
 If you have noticed that a card is being significantly undervalued, you shouldn't hesitate to take it early; just be happy when you get it later than you feel you should.
 
-![](http://wizards.com//mtg/images/daily/li/li67_handOfCards.jpg)  
+![](https://i.ormos.uk/88/bc/88bcb13a9db903663f8f96e13580284d9a6af6c8d9131a7f7146e351ebd6f887.jpg)  
 
 For example, [Timbermaw Larva](https://web.archive.org/web/20091201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermaw+Larva) is a card that tends to go noticeably later than it should (in large part because not many people draft decks that can properly support it). However, if you're drafting a deck that can support it, you should take it whenever it's the best card for you.
 
@@ -137,7 +137,7 @@ Later on in a format, if powerful strategies are being overdrafted, I will look 
 
 Frequent readers will no doubt remember that I've been talked a number of times about how much I love to draft red in *Zendikar*. So when I was in the Top 8 of a PTQ for San Diego last weekend, what did I draft? A heavy green deck with some very light black, of course!
 
-![](http://wizards.com//mtg/images/daily/li/li67_redCardTops.jpg)  
+![](https://i.ormos.uk/74/22/7422b4f22d86cf1ad46a63b1302b5db5323e5f34c758ba01228e24e6262f4942.jpg)  
 
 As much as I love to draft red in *Zendikar*, it's getting to the point where it's being drafted too heavily for me to try to muscle my way into the color. Of course if I get passed good red I'm still going to jump on it, but now I'm much more inclined to go after colors that have less depth.
 

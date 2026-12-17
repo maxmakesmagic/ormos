@@ -110,4 +110,4 @@ The final version brought home everything that the sketch promised, in all its t
 
 Here is the card as you can see it in booster packs.
 
-![Sensation Gorger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensation+Gorger)
+![Sensation Gorger](https://i.ormos.uk/11/bd/11bd9bb462899816e83ed87da73ef0fd8d6b29067295b0d6e1bee09f837be17c.jpg)

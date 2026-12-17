@@ -197,7 +197,7 @@ In case you don't see it, it works like this:
 
  
 
-![Stonybrook Schoolmaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonybrook+Schoolmaster)
+![Stonybrook Schoolmaster](https://i.ormos.uk/4a/3f/4a3fd377d144f8c9c95023de89cf52eb3a56ae74860ec33bfb4988ca1cafdeb8.jpg)
 
 But aside from that, you can use [Grimoire Thief](https://web.archive.org/web/20080226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimoire+Thief) to target the player you've elected Most Likely to Have Have-to-Counter Stuff. (Try the guy you suspect has mass removal.)
 
@@ -350,7 +350,7 @@ That's when Paul shrugged and said, "I'm probably handing the game to somebody e
 
  
 
-![Armageddon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
+![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 
 [Armageddon](https://web.archive.org/web/20080226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon).
 
@@ -366,7 +366,7 @@ But as predicted, it lost. If I'd had the space to squeeze in a counterspell or 
 
  
 
-![Phthisis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phthisis)
+![Phthisis](https://i.ormos.uk/cb/f5/cbf5679309974c7f28b024e5a4c5ac35b1ba33542e88d12689315428ed1a7e5d.jpg)
 
 My old green-black deck is one of my classics – heck, I wrote about it in [my second Serious Fun column](/en/articles/seriousfun/2006/10-03-the-bliss-of-ignorance). But I had a bunch of good green and black cards lying about, and I wanted to build another green-black deck.
 
@@ -485,7 +485,7 @@ Aside from being a little too erratic for its own good, this one hewed pretty cl
 
  
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)
 
 As it turned out, this deck's success was based on three key factors:
 
@@ -545,7 +545,7 @@ See, Paul's deck turned out to be a rather fiendish combination of [Zur the Ench
 
  
 
-![Shirei, Shizo's Caretaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shirei%2C+Shizo%27s+Caretaker)
+![Shirei, Shizo's Caretaker](https://i.ormos.uk/bb/e0/bbe0f5bc742040ef2f99a8628cca34a191577dd21089e52fb641e9c356655c6a.jpg)
 
 [Shirei, Shizo's Caretaker](https://web.archive.org/web/20080226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker).
 

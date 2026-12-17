@@ -182,7 +182,7 @@ The mirror match is a tough cookie to crack. I've seen lists that play [Envelop]
 
 Red decks are a bit easier to tackle. A playset of [Vedalken Outlander](https://web.archive.org/web/20110420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Outlander)s, a few [Galina's Knights](https://web.archive.org/web/20110420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knights), and a playset of [Steel of the Godhead](https://web.archive.org/web/20110420000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) should be more than enough to put a nail into that coffin.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Vedalken Outlander" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Outlander"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Steel of the Godhead" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steel+of+the+Godhead"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Vedalken Outlander" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Outlander"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Steel of the Godhead" src="https://i.ormos.uk/ff/51/ff5110a3acbbff260166cf103cd9af288cad521586c09cbf0bce364d51c63f78.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Here's the final sideboard:
 

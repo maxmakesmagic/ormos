@@ -65,7 +65,7 @@ Legacy is synonymous with big plays and overpowered cards. I mean, one of the bi
 
 "I mean, I wouldn't call this deck fair," Ari Lax said about his Death and Taxes deck. Based around an army of white creatures that all have some sort of ability that is detrimental to opponents, Lax's deck is a perfect foil for the various powerful combo decks in Legacy. Between [Ethersworn Canonist](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist) and [Thalia, Guardian of Thraben](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben), it's very difficult for decks like Storm and [High Tide](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide) to get any traction. [Mangara of Corondor](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor) and [Fiend Hunter](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter) are great answers to Sneak and Show decks. [Phyrexian Revoker](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Revoker) is ideal against the myriad of Planeswalkers throwing their clout around, as well.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/lax.jpg)
+![](https://i.ormos.uk/e0/c0/e0c001e96171033c3e2d96828300060816aa84105b1704fb4f42eb4dcc30420d.jpg)
 
   
 *Ari Lax* 
@@ -82,7 +82,7 @@ Another player "playing fair" this weekend is Pro Tour champion Osyp Lebedowicz.
 
 "Being able to fetch out a first-turn basic Island is so good in many of the matchups here," Lebedowicz said. "Especially against the other [Delver](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) decks, having [Stifle](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) up and not being vulnerable to [Wasteland](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) makes a big difference."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/osyp.jpg)
+![](https://i.ormos.uk/18/c9/18c9927ff78628ac7e13ab12002a6d3854fa1f438b7c8f57179d135ba7bc4ee7.jpg)
 
   
 *Osyp Lebedowicz* 

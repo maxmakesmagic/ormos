@@ -191,15 +191,15 @@ The pump spell that's on everyone's mind and on the tips of everyone's tongues r
 
 Got a [Grasp of Darkness](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) to deal with a freshly cast [Moltensteel Dragon](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moltensteel+Dragon)? Better luck next time!
 
-![](http://wizards.com//mtg/images/daily/li/li142_growthCard1.jpg)  
+![](https://i.ormos.uk/4f/3d/4f3dbb9b2d1f542ccc88f94e71410494f02ac78c49811d64c806a66da849a205.jpg)  
 
 Tapping out to equip a [Copper Carapace](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Carapace) to your creature to make it bigger than your tapped-out opponent's only blocker? Well, I hope you enjoyed wasting two turns, because I know your opponent enjoyed plopping down a [Mutagenic Growth](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) to take out your equipped creature.
 
-![](http://wizards.com//mtg/images/daily/li/li142_growthCard2.jpg)  
+![](https://i.ormos.uk/ce/9a/ce9a54ac9086ca630b688bd722b25f3c869b11a6d78d10a20fe907450b629b28.jpg)  
 
 Ready to double-block a big [Alpha Tyrranax](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax) because you know that your opponent doesn't want to waste time casting any tricks, as he or she instead wants to spend that time casting more dinosaurs? Well, too bad that both of your creatures are going to hit the bin without taking down your opponent's [Alpha Tyrranax](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax) when your opponent simply pays 2 life to make that 6/5 an 8/7 until the end of the turn.
 
-![](http://wizards.com//mtg/images/daily/li/li142_growthCard3.jpg)  
+![](https://i.ormos.uk/34/7e/347eeb2c1cd7801e3e253a460f0beeaf328a86012bbe8d35afd03afad7a18a16.jpg)  
 
 And no, things aren't going to look any better for you after your opponent follows that up with a [Quilled Slagwurm](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quilled+Slagwurm).
 
@@ -207,7 +207,7 @@ And no, things aren't going to look any better for you after your opponent follo
 
 Ready to trade in combat with your opponent's [Rot Wolf](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rot+Wolf)? Not today you won't.
 
-![](http://wizards.com//mtg/images/daily/li/li142_growthCard5.jpg)  
+![](https://i.ormos.uk/df/24/df2408b8e66ca7f3097df4d985fcabfe56427ecc3824adacc167474968d12b15.jpg)  
 
 Etc.
 

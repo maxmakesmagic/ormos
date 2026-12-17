@@ -102,7 +102,7 @@ Taking the Field
 
 Instead of my regular deck lists, I'm going to set up the deck like I would a soccer team—a goalkeeper in the back, and a combination of defenders, midfielders, and strikers. For example, here's the official *Mirrodin* squad:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Peacekeeper)](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Peacekeeper)
+[![](https://i.ormos.uk/63/68/6368739eb3a27a1a05c4d5da9c81423c3a19b7de491e9452d6939ae29d1c9b45.jpg)](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Peacekeeper)
 
 Keeper: [Loxodon Peacekeeper](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Peacekeeper)
 
@@ -197,7 +197,7 @@ For *Lorwyn* and *Shadowmoor*, I'm going to do two teams, one for each side of t
 
 Here's the *Lorwyn* team: 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indomitable+Ancients)](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Ancients)
+[![](https://i.ormos.uk/e0/29/e029fee8094b013d646f85b1803f700ed9f62add1435d8625fe982c75676da2d.jpg)](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Ancients)
 
 Keeper: [Indomitable Ancients](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Ancients)
 
@@ -247,4 +247,4 @@ This experiment is fun to put together and read, but as far as playing, how can 
 
 That's all for this week! I hope you all enjoyed this little interlude, and I'll be back to building decks around ***Magic** 2011* cards next week!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PrereleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100708000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/60/c8/60c852c400d9fbe775708fbd01d92e843e51c781c01d7375f2d78c82ab1446f3.jpg)](https://web.archive.org/web/20100708000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)

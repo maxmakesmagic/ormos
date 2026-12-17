@@ -79,7 +79,7 @@ Christian Valenti
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
 
   
 [Ivan Floch  
@@ -94,7 +94,7 @@ Christian Valenti
 
 Kenji Tsumura, the little master, sat down for round 1 of his first Pro Tour since Pro Tour Amsterdam in 2010. He'd already had quite a morning, having been inducted into the Pro Tour Hall of Fame alongside countryman Masashi Oiso, Patrick Chapin, and Paulo Vitor Damo da Rosa.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r1_tsumera_vs_valenti.jpg)
+![](https://i.ormos.uk/99/a9/99a9a020cc38e896bc4c9c4e7776e24b97a693d2b6c2d63681476110931295a3.jpg)
 
 *Kenji Tsumera, who is leaving this weekend as a member of the Pro Tour Hall of Fame, would also like to leave round 1 with a 1-0 record. American pro Christian Valenti is looking to stop him.* 
 
@@ -112,7 +112,7 @@ From here, in some respects, the entire game plan for his deck would be known to
 
 A second-turn [Prismatic Omen](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen) from Valenti met a [Spell Pierce](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce). Tsumura wasn't about to make it easy for his opponent. A [Tarmogoyf](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) followed for Tsumura, meaning that there was a window for Valenti to succeed with his second [Prismatic Omen](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen), ensuring that his lands would have all basic land types. From here, Valenti's [Valakut](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190400) would be far more productive.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r1_valenti.jpg)
+![](https://i.ormos.uk/2b/e2/2be27c9b2ba5b00f3d3fc9b07d195ecfd66de712431327cc488cd29bd6449956.jpg)
 
 *[Prismatic Omen](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Omen), go.* 
 
@@ -134,7 +134,7 @@ The attacks from Tsumura took a different turn in game 2, as [Vendilion Clique](
 
 Valenti, outmatched, would have to start his tournament having a loss, as there was little he could do to stop the formidable air force without his [Valakut](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190400) doing its thing.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/r1_tsumera.jpg)
+![](https://i.ormos.uk/a4/46/a4469045584744f238965bd1a9598a4eea6269f914f750e20c186005e7005983.jpg)
 
 *[Blood Moon](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) makes gives Valenti more [Mountain](https://web.archive.org/web/20121019000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s than he really wants, as Tsumera speeds through his first round with some brutal plays.* 
 

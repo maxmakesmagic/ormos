@@ -56,7 +56,7 @@ Now that you’ve taken the test and had it scored, it’s time to take a look a
 
 Before I begin, though, I’d like to take a moment to talk about the how the test was created. One of the necessary skills for a **Magic** intern is a decent understanding of current **Magic** design. This includes all sorts of things from the color pie to color philosophies to rarity breakdowns to basic design rules. While much of this can be taught, we didn’t want to spend the majority of the six-month internship just getting the intern up to speed.
 
-![Test_of_Endurance](http://archive.wizards.com/magic/images/cardart/JUD/Test_of_Endurance.jpg)
+![Test_of_Endurance](https://i.ormos.uk/76/15/76158f80fdddd6df299008d9444a93779af778e435827c8bdd27d754cc2bd323.jpg)
 
 We also knew going in that we wanted the test to be hard. Having half the audience get all the question correct wouldn’t be particularly helpful. Because we knew the test was hard, we decided to allow the test takers to miss a not-insignificant number of questions and still advance. That number, of course, turned out to be 5. A score of 30 or better allowed the applicant to advance.
 
@@ -386,13 +386,13 @@ Shivan Dragon is a stereotypical Timmy card: big, splashy, and iconic. Timmy is 
 
 **#25) Which of the following abilities is most likely to appear on a common red 3/4 Giant?**
 
-> a) ![Tap](http://archive.wizards.com/images/Symbols/tap.gif): Target creature you control with power less than this creature’s toughness gains flying until end of turn. Sacrifice that creature at end of turn.  
+> a) ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Target creature you control with power less than this creature’s toughness gains flying until end of turn. Sacrifice that creature at end of turn.  
 >  b) Sacrifice a mountain: Target Goblin you control gets +1/+0 and gains flying until end of turn.  
->  c) ![Tap](http://archive.wizards.com/images/Symbols/tap.gif), Sacrifice a Giant: Destroy target land.  
->  d) ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif)![White Mana](http://archive.wizards.com/images/Symbols/white_mana.gif), ![Tap](http://archive.wizards.com/images/Symbols/tap.gif), Sacrifice a creature: Destroy target enchantment unless its controller has CARDNAME deal 4 damage to target creature of his or her choice.  
-> **e) ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): CARDNAME gets +1/+0 until end of turn.**
+>  c) ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), Sacrifice a Giant: Destroy target land.  
+>  d) ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), ![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif), Sacrifice a creature: Destroy target enchantment unless its controller has CARDNAME deal 4 damage to target creature of his or her choice.  
+> **e) ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): CARDNAME gets +1/+0 until end of turn.**
 
-**The answer is e) ![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): CARDNAME gets +1/+0 until end of turn.** This is another question that threw a number of people for a loop. I think it stemmed from two problems: 1) focusing too much on the fact that the card was a Giant, and 2) misunderstanding the flavor of “![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): CARDNAME gets +1/+0 until end of turn”. In short, I feel people talked themselves out of e) because it didn’t seem enough like a Giant.
+**The answer is e) ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): CARDNAME gets +1/+0 until end of turn.** This is another question that threw a number of people for a loop. I think it stemmed from two problems: 1) focusing too much on the fact that the card was a Giant, and 2) misunderstanding the flavor of “![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): CARDNAME gets +1/+0 until end of turn”. In short, I feel people talked themselves out of e) because it didn’t seem enough like a Giant.
 
 Before we examine that issue, though, let’s walk through why the other answers were not correct. The problem with a) is that red granting flying is a color bleed and we seldom do color bleeds at common. The same issue takes b) out of consideration. The ability is also a bit convoluted for common. Option c) is out, as we do not put repeatable land destruction at common. First and foremost, d) is not a common card. In addition, there are a number of issues like the fact that red just doesn’t do enchantment destruction (although I do realize that the card is a punisher variant).
 
@@ -400,7 +400,7 @@ Now lets get back to e). Obviously, it’s a basic effect that we put at common 
 
  
 
-![Red Mana](http://archive.wizards.com/images/Symbols/red_mana.gif): CARDNAME gets +1/+0 until end of turn” ability is called Firebreathing (and thus this is the unofficial nickname for this ability), that does not mean that it always has to be represented conceptually by the creature breathing fire. Yes, it often is, but power pumping can represent other things. For instance, it makes perfect sense on a creature that has the ability to enrage itself and put itself into a frenzy, thus temporarily increasing its power. Finally, there is no reason that a giant couldn’t be concepted to breath fire. There are actual examples of this in real mythologies. Plus, we’re allowed to make stuff up.
+![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif): CARDNAME gets +1/+0 until end of turn” ability is called Firebreathing (and thus this is the unofficial nickname for this ability), that does not mean that it always has to be represented conceptually by the creature breathing fire. Yes, it often is, but power pumping can represent other things. For instance, it makes perfect sense on a creature that has the ability to enrage itself and put itself into a frenzy, thus temporarily increasing its power. Finally, there is no reason that a giant couldn’t be concepted to breath fire. There are actual examples of this in real mythologies. Plus, we’re allowed to make stuff up.
 
 **#26) According to modern design rules, which of the following is allowed? (Not counting silver-bordered sets.)**
 

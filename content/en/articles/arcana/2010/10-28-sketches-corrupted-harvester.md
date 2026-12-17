@@ -91,7 +91,7 @@ The first step of the creation of a card's art is its art description. The art d
 
 The art description also included references to a pair of cards from *Mirrodin* Block which show what the harvesters looked like before the Phyrexians got to work on them:
 
-<table><tbody><tr><td><div><div><img alt="Dross Harvester" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dross+Harvester"></div></div></td><td><div><div><img alt="Greater Harvester" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Greater+Harvester"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Dross Harvester" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Dross+Harvester"></div></div></td><td><div><div><img alt="Greater Harvester" src="https://i.ormos.uk/70/14/7014a63213e4cfed810e361700d2892b6f50844ddcffe9ab7bfb42750471b9ce.jpg"></div></div></td></tr></tbody></table>
 
 ### Sketch
 

@@ -92,7 +92,7 @@ render_recovery:
 ---
 Hello and welcome to the Lab! I hope everybody had a refreshing and spectacular *Worldwake* Prerelease. I'm super-eager to get my hands on the cards from the new set. I've already been getting some suggestions, but I might as well open up the floodgates: Send me ideas! It's been proven throughout the entire history of From the Lab that collaborative effort can bear combo-riffic fruit, and I'm hoping the Johnny-tastic cards of *Worldwake* start jogging your minds with cool ideas.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl76_pwTops.jpg)  
+![](https://i.ormos.uk/e6/8b/e68b2d51ec77017d4945ac21c53fde9ff109ff942985cbdaae18e1ad33e415fe.jpg)  
 
 Speaking of emails, remember that Planeswalker Contest I [kicked off](https://web.archive.org/web/20100204000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/68) roughly a month ago? Well, the results are on the horizon and nearing, like that Void thing in Super Paper Mario. You should expect the first part of a two part results column in two weeks, which would be the next non-theme week the site has. The second part will come two weeks after that, fulfilling the pattern! Hooray for logic and references to Wii games!
 
@@ -100,7 +100,7 @@ So what's on the docket for today? I don't want to dive into *Worldwake* quite y
 
 What a Creeper
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl76_creeperSplash.jpg)  
+![](https://i.ormos.uk/b7/95/b795c5dcc0e0443925544e12cc7d98a28991ca69b8eca818baee8f7c5e4260db.jpg)  
 
 First stop on the mildly overlooked card express is [Bramble Creeper](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Creeper). Yes, that [Bramble Creeper](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Creeper). Yes, the "mildly" should probably be removed in this example. Yes, I'm serious. However, I wouldn't be serious at all if it weren't for a nice email I received from Matt B. He seemed to share my apathy toward the Elemental at first, but then went off. He says:
 
@@ -112,7 +112,7 @@ First stop on the mildly overlooked card express is [Bramble Creeper](https://we
 
 This makes perfect sense to me. Not only will you pump your Creeper up to a 10/3 with a second attack, but you can also take advantage of cards that care about another creature's power. Matt included cards like these, namely [Soul's Might](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Might) and [Soul's Majesty](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Majesty). He also enhanced the Naya theme of those cards with some of the "5 power matters" cards. [Mosstodon](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mosstodon) can ensure your 10/3 Creeper hits something for a lot.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl76_3Cards1.jpg)  
+![](https://i.ormos.uk/49/23/4923252c3a5a7504dc2932212b6b198a7c84d8db602993d25ade371464688818.jpg)  
 
 Wait, how are we getting an extra combat step again? Matt went with [Finest Hour](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finest+Hour). This was the beginning of an exalted theme in this deck. [Rhox Charger](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Charger) and [Battlegrace Angel](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrace+Angel) can help matters there.
 
@@ -192,7 +192,7 @@ Matt contributed most of the singletons and seemingly random cards. He included 
 
 More than Potent
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl76_electropotenceSplash.jpg)  
+![](https://i.ormos.uk/6d/d5/6dd5cd24aa6d60800ae8d3a63e9af8dd336238c86a0645467c9521dadbf83c76.jpg)  
 
 Another reader mail that I received a while ago contained a fun-looking Standard list using a rare that is the textbook definition of overlooked. This card is [Electropotence](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electropotence).
 
@@ -273,7 +273,7 @@ I haven't seen my newest pet card [Frontier Guide](https://web.archive.org/web/2
 
 Paradoxical Reminder Text
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl76_fireheartSplash.jpg)  
+![](https://i.ormos.uk/c2/e1/c2e1e43a5ba9afcfbad735f5d7e55e2f7619bceda13353f84f56ef825b86e265.jpg)  
 
 Let's now turn our attention to [Obsidian Fireheart](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Fireheart), the giant, fiery Elemental in the room. This mythic rare has an undeniably cool ability, reminding me of a super-charged and bigger [Bomb Squad](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bomb+Squad). Unlike the *Odyssey* Dwarf, which blows up the lands, [Obsidian Fireheart](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Fireheart) just sets them on fire. Forever. Even after the Fireheart has bit the ash. Some seemed to be peeved at the Fireheart's reminder text, perhaps because it injects a little too much flavor into the rules talk. As a flavor junkie, I can't say I'm part of this "some."
 
@@ -289,7 +289,7 @@ Since [Obsidian Fireheart](https://web.archive.org/web/20100204000000/https://ga
 
 When I'm not performing red Elemental shenanigans, I'm feeling my Johnny pulse with [Paradox Haze](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Although I normally target myself with the player-enchanting Aura, in this deck I'm casting the Haze on my opponent. Now he or she has two upkeeps to take blaze counter damage! Wow.
 
-<table><tbody><tr><td><img alt="" src="http://wizards.com//mtg/images/daily/ftl/ftl76_twoDamage_2.jpg"><br></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/20/ed/20ed6a571289c9d2a383e8b9d17dfb1d9dd6fc7099f2dbbd6f745353d2a31623.jpg"><br></td></tr></tbody></table>
 
 The remaining cards should ideally be blue Elementals, or Elementals that like upkeeps. Well, [Mulldrifter](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) was probably going in the deck anyway, so that's an easy four-of. [Hellfire Mongrel](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellfire+Mongrel) is another opponent-upkeep-damage Elemental. It's cheap to play, but relies on your opponent's hand to be somewhat empty. If only blue had discard! Well, thanks to the color-bending of *Planar Chaos* and the discard theme in *Odyssey* block, it does—specifically, [Piracy Charm](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piracy+Charm), and the eerily fitting [Coral Net](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Net). Wow, it's a little scary how well that fits—it hinges on the opponent's upkeep, it's a form of removal, and it involves discard.) I love moments like that! [Pendrell Flux](https://web.archive.org/web/20100204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendrell+Flux) works on nongreen, nonwhite creatures as well.
 

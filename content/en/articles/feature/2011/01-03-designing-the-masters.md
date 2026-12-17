@@ -177,13 +177,13 @@ I thought that instead of [Crusade](https://web.archive.org/web/20110103000000/h
 > [Righteousness](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Righteousness) was in ***Magic** 2010*, at uncommon.  
 > [Wrath of God](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) was in a lot of sets.
 
-![Conversion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conversion)
+![Conversion](https://i.ormos.uk/b4/6b/b46bdaef35efd6997e5a1367f1818e2d14a73d5fb0cad594a5cfc8b86066557f.jpg)
 
   
 
 By comparison, [Conversion](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conversion) is rare. I decided the strong color-hate from the past should be bumped up one rarity level. [Blue Elemental Blast](https://web.archive.org/web/20110103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blue%2BElemental%2BBlast) and [Red Elemental Blast](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast) are along the lines of [Deathmark](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), and are good to put at uncommon. We don't do so many "lock you out" type cards such as [Conversion](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conversion), but I think it also makes sense to bump these up a level from where they were.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Blue Elemental Blast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blue+Elemental+Blast"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Red Elemental Blast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Red+Elemental+Blast"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Blue Elemental Blast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blue+Elemental+Blast"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Red Elemental Blast" src="https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Perhaps the most unusual looking white rare is [Leeches](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leeches). Here is a card that removes all the poison, in a set that has no poison! In fact, it was a rare from *Homelands*, where there also was no poison. However, you might play it if you were playing against poison cards from other sets. There weren't many good poison cards at the time. Right now, there are plenty of good poison cards one could play in a casual deck, so I think the card makes more sense now than it did when it was printed.
 

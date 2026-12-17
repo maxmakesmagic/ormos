@@ -92,17 +92,17 @@ render_recovery:
 ---
 During the opening ceremonies of Worlds this year, as the captain of each National team marched down the center aisle of the magnificent auditorium in the Palazzi di Congressi, emcee Richard Hagon would read the country's name and then add a little tidbit about their team or team history. In some cases he would highlight a notable player on the team, as with Brazil's Paulo Vitor Damo da Rosa or Germany's Sebastian Thaler. Other times he just had to get creative, as he did when announced the Chinese National Team. The three players were relatively unknown with 21 Pro Points between them—all coming in the 2009 season. Without any known stars to highlight, Rich instead looked back on past performances by the Chinese National Team, which included two Top 10 finishes at the last three World Championships. He announced them with the prophetic: "China: consistently punching above their weight." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_flags.jpg)  
+![](https://i.ormos.uk/f0/28/f028458d02ecacd3382076cef1526c0a48af1ff4ba3da6e1468d2e9a73bd5108.jpg)  
 
 Eighteen individual rounds, four team rounds, and two elimination matches later, the Chinese National team of Bo Li, Zhiyang Zhang, and Tong Wu had hit harder than the players on any other team and emerged at the 2009 Team World Champions. It was the first time any player from China won a premier event, and only the second time a Chinese player had stepped upon the Sunday stage at the Pro Tour—Ming Xu had previously made the Top 8 of [Pro Tour–Kuala Lumpur](https://web.archive.org/web/20091211000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkl08/welcome). I wanted to get to know the Chinese team a little better, and with an assist from David Ong in the Wizards Asia-Pacific office, I was able to interview these three players, who have returned home to a far greater reception than they could have expected when they were planning their Roman holiday. 
 
 Bo Li was the captain of the team, and hails from Beijing. The 23-year-old recently graduated from college and is a shareholder in a boardgame café. He has been playing **Magic** since 2000, when the then–junior high school student was handed a *Portal* starter deck by a friend. His first taste of tournament action came at a Grand Prix Trial in a local card shop, but it was not until 2007 that the competitive bug bit. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_team1.jpg)  
+![](https://i.ormos.uk/32/c9/32c90097f3c10b7d86d6e59160e8e205d9e03aaf1566d640ea703e20c2d87adb.jpg)  
 
 "I became a regular in tournaments after 2007," said the Chinese team captain. "I think China became very competive at the second half of 2007. What attracts me the most about MTG is that it is a very outstanding TCG, but more important is the social aspect of the game. It provides a lot of human interaction and lets me make a lot of friends." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_zhang1.jpg)
+![](https://i.ormos.uk/d9/a5/d9a556b9aca03c0863571fd74b992e7da1b89504d7157e5c6e42b5c18ca22f31.jpg)
 
 Zhiyang Zhang, also from Beijing, was the youngest member of the team at 20 years old and is still in school. A self-described "FNM drafter," he started playing during *Ravnica* block. His first competitive action was in 2007 when he took part in China Nationals. Earlier this season he finished 8th at [Grand Prix–Bangkok](https://web.archive.org/web/20091211000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpban07/welcome) with an 11-2-1 record through the Swiss rounds. Despite his success at two premier events this season Zhiyang explained that he "just play for fun." 
 
@@ -112,7 +112,7 @@ The third member of the team was 28-year old Tong Wu, who works in television an
 
 I have had the opportunity to see a lot of the world thanks to **Magic**, but mainland China is still on my to-do list and I asked the team members to describe the **Magic** community there, how the game is sold, and what types of tournaments are popular. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_bo1.jpg)
+![](https://i.ormos.uk/f6/46/f646dc1fc797012a010a3980b3cec797fb20c00a9ada5f7452c0d2c5d3a37d3d.jpg)
 
 "We are mostly amateur," said Li. "We play in tournaments because we like the game and hope to better our skill. MTG provides an all new way of gaming, but it needs skill, \[which\] is very attractive. It is a great way to spend leisure time." 
 
@@ -197,7 +197,7 @@ Not surprisingly the most experienced player had the loftiest goals. Zhang fully
 
 Li explained that the team's inexperience at high-level play led to them being somewhat underprepared for the event—a frightening thought for the rest of the world considering their result. Having Zhang, studying in Hangzhou, so far away from his teammates made preparation even more difficult. The team did not find themselves all in the same city until two days before their departure for Rome. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_wu1.jpg)
+![](https://i.ormos.uk/3d/b4/3db45b525036be9e0288ec65dfca622effd68fa3f24fc77083839842ad45e9ad.jpg)
 
 "We had almost no practice," lamented Li, who explained that Zhang had to borrow a Standard Jund deck for the individual competition and did not get to play with his Extended deck until that portion of the event. "My preparation was also not enough. After I used a Jund deck to win the third place in China Nationals, I only did alterations to my deck. I didn't put in a lot of thought and time. This caused me a 1-5 record in Standard. The reason I chose to play Legacy is because my other teammates had no idea how to play Legacy. All I had was my little understanding of how to use the [Æther Vial](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) deck. It is the truth that this is the first time I played Legacy; I was not not being boastful." 
 
@@ -351,7 +351,7 @@ For Standard, Li credited Wu's practice for the addition of [Vampire Nighthawk](
 
 During the team rounds I had the opportunity to watch Li playing Legacy against Sebastian Thaler. The German player opened Game 1 with an [Ancient Tomb](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), [Mox Diamond](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond) (discarding [City of Traitors](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors)), and [Trinisphere](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere). Li had to read all of the cards that Sebastian played except for the Mox. He also read the [Smokestack](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) that came down a turn later, but he quickly put everything together and scooped it up and managed to win Games 2 and 3 thanks to [Æther Vial](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) and some heinously big [Wake Thrasher](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+Thrasher)s. It was an impressive performance that did not see Li get flummoxed by the disparity in experience between himself and the former Rookie of the Year, or by not recognizing a staple Legacy card like [Smokestack](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack). What I found impressive was the rapidity with which Li understood what was going on, when he should not waste any more time playing a game that he was locked out of, and the fluidity of his sideboarding with little doubt—or consultation with his teammates. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_playingDE.jpg)  
+![](https://i.ormos.uk/9c/82/9c82d25a5bb7b950f949cda83dd49a61a0d87075e9c866f68a0c1e77bd07eb99.jpg)  
 
 "We didn't communicate very much," admitted Li. Once they started playing, each player took responsibility for his own match-up and format. "All we relied on was mutual respect and trust. In the format that I was not familiar with at all, I only knew about the most poplar [Æther Vial](https://web.archive.org/web/20091211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) decks. Goblins seemed to be very weak. Merfolk is blue so it is more balanced." 
 
@@ -367,7 +367,7 @@ On camera they seemed quite reserved in victory, and I asked the players about t
 
 "I am actually not as you saw me on the camera," said Li. "I am very excited. It is just that the three of us are very introverted and don't know how to express our feelings. This was not an easy accomplishment—a huge break for China—so we feel great. The most awesome feeling ever." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_winning.jpg)  
+![](https://i.ormos.uk/3d/13/3d13281718d8c5d40a894a68b416e8d0566998ab7640a75d40cae541fee8949e.jpg)  
 
 Zhang was surprised, and pleased, by the reaction the team win has had back at home. 
 
@@ -375,7 +375,7 @@ Zhang was surprised, and pleased, by the reaction the team win has had back at h
 
 "I have had many interviews with the media," said Wu of his victorious return. "Everyone is interested in MTG and wants to know how to play it well. Local players are very happy with our result. Some of them asked my advice on their deck, but most of the Beijing players have very high standards, so we discuss that most of the time." 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw68_parade.jpg)  
+![](https://i.ormos.uk/b1/68/b1686e74712176820e3b97337a1c0df66cfa5e6039d92fe451d4735ea2086e3a.jpg)  
 
 "Well, my family cannot find any reason for me not to keep playing," laughed Li when asked about how he was greeted at home after his win. "Although they still hope that I don't spend so much money on MTG. In China, I hope everyone can use this opportunity to promote MTG. Maybe our Team Championship means nothing to Japan and America, but to China it is a big breakthrough, so I hope everyone can use this opportunity to promote MTG. I got many interviews. Many Chinese players are very excited. Some of them asked me to sign their cards when they see me. However, in my circle of good friends, they still treat me the same." 
 

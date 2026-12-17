@@ -64,7 +64,7 @@ render_recovery: []
 *   **For the complete detailed changes, [read this more recent article](/en/articles/feature/2009/07-08-july-2009-update-bulletin)!**
       
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_m10logo.jpg)
+![](https://i.ormos.uk/d5/44/d5448474795ae863565288183a480c3a2b7b24cfc33ae7213244adbac58fa474.jpg)
 
 As we set out to create the forthcoming *Magic 2010* core set—which is a completely new approach to the core set ideal, as [announced](https://web.archive.org/web/20090610000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/27a) earlier this year—we opened up everything about how we make *Magic* cards to scrutiny in an attempt to make that set, and the game as a whole, more accessible.
 
@@ -108,7 +108,7 @@ While *Magic* is full of flavorful and resonant terms (graveyard, library, spell
 
 **The Fix:** The in-play zone is renamed the "battlefield," which brings it in line with other flavorful zone names like "graveyard" and "library." Permanents now "enter the battlefield" or are "put onto the battlefield" as opposed to "come into play" or "put into play."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)](https://web.archive.org/web/20090610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
+[![](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)](https://web.archive.org/web/20090610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial%20Fortress)](https://web.archive.org/web/20090610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial%20Fortress)
 
@@ -122,7 +122,7 @@ One thing to keep in mind is that, as Aaron stated, "When this creature enters t
 
 **The Fix:** "Cast" is being reinstated as the verb used when referring to the act of playing spells or types of spells. "Play" is being kept as the verb associated with lands (and with cards of unspecified types). Activated abilities are also no longer "played" but rather "activated."
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_h8rulwerw9_EN.jpg)
+![](https://i.ormos.uk/9a/99/9a9949b81e4d1c4625489f93f3e7419e3305a8111186ac24b06dff4f020dd4c9.jpg)
 
  
 
@@ -146,7 +146,7 @@ Much better. In the new world, you'll play lands, cast spells, activate abilitie
 
 **The Fix:** The phrase "remove from the game" is being changed to "exile," which is shorter, more flavorful, and not at all misleading about actually being in the game. The zone is now called the "exile zone" and cards in it will be referred to as "exiled cards."
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_b7wqncgzja_EN.jpg)
+![](https://i.ormos.uk/9c/eb/9ceb1c734e14a11323115f430ec2be412c1777e285e74558e5fcd7ebf0ca79b5.jpg)
 
  
 
@@ -160,7 +160,7 @@ However, the acknowledgment that this zone is, in fact, fully within the game do
 
 **The Fix:** This one didn't involve the creation of any new terminology. Instead, it involves a minor rules update (changing the name of the "end-of-turn step" to the "end step") and a change in how we are templating cards. We will now refer to the time when such triggers happen as what it actually is: "at the beginning of the end step." Hopefully this will more clearly convey the existence of a window in the turn after these triggers occur during which more spells and abilities can be used. "Until end of turn" will still be used for effects with durations such as [Giant Growth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth).
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_7w4mw1g49s_EN.jpg)
+![](https://i.ormos.uk/10/ec/10ec9e5b0a09db8db07bddf6df2d3864bdb91cd525bdcc13b703a171cdf44065.jpg)
 
  
 
@@ -245,7 +245,7 @@ Combat Phase
 *   Combat damage step
 *   End of combat step
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example1a.png)
+![](https://i.ormos.uk/fd/fa/fdfa7492aad66e70977e19299117779f24c71f2f0680a3fd4eb4c4eab6256c01.png)
 
  
 
@@ -253,7 +253,7 @@ The first thing that happens during the declare blockers step is that the defend
 
 The first thing that happens during the combat damage step is that combat damage is assigned. If an attacker is blocked by multiple creatures, the attacking player can divide its combat damage among them. The player starts by assigning damage to the first blocking creature in line. If that creature is assigned lethal damage, further damage may be assigned to that creature and/or the next one in line. If lethal damage is assigned to the second one, the attacking player can move on to the third, and so on. This works very similarly to trample.
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example1b.png)
+![](https://i.ormos.uk/8a/a9/8aa96646f1443a2a6f7c671a815d6b41a2fba8b9e6cb84a562ab0f87f8733513.png)
 
  
 
@@ -273,25 +273,25 @@ This new system has a number of corner cases associated with it. I'll touch on a
 
 Let's look at an example. I attack Aaron with a 10/10 [Skyshroud Behemoth](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Behemoth).
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example2a.png)
+![](https://i.ormos.uk/b0/bd/b0bda7b9e1b1e33ac42f5c8a18061b93a699c7a760a9d7b3d4588a5d243e7541.png)
 
  
 
 Aaron blocks with [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy), [Wall of Swords](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords), a [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops) that's already been dealt 2 damage this turn, [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk), and [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). That's how I order them.
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example2b.png)
+![](https://i.ormos.uk/eb/aa/ebaa1b2e8a341cf92a21419f91cce7f12fc2c1492fee7444aa374dc22446cf23.png)
 
  
 
 During the declare blockers step, I cast [Terror](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) to destroy [Wall of Swords](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Swords), Aaron casts [Shelter](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shelter) to give [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy) protection from green, Aaron activates [Ghost Warden](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Warden)'s ability to give [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) +1/+1, and Aaron casts [Bandage](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bandage) to prevent the next 1 damage that would be dealt to [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk).
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example2c.png)
+![](https://i.ormos.uk/9a/e9/9ae97deb1313dc1fa573d9c6b0ffe310339eedd1e681ef8ff9deab7087a16f81.png)
 
  
 
 During the combat damage step, I start by assigning the Behemoth's damage to [Angel of Mercy](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Mercy). I can assign anywhere from 3 to 10. Since all the damage will be prevented, I choose to assign the minimum, which is just 3. Next is [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops). Since it's already been damaged, just 2 more is lethal, so that seems like a good number. Then comes [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk). I need to assign just 2 damage, but I might as well assign 3 so it'll be destroyed. Finally comes [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions). I have 2 damage left to assign. The Behemoth doesn't have trample, so I can't assign any of its damage to Aaron—it's all got to be assigned to the creatures blocking it. I assign 2 damage to the Lions, even though that's more than enough to destroy it. The blockers that are still in combat assign a total of 8 damage to the Behemoth, then all damage is dealt. [Standing Troops](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops), [Suntail Hawk](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk), and [Savannah Lions](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) are destroyed.
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_example2d.png)
+![](https://i.ormos.uk/9f/c6/9fc652e7bfb3d826d5e373dbced362fb33225fa149f54ae0145b62d4f18f88d7.png)
 
  
 
@@ -307,7 +307,7 @@ We've been playing with this change for months, and we've found that the first p
 
 **The Fix:** First, deathtouch is becoming a static ability. Creatures dealt damage by a source with deathtouch will be destroyed as a state-based effect at the same time lethal damage would kill them. As a side effect, multiple instances of deathtouch will no longer be cumulative. Second, deathtouch allows a double-blocked creature to ignore the new damage assignment rules and split its damage among any number of creatures it's in combat with however its controller wants to.
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_kltb1dty1x_EN.jpg)
+![](https://i.ormos.uk/8a/6e/8a6e51a5aa6955263f181106103b3a4e98a8456c24ddf1d94c0451a64174de59.jpg)
 
  
 
@@ -335,7 +335,7 @@ One last thing. Now that "deathtouch" no longer means "When \[this permanent\] d
 
 **The Fix:** Lifelink, like deathtouch, is turning into a static ability. If a source with lifelink deals damage, its controller gains that much life *as that damage is being dealt.* This brings the timing much closer to spells like [Consume Spirit](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) and [Lightning Helix](https://web.archive.org/web/20090610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). As a side effect, multiple instances of lifelink are no longer cumulative.
 
-![](http://archive.wizards.com/mtg/images/daily/features/42a_8l3wt8rxpi_EN.jpg)
+![](https://i.ormos.uk/dd/3f/dd3f6e8930f8504d3c83a35a8c2299544d0e5ef7ad5da73ba8e15ae3ceb7f67f.jpg)
 
  
 

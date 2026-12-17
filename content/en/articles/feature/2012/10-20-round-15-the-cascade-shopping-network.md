@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
 
   
 [Stanislav Cifka  
@@ -90,7 +90,7 @@ Willy Edel
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm16)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm16)
 
   
 [Pedro Carvalho  
@@ -105,7 +105,7 @@ With around 30% of the field playing Jund, it's safe to say there's been a few J
 
 Matthew Costa and Willy Edel have been playing near each other enough this weekend that they know what each other is playing, and they know what they're going to be in for. Both players are 11-3 with two rounds to go, so a loss for either of them would mean watching the Top 8 play without them tomorrow.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r15_costa_edel.jpg)
+![](https://i.ormos.uk/19/33/19333dd157ac231c5ff1f99f52238e4f1f038846beac37d84542fada42e40ec8.jpg)
 
 *Matthew Costa and Willy Edel get settled in for a rousing game of cascade chronicles in this Jund mirror match.* 
 
@@ -119,7 +119,7 @@ Edel finally found his fourth land and used it to buy the hot, new [Bloodbraid E
 
 This looked dicey for Edel from his delicate position on 3 life, but Costa felt that letting the Confidant live would be even more dangerous, and attacked in, letting Edel trade his team for the last of Costa's.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r15_edel.jpg)
+![](https://i.ormos.uk/01/3f/013fb815ea2b626781bbade178091b2b00b73757aacd22c74babc23d93c77acf.jpg)
 
 *Edel's [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) comes with plenty of free goodies. Unfortunately, his life total was on a limited time offer.* 
 
@@ -145,7 +145,7 @@ Costa summoned a [Bloodbraid Elf](https://web.archive.org/web/20121020000000/htt
 
 \[bad voiceover\]: "[Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)! He'll tell you everything and more (please read fine print to see if [Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) is right for you, and consult your health professional if life loss persists)."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r15_costa.jpg)
+![](https://i.ormos.uk/9b/6e/9b6e96df45a926ca3ec734f8f44f2b0f93a099146a352cb090156ee2f09000f7.jpg)
 
 *Costa had the cards, but he didn't have the time or life total to enjoy any expensive spells that his [Dark Confidant](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) could cough up.* 
 
@@ -157,7 +157,7 @@ Matthew Costa 1, Willy Edel 1
 
 After using [Terminate](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) on Costa's opening [Tarmogoyf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), Edel tapped out for a [Thrun, the Last Troll](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll). Costa had missed his third land drop the turn before, but tore a fetch land off the top, allowing him to summon [Liliana of the Veil](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) to take care of the Troll, before he could post anything inflammatory on Costa's life total pad, which was already a little tender, thanks to Costa's typical Modern mana base.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen%20Finks)](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen%20Finks)
 
 Edel bounced right back with a [Bloodbraid Elf](https://web.archive.org/web/20121020000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), brought to you by *Alara Reborn* Inc! The purveyors of fine multi-colored cards. If you call within the next 10 minutes, you'll get a complimentary...
 

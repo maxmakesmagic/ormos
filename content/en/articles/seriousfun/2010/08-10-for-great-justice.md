@@ -218,7 +218,7 @@ But first, the Krakens (and Serpents, [Leviathan](https://web.archive.org/web/20
 > *   [Simic Sky Swallower](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) (also self-protective; flying and trample to boot!)
 > *   And those I already mentioned above
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deep-Sea+Kraken"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Simic+Sky+Swallower"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep-Sea+Kraken"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Deep-Sea+Kraken"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower"><img alt="" src="https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg"></a></div></div></td></tr></tbody></table>
 
 To turn the quest on we'll have to play more creatures than our titanic heavy-hitters. [Simic Sky Swallower](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) would lean up towards some green, while [Wrexial, the Risen Deep](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrexial%2C+the+Risen+Deep) would tilt up towards black. Since we're being greedy let's go with both:
 
@@ -251,7 +251,7 @@ As I foreshadowed, having a subtheme of enchantments is a nice bonus to working 
 > *   [Propaganda](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Propaganda) (slows attacks against you)
 > *   [Raking Canopy](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raking+Canopy) (helps keep flying creatures at bay)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Awakening+Zone"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Defense+of+the+Heart"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening+Zone"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Awakening+Zone"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart"><img alt="" src="https://i.ormos.uk/21/30/2130ec655ee5c4861c76b87508244017a8d286d2cf2ef9e4b8ae732bdbb93258.jpg"></a></div></div></td></tr></tbody></table>
 
 Alright—that's already far too many. You get my point: I could make a deck of just enchantments like these if I wanted to. So, let's put this four-color amalgam together:
 
@@ -540,4 +540,4 @@ The next time you'll see these decks is either when I meet you at Nationals or y
 
 Join me next week when I practice my scheming and evil laughter together with you!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDayM11ArticleBanner.jpg)](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/00/57/0057da3f159ea8e4f37155a41c4377dcb3922ed39982100d0fc461fb2294b971.jpg)](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

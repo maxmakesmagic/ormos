@@ -84,7 +84,7 @@ And these games promise a marquee matchup of *Magic* talent that cannot and shou
 
 Unfortunately for Martell, that's exactly the sort of deck DeTora's [Kessig Wolf Run](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)[Bant](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) deck preys on. Combining life-gain creatures, [Sphinx's Revelation](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), [Supreme Verdict](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s, [Sphinx's Revelation](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation), [Thragtusk](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), and [Sphinx's Revelation](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) with a light splash for [Kessig Wolf Run](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) means DeTora's deck can stay alive and simply overpower The Aristocrats. And while this is DeTora's first Pro Tour Top 8 – in fact, it's the first Pro Tour Top 8 for a female player ever – she does have a Grand Prix Top 8 and a firm mastery of her deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_detora_martell.jpg)  
+![](https://i.ormos.uk/ca/cc/cacc52a78f7e55d613153509c5c28aeedb98eb78bff972736587cee95f9bc0fa.jpg)  
 *Melissa DeTora gets started in her Quarterfinal match against Tom Martell, a match in which she is heavily favored to win.* 
 
 If the predictions are correct, that should be more than enough to take her past Martell.
@@ -99,7 +99,7 @@ The 3/3 Centaur didn't deter Martell, however, as he sent his 3/3, 2/2 and 1/1 c
 
 DeTora, it seemed, wasn't afraid to get aggressive either. She attacked her [Centaur Healer](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Healer) directly into [Boros Reckoner](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner), trading her 3/3 for Martell's in exchange for 3 damage to her dome. [Thragtusk](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), however, undid that damage and more and sent her right back up to 18 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_detora1.jpg)  
+![](https://i.ormos.uk/c8/ea/c8ea14c9062d81b611a17e3654c75f77fe54055cfa14d8c5803e84d626a41cdf.jpg)  
 *DeTora doesn't hold back, her [Kessig Wolf Run](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)[Bant](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) deck affording an aggressive line of play thanks to tons of life gain.* 
 
 Martell, however, kept fighting back right on curve. [Falkenrath Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) jumped into play and charged across the field alongside the 3/3 [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish). DeTora took the damage and fell to 11.
@@ -130,7 +130,7 @@ But, hey, that's why we play the game.
 
 A quick keep by Martell was met by two just-as-quick mulligans by DeTora, eventually settling on a hand relying almost entirely on [Rhox Faithmender](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Faithmender) to get her off the ground.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_martell1.jpg)  
+![](https://i.ormos.uk/1d/ad/1dad2f920c90e6338ac566afb1b5e74c3b27003900a0d598a342e00c28859691.jpg)  
 *Martell keeps his head above water, even in a match-up where the odds are stacked against him.* 
 
 A pair of [Knight of Infamy](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Infamy) got Martell started while DeTora could manage only an ineffective [Rest in Peace](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rest+in+Peace) for early action.
@@ -149,7 +149,7 @@ Things didn't start off much better for DeTora in the third, as she had another 
 
 Martell wasn't sitting on his heels, though. [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) and two [Doomed Traveler](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler)s quickly put DeTora under the gun, made worse by the need to play two shock lands untapped. Before Martell even took his third turn, his [Bant](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) opponent was already at 13 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_detora2.jpg)  
+![](https://i.ormos.uk/44/98/4498b08139d0bb810f262f097a2b80027c0284276d0c6941cd05af3f0c9dbfdd.jpg)  
 *DeTora does what she can to fight back after a series of mulligans in the past two games.* 
 
 Martell tried to put the pedal all the way to the floor on the next turn, pairing a [Silverblade Paladin](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverblade+Paladin), which resolved only thanks to [Cavern of Souls](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls), with his now 4/4 [Champion of the Parish](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish). DeTora, however, had the [Azorius Charm](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Charm) for the Champion and a follow-up [Detention Sphere](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere) to take the Paladin.
@@ -174,7 +174,7 @@ Martell, meanwhile, was overstocked with lands. He did manage to flash a [Restor
 
 Until his draw step, that is. A [Zealous Conscripts](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) plucked from the top of his deck let Martell crash in for 9 damage with DeTora's own [Thragtusk](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), dropping her from her previously safe life total down to 12.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_martell2.jpg)  
+![](https://i.ormos.uk/92/14/9214890f74fb74281e2deff899d1ba67d233d54bd7c543c6f7333d1ddcecb05f.jpg)  
 *A timely top-deck in the form of [Zealous Conscripts](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) turns things around for Martell.* 
 
 Unperturbed, DeTora crashed in with both her 3/3 [Beast](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast) and [Thragtusk](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) and took Martell to 12 as well. Unlike her opponent, DeTora's hand was flush with action, including a [Restoration Angel](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) that all but sealed the deal. It blinked out [Thragtusk](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk), gave DeTora five more life and another 3/3 and effectively shut off any semblance of an offense Martell might have had.
@@ -197,7 +197,7 @@ After all the talk of the matchup being unwinnable. After no one giving Martell 
 
 ...except it was Martell who drew well, once again, finding [Falkenrath Aristocrat](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Falkenrath+Aristocrat) to more than run over the mere two lands left in DeTora's hand.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/qf_detora_martell2.jpg)  
+![](https://i.ormos.uk/de/78/de78b12b73e38f802d0a919ab9b75ab1e018d8c366aa46bde1220572f16a9430.jpg)  
 *Despite overwhelming odds favoring her in the match, and no matter how unlikely it is to win, things can go your way. For Tom Martell, wearing Jonny Magic's scarf, today was his day to defy the odds.* 
 
 That's why we play the games.

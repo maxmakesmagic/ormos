@@ -214,7 +214,7 @@ All I've done is swap out eight basic lands for four each of Izzet Guildgate and
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Izzet Signet" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Izzet+Signet"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Izzet Boilerworks" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Izzet+Boilerworks"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Izzet Signet" src="https://i.ormos.uk/c5/d1/c5d1b529244bd51ce3dd2a23c868f1755a02db846c7da7062c47de0162186a42.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Izzet Boilerworks" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Izzet+Boilerworks"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Mana should hardly slow us down here. Bringing together both newer and older ways to make blue and red mana means landing Niv-Mizzet, Dracogenius, which should result in a lot of damage getting thrown around. But even here an Izzet would scoff.
 

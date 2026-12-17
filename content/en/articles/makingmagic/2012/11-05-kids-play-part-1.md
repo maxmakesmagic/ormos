@@ -196,7 +196,7 @@ When your child is little the holidays are more for the parents than the child. 
 
 For example, when Rachel was six months old, Lora found her a very cute bunny costume for Halloween. For the costume party we attended, Rachel was the Easter Bunny, Lora was the Tooth Fairy, and I was Santa Claus (by the way, it turns out it's very hard to find a Santa outfit in October). The next year, Lora found a cute lion outfit, so Rachel was a lion, Lora was a tiger, and I was a bear. (Oh my.) But when Rachel was two and a half, everything changed.
 
-![Little Girl](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Little+Girl)
+![Little Girl](https://i.ormos.uk/3e/79/3e7909027e6c53b7b29e0b6eeccd21ec2be2ac65c8b9ec86819198b3e7e4415a.jpg)
 
   
 

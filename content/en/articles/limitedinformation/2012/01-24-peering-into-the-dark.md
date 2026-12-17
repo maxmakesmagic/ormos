@@ -87,7 +87,7 @@ Just Sunday night, at midnight (EST), the entire set was previewed—so if you h
 
 Don't worry, I'll wait for you to finish going through it.
 
-![](http://archive.wizards.com/mtg/images/daily/li/li179_waiting.gif)  
+![](https://i.ormos.uk/d9/f4/d9f4b3bfb912bba194a8e172648df290ef0309ad4e4aed77378993cd4225854e.gif)  
 
 Done looking at the set? Great! I've got a little bit more supplemental reading for you: [Tim Willoughby's *Dark Ascension* Prerelease Primer](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179), an article which should get you up to speed with everything you need to know about the new mechanics in *Dark Ascension*, a refresher on the basics of how to build a sealed deck, and information about how you might become a zombie this weekend.
 

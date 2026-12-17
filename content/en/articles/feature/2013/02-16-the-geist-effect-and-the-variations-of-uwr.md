@@ -86,7 +86,7 @@ When asked about the Geists weaknesses, Gerlock admitted that it doesn't do incr
 
 To go along with the tempo strategy, Gerlock has left his [Supreme Verdict](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s in his sideboard, preferring to bring them in against more aggressive decks, particularly Gruul Aggro, which is capable of putting a large number of creatures into play in short order, which is a nightmare for Geist. In these cases, Gerlock transitions into a more controlling deck, though he leaves the Geists in his deck alongside the Verdicts and [Rolling Temblor](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Temblor)s.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/gerlock_geist.jpg)  
+![](https://i.ormos.uk/f7/32/f7324807be16ebb03964d86c7f08ecb8cee583709370575ee9749735540b2e25.jpg)  
 *Alex Gerlock, San Diego Pro Tour Qualifier winner, has had a lot of success with his Geist-powered UWR deck at his first Pro Tour.* 
 
 "All I want to do is make it around the turn against those aggressive decks," he explained. "Once I get the chance to reset the board, I can drop a [Geist of Saint Traft](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) onto a relatively empty board and let my tempo engine take over from there."
@@ -95,7 +95,7 @@ Another card is [Supreme Verdict](https://web.archive.org/web/20130216000000/htt
 
 Gerry Thompson piloted his control version of UWR to a nearly flawless record through the first three-quarters of the tournament. As expected, it contained a number of methods to control opponents' creatures, but no [Geist of Saint Traft](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/gerry_flash.jpg)  
+![](https://i.ormos.uk/ff/29/ff29565f14bca0f620c1b7744e5388da98e26f1e9c7b533b406276dd33a06c03.jpg)  
 *Gerry Thompson has also had success with UWR this weekend, crushing opponents in a sea of card advantage thanks to multiple copies of [Sphinx's Revelation](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation).* 
 
 "Geist does the exact opposite of what this deck is trying to do," Thompson explained. "This deck wants to use its cards to trade one-for-one with opponents and then refill my hand with [Sphinx's Revelation](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation). I'm not trying to attack my opponent to death like Geist wants you to do, and he doesn't fit the attrition strategy, so he doesn't belong in the deck."

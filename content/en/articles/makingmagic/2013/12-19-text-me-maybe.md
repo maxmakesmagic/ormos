@@ -104,7 +104,7 @@ Most of the card text style guide talks about text inside the rules box, but the
 
 If the name of a card changes, the new name would be shown in blue text since it doesn't match the printed text. For example, [Clone](https://web.archive.org/web/20131219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone).
 
-![Clone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)
+![Clone](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)
 
  
 
@@ -157,7 +157,7 @@ While the **Magic Online** Card Text Style Guide gives general direction on how 
 
 When a permanent changes color, we change the frame along with it. This is great at communicating the color of a permanent that is one or two colors. However, once a card is at three or more colors you can't tell exactly which colors it is by the frame alone. Blue text to the rescue! In the future, you may see a card that says "CARDNAME is white, blue, red, and green," or even "CARDNAME is all colors."
 
-![Think Twice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
+![Think Twice](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)
 
  
 

@@ -72,7 +72,7 @@ What we haven't yet done, because we're cagey like that, is tell you what exactl
 
 *Archenemy* gives you everything you need to play a new casual variant of the same name. In an Archenemy game, one player—the archenemy—takes on the role of a merciless tyrant bent on total domination. The other players form a team dedicated to stopping the archenemy at any cost, taking a shared turn Two-Headed Giant–style.
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_art1.jpg)
+![](https://i.ormos.uk/6c/8d/6c8d59c97cb6c4e3a885ca223cd09016ae818179dc0dee3fc83a71db054a4b33.jpg)
 
 But teaming up on the archenemy isn't unfair—it's a desperate survival tactic. The archenemy comes to the fight armed not only with a normal 60-card deck, but also with a deck of 20 oversized *scheme cards*. These represent the clever plots and monstrous machinations of the archenemy, and they give his or her deck the power boost it needs to—maybe—take out two, three, four, or even more opponents.
 
@@ -90,13 +90,13 @@ At the start of the game, each player shuffles his or her traditional deck. The 
 
 The archenemy's turn plays out just like a turn in any **Magic** game, with one major difference. As the first main phase of the archenemy's turn begins, that player *sets a scheme in motion*—yes, that is now an actual game action!—by turning the top card of the scheme deck face up. It might look something like this:
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_allInGoodTime.jpg)
+![](https://i.ormos.uk/92/b1/92b1861eed3f549445ac18b92bb1dec9a0d23f76b8b942ed53b0d961ba4c0401.jpg)
 
 Most scheme cards, including this one, have abilities that trigger "When you set this scheme in motion." As with other triggered abilities, archenemy and his or her opponents have the chance to respond to these abilities by casting spells or activating abilities.
 
 Some schemes say *ongoing* on their type line, like this one:
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_myUndeadHorder.jpg)
+![](https://i.ormos.uk/6c/55/6c55b73d33fbdde18065a8cb83b7121ac24dad5dc4dde237dc559008d556834e.jpg)
 
 An ongoing scheme remains face up until an effect causes it to be *abandoned* (put on the bottom of the scheme deck). Most ongoing schemes have a condition that causes them to be abandoned, although it will likely take some work on your opponents' part. Note that ongoing schemes aren't on the battlefield; they're not permanents, and they can't be destroyed.
 
@@ -104,13 +104,13 @@ Schemes that aren't ongoing are simply put on the bottom of the scheme deck once
 
 Some schemes may ask you to pay some amount of mana to reap their full benefits:
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_whichOfYou.jpg)
+![](https://i.ormos.uk/8e/31/8e318093dd5b2fab01f64f2dbc81ac1c87f88d4fd53467e3ea33523621e10c12.jpg)
 
-If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![X Mana](http://archive.wizards.com/images/Symbols/X_mana.gif), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
+If a scheme's triggered ability has one or more targets, as this one does, you'll choose them when you put the triggered ability on the stack, as with any other triggered ability. You won't choose how much mana to pay for ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif), however, until the ability resolves. So your opponents will know *what's* going to take damage, but they won't know how much.
 
 A few "hot seat" schemes let you put one of your opponents in a *very* awkward position by asking, "Self or others?"
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_mayCivilazation.jpg)
+![](https://i.ormos.uk/a4/e9/a4e92bc535bae5ac7e8b4ec8716c8115e16fd0b4e3bafa64dfbcf41141a9207d.jpg)
 
 Will your opponent take one for the team, choosing the option that puts less total hurt on the archenemy's opponents? Or will he or she decide to let teammates take the heat, leaving his or her own position unchanged? A team player will look at this choice objectively, consult with his or her teammates, and choose the option that's best for the team as a whole ... but not everybody's a team player!
 
@@ -124,7 +124,7 @@ The rest of the rules are pretty straightforward. The archenemy starts at 40 lif
 
 The archenemy goes first and draws a card during his or her first draw step. (We told you they were malevolent!)
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_art2.jpg)
+![](https://i.ormos.uk/6b/6b/6b6b119c996b55c06bf7a7da3e9a03e51fb5a31cbaf9b56f64766100a7b0c7ce.jpg)
 
 The archenemy's opponents share a turn, in the same way that teammates do in Two-Headed Giant. You each untap your permanents during your team's untap step, you each draw a card as your team's draw step begins, and so on. Each teammate can play a land during the team's main phase. Each teammate chooses which of his or her creatures will attack the archenemy or a planeswalker the archenemy controls, and then those creatures all attack at the same time. You can't attack your teammates.
 
@@ -132,7 +132,7 @@ The team of players opposing the archenemy needs to work together to have any ho
 
 If you or a member of your alliance is forced to make the ultimate sacrifice and leave the game, the rest of the team continues the fight. However, the usual rules for what happens when a player leaves a multiplayer game apply: All permanents and other cards that player owned leave the game, any spells or abilities controlled by that player cease to exist, and any effects that caused the player to gain control of permanents he or she doesn't own end.
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_art3.jpg)
+![](https://i.ormos.uk/f2/3d/f23df86d1ff2feaf570ca0a8d617e56d1e5232f621c91c461f9c17175a76c4d8.jpg)
 
 The archenemy wins the game by defeating each member of the opposing team. The opposing team wins by defeating the archenemy. Every player on that team wins the game, even players that left the game before its conclusion.
 
@@ -144,6 +144,6 @@ In addition to the default "One vs. Many" Archenemy format, there's a Free-for-A
 
 And that's the deal with *Archenemy*! Well, except for the contents of the four 60-card decks, which come from many different **Magic** sets. And, of course, the 45 different scheme cards. You probably want to know what diabolical schemes you'll be unleashing on your opponents—or what sort of monstrous acts some villain will be committing against you and your teammates! That, however, will have to wait for another time.
 
-![](http://archive.wizards.com/mtg/images/daily/features/feature91_product.jpg)
+![](https://i.ormos.uk/9c/18/9c18a9cfb7022b7412cc26f7179b81f1c55adc09c6f7b1b523ab9d6fa5b3cb98.jpg)
 
 Each *Archenemy* game pack has an MSRP of $19.99, and all four of them will be released on June 18, 2010. *Archenemy* is English-only, but it will have rules support in other languages. *Archenemy* release events will be held June 18-20, 2010 at participating venues. In the meantime, stay tuned to **magicthegathering.com** for more *Archenemy* updates!

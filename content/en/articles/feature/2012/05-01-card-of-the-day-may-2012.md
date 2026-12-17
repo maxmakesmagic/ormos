@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Scrabbling Claws](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrabbling+Claws)** – *Mirrodin* uncommon. When [Scrabbling Claws](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrabbling+Claws) was printed, it was very similar to [Phyrexian Furnace](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Furnace), which already existed. But the Phyrexians didn't exist on Mirrodin, so a new card had to be made. But when *Scars of Mirrodin* came out, the Phyrexians got to Mirrodin after all.
 
-![Legacy Weapon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legacy+Weapon)
+![Legacy Weapon](https://i.ormos.uk/c3/5e/c35e4825eb199ada434d00cf5126e957919876594ba307d7d624aaffde4f1064.jpg)
 
 **[Legacy Weapon](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon)** – *Tenth Edition* rare. The *Tenth Edition* version of [Legacy Weapon](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon) contains references to seventeen other cards. To see them all, [read this Arcana from 2007](/en/articles/arcana/2007/07-17-legacy-weapon-answers).
 

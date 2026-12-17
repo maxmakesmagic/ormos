@@ -109,7 +109,7 @@ My response:
 
 Nathan,
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/global/images/mtgcom_daily_mr52_pic1_en.jpg"><br><i>Mr. Woodall is not a fan of these cards</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ce/92/ce920e8049cb8d863756398fe4474c0874fa8544997bd78c90849c5537acbb75.jpg"><br><i>Mr. Woodall is not a fan of these cards</i></td>&#10;		</tr></tbody></table>
 
 First let me applaud you for an excellently written letter. You do a very good job of expressing your feelings and I hope I can answer your letter with as much thought and thoroughness. By the way, I have a lot to say so be warned that this column will be a little longer than normal. If you want the short version just jump to the end [here](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr52#summary).
 
@@ -121,7 +121,7 @@ I apologize that it's taken eight years for us to have a forum to properly expla
 
 ### 1) All The Cards Cannot Be Good
 
-This first point is the most important. Card power is relative. Ancestral Recall, as an example, is only a good card until we create a card that allows you to draw *four* cards for ![Blue Mana](http://archive.wizards.com/images/Symbols/blue_mana.gif). The thing that defines the power level of any one card is the other cards that exist with it in the same environment.
+This first point is the most important. Card power is relative. Ancestral Recall, as an example, is only a good card until we create a card that allows you to draw *four* cards for ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). The thing that defines the power level of any one card is the other cards that exist with it in the same environment.
 
 One way to look at this phenomenon is to look at Volcanic Hammer. When Volcanic Hammer was reprinted in *Seventh Edition* (it first appeared in *Portal*), many players complained. Why did Wizards put such a “bad card” in the basic set? In the current Standard environment though, Volcanic Hammer is seeing play. How can a “bad card” be good enough to play? The answer rests in the card Lightning Bolt. Lightning Bolt is strictly better than Volcanic Hammer. It has the same effect but its one mana cheaper and is an instant rather than a sorcery. When players first saw Volcanic Hammer, they compared it to Lightning Bolt and, in comparison, Volcanic Hammer seemed pretty damn sucky. But, when Lightning Bolt is removed from the picture, such as in the current Standard environment, Volcanic Hammer looks a lot better.
 
@@ -153,7 +153,7 @@ The best way to examine this quality is to think back to your own **Magic** hist
 
 Here’s the problem: Imagine cards' relative "difficulty" as a slope. Any card below your comprehension level on the slope is either obviously playable or obviously “bad,” and the rest require some thought or game play to categorize. But we have to design **Magic** for all players. That means the more advanced a player you are, the more cards you label as “bad cards.” But the lower-level cards are crucial to allowing the beginning player the same sense of discovery and exploration. You may think that the “lucky charms” (Crystal Rod, Iron Star, Ivory Cup, Throne of Bone, and Wooden Sphere) are bad, but our testing shows that most beginners are drawn to them and only learn over time that they are not as good as they seem (usually because a more advanced player tells them). That is why we keep including them in the basic set.
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/global/images/mtgcom_daily_mr52_pic2_en.jpg"><br><i>These cards fall on an important part of the learning &quot;slope,&quot; and consequently keep getting printed</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/81/2f/812f0d2023c09c7a285bc80220fc238cd1ce22566a6037d7410031f2f1f4584f.jpg"><br><i>These cards fall on an important part of the learning &quot;slope,&quot; and consequently keep getting printed</i></td>&#10;		</tr></tbody></table>
 
 There are two responses I expect to my reasoning, so let me preemptively answer them. First, "**Magic** is an advanced game. R&D’s first level is too low. **Magic** players are a smart crowd. They can figure it out." My answer to that is that we’ve spent a great deal of time and money to understand our player base. We make cards for the first level of difficulty because many players exist at that level. Remember that the average **Magic** player is 13 years old. The future health of the game rests on there being a good entry point for beginners. If new players stop joining, there will be no **Magic** for the advanced players to play.
 
@@ -181,7 +181,7 @@ There is a second benefit of “bad cards.” One of the joys of **Magic** is di
 
 A good recent example would be Pure Reflection (from *Invasion*). This often-dismissed card ended up as a key sideboard card in Zvi Mowshowitz’s winning PT Tokyo deck.
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/global/images/mtgcom_daily_mr52_pic3_en.jpg"><br><i>Henry Stern, William Jockusch, and Worth Wollpert (among others) spend countless hours trying to create balanced environments</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f3/ac/f3ac921323856c04aa179404a3973d9148acdeee01461379c6f71016b0efc60f.jpg"><br><i>Henry Stern, William Jockusch, and Worth Wollpert (among others) spend countless hours trying to create balanced environments</i></td>&#10;		</tr></tbody></table>
 
 ### 7) R&D is Only Human
 

@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8price.jpg)
+![](https://i.ormos.uk/7e/e5/7ee509c6b2d8e46324ed0ca68b52efb437cc379a6d363895042ec03f88ebc633.jpg)
 
 ### Greg Price
 
@@ -91,7 +91,7 @@ render_recovery: []
 [Chalice of the Void](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8lax.jpg)
+![](https://i.ormos.uk/1f/d6/1fd671bb0fe04538ca6b1dbe8cf7f3420d97d892edae888aa35a947ff624aaad.jpg)
 
 ### Ari Lax
 
@@ -120,7 +120,7 @@ render_recovery: []
 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben). It's good against creatures and noncreatures.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8lebedowicz%20.jpg)
+![](https://i.ormos.uk/61/05/61059e50f4a97e3fac0c9da1921b98a2c46f69b882fbb86db2f47ae5886013a1.jpg)
 
 ### Osyp Lebedowicz
 
@@ -149,7 +149,7 @@ render_recovery: []
 [True-Name Nemesis](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True-Name+Nemesis)!
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8grenbaum.jpg)
+![](https://i.ormos.uk/e1/ff/e1ff1c81c73e6f7e368c4d4630c8bd3794e87c7a4bc2f56695fafbb5e23b418b.jpg)
 
 ### Micah Greenbaum
 
@@ -178,7 +178,7 @@ render_recovery: []
 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben). She's done tons of work in conjunction with [Wasteland](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) and [Rishadan Port](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port).
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8nguyen.jpg)
+![](https://i.ormos.uk/ac/d9/acd9789d53496d7c63fbaa6cae885d6647ed3f3fbde4549a37b0480a59f52ae7.jpg)
 
 ### Richard Nguyen
 
@@ -207,7 +207,7 @@ render_recovery: []
 [Stifle](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8lynch.jpg)
+![](https://i.ormos.uk/03/97/0397889183231d5a0d20c95c2d46f7f671ac93fcb121c225cc9d860fe3670c77.jpg)
 
 ### Paul Lynch
 
@@ -236,7 +236,7 @@ render_recovery: []
 [Vedalken Shackles](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) in the maindeck, and [Pyroclasm](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) in the board.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8jarman.jpg)
+![](https://i.ormos.uk/6b/c2/6bc2ead4ab75943f79917640157ede9f922a6a3f97459ebc91d1fa9babbd8a3c.jpg)
 
 ### Brad Jarman
 
@@ -265,7 +265,7 @@ render_recovery: []
 [Rough // Tumble](https://web.archive.org/web/20131102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rough+%2F%2F+Tumble) from the board
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/eternal13/t8tocco.jpg)
+![](https://i.ormos.uk/2b/14/2b14cf2f1933509f36238dc540baa9a1815fe04c86ac763d643968044e8e3219.jpg)
 
 ### Mark Tocco
 

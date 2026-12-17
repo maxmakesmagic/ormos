@@ -183,7 +183,7 @@ Flight Spellbomb | Art by [Franz Vohwinkel](https://web.archive.org/web/20101020
 
 ### Black
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Necrogen Spellbomb" src="http://www.wizards.com/global/images/magic/general/Necrogen_Spellbomb.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Nihil Spellbomb" src="https://i.ormos.uk/f9/75/f975b3ca22a0e98fefbf22fff4884db44a6ab70edebab4d496dc9cd2242e0bfe.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Necrogen Spellbomb" src="https://i.ormos.uk/c7/92/c79283363cff988da82e87d82c71debfc81fca842648ecdcb1cb76beb246a8f0.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Nihil Spellbomb" src="https://i.ormos.uk/f9/75/f975b3ca22a0e98fefbf22fff4884db44a6ab70edebab4d496dc9cd2242e0bfe.jpg">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ![](https://i.ormos.uk/fb/50/fb50f7dc3f45abb10406e14c0bf236d8669ebb25f6aadd2ef1892906250a3bfd.jpg) 
 

@@ -151,7 +151,7 @@ But numbers aren't the whole story! (In fact, numbers aren't very good at tellin
 
  
 
-![Rage Forger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Forger)
+![Rage Forger](https://i.ormos.uk/37/8a/378a1d00b05150048b5ea8c381ee9b9499a13bc5ba91864c35d0cd0102ea38d2.jpg)
 
 There's not much new ground here; *Lorwyn* already inundated us with effects that care specifically about count of a particular creature type. Lead Developer Devin Low outlined these kinds of cards in his article [Count-Me vs. Threshold Zero](https://web.archive.org/web/20080219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl10). It's worth noting that there's a new twist to this category with the inclusion of *Morningtide*: cards that care about the count of a particular class, such as [Rage Forger](https://web.archive.org/web/20080219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Forger) or [Obsidian Battle-Axe](https://web.archive.org/web/20080219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe)... and as I mentioned above, many more decks with be able to assemble something akin to a race/class-powered Voltron using subtype superglue.
 

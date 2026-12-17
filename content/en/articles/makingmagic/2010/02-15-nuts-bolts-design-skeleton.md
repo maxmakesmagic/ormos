@@ -87,7 +87,7 @@ Design Skeletons in the Closet
 
 Let's begin today's column by answering the first question: what exactly is a design skeleton? The simplest metaphor I can think of is a blueprint. Before builders can come in and build a house, the architect has to map out what exactly he wants in the house. A design skeleton is a preliminary blueprint that helps the designer map out what he or she needs to have in the set. Today, I am going to build a design skeleton for an imaginary small set to show you how it is done. I am going to call my small set *Justice* as it is part of the *Truth*, *Justice,* and *The American Way* block (note—not actually a block, I'm making this up). Also, to keep things simple, I am just going to make the design skeleton for the common cards in the set. In a real design, the uncommons, rares, and mythic rares would also be added.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_blue.jpg)  
+![](https://i.ormos.uk/4c/af/4cafd0d05a7b8a69f74d5a368c8e91cd31466b9d348a5e69f512e1ac3d3f84d7.jpg)  
 
 A key part of design skeletons are card codes so if you haven't [read the previous Nuts amp; Bolts column](https://web.archive.org/web/20100215000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/21) I recommend you do so before you move on. Let's begin by laying down the card codes for *Justice*'s commons. I'm going to assume *Justice* has a common cycle of lands and five common artifacts. With this info, here's how the card codes lay out:
 
@@ -158,7 +158,7 @@ The first thing we need to do is to figure out how many creatures we want. To do
 
 #1 – The Set Is Going To Have Around 50% Creatures
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_creatureCross.jpg)  
+![](https://i.ormos.uk/1c/6c/1c6c993bd77ebc9fc8abf8c5622e5dc4397051495915662c0ff14e9ac93506df.jpg)  
 
 The percentage of creatures tends to ebb and flow. Ramp;D's current philosophy is that Limited is more fun if you more often have to stretch a little bit for your last few cards rather than cut cards that you know are strong. At its core, **Magic** is about discovery so we've brought that philosophy to Limited where we want to force players to have to try out cards they might not have played before. Anyway, this means that of the 60 commons, only 30 are going to be creatures.
 
@@ -253,7 +253,7 @@ White
 
 **Size –** Almost all of white's creatures are small. For Limited purposes, we've started giving white more medium creatures. Still, the majority of white should be small.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_WUKey.jpg)  
+![](https://i.ormos.uk/0b/99/0b99fc2cac5447e3ce20313077a0818e5975849bb2d10c5fb783afafb34109f1.jpg)  
 
 **Blue**
 
@@ -267,7 +267,7 @@ White
 
 **Size –** Black gets a mix of small and medium creatures but never large (well, barring some quirky block theme).
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_BRKey.jpg)  
+![](https://i.ormos.uk/d6/2c/d62c2363ccf2a3a379f6dd9de72df94f922c3708cd38fc1a13fe05f1d0a52abd.jpg)  
 
 **Red**
 
@@ -275,7 +275,7 @@ White
 
 **Size –** Red, like black, has a mix of small and medium creatures. Every once in a while red will have a large creature but most often at the small end of the large spectrum.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_GKey.jpg)  
+![](https://i.ormos.uk/3e/e6/3ee6ca004cd8e7ceba69d0e07bd5f1c636ead1574d8a9a65ee80981480499069.jpg)  
 
 **Green**
 
@@ -435,23 +435,23 @@ This demonstrates the point of the skeleton. The skeleton isn't there to lock th
 
 Notice also that I also made some determination of what kind of artifacts I wanted and pointed out that the land was a cycle by stressing the colors.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_graveTwist.jpg)  
+![](https://i.ormos.uk/e4/fc/e4fcde527302082cc84ebeea4f6e691d7062238f251f0bdfc2f0ac690a426c92.jpg)  
 
 Next, I have to weave in whatever the set is about. Let's suppose that the *Truth*, *Justice,* and *the American Way* block is about the graveyard. *Truth* created a graveyard-based mechanic (I'm calling it gravetwist; once again completely made up for this article) that went on permanents and spells. It's something that can be grafted onto any type of spell so I can pair it with different effects. To do this, while I'm weaving the block mechanic in, I'm also going to weave in what I call the basic effects. Let's run through these quickly. These are effects that pretty much show up in every set in common in a particular color:
 
 **White –** White always has some kind of lifegain, enchantment removal, and creature removal (which can include [Pacifism](https://web.archive.org/web/20100215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism)-like effects), and some combat trick (small power/toughness boosting and ability granting are common ones). It often has team boosting ("all your creatures get +1/+1" until end of turn) and damage prevention/redirection.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_lifeCounter.jpg)  
+![](https://i.ormos.uk/67/1a/671ab6b49c3c4f4054cf90a20f81996ef20abd9874dbe07d42ab69bdaac5cb0b.jpg)  
 
 **Blue –** Blue always has a counterspell (often two, one hard, one soft), "bounce" ("return BLAH to its owner's hand"), card drawing, creature-control enchantment (most often locking it down), and sometimes has a card sifting, shrinking ("target creature gets –N/-0 until end of turn"), or twiddling ("tap or untap target BLAH"). 
 
 **Black –** Black always has multiple creature kill (usually "destroy target nonBLAH creature" and "target creature gets –N/-N until end of turn"), discard, graveyard creature retrieval ("return a creature card from your graveyard to your hand"), and often has power boosting ("CARDNAME gets +N/+0 until end of turn), card drawing for life, or damage/life loss to a creature or player oftentimes where you gain life as a result.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_killDirect.jpg)  
+![](https://i.ormos.uk/83/39/83397428e92aa5c5b8ae4d11b615897e29d503490a56359496bfe942c0b78064.jpg)  
 
 **Red –** Red always has direct damage (on numerous spells, some hitting players, some creatures and some both), power boosting, panic effects ("target creature cannot block"), and sometimes haste granting and land destruction.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_gGrowth.jpg)  
+![](https://i.ormos.uk/da/77/da777003337ea3c9414aa509532eb7673f3db687f4c76f41b760bd7cc794711b.jpg)  
 
 **Green –** Green always has power/toughness boosting, land searching, artifact/enchantment removal, and often mana production, life gain, fog ("prevent all combat damage"), and flying destruction.
 
@@ -528,7 +528,7 @@ How many passes a designer does on a particular skeleton has a lot to do with th
 
 It's important to remember that the skeleton is a flexible, living, breathing document. The reason you make it is to give you a sense of where things are in the moment. As cards start going in, you will begin to see where ideas you had won't work and that will force you to reconfigure the skeleton. In the end, the design skeleton is a tool that better allows the designers to get a big picture of all the moving parts to their set allowing them to start figuring out what their set is going to need design-wise.
 
-![](http://wizards.com//mtg/images/daily/mm/mm78_bones.jpg)
+![](https://i.ormos.uk/ab/3e/ab3e05dda7f2b01a073c89a4b3a58c4486bab7ee3f087e81bea0aef27b86c1c3.jpg)
 
 No Bones About It
 

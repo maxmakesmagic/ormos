@@ -91,15 +91,15 @@ render_recovery:
 ---
 Well, hello there! This is yet another installation in the weekly From the Lab column, in case you were lost. I know when it starts snowing, my sense of direction fades to black quicker than the landscape fades to white. A winter wonderland in New York starts off as titled, but quickly loses any trace of "wonder," culminating in straight-up depression in mid-February. So I've got to build up some positive energy to get me through.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_winter.jpg)  
+![](https://i.ormos.uk/4a/4f/4a4f08a5c9934d7b2d504072de8ba614f9066004cc2b9dae610318decf891830.jpg)  
 
 Fortunately, all you readers out there have unwittingly helped me out in that area. How? By sending me email after intriguing email, which I wholeheartedly appreciate. Whether the message contains a cool and inventive decklist or idea, or a response to a question proposed by yours truly, or a "Your combo doesn't work because \_\_\_\_\_\_\_\_\_!", I welcome them all. Thanks to a particular abundance recently, I think I'll address all three types today. Of course, I'm also going to be doing regular old Johnny things, including the introduction of the third Noel-hosted From the Lab contest. But don't scroll all the way down yet!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_cobraGameState.jpg)  
+![](https://i.ormos.uk/ad/1c/ad1c815b91dbe0dd5ed3a91be86c6b862ae4941ec447fa9b4077b73bace055fd.jpg)  
 
 I received a lot of friendly reminders that the lands that [Realm Razer](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realm+Razer) returns to the battlefield enter tapped, not untapped. However, there is still a way to generate the required ![4 generic mana](/assets/mana/colorless4.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg) to keep the combo going. (If you're lost at this point, check out [last week's article](https://web.archive.org/web/20091210000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/67).) If you have four lands exiled by the Razer, and have two [Lotus Cobra](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra)s on the battlefield, when they come back, the Cobras will recognize that and add (4 x 2 = ) eight mana to your mana pool. That's why the deck included so many creature-finders such as [Primal Command](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Command) and [Chord of Calling](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling), because you need to stick two Cobras on the board to go infinite.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_sigilCaptain.jpg)  
+![](https://i.ormos.uk/fe/c8/fec8fe19616844fafee8bd7e94c3d2d81e3be43e3be185068d97dcaba6ece1bd.jpg)  
 
 Onto the sparse results of the question I posed in last week's article: Which possible race/class combination could out-badass "Rhino Soldier"? I got two handfuls of responses, which I was more than thrilled about.
 
@@ -109,7 +109,7 @@ The funniest one was definitely the following, dreamed up by Marek Bozykowski: G
 
 Now, onto the two actual contenders in the quest to be more badass than Rhino Soldier. Nino P. had the close runner-up. Nino, who loves Knights as a class and claims to use one in every deck he has, submitted the very cool "Centaur Knight." In Nino's words, a Centaur Knight is, "an armored centaur who doesn't need a steed because of the obvious reason ...." Now that is cool.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_basiliskAssassin.jpg)  
+![](https://i.ormos.uk/cd/96/cd960831c93d88061211504f9e2fe3e2e4d94de23c80e65830edb1a88fb1c739.jpg)  
 
 But the best one, in my mind, actually outdoes Rhino Soldier itself. Ready? Tristan Sommer's email didn't need any other words than the following: 'Basilisk Assassin.' Wow. This is possibly the most terrifying race / class combo ever. A Rhino Soldier can be handled. A Basilisk Assassin? I'm already dead just thinking about it! I salute you and your lethal mind, Tristan.
 
@@ -117,11 +117,11 @@ A Great Furnace
 
 Another widely participated reader interaction in response to last week was one I hadn't anticipated: a use for an indestructible [Spitemare](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitemare). Before, I had mentioned sacrificing a [Dauntless Escort](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Escort) to make the red and white hybrid creature indestructible. Then, I went on to [Lightning Bolt](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) it, and laugh at the endless redirection. However, I thought there was no way to take advantage of such hilarity.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_furnaceArt.jpg)  
+![](https://i.ormos.uk/c7/2d/c72d7cbd606ae6796bd5105579585b88b9c6ac272d54c7d7c1c40d816d8a221c.jpg)  
 
 Boy, was I proven otherwise. A whopping *six* readers made more or less the same suggestion: [Furnace of Rath](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath)! Those who made the suggestion were Arudis, Jon Marinner, Nathan Rich (who was the only one to alternately suggest [Quest for Pure Flame](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Pure+Flame)), Enrique Gamez, Christopher Borriello, and Bradley Moore, who summed it up well: "If you add [Furnace of Rath](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) you could [Lightning Bolt](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)[Spitemare](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitemare) and the damage it deals to itself each time doubles from the Furnace. After you have the number up to, say, 60,000 for good measure, you can aim it at your opponent's head." (It won't be exactly 60,000, but that's not really the point.)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_3Cards1.jpg)  
+![](https://i.ormos.uk/ca/3a/ca3a5b523a7ff1973a57cfb1c6823e4a6219e4d9576b646d4e0973120bdeb718.jpg)  
 
 Many others added a lifelink effect (Chris Angelico's favorite is [Behemoth Sledge](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge)) to gain infinite life as well as blast your opponent with infinite damage. Andrew thought having a [Rite of Passage](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Passage) of the board would be great, as it makes the [Spitemare](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitemare) arbitrarily large. David concurred and added [Druid's Call](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Call) as another infinite mechanism, this one pumping out infinite 1/1 Squirrel tokens. Any of these plans works fine without [Furnace of Rath](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) as well.
 
@@ -193,7 +193,7 @@ Okay, let's take a quick break from email rooting and mailbox sifting. Notice on
 
 Okay, I guess that eye-feast was more of an eye-morsel. It's true that [Cosi's Trickster](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster) isn't exactly the strongest creature ever. However, it's certainly intriguing enough for me to look at it twice. [Cosi's Trickster](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster) is the second permanent card to explicitly care about your opponent shuffling his or her library, after [Psychogenic Probe](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychogenic+Probe). I remember I had a weird [Psychogenic Probe](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychogenic+Probe) deck I used to play online all the time. It frustrated the heck out of my opponents, which I guess is one way to win the game.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cosi%27s+Trickster"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychogenic+Probe"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Psychogenic+Probe"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cosi%27s+Trickster"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychogenic+Probe"><img alt="" src="https://i.ormos.uk/88/6d/886da8944a83984b64595df46df944005cf66f8e8fed3a602fddea9a9a4ba0f9.jpg"></a></div></div></td></tr></tbody></table>
 
 How can we make our opponent shuffle his or her library to amp up the Trickster? For the sake of, well, something, let's stick within the Standard environment. Good thing, too, because in Standard there are these lands that sacrifice themselves to search up basic lands. They are quite good and widely played, so by that measure alone, [Cosi's Trickster](https://web.archive.org/web/20091210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cosi%27s+Trickster) should accumulate a few +1/+1 counters.
 
@@ -279,7 +279,7 @@ Okay, contest time.
 
 Since **magicthegathering.com** will be on re-runs for two weeks starting the week after next, we'll all have some time to chill and regroup. I'm announcing this contest now, so you can (if you wish to participate) start working on deck lists and thoughts over the holidays.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_chandraSlice.jpg)  
+![](https://i.ormos.uk/a1/f4/a1f40f9ec199b70caaa0db27201a626a0b7c360b8b97d660eb2931f7962377df.jpg)  
 
 When reveling in the aftermath of the highly successful Birthday Contest ([Part I](https://web.archive.org/web/20091210000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/47), [Part II](https://web.archive.org/web/20091210000000/https://magic.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/49)), I wondered how I could follow it up. As fun as restrictive deck building competitions are, the restrictions were off-putting to some Johnnies out there who got saddled with an unbuildable pile of cards. Also, checking each and every deck was a challenge, and grading them even more so. I could barely sort out the top six decks from each other in terms of ranking.
 
@@ -368,7 +368,7 @@ So Black Jester's deck had a theme, and a game plan. Here's "Hot Blooded."
 
 As you can see, this deck has excited me enough to create a contest based on the goal Black Jester set. Here's the contest.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl68_pwTops.jpg)  
+![](https://i.ormos.uk/98/90/9890ad8b3dc97cca2db591b8894ebf92ed6f2d01da4d4c825538be97b47f5ebd.jpg)  
 
 **Design a deck around a planeswalker.** You can choose any planeswalker, from *Lorwyn* to *Zendikar*. Note that any planeswalkers in *Worldwake* will be left out in this contest, because they're not out yet.
 

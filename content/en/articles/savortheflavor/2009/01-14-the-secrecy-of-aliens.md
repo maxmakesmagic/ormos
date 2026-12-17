@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/stf/stf21_alien.jpg)
+![](https://i.ormos.uk/dd/1a/dd1ad4ff2a198b3bef1e52766d9584b869e275df4fa3b5f3d2a18b5ba0c41363.jpg)
 
 Every year across the world, thousands of sightings of unidentified flying objects (UFOs) are reported. Eyewitnesses report seeing strange lights in the sky, oblong objects moving irregularly along the horizon, inexplicable radar blips, or other strange occurrences. Almost all of these cases can be explained by conventional phenomena, but many each year go unexplained. In these murkier cases, where facts are insufficient, belief often takes over. Some see coincidence, merely a set of unusual but natural circumstances made mysterious by limited observation. Some see evidence for human intervention, the results of an elaborate hoax or even a government cover-up. Others see proof of extraterrestrial life, of visitors from another world.
 
@@ -93,7 +93,7 @@ You ignite your quantum folding-engines, crinkle the crap out of the universe, a
 
 And yet you don't even make the front-page news.
 
-![](http://wizards.com//mtg/images/daily/stf/stf21_dirigible.jpg)
+![](https://i.ormos.uk/af/a8/afa8548e29c2bd3b5b1ef0946da8fe4f5f0afcf033f6ca5fefa787a40422538c.jpg)
 
 The quantum distortion of your space-folding is written off as the energetic hiccup of a solar flare—the NASA folks nod sagely, as they see this kind of thing from time to time. The curling streaks from your atmospheric drives are explained as cirrostratus clouds caught between two fronts—unusual, say the local-news meteorologists, but not supernatural. The very freaking *observation of your ship* by air traffic controllers and picnicking families in the city park is rationalized as a quirk of the light, having been bent through an optical illusion created by a temperature inversion at the horizon, or maybe it was some kind of weather balloon—whatever. In the end, nobody gives your arrival a second thought.
 
@@ -103,7 +103,7 @@ But hold on. In a way, this reception is completely expected. You thought the mo
 
 So maybe it's worth exploring around here a little more. Maybe this encounter could use some real face-to-face. You throw your folding-engines into don't-rewarp-the-universe-yet mode, find a place to park, engage the cloaking device for safety, deploy the gravitic hover-springs, and set 'er down. You walk through the semipermeable magneto-shield that serves as your ship's front hatch, emerge into visibility, and greet the cute human family of picnickers.
 
-![](http://wizards.com//mtg/images/daily/stf/stf21_phone.jpg)
+![](https://i.ormos.uk/d9/d9/d9d924b3bd8222f2669ce9ee9922dc7ac917b403c45c84ea0aeb5fa433048f0d.jpg)
 
 Stares. Gaping jaws. "W-w-where did you just come from?"—that sort of thing. 
 
@@ -125,7 +125,7 @@ Maybe the forthright plan isn't such a good one. Maybe the xenoethnologists from
 
 But that's ridiculous. You've conquered astronomical distances to get here. You've succeeded at a titanic feat at the cost of several colony worlds' worth of economies. You owe it to those whose energies you sponged to make your trip, this monumental achievement of space travel, worth the effort.
 
-![](http://wizards.com//mtg/images/daily/stf/stf21_arrows.jpg)
+![](https://i.ormos.uk/41/d0/41d017c395c92d68a618cc9f560dcec6338e0e1c2b14b7c24121139a5ceb5dad.jpg)
 
 So maybe you should go full-steam the other way. Maybe you should make an even bigger deal of your arrival. Maybe you should decloak your ship, deactivate your nanodisguise, and make a spectacle of it, eye-tentacles and all. Maybe you should wave goodbye to this podunk park, set down your springs in the middle of U.N. World Headquarters, blast a bit of your quantum coils' incendiary waste products into the air for a flashy light show, and blow their little monkey minds. Maybe you should force them to wake up and smell the knowledge, against their will if need be, so that you can get underway with the history-making interstellar commerce already. 
 
@@ -135,7 +135,7 @@ So, showy or subtle? The bare facts or a series of disguises? Truth or lies?
 
 Your mission plans are already going awry, so you think hard. Even if you managed to convince some of these humans that you are from a faraway planet while assuring for yourself some reasonable measure of safety, you have no means of truly proving your claim to them. Your nanites are not adaptable to their human physiology, so they can't survive the ravages of the void via your means of travel. Even with a complete refuel using a tremendous application of the local energies, your ship could only carry *you* back to your home planet, not an Earth visitor. For now, the best thing you could transport would be your own experiences, your information, your recordings of the conditions there on Earth, for your associates back home to study and enjoy. 
 
-![](http://wizards.com//mtg/images/daily/stf/stf21_scroll.jpg)
+![](https://i.ormos.uk/79/ac/79acba84835b85ccd656fb38b5b842ed319c69409b71a468e48a73e69c9a7d71.jpg)
 
 Perhaps, in the great patience of time, a slow communion of scientists from both your worlds could enable the construction of some sort of two-way travel gate, a stable wormhole or doorway to bridge the yawning gulf of space between your civilizations. But that's far past the farthest reaches of hope.
 
@@ -145,13 +145,13 @@ It's the right thing to do, you decide. Still, as the family hurries to pack up 
 
 So it is with planeswalkers.
 
-![](http://wizards.com//mtg/images/daily/stf/stf21_planeswalker.jpg)
+![](https://i.ormos.uk/ef/59/ef593a862d86a381d11de3593f9385558af07411255ae6fc82e2c6f503117f5c.jpg)
 
 Agents of Artifice
 
 The Jace Countdown is on! The release of [Ari Marmell's *Agents of Artifice*](https://web.archive.org/web/20090114000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/96), the first in a series of planeswalker novels, is less than two weeks away. Mark your calendars for January 27!
 
-[![](http://wizards.com//mtg/images/daily/stf/stf16_splash.jpg)](https://web.archive.org/web/20090114000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/96)  
+[![](https://i.ormos.uk/15/38/1538dba2cee457b9eaf63afa68cce3f6f65bdbe9840de24d8add7340e67e95bc.jpg)](https://web.archive.org/web/20090114000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/96)  
 
 Letter of the Week
 

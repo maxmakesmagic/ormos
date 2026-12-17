@@ -56,7 +56,7 @@ If I said the last few rounds of a Grand Prix are "like a crucible heated to for
 
 But those battling among the top tables really are under the heat to perform. It's why the last few rounds are so interesting to look at for decks. Updating the data through the last three rounds, I kept all of the previously noted decks that had a round with that lease three players playing it among the Top 25 tables, and added new decks that cropped up.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/Rd15bar.jpg)
+![](https://i.ormos.uk/cf/46/cf46334808f90462f2cb0003f92c773e14c645aa49e7f84743c6d9caddb1deb3.jpg)
 
  
 
@@ -66,7 +66,7 @@ If it looks like there's a strong upward trend for RUG Delver, you'd be right. I
 
  
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/Rd15line.jpg)
+![](https://i.ormos.uk/2c/35/2c35de434ab590da77ea394b31d2b3645144721811b893479e37852273224c0c.jpg)
 
  
 

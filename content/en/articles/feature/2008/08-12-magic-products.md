@@ -66,7 +66,7 @@ Limited-Edition Expansions and Core Sets
   
   
 
-![](http://wizards.com//mtg/images/tcg/products/nav/01_allProductsBGtopOfStandard.jpg)
+![](https://i.ormos.uk/a8/ff/a8ff352c6d6d786ed46b2d48b9ec9dfa83856d1a13a0fd3ac6d4a106288dfc4a.jpg)
 
 **Standard**
 
@@ -117,7 +117,7 @@ Core Set
 
 [Standard Rules and Banned List](https://web.archive.org/web/20080812000000/https://magic.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrstandard)
 
-![](http://wizards.com//mtg/images/tcg/products/nav/03_allProductsBGBottomOfStandard.jpg)
+![](https://i.ormos.uk/82/38/8238f62cd03a8779df9b1be761f340a59bc524490f0f5f011b0276230505bbbb.jpg)
 
   
 
@@ -377,7 +377,7 @@ Kamigawa Block
 
 [Modern Rules and Banned List](https://web.archive.org/web/20080812000000/https://magic.wizards.com/Magic/TCG/Resources.aspx?x=judge/resources/sfrmodern)
 
-![](http://wizards.com//mtg/images/tcg/products/nav/05_allProductsBGbottomOfMain.jpg)
+![](https://i.ormos.uk/54/76/5476d32873dd6c6dc6636c0a10f19cb0708b20ddedc9c08c77b98f579859ba33.jpg)
 
   
 

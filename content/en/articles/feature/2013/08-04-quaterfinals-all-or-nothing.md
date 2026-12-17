@@ -63,7 +63,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFHungaryAustria)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFHungaryAustria)
 
   
 [Team Hungary  
@@ -76,7 +76,7 @@ vs.
 Team New Zealand  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFBelgiumFrance)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFBelgiumFrance)
 
   
 [Team Belgium  
@@ -90,7 +90,7 @@ There was a kind of nervous energy to both teams as they made their way to the t
 
 The Czech Team's higher seed put them on the play for Game 1, and Mendl took full advantage. He played out the ideal opening against Blue-White Red: turn one [Elvish Mystic](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), turn two [Domri Rade](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade). It provided him a steady stream of creatures while Carter could do nothing but play out his lands. He managed to burn Domri out after Mendl used Domri's [Pit Fight](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Fight) ability, but Mendle had another copy of the planeswalker at the ready. A [Warleader's Helix](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warleader%27s+Helix) took it out almost immediately, but Carter had no answer for the many creatures it had served up.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_NZ.jpg)  
+![](https://i.ormos.uk/cd/6d/cd6d59eebc022b4d01096b7f438780cb4be2922c76290a35fd253487b1501cfb.jpg)  
 *New Zealand goes up against Stanislav Cifka and the Czech Republic in the Quarterfinals of the World *Magic* Cup.* 
 
  
@@ -105,7 +105,7 @@ Shuffling up for their first game, Chung asked Cifka what he thought about their
 
 On paper, the middle match seemed to be a lock for New Zealand. Cifka estimated his chances at about ten percent. Of course, that was before Jason Chung had to send back his first two hands, starting on just five cards. It got worse in a hurry. Cifka slowed down the early attackers with [Ratchet Bomb](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) and an [Augur of Bolas](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas), and then tapped five for his deck's ace in the hole: [Curse of Death's Hold](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Death%27s+Hold).
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_czech2.jpg)  
+![](https://i.ormos.uk/1a/d1/1ad1d59f09695aa420304eb218ef0387a2c6eced7b42414b5d7dbe8ba08332f1.jpg)  
 *Cifka keeps his eyes on his teammates and their matches along with his own.* 
 
  
@@ -120,7 +120,7 @@ This match had gone quickly. In the first game, Zheng joined his teammate Chung 
 
 The second game had gone much better for Zheng. He didn't have the all-important turn-two [Farseek](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek), but seized his chance after Kopecky led with [Avacyn's Pilgrim](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) and then [Voice of Resurgence](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) without playing a second land. Zheng tapped three for a Bonfire for one, hoping to cripple Kopecky's mana. He wouldn't have it so easy. Kopecky plucked the land he needed and dropped [Spectral Flight](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Flight) on his Voice and hit for 4.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/qf_czech.jpg)  
+![](https://i.ormos.uk/53/ab/53ab10dc7c047ccff0eecee0541b1b9b1bb76ccfbae1e330441879d4d5a82dec.jpg)  
 *Leos Kopecky's Hexproof deck presents many threats that are difficult to answer.* 
 
  

@@ -61,7 +61,7 @@ archive_source:
   sha256: bebee34d0fd719230ee8e30147985be875fb70a4904178f6a3b4dce97f95b878
 render_recovery: []
 ---
-![Auramancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)
+![Auramancer](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)
 
 **[Auramancer](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)** – *Odyssey* common. One of the hard rules of **Magic** card naming—with a few exceptions—is that a card's name only contains a game term if it actually has something to do with that game element mechanically. That rule, of course, can only apply to game terms that existed at the time. Even though "Aura" is now an enchantment subtype, this little 'mancer can mance any kind of enchantment, Aura or no.
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Traitor's Clutch](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traitor%27s+Clutch)** – *Time Spiral* common. The *Time Spiral* card [Traitor's Clutch](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traitor%27s+Clutch) has the power to turn any 0/1 into a pretty good simulation of The *Time Spiral* card [Nether Traitor](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Traitor). Some of the references in that block are just to the block itself!
 
-![Maga, Traitor to Mortals](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maga%2C+Traitor+to+Mortals)
+![Maga, Traitor to Mortals](https://i.ormos.uk/79/7a/797a8b0cd332733f10d450c595b0e7b0249fef8383957f58382af05a328c5001.jpg)
 
 **[Maga, Traitor to Mortals](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maga%2C+Traitor+to+Mortals)** – *Saviors of Kamigawa* rare. After the sack of Minamo, Maga took to wandering Takenuma while trying to learn more about oni. Eventually, as his name implies, he became more sympathetic to the spirits than to humans.
 
@@ -117,7 +117,7 @@ render_recovery: []
 
 **[Glissa, the Traitor](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa%2C+the+Traitor)** – *Mirrodin Besieged* mythic rare. Glissa was held in stasis by the Phyrexians until it was time to take over Mirrodin. When the Mirrodin-Phyrexia war began, Glissa returned to the Tangle to carry out the will of her dark masters.
 
-![Commandeer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commandeer)
+![Commandeer](https://i.ormos.uk/21/74/21748f7ecdf571782ac7344621a71a0b45e3510f5d0b9f125f5a903a4c390693.jpg)
 
 **[Commandeer](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer)** – *Coldsnap* rare. "Commandeer" would be a good name for a format where instead of a Legendary general, you can only choose from [Gang of Elk](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gang+of+Elk), [Glimmerpoint Stag](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpoint+Stag), and [Great Sable Stag](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag).
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 **[Zhou Yu, Chief Commander](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhou+Yu%2C+Chief+Commander)** – *Portal Three Kingdoms* rare. Zhou Yu's restriction of only being able to attack islands is probably a reference to the [Battle of Red Cliffs](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=10501), in which he commanded the forces that destroyed the naval fleet of [Cao Cao, Lord of Wei](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cao+Cao%2C+Lord+of+Wei).
 
-![Commander Greven il-Vec](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commander+Greven+il-Vec)
+![Commander Greven il-Vec](https://i.ormos.uk/57/3b/573b5344c18989c008420e968ea5c36d0beb5a8976b4e30341d12d484b50b19f.jpg)
 
 **[Commander Greven *il*-Vec](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Greven+il-Vec)** – *Tempest* rare. Greven was a main antagonist in the *Weatherlight* Saga. He's the captain of the [Predator](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator). And he's literally the face of [Hatred](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hatred)!
 

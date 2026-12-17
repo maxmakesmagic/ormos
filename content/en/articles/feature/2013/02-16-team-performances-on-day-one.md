@@ -65,7 +65,7 @@ Play-test teams have long been a part of *Magic*'s history. Top 8s of Pro Tours 
 
 While teams never went away, there has been something of a team renaissance as of late as new teams form in the arms race started, one could argue, by the creation of the ChannelFireball super-team a few years back.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/channelfireball.jpg) *A surge of super-teams have descending onto the tournament floor this weekend. ChannelFireball isn't the only big team being represented here this weekend!* 
+![](https://i.ormos.uk/42/9c/429c8363cca188f084ff60bedbf8c236f063a0a4d65259cccec9a45c212f2c57.jpg) *A surge of super-teams have descending onto the tournament floor this weekend. ChannelFireball isn't the only big team being represented here this weekend!* 
 
  
 

@@ -53,7 +53,7 @@ render_recovery: []
 ---
 ### September 27-29: Phoenix Foundation takes Pro Tour–Boston
 
-![Kai Budde, Dirk Baberowski, and Marco Blume](http://www.wizards.com/sideboard/images/ptbos02/725.jpg "Kai Budde, Dirk Baberowski, and Marco Blume") 
+![Kai Budde, Dirk Baberowski, and Marco Blume](https://i.ormos.uk/71/70/7170396dca6d9cc90f537b53708e26492df430dbfd8b31df77b808dbd0c813c7.jpg "Kai Budde, Dirk Baberowski, and Marco Blume") 
 
   
 

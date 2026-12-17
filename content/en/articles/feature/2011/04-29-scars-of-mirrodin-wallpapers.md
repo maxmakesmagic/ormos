@@ -95,7 +95,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ### Mox Opal
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/som/factionwars/hotspots/lg/131402b.jpg)[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402a.jpg) | [1024x768](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402b.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402d.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/som/factionwars/hotspots/lg/131402b.jpg)[iPhone](https://i.ormos.uk/32/de/32de7824cbed661dd4e3060b38e1d16a2638686dd98c4a2155105686785c4c19.jpg) | [1024x768](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402b.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131402d.jpg)
 
   
 
@@ -125,7 +125,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ### Scars of Mirrodin Fat Pack
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/som/factionwars/hotspots/lg/131477b.jpg)[iPhone](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477a.jpg) | [1024x768](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477b.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477d.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/som/factionwars/hotspots/lg/131477b.jpg)[iPhone](https://i.ormos.uk/97/29/9729bee6ba3db8d06b949b0bef774bc059f3b5bc9986751b4c690fc078731193.jpg) | [1024x768](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477b.jpg) | [1280x1024](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477c.jpg) | [1600x1200](http://media.wizards.com/images/magic/som/factionwars/hotspots/lg/131477d.jpg)
 
   
 

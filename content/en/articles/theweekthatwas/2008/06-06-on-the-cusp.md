@@ -596,7 +596,7 @@ Right behind Adam was rising Croatian star Grgur Petric Maretic, who had previou
 
 ***BDM**: How did you qualify for Pro Tour–Hollywood? Any funny stories about qualifying?*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/yurchick.jpg"><br><i>Yurchick's finish at Grand Prix–Philadelphia punched his ticket to Hollywood.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ca/c5/cac5b83ac3956dcf15a0609e6d11917cc44d1f481e2705815d8579f9a632b72e.jpg"><br><i>Yurchick's finish at Grand Prix–Philadelphia punched his ticket to Hollywood.</i></td></tr></tbody></table>
 
 **Adam:** I was qualified on rating after Worlds, but with two Grand Prix and around ten PTQs I could attend, I couldn't bring myself to sit on it. I also had the free invite from Level 3, but wanted to save it for Berlin or Worlds. Sure enough, my rating was down below the cutoff and my back was against the wall going into Grand Prix–Philadelphia. Instead of heading to the site on Friday, I stayed at Brett Blackman's and had a revelation. I brewed up the Blue-white Tron deck late Friday night with Josh Wludyka while playing with Brett's cat and watching a movie, got second, and qualified.
 
@@ -817,7 +817,7 @@ I expected most people to play Faeries, so I tested mirror a lot and figured out
 
 **Adam:** Definitely Round 14, when I lost 2-1 to Nico Bohny, playing Doran. He had the standard turn-two Doran draw all three games which put me on the back foot. He also ran Oblivion Ring, which was crucial in removing Chameleon Colossus. Since it was such a tight match, looking back I feel like I could have somehow won doing something differently, but really have no idea how.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/scheel.jpg"><br><i>With back-to-back 11th-place finishes in different formats, Brandon Scheel has become one of the U.S.'s best players.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7e/b2/7eb2c06f523baa0e02fe9cb2cd1f26d810d1d3500c41c2d008daaac6c51b2daf.jpg"><br><i>With back-to-back 11th-place finishes in different formats, Brandon Scheel has become one of the U.S.'s best players.</i></td></tr></tbody></table>
 
 **Brandon:** My last loss came in the 14th round to Marijn Lybaert. I won Game 1 with quick Doran beats but really needed to draw a Mind Shatter Games 2 or 3 to have a decent shot. I should have been running a third Mind Shatter in the sideboard and almost had added one more before the tournament.
 

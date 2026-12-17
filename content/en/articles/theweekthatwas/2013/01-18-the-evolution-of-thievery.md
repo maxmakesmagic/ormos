@@ -87,7 +87,7 @@ I wrote during [week one](/en/articles/theweekthatwas/2013/01-04-ooze-asking) ab
 
 Prime Speaker Zegana is going to get me more card advantage than Momir himself and may actually replace my Commander. Worst-case scenario, you get one card from the prime speaker herself, but let's be honest, you don't play Commander thinking about worst-case scenarios. Momir Vig would go right into the deck if I can somehow bring myself to switch Commanders.
 
-<table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/2c/ae/2cae133940eeb063a5e7dcd1a6d92b00b62ccac036a5c8cfb23ea27a3743b88d.jpg"></td>&#10;					<td>&#10;						<div><div><img alt="Momir Vig, Simic Visionary" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Momir+Vig%2C+Simic+Visionary"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/2c/ae/2cae133940eeb063a5e7dcd1a6d92b00b62ccac036a5c8cfb23ea27a3743b88d.jpg"></td>&#10;					<td>&#10;						<div><div><img alt="Momir Vig, Simic Visionary" src="https://i.ormos.uk/12/99/1299234fba08b6075a55b76c23c505087d1ecc9eed8994b80e275f2b7cb6db05.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Gyre Sage is going to be a sweet mana-ramp creature that can also do some beatdown duty if needed. If you read Mike's preview of the card [last week](/en/articles/top-decks/2013/01-10-get-big) and saw his comparisons to [Quirion Dryad](https://web.archive.org/web/20130118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad) then you already know I have a soft spot for this card and will be playing it in formats ranging from forty cards to ninety-nine. 
 

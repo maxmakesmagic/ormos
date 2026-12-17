@@ -72,6 +72,6 @@ And since that symbol has [shown up again](https://web.archive.org/web/200910270
 ![](https://i.ormos.uk/e3/a7/e3a7d8c31d6ad57f7eca59941cee8fee2d891004bb5a8793c6b818d4a77ee9b3.jpg)[Vile Requiem](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Requiem) by Carl Critchlow  
   
 
-![Carnival of Souls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnival+of+Souls)
+![Carnival of Souls](https://i.ormos.uk/34/90/34903f011265febfa3aa27b7892a01ccae02017f9eb676c5f57016d811f0dd28.jpg)
 
 ![](https://i.ormos.uk/e2/15/e2152b37fcd19c6057f3c24df1775ad254be0778b61fdd7868b0460a5207236a.jpg)[Carnival of Souls](https://web.archive.org/web/20091027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnival+of+Souls) by Brian Snoddy

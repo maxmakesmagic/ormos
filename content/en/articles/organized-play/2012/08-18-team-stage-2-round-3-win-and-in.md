@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
 
   
 [Ukraine  
@@ -75,7 +75,7 @@ vs.
 Finland  
 (Team Contructed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
 
   
 [Quarterfinal  
@@ -95,7 +95,7 @@ Here's the scenario. Three teams in the group were still alive for the Top 8. Fi
 
 Both teams pounded fists with their respective teammates before the match started, primed for their win-and-in match. Neither squad had any margin for error, so we went ahead and followed each of the matches that mattered.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/081812_6824.jpg)  
+![](https://i.ormos.uk/9d/81/9d81966cd3ae2321468d4036cafc1651070b6ebd921410e8febfddb720dbe321.jpg)  
 *The stakes couldn't be higher: It was win-and-in for either Finland or the Philippines.* 
 
  
@@ -116,7 +116,7 @@ Unlike the grind-fest that was Game 1, the second set between the two was quite 
 
 With that, the Philippines were up a quick game and halfway to securing their spot in the Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/081812_6833.jpg)
+![](https://i.ormos.uk/97/3b/973b6a8fb3f48f24921ac2fc505ee28ffd5875096a50d4ec2b3eba1ecf8d0671.jpg)
 
 *The Philippines's Andrew Cantillana (right) put his team up early on the way to a possible Top 8 berth.* 
 
@@ -146,7 +146,7 @@ Camangon wasn't done yet, though. With Hagkvist at a low life total, he was forc
 
 But it wasn't to be. Hagkvist was forced to drop to just 2 life fetching lands, and at that point almost any extra creature from Camangon became lethal, meaning any game win from the Philippines, in either Modern or Block, would seal their ticket to the Top 8 while Finland would have to squirm over the Croatian result.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/081812_6831.jpg)  
+![](https://i.ormos.uk/5a/78/5a783fd300aff985240a259364f0adea3214bc73cc3cf24afab2c0f2ea87b1ee.jpg)  
 *Sami Haggkvist (left) and Max Sjoblom (right) face off against their opponents as Matti Salmi watches on.* 
 
  

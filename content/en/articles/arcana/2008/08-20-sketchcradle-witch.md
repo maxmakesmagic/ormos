@@ -88,4 +88,4 @@ In the end, Steven took the bottom sketch and filled it out nicely, as you can s
 
 And here's the card as you can see it in booster packs.
 
-![Seedcradle Witch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedcradle+Witch)
+![Seedcradle Witch](https://i.ormos.uk/af/bf/afbf29634ac3b6413c304fb6b61398b90ecfeeb6903adb87c13a110d5eee893c.jpg)

@@ -141,7 +141,7 @@ I could go on all day here, but the important topic today is the contrast to thi
 
 Flavor-driven or "top-down" design involves designing cards where flavor elements take precedent over mechanical elements.
 
-<table><tbody><tr><td><div><div><img alt="Boggart Loggers" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boggart+Loggers"></div></div></td><td><div><div><img alt="Greatbow Doyen" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Greatbow+Doyen"></div></div></td><td></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Boggart Loggers" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boggart+Loggers"></div></div></td><td><div><div><img alt="Greatbow Doyen" src="https://i.ormos.uk/97/ba/97ba9ff2f17d7a18a9ae3f7914772a3b386788bfd97a1b5e289d5402c1ce663b.jpg"></div></div></td><td></td></tr></tbody></table>
 
 These cards don't make sense from a purely mechanical color-pie standpoint, but perfect sense from a flavor standpoint. **Magic** sets normally contain just a handful of top-down cards. Flavor-driven cards are notably abundant in Alpha, the game's original release:
 
@@ -223,7 +223,7 @@ You probably noticed that "hand" has kept its mechanical name instead of becomin
 
 We use term "resonance" to describe a top-down concept that the majority of **Magic** players will recognize from reality or in other media. This includes Angels, Demons, Dragons, Zombies, Vampires, and a few things **Magic** hasn't done in a while. 
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
   
 

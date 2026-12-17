@@ -89,19 +89,19 @@ What's Okra-Twinkie-Tofu?
 
 As the Cavottinator explained in his second column [ever](https://web.archive.org/web/20101027000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc2), **Magic** cards are laden with words that you don't encounter much when you're not slinging spells. Okra-Twinkie-Tofu breaks down these exotic words into three categories: 
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg"></td><td><p><b>Okra:</b> Words that are actually real but may seem fake</p></td></tr><tr><td><img src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg"></td><td><p><b>Twinkie:</b> Completely fake and not of this world</p></td></tr><tr><td><img src="http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg"></td><td><p><b>Tofu:</b> Made up of real stuff but seems bizarre and alien</p></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg"></td><td><p><b>Okra:</b> Words that are actually real but may seem fake</p></td></tr><tr><td><img src="https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg"></td><td><p><b>Twinkie:</b> Completely fake and not of this world</p></td></tr><tr><td><img src="https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg"></td><td><p><b>Tofu:</b> Made up of real stuff but seems bizarre and alien</p></td></tr></tbody></table>
 
   
 
 In this increasingly food-source-aware world, this world of locavores and Michael Pollans, this awareness of authenticity means more than ever. Plus, *Scars of Mirrodin* is a diverse smorgasbord of exotic morsels of text—a feast tailor-made for Okra-Twinkie-Tofu. Let's chew into it. 
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)  
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)  
 
 **Shikari:**[Sunspear Shikari](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunspear+Shikari)  
  An exotic but real word. "Shikari" is a big game hunter in India, a term we borrowed to mean "leonin weaponmaster who hunts on the ground" (contrasted with the skyhunters). [Leonin Shikari](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Shikari) from the first *Mirrodin* block paved the way for this tidbit of leonin cultural flavor.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)  
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)  
 
 **Ish Sah:**[Throne of Geth](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Geth) (in flavor text)  
  Ish Sah, the name for Geth's lair in the Mephidross, is entirely made up. It has an unsettlingly respiratory ring to it, almost like the sound of a labored inhale and exhale—it was designed to sound creepy.
@@ -109,84 +109,84 @@ In this increasingly food-source-aware world, this world of locavores and Michae
   
 ![](https://i.ormos.uk/82/1b/821bf6edd06c50bc476afc0626bb3a3594bc5fb8fcfeb31c56d9f58c6a551d62.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)  
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)  
 
 **Loxodon:**[Loxodon Wayfarer](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Wayfarer)  
  Loxodon, the term for Mirrodin's elephantine humanoids, isn't an Earth word. But it's derived directly from a real-world source. The genus of African elephants is Loxodonta, from the Greek meaning "slanting tooth."
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)  
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)  
 
 **Scoria:**[Scoria Elemental](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scoria+Elemental)  
  Although this looks like a made-up proper noun, scoria (SKAWR-ee-uh) is a type of volcanic rock. One type of scoria, reticulite, is very porous and light, composed of delicate threads of cooled lava. You might even say it had very low toughness. Nobody liked the name "Reticulite Elemental," though.
 
 ![](https://i.ormos.uk/a3/3a/a33ab6a4e81a6c1301be4d7e67224d4e7a5bb3882344bfcdaee27473326e52f4.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)  
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)  
 
 **Tel-Jilad:**[Tel-Jilad Defiance](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Defiance), [Tel-Jilad Fallen](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Fallen)  
  Tel-Jilad is totally made up. It refers to the Tree of Tales, the greatest tree of the coppery "jungles" of Mirrodin, and those elves and trolls who defend the lore etched into its surfaces. All fluff in that word—100% Twinkie.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)  
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)  
 
 **Myr:**[Gold Myr](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) and many others  
  The term myr comes from myrmidon, which is a henchman or follower—appropriate for this race of eager-to-serve artifact creatures. The lower case comes from the proper noun Myrmidon, which was a warrior tribe of ancient Greece that fought in the Trojan War. Interestingly, in Greek myth, Zeus made the Myrmidon people from a colony of ants; the dedicated workers among the myr resemble ants, and the word Myrmecia is the name of a genus of ants. 
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)  
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)  
 
 **Arbalest:**[Heavy Arbalest](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heavy+Arbalest)  
  An arbalest is a real word for realzies. It's a version of a crossbow, but much larger and with greater tensile strength, due to having a metal "bow"—and certainly a Mirrodin crossbow is going to be made primarily of metal. As you know if you've seen this guy equipped to a [Soliton](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton), this thing is serious ordnance. The word for somebody who uses an arbalest? An arbalester.
 
 ![](https://i.ormos.uk/a5/0c/a50c0de72b396d33f340ddfe9afaf8cd3d86541634942f2c25878ab1bfef265b.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)  
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)  
 
 **Skithiryx:**[Skithiryx, the Blight Dragon](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skithiryx%2C+the+Blight+Dragon)  
  No substance here. Appropriately enough for a Phyrexianized dragon, this word was developed in a lab from all-synthetic chemicals. The mad scientists' goal was *not*, believe it or not, to create the world's hardest-to-spell legend name, but rather to forge a name full of disconcerting, skittering, spider-crunchy sounds. 
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)  
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)  
 
 **Auriok/Neurok/Moriok/Vulshok/Sylvok:**  
  These are the terms for the five color-aligned tribes of humans who dwell on Mirrodin. These words do not dwell in dictionaries, but they are all derived from real-world roots anyway. The "aur" in Auriok is from the Latin for gold. The "neur" in Neurok is derived from the same root as neuron—appropriate for those knowledge-obsessed blue wizards and rogues. The "mor" in Moriok is from the Latin "mort," meaning death. The "vul" in Vulshok derives from the Latin "Vulcanus," the Roman god of forging and volcanoes (which in turn gave us our word volcano itself). And Sylvok originates again from the Latin, from "silv," meaning forest. 
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)  
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)  
 
 **Trigon:**[Trigon of Mending](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trigon+of+Mending) and others  
  This is a fancy word for a plain old shape—a triangle. All the trigons in *Scars of Mirrodin* enter the battlefield charged up with three counters, and the art of each card in the cycle shows a small artifact with three sides. A trigon is also a type of triangular-bodied lute or harp in classical Greece and Rome.
 
 ![](https://i.ormos.uk/4c/1e/4c1e9e91ee0f5c4471767561879c4a6696bb268059cdc5d55201873c366b73b8.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)  
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)  
 
 **Nim:**[Contagious Nim](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim), [Nim Deathmantle](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Deathmantle)  
  Nim is an archaic English word meaning "to steal," and it's the name of an ancient game of strategy. But I think those are both just coincidences of the breadth of this word-chocked language. The nim of Mirrodin, undead creatures that lurk among the necrogen mists of the Mephidross (both Tofu words themselves), are not particularly theft-prone or strategic-minded.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)  
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)  
 
 **Soliton**: [Soliton](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton)  
  As revealed in this [**Magic** Arcana](https://web.archive.org/web/20101027000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/558) (and the flavor text), [Soliton](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soliton) is an artifact creature that represents an independent half of a Gemini Engine. We tried several attempts—some sillier than others—to name this long-lost twin, including Monad, Unarius, Riven Geminus, and Singulus Engine. 
 
 ![](https://i.ormos.uk/85/0d/850d03c52e84bcde4ca75fa2c7503e2c7f33f9696c3dfa5bd5a682041de782f2.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_okra.jpg)  
+![](https://i.ormos.uk/b9/12/b9127fa66398220a9d0e37b92d2c88b8a2fb4a863cb2e1b4825e79180c106143.jpg)  
 
 **Praetor:**[Hand of the Praetors](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors)  
  A Praetor is a Phyrexian of high rank and great power, but it's also an old term for a judicial magistrate in the Roman Republic of old. Riffing on this Latinate Okra flavor is [Carnifex Demon](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon), whose first name is a Latin term for an executioner. **Carnifex**, from "carnis" and "facere," literally means—and I grimly love this—a "maker of flesh." Chop off somebody's head and what have you made? Meat. That is some Phyrexian-style logic—and surprising Okra etymology—right there.
 
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_twinkie.jpg)  
+![](https://i.ormos.uk/a7/b9/a7b9c3301af5b55be34f00b431f5a3ba554df04a128ebf2dd4abd221f5b03f95.jpg)  
 
 **Ezuri:**[Ezuri, Renegade Leader](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader)  
  The name "Ezuri" is artificial to the core, but the elvish leader Ezuri is anything but. Like many of his elf brethren (and, um, sistren), he's dedicated to the crushing of unnatural artifacts to restore the primacy of nature. It's a good thing they're dedicated, because they have their work cut out for them on a world made of metal. 
 
 ![](https://i.ormos.uk/17/92/1792a3256b51c033abfa01e8f8e4a9c2d0f26d489f673c77a355e5acd3e094da.jpg)  
   
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/taste/mc2_tofu.jpg)  
+![](https://i.ormos.uk/08/ad/08ad0cbc63b0cf4dd140d55164481bc745ce47373e580b0ba357e912c0b01319.jpg)  
 
 **Ferrovore:**[Ferrovore](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ferrovore)  
  The name of this iron-eating beast is made up of the Latin roots "ferrum," meaning iron, and "vorare," meaning to swallow or devour. A minimally processed product of natural ingredients—Tofu style. Note that **Magic** has occasionally brought together compound words (and portmanteaux—thanks to reader Aaron Q. for pointing out that "Artismither" in my [last column](https://web.archive.org/web/20101027000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/113) is actually a portmanteau) that would drive some sticklers batty. I mean compounds that are composed of one Latin root and one Greek root. For example, the card name [Sangrophage](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrophage) derives from the Latin root for "blood" and a Greek word for "thing that eats." But what was *Time Spiral* supposed to do? [Sangrophage](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sangrophage) was riffing on the *Exodus* card [Carnophage](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage), which committed the same kind of cross-classical conjunction. Sorry, Classics majors!

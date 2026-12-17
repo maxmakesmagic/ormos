@@ -100,7 +100,7 @@ So here we go—three kooky decks that are based around the various cards in *Ze
 
 Today's first deck revolves around two different creatures with landfall. They are very similar in many ways. For example, they are both 2/1s. They both have a converted mana cost of two. They are both technically "rare," although one is a slight shade rarer. Finally, they were both seen as potential tournament powerhouses upon first glance.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_cross1.jpg)
+![](https://i.ormos.uk/92/4b/924b5b1e95628515b072f585ea86c9a76a1f660272a1e0347dc5719af7ff8452.jpg)
 
 I speak, of course, about [Lotus Cobra](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) and [Bloodghast](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast). Both of these creatures have very strong landfall abilities. [Lotus Cobra](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) has obviously been covered to no end and is clearly one of the strongest creatures to be recently printed. [Bloodghast](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), meanwhile, bears that potentially lethal "return this card to the battlefield from the graveyard" text on a manaless trigger, which makes it an efficient combo piece, if not a recurring threat for dredge decks.
 
@@ -118,7 +118,7 @@ At that point, what do you do? You could wait to untap next turn and unleash a g
 
 Or, you could have another landfall effect on the battlefield and reap all the rewards of that as your land combo is exploding into being. Let's see .... [Grazing Gladehart](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grazing+Gladehart) could gain you a load of life, [Hagra Crocodile](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hagra+Crocodile) could get pumped to lethal levels, and [Rampaging Baloths](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Baloths) could overload the board with 4/4 Beast tokens.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_3Cards1.jpg)
+![](https://i.ormos.uk/78/9e/789e94d33f30dcb6067d040702fbb21a0318c90a297b5b0a7dcb078ac60bb1e0.jpg)
 
 My favorite method here, though, is one that doesn't force me to wait around. Having forty-some life won't win you the game, a 23/21 [Hagra Crocodile](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hagra+Crocodile) could get chumped, and Beast tokens could get swept away in a [Day of Judgment](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment). No, I'm going with [Ob Nixilis, the Fallen](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ob+Nixilis%2C+the+Fallen). Think, just for a second, about how busted this guy is. With him on the battlefield, all of your lands have "drain for 3" when they hit the battlefield. And if your opponent has no blockers in sight, the hurt on them gets double to 6 when Ob Nixilis attacks. So when you perform your super land combo, Ob Nixilis will make your opponent lose upwards of 30 life.
 
@@ -234,7 +234,7 @@ I received a landfall-related email a couple of days ago from a reader named Ste
 
 "The interactions are just ... too numerous," said Steffen. I agree. Let's look at many of the possible interactions that Steffen's list could perform, before I create my inspired version.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_3Cards2.jpg)
+![](https://i.ormos.uk/c2/43/c243566e927dd7f84180c918f1dfcefabe2f3637cdd088dc5bc5050350d18643.jpg)
 
 **[New Frontiers](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Frontiers) + [Hedron Crab](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab):** This is a big one. Let's say you unleash [New Frontiers](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Frontiers) as X equaling 5. Not only have you increased your land base by five lands, you've sucked up to twenty cards out of your opponent's library. (Five from the [New Frontiers](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Frontiers), unless they decline to find, and the other fifteen from the three cards milled by the [Hedron Crab](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab) for each of your five lands.)
 
@@ -243,7 +243,7 @@ I received a landfall-related email a couple of days ago from a reader named Ste
 **[Weird Harvest](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest) + [Archive Trap](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap):** Same concept as the above, except [Weird Harvest](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest) can  
  find some of your key creatures ([Hedron Crab](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab), [Ambassador Laquatus](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ambassador+Laquatus)).
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_3Cards3.jpg)
+![](https://i.ormos.uk/1b/cb/1bcb12fe4d2fac8da337e2c43bdc30933ea4c02f51c4a2a0132aba0899255ce2.jpg)
 
 **[Daze](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) or [Thwart](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thwart) + [Hedron Crab](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab):** Returning lands to your hand for replaying is great for any landfall effect, and [Daze](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) can surprise-counter a spell while setting yourself up for another mill for three.
 
@@ -253,7 +253,7 @@ I received a landfall-related email a couple of days ago from a reader named Ste
 
 **[Trapmaker's Snare](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trapmaker%27s+Snare) + [Archive Trap](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archive+Trap):** This is kind of obvious.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_3Cards4.jpg)
+![](https://i.ormos.uk/c8/26/c826c4b78fa34b74d5b75d5416447f074c991f87654702928ff920cdd0b7e0a7.jpg)
 
 **[Sakura-Tribe Elder](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) + [Evolution Charm](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Charm):** The Elder can sacrifice itself to find a basic land. [Evolution Charm](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Charm) can return dead creatures to your hand. Sounds like a good match. Of course, the Charm can also find basic lands by itself, so this might seem a bit pointless, but it can get an extra land onto the battlefield on top of the one you play each turn. Regardless, it's another option.
 
@@ -319,7 +319,7 @@ I also felt [Wall of Roots](https://web.archive.org/web/20091008000000/https://g
 
 [Eternity Vessel](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternity+Vessel) is a mythic rare if I've ever seen one. A pretty zany effect tacked onto the mechanic of the block coupled with dozens of charge counters sounds like a Johnnytastic card to me.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_eternitySplash.jpg)
+![](https://i.ormos.uk/6b/70/6b70210e8b08cf0e4129594623751eb121350f05a3c74a412f735ff2ffcc9701.jpg)
 
 I was thinking about how best to use [Eternity Vessel](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternity+Vessel). Imagine it in a regular game state. Let's say you drop it when you are at a reasonably healthy life total of 17. Unless you are under a lot of pressure, the Vessel won't be doing much. It's kind of like when you are playing *Planechase* and you roll chaos in the [Sanctum of Serra](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+of+Serra) plane. Either you were on the brink of death and were thus miraculously revived to 20, or you barely blinked as you went from 19 to 20. I'd rather have moments like the former than the latter.
 
@@ -331,7 +331,7 @@ But that isn't the focus of this deck. No, the focus is to do crazy things with 
 
 The first insane thing is [Gilder Bairn](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn). Whoa, 20 charge counters just became 40. Weird!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_2Cards1.jpg)
+![](https://i.ormos.uk/f1/7d/f17d7512eb642352e4a7e17aa63196c4e67557838b2107c5e0664e69e9d6ca4e.jpg)
 
 The second insane thing is [Dismantle](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismantle). Whoa, 20 charge counters just jumped over to [Darksteel Reactor](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor). Weird!
 
@@ -391,4 +391,4 @@ The second insane thing is [Dismantle](https://web.archive.org/web/2009100800000
 
 There are lots of things going on here that could be molded together differently. [Fabricate](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) and [Drift of Phantasms](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) combine to tutor for anything. [Lumengrid Sentinel](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Sentinel) taps things (including [Gilder Bairn](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilder+Bairn)). [Delusions of Mediocrity](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delusions+of+Mediocrity) is a boost of life for an early [Eternity Vessel](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternity+Vessel). Finally, the various charge counter artifacts. While winning with [Darksteel Reactor](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor) is efficient, you might try making twenty 3/1 Elemental tokens with [Lightning Coils](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Coils) or 1/1 Snake tokens with [Orochi Hatchery](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery) instead. Or adding loads of mana to your pool with [Coalition Relic](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic). Or going berserk with [Umezawa's Jitte](https://web.archive.org/web/20091008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). Have fun with it, and we'll see each other next week!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl59_quote.jpg)
+![](https://i.ormos.uk/bf/22/bf220f9ccaf80e30309ff2229f064af4386c398e1c9d6e3f0c32ae8c2152d42d.jpg)

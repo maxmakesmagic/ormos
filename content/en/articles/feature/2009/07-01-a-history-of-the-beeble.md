@@ -112,7 +112,7 @@ This established them in people's minds, but when they appeared again in *Urza's
 
 ![](https://i.ormos.uk/65/5a/655a2d9d987b23cafba92ce77f6ad4704ed8860510695eb902824e5f811afa17.jpg)
 
-![Wizard Mentor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard+Mentor)
+![Wizard Mentor](https://i.ormos.uk/dc/f4/dcf45d14369e707f17b1a92aa29e8322250f3b8caef516ef36dd7d6af8040c5f.jpg)
 
  
 
@@ -140,7 +140,7 @@ When *Urza's Destiny* came along, the Beebles appeared again, although they were
   
 ![](https://i.ormos.uk/7a/e0/7ae0c2df9e356877210cebe396631d992a8f3168ff57b49be58dcc44e4638e86.jpg)
 
-![Donate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)
+![Donate](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)
 
  
 

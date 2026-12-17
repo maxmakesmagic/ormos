@@ -138,7 +138,7 @@ Since this column is about trivia, I couldn't pass up a chance to revisit what i
 
 Clickhereto reveal the answer.
 
-![Sliver Queen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)
+![Sliver Queen](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)
 
   
 

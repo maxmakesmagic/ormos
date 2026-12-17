@@ -52,7 +52,7 @@ archive_source:
   sha256: 8411e77caa1ff0787f90fe13f1cb6499eeafba14d9fdd0d88ac91f58f85291d9
 render_recovery: []
 ---
-### ![](http://archive.wizards.com/mtg/images/daily/features/feature43c_dotpLogo.jpg)Xbox LIVE® Arcade – Game with Developers – June 27, 2009
+### ![](https://i.ormos.uk/f0/bc/f0bc9c00c15285a839805ed6b8b984c79708a89b1c5e30d21cf4d73f9213319f.jpg)Xbox LIVE® Arcade – Game with Developers – June 27, 2009
 
 Team members from Stainless Games, Ltd., Wizards of the Coast, Microsoft, and other **Magic** developers behind the new [**Magic: The Gathering Duels of the Planeswalkers**](https://web.archive.org/web/20090624000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx) will play Xbox LIVE® Gold Members on Saturday, June 27.
 

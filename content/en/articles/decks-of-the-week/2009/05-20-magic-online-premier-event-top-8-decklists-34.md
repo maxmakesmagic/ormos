@@ -418,7 +418,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090520000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
@@ -543,7 +543,7 @@ Sort by:
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Knight-Errant)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+the+White+Orchid)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naya+Panorama)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlegrace+Angel)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
@@ -795,7 +795,7 @@ Sort by:
 [Deal Another Hand](https://web.archive.org/web/20090520000000/https://magic.wizards.com/en)
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martial+Coup)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banefire)
@@ -931,8 +931,8 @@ Sort by:
 
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Ultimatum)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exotic+Orchard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
+*   ![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wretched+Banquet)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esper+Charm)
 *   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)

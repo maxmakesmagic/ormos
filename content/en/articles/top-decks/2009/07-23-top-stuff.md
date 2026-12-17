@@ -392,13 +392,13 @@ Yuuma Shiota finished third in the Japanese Nationals with the same archetype. W
 
 [Gilt-Leaf Archdruid](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Archdruid): The Elves Combo deck plays a huge number of Druids. You can play this card as a combo catalyst to function like a [Glimpse of Nature](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) in the strategy. In addition, it is no big thing for this deck to accumulate seven untapped Druids. [Gilt-Leaf Archdruid](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Archdruid)'s ability defies summoning sickness, so you can steal all of an opponent's lands even if all of your Druids are brand new. Stealing all of the opponent's lands is a fine way to end a turn before passing ... it's like a much better [Primal Command](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Command) in terms of ensuring the opponent can't sweep your Elves.
 
-![Gilt-Leaf Archdruid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Archdruid)
+![Gilt-Leaf Archdruid](https://i.ormos.uk/bf/11/bf11fd290da401b00e84896f2972c407dba45ab195cd51d2705613b988ce7893.jpg)
 
   
 
 [Mirror Entity](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity): This addition allows you to win the turn you are going off. If you have a couple of non-summoning-sick Elves and a clear path, [Mirror Entity](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) can make them very big by siphoning in all of the combo mana that [Heritage Druid](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) and [Elvish Archdruid](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid) produce. In my experience it is very difficult to win in that single turn even if you have [Mirror Entity](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) in your deck because, let's say you start a turn with three Elves in play ... you will usually have to tap them to go off that turn anyway. Even if you end up with 20 Elves in play, most of *those* will be sick; the ones you could have attacked with being spoken for. However if you have so much as one free Elf that can get through, you should be able to generate enough mana that [Mirror Entity](https://web.archive.org/web/20090723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) can make it big enough to win.
 
-![Mirror Entity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)
+![Mirror Entity](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)
 
   
 

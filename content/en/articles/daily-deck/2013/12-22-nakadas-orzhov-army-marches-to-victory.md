@@ -63,7 +63,7 @@ render_recovery:
   occurrences: 14
 ---
 amp;amp;auto\_play=falseamp;start\_volume=25"/> '; orb = orb.replace('orbject','object'); $('videowrapper').replace(orb); });  
- -->![](http://wizards.com//mtg/images/daily/events/gpshi13/Champion.jpg)  
+ -->![](https://i.ormos.uk/64/9d/649d9fa016004a27853abc2ff5818f0ae55224daba9b82a1254f15182181f245.jpg)  
 
 Armed with only a single bye, Ryo Nakada fought his way through nearly 1800 players to emerge a champion. Playing a tweaked version of the White Weenie deck that put Ben Stark in the Top 4 of Grand Prix Dallas he swept Day 1 with a perfect 9-0 record, and didn't take a loss until Round 12. His opponent? Fellow finalist Shota Takao. Takao had been turning heads all weekend with his Esper Humans deck, and led the field into the Top 8.
 
@@ -83,7 +83,7 @@ Shota TakaoHajime NakashimaRyo NakadaKazuaki FujimuraShota YasookaKeisuke SatoTa
   
   
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpshi13/day2) 
 
 [![](http://wizards.com//mtg/images/daily/events/arrowRR.png)  
@@ -94,7 +94,7 @@ Shota TakaoHajime NakashimaRyo NakadaKazuaki FujimuraShota YasookaKeisuke SatoTa
   
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="http://wizards.com//mtg/images/widgets/twitter/footer.png"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="http://wizards.com//mtg/images/widgets/twitter/header_200.png"><img src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png"></td></tr></tbody></table>
 
   
   
@@ -254,7 +254,7 @@ Green Bracket[9](https://web.archive.org/web/20131222000000/https://magic.wizard
 
 Finishing 4-0 in a **Magic Online** daily event one week before, Shota Takao decided to bring his Esper Midrange deck here to Shizuoka. It has proved well for him so far, escorting him to a dominating 13-0 record. 
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d2_deck_takao1.jpg)  
+![](https://i.ormos.uk/36/02/36028f15a95c883968f4feb61819a68d450a0b393e1fd0378edb952ac78abbd6.jpg)  
 *Shota Takao*
 
   
@@ -265,7 +265,7 @@ Takao was fascinated by Paul Rietzl's deck from Pro Tour *Theros*. [Xathrid Necr
 
 Takao explained that adding a third color did not make his mana too much worse. He was able to take advantage of [Hallowed Fountain](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain), [Watery Grave](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave), and [Godless Shrine](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine), along with [Temple of Deceit](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Deceit) and [Temple of Silence](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+Silence). Since he had [Detention Sphere](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere), he could easily cut Hero's Downfall--a card that would have only made his mana worse. 
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d2_deck_takao2.jpg)  
+![](https://i.ormos.uk/20/07/2007275d0cad551cfd863b16f30589e5a6c79d89a9512f4db6c044c9b05b9a22.jpg)  
 *Shota Takao explaining his his 3rd color decision.*
 
   
@@ -276,7 +276,7 @@ In building the deck, Takao had some interesting choices. For two-drops he was u
 
 Similarly, he had a hard time deciding which removal spell would be best, hence the split of one [Doom Blade](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), one [Ultimate Price](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ultimate+Price) and one [Far amp; Away](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Far+%2F%2F+Away). 
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d2_deck_takao3.jpg)  
+![](https://i.ormos.uk/63/9f/639f291b08ab621e7b2516634cd1d6882beeb9e43d60d51838dbaa33f20b755d.jpg)  
 *Shota Takao*
 
   
@@ -287,7 +287,7 @@ Takao reiterated the importance of [Obzedat, Ghost Council](https://web.archive.
 
 Being a lock for top eight here at Grand Prix Shizuoka, Takao had his eyes on the prize. "I really want to win this event." He hopes to follow up this tournament with a solid finish at Pro Tour *Journey into Nyx*. 
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d2_deck_takao4.jpg)
+![](https://i.ormos.uk/fb/6e/fb6eb682caf2f2a779ba107a68deb52e4cd09d559517a30b3d2e89e3b9ed1572.jpg)
 
   
 
@@ -384,7 +384,7 @@ Being a lock for top eight here at Grand Prix Shizuoka, Takao had his eyes on th
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/1takao.jpg)
+![](https://i.ormos.uk/76/65/7665ccad39ce98b5f938acb58bfcd206d4553304d5b2c5423e8f83ab207d2694.jpg)
 
 Shōta Takao
 
@@ -417,7 +417,7 @@ Shōta Takao
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/2nakashima.jpg)
+![](https://i.ormos.uk/c5/b9/c5b9a2b6fe1d6ab7e429291d9fe7343935466a6686699a04aa1ba34c3e0ef964.jpg)
 
 Hajime Nakashima
 
@@ -450,7 +450,7 @@ Hajime Nakashima
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/3nakada.jpg)
+![](https://i.ormos.uk/84/89/8489aeefd26f68d02b1f97b4b055e887207d38ce982f5e60e97e5a85d2bdef6a.jpg)
 
 Ryō Nakada
 
@@ -483,7 +483,7 @@ Ryō Nakada
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/4fujimura.jpg)
+![](https://i.ormos.uk/af/3a/af3a360a16110d375db084bedb2fa11c7eac8639a0615e3ae81febb87b1be1e5.jpg)
 
 Kazuaki Fujimura
 
@@ -516,7 +516,7 @@ Kazuaki Fujimura
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/5yaso.jpg)
+![](https://i.ormos.uk/af/4d/af4dbfd9c6bc8d082ed7e81b1c435e5a8e287dd76f6671ea79849c681f235fb0.jpg)
 
 Shōta Yasooka
 
@@ -549,7 +549,7 @@ Shōta Yasooka
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/6sato.jpg)
+![](https://i.ormos.uk/42/66/426617f6b5ee78da6d2ca7eb5ee3426d09e8d5bfe154893fc54f4bb5cbc2dfc2.jpg)
 
 Keisuke Satō
 
@@ -582,7 +582,7 @@ Keisuke Satō
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/7tsukagoshi.jpg)
+![](https://i.ormos.uk/55/30/5530dc518dbd4d721eda5f305a9be71779749dbb0d0080d4d1e361d39b7f3d90.jpg)
 
 Tadaki Tsukagoshi
 
@@ -615,7 +615,7 @@ Tadaki Tsukagoshi
   
 
   
-![](http://wizards.com//mtg/images/daily/events/gpshi13/8iyanaga.jpg)
+![](https://i.ormos.uk/35/c2/35c2624323bb48e8ae82ef47062e07a890e81bb95b2c7d9117a861a9343d24a0.jpg)
 
 Jun'ya Iyanaga
 

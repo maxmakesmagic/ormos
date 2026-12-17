@@ -73,7 +73,7 @@ A glance at the field reveals a lot of Mono-Blue Devotion, a lot of Esper Contro
 [![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)  
 Top 8 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpshi13/welcome) 
 
-[![](http://wizards.com//mtg/images/daily/events/arrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 1 Coverage](https://magic.wizards.com/en/articles/archive/daily-deck/mtg/daily/eventcoverage/gpshi13/day1) 
 
   
@@ -207,7 +207,7 @@ Toshiaki Murata 2 - 1 Kazuto Mochiki
 
 ***Naoki Shimizu**: [Liliana of the Dark Realms](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Dark+Realms)*
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d1_iyanaga.jpg)
+![](https://i.ormos.uk/7b/65/7b656daed934bc40384d6ea0cff8155d22ea6e498af2f81974190992b6f0c786.jpg)
 
 ***Jun’ya Iyanaga**: [Nylea, God of the Hunt](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt)*
 
@@ -219,7 +219,7 @@ Toshiaki Murata 2 - 1 Kazuto Mochiki
 
 ***Tzu-Ching Kuo**: Nothing; I only played against normal decks with normal cards.* 
 
-![](http://wizards.com//mtg/images/daily/events/gpshi13/d1_mihara.jpg)
+![](https://i.ormos.uk/68/72/687235dd8a036bf79f8ac0454b657aaef8186607cb48d32a2dc7026bf5bcb468.jpg)
 
 ***Makahito Mihara**: [Pharika’s Mender](https://web.archive.org/web/20131222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%E2%80%99s+Mender)*
 

@@ -78,7 +78,7 @@ The match pitted two of the workforces behind team ChannelFireball, Eric Froehli
 
 Now, the two heavyweights of American *Magic*, both sitting at 1-1 records, had to face off in *Modern Masters* draft.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r3_froehlich_utterleyton.jpg)  
+![](https://i.ormos.uk/ca/d3/cad3eb349d8b3b5b36312519bdfbf9ea5e786f806e6452345975560abbb0ff0f.jpg)  
 *Both Eric Froehlich and Josh Utter-Leyton had incredible seasons. The two ChannelFireball teammates looked to start off the new season right with a solid finish early on in the 2013 *Magic* World Championship.* 
 
 ### The Draft and Decks
@@ -95,12 +95,12 @@ In Game 1, Utter-Leyton started off the value theme by blinking his [Murderous R
 
 As the game progressed, Eric found himself in a commanding position, only at the risk of losing to a top-deck from Josh. Otherworldy Journey would be particularly scary because Utter-Leyton might use on his [Ivory Giant](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant) to tap any blockers. Unfortunately for Utter-Leyton, however, he hit a glut of land. When he finally drew a non-land card in [Cloudgoat Ranger](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger), Eric had [Traumatic Visions](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatic+Visions) at the ready, and that was that. "I drew five spells and ten lands," Utter-Leyton despondently said afterwards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r3_froehlich.jpg)  
+![](https://i.ormos.uk/29/e5/29e52c1f73edfa1c901b0d88c4a30038f259f6b9374b833358ec66d03d8d1cca.jpg)  
 *Froehlich's steady stream of card advantage allowed him to run over Utter-Leyton in the first game, whose mana flood kept him from getting any foothold.* 
 
 Game 2 was closer. Utter-Leyton had a fast start, including [Kithkin Greatheart](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Greatheart) and [Cloudgoat Ranger](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger). Froehlich, in the meantime, used [Kodama's Reach](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) to ramp into two 5/5 [Skyreach Manta](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyreach+Manta)s. He then had [Maelstrom Pulse](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) to kill off [Cloudgoat Ranger](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger), and had a [Plumeveil](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plumeveil) to block the Kithkins that remained. Utter-Leyton then made a cool play: he cast [Otherworldly Journey](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey) and targeted not a creature of his own, but Froehlich's [Skyreach Manta](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyreach+Manta). This meant that the Manta would shrink from a 5/5 to a 1/1, and a [Murderous Redcap](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) cleaned up afterward. Nevertheless, Utter-Leyton was still facing one of the 5/5 flying creatures.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r3_utterleyton.jpg)  
+![](https://i.ormos.uk/06/9e/069e260bddd3fcdf36183fe20004151844c2b9344c63b185ac5940fb49bf66fa.jpg)  
 *Utter-Leyton attempts to fight through his deck's unforgiving draws.* 
 
 Holding [Fiery Fall](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall) and [Bound in Silence](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+in+Silence), but lacking a sixth land, he could only enchant the flier with [Bound in Silence](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+in+Silence), and had to extend his hand as Froehlich had [Krosan Grip](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) to keep on attacking for 5 in the air.

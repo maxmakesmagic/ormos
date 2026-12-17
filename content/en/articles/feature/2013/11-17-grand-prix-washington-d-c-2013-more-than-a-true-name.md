@@ -58,7 +58,7 @@ The Grand Prix is just underway here outside D.C. and there's one card on the ti
 
 The standout Merfolk from the recent Grixis-themed Commander release found plenty of room for itself in Legacy. Delver decks of every sort have added the three-drop, including Osyp Lebedowicz's 2013 Legacy Championship runner up deck. Those who choose the less-common tribal Merfolk route have adopted the difficult-to-kill kinsman as well. But there's much more to what players want than the nemesis of their opponents.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/dealers.jpg)
+![](https://i.ormos.uk/21/f1/21f1313736be358a635b257efd6634974b32ee554f551592da747a1e57bae608.jpg)
 
 The next most request cards across several dealers on site were more Commander (2013 Edition) additions to the format: Toxic Deluge and Swansong.
 

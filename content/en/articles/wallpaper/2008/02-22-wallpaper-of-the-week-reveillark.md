@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Jim Murray's **[Reveillark](https://web.archive.org/web/20080222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)** from the *Morningtide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1532_pic1_en.jpg)
+![](https://i.ormos.uk/33/75/3375eb4975ce4f61bfd834c21db0417d396ff502fb88bc63e2e9c97dfc32db5c.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Reveillark_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Reveillark_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Reveillark_800x600.jpg)
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

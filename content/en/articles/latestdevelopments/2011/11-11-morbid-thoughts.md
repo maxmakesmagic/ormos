@@ -185,4 +185,4 @@ Until next time! (?)
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran_ArticleFooter_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran_ArticleFooter_Button_Static.jpg)](https://web.archive.org/web/20111111000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)
+![](https://i.ormos.uk/a4/dd/a4dd8ee6701025f49b296fb85637ee059df4fbd25b696a51d9ce3a901ab54d7a.jpg)[![](https://i.ormos.uk/3f/42/3f42bd08f4a28402f33f2ce76d7aef7bd5fd578bdcb0d1e3f2193f8d0d0b0065.jpg)](https://web.archive.org/web/20111111000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)

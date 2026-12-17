@@ -309,7 +309,7 @@ The first Dailies deck we'll be looking at today is an Esper [Stoneforge Mystic]
 
 Goblins may seem like it's outdated at this point, but the deck is very consistent, it grinds out card advantage better than almost every other strategy in the format, and it's nearly impossible to lose to opposing creature strategies. I like this list a lot in particular because of [Thalia, Guardian of Thraben](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben). Splashing white in the Goblin deck may seem like an odd way to get a big [Price of Progress](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Price+of+Progress) to the face or [Back to Basics](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) locking you down, but the defensive power offered by [Thalia, Guardian of Thraben](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) against the combo strategies is unmatched. It's unlikely a combo opponent will sideboard to deal with [Thalia, Guardian of Thraben](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) against Goblins, but players should be wary of this possibility going forward because it seems like exactly what the Goblin deck wants to do with its sideboard. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thalia%2C+Guardian+of+Thraben"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Sharpshooter"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thalia%2C+Guardian+of+Thraben"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter"><img alt="" src="https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -504,7 +504,7 @@ Goblins may seem like it's outdated at this point, but the deck is very consiste
 
 Here we see two different versions of the Miracles deck. The Miracles deck uses [Sensei's Divining Top](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and [Brainstorm](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) to set up the top of its library in an effort to guarantee getting the miracle on [Entreat the Angels](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) or [Terminus](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus), or to counter a spell for no cards with the help of [Counterbalance](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance). Eventually, the Miracles player will have his or her opponent locked out of playing cheap spells and can clean up anything larger with full access to its massive range of reactive spells. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sensei%27s+Divining+Top"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Entreat+the+Angels"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top"><img alt="" src="https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Entreat+the+Angels"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -806,7 +806,7 @@ One of the biggest questions coming into Eternal Weekend was whether or not we w
 
 The only two things that are truly inevitable are Death and Taxes. The deck aims to beat its opponent down with an array of hard-to-deal-with creatures that disrupt the opponent. [Mangara of Corondor](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor) may seem like an odd inclusion, but one can use [Mangara of Corondor](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor) in conjunction with [Æther Vial](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) set on three and [Karakas](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas) to get a one-mana "exile target permanent" every turn of the game. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mangara+of+Corondor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karakas"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mangara+of+Corondor"><img alt="" src="https://i.ormos.uk/cb/e2/cbe200973623acb3b105ee57944fa88dbe4de41fa752cff33f29362da8061e1e.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karakas"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Karakas"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -820,9 +820,9 @@ Legacy continues to evolve despite the pool of cards being over twenty years dee
 
 Knowledge is Power!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131107000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131107000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131107000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -832,7 +832,7 @@ Knowledge is Power!
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Jacob Van Lunen](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_jacobvanlunen.jpg)**Jacob Van Lunen**  
+![Jacob Van Lunen](https://i.ormos.uk/54/9e/549e26b03375f4b842a8bf732cc31692913f4823ba7e6cc3a920b94771479532.jpg)**Jacob Van Lunen**  
 [@JVLTMS](https://twitter.com/JVLTMS)  
 [Email Jacob](https://web.archive.org/web/20131107000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Jacob%20Van%20Lunenamp;amp;headline=%5BKickin%27%20It%20Old%20School%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131107000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Jacob%20Van%20Lunen)  

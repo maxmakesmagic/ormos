@@ -61,7 +61,7 @@ archive_source:
   sha256: f90f19a6c811d599a15ee44c3f121cc6b894cd9324232c6a4a461b8abc5f97ef
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_sjoblom.jpg)
+![](https://i.ormos.uk/52/9f/529f85a1d7ea67b2371df5350d7b6e38ceabb734e5b8303ea9eb48dbc4872a50.jpg)
 
 ### Max Sjöblom
 
@@ -98,7 +98,7 @@ render_recovery: []
 **Where do you play Friday Night** ***Magic*****, or if you don't go to FNM anymore, where did you play?**  
  Don't really play FNM anymore, used to play at Poromagia and [Safe Haven](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safe+Haven).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_black.jpg)
+![](https://i.ormos.uk/28/f3/28f3e650045e1c5630af2771f3e28fbc3e475ff14c6a20cd8f7efda70dbe31d4.jpg)
 
 ### Sam Black
 
@@ -133,7 +133,7 @@ render_recovery: []
 **Where do you play Friday Night ***Magic***, or if you don't go to FNM anymore, where did you play?**  
  Netherworld Games in Madison – the store I founded but no longer own.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_estratti.jpg)
+![](https://i.ormos.uk/d6/62/d6624a76b27e3ce38435c6abbbd13ddff9f5687911aa49b21ba3b2cd1821d6fe.jpg)
 
 ### Samuele Estratti
 
@@ -165,7 +165,7 @@ render_recovery: []
 **Where do you play Friday Night ***Magic***, or if you don't go to FNM anymore, where did you play?**  
  La Rocca Di Darksheilon
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_utterleyton.jpg)
+![](https://i.ormos.uk/80/53/8053c03b3429550bb92869730d82583fdff5078da16c8a2ee3ed1df6d6a91fc4.jpg)
 
 ### Josh Utter-Leyton
 
@@ -195,7 +195,7 @@ render_recovery: []
 **Where do you play Friday Night ***Magic***, or if you don't go to FNM anymore, where did you play?**  
  At [Channel](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)Fireball's shop, Superstars!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_prost.jpg)
+![](https://i.ormos.uk/ec/e5/ece5a8f2d04b68f87ab27c122e4a189f1b11a6e5636516a0daf72222b6eb2e04.jpg)
 
 ### Andrejs Prost
 
@@ -230,7 +230,7 @@ render_recovery: []
 **Where do you play Friday Night ***Magic***, or if you don't go to FNM anymore, where did you play?**  
  Waynes World, Anchorage, AK
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_nakajima.jpg)
+![](https://i.ormos.uk/90/0a/900ac4a4c5ac84047130d19afef9c3626b3a420e84d31639d3fe3b0cb45bf0bc.jpg)
 
 ### Chikara Nakajima
 
@@ -256,7 +256,7 @@ render_recovery: []
 **What do you think of the new Modern format?**  
  So-so, it's nice. Where do you play Friday Night *Magic*, or if you don't go to FNM any more, where did you play? At my card shop, Hareruya!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/top8_250_hampton.jpg)
+![](https://i.ormos.uk/8e/0c/8e0c4108789da9c65ad4ee8c63d733cd6e846c7a23ce0138b38a60ef19851e1d.jpg)
 
 ### Jesse Hampton
 

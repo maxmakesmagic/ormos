@@ -117,7 +117,7 @@ I mean live coverage from the Tournament Center now includes [a Twitter feed](ht
 
 For those of you who didn't know, right before he signed on with the Renton, WA illuminati, Forsythe produced a hellacious deck that ran all over summer Standard, which debuted at the Ohio Valley Regionals that year. Basically, he took a perfectly good mono-green land destruction deck and added cards like [Avalanche Riders](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avalanche+Riders) and [Ancient Hydra](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Hydra), resisting suggestions from the Mad Genius of **Magic** Erik Lauer to include such spells as [Shock](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock).
 
-<table><tbody><tr><td><div><div><img alt="Avalanche Riders" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avalanche+Riders"></div></div></td><td><div><div><img alt="Ancient Hydra" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ancient+Hydra"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Avalanche Riders" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Avalanche+Riders"></div></div></td><td><div><div><img alt="Ancient Hydra" src="https://i.ormos.uk/35/a9/35a9db610e93966436130dbd85ab8f129a841c8c21a2e84c6b7207f1d9b0a785.jpg"></div></div></td></tr></tbody></table>
 
 Aaron's only response? A cryptic call-back from Boat Brewer Brian Kowal (Kowal Trivia: As far as the "Brew" in Boat Brew goes, Brian hails from Milwaukee, Wisconsin, though he is now a resident of Madison).
 
@@ -195,7 +195,7 @@ The deck that Brian was talking about was Cascade Swans; the Chicago-area deck, 
 
 Those of you who regularly read Brian David-Marshall's column here on the mother ship probably already know all about this powerful new strategy.
 
-![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)
+![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)
 
   
 
@@ -215,7 +215,7 @@ The more important and last spell is [Bituminous Blast](https://web.archive.org/
 
 One of the cool side effects of playing so many lands is that this deck is essentially never manascrewed (flooded is another issue entirely, but it is *never* manascrewed!). But far from being flooded on a consistent basis, this version of the Cascade Swans strategy packs a ton of functional lands. There is a basic [Mountain](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) for [Path to Exile](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), and a host of man-lands to initiate attack against decks that produce a lot of Blue mana: [Mutavault](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), [Ghitu Encampment](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Encampment), *and* [Treetop Village](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)!
 
-<table><tbody><tr><td><div><div><img alt="Mutavault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mutavault"></div></div></td><td><div><div><img alt="Treetop Village" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Treetop+Village"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Mutavault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mutavault"></div></div></td><td><div><div><img alt="Treetop Village" src="https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg"></div></div></td></tr></tbody></table>
 
 But on top of all those man-lands—and in the spirit of all these [Windbrisk Heights](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights)—the deck plays the red hideaway land, [Spinerock Knoll](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinerock+Knoll).
 
@@ -702,7 +702,7 @@ Even given the hype and genuine excitement surrounding Cascade Swans, Barcelona 
 
 Both of these decks were black-white "persist" versions, which included the main-deck combination of (in these cases) seven persist creatures and [Ajani Goldmane](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane). [Kitchen Finks](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and [Murderous Redcap](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) are notoriously difficult to kill permanently when combined with [Ajani Goldmane](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane), a planeswalker which in turn makes everybody else gigantic. 
 
-<table><tbody><tr><td><div><div><img alt="Ajani Goldmane" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ajani+Goldmane"></div></div></td><td><div><div><img alt="Murderous Redcap" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murderous+Redcap"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Ajani Goldmane" src="https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg"></div></div></td><td><div><div><img alt="Murderous Redcap" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Murderous+Redcap"></div></div></td></tr></tbody></table>
 
 You'll note that both of these decks played with two copies of [Identity Crisis](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Identity+Crisis) in the sideboard. If they can keep the Cascade Swans deck from killing them inside of turn six (or perhaps the mighty [Windbrisk Heights](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights) can answer the call), these decks can almost ensure victory with [Identity Crisis](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Identity+Crisis). I've been on the wrong side of that spell with Cascade Swans a couple of times so far in testing, and I have yet to fight my way out of it.
 
@@ -797,7 +797,7 @@ Sam played a straightforward [Scion of Oona](https://web.archive.org/web/2009052
 
 Something many players may have forgotten in their adoption of, say, the Fog deck is how [Mistbind Clique](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique) works. You see, a careful Faeries player can easily wait to have a lethal alpha strike on the board and then play [Mistbind Clique](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique). Not only is that a worthwhile spell to fight over on the opponent's end of turn, but the Fog deck simply doesn't have that many permission spells that it can aim at a [Mistbind Clique](https://web.archive.org/web/20090528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique). As such, the Clique—*some* Clique, you *do* have four—should resolve. Once that happens the opponent should be mostly or totally tapped, allowing you to get one good shot in that your foe can't successfully Fog.
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
   
 

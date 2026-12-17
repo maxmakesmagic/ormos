@@ -173,7 +173,7 @@ I'll have more on the effects of signaling, flexibility and stubbornness soon. B
 
 A Quick Note on Adventuring Gear
 
-![](http://wizards.com//mtg/images/daily/li/li66_adventuringgear.jpg)  
+![](https://i.ormos.uk/55/4a/554a82d7272259193dc45d9094ea4c751cea81815c4ce9d08436e3a73bc032c0.jpg)  
 
 I was surprised to hear how highly some of the commenters in last week's forums rated [Adventuring Gear](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear). Up until last week, I was under the impression that [Adventuring Gear](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) was being undervalued almost across the board. Apparently there is some more love for [Adventuring Gear](https://web.archive.org/web/20091124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) out there than I thought there was. In fact, there might be a little bit too much love for it.
 

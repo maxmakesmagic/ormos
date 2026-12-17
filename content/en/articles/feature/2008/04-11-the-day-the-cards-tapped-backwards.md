@@ -77,7 +77,7 @@ To achieve this "Dark Mirror Image" feeling mechanically, the *Shadowmoor* desig
 
 But the *Shadowmoor* design team wanted to take the feeling of a Dark Mirror Image one step further, searching for a mechanic that would stand as the Dark Mirror Image not just to *Lorwyn*, but to *Magic* as a whole. It was Mark Gottlieb (Magic Rules Manager, genius supervillain, and *Shadowmoor* co-designer) who came up with the answer. Click here to reveal it.
 
-![Knacksaw Clique](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/db32_6qwno.jpg)
+![Knacksaw Clique](https://i.ormos.uk/e2/c1/e2c1730af4948f715830b672ab94ac249f5156add69c16e1c283718a091e03b7.jpg)
 
 *"(UNTAP is the untap symbol.)"* 
 
@@ -97,7 +97,7 @@ UNTAP is indeed the mysterious, much speculated upon "Q" symbol that *Shadowmoor
 
 ### Knacksaw Clique, Sawing Their Knacks Away
 
-![Thought Reflection](http://archive.wizards.com/magic/images/mtgcom/products/shadowmoor/images/dc9z3ucxdr_EN.jpg)
+![Thought Reflection](https://i.ormos.uk/e8/e6/e8e6f295d33a52d20b899eea207c6d9e0abe6d9e44a637479a2c4a5d763e6c05.jpg)
 
 So what can you do with a creature with UNTAP? First consider what it does straight-up, without any combos. Take Knacksaw Clique. If its ability were a classic TAP ability, you would want to use it in your main phase, to make sure that if you flip over your opponent's Thought Reflection or [Grim Poppet](https://web.archive.org/web/20080411000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1567), you can play it for yourself. So you would face a tough choice of what to do every turn. You could tap Knacksaw Clique to use its TAP ability in your main phase, but then you couldn't attack or block. Or you could attack in the air, but then you couldn't use the TAP ability or block. Or you could leave the Clique up to block with its 4 toughness, but then you couldn't use its TAP ability or attack. So in short, you could only pick one: attack, use the TAP ability, or block.
 
@@ -109,7 +109,7 @@ To play your opponent's spells with Knacksaw Clique, you will need the right col
 
 In a normal block, if you were playing blue-red and your opponent were playing monowhite, you wouldn't have much chance of playing your opponent's spells the first time you activated Knacksaw Clique. But since *Shadowmoor* is a hybrid block, your Knacksaw Clique could easily flip over your monowhite opponent's Augury Adept, and you could just play that white-blue hybrid card for blue mana. Or your Knacksaw Clique could reveal a monoblack opponent's black-red hybrid Fulminator Mage or Demigod of Revenge. Just play them for red mana.
 
-![Augury Adept, Fulminator Mage, and Demigod of Revenge](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/db32_threecards.jpg)
+![Augury Adept, Fulminator Mage, and Demigod of Revenge](https://i.ormos.uk/46/35/4635945f8e18c08b605a1929dc8818214e4a2f4a57dbe553f793f9e9031b2b84.jpg)
 
 In addition, Knacksaw Clique has another way to cast the spells of opponents who don't match your colors. Just use Knacksaw Clique to steal some of their lands first, then use their lands to cast their own spells against them. Or use five-color mana producers like [Prismatic Lens](https://web.archive.org/web/20080411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) or [Vivid Creek](https://web.archive.org/web/20080411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Creek) to give you all the colors of mana you could need.
 
@@ -125,7 +125,7 @@ Seeded by nefarious designers, *Shadowmoor* has more than a few ways to tap your
 
 *Shadowmoor* includes many ways to tap your creatures as an additional cost, setting up UNTAP even more. So one cost (tapping) pays for part of your other cost (untapping)...which pays for your first cost(tapping)... it's easy to see how this can start to heat up. There's even [an entire *Shadowmoor* mechanic](https://web.archive.org/web/20080411000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ss1) that taps your creatures as an additional cost.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/db32_vaztl.jpg)
+![](https://i.ormos.uk/32/9d/329d62097f56da75f6fbcabd765110d3ef443c1d9eb66188e908c54df081affc.jpg)
 
 There are also several "tap target creature" effects you can use either to subdue your opponents' creatures, or use to set up multiple activations of your own UNTAP creatures. There are ways to graft UNTAP abilities onto any creature you want. And there are several extremely subtle UNTAP enablers that many players won't even notice, but smart players will discover.
 

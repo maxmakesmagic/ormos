@@ -108,7 +108,7 @@ Sphinxes ...
 
 ... Riddles!
 
-![Cerulean Sphinx](http://wizards.com//mtg/images/daily/ld/ld13_Cerulean_Sphinx.jpg)
+![Cerulean Sphinx](https://i.ormos.uk/ad/76/ad76d819ee0346a7a31f21c0fc9d939d599c2bb508652ea9c4516a0f92f26cee.jpg)
 
 The Riddle of the Sphinx
 
@@ -126,7 +126,7 @@ The riddle I won't be able to solve is: why is [Petra Sphinx](https://web.archiv
 
 The other riddle behind [Petra Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petra+Sphinx) is: why doesn't it fly? Every (non-Goat) Sphinx in **Magic** flies, except for the [Petra Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petra+Sphinx).
 
-![Isperia the Inscrutable](http://wizards.com//mtg/images/daily/ld/ld13_Isperia_Sphinx.jpg)
+![Isperia the Inscrutable](https://i.ormos.uk/12/de/12de5084afa4743d1e056a91d658a2bc3ca141948441abe67f4e42b81efe17ae.jpg)
 
 The Modern Era
 
@@ -144,7 +144,7 @@ But some of the colors' best options were unclear. For instance, black has Demon
 
 Sphinx, on the other hand, represents itself well as a creature type that feels blue because of the value it places high value on wisdom and intelligence. More importantly, Sphinxes allow for awesome designs. *Ravnica* was the first set to try out Sphinxes with [Cerulean Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Sphinx) and [Belltower Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx).
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cerulean+Sphinx"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Belltower+Sphinx"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cerulean+Sphinx"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx"><img alt="" src="https://i.ormos.uk/81/21/8121623c13557359195551dc416d2f84dfb32f0a456643a673b4a88a00318a2f.jpg"></a></div></div></td></tr></tbody></table>
 
 **Magic** Ramp;D was trying on Sphinxes for size. **Magic** hadn't had a Sphinx since [Mistform Ultimus](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus), and [Petra Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petra+Sphinx+) before that. Neither of the *Ravnica* Sphinxes even came with a riddle in the flavor text. We started off with cards that didn't represent the intelligence side of Sphinxes as much as the big flying creature side.
 
@@ -160,13 +160,13 @@ The fact that we wanted to make Sphinxes start feeling more iconic led us to pla
 
 Before I get to the Esper Sphinxes, I wanted to briefly touch upon [Isperia the Inscrutable](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia+the+Inscrutable) and [Serra Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Sphinx). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia+the+Inscrutable"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Isperia+the+Inscrutable"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Sphinx"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Serra+Sphinx"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia+the+Inscrutable"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Isperia+the+Inscrutable"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Sphinx"><img alt="" src="https://i.ormos.uk/47/97/4797cc990fb8c9c5f2bcf5a04d86be5ca251c2db7703c4341f4afba890539907.jpg"></a></div></div></td></tr></tbody></table>
 
 [Isperia](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia) shows how we can make a splashy Sphinx. The combination of big power / toughness numbers, legendary, and flying get [Isperia](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isperia) started down the path to Sphinx success. The guessing game ability is kooky but fun. First, you need to figure out a card in your opponent's hand. Then you need to have built your deck to fetch out another awesome flier.
 
 [Serra Sphinx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Sphinx) was a "timeshifted" [Serra Angel](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) from *Planar Chaos*. Moving a creature into blue with vigilance wasn't revolutionary to be sure. What it does offer is the opportunity to show how Alpha could have been a different world.
 
-![Sphinx Sovereign](http://wizards.com//mtg/images/daily/ld/ld13_Sphinx_Sovereign.jpg)
+![Sphinx Sovereign](https://i.ormos.uk/42/d2/42d2d02a2b67ca3dddbdb008378ce0765412655ebd37697d67298fec46dea377.jpg)
 
 Esper Sphinxes
 
@@ -340,7 +340,7 @@ But I really didn't have anything to do with those cards! Here is my deck list, 
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/features/13a_logo.jpg)
+![](https://i.ormos.uk/89/85/89852609327fa6551b9ff454044f154ca0dcc70d8c02528c7f8a0af9cdf2c6fa.jpg)
 
 Elder Dragon Highlander is a great format for fun multiplayer play. If you want to win, I wouldn't recommend my deck. Kelly's seemed a lot better than mine. 
 

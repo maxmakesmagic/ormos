@@ -133,7 +133,7 @@ The most promising cards are the ones that prevent all damage—[Pariah](https:/
 
 The gold star here goes to [Solitary Confinement](https://web.archive.org/web/20090908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement), which prevents all damage that would be dealt to you. The cost is skipping your draw step and discarding a card every upkeep—but with an active Luminarch Ascension, who needs cards?
 
-![Solitary Confinement](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solitary+Confinement)
+![Solitary Confinement](https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg)
 
   
 

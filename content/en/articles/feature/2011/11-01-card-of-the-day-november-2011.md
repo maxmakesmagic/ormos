@@ -97,7 +97,7 @@ render_recovery: []
 
 **[Boneyard Wurm](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boneyard+Wurm)** – *Innistrad* uncommon. The ability that defines [Boneyard Wurm](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boneyard+Wurm)'s power and toughness works in all zones, not just the battlefield. If [Boneyard Wurm](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boneyard+Wurm) is in your graveyard, it will count itself.
 
-![Cemetery Puca](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Puca)
+![Cemetery Puca](https://i.ormos.uk/f3/9f/f39f049b54c8b7fc228f2ac47bb5623468fd15d4cecad3e10c327e1b42b8b183.jpg)
 
 **[Cemetery Puca](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Puca)** – *Shadowmoor* rare. A puca (which can be spelled a lot of different ways) is a mischievous creature from Celtic folklore. It's got the head of a horse, so it shouldn't be confused with the donkey-headed [Noggles](https://web.archive.org/web/20111101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5Bnoggle%5D%7C%7Csubtype=+%5Bnoggle%5D). Or the donkey-headed [Donkeyfolk](https://web.archive.org/web/20111101000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5Bdonkey%5D%7C%7Csubtype=+%5Bdonkey%5D).
 
@@ -117,7 +117,7 @@ render_recovery: []
 
 **[Hamlet Captain](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hamlet+Captain)** – *Innistrad* uncommon. A hamlet is a small village. And it makes perfect sense that in a place like Innistrad, with all its werewolves and geists and vampires and so on, a hamlet would want someone to be in charge of the first line of defense!
 
-![Measure of Wickedness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Measure+of+Wickedness)
+![Measure of Wickedness](https://i.ormos.uk/d0/9b/d09bbe96513809b729e022871173165e8281f5a710ad0df2eb88a51aa9611923.jpg)
 
 **[Measure of Wickedness](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness)** – *Saviors of Kamigawa* uncommon. Once, there was a powerful combo consisting of [Donate](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) and [Illusions of Grandeur](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur) (and possibly [Necropotence](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), because why not, right?). [Measure of Wickedness](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness) combined the donating and the life loss and put it in one card!
 
@@ -125,7 +125,7 @@ render_recovery: []
 
 **[Tempest Efreet](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet)** – *Fourth Edition* rare. Although it's classed with the "ante cards" for purposes of being banned in every format, [Tempest Efreet](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet) actually bypasses the ante system for an even more direct method of changing card ownership.
 
-![Fat Ass](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fat+Ass)
+![Fat Ass](https://i.ormos.uk/5d/c8/5dc80a62f1db610277ab6b1e072b1b871d62275eb5d110edd2bb584f814684df.jpg)
 
 **[Fat Ass](https://web.archive.org/web/20111101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fat+Ass)** – *Unhinged* rare. During playtesting, this card gave rise to a very important R&D discussion (which could easily be confused for an argument in any other context). The question: [Is Gum Food?](https://i.ormos.uk/22/f8/22f8c4b43fa59e2c93b88938d16baad94e206a70fa38ea4b7a12756c93ecbb1b.jpg)
 

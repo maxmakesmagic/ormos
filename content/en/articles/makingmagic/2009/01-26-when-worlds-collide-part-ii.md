@@ -91,7 +91,7 @@ render_recovery:
 ---
 Welcome to *Conflux* Previews, Week 2 (of 2). Last week, I introduced you to the *Conflux* design team and showed off our very first preview card—Bloodhall Ooze. If you haven't had a chance to read [Part I](https://web.archive.org/web/20090126000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/22), I recommend you do so as Part II assumes you have. Today I am going to finish walking you through the overview of *Conflux* design as well as show off another preview card. As with last week, I'm going to wait until the card is germane to the topic at hand before I let you all see it.
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_circle.jpg)  
+![](https://i.ormos.uk/d2/95/d295edf5252bc4b5b26ee67a96e261c006bc863eea40d1953c179265574fa7b2.jpg)  
 
 Gimme Five
 
@@ -105,7 +105,7 @@ Let's examine them one by one.
 
 1.  ***Conflux* could play into how each shard dealt with the other shards.**
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_coup.jpg)  
+![](https://i.ormos.uk/57/c1/57c16dad266b053e2789482a9d2ffdf23e491351c0057edd0ad0b6c4856772ab.jpg)  
 
 I explained last week that often during *Shards* design that we had to hold off on certain effects that didn't make sense within a particular shard. We snuck in some cross-shard stuff where we could but always when there was plausible deniability. After all, for example, Esper does have enchantments and Bant does have artifacts. The first category meant that we could start being more brazen about cards in a shard that were meant to deal with other shards.
 
@@ -113,7 +113,7 @@ In addition, we were able to allow shards to have cards specifically designed to
 
 2.  ***Conflux* could play into how each shard dealt with the two new colors.**
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_uv1ewwsw.jpg)  
+![](https://i.ormos.uk/15/92/15929591792b10499b9f925e76140205ddb71489eb88e5b37136e33744d988c9.jpg)  
 
 Ramp;D has a love/hate relationship with color hosers. On one hand, we love that **Magic** provides its players with the tools to deal with any problems that come up in any particular metagame (any healthy metagame that is). If Thing A is causing a problem, there are cards that can be added to a deck to deal with it. Much of the ebb and flow of the game is that we provide our players with a wide assortment of answers. Color hosers (a.k.a. cards that specifically hurt one or more particular colors) have historically been a key tool in this goal.
 
@@ -125,7 +125,7 @@ That said, *Conflux* really wanted to play around with color hosers. As shards l
 
 3.  ***Conflux* could play into what was created when the five shards crashed back together.**
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_elemental.jpg)  
+![](https://i.ormos.uk/f9/91/f991f72040054eb2cafa0d59cc01355675574191692db3b6398120e6f64dee02.jpg)  
 
 Part of having the worlds come together was to show their reaction to each other. Another was to show what the world of Alara was like composed of five different worlds. How does one create things unique to this new combined world? Easy, make use of something that didn't exist in any of the shards in *Shards of Alara*: the five colors of magic.
 
@@ -133,13 +133,13 @@ This is what led the team down the path of its five color mini-theme. How better
 
 Click here (or don't click here if you don't want to see preview cards—although not my new preview card, this is just a repeat of something shown last week).
 
-![Progenitus](http://wizards.com//mtg/images/tcg/products/conflux/i5h6maq7x_EN.jpg)  
+![Progenitus](https://i.ormos.uk/03/52/0352d9b29b996d13c8a35af6538597e3571fb10d2ab6f62369e6daead1a70ace.jpg)  
 
 This clearly isn't from any of the five shards. No, creatures like this put the flag in the ground that says Alara is more than just Bant + Esper + Grixis + Jund + Naya. That is, this world is more than just the sum of its parts.
 
 The Ball Keeps Rolling
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_swerve.jpg)
+![](https://i.ormos.uk/f4/4b/f44b138fa540a146b53bf53832d5792d7cf61f3b6589d2ebdde476360f7514cf.jpg)
 
 I think a lot of people assume design is a bit more orderly than it actually is. I feel many people believe that the team sits down early in design, decides what we want to do, and then just spends the rest of the time executing our ideas. I think this myth comes from the same place that leads people to believe that an author figures out his story ahead of time and then just simply writes it down.
 
@@ -153,11 +153,11 @@ One final thing I should add in: the block design had to incorporate three sets.
 
 All Together Now
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_conflux.jpg)  
+![](https://i.ormos.uk/b3/0e/b30e67fa386037355e25421f82d90c67fedaa53396e06a7073ef47bad23a75d2.jpg)  
 
 Back to *Conflux*. So the design team had many balls in the air. One of the earliest ideas was the five-color mini theme. How better to show the smashing together of five worlds than the smashing together of five colors of mana? It allowed the team to both demonstrate some things unique to the world of Alara while also giving *Conflux* its own twist. The earliest implementation of this was five-color "gold" cards. While the team experimented with many different levels of five-color cards, in the end they discovered that a little went a long way. And by "a little" I mean more five-color "gold" cards than has ever appeared in a single expansion before.
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_gold.jpg)  
+![](https://i.ormos.uk/99/db/99dbca1fe85af2d217f89722f5e9d1872bb3e4a9a87be27fc14d892c81e25c62.jpg)  
 
 While this five-color mini theme was growing, the team was also experimenting with ways to advance each of the five shards. How could *Conflux* add in three-color cards without overwhelming the set with "gold" cards? The answer was to find ways to make cards that acted like three-color cards without actually being three-color cards. Last week's preview, Bloodhall Ooze, was one way the team ended up going.
 
@@ -165,7 +165,7 @@ Today's preview card was another.
 
 Click here to meet Ethersworn Adjudicator.
 
-![Progenitus](http://wizards.com//mtg/images/tcg/products/conflux/i0mngswjf_EN.jpg)  
+![Progenitus](https://i.ormos.uk/e9/23/e923bcd6194f4f2fcf95afd55d2727b87a6e6a55aa6637747274ce6e1f173db2.jpg)  
 
 A 4/4 flier for ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg) that can untap itself is more than enough to encourage you to draft this card if you're playing blue. That said, an activated [Mortify](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) ability, definitely encourages you to think about also playing white and black. The idea here was to create cards that had a role in a single color but that required three colors to optimize. This style of card differs from a card like Bloodhall Ooze (last week's preview) in two important ways. First, Ethersworn Adjudicator works just fine in a single color. A mono-blue deck can think about playing it. Bloodhall Ooze doesn't do its thing without at least one other color. Second, when you choose to use additional colors, Ethersworn Adjudicator forces you to three colors where Bloodhall Ooze allows you the option of just playing two.
 
@@ -197,7 +197,7 @@ With *Ravnica*, we added in common Signets and "bounce" lands for Limited play. 
 
 Meanwhile, the *Conflux* teams were looking at ways to tweak things done in *Shards of Alara*. One such goal was to find ways to evolve cycling. Whenever we bring back an old mechanic, we take the opportunity to find ways to expand upon it, allowing us to offer new twists to an old favorite. In *Shards of Alara*, we played around with what we called "mega-cycling." These cards ([Resounding Silence](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Silence), [Resounding Wave](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Wave), [Resounding Scream](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Scream), [Resounding Thunder](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Thunder), and [Resounding Roar](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resounding+Roar)) used their cycling to create a much larger version of the spell.
 
-![](http://wizards.com//mtg/images/daily/mm/mm23_gleam.jpg)
+![](https://i.ormos.uk/73/53/73536c9cd5494bd7c59079789429208ac50b516be0f8896c1405b1d37a74663a.jpg)
 
 So the team was looking for new uses of cycling and ways to help mana fixing when one day, the team realized "two birds, one stone"—basic land cycling was born. [Plains](https://web.archive.org/web/20090126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)cycling et al showed up in *Scourge* when *Onslaught* block was looking for its twists on cycling. Basic land cycling is the next evolution. Instead of getting a card with a particular basic land type, now you could get a basic land with any of the five.
 
@@ -213,4 +213,4 @@ That's all I got for today. Join me next week when I go digging for gold.
 
 Until then, may your shard be with you.
 
-[![](http://wizards.com//mtg/images/daily/ads/Conflux-Prerelease-2.jpg)](https://web.archive.org/web/20090126000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)
+[![](https://i.ormos.uk/25/16/25169ec8586b6f4238f9fdc6fd4f34531ab0a0973b59157fd8022cbd074e15e9.jpg)](https://web.archive.org/web/20090126000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/conflux)

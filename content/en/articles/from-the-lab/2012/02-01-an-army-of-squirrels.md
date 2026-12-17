@@ -89,7 +89,7 @@ After that, my choices vary widely. Druid's Call and Nantuko Shrine can combine 
 
 Krosan Beast is terrific if you can reasonably expect to reach threshold. The problem is that it works at cross-purposes with the flashbacking Chatter of the Squirrel and Acorn Harvest, so you have to work to keep your graveyard full.
 
-Similarly, Nut Collector is insane when you have threshold. I often throw in a single copy despite its ![5 Mana](http://archive.wizards.com/images/Symbols/Symbol_5_mana.gif)![Green Mana](http://archive.wizards.com/images/Symbols/green_mana.gif) cost, because 1) I think every creature type deserves a "lord," and 2) it's named Nut Collector, which is funny.
+Similarly, Nut Collector is insane when you have threshold. I often throw in a single copy despite its ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) cost, because 1) I think every creature type deserves a "lord," and 2) it's named Nut Collector, which is funny.
 
 If you happen to be building a strict theme deck, you will probably want to dip into almost all of these cards, as well as Might of Oaks (the *Urza's Legacy,* version), Monstrous Growth (the *Portal Second Age,* version), and the *amazing* Squirrel cards before *Odyssey*. Might of Oaks sometimes sneaks into my nontheme Squirrel decks, too.
 

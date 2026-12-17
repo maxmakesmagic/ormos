@@ -88,7 +88,7 @@ The point is, even though the city is 3,000 miles behind me, it's still in my bl
 
 Ravnica is in my blood as well. Not in a creepy way—I'm not Rakdos! I originally came into Wizards as an editor, not as a designer. It took a few years for my twisted brain to catch the attention of the heavy hitters in R&D, which is when I started getting put on design and development teams. My very first development team was *Ravnica: City of Guilds*, led by Brian Schneider. My very first design team was *Dissension*, led by [Aaron Forsythe](https://web.archive.org/web/20140127032524/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe). And I love that block. I loved helping to build it. I love playing it. I love the guilds, particularly Orzhov and Simic. (My favorite Commander deck is led by [Ghost Council of Orzhova](https://web.archive.org/web/20121231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova).) Naturally, I was thrilled to be part of the second Ravnica block. 
 
-![Ghost Council of Orzhova](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Council+of+Orzhova)
+![Ghost Council of Orzhova](https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg)
 
   
 

@@ -93,7 +93,7 @@ As the 2011 season winds its way to the holiday break, we have been catching up 
 
 Since he first popped up on our radar when he qualified for the MOCS last season, Reid Duke has been elevating his game with some independent tournament series success, two Grand Prix Top 8 appearances, the **Magic Online** Player of the Year title, and—of course—his MOCS title. According to Duke, the experience of playing against the best players in **Magic** has improved nearly every aspect of his game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppro11/duke.JPG)  
+![](https://i.ormos.uk/71/81/718106565d3f5398dfea34962dd4395d32bff4ee0fd5029e08bab65f9bf2cb4c.jpg)  
 
 "There's simply no substitute for PT experience," said the player known as reiderrabbit on **Magic Online**. "Last MOCS, I had one PT worth of experience, and this year I had five. Playing with the best players in the world is eye-opening, and it's made me look for advantages in new places I never would have thought of."
 
@@ -182,7 +182,7 @@ The decision paid off with a Game 3 win led by [Grave Titan](https://web.archive
 
 "I'm more proud of the MOCS win than of any other achievement in my life," said Duke simply. "I don't know if I ever would have made it to the Pro Tour without **Magic Online**. I'm proud to be called one of the 'MTGO grinders' and I'm glad to keep the MOCS title among us rather than let it go to an outsider."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppro11/t8Du.jpg)  
+![](https://i.ormos.uk/a9/90/a990eb2777f6d2d1cc85b0f542344bdacd28dd73f1ba64fad8aa861400e5a69a.jpg)  
 
 As for playing what his fellow MOCS competitor Bing Luke calls "**Magic** Offline," Reid looked to one of his two Grand Prix Top 8s as one of the things he will remember most about the 2011 season.
 
@@ -295,7 +295,7 @@ The LOM had a lot of rounds for a comparatively small number of players, so the 
 
 **Iyanaga:** While playtesting various decks for this environment, I got the strong impression that pretty much all of them had a tendency to get color-screwed. Unless it was a mono-colored Illusion deck or White Weenie deck, I remember feeling frustrated again and again staring at double-color-costing cards sitting in my hand that I couldn't play. By comparison, while Wolf Run Ramp is dual-colored, thanks to [Sphere of the Suns](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns) it has a stable color base, and [Rampant Growth](https://web.archive.org/web/20111216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) allows you to easily get double-color cards out, so it's maybe even more stable than a monocolored deck. I liked that about it.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/worlds11_620.jpg)  
+![](https://i.ormos.uk/02/93/02931de1f178419c65fc43176207d958e432efeea4aaa39d93d192a135faaaf5.jpg)  
 
 **Iyanaga:** Also, through playtesting, while there are certainly decks that do better against it than others, I felt that there wasn't really a bad match-up for it. When Shintarou Ishimura brought this deck in for playtesting, it was about 70% complete, and just needed minor tweaking, which we had the time to do. I was lucky to find such a good deck early on in the testing process, which I think is the main contributing factor to my win.
 
@@ -315,7 +315,7 @@ Your Guide to 2012 Grand Prix
 
 Seeing as this is the last chance for us folks at DailyMTG.com to get you new information this year before we disappear into re-run weeks, I have a hot-off-the-presses scoop for you. The participation card for 2012 Grand Prix is Goblin Guide! Your first chance to pick up this little fella is at [Grand Prix Austin](https://web.archive.org/web/20111216000000/https://magic.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/austin12) on Jan. 7-8. I’ll be there as part of the new Wizards of the Coast/GGslive Grand Prix video coverage …. will you?
 
-![](http://archive.wizards.com/mtg/images/daily/twtw/GoblinGuide_GP2012a_MTGPRE_EN_fakefoil.jpg)  
+![](https://i.ormos.uk/38/5a/385a4fdccb66c44c39e32d7bb73e36b7d733cb663540de0771ec3e3d500e8fed.jpg)  
 
 * * *
 

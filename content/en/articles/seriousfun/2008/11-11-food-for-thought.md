@@ -91,7 +91,7 @@ I'm going to cruise right by snack food, which is generally more snack than food
 
 Pizza
 
-![Delicious pizza](http://wizards.com//mtg/images/daily/sf/sf12_pizza.jpg)
+![Delicious pizza](https://i.ormos.uk/6a/c6/6ac61a93b5028d24bf247ac59681f58fbd8012d6ba7531eb9f32b5fa28a37c34.jpg)
 
 This is the elephant in the room, so let's get it out of the way. For any social situation, and particularly for gamers, pizza—or "za," as it is never actually called—is *the* go-to food for feeding large groups of people on short notice. In the U.S. (and, I can only assume, most other civilized countries), you can get a pizza delivered hot in half an hour basically anywhere. Frozen pizzas are also popular, and high-end frozen pizzas don't differ noticeably in quality from delivered ones. (In other words, "It's not delivery...")
 
@@ -111,7 +111,7 @@ Let me say that again....
 
 Pizza is greasy... *and you eat it with your hands*.
 
-![Eeeewww!](http://wizards.com//mtg/images/daily/sf/sf12_grease.jpg)  
+![Eeeewww!](https://i.ormos.uk/f7/54/f754d846f26e8df1b846a03a6ed006798bdaf0c398cfdf3d6fd8f9780789fcad.jpg)  
 
 After I don't even know how many times fruitlessly trying to get all the grease off my fingers before touching my cards again, it finally dawned on me that pizza is not at all the ideal food for playing **Magic**. Sure, we keep ordering it, but it is secretly terrible. I don't care whether you go sleeved or unsleeved, whether you play powered Vintage or commons-only Standard; getting grease on your cards is no good. And while, yes, you can eat pizza with one hand, you're going to have to shuffle eventually.
 
@@ -121,7 +121,7 @@ So for roleplaying sessions, go ahead and fly with the pie. For **Magic**, I sug
 
 Asian Food
 
-![](http://wizards.com//mtg/images/daily/sf/sf12_asian.jpg)
+![](https://i.ormos.uk/fe/f2/fef2fd88b8af64531d4d63a3290fce5982ce1c851c8c9008139b87a1195d5267.jpg)
 
 Obviously, that's a pretty broad heading that includes a lot of different cuisines, but I'm mostly talking here about the kind of sauce-drenched dishes one can have delivered in Styrofoam clamshells. That's primarily Chinese, Thai, and some Vietnamese food. (And to those who take a particular style of Asian cooking seriously, I apologize for lumping them together. It is, I assure you, for convenience only, and I very much do appreciate the difference between udon, pad thai, and chow fun, for instance.)
 
@@ -139,7 +139,7 @@ For all that, there are some serious drawbacks to feeding your **Magic** habit a
 
 The best solution to that problem is to transfer your Tom Yum to a plate as soon as it's delivered. Eating out of Styrofoam is tacky anyway, and this way you run minimal risk of getting sauce all over your playing surface. Of course, this solution only works if you own the requisite number of plates, which can be a problem if you're a bachelor, a college student, or a hobo. (At one point in my life I routinely used the phrase "wash the dish" in reference to the only plate in the apartment. If this sounds like you, don't worry—there are plates enough in the world, and you'll get yours eventually.)
 
-![Yum! Sushi!](http://wizards.com//mtg/images/daily/sf/sf12_sushi.jpg)
+![Yum! Sushi!](https://i.ormos.uk/0e/f2/0ef264daeb722c82e560ef483d7cb423461d116abe68592b492779e2f23a84fd.jpg)
 
 Actually, scratch the plate thing—bowls are better. They do a better job of containing sauces, and they make it easier to use chopsticks. Speaking of which: when you order Asian food, don't forget that you're going to need utensils. If, like all right-thinking people, you prefer to use chopsticks, you'll probably have to ask for them to be delivered. (I always forget to do this, which is why I eventually picked up a set of real chopsticks to keep around.) If you don't ask for (or own) chopsticks, you're usually stuck with a crummy plastic fork. And even if you prefer a fork, I highly recommend one that's actually made of metal. Again, this sort of thing can be a problem if your kitchen isn't fully appointed with a silverware drawer, dishwasher, sous-chef, etc.
 
@@ -151,7 +151,7 @@ Asian food is by no means a perfect option, but the move from eating with hands 
 
 Sandwiches
 
-![This article made everyone who worked on it very hungry](http://wizards.com//mtg/images/daily/sf/sf12_sandwich.jpg)
+![This article made everyone who worked on it very hungry](https://i.ormos.uk/b9/ab/b9abfa816cfdbec2e6d8741158656e1f254bba81c10a4853305682b8cf5199f7.jpg)
 
 Whether you make it at home (which is, unlike the other foods I've mentioned, extremely easy) or buy it at a shop, the sandwich is very simple in concept: food between bread. There are endless variations on this theme, of course, using different kinds of bread and various meats, cheeses, vegetables, and spreads.
 
@@ -165,7 +165,7 @@ There's plenty to like about sandwiches. They're available over a wide price ran
 
 Even better—and unlike pizza, burgers, burritos, fried chicken, or most of the other foods that can be eaten one-handed—a good sandwich is dry rather than greasy. That makes a sandwich pretty much the perfect thing to grab with your off-hand during a card game... and that brings us to the name "sandwich."
 
-![Pastrami sandwich from Katz's deli in New York](http://wizards.com//mtg/images/daily/sf/sf12_sandwich2.jpg)
+![Pastrami sandwich from Katz's deli in New York](https://i.ormos.uk/3a/14/3a149fae4a258dd5f23bef8f53cfd31b67bba6b26e21d31fe2999b7ce259ff43.jpg)
 
 Sandwiches are named for John Montagu, the Earl of Sandwich, an 18th-century English aristocrat. (Just think; they could've been called "montagues.") Lord Sandwich almost certainly didn't invent sandwiches, and probably didn't even popularize them, but apparently he just couldn't get enough of them, to the point that his title became synonymous with the food.
 

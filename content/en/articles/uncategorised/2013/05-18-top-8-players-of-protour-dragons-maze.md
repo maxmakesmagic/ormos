@@ -156,7 +156,7 @@ render_recovery: []
   
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/mahara.jpg)
+![](https://i.ormos.uk/33/5d/335daa84898de9273d3a826001ffcd569ff394f9d7823b96e3989cce80d6e325.jpg)
 
 ### Makihito Mihara
 

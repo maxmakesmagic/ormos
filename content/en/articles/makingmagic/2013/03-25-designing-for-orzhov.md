@@ -121,7 +121,7 @@ It's interesting that Dimir and Orzhov were the last two guilds I talked about b
 
 Where white-black shines is the use of the dual-purpose cards. Here are the pinnacle examples from each *Ravnica* block:
 
-<table><tbody><tr><td><div><div><img alt="Pillory of the Sleepless" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pillory+of+the+Sleepless"></div></div></td><td><div><div><img alt="One Thousand Lashes" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=One+Thousand+Lashes"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Pillory of the Sleepless" src="https://i.ormos.uk/23/51/235162930be3f05838b8d12fb31af262fb57c7da86f36277880347d02bbc07a6.jpg"></div></div></td><td><div><div><img alt="One Thousand Lashes" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=One+Thousand+Lashes"></div></div></td></tr></tbody></table>
 
 Both [Pillory of the Sleepless](https://web.archive.org/web/20130325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) and [One Thousand Lashes](https://web.archive.org/web/20130325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Thousand+Lashes) function as defensive and offensive cards. This allows white-black to defend itself without having to devote a separate card to win the game. This theme runs throughout white-black. Why? Because white-black is patient. It understands that it will win if it can use all its defensive cards to incrementally be offensive.
 

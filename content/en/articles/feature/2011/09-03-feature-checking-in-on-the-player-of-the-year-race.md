@@ -79,7 +79,7 @@ The Czech road warrior Martin Juza could only manage a 4-4 record and will quiet
 
 Three Japanese players were in contention for the Player of the Year title yesterday morning, and all three are still alive in this Pro Tour. Shouta Yasooka, Hall of Famer-elect Shuhei Nakamura, and Yuuya Watanabe all posted 5-3 records on the first day, meaning they are faced with a tough Day Two if they are to scrape into Sunday. They might not manage to do that, but even if they miss out on the chance to play in front of the camera tomorrow there are Pro points to be earned, and the difference between finishing 9th and finishing 200th is worth 5 critical Pro points. For Shuhei Nakamura that may not quite be enough, as he props up the top eleven players in the race—a whole 17 pro points behind leader Owen Turtenwald.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featurePOY_watanabe.jpg)
+![](https://i.ormos.uk/eb/1a/eb1a151f8c2329d7ad7b8292c316d2e1b152f9dc3eaaafc9657a0c1370a8041a.jpg)
 
 *Yuuya Watanabe is on a streak he no doubt hopes to continue hear.*
 
@@ -89,7 +89,7 @@ A 9th-place finish would probably come as a bit of a shock to Yuuya Watanabe, wh
 
 With Martin Juza already out of the tournament, the lone European contender in the Player of the Year race is Vincent Lemoine. The Belgian only has one Top 8 to his name this year, when he made it to the semifinals of Pro Tour Paris, but he sat on an impressive 6-2 record after the first day and will be eyeing a second Top 8 finish. A repeat of that performance would push Lemoine from the fringes of the Player of the Year race towards the head of the pack, but anything short of that will probably signal the end of his challenge. But there is a "but": Lemoine is also the Belgium national champion, and will be playing in both the individual and team World Championships, which is precisely the sort of "dark horse" position from which Frenchman Guillaume Matignon put a hold on Brad Nelson's coronation party last year!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featurePOY_lemoine.jpg)
+![](https://i.ormos.uk/a7/2b/a72bb764b9d0084b3c54ce049ee4fc5d1492cb20e5277f54aea6481df8def351.jpg)
 
 *Vincent Lemoine is a potential dark horse candidate.*
 
@@ -97,13 +97,13 @@ With Martin Juza already out of the tournament, the lone European contender in t
 
 Owen Turtenwald led the Player of the Year race coming into Pro Tour Philadelphia, but that's a lead that he had amassed through his performance in Grand Prix rather than at Pro Tours. Turtenwald was a permanent fixture in the Top 8 of American Grand Prix, making the cut in Atlanta, Denver, Dallas and Providence before making the trip out to Singapore and fifth Top 8 slot. That is an incredible record, but Brian David-Marshall made an excellent point in the video preview to this Pro Tour: we've never had a Player of the Year who HASN'T made a Pro Tour Top 8 at some point in the year. On a 5-3 record after the first day, Owen has his work cut out for him if he's to post that Top 8 finish in Philadelphia. That's the bad news for Owen. The good news is that his closet rival was Ben Stark, who has already bowed out of the Pro Tour.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featurePOY_turtenwald.jpg)
+![](https://i.ormos.uk/46/33/4633939a86fe635d22924366c76fde3f5abf224f3036d5882a6e9740536d1041.jpg)
 
 *Owen Turtenwald has an uphill climb ahead of him.*
 
 If anyone is best-placed to capitalize on this weekend and steal a march in the Player of the Year race, then it could be Luis Scott-Vargas. LSV already has his Pro Tour Top 8 for the year under his belt, following his Quarter-Final finish in Nagoya, and while he's only occasionally made it into the Top 8 this year Scott-Vargas always been around and about to pick up a few more pro points. At the notional head of the ChannelFireball team, LSV was part of the "ski lodge" group that included many of the best players in the world and got together for two weeks to crack the Modern format wide open. The result of all that testing was the Midrange Zoo deck that one half of the ChannelFireball.com crew is playing, which has carried LSV to a 6-2 finish overnight. That puts Luis Scott-Vargas in the enviable position of being right on the shoulder of the leader, Owen Turtenwald, and Pro Tour Philadelphia could be exactly the right time for LSV to strike and steal the lead in the Player of the Year Race.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featurePOY_scott-vargas.jpg)
+![](https://i.ormos.uk/f9/01/f90165d268199538c00fb4a04eafadb4e049f4c7a5721af5bd7ffa0c0e411f29.jpg)
 
 *Luis Scott-Vargas is still in contention at the start of Day One.*
 

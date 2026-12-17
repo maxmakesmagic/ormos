@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
 
   
 [Josh Utter-Leyton  
@@ -75,7 +75,7 @@ vs.
 Gerard Fabiano  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_12)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_12)
 
   
 [Christian Calcano  
@@ -94,7 +94,7 @@ Gerard Fabiano
 
 The two discussed the draft animatedly while shuffling for the first game, until Fabiano turned to me and said, "Can I do a shout out?" Before getting a response he blurted out, "Hi to Genn and my mom and my sister watching the coverage, and Bobby Peacock!"
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r11_cuneo_vs_fabiano.jpg)
+![](https://i.ormos.uk/b1/88/b1887309d82bc0ce634deef786dc92ee94b5572d53e325905b70ecaaa044857a.jpg)
 
 *Andrew Cuneo and Gerard Fabiano banter back and forth before diving into their games.*
 
@@ -104,7 +104,7 @@ The two discussed the draft animatedly while shuffling for the first game, until
 
 Cuneo started on a mulligan for the first game, but when he went to pick up his second hand he realized he had accidentally picked up seven cards. Judge Ingrid Lind-Jahn issued her ruling: Cuneo would have to shuffle two cards back into his library and re-evaluate his hand from a mulligan to five. It was a tough start for the long time *Magic* player. Both Cuneo and Fabiano had been playing on the Pro Tour for something approaching a decade, true veterans of the professional stage. Fabiano cast a [Midnight Haunting](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Haunting), using two of his own pro player cards as his [Spirit](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit) tokens, while Cuneo had a [Hamlet Captain](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hamlet+Captain).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r11_fabiano.jpg)
+![](https://i.ormos.uk/ad/59/ad5953e1a2ab32ea3a41078a596068c54d9c4803989b4827aa4888af2612035f.jpg)
 
 *Two flying Fabiano tokens get in for some damage.*
 
@@ -126,7 +126,7 @@ If the first game had been from the white portion of Fabiano's deck, the second 
 
 Under assault from his opponent's fliers, Cuneo had no choice but to cast his [Daybreak Ranger](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Ranger) three turns in a row. Unfortunately for him, Fabiano didn't miss land drops and was able to flashback his [Silent Departure](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Departure) to dispatch it once again and attack to drop Cuneo to 2 life. Huntmaster of the Fells put Cuneo to 4 life, but he was very far behind. When his opponent cast an end-of-turn [Midnight Haunting](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Haunting), things looked grim for Cuneo.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r11_cuneo.jpg)
+![](https://i.ormos.uk/99/ef/99efc92d37ede79179b001889e97be5a1d54ec4c4de389caa954e4ed9bc15c7f.jpg)
 
 *Against a monstrous force, it appeared that Cuneo and his werewolves were donefore...*
 

@@ -162,7 +162,7 @@ Can you spot the difference? Yes, I incorrectly identified the statue as Goblin 
 
  
 
-<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Goblin Bomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Bomb"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Goblin Grenade" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Grenade"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
+<table>&#10;	<tbody>&#10;		<tr>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Goblin Bomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Bomb"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Goblin Grenade" src="https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
 I knew that the card was the red card from *Fallen Empires* but when I plucked the name out of my head somehow I went to Bomb rather than Grenade. When you think of it, isn't it really more of a Goblin Bomb? Anyway, Monty pointed out to me that I had named the wrong card. So I went back and took another picture.
 

@@ -98,7 +98,7 @@ This ruling makes a lot of sense. Players should be expected to communicate with
 
 So we reversed the ruling to what I wrote above. This ruling places more burden on the opponent holding a [Dissipate](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate). The opponent should be aware of what lands were tapped when a creature spell of the chosen type is cast. But, we feel that the controller of [Cavern of Souls](https://web.archive.org/web/20120525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+of+Souls) having to verbally choose a creature type when he or she played the land is adequate notification to that opponent to be more mindful of the game and what's going on.
 
-![Dissipate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
+![Dissipate](https://i.ormos.uk/24/19/24193a272ff6adb9dbe73a3286df65b0cf32c292aa36b261cf0e1a823b1550c0.jpg)
 
   
 

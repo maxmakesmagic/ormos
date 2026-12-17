@@ -84,7 +84,7 @@ render_recovery:
 
 If there is one person / character / personification of a **Magic** card that is worth following on Twitter, it is @[Doom\_Blade\_Guy](http://twitter.com/doom_blade_guy). Doom Blade Guy takes a humorous look at the destruction of creatures—specifically, the ease with which the card [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) can knock a [Baneslayer Angel](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), say, from the skies into the graveyard. To Doom Blade Guy, creatures are a silly waste of mana that never hurt—or, given the presence of [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), *could* hurt—anyone (the only creature that Doom Blade Guy ever expressed a potential fear or healthy respect for being [Oracle of Mul Daya](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya)).
 
-![](http://wizards.com//mtg/images/daily/td/td85_doom.jpg)  
+![](https://i.ormos.uk/9f/7c/9f7c1f76f5491b7c1ed6208618d9150fbb7768c4345b3624f69f4096232fb9b6.jpg)  
 
 Doom Blade Guy is the smile and the wink, the love song really, to every naysayer who has ever claimed that a creature "just dies to" [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) / [Lightning Bolt](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) / [Terminate](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) / [Day of Judgment](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) / whatever. Because honestly, they all do. All of them. Even an eleven caster like Ulamog, the Infinite Gyre—indestructible though he may seem—bites it to a [Path to Exile](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile).
 
@@ -98,7 +98,7 @@ They all just die to [Doom Blade](https://web.archive.org/web/20100408000000/htt
 
 Um ... *right*?
 
-![](http://wizards.com//mtg/images/daily/td/td85_doomedCards.jpg)  
+![](https://i.ormos.uk/f9/c1/f9c1fe8531b3e105f942a833e84e0b0001c67e6a96d063946f2fae05852934f9.jpg)  
 
 That is just a ridiculous proposition. Creatures are among the strongest cards in modern **Magic**. We have five-star splashes at every drop. It doesn't matter if a [Noble Hierarch](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch)*might* die to a [Lightning Bolt](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt); when it *doesn't* die, the tiny 0/1 non-Elf sets you up nicely for a second turn [Great Sable Stag](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag), [Knight of the Reliquary](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), or [Woolly Thoctar](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar). [Bloodbraid Elf](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and [Ranger of Eos](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) dominate the four-spot like almost no other weapons in the history of the game. [Erhnam Djinn](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn)? Size isn't everything when compared to these modern fours. And on five lands, the patron saint of cards that might die to [Doom Blade](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) flaps her colossal 5/5 wings over the battlefield, casting a shadow of offensive dominance and spirit-crunching lifelink, a heretofore unseen—and unanticipated—combination of evasion, combat domination, and dragonslaying: The one, the only, the [Baneslayer Angel](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel).
 
@@ -110,13 +110,13 @@ Still.
 
 Well, *finally* we have a card, a fast—really fast, actually—beater that should address even the snarky sneer of Doom Blade Guy himself. Meet Vengevine:
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/zv1dvveg57_EN.jpg)  
+![](https://i.ormos.uk/c9/c6/c9c6ea20267aabeb25a487726fff54a15281b7d288a51018b37f0c41c2ec35c4.jpg)  
 
 This is a bit of an aside, but the first thing I thought when I saw this card was "[Giant Solifuge](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)" ... and not for the reasons you might be assuming.
 
 The great thing about official spoilers like we have here on Daily MTG in the [product section](https://web.archive.org/web/20100408000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi) is that they are, well, *true.* Years ago there was a "spoiler" for [Giant Solifuge](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) that had the big bug listed at 4/3. Can you believe it? And because the card was "only" 4/1 when Guildpact came out, many players were disappointed in it. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)
+[![](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge)
 
 "I *guess* you might play it," some naysayers said. "But it was better when it was 4/3."
 
@@ -130,7 +130,7 @@ But today, we have the realization of the falsely spoiled [Giant Solifuge](https
 
 The most obvious tool in Vengevine's rattling steel box is as a quick little (well, not so little) screwdriver. Off a second-turn [Rampant Growth](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth), or accelerated by the incomparable [Noble Hierarch](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) (and maybe on the back of a great three on two), Vengevine can rumble into the Red Zone come turn three. It is going to be annoying at the very least at that stage ... All the power of a [Hell's Thunder](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hell%27s+Thunder), and even more Gatling gun potential threatening for future turns (naturally and from the graveyard both).
 
-![](http://wizards.com//mtg/images/daily/td/td85_kljg64e5arv.jpg)  
+![](https://i.ormos.uk/f4/d6/f4d6a4cba78101a00ce5652234d11eb5afcac48977af3f6d67ebc95dcbfdbff5.jpg)  
 
 A third-turn—or even "regular" *fourth*-turn—Vengevine can be a near game winner by itself. It is the kind of card that will tear away a huge chunk of life points every time the opponent taps out, and will pose difficult blocking decisions with each successive attack, especially when supplemented by removal to clear blockers.
 
@@ -148,7 +148,7 @@ At any point you can meet its text box's conditions, your once-dead Vengevines c
 
 I don't know if anyone would ever do this in a format where [Intuition](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) is legal, but you could ...
 
-![](http://wizards.com//mtg/images/daily/td/td85_yfh576sc8erbdfd.jpg)  
+![](https://i.ormos.uk/5b/43/5b43c9cfc506f781ca434dcdca4579814c83048a5b637ca0ac8e465263a6cc69.jpg)  
 
 1) [Intuition](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) for three Vengevines.  
  2) Set up the following turn with the third one, then fill out the conditions with, say, a [Llanowar Elves](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves).  
@@ -159,7 +159,7 @@ Vengevines will more likely go to the graveyard the old fashioned way, but given
 
 A normally ineffectual [Elvish Visionary](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Visionary) will take years off your opponent's life ... right before your eyes. Baneslayer forbid you draw a cascade creature. [Bloodbraid Elf](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) off the top has always been one of the best topdecks when the board looks even. But flipping a [Blightning](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) will seem like a pleasant memory compared with a spontaneous *[Birds of Paradise](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)* as the vaunted 3/2 produces one, two, three, or—can you imagine?—*four* 4/3 hasters. 
 
-![](http://wizards.com//mtg/images/daily/td/td85_iuc5exfbsrerew.jpg)  
+![](https://i.ormos.uk/9e/5f/9e5fb8afb548730f0bd0185cf18f603241c0f37b60330365ee6a9dfd0b25fc72.jpg)  
 
 A [Ranger of Eos](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) reload (at five or more mana) will do the same thing. You won't even have to gun for the solo [Goblin Bushwhacker](https://web.archive.org/web/20100408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) ... Your graveyard is going to have haste *anyway.* Vengevine will compete at the increasingly amazing four spot even as it piggybacks on the vigor of these other iconic fours. But note how *cooperative* Vengevine is with them ... in particular with Antoine Ruel's Ranger.
 
@@ -181,4 +181,4 @@ Welcome to the world of Vengevine.
 
 The rest of us? We just work here.
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100408000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100408000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

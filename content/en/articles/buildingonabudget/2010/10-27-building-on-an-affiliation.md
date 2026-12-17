@@ -101,7 +101,7 @@ I'll start with the Mirran cards. A quick [Gatherer](https://web.archive.org/web
 
 [Lux Cannon](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lux+Cannon) is a very powerful card once you get to start using it, but getting to that point can be pretty difficult. I put together a deck that's designed to grind out aggressive strategies and take advantage of control decks' streamlined approach to the control game.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lux Cannon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lux+Cannon"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Trinket Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Trinket+Mage"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lux Cannon" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lux+Cannon"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Trinket Mage" src="https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Trinket Mage](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) is a personal favorite that I feel has a very high value in this type of strategy. It also happens to be Mirran. A card that gives us access to additional mana, a large threat, a removal spell, or a card that helps our [Lux Cannon](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lux+Cannon) seems like a nice addition.
 
@@ -115,7 +115,7 @@ The spiciest target has the ability to super charge the [Lux Cannon](https://web
 
 I overheard more than a few people in the know mention [Spell Pierce](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) as a secret weapon last weekend at Grand Prix–Toronto. It makes a lot of sense. Opponents will have to work really hard to not be gotten by a [Spell Pierce](https://web.archive.org/web/20101027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) these days.
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
  
 

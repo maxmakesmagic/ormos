@@ -90,7 +90,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_oreohydra.jpg)
+![](https://i.ormos.uk/89/48/894867e8be218e2482e86b6ca699cb69b24cba1f114f47b80d5a60f16e27c4d6.jpg)
 
 Hello? Anybody out there? Oh, sorry, I just didn't see you over the incredible mound of **Magic** deck ideas, combos, and synergies that *Conflux* has brought to the table. The latest expansion to the endless repertoire of **Magic** has been out and steaming for a solid three weeks now, and I've barely scratched the surface of the set. [Last week](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/25) I got my gigantic love of [Exploding Borders](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploding+Borders) off of my chest during Domain Week, and [two weeks before that](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/23) I basically did the same thing with [Cylian Sunsinger](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Sunsinger). Smack dab in the middle of those two articles were [two other *Conflux*-oriented decks](https://web.archive.org/web/20090218000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/24), like a Hydra-filled Oreo. Today, I'm going to spread out the *Conflux* love amongst three decks, classic style. Let's dive in and see what treasures lie under our noses!
 
@@ -102,7 +102,7 @@ I'm going to try to work with a theme this week. That theme is based on a surpri
 
 Okay, the player terminology lesson is over, come on back! As I was saying, many interesting "color matters" cards were printed in *Conflux*. One member of this exclusive club (I was denied membership, which is a joke. Just look at my hair color and **Magic** color preference: red matters, baby!) has stood out from the pack: [Mirror-Sigil Sergeant](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant). A quick aside: Is "Rhino Soldier" the absolute coolest creature and class type combination in **Magic**? Between this and [Rockcaster Platoon](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockcaster+Platoon) (which I discussed earlier this year) I've grown to love the horned, leather-skinned beatsticks.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_rhinoSplash.jpg)  
+![](https://i.ormos.uk/d1/76/d1767480c503f8adee44dbc33b9cf7c6eb6f629f3dcfa39ba4308fe75379daa6.jpg)  
 
 So, [Mirror-Sigil Sergeant](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant). This guy jumped out at me from a distance when I was pouring over the *Conflux* spoiler, and during one of my first *Conflux* booster pack opening sessions, I was delighted to find a copy lurking next to the uncommons.
 
@@ -112,7 +112,7 @@ Cozily nestled in my email account was a fun message from Anders S.-W., who had 
 
 I found other fun cards to play with [Mirror-Sigil Sergeant](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant). [Followed Footsteps](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Followed+Footsteps) gets insane quickly. Being blue itself, it makes sure that one upkeep with the pair in play will split the Sergeant into four copies (a quirkly process that I believe is called "rhinotosis.") Add [Paradox Haze](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze) to the mix for pure insanity. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_rhinotosis.jpg)  
+![](https://i.ormos.uk/22/9d/229df4fcf7fbe50dd1f0c6646b8627f59c81ec4db01abcc23a8969eaeb7ae0b4.jpg)  
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Frostwaker)](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Frostwaker)
 
@@ -173,11 +173,11 @@ Another fun blue permanent to pair with [Mirror-Sigil Sergeant](https://web.arch
 
 Although they don’t work at their best in this particular deck, [Swirl the Mists](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swirl+the+Mists) and [Govern the Guildless](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Govern+the+Guildless) are good cards to keep in mind when pondering *Conflux*’s "color matters" cards:. The forgotten *Champions of Kamigawa* enchantment excels alongside *Eventide* Mimics and is generally helpful, though unfortunately redundant alongside [Mirror-Sigil Sergeant](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror-Sigil+Sergeant). Meanwhile, [Govern the Guildless](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Govern+the+Guildless) can [Quickchange](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quickchange) something every turn, which is neat, and is a basic [Control Magic](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic) on monocolored creatures. And if you really, really want that [Charnelhoard Wurm](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charnelhoard+Wurm) to play for your team, give it an offer it can’t refuse: the Azorius-tinted sorcery can turn it white, say, and then snag it for your own ends. Like I said, these cards aren’t perfect in the above deck, but perhaps *Conflux* can show them some love. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swirl+the+Mists"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Swirl+the+Mists"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Govern+the+Guildless"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Govern+the+Guildless"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swirl+the+Mists"><img alt="" src="https://i.ormos.uk/c7/32/c732e35d89bd287d13fee2fa3f876d6eb22ff2950a2a60b19f90040443023640.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Govern+the+Guildless"><img alt="" src="https://i.ormos.uk/b2/de/b2de497e649acbf3f8e7863a29e341adc1f9d2bd573a9acbf136113e4080c245.jpg"></a></div></div></td></tr></tbody></table>
 
 Icky and Sticky
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_ickystickyCross.jpg)  
+![](https://i.ormos.uk/22/3d/223d035f2f74b56164781c36c0acad68639d60153bfef3b6be7895176ce62d82.jpg)  
 
 Sounds like a comedy duo from a Dr. Seuss book, don't they? In the **Magic** world, the only person who will be laughing when you pair [Kederekt Parasite](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kederekt+Parasite) with [Bloodhall Ooze](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Ooze) is you. If you're wondering which name belongs to which one-drop, the Parasite is Icky (look at that macabre art!) and the Ooze is clearly seen sticking it to the walls. Those overbearing walls.
 
@@ -191,7 +191,7 @@ Support cards? You got it. [Spiteful Visions](https://web.archive.org/web/200902
 
 So Icky's getting the treatment. What about Sticky? Gaining one +1/+1 counter a turn is pretty swell, but the possibility for two is too great to pass up. Since it is almost assured that your annoying one drops will be receiving some removal, [Desecrator Hag](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecrator+Hag) acts as a restrictive [Gravedigger](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) that's both black and green. Both [Kederekt Parasite](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kederekt+Parasite) and [Bloodhall Ooze](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Ooze) have 1 power, so you'll be able to choose. On the quicker side of things, [Odious Trow](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odious+Trow) is a black and green one-drop that can hold off early forces, so your Ooze starts getting bigger at a faster rate. Along similar lines, [Manaforge Cinder](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manaforge+Cinder) is important in an epic way: it's both black and red for your various "color matters" cards, it's an early drop, and it can wash your mana in very helpful ways.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_manaforgeCleaners.jpg)  
+![](https://i.ormos.uk/6e/a4/6ea45ca552ab1e708efeffe34730e2c25b60d2cad4f633223b2078491e80c484.jpg)  
 
 [Jund Battlemage](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Battlemage) seemed like a more than solid addition at the three-drop slot. Besides causing more pain with its first ability, it makes green Saproling tokens, which [Bloodhall Ooze](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Ooze) likes to see. [Woodlurker Mimic](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodlurker+Mimic) is easily cast, and if you play it immediately following [Bloodhall Ooze](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhall+Ooze), pat yourself on the back. A lot.
 
@@ -258,7 +258,7 @@ Silver and Black (and Blue)
 
 Well, those two decks were pretty nutty, huh? I'm trying something new this week, by ending the column with a straightforward deck and placing the wackiness up front. The kicker is that this deck is Lite! Lite is a casual term coined by the famed deck-builder Jay Moldenhauer-Salazar (or JMS) way back when this humble laboratory was an even more humble house. What it means is that only commons and uncommons are allowed in the deck. I was inspired to do this for two reasons. The first was that today's first two decks were brimming with rares, and I wanted to cut back on that an itsy-bitsy amount. The second is that the core of my final idea for this week has no rares at well, but synergistic budget cards.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_esperzoaHat.jpg)  
+![](https://i.ormos.uk/58/42/584228c5a87354efa64f2f07fca5452b3df2b320a01efc5511f4c9201701a0fb.jpg)  
 
 Wouldn't it be cool if [Sedraxis Alchemist](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Alchemist) was really a [Man-o'-War](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)? You know, as if zombie alchemists can brew up a nigh-perfect jellyfish disguise. Alternatively, [Parasitic Strix](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parasitic+Strix) is potentially a flying [Highway Robber](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Highway+Robber) for three, which is pretty nuts. Both of these "color matters" cards would love to see a blue and black card come down a turn before them; preferably a card that, like the two *Conflux* denizens, is a quick beater. 
 
@@ -266,7 +266,7 @@ Wouldn't it be cool if [Sedraxis Alchemist](https://web.archive.org/web/20090218
 
 That would be the day. Good thing that day is now. Say hello to [Inkfathom Infiltrator](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Infiltrator), [Inkfathom Witch](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Witch), and [Wasp Lancer](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasp+Lancer).
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_3CardsAcross.jpg)  
+![](https://i.ormos.uk/4e/1c/4e1cdd40d9c4105032d8eef166f92c0972ce829199539365859a4e39e78cfb31.jpg)  
 
 Hold off on drooling for two seconds, okay? Since both [Sedraxis Alchemist](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Alchemist) and [Parasitic Strix](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parasitic+Strix) have "comes into play" abilities, [Vedalken Mastermind](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Mastermind) seems a perfect fit. Plus, it's a blue two-drop for the Alchemist! [Mulldrifter](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) and [Fleshbag Marauder](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder) provide more "comes into play" creatures on a budget, and [Terror](https://web.archive.org/web/20090218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), um, kills things that get in your way. It's just back-to-basics aggro that can beat opponents black and blue.
 
@@ -320,4 +320,4 @@ If you did want to spice up the deck with gold-symboled cards, I'd consider Glen
 
 See you next week!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl26_quote.jpg)
+![](https://i.ormos.uk/e2/6f/e26f03fed83a7a8814c200563222cfec5b4760cd382f01584a67a2ef1bfc87bf.jpg)

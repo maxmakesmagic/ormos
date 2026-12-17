@@ -63,7 +63,7 @@ render_recovery: []
 
 Luis took the [Consume Spirit](https://web.archive.org/web/20110906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit), and went on to have a rocky draft. (You can read about it [here](/en/events/2011/ptphi11/feature-it-aint-easy-drafting-green) or check out the [draft viewer directly](https://web.archive.org/web/20110906000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=9_2_2011_1&player=3&pack=1&pick=1&showpick=true&alwaysshowpick=false).) We caught up with LSV later on in the weekend, and asked him to explain why he took [Consume Spirit](https://web.archive.org/web/20110906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit), and what he would do if he were presented with this decision again.
 
-![Consume Spirit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
+![Consume Spirit](https://i.ormos.uk/43/e1/43e16c5c96ae28727879e04750b92961b669d19748a5d733ee5115a789484327.jpg)
 
 "I took [Consume Spirit](https://web.archive.org/web/20110906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit+) because I was looking to force Mono-Black," Luis explained. I think that black is really strong in this format, and I wind up winning a lot whenever I put together heavy black decks.
 

@@ -71,7 +71,7 @@ As I’ve explained in each segment, a color’s philosophy revolves around how 
 
 To accomplish its goals, black seeks power. Why? Because unlike all the other colors, black doesn’t feel a need to restrict what it’s allowed to do. To black, an individual is allowed to use any means necessary to get what it wants. Thus, the *true* measure of success to black is the ability to do whatever you wish. If someone else is keeping you from your wants and desires, then you aren’t properly meeting your number one goal.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr109_pic1_en.jpg)
+![](https://i.ormos.uk/d8/79/d87998615e62ea0c603389ca682ca838417e0adfd659ad5dfc77e7c88ced49a3.jpg)
 
 Black believes that every other color wants to change the world to make it something that it isn’t. Black feels it is simply accepting the world as it is. Humans (and humanoids for that matter) are essentially selfish beings. Any other belief is simply denial. Sure, it would be great if the world worked differently, but it doesn’t. And if black has to live in this world, then it’s going to play by the rules that exist. And those rules are simple: Do what you want until someone more powerful stops you.
 
@@ -111,7 +111,7 @@ In blue, black sees a color that understands the big picture. It’s a color tha
 
 In red, black sees a color that is not afraid to act in its own best interest. It’s a color that embraces the need for the strong to cull the weak. Unfortunately, red is far too haphazard in his execution.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr109_pic2_en.jpg)
+![](https://i.ormos.uk/f2/53/f253faf5544c65d4c4972bb27e0d5d3eba923b541be0c6d1e43245ccf9939f21.jpg)
 
 In green, black sees a color incapable of taking the steps necessary to get the job done. Like white, green puts far too much value in qualities that are meaningless. Green’s greatness weakness is its blind faith in the value of life. Sure, life is useful (a lot of powerful spells do require a sacrifice after all), but green takes it way, way too far.
 
@@ -127,7 +127,7 @@ The color wheel is a tool used to give structure to the game’s flavor. Each po
 
 Every color on the color wheel is capable of committing evil acts in the name of that color’s philosophy. White will create fascism. Red will commit manslaughter. Green will violently destroy things and blue will wantonly steal them. *Evil is not about beliefs but actions.* And all five colors are capable of doing evil things.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr109_pic3_en.jpg)
+![](https://i.ormos.uk/7c/34/7c34a30c497d9e6074fb845bc345f7f1fb92ca94fec900e6fa14d58d8fddd4c2.jpg)
 
 Second, many of the things black embodies can be used for good. For example, black is the color that stresses the importance of the individual. This is a fundamental part of things like capitalism and the American Constitution. Selfishness has its good uses. Sometimes, people really should put themselves first.
 

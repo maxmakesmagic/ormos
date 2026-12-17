@@ -198,7 +198,7 @@ Liliana is a reasonable fit for this deck: she's disruptive, kills creatures, an
 
 It's worth noting that, if I was looking for removal in this spot, I would be playing Abrupt Decay. That card is extremely efficient—go [check out Mike's article on it](https://web.archive.org/web/20120907000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/211) for more information.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
+[![](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor)
 
 While trampling up a Wurm, [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoultree), or Jarad is certainly nice, I don't think [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) is irreplaceable in this deck. There are some good creature options to help our guys get through, which will help up our creature count in the process.
 
@@ -658,8 +658,8 @@ Gavin
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button01_Static.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_RightOfButton01.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Middle.jpg)![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_LeftOfButton02.jpg)[![](http://media.wizards.com/images/magic/daily/footers/EN_RTR_ArticleFooter_Prerelease_Button02_Static.jpg)](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/returntoravnica)

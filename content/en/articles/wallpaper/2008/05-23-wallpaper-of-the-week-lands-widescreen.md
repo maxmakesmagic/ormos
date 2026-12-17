@@ -64,7 +64,7 @@ We've got something special for this week's wallpaper. Remember yesterday, when 
 
 ### Steve Prescott
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1597_pic1_en.jpg)
+![](https://i.ormos.uk/c4/a9/c4a9c90f56ab78f6bb40793688ad17b636ffc7b1f3b8ed9201def86a082f35bf.jpg)
 
 [2560x1600 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/StevePrescott_Landscape2560.jpg)  
 [1680x1050 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/StevePrescott_Landscape1680.jpg)  
@@ -76,7 +76,7 @@ We've got something special for this week's wallpaper. Remember yesterday, when 
 
 ### Warren Mahy
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1597_Mahythumb.jpg)
+![](https://i.ormos.uk/35/45/354574fced58487c379d618c94eb4393f1a0eb45d3c5a973b71494a7cba0e5fe.jpg)
 
 [2560x1600 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/WarrenMahy_Landscape2560.jpg)  
 [1680x1050 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/WarrenMahy_Landscape1680.jpg)  
@@ -88,7 +88,7 @@ We've got something special for this week's wallpaper. Remember yesterday, when 
 
 ### Larry MacDougall
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1597_MacDougallthumb.jpg)
+![](https://i.ormos.uk/1b/df/1bdf845f6e401370f354490582684a35d6e23705ef9f492f1978af7c23c3f051.jpg)
 
 [2560x1600 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/LarryMacDougall_Landscape2560.jpg)  
 [1680x1050 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/LarryMacDougall_Landscape1680.jpg)  

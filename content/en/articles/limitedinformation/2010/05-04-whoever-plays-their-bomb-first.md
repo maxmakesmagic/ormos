@@ -85,7 +85,7 @@ Since I started playing **Magic** over a decade ago, pretty much every time a ne
 
 Sure, some games are decided by who casts their bomb first. Sometimes there's simply nothing you can do if your opponent casts an Eldrazi, or a Dragon, or a [Loxodon Warhammer](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), or an [Aboshan, Cephalid Emperor](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aboshan%2C+Cephalid+Emperor), and you don't have a removal spell handy to take care of it.
 
-![](http://wizards.com//mtg/images/daily/li/li89_3Cards1.jpg)  
+![](https://i.ormos.uk/34/66/3466f705d1f24d03d6642022545f3f10fa02f98423b1e88dbd150d8acf78a694.jpg)  
 
 Sometimes you cast all of your creatures as you drew them, but you never drew any sort of removal spell, and you never really had an opportunity to interact with your opponent before he or she beat you.
 
@@ -95,7 +95,7 @@ In situations like that, where you had a way to deal with your opponent's bomb b
 
 There is one question that you do want and need to ask yourself when you're trying to decide whether or not to use your removal spell: What are you actually gaining from using this removal spell?
 
-![](http://wizards.com//mtg/images/daily/li/li89_mutualDestruction.jpg)  
+![](https://i.ormos.uk/e7/a0/e7a0fcf3c68259f93b05381b8c41afc8454e74bda5c24ad1e2c25ac0c4d06094.jpg)  
 
 If your choice is between trading your mid-sized creature for your opponent's or using a [Corpsehatch](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsehatch) on the opposing creature, then you'd better be punching through a lot of damage and/or holding off a lot of smaller creatures with your creature.
 
@@ -113,7 +113,7 @@ Guard Duty
 
 In most formats, [Guard Duty](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guard+Duty) would be pretty underwhelming. It's the type of card that can be put to good use in control decks that need to buy time to get to the late game, are looking to win with evasion creatures, and/or need an additional way to deal with bombs. 
 
-![](http://wizards.com//mtg/images/daily/li/li89_guard.jpg)  
+![](https://i.ormos.uk/10/e5/10e5b22098ac3ba91ff8ea99c98d5dbaed99ac9ee165cbc2a22b567ab2115a9e.jpg)  
 
 In *Rise of the Eldrazi* Limited, most decks fit at least one of these categories. Even if you are playing [Guard Duty](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guard+Duty) with the sole intent of saving it for your opponent's biggest threats, it can still be very worthwhile.
 
@@ -129,7 +129,7 @@ Oust
 
 [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) is a pretty remarkable card. I actually did a double take the first time that I saw it—I just couldn't believe that it only cost one mana. If your opponent has just cast a ten-cost Eldrazi creature or invested a ton of mana into leveling up their creature, then there are few plays sweeter than [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust)ing it away. [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) is also one of very few cards in this set that permanently deals with a totem armor Aura at a profit (by [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust)ing the creature it's enchanting).
 
-![](http://wizards.com//mtg/images/daily/li/li89_oust.jpg)  
+![](https://i.ormos.uk/fb/bc/fbbc28ca8623151c52bc38ee84fbe4ada0a7d3dfb37e3c88890f9674c18110e3.jpg)  
 
 Heck, [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) is even one of the best plays to deal with your opponent's four- or five-drops, or even a two- or three-drop. If you [Oust](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oust) your opponent's two-drop on turn two, not only will that save you a bunch of bleeding, it will also ensure that your opponent will draw a two-drop on his or her fourth turn, which is rarely desirable.
 
@@ -153,7 +153,7 @@ Perish the Thought
 
 Three mana is the upper limit of what you should be willing to pay for a [Coercion](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercion) type effect, which just so happens to be exactly the price tag on [Perish the Thought](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish+the+Thought). And since targeted discard tends to be quite good in slower matchups, it would follow that [Perish the Thought](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish+the+Thought) should be a pretty solid card in *Rise of the Eldrazi* Limited. 
 
-![](http://wizards.com//mtg/images/daily/li/li89_perish.jpg)  
+![](https://i.ormos.uk/ce/49/ce49248b2c825d2a8f25d667dc13b6d0331042a323cca4309f5124fe9e5fd7e8.jpg)  
 
 But in practice, it isn't actually that special. The fact that [Perish the Thought](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish+the+Thought) doesn't permanently deal with your opponents' cards actually lowers its value noticeably. Because of that, I would prefer to play [Perish the Thought](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish+the+Thought) in aggressive and mid range decks rather than attrition-based control decks (which normally make a pretty good home for [Coercion](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercion)-type cards)
 
@@ -167,7 +167,7 @@ Smite
 
 Note that even if your opponent destroys the creature that you are blocking with before [Smite](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite) resolves, your [Smite](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite) will still kill your opponent's creature. (This may seem strange, but it's similar to the way a blocked creature without trample won't deal damage if all of the creatures blocking it are destroyed.)
 
-![](http://wizards.com//mtg/images/daily/li/li89_smite.jpg)  
+![](https://i.ormos.uk/61/a7/61a7d4e7e9618974bb9e3baf7d31c62422642160b788efbfd9501a24d45e15de.jpg)  
 
 The fact that you need to be blocking with a creature in order for [Smite](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite) to work would make it a somewhat cumbersome card in many formats. However, simply having a blocker is a much easier requirement to fill in *Rise of the Eldrazi* Limited than it would be in, say, *Zendikar* Limited.
 
@@ -189,7 +189,7 @@ Vendetta
 
 [Vendetta](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) is a top notch removal spell at any stage of the game. The fact that it costs a mere single pip of black mana means that it is very easy to leave up. If your opponent goes to cast an Umbra, and you [Vendetta](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) the targeted creature in response, then your opponent is going to be the one that's really hurting, even though you are losing a couple of life points.
 
-![](http://wizards.com//mtg/images/daily/li/li89_vendetta.jpg)  
+![](https://i.ormos.uk/16/6b/166b33c3c353f99815b92f0819bcb06ec9f99653295bc7eee748ac7d03a0c8de.jpg)  
 
 Even though it comes at a huge cost, [Vendetta](https://web.archive.org/web/20100504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendetta) is also one of the few cards that can actually kill an Eldrazi creature. While it certainly isn't pleasant to lose 8 or more life to destroy a creature, that's still a much better option than losing outright to an annihilating monster. 
 
@@ -223,7 +223,7 @@ Even if You Don't Draw It ...
 
 If you're playing a game, and you lose to your opponent's gigantic bomb which he or she was lucky to cast before you had an opportunity to cast your game-breaker, and you never really had a chance to do much of anything because of the order in which your cards were drawn didn't allow you to really get an offense going, which ultimately left you defenseless ... That doesn't mean that you are blameless. 
 
-![](http://wizards.com//mtg/images/daily/li/li89_hatch.jpg)  
+![](https://i.ormos.uk/af/a3/afa32089c856e82a9b0476ce2dd37c6d314a4e89dc5768d3e3f9ce33bdd05120.jpg)  
 
 If you threw away opportunities to pick up removal spells during the draft, then you are ultimately responsible for whatever negative consequences may come of that. But if you are instead able to stay calm and pick up removal spells whenever it seems (even remotely) appropriate to, then you will find yourself with a lot of opportunities to interact with your opponents and make play decisions that will have a significant effect on the outcome of the game.
 

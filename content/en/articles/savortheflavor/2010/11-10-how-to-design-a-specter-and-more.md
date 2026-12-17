@@ -133,7 +133,7 @@ DOUG
 
 To design a troll, reflect first on the folklore about them. Trolls are mainstays of Scandinavian myth and other fantasy literature, where they are unpleasant, ugly, often person-eating creatures. In many cases, they're described as being strong brutes that stand taller than people. So, since the normal range for humanoids is 1/1 through approximately 2/3, keep your troll a tad bigger than that as a rule of thumb. Trolls are ugly beasts, which certainly impacts their art, but has no particular mechanical tradition in the game—unless you want it to. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Mossbridge Troll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mossbridge+Troll"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Troll Ascetic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Troll+Ascetic"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Mossbridge Troll" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mossbridge+Troll"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Troll Ascetic" src="https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 The main mechanical convention that trolls follow, in strict fashion, is that they heal from what would otherwise be life-threatening wounds—they regenerate. The tradition of regenerating trolls was ensconced into popular fantasy by **D&D**, whose trolls regenerate also. That conception of trolls may originate from fantasy novels in the 1950s and 60s. Trolls in **Magic** regenerate almost without exception—and even [Rendclaw Trow](https://web.archive.org/web/20101110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rendclaw+Trow), a Shadowmoor sort of troll, still has the flavor of shaking off death via its persist ability. 
 
@@ -206,7 +206,7 @@ DOUG
 GERALDINE  
  Drakes are small to medium flyers. They can typically be found in the 2/2 to 3/3 range, and are usually common or uncommon. Izzy here is just a few months old, and is already 1/2.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Wind Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wind+Drake"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Snapping Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapping+Drake"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Wind Drake" src="https://i.ormos.uk/9c/97/9c979765e19c3fdd753b672435a63e90609b24efc78b7840070dfc20a635b84c.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Snapping Drake" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapping+Drake"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 DOUG  
  And we were going to do a little trick here in the studio? *(glances off-camera at producer)* We're still doing this? Yes? I'm told we're going to give it a shot. I'm supposed to, what, hold up the scroll?

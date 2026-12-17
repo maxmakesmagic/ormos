@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-[![](http://wizards.com//magic/images/tournamentcenter/halloffame.jpg)](https://web.archive.org/web/20220927070236/https://magic.wizards.com/en/articles/archive/week-was/mtgevent/hof/welcome)
+[![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20220927070236/https://magic.wizards.com/en/articles/archive/week-was/mtgevent/hof/welcome)
 
 The ballots from both the Selection Committee and Players Committee have been counted and the fourth class of the Pro Tour Hall of Fame has been decided and awaits induction at the 2008 **Magic** World Championship in Memphis, Tennessee later this year. There were plenty of questions to answer this year that have not needed asking before.
 
@@ -91,7 +91,7 @@ In the end the number of inductees remained five with a clean cut between the fi
 
 Dirk Baberowski: 52.36%
 
-![](http://wizards.com//sideboard/images/ptnice02/a948.jpg)
+![](https://i.ormos.uk/8f/d9/8fd98635016e68daea154df0824a145e0299633400906ccf7a22dead4f5fd0fb.jpg)
 
 Another question for this year’s ballot was in regard to who would follow as the lead vote-getter. The past three classes have been led by Jon Finkel, Bob Maher, Jr., and Kai Budde. For the fourth class of the Hall the leading vote getter was Dirk Baberowski of Germany.
 
@@ -133,7 +133,7 @@ When looking back at his career, Dirk was able to isolate one moment as his best
 
 Mike Turian: 50.13%
 
-![](http://wizards.com//sideboard/images/natus03/894.jpg)
+![](https://i.ormos.uk/b1/25/b125de37456d9eb3d7b200604115dd134eda56cfd333363144bce5a136dac39b.jpg)
 
 Mike Turian was one of seven players considered “locks” for five berths in last year’s Hall of Fame class. Along with Ben Rubin, Turian narrowly missed induction and was hoping that voters did not have short memories for this new ballot with its new rules. You would be hard pressed to find someone more qualified for Hall of Fame membership than Turian, with five Pro Tour Top 8s (including one win) along with six Grand Prix Top 8s (including two wins) and a reputation as both a great sport and formidable opponent.
 
@@ -177,7 +177,7 @@ So what does his enshrinement mean to him?
 
 Jelger Wiegersma: 48.19%
 
-![](http://wizards.com//sideboard/images/gpind08/jelger-wins-3.jpg)
+![](https://i.ormos.uk/3f/d4/3fd46a25549f97dd4d2a373cc6a041952ec4b16ccf1cb4fd012eeaa5277df4d7.jpg)
 
 Jelger Wiegersma just seems to get stronger the longer he plays. His career began rather inauspiciously at Pro Tour–New York (in New Jersey) over ten years ago and it took a couple of seasons for him to find a handhold on the so-called gravy train. Once he qualified for every event from 2001 through this current season, he has been the picture of consistency and has steadily climbed up the leaderboards in both points and lifetime winnings. He has strung together Top 32 and Top 16 finishes around three Pro Tour Top 8 appearances with a win as a member of Von Dutch at Pro Tour—Seattle. He also has thirteen GP Top 8s with two wins—including a win within the current Pro Tour season. 
 
@@ -197,7 +197,7 @@ In that vein, Jelger wanted to “thank everyone who voted for me. I want to tha
 
 Olivier Ruel: 46.01%
 
-![](http://wizards.com//sideboard/images/gpbolo05/fin_ruel.jpg)
+![](https://i.ormos.uk/08/42/08426e6a050a578f311916181c7a6eb9027a55cef11bb4a6d452d7801dc0defa.jpg)
 
 When you look at Olivier Ruel’s career numbers, there is little doubt that he would have been the leading vote getter in the 2008 class under different circumstances. Many voters took exception with the No. 2 player on the lifetime Pro Point standings having recently been suspended from the DCI on top of an early suspension near the start of his career. Despite that tarnish he still received more than enough support across the ballots to be a first-ballot Hall of Famer.
 
@@ -217,7 +217,7 @@ His career began at Pro Tour–Rome and Olivier had little idea what he was in f
 
 Olivier and his brother garnered some notice as Black Ops the Grand Prix–Cannes-winning team and had his first taste of success on the team level, but it was Pro Tour Osaka where he really broke out with the first of his five Pro Tour Top 8s with a second-place finish. But it is his Top 8 finish in Honolulu—which saw him and his brother Antoine both playing on Sunday—that stands out as his most cherished Pro Tour memory.
 
-![](http://wizards.com//sideboard/images/pthon06/ruels_top8.jpg)
+![](https://i.ormos.uk/1d/7c/1d7c9c9eca4a53a3e931974787afdf0188ccbf58d81818281c9c05cbcb19abd6.jpg)
 
 “After I drew for Top 8 I went to support my brother,” Olivier recounted. “To have a chance for Top 8 he had to beat Shu Komuro and two other results had to turn in his favor. Even then it would only be a 50/50. The three matches went the way he needed and when the announcement was made we were together, surrounded by friends. "And in eighth place... from France…"We didn't even hear the name, there was too much noise around us. We fell into each other’s arms and it felt like that moment lasted forever.”
 
@@ -235,7 +235,7 @@ He could never have imagined such an honor when he began to play: “It took me 
 
 Ben Rubin: 45.62%
 
-![](http://wizards.com//sideboard/images/ptosa02/a908.jpg)
+![](https://i.ormos.uk/92/88/92882108b0c36a570bfb872d1d9b096ae56a0620562d070cd58fa273a6c28034.jpg)
 
 Just like Mike Turian, Ben Rubin narrowly missed induction last year when he was one of seven players voters considered to be an auto-include on a five-player ballot. Ben had burst onto the scene ten years ago as a 15-year old player going toe-to-toe with David Price in the finals of Pro Tour–Los Angeles and later that year finished second again at Worlds. All totaled Rubin made the Top 8 four times. While he did not win one, he never finished worse than fourth and was one of the most feared competitors for many seasons. Twice he dispatched none other than Jon Finkel en route to Masters Series wins. He also racked up six Grand Prix Top 8s, including two wins—one which was highlighted by keeping a no-land hand in the finals.
 

@@ -167,7 +167,7 @@ These kids today and their **Magic**! In my day, we didn't have no sixty-card de
 
 (3) The four-of limit was not originally part of the game. In fact, that rule didn't roll around until Wizards started pushing organized play more than half a year later. Player reaction to the introduction was mixed. Many players hated the idea. Why? One of the most popular decks at the time was a [Plague Rats](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats) deck with [Swamp](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s, [Dark Ritual](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual)s and lots and lots of [Plague Rats](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Rats).
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Plague Rats" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Plague+Rats"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="dark ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=dark+ritual"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Plague Rats" src="https://i.ormos.uk/50/5f/505fdd6f88d8f0e91ad867b199479c9cf01b9d1fd263abb2e364d761d7354cab.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="dark ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=dark+ritual"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 (Close this footnote)  
   
@@ -254,7 +254,7 @@ Back then we didn't have none of these fancy rules you got now. There were no tr
 
 (22) The rules for protection were really rough in the early days. The ruling on whether a [Wrath of God](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) could kill a [Black Knight](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) got reversed multiple times.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wrath of God" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrath+of+God"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Black Knight" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Black+Knight"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wrath of God" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wrath+of+God"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Black Knight" src="https://i.ormos.uk/17/50/1750195d76eaa87841be199286c7878621ae46a86eb8e968a24e9839ed8a3a4e.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 (Close this footnote)  
   
@@ -271,7 +271,7 @@ Damage on the stack? We didn't even have a stack. We had batches and spells nest
 
 (25) There was a point in time where [Balance](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) counted [Black Knight](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) to determine how many creatures were in play but was unable to kill it. [Balance](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) could "sense" it enough to count it but not enough to kill it.
 
-![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
   
 (Close this footnote)  
@@ -302,7 +302,7 @@ We didn't have the number of bomb rares you kids have today. When we opened a pa
 
 (31) If you look at Alpha, most of the big creatures had some upkeep that if you didn't pay, they attacked you. We've since moved towards having our giant monsters be mostly upside.
 
-![Lord of the Pit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+the+Pit)
+![Lord of the Pit](https://i.ormos.uk/93/f6/93f673ebc842f55304c7e5b063f33419c3db174b70e929e869c7f21bb9b80e76.jpg)
 
   
 (Close this footnote)  
@@ -323,7 +323,7 @@ Limited was easy, though, compared to Constructed. We didn't have no Internet bu
 
 (34) While the Internet did technically exist, it hadn't yet found its way into the hands of the masses quite yet. Early **Magic** tended to build around local metagames. I remember making a trip up to San Francisco and bringing my [Moat](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)s, because up in San Francisco they were going for three times what they cost in Los Angeles. (It was due to a little thing known as "[The Deck](https://web.archive.org/web/20090817000000/https://magic.wizards.com/en/articles/archive/everything-old-new-again-2005-09-29)," made by a player named Brian Weissman.)
 
-![Moat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moat)
+![Moat](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)
 
   
 (Close this footnote)  

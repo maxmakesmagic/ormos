@@ -294,7 +294,7 @@ I look forward to seeing just how the Stybs puts his decks together. New ideas a
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20131028000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BIt%27s%20a%20Process%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131028000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

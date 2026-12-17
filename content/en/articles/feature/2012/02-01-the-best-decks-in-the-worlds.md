@@ -615,7 +615,7 @@ U/W ‘Tron is everything that Boros isn't. Where Boros is straightforward aggre
 
 Gab is one of my other favorite deck designers, and was my call for 2006 World Champion. His deck is one of the finest solutions to a metagame in recent memory, and painful – excruciating – to play… *against*.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mf123_picMain_en.jpg)
+![](https://i.ormos.uk/49/6c/496cf303ade571f539bf006c58239622a8d11004596253c21d6f5eac053364bc.jpg)
 
 The key to this version of U/W ‘Tron is that it skews white instead of blue. Instead of triple-blue Teferi, Gab splices the “Snow White” Proclamation of Rebirth engine onto his ‘Tron engine. MartyrTron is a strong hybrid because it adds an additional powerful (in-format) theme (Martyr) onto an actually busted mana configuration. MartyrTron essentially graduates the already viable Martyr of Sands / Proclamation of Rebirth decks to *great*.
 

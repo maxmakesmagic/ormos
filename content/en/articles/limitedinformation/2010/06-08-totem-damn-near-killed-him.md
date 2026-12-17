@@ -165,7 +165,7 @@ Cards like [Hyena Umbra](https://web.archive.org/web/20100608000000/https://gath
 
 Waaaay back in *Ravnica* Block Limited, my favorite strategy to draft was a green-blue deck that was based around [Skarrgan Pit-Skulk](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Pit-Skulk)s, evasion creatures, power-enhancing Auras and creatures with graft. The strategy used an unpopular color combination and a lot of unpopular cards, especially the commonly scoffed at [Skarrgan Pit-Skulk](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Pit-Skulk), to put together decks that were actually quite powerful. 
 
-![Skarrgan Pit-Skulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Pit-Skulk)
+![Skarrgan Pit-Skulk](https://i.ormos.uk/05/14/05142f383e257b6bfb738290eee397305efad64ad9ab8304783c8b7e0670abb7.jpg)
 
   
 

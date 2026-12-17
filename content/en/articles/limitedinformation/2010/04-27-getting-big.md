@@ -83,7 +83,7 @@ render_recovery:
 ---
 In *Zendikar / Worldwake* Limited, the most common successful strategies tend to be very aggressive. While there is definitely an opportunity to build a good controlling deck, they are definitely the exceptions and not the rule. 
 
-![](http://wizards.com//mtg/images/daily/li/li88_cross1.jpg)  
+![](https://i.ormos.uk/64/b6/64b638edd5496422bd3cd9988e3bad9b9e2d3e3df8109ddd134a677a5e48fb58.jpg)  
 
 But the simple fact that you are drafting a slower deck in *Zendikar / Worldwake* doesn't mean that you can afford to skimp much on your early plays. In order to draft a good controlling deck, you need to focus on your early game. If you don't have very good early plays to help you survive until late in the game, it won't matter how good your late-game spells are; you'll hardly ever get the chance to cast them.
 
@@ -91,7 +91,7 @@ In ***Magic** 2010* Limited, there are a lot of winning mid-range decks, and alm
 
 If you don't have a play that affected the board in a significant way until turn three or four in M10, you'll usually be fine. However, to keep everyone honest, there is always the occasional mage ready to deploy an army of [Jackal Familiar](https://web.archive.org/web/20100427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Familiar)s (woof!) and punish you for going too slow.
 
-![](http://wizards.com//mtg/images/daily/li/li88_jackl.jpg)  
+![](https://i.ormos.uk/26/01/2601f582a91a16e36c899a597fd213f98e5b5967a20145834b007516d19291e2.jpg)  
 
 From what we've seen so far of *Rise of the Eldrazi* Limited, relatively slow, powerful decks tend to be the most successful strategies. Aggressive decks have a very hard time putting enough of a hurt on their opponents to cruise to victory. While you can't completely ignore the early game (you *can*, of course, still get behind on tempo and lose to fast starts even if this is a "slow format") it is much more important to focus on your late game. You have to make sure that you have enough answers to your opponents' bomb creatures, and you will usually want to make sure that you have some game-breaking Eldrazi monsters to take your opponents out in style and with ease.
 
@@ -115,7 +115,7 @@ How Many Lands?
 
 In the extremely fast *Zendikar / Worldwake* Limited format, it is important to play eighteen lands to insure that you can cast your spells in a timely manner and to enable you to consistently trigger landfall.
 
-![](http://wizards.com//mtg/images/daily/li/li88_giantPickingLands.jpg)  
+![](https://i.ormos.uk/10/34/10342db8c12fd4707b5374ce278c8991f740be3a424bf36a823af9c2f512ee31.jpg)  
 
 *Rise of the Eldrazi* Limited is much slower, so it's okay to play seventeen lands, right? Because the games are slower, you'll have more turns to draw your lands and cast your spells. And if you have more time, you'll want to draw more spells than your opponents. Right?
 
@@ -133,7 +133,7 @@ From what I have seen so far, Eldrazi Spawn tokens are pretty fantastic. Without
 
 If you cast an [Emrakul's Hatcher](https://web.archive.org/web/20100427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%27s+Hatcher) on turn five, you will be able to cast almost any spell in the set on turn six. And if you're able to cast an annihilating Eldrazi creature before your opponent has had an opportunity to really get his or her game going, and he or she doesn't have an answer, then that will almost always be game.
 
-![](http://wizards.com//mtg/images/daily/li/li88_hatcherWithTokens.jpg)  
+![](https://i.ormos.uk/c9/a1/c9a10bba80c9cac87ebe136d9ef7030f125eabddf073d14709b0a90a959590ab.jpg)  
 
 If you can't accelerate out your enormous Eldrazi, and you instead have to wait until you can cast it manually when you get to eight, nine, or even twelve lands, then you will give your opponent all the time that he or she needs to be able to cast his or her own Eldrazi, and to draw whatever answers he or she might have to deal with your game-breaking creature.
 

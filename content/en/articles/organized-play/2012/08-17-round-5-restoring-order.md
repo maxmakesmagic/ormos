@@ -70,7 +70,7 @@ render_recovery:
   
   
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm4)
 
   
 [Brian Kibler  
@@ -87,7 +87,7 @@ Juliano Souza
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
 
   
 [Justin Cheung  
@@ -100,7 +100,7 @@ Juliano Souza
 
 Some of the most fun moments we have on the coverage team are those where we open things up and try to get people involved in what we do while we're here. During Round 4, we took a poll of the viewers in the Cover it Live chatroom about which team they would most like to see in the feature match area. Then, after tallying the votes, Team Brazil won out.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM5%20Papadatos-Souza.jpg)
+![](https://i.ormos.uk/1d/35/1d35c9b137efafccfd90863d106b19933e2db3008014281f7a438960094627eb.jpg)
 
 *Fondas Papadatos of Greece and Juliano Souza of Brazil face off!* 
 
@@ -130,7 +130,7 @@ Things took an interesting turn when Papadatos made a [Geist of Saint Traft](htt
 
 Souza was seemingly out of gas, but he still had the reach of the [Blood Artist](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist)s to consider. He kept swinging constantly, whittling Papadatos ever lower. For his part, Papadatos continued to let them through. When the time was right, he struck, exiling one [Blood Artist](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) with a [Celestial Purge](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) and bouncing the other with a [Vapor Snag](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag). With the ability to attack unabated, Papadatos sent in all of his creatures that could either fly or happened to be under divine protection. With that one swing, Souza fell to 4, but it cost Papadatos his [Geist of Saint Traft](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). After combat, Papadatos added his deck's namesake to the table, the first appearance for the [Delver of Secrets](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets) in this match. With Souza at 4, the [Delver](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver) would prove to be lethal if it was able to flip on Papadatos's next turn. Souza tried to set up for the win, forcing through enough damage to drop Papadatos to 5 and giving him lethal on the next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM5%20Papadatos.jpg)
+![](https://i.ormos.uk/bc/99/bc9998f30d42c715c1a6b20eb09663610bee624578c4843363e61490d32ec4c3.jpg)
 
 *Fondas Papadatos contemplates how to even up the match.* 
 
@@ -142,7 +142,7 @@ Souza 1, Papadatos 1
 
 For the final game of the match, it was Souza's turn to mulligan on the play. His second hand was quite spectacular, it turned out. He made two consecutive [Gravecrawler](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler)s and even had the [Gut Shot](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gut+Shot) for Papadatos's first-turn [Delver of Secrets](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets). Papadatos had some removal of his own, removing one of the [Gravecrawler](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravecrawler)s with a [Celestial Purge](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge), but Souza had a [Diregraf Ghoul](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diregraf+Ghoul) to replace it.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/FM5%20Souza.jpg)
+![](https://i.ormos.uk/3e/f1/3ef1ecd85f3511d7528b4007e13bd2359a07a2e7154754d94235130a3b99b9a9.jpg)
 
 *Juliano Souza jumps out to an early lead in Game 3.* 
 

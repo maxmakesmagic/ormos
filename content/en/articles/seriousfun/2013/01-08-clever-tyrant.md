@@ -144,7 +144,7 @@ While there are plenty of everyday decks that don't even look at artifacts, the 
 
 Commander also happens to be where peculiar combinations of cards can make this triggered ability a nightmare for opponents without artifacts:
 
-![Mycosynth Lattice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Lattice)
+![Mycosynth Lattice](https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg)
 
   
 

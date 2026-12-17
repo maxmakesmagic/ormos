@@ -145,6 +145,6 @@ render_recovery:
 
   
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 Featuring the skins payout, in which each player won money for winning a match instead of receiving a large payout based on finish at the end of the event, Pro Tour–Philadelphia was one for the record books. Upstart Gadiel Szleifer finally sealed the deal with a win featuring his Gifts Ungiven deck. The powerful combination of Spirits and Arcane spells backed by the tutor engine of [Gifts Ungiven](https://web.archive.org/web/20090925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) allowed him to outplay his opponents all weekend long. [Read more about the event in the official event coverage archives](/en/articles/event-coverage/undated/szleifer-seizes-sunday-2).

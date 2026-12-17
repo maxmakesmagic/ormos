@@ -140,7 +140,7 @@ render_recovery:
 
 **[Bogardan Lancer](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Lancer)** – *Future Sight* common. Every card with bloodthirst appears in either *Guildpact* or ***Magic** 2012*. Except for [Bogardan Lancer](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Lancer), which is in *Future Sight*. That means it might theoretically come back, if a set ever gets printed that includes both bloodthirst and flanking!
 
-![Scab-Clan Mauler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scab-Clan+Mauler)
+![Scab-Clan Mauler](https://i.ormos.uk/d8/75/d875106485838cfcc9b3a7d8e582da91c437548722a0f70118cdf8b4000f7eb7.jpg)
 
 **[Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)** – *Guildpact* common. Believe it or not, the art on [Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler) was not the final art submitted by Liam Sharp. The creative team actually preferred an earlier sketch, so they used the sketch for the card! Learn the whole story in [this Arcana from 2006](https://web.archive.org/web/20110801000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/arcana/1004).
 

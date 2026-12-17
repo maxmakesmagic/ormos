@@ -67,7 +67,7 @@ First on the docket was Finland's Max Sjöblom. The sole undefeated player left 
 
 "I've played two Pro Tours before, and one World Championships," Max described as I asked him about his professional experience. In typical Finnish fashion, he downplayed his accomplishments to date, revealing a reserved personality that was focused more on the task at hand than on reminiscing of past successes. That's a tall order considering that his first trip to the Pro Tour was a World Championships he qualified for by becoming his nation's national champion!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureFaces_Sjoblom.jpg)
+![](https://i.ormos.uk/32/24/32241aa15b594a599192d143006c1925228eb955c633617660919cecec410d9b.jpg)
 
 *Max Sjöblom has had a good weekend so far.*
 
@@ -81,7 +81,7 @@ That left just one final question: how did he feel about his performance on the 
 
 There were a few players from the Czech Republic hovering around the top tables, and I knew just who to talk to for the scoop on who they were and how they came to the Pro Tour: Martin Juza. The Czech star was himself the subject of an article just such as this before bursting into the Pro Tour limelight as a perennial contender for Player of the Year. His fellow countryman he was rooting for most? Vit Vavra, a friend he once played on the National team with.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureFaces_Vavra.jpg)
+![](https://i.ormos.uk/8b/29/8b299943df3867e46e4e5b9fb859bcd12171afca0368890a06a016e4e28a8dd2.jpg)
 
 *Vit Vavra plays on his own terms.*
 
@@ -89,7 +89,7 @@ There were a few players from the Czech Republic hovering around the top tables,
 
 The notion of a successful player like Vit, able to visit the Pro Tour on his own terms, is certainly an ideal to aspire towards. I talked to one more such player, also in the early stages of a Pro Tour career but simultaneously in the twilight of it, and still going strong throughout the day in Philadelphia. That player? John Stolzmann, who is a professional poker player when he's not wearing his *Magic* hat, was still in contention for the Top 8. A Midwesterner originally from the Madison area, which has produced the likes of Bob Maher, Adrian Sullivan, and Brian Kowal, John now lives in the Long Beach area in California.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/featureFaces_Stolzmann.jpg)
+![](https://i.ormos.uk/bd/4d/bd4dcbc891239adf746bf887267b9fb03b083e83f8a09b144d0f321749cbf58a.jpg)
 
 "I hadn't played Magic in about a year, actually," he explained when I asked him what brought him to the Pro Tour. "But my friend Jason Lemahieu was head-judging Grand Prix Kansas City, so I flew in to hang out. I Top 32ed that event, then I noticed my rating was really close to qualifying for the Pro Tour."
 

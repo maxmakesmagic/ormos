@@ -119,7 +119,7 @@ In the final art, the attitudes of the boggarts has changed a little. The lead b
 
 And here's the final product. Now that you know the whole story, it's kind of gross, isn't it?
 
- ![Earwig Squad](http://www.wizards.com/global/images/magic/general/Earwig_Squad.jpg) 
+ ![Earwig Squad](https://i.ormos.uk/37/4c/374cd495d3259068329a3b32a85bf61e224c6bb8d90f9ed3a37c67f1b84eddf8.jpg) 
 
 * * *
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper showcases the *Eventide* Fat Pack wraparound art by Christopher Moeller. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1631_pic1_en.jpg)
+![](https://i.ormos.uk/ac/e2/ace2b491c2325197b3281f3c15e9a1cb6aa5f3ba4b9c1772872bfd86b63b03eb.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_EVEFatPack_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_EVEFatPack_1024x768.jpg)  

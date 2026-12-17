@@ -170,7 +170,7 @@ Let me digress for one second into mechanics-land. Every once in a while, a card
 
 But every time, designs like this get killed, because land tokens are... weird. Lands are such a stable and important (and tappable) part of the player's board presence that we like them to be real cards with real mana symbols on them. But we still like the Whateverland functionality. So designs like *that* end up becoming fetching (har har) designs like *this*:
 
-![Terramorphic Expanse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
+![Terramorphic Expanse](https://i.ormos.uk/0b/57/0b57301b6f917ace9b39c054a7e00b182e1157ae93b3130281f0e3e5d15c6b53.jpg)
 
   
 

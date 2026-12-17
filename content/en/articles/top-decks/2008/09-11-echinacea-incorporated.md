@@ -80,7 +80,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordered+Migration)](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration)
+[![](https://i.ormos.uk/58/ff/58ffcd372d295d1ce5b25f434dcaa9940cbf2503f62e824f3b0a1bec5b720693.jpg)](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration)
 
 If you ask most people about Andrew Cuneo and [Ordered Migration](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration), they will tell you a story from the Master's Gateway at Pro Tour-Chicago 2000 (Kai's Rebels), a story dubbed *Cuneo's Honor*. Andrew, trying to go the distance with his last [Ordered Migration](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordered+Migration) token, was up against a wall, facing his opponent's [Benalish Trapper](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Trapper) and [Rith, the Awakener](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener). The Trapper moved to tap that last token so that [Rith](https://web.archive.org/web/20080911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith) could get in to set up an insurmountable board position, but...
 
@@ -122,7 +122,7 @@ So what happens when you have one of those ordinary, pretty efficient three-powe
 
 You get Sprouting Thrinax.
 
-![Sprouting Thrinax](http://wizards.com//mtg/images/tcg/products/shardsofalara/nx9mflzcgh_EN.jpg)
+![Sprouting Thrinax](https://i.ormos.uk/40/ec/40ecd80dbe430b0f43b762588dfeefe57dc99370f56e43dd40d5896cc1ba355f.jpg)
 
 So what's great about Sprouting Thrinax?
 

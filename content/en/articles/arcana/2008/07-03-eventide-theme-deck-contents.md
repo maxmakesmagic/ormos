@@ -98,7 +98,7 @@ With all that extra life at your disposal, you've got the clear advantage in any
 
 ### Commander
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1625_LifeDrain.gif)
+![](https://i.ormos.uk/26/67/2667e3f3b4876c099312264c53128a4cd8164b285684686aa8f5a5659737cce0.gif)
 
 <section class="archive-deck" data-deck id="life_drain">
 <h2>Life Drain</h2>
@@ -170,7 +170,7 @@ While you're playing enough tricks to keep your opponent completely off balance,
 
 ### Commander
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1625_Sidestep.gif)
+![](https://i.ormos.uk/6d/87/6d876fe11546c5db22f3b834e8f11f44ce525a39ffa0f26d851749ddf27c449c.gif)
 
 <section class="archive-deck" data-deck id="sidestep">
 <h2>Sidestep</h2>
@@ -239,7 +239,7 @@ What's the best way to take advantage of a creature that won't stay dead? By fee
 
 ### Commander
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1625_DeathMarch.gif)
+![](https://i.ormos.uk/97/6a/976a2b184056bba57e1b591a016fa9fd697e66b2fe862b3252b2e9057d05d8e8.gif)
 
 <section class="archive-deck" data-deck id="death_march">
 <h2>Death March</h2>
@@ -306,7 +306,7 @@ This deck backs up its aggressive tendencies with a variety of ![Untap](/assets/
 
 ### Commander
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1625_BattleBlitz.gif)
+![](https://i.ormos.uk/c7/03/c703bd026eb128b2f67b66a2e7c4b58bf15c3792498f29e91c8cb6530af9e559.gif)
 
 <section class="archive-deck" data-deck id="battle_blitz">
 <h2>Battle Blitz</h2>
@@ -374,7 +374,7 @@ To ensure you'll keep playing spells, the deck contains a number of cards that l
 
 ### Commander
 
-![](http://archive.wizards.com/magic/images/mtgcom/arcana1000/1625_Superabundance.gif)
+![](https://i.ormos.uk/35/19/35199563d55cab3185125654779ca1fe971331a459cf949eec87bd63f91c45df.gif)
 
 <section class="archive-deck" data-deck id="superabundance">
 <h2>Superabundance</h2>

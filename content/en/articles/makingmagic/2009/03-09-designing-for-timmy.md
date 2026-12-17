@@ -93,7 +93,7 @@ Welcome to Timmy Week! And yes, this means Johnny and Spike Weeks are coming—a
 
 Quick aside before we get top today's topic. We here at **magicthegathering.com** love giving you guys previews. Most of our preview goodness occurs during the official preview weeks, but every now and then we have fun showing you a card or two before the preview weeks even begin. Today is one such day. At the end of this aside I'll give you a link to today's **Magic** Arcana so you can see it for yourselves. Before I do, I just want to explain one little thing. To do that I thought I'd use my patented "Making **Magic**" dialogue format (complete with the normal large helpings of dramatic license):
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_rosewaterAndBrand.jpg)
+![](https://i.ormos.uk/26/29/2629960f8560cf66fb1a5b5aa140d49303a01f2ca11cfc428d0cfc65be462bbe.jpg)
 
 **Me:** Hi **Magic** Brand Team.  
 **Brand Team:** Hi Mark.  
@@ -131,7 +131,7 @@ Now that you understand what Timmy is, let's talk about who Timmy is. Here's the
 > 
 > One of the great myths about Timmy is that he is young and inexperienced. I think this comes from the fact that a non-Timmy (particularly a Spike) looking at a Timmy play reads his choices as those of inexperience. Why else would he play overcosted fatties or coin flipping cards or cards that, simply put, aren't that good? Because Spike misses the point. Timmy plays with cards that make him happy; cards that create cool moments; cards that make him laugh; cards that allow him to hang with his friends; cards that cause him to have fun. Winning and losing isn't even really the point (although winning is fun – Timmy gets that). For Timmy, the entire reason to play is having a good time.
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_first.jpg)  
+![](https://i.ormos.uk/32/d6/32d60e7c208d13aad9f733f0fc544fc354526a3393dbaca80a58423f6fda289b.jpg)  
 
 Here's another way to think about Timmy. I believe all players have some Timmy within them. This comes out in what we in Ramp;D call a "Timmy moment." Let me explain what that term means. I think this will give non-Timmies a chance to walk in Timmy's shoes. You're playing a game of **Magic** when you realize that you have the opportunity to do something pretty cool. My example comes from a multiplayer game I played at the 2007 Worlds in New York City. (The whole thing is spelled out in my column [Seeing the Forest for the Treefolk](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr310).) I had a [Chameleon Colossus](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) in play (the first ever, by the way, as Ramp;D was having fun previewing cards by playing them in the event) and due to circumstances found only in multiplayer free-for-all games, I had access to a lot of mana—a *lot* of mana. Once I realized the opportunity before me—to make the largest creature I was probably ever going to have the honor of playing in my **Magic** career—any Spike or Johnny parts of my brain shut down. All I cared about in that moment was figuring out how to make the biggest creature I possibly could (and double lifelink it to allow me to gain the most life I possibly could). I was having a Timmy moment.
 
@@ -143,7 +143,7 @@ As a final aside before I move on, let me talk to just the Timmies. You Spikes a
 
 Timmies, click here.
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_timmy.jpg)
+![](https://i.ormos.uk/d0/93/d0938b808b6178859d3ec87c00c31a8838184fbe324b36b5d0b76980733850b5.jpg)
 
 It's just Timmies now? Okay, here's what I want to say. Being a Timmy is awesome. Timmies just have more fun playing than anyone else because you guys understand that that's the point of playing. You laugh more. You bond more. You just have more awesome things happen in your games. Don't let others make you feel shame for your Timmy-ness. Players that talk down about Timmies simply don't understand who you really are. And trust me, they're having less fun. (Be aware, though, that they don't know this; I wouldn't even bother telling them.) Embrace your Timmy-ness. Wear it as a badge of honor. Be proud of being a Timmy. Thanks, that's all I wanted to say.
 
@@ -153,7 +153,7 @@ Now that we've established who Timmy is, it's time to start talking about how we
 
 The What Is More Important than the How Much
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_yes.jpg)
+![](https://i.ormos.uk/21/09/2109ff55bdace2fc22b31552eabb9c1558698fc1b1e20f518f6438ecc0087a0c.jpg)
 
 Each psychographic asks a different question when they look at a card for the first time. Spike asks "Is it good enough to play?"; Johnny asks "What can I do with this?"; and Timmy asks "Would I like to play with this?" Only Spike's question really cares about the mana cost, because to Spike the relation between the cost and the effect is the thing he cares most about. Johnny and Timmy, in contrast, are after more than just efficiency. We'll talk about Johnny during Johnny Week, so let's focus on Timmy. When Timmy evaluates a card, he has to figure it if he wants to play it. If it's exciting enough, on some level, the cost doesn't matter. This isn't to say that Timmy ignores mana cost. He doesn't. Timmy respects and enjoys powerful cards. My point is that the main factor for Timmy in evaluating a card has to do with whether or not it will create an experience that he will enjoy.
 
@@ -175,13 +175,13 @@ There are two big exceptions though. The first is flavor. If the downside is wov
 
 The second exception is cards where the downside creates fun gameplay. My example for this comes the latest core set—**Magic** 2010, coming out this summer. (It tickled my funny bone to have the two examples come from sets chronologically as far apart as possible.) Aaron Forsythe previewed this card [two weeks ago](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/27a). Here's the card:
 
-![](http://wizards.com//mtg/images/daily/features/27a_capriciousEfreet_dqrll.jpg)  
+![](https://i.ormos.uk/c3/6a/c36af9f4ace0843def0fe2b16028f8f9dc1a63f1da97c87e262207b0c4e98cd0.jpg)  
 
 The reason I believe some Timmies will embrace Capricious Efreet is that every time the Efreet uses it's ability it makes for a fun moment. What's going to happen? Odds are things will work out in its controller's favor, but you never know. Here the downside has an upside in that it makes the kind of moment that many Timmies enjoy.
 
 Savor the Flavor
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_skullHeadCal.jpg)
+![](https://i.ormos.uk/3d/e9/3de9227386976e3a3aab4f90ebb308c4b4e318fa1f92969de8c6f49a25132921.jpg)
 
 The two exceptions above lead us into two different points. The first is the importance of flavor to Timmy. When Timmy looks at a card he is looking at the card in its entirety, not just what it does or what it costs but what it's supposed to be. How do all the pieces fit together? This is important to Timmy because he is looking to create an experience. Good flavor helps greatly with this goal. Timmy, for instance, tends to like dragons, not simply because they are large aggressive fliers but because they're dragons. When designing cards for Timmy you have to keep this in mind.
 
@@ -214,25 +214,25 @@ Give Them the Goods
 In advertising, they've learned that certain words (referred to as "power words") have greater ability to evoke a response. Here are a few of these words: NEW, FREE, BIGGER, and MORE. These words have power in advertising, and they have power in **Magic**. In particular they speak to Timmy.
 
   
-![](http://wizards.com//mtg/images/daily/mm/mm29_new.jpg)  
+![](https://i.ormos.uk/c2/cc/c2ccebeae7020862340c7dd789fc0f691914b766478725e9ebf5d0b9891ceeaf.jpg)  
 
 Players love seeing things they've never seen before. New experiences are inherently more thrilling than old ones, thus Timmy tends to flock to cards representing new concepts.
 
   
   
-![](http://wizards.com//mtg/images/daily/mm/mm29_free.jpg)  
+![](https://i.ormos.uk/8e/63/8e63aca11df7745020e8fba5b0a4c5a6ce735d29d024b6470c1caa3c34bd6cf2.jpg)  
 
 Everyone loves something for nothing. Timmy is no exception. Make a card that can be played for no cost and Timmy is intrigued (as are Spike and Johnny—but hey, they're human too).
 
   
   
-![](http://wizards.com//mtg/images/daily/mm/mm29_bigger.jpg)  
+![](https://i.ormos.uk/86/69/866913a9e91517dca0add455da48f7972f3b066b8df7f42029a9d849a7e789b8.jpg)  
 
 Big things create a visceral thrill. Sure, attacking with a 3/3 can be fun, but a 13/13 is even more fun. Many Timmies are very much drawn to the excitement of the large thing. As such, designers need to play into this each set by making large things for these Timmies to lust after.
 
   
   
-![](http://wizards.com//mtg/images/daily/mm/mm29_more.jpg)  
+![](https://i.ormos.uk/34/11/3411afa4619cd83362625491fa19a01182ae5ae7f13f5efc095d9da0e90cca72.jpg)  
 
 Just as some Timmies like the big thing, others like being able to have effects larger than ones they've ever had before. Even when it's overkill, it's fun to cast a spell with such a giant effect.
 
@@ -246,7 +246,7 @@ Walk the Linear
 
 Back in October of 2003, I wrote a column ("[Come Together](https://web.archive.org/web/20090309000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr92)") explaining a important spectrum in design. The two ends I labeled linear and modular. Linear cards were cards that encouraged the player to include them with specific other types of cards while modular cards were ones open ended enough to be played with anything. [Goblin King](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) is a good example of a linear card while [Naturalize](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) is a good example of a modular card. [Goblin King](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) needs Goblins. [Naturalize](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) doesn't require anything more than the access to green mana.
 
-![](http://wizards.com//mtg/images/daily/mm/mm29_gobNatCross.jpg)  
+![](https://i.ormos.uk/a6/1a/a61a163890aa72cb1a1360b59b4ddf9f6cd9ee6e63c9ad8e03fe5bcb3272f18f.jpg)  
 
 I bring this up because Timmies tend to pull more toward the linear side, while Johnnies pull more toward the modular side. (Spikes don't really care, instead being pulled toward whatever is strongest at the moment.) Timmies are more prone to linear cards because they are seeking out the experience. Linear cards do a much better job of explaining what that experience might be. You get what kind of deck [Goblin King](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) is going to lead to. [Naturalize](https://web.archive.org/web/20090309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) does very little to point you in any direction.
 

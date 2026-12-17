@@ -91,7 +91,7 @@ The first step of the creation of a card's art is its art description. The art d
 
 The art description also included references to previous Hellions. So here's what Aleksi was working from:
 
-<table><tbody><tr><td><div><div><img alt="Crater Hellion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crater+Hellion"></div></div></td><td><div><div><img alt="Volcano Hellion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Volcano+Hellion"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Crater Hellion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crater+Hellion"></div></div></td><td><div><div><img alt="Volcano Hellion" src="https://i.ormos.uk/35/f7/35f741e7363660b68d207760382572b8925c7dd2a83b50c0bac8f64a6f973025.jpg"></div></div></td></tr></tbody></table>
 
 ![Caldera Hellion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caldera+Hellion)
 

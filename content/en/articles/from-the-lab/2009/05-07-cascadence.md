@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_greatestInSomeTime.jpg)
+![](https://i.ormos.uk/3e/b8/3eb890b671bc0d086c58587e7811136dd386f61a59dce47a5008a1d6ee23a0ab.jpg)
 
 Once again, welcome back to this fine laboratory of wonders, gizmos, and mad science! Seeing as I'm the man responsible for providing the interesting card interactions of this column to many **Magic** players around the Internet, it probably won't surprise you that this week truly excited me. This isn't just because it's a theme week, but because the chosen topic is cascade, the latest and perhaps greatest mechanic to show up in some time.
 
@@ -103,13 +103,13 @@ Cascade is similar, but contains a twist of this logic. Not only is playing an [
 
 Here's another reason why I harbor an abnormal affection for cascade. For the new player, the mechanic is a great introduction into every rookie deck-builder's bane: the mana curve. Even I forget myself at times and turn the standard bell curve into a solitary long-gone tidal wave, so I can appreciate cascade as a (perhaps disguised) learning tool. If a new player puts [Bloodbraid Elf](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), for example, in a deck, he or she will most likely place some fitting three-drops in the deck, and so on for each mana cost. Hopefully the player realizes the value of having something to do each turn, and when he or she moves on from the cascade deck, the mana curve won't be left behind as well.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_mechanicCross.jpg)  
+![](https://i.ormos.uk/ac/06/ac0643c019e1f25644b19611ed12df0f8cf1cc3fa3467525ee37f551451b6752.jpg)  
 
 As for my claim that cascade beats out every single ability since morph, well, that obviously boils down to the classic saying: beauty is in the eye of the beholder. I know that wither has a large fan base, and I tended to hang around with the evoke, ninjutsu, and graft camps, but now I've found my modern calling, mechanic-wise. This seems as good a time as ever to pose the question: What's your favorite mechanic, and perhaps why does it hold this title? I'd love to read some friendly banter in the forums, and as always, email works too.
 
 Where's the Riddle?
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_riddleMeThis.jpg)  
+![](https://i.ormos.uk/6b/7f/6b7f59921db9b8cdec9c77e1788489b391b36fb5502d6b8a1d71d46394eb89b1.jpg)  
 
 No, seriously. That's literally the first thought that popped into my mind upon viewing [Enigma Sphinx](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Sphinx). No instant thoughts of "Decent finisher in an Esper-based control deck," or "What a wacky graveyard dodger!"
 
@@ -121,7 +121,7 @@ I'll share with you the cause of my distress. Sphinxes, on the whole, tell riddl
 
 I had established [Enigma Sphinx](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Sphinx) as a possible build-around-me card for Cascade Week, solely because of its unprecedented death-dodging second ability. Whenever it hits the graveyard, you essentially get to play [Long-Term Plans](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Term+Plans) on it. I quickly noted the cascade potential of it, but quickly realized that there was no higher-cost cascade card to be found. Initially stumped, I braved on and paired [Enigma Sphinx](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Sphinx) with an obvious ancestor of the cascade mechanic: ripple.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_rippleCards.jpg)  
+![](https://i.ormos.uk/cf/5a/cf5a3876c7428035f3b7bfc0c59cd46f1b14cec640814f210434f3f46af0d0d1.jpg)  
 
 My only previous experience with ripple was doing insane things with [Thrumming Stone](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrumming+Stone) and [Regal Force](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regal+Force) amidst a sea of green creatures. Fortunately, [Thrumming Stone](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrumming+Stone) (which, art-wise, also seems like an ancestor of Alara's Obelisks) is equally cool with [Enigma Sphinx](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Sphinx). At first, I didn't think this would work, but upon checking it with rules guru and Serious Funster Kelly Digges, ripple can indeed resolve before cascade.
 
@@ -129,11 +129,11 @@ My only previous experience with ripple was doing insane things with [Thrumming 
 
 To put it as simply as I can: Let's say I have a [Thrumming Stone](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrumming+Stone) in play. If I play a spell with cascade, like [Ardent Plea](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea) for example, I can have the Stone's ripple resolve first, leaving the cascade part on the stack for the time being. Then, if I ripple into more [Ardent Plea](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea)s, I can once again choose to ripple first. Once you miss a ripple, all the collective cascades waiting patiently on the stack will wash into play, one at a time. Basically, combining ripple with cascade is really fun to pull off. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_ridingTheTube.jpg)  
+![](https://i.ormos.uk/b4/f9/b4f92d38cb3af215ff9f591c21963efb342bbe2d4e5d2bf09a3609137e41d0b0.jpg)  
 
 Having numerous [Ardent Plea](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea)s in play is obviously great, but giving [Enigma Sphinx](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Sphinx) ripple along with cascade is exciting. A fun mini-combo with the Sphinx is with [Remembrance](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remembrance), a forgotten enchantment from *Urza's Saga*. Since the Sphinx's graveyard-dodging ability is not a replacement (like that of [Serra Avatar](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avatar)—which, by the way, I received tons of emails about in response to [last week](https://web.archive.org/web/20090507000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/36)'s final deck) [Remembrance](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remembrance) will trigger. As with ripple and cascade, you get to pick in what order to put these triggered abilities on the stack. So if your first Sphinx dies (or if you sacrifice it to some beneficial effect), [Remembrance](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remembrance) will put a new one in your hand, then the "dead" one takes the 1:17 tube to the third slot of your library. Next turn, if you've got the *Coldsnap* Stone up and thrumming (shoot me) you can ripple into the Sphinx conveniently waiting in your library. You could continue chaining with sacrifice effects (like Altar of Demetia) to glut all four of your Sphinxes near the top of your library. Best of all, you're cascading nearly every time you play a Sphinx, so you'll be shredding through your deck repeatedly. I suggest diamond sleeves. Or the internet.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_3CardsAcross.jpg)  
+![](https://i.ormos.uk/5c/6b/5c6b0e3645b76f0fce7fd278875567ae7e09041ef6ad866511ecfdbbe0b69178.jpg)  
 
 [Deny Reality](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deny+Reality) is another four-of strictly for cascading. [Esper Charm](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) seems fun to both ripple and cascade into, since you can pick different modes with each one. [Mulldrifter](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) and other evokers seem great with [Remembrance](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remembrance), and [Cryptic Annelid](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Annelid) brings scry to the table as a decent way to manipulate your library. [Mind Funeral](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Funeral) is a card I wanted to try out as a miller alongside [Altar of Dementia](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+Dementia). It seems truly evil when rippled.
 
@@ -194,21 +194,21 @@ Having numerous [Ardent Plea](https://web.archive.org/web/20090507000000/https:/
 
 Cascade + Banana Splits
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_bananaSplit.jpg)  
+![](https://i.ormos.uk/61/93/6193e0034ef6df713b347a1144085e68f66b8bfae39f14bc7bb8311065f4b9e0.jpg)  
 
 Here's a likely pair: cascade plus split cards. Can you say ... unfair? I'm reminded of the now-classic [Isochron Scepter](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) + [Research // Development](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Research+%2F%2F+Development) combo. Even though Development doesn't have a converted mana cost of two or less, Research does, and since they're attached, you can Develop every turn.
 
 The same idea applies to cascade spells, but with way swingier circumstances, since the effect is purely random. Imagine playing a [Bloodbraid Elf](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and wheeling into a [Battery](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battery), from [Assault // Battery](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+%2F%2F+Battery). Or revealing a nice Tumble ([Rough // Tumble](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rough+%2F%2F+Tumble)) to wipe away pesky Dragons. Or what about busting the Elf in half ... literally, with Bust? Man, now I really wish [Boom // Bust](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boom+%2F%2F+Bust) was an instant. Not for instant [Armageddon](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)s, but so I could put it on [Isochron Scepter](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) and call it my BoomStick.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_elfInto.jpg)  
+![](https://i.ormos.uk/ad/c1/adc12d7179534a4638129482377f249b260a4baf3a95fc802a6dd46cdc707885.jpg)  
 
 Let's switch our chosen cascade card back to [Ardent Plea](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea) for a moment. Playing an innocent Plea could potentially get you a free Crime, of [Crime // Punishment](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crime+%2F%2F+Punishment) fame. Not so great? How about a Demand ([Supply // Demand](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supply+%2F%2F+Demand)) to find nearly any card in your deck? Especially now that *Alara Reborn* is out, [Pure // Simple](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pure+%2F%2F+Simple) and ([Trial // Error](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trial+%2F%2F+Error) seem like worthy deck candidates to me.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_ardentPleaInto.jpg)  
+![](https://i.ormos.uk/56/54/56545d98e18b4b72884b0ddb97b79bb11ba586bd5963babab6b3794d3121a88c.jpg)  
 
 And finally, let's talk Blasting things in a Bituminous fashion. Just imagine cascading into an [Odds // Ends](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odds+%2F%2F+Ends). If that isn't completely ridiculous-sounding to you, see a doctor. Or what about an instant speed [Rise // Fall](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+%2F%2F+Fall)?
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_blastInto.jpg)  
+![](https://i.ormos.uk/89/e3/89e387871631e21bd69d7c96f51d128629433c6aacb9d5c1547c602728827727.jpg)  
 
 I would write out a deck list, but the skeleton is basically right there, and with the vast array of split cards available, such a deck would be infinitely customizable. I would personally go with the Jund-tinged cascaders ([Bloodbraid Elf](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), [Bituminous Blast](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast), and [Violent Outburst](https://web.archive.org/web/20090507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Outburst)) and stick as many split cards in as I could. Above all else, that sounds like pure fun.
 
@@ -289,5 +289,5 @@ When playing this deck, you really have to know it back to front. If you cascade
 
 Thanks to Brodi for the great idea! Until next week ....
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl37_quote.jpg)  
-[![](http://wizards.com//mtg/images/daily/ads/ARB_ArticleBanner_Instores1.jpg)](https://web.archive.org/web/20090507000000/https://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn)
+![](https://i.ormos.uk/23/ef/23ef79ebf5c5e687a14f4d2f244852a49be6da1d03016e98aee42e7c10716002.jpg)  
+[![](https://i.ormos.uk/d8/0f/d80f168e004fb630459268795525d14888a5a8845afca568f833e16fa762c9a8.jpg)](https://web.archive.org/web/20090507000000/https://magic.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/alarareborn)

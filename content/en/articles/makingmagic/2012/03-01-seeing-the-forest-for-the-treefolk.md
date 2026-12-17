@@ -84,11 +84,11 @@ Three, I was to do gunslinging. Here's how it worked. From 11:00 a.m. until 8:00
 
 The card in question is this:
 
-![Gifts Given](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr310_GiftsGiven.jpg "Gifts Given")
+![Gifts Given](https://i.ormos.uk/39/ac/39acd655e90b63f055e35f9620ae144a09bd404cea46042919669cbcef52b199.jpg "Gifts Given")
 
 This is the 2007 Holiday gift card. Last year's card was this:
 
-![Fruitcake Elemental](http://archive.wizards.com/global/images/mtgcom_arcana_1240_pic1_en.jpg "Fruitcake Elemental")
+![Fruitcake Elemental](https://i.ormos.uk/96/d5/96d53bea11b113ada2928f27f0b81821e5758ae6416b6139d5d9af4f0d20c177.jpg "Fruitcake Elemental")
 
 For those unfamiliar with the holiday gift card, it comes out once a year (I'll let you guess when). It's a playful holiday gift we give to employees and the people who have a business relationship with Wizards. As of Worlds, none of the cards had been given out to anyone. The man who won the first one from the Box of Mystery was the first person in the world to own one.
 
@@ -179,7 +179,7 @@ Next comes Timber Protector:
 
 Wrath of God and Wrath of God-like cards are quite popular in multiplayer games as they allow players to answer numerous threats. This means that it's very hard to keep creatures in play. Timber Protector is quite useful because with two in play all my creatures are immune to Wraths. Yes, it is expensive to get out two Timber Protectors, but that's why I spend my early game building up my resources. The Timber Protectors also have a second use. They make all my forests indestructible. Which, of course, begs another card in my deck:
 
-![Boom // Bust](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr310_Boom_Bust.jpg "Boom // Bust")
+![Boom // Bust](https://i.ormos.uk/8b/f9/8bf9b459c5768ebe46242ad589926a0f57befd0bd77a1664e86bd4ab8ebc7bf8.jpg "Boom // Bust")
 
 This card was my only splash into red. The idea behind it was that I can play "Armageddon everyone else" once I have a Timber Protector in play. I called this my "Plan B" strategy. I worked hard to never reveal my Highland Weald (my snow red-green dual land) or my Boom // Bust so that no one could see it coming.
 
@@ -191,7 +191,7 @@ When it's time to attack, this was often the Treefolk to do it. He has the abili
 
 Click here to see it.
 
-![Chameleon Colossus](http://archive.wizards.com/magic/images/mtgcom/products/Morningtide/21rykme1_EN.jpg "Chameleon Colossus")
+![Chameleon Colossus](https://i.ormos.uk/b2/ea/b2ea1ac61cd6443584862277c5a71fb87a31031aea3b907eddca148f1bcf6882.jpg "Chameleon Colossus")
 
 Yeah, he doesn't have trample built-in, meaning I was reliant on Warhammering him up, but with a healthy amount of mana, this guy can go large. (Very, very large, as my story will show.)
 
@@ -205,7 +205,7 @@ The game I am about to talk about had one such moment. The coolest part about it
 
 Okay, I sit down for the first round of the tournament. As we had twenty-eight participants (we lost a bunch of potential players to the Worlds Finals which were going on at the same time), we had four-seven person pods. At my table, I was the #1 position. For some reason the judge seated us in order counterclockwise so that is how we played the game.
 
-![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr310_table.jpg)
+![](https://i.ormos.uk/a7/d8/a7d83f33584dd2377744b7b17783c066b7b4b4690c7842cb7ed2d03779cb6670.jpg)
 
 #2 was Matt. He was playing a five-color deck complete with all five *Planar Chaos* dragons, multiple Legacy Weapons (with different artwork for style points) and a bunch of Platinum Angels. #3 was Esteban. His deck was a white-blue-black control deck with a strong dredge component. #4 was Jason. Jason was playing a blue-green deck with permission and a milling win condition complete with Howling Mines, Rites of Flourishing, and Forced Fruitions. #5 was Garcia. He was playing a mono-green deck with Rites of Flourishing, Gauntlet of Power, and Coat of Arms. I'm not quite sure how his deck killed, but it involved Jolrael, Empress of Beasts and Primal Forcemage. #6 was Dominic. He seemed to be playing some sort of Kithkin deck. #7 was Ben. Ben was playing a blue-black deck with creatures and a few control elements.
 
@@ -263,5 +263,5 @@ Second, I wanted to start a new holiday tradition for Making Magic. I talk a lot
 
 Happy holidays everyone!
 
- ![](http://archive.wizards.com/magic/images/mtgcom/fcpics/making/mr310_HolidayCard_Front.gif)  
+ ![](https://i.ormos.uk/81/bb/81bbcb5f3f099a3f0017b5712d07c612704f80834c5cbd12f2131f969a73a9f4.gif)  
 *Click image to open*

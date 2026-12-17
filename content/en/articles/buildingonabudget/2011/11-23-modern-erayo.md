@@ -89,7 +89,7 @@ In the meantime...
 
 [Erayo, Soratami Ascendant](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo%2C+Soratami+Ascendant) has always had a lot of potential. Many players chose to include the blue legend in their Affinity decks at Pro Tour Los Angeles about a half decade ago. Things seem like they've gotten a lot better for [Erayo](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo) in the new Modern format. The likelihood that your opponent will combo you on the first few turns of the game has greatly decreased. This makes a relatively consistent [Erayo](https://web.archive.org/web/20111123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erayo) engine into something that can really break the format wide open.
 
-![Erayo, Soratami Ascendant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erayo%2C+Soratami+Ascendant)
+![Erayo, Soratami Ascendant](https://i.ormos.uk/6a/b7/6ab7de9d0cd0015705fee5c77b4ae62f8746ad5e16703212b643dbfedb407f29.jpg)
 
  
 

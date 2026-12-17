@@ -143,7 +143,7 @@ I said it last week, but I don't mind saying it again: [Geistflame](https://web.
 
 [Tezzeret's Gambit](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Gambit) is another card that fits this strategy very well. Drawing cards is always good, but drawing cards and pumping up your team is even better.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Mana Leak" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Mana Leak" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 I finished off the deck with a healthy dose of countermagic. Four [Mana Leak](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s and two [Negate](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s should be enough to ensure that we've found a counterspell by the time our opponent has found a sweeper to deal with our [Invisible Stalker](https://web.archive.org/web/20111019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker).
 

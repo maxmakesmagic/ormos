@@ -1188,7 +1188,7 @@ Click here to see how I built my deck.
 
 Those of you who read my article last week might notice that I went against the very advice that I gave about ideal color distribution in sealed. While I was looking to build a deck with a 12-6 mana base, this pool didn't leave me many options.
 
- ![Agadeem Occultist](http://www.wizards.com/global/images/magic/general/Agadeem_Occultist.jpg) 
+ ![Agadeem Occultist](https://i.ormos.uk/50/44/5044f88a213d2c2cc2c84891c4647430a3e5380967ba2882518e4cf090bec560.jpg) 
 
   
 

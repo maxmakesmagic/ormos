@@ -219,7 +219,7 @@ More than anything else...
 
 In Brad's WU Control deck, Elspeth was not only a great threat in her own right, a drag on the opponent's clock, and a murderer—two Soldiers at a time—of [Bloodbraid Elf](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf); but a great way to win the Jace war when the other guy hit [Jace, the Mind Sculptor](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) first. To the air!
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Bloodbraid Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bloodbraid+Elf"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Jace Beleren" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace+Beleren"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Bloodbraid Elf" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bloodbraid+Elf"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Jace Beleren" src="https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Elspeth, Knight-Errant](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) was a National Champion in the hands of current Player of the Year, Josh Utter-Leyton:
 
@@ -379,7 +379,7 @@ Kibler loves Elspeth so much he will play her almost whenever possible!
 
 [Elspeth, Knight-Errant](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) isn't the sort of gal that can only fit well into one kind of slot. She performs in control, in Bant creature-combo, or straight Naya Zoo. In whatever kind of deck you want to put her into, she can perform, and she is capable of victory at a massive level.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Baneslayer+Angel"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Lightning Helix" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Helix"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Baneslayer+Angel"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 In Modern (the format *Modern Masters* is most closely intended to serve) [Elspeth, Knight-Errant](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant) has found an especial playmate in [Geist of Saint Traft](https://web.archive.org/web/20130530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft):
 

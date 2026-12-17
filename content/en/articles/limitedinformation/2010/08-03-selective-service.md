@@ -113,7 +113,7 @@ Now let's see what I did.
 
 My pick:
 
-![Ajani Goldmane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+![Ajani Goldmane](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 
 We should all be at least a little bit excited as we get to start our draft off with the extremely powerful [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane). [Howling Banshee](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee), [Sylvan Ranger](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger), [Celestial Purge](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Purge) and friends are all good, but none of them can really compete with the bombtastic [Ajani Goldmane](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane).
 
@@ -184,7 +184,7 @@ My pick:
 
 My pick:
 
-![Mind Rot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)
+![Mind Rot](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)
 
 The only other card that is really worth noting in this pack is the [Ice Cage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage), but it isn't a very good splash, and even if I had the mana to cast either the [Ice Cage](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage) or the [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) reliably, I would usually go with the [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot).
 
@@ -198,7 +198,7 @@ There are too many opportunities to get blown out with your [Ice Cage](https://w
 
 My pick:
 
-![Mind Rot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)
+![Mind Rot](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)
 
 [Scroll Thief](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) is the only other card worth noting in this pack, and there's no way that we would want to take it over our second [Mind Rot](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) when we are already heavily in white-black.
 
@@ -229,7 +229,7 @@ Besides, if we decide we do want a [Mighty Leap](https://web.archive.org/web/201
 
 My pick:
 
-![Diabolic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
+![Diabolic Tutor](https://i.ormos.uk/87/10/87100fde905159cf7f9c9a05f41546784a44f34e99824a2e14f62530dea5ceae.jpg)
 
 There is some chance that I will play the [Diabolic Tutor](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor) main deck, and even if I end up leaving it in my sideboard for slower match-ups it will be worth more to me than any of the other cards in this pack.
 
@@ -488,7 +488,7 @@ At this point I know that I am likely to get another [Viscera Seer](https://web.
 
 My pick:
 
-![Bog Raiders](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bog+Raiders)
+![Bog Raiders](https://i.ormos.uk/2b/e4/2be4471a5ba2074835b21c079c6e4a8e0afebc76f47ac4d1f7dfc646061bd323.jpg)
 
 I'm not a big fan of [Excommunicate](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excommunicate), especially when we already have pretty decent removal and a good deal of three drops.
 
@@ -541,7 +541,7 @@ My pick:
 
 My pick:
 
-![Relentless Rats](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
+![Relentless Rats](https://i.ormos.uk/ea/45/ea45d0202efaa784715a86d87d9559779e7f3f346be407aab070459737eaa737.jpg)
 
   
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li102_pick14.jpg)

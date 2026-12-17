@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_rome.jpg)
+![](https://i.ormos.uk/8a/ac/8aac9f22765c7f4bcb9c5a5fcca94ee40ca1014c7dd25ae1a5579302514085fd.jpg)
 
 Greetings, **Magic**al comrades, and welcome to another week in the year of our favorite trading card game. As I mentioned haphazardly in my last column, this particular week is very important to the **Magic** calendar. Why? Simple: It's the World Championships! This annual tournament is held at the end of the year, where players tackle a variety of formats following the rotation. For Standard, that means *Zendikar* will be kicking it amongst the five shards of Alara. What strategies will prove themselves to be elite? We'll just have to wait and see.
 
@@ -97,11 +97,11 @@ In the spirit of the theme week, as always, I am going to take a weird approach 
 
 Instead, I'm going to embrace that Johnniest of deck types: the theme deck. As you can guess, today's theme (and this week's) is "Worlds." Fortunately, there are some incredibly quirky cards with "World" (plural or not) in their name line. In Standard, we've got one that I'll talk about, which is the don't-blink [World Queller](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Queller). Finally, the always-devious [Worldslayer](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer) finally finds a deck to call its home, thanks in part to another Zendikar card.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_lullSlice.jpg)  
+![](https://i.ormos.uk/81/5f/815fe9b87d6b80d6c2756b10cd8abcb4c09aa033a8bbbc0768107b2f6dc7debf.jpg)  
 
 Before we get to that cornucopia of wackiness, let me just address some emails about the [Lullmage Mentor](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lullmage+Mentor) deck that I made last week. Several readers emailed me suggesting various cards that would also work in the deck. Ivan Gregorio Hetem, Thomas, and John Cyrus all "reminded" me of combo stalwart Intruder Alarm. Actually, calling that card a "combo stalwart" is an *understatement*. It's broken in about 117,000 ways, guys, sorry for not falling back on it every time I ... oh, you get the point. Brian Couchman had a suggestion I liked much better, even though the card in question is fated to end up as a similar "stalwart": [Rite of Replication](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication). In his words, "7 [Lullmage Mentor](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lullmage+Mentor)s make 7 Merfolk every time you counter a spell ... 7 Merfolk that are only too happy to counter the next spell." In fact, here's Brian's deck skeleton that he included. It's likable and kooky; perfect.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Intruder+Alarm"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rite+of+Replication"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm"><img alt="" src="https://i.ormos.uk/02/c6/02c69e0bc18d885f28df55a29747f835a541119185770fd81b0f1de44c0704a5.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rite+of+Replication"></a></div></div></td></tr></tbody></table>
 
 <section class="archive-deck" data-deck id="couchmans_lullz">
 <h2>Couchman's Lullz</h2>
@@ -161,11 +161,11 @@ Okay, get ready for some world(s) takeover!
 
 Quell's Bells
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_quellerSlice.jpg)  
+![](https://i.ormos.uk/80/9b/809b7a6de88efec56c261c1607c4c28dd23db30caafdc8832c8b9409c0dca4ad.jpg)  
 
 [World Queller](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Queller) is one of the interesting cards that, when you read it close enough, is hilarious. Perhaps you don't think of menacingly posed Avatars as laugh-inducing, but consider this: [World Queller](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Queller) can make you sacrifice an instant. No, that can and will never happen, but it's still really funny.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_quellerOverJace.jpg)  
+![](https://i.ormos.uk/63/32/633241d25f862b7cfb43a34a15df8f605b52d052d37789823959708761e5ae28.jpg)  
 
 Despite disaster and hilarity, [World Queller](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+Queller) is probably the most efficient way to specifically off a planeswalker ... ever. No fuss, no muss. If that [Jace Beleren](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) staring you down from across the battlefield has a bit too many loyalty counters for your taste, drop a Queller and check for the shiver. The Queller is an instant threat, and will be targeted with any removal without a thought.
 
@@ -185,7 +185,7 @@ Let's go through the different things the Queller makes you sacrifice. We just c
 
 **Enchantments:** Here's where my deck starts to take shape. I'm going to pair the Queller with [Paradox Haze](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Now the Queller demands two sacrifices per turn. Imagine *two* lands eating it every turn. To retrieve my lands, what's better then the recurrable, non-permanent [Life from the Loam](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)? Of course, if your opponent has a problem enchantment across from you, you're going to want to kill it without your Haze suffering. Backup enchantments such as [Aspect of Mongoose](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aspect+of+Mongoose) (ooh), [Reality Acid](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Acid) (ahh), or [Hatching Plans](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hatching+Plans) (damn) work.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_3Cards1.jpg)  
+![](https://i.ormos.uk/f6/1b/f61bd1d0c26e4e2530d2e2207f58bf5d5e06f16f020beaccb2fcdc717c8694da.jpg)  
 
 **Artifacts:** I'm not messing with this one. Just use this clause to off your opponent's [Darksteel Colossus](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus).
 
@@ -255,15 +255,15 @@ The goal is to use the Queller to settle the board down, then start blowing up l
 
 Worlds Layer
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_slayerArt.jpg)  
+![](https://i.ormos.uk/54/91/5491154c02bacb88bb1becbe640f6d439eb4247a6d92c3774394c2a1dae53f2e.jpg)  
 
 Follow my mental path to a flashback to my first pack of *Mirrodin* that I ever opened. Fingers trembling at the prospect of opening something incredibly cool from the first artifact-based set, I methodically reviewed each common and uncommon before checking out the rare. The most badass sword ever drawn was gleaming in from of me. And no, not [Sword of Kaldra](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra). I'm talking about [Worldslayer](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer), the first rare Equipment I ever opened. (I'm not counting the uncommon-at-the-time [Loxodon Warhammer](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), which was also in that pack.)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worldslayer"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shield+of+Kaldra"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Worldslayer"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra"><img alt="" src="https://i.ormos.uk/18/ca/18ca34c41e11af3ca69547334291e0ffbc5b22fb2a7d2692af2a81a1be16955d.jpg"></a></div></div></td></tr></tbody></table>
 
 [Worldslayer](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer) was always puzzling. It remains among the most expensive Equipment ever printed (in terms of the costs of both playing and equipping it.) When I had finally gone to the trouble of paying ten mana to give it to my [Phantom Warrior](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Warrior), everything would blow up anyway, leaving only the sword stuck in the ground.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_castingCosts.jpg)  
+![](https://i.ormos.uk/49/25/4925129ccc45919cd0fd0d5413d4f0dc1dd4369c691a801aeba9264e27f8a957.jpg)  
 
 Then, *Darksteel* came around and introduced [Shield of Kaldra](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra). Suddenly that [Phantom Warrior](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Warrior) was, for a burdensome eight more mana, able to stick around post apocalypse. (The Shield, which is itself indestructible, makes the Warrior indestructible as well, and [Worldslayer](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldslayer) doesn't kill itself.) Then I could just swing infinite times. My opponent can't do anything to stop me, as the one land he or she can muster per turn will be world-slain every swing.
 
@@ -271,11 +271,11 @@ Then, *Fifth Dawn* came around and solved all my problems (or so I thought.) [Au
 
 Flash forward to *Zendikar*. Two new cards, [Kor Outfitter](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter) and [Quest for the Holy Relic](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+the+Holy+Relic), make this deck worth it again. [Kor Outfitter](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter) is a creature I've been waiting to see in print for a while. It's basically an [Auriok Windwalker](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Windwalker), but with "haste" and much cheaper. Quest of the Holy Relic allows me to not run 4 copies of each Equipment and more creatures to equip to (which was always a problem in other builds.) Plus, the Quest both finds and equips [Shield of Kaldra](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra) to your unblockable guy. Speaking of unblockable guys, [Æther Figment](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Figment) is (as I mentioned back in [my look at *Zendikar*'s kicker cards](https://web.archive.org/web/20091119000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/62)) is far better than [Phantom Warrior](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Warrior) in this deck, being cheaper, potentially larger, and not sporting a double blue (![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)) alongside [Kor Outfitter](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter)'s double white (![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg).)
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl65_3Cards2.jpg)  
+![](https://i.ormos.uk/11/17/1117bcd6add7595a2dd2fa0def43e69c3d008d01062aff371111ecad63c6deee.jpg)  
 
 Going off on a bit of a different tangent for a second, let's talk [Kor Outfitter](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter) combos. Any creature with an "enters the battlefield" effect like [Kor Outfitter](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Outfitter)'s is at least pretty good and synergistic. [Whitemane Lion](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whitemane+Lion) and [Kor Skyfisher](https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher) can let it reuse its ability to equip those pesky expensive ones.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surestrike+Trident"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Surestrike+Trident"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Riders"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormfront+Riders"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surestrike+Trident"><img alt="" src="https://i.ormos.uk/11/e3/11e371e86f77d7daedf06c5405b69bf72ecc2530e97fcd0459a416aef2f4ca38.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Riders"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormfront+Riders"></a></div></div></td></tr></tbody></table>
 
 Again, everything is up to your interpretation of my idea.
 

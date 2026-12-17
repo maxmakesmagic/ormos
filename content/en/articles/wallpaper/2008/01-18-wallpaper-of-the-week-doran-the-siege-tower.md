@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Zug's **[Doran, the Siege Tower](https://web.archive.org/web/20080118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1507_pic1_en.jpg)
+![](https://i.ormos.uk/9b/7e/9b7e17ab324c82ac8f755480a7123b3036c7687003ad345472bf30dd26150387.jpg)
 
 [1280x1024 pixels](https://i.ormos.uk/46/9f/469f6bc9ad6d126fdca8974deadc0b39b8c73c222c00c72ec4bcaafc1112fc39.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DorantheSiegeTower_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DorantheSiegeTower_800x600.jpg)
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20080118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

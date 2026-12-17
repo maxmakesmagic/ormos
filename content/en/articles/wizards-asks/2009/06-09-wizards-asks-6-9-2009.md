@@ -85,7 +85,7 @@ render_recovery:
 ---
 *What's the worst deck you've ever built thinking it would be good?* 
 
-![](http://www.wizards.com/magic/images/mtgcom/authorpics/authorpic_JaySchneider.jpg)
+![](https://i.ormos.uk/9b/2c/9b2cff6d16bde7f972b053fc64392c28bc118576bb1eb6f071d8502bb3b2a1b7.jpg)
 
 **Jay Schneider:** That's a tough question! I write down decks before they ever are built, and I tend to keep really good records. To find the answer to your question, I took a stroll through my archives and found the following classic: "Taniwhageddon."
 

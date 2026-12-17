@@ -75,7 +75,7 @@ Got it? Good, on with the show.
 
 ### What do the two colors have in common?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr201_picMain_en.jpg)
+![](https://i.ormos.uk/1d/2d/1d2d705ef93d559e9578fab06a6c56626efa95fea4ebb8ae9d600f2e4589ee15.jpg)
 
 The trick for allied colors is to examine the shared enemy of the two colors. For blue/black that would be green. Green desires to preserve the natural order. While every other color is trying to change the world, green fights hard to keep the status quo. Green wants things to progress as they would if it wasn't there. In addition, green is the most open and honest color. It has no need to keep secrets. Green wears its agenda on its sleeve for all to see.
 
@@ -99,7 +99,7 @@ The one other major difference between the two colors is their motives. Blue cra
 
 To understand the guild's goal we need to look at the overlap of the goals of the two colors. Blue is driven by its quest for knowledge. It wants to understand everything. Why? Because it believes that everything can be improved upon. With knowledge comes the answer of not only how to transform it but what to transform it into. Black, on the other hand, is driven by selfishness. Black wants to change the world to make its own life as good as possible. As such, black seeks power because the ultimate security is having the ability to do whatever you want whenever you want.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr201_pic1_en.jpg)
+![](https://i.ormos.uk/8a/c6/8ac67bef78f4d16dc3813eb894943ebb50ec057de991f04950479a5673871db8.jpg)
 
 So what happens when you mix the desire to change the world with the desire to control it? You get blue/black, the tribe whose key goal is to subvert the world to its own means. (As secretly as possible, of course.) Blue/black's end goal? Unrestricted knowledge and absolute power. That's all.
 
@@ -115,7 +115,7 @@ Blue/black hates seeing the world as others want it to be. It is this threat of 
 
 ### What is the color's greatest strength and biggest weakness?
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr201_pic2_en.jpg)
+![](https://i.ormos.uk/a7/a2/a7a22e1f226c48b614bc04c6a9ed830f6296d831aa35583989de5d443f8ef359.jpg)
 
 Blue/black's greatest strength is its sneakiness. No one sees it coming. If there were one guild you'd least want to upset it would be blue/black, because they'll definitely strike back but not in a way that you'd ever be able to anticipate.
 

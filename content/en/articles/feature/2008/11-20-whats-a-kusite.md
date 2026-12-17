@@ -63,10 +63,10 @@ render_recovery: []
 ---
 Let's talk about kusites for a moment. The most famous kusite (some would say the *only* kusite) is the [Ridged Kusite](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridged+Kusite) from *Planar Chaos*:
 
-![Ridged Kusite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ridged+Kusite)
+![Ridged Kusite](https://i.ormos.uk/23/ea/23eaad278a34cf320615caee76a215cbc75559e1e75d2d1c90c983de73e35607.jpg)
 
 So where did this mysterious kusite come from? Well, the rumor is that it was originally seen way back in the *Weatherlight* expansion...
 
-![Guided Strike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Guided+Strike)
+![Guided Strike](https://i.ormos.uk/aa/d7/aad7bc0c7fa9423b6694496958b702c1a7306172c54b89657d9a36414ba95076.jpg)
 
 Of course, since [Ridged Kusite](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridged+Kusite) turns any card into a [Guided Strike](https://web.archive.org/web/20081120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guided+Strike), it's no surprise that its name comes from there as well.

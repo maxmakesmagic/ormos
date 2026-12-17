@@ -253,4 +253,4 @@ This Week's Polls
 **Have you ever attended a Grand Prix?**Yes, and I played in it.Yes, and I didn't play in it.No.
 
   
-[![](http://archive.wizards.com/mtg/images/daily/features/GameDayM11ArticleBanner.jpg)](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)
+[![](https://i.ormos.uk/00/57/0057da3f159ea8e4f37155a41c4377dcb3922ed39982100d0fc461fb2294b971.jpg)](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)

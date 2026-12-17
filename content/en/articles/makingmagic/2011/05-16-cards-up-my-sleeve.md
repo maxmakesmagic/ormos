@@ -242,7 +242,7 @@ Yes, this card's design was inspired by *Alien*'s most famous scene. I won't spo
 
 This card came about in an unusual way. The Creative Team really wanted to show how the Phyrexians had corrupted Mirrodin's core. Could we possibly design a card that would allow them to show this? Well, we said, *Mirrodin* block did have a card called [Mirrodin's Core](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core). Perhaps we could tweak it.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)
+[![](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)](https://web.archive.org/web/20110516000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)
 
   
 ![](https://i.ormos.uk/b1/d1/b1d16fbefe3532e1171f6826a0561237fea443a08e42c8d9370e9cb1b8a1b70f.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm143_card22b.jpg)

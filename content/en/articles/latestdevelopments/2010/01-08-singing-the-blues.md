@@ -95,7 +95,7 @@ The position of **Magic** developer is a very powerful one. Those who hold it ha
 
 Blue Card Drawing
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_recallSlice.jpg)  
+![](https://i.ormos.uk/1f/9a/1f9ae2baf589a5ddd30ead242e3aa137dfe24dc1db6be7187cb10d6f4c86dfbd.jpg)  
 
 I'd like to share with you a little secret. Blue card drawing spells are scary to **Magic** developers. Many times in **Magic**'s history, a blue card drawing spell that **Magic** developers didn't quite understand was printed, and it did unexpected and powerful things. This tradition began, of course, in Alpha.
 
@@ -109,17 +109,17 @@ I'm sure that Richard Garfield and his playtest team thought that this card was 
 
 There is also a rich history of more recent blue card drawing being stronger than **Magic** developers thought. [Compulsive Research](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) was intended to be a card that you could play in constructed, but it was not expected to become the premier card drawing spell in *Ravnica* block. [Mystical Teachings](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) was not on the **Magic** development radar as being the core of one of the most powerful decks in *Time Spiral* block. [Mulldrifter](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)'s power was a subject of some debate among developers; there were people who thought it would be as powerful as it turned out to be, but in the end it was much more powerful than the average internal opinion of its power.
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_3Cards2.jpg)  
+![](https://i.ormos.uk/cf/82/cf82a4b263529fe961b05f76434ba10894cd310669209e7abf21bc23aaa0adec.jpg)  
 
 We've been taking a different tack with our blue card drawing spells lately. Rather than have the power concentrated in the card advantage, we have attached other modes of use to card drawing spells that give them power along other axes. [Esper Charm](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) is played because it is an efficient card drawing spell, but its [Mind Rot](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) and [Demystify](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demystify) modes make it much stronger than it would be if it only said "Draw two cards." [Jace Beleren](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) gives you a way to win the game out of nowhere with his ultimate. [Mind Spring](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) is slightly less efficient than other cards early in the game, but has massive upswings in power as the game goes longer. We think that these extra modes add more fun to the game than equally powerful cards that only do one thing, and this way they are less likely to give control players the ability to bury their opponents in card drawing.
 
 Blue Counterspells
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_essenceScatterSlice.jpg)  
+![](https://i.ormos.uk/b7/e8/b7e8805267bfe43f3ab707bbc8e7f573beeb4a153131b4650e07024e830dc9b6.jpg)  
 
 We've done a lot of research, both in focus testing and in the field, and we have learned that people really hate it when their spells get countered. They take it as a personal affront: my opponent kept me from doing what I want to do. That's a terrible feeling. Mysteriously, those people do not feel nearly as bad when they cast a creature that immediately dies to a [Lightning Bolt](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or a [Doom Blade](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). They feel like their card actually did something, even though it really did just as little as the creature that got hit with an [Essence Scatter](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter). This may not make logical sense, but it is consistent with all of our observations.
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_3Cards3.jpg)  
+![](https://i.ormos.uk/53/ad/53ad462023152ff78acafe68b0f26c4ae3e9779ad48272ff1d2715c4e88149e2.jpg)  
 
 This was an important realization, but there was a second realization as well. **Magic** developers, who by nature are top-level players who have played hundreds of matches at high-level events, are just as susceptible to this illogical, emotional response as our players. We hate it when our spells get countered too, and we are also much happier when our [Craw Wurm](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm)s get [Doom Blade](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)d than we are when they get [Essence Scatter](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter)ed. This was an uncomfortable realization, because it makes no sense and we recognize it, but we are human too.
 
@@ -183,23 +183,23 @@ Once upon a time, past director of **Magic** Ramp;D Randy Buehler and current **
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/ld/ld72_counterTops.jpg)  
+![](https://i.ormos.uk/6c/b5/6cb56138c19dda46dcd1de587aac1aba35fe4d27d3eafabc7fb2cd8593dbf380.jpg)  
 
 In his tournament report, Randy said of this deck, "Yep, that's 26 land, 21 counters, 8 card drawers, 4 [disks](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=disks), and a [Rainbow](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rainbow)." This is an amazing mass of counterspells. Four of them cost one mana, eight of them cost two mana, five of them cost three mana, and four cost four mana. All of them are powerful cards for their mana cost, and none of them have any restrictions about what sort of spells they can counter.
 
 One of our jobs is to ensure that playing **Magic** is fun. I've heard complaints from **Magic** players about the quality of counterspells we print now, but when a single counterspell can inspire so much sadness, it's clear to us that we should not be pushing decks that can play twenty-one of them. We know that counterspells need to be part of **Magic**, and some of them need to be powerful. Many players enjoy countering their opponent's spells, and counterspells also serve as an important defense against expensive, powerful cards. However, making a beautiful mana curve of versatile and powerful counterspells like the one in Randy's deck is something we try to avoid. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_4Cards1.jpg)  
+![](https://i.ormos.uk/e1/46/e146dc863f5b5b3fac4ddae66f01d5513c75e48f4960764d24f8f3f299304bc4.jpg)  
 
 The way we handle this now is to make cards like [Spell Pierce](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce), [Negate](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Essence Scatter](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), and [Flashfreeze](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze). These are all very efficient cards, but they require a little bit of finesse in deckbuilding by requiring you to decide what sorts of spells to counter before the game starts. They also make it more difficult to build a deck with a huge mass of counterspells. If you don't have a way to deal with things other than your counterspells, you may end up having the wrong counterspell at the wrong time and lose to something that slipped through. However, when you know what you need to counter, they are very powerful. For example, [Negate](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) has begun to show up in the sideboards of Extended decks that have no other blue cards, and [Spell Pierce](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) is a staple in [Oath of Druids](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) decks in **Magic Online** Classic that are only concerned about protecting their namesake card from discard and other counterspells. Our recent counterspells are not lacking in power; they merely require some choice before you start playing. We think that **Magic** is more fun that way.
 
 Blue in Standard
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_cruelSlice.jpg)  
+![](https://i.ormos.uk/a8/c3/a8c3709b17c979cd3a96f156d87780dfd2e96b92b830428939fab20a6ab334ac.jpg)  
 
 Colors go up and down in power over time. Historically speaking, there's usually a color in any given format that is just less powerful than other colors. I've come to accept that it's impossible to keep all five colors at an exactly equal power level at all times, although in a perfect world they would be. **Magic** is fundamentally asymmetrical, and making cards with different kinds of effects exactly as powerful as each other is hard. A realistic goal is to keep the colors close enough in power that choosing what decks and colors to play is interesting.
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_5Cards1.jpg)  
+![](https://i.ormos.uk/d5/db/d5db4ff210f3c7bff5138ade858b36272edae071fa5e0d6efb351767a3056a72.jpg)  
 
 There have been complaints about how blue is the worst color in Standard right now. Those complaints are probably correct. Jund is by numbers the best deck, and it contains green, black, and red. White's representation comes from Naya decks, white-red aggressive decks, and decks built around token producers like [Emeria Angel](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel) and [Captain of the Watch](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captain+of+the+Watch). However, blue is still doing well for itself in high-profile tournaments. The most high-profile Standard events that have occurred since the [World Championships](https://web.archive.org/web/20100108000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome) in November are the StarCityGames series of 5K tournaments, and the results of those tournaments indicate that blue is far from dead.
 
@@ -368,13 +368,13 @@ I would also like to point out that in the Top 8 of the Los Angeles tournament, 
 
 I regularly use my Wizards of the Coast employee account to play **Magic Online** in the tournament practice room. (I'm Tom\_L—feel free to say hello if you see me online.) I love playing blue decks, so the last three Standard decks I've played have been blue. The first deck was my attempt to continue playing four [Baneslayer Angel](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel)s and three [Cruel Ultimatum](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum)s despite the rotation of *Lorwyn* block's mana fixing. [Rupture Spire](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rupture+Spire), *Shards of Alara* triple lands, and ***Magic** 2010* blue dual lands were almost enough, but I lost a bit too often to my own mana. That caused me to switch to the Grixis control archetype I showed you above. Then, when I saw the red-white-blue deck from this past weekend, I played some with that. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_3Cards4.jpg)  
+![](https://i.ormos.uk/e2/98/e29828ee90554c399f9ba008d45ddc12e2d74cc4e4d36df1db7dca6c02e4e4c2.jpg)  
 
 None of these decks felt weak to me; on the contrary, I was doing quite well with all of them. I'm sure that some of that was my playskill. I've played in four Pro Tours. I also have one Grand Prix Top 8 finish and a Grand Prix Top 16 finish. I'd be surprised if more than a small percentage of my opponents had similar **Magic** resumes. However, I have played plenty of decks in the tournament practice room since joining Wizards that I couldn't get to win consistently. I had no trouble winning with these decks.
 
 I am not sure what to make of the complaints about the power level of blue in Standard right now. While it is true that blue is probably the weakest of the five colors, it is hardly absent from tournament results. To someone who complains that they like to play blue and can't justify it, I would point out that people like Robert Graves, Brandon Burks, Matt Sperling, Jeff Huang, and Luis Scott-Vargas are out there doing quite well for themselves in high-profile Standard events with blue decks. To people who complain that the best deck isn't blue, I would remind them that the two most recent runaway best decks in Standard before Jund were Faeries and Five-Color Control, both blue-based decks. It would hardly be fair if blue had the best deck again. To those who complain about the quality of counterspells, I would offer you [Flashfreeze](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze), [Negate](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), [Essence Scatter](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), and [Double Negative](https://web.archive.org/web/20100108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Double+Negative), all cards that are seeing play together in Standard control decks. They are not the same counterspells you are used to, but they are more than strong enough.
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_doubleNegSlice.jpg)  
+![](https://i.ormos.uk/de/ff/deff0f85d211c1fd682dc97b7e9d0e84bd333feb6c1f5a081634443a5b8cd96c.jpg)  
 
 If you play Standard and you love playing blue, there are plenty of tools for you to work with. People are playing blue and winning on big stages. If you play Standard and don't like playing blue, I hope you're having fun with an environment in which blue isn't dominant. We haven't seen that for a while now, so this should be a breath of fresh air. If you don't play Standard out of anger at the perceived weakness of blue, I would point out that both **Magic** and **Magic** tournaments are in the midst of a massive upswing of popularity. Lots of people are having fun, and you probably would too.
 
@@ -382,7 +382,7 @@ While I was writing this article, I polled director of **Magic** Ramp;D Aaron Fo
 
 Change is a constant in **Magic**. If each color never changed in relative power over time, it would be a much less interesting puzzle. And, as Aaron Forsythe promised in his [feature article](https://web.archive.org/web/20100108000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/72) this week, there are plenty of powerful blue cards coming this year. We've shown you exactly one card from this coming year so far, and it just so happens to be a powerful blue card drawing card. Perhaps you will play it soon.
 
-![](http://wizards.com//mtg/images/daily/ld/ld72_mindsculptor.jpg)  
+![](https://i.ormos.uk/c7/cd/c7cdbe9c006ba7ebd987b9f45c44c97d4ad347526ab858f51c92ac72ed93fc63.jpg)  
 
 Previous Poll
 

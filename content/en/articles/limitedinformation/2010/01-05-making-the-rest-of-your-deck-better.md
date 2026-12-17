@@ -87,7 +87,7 @@ If you've drafted even a couple of times, your answer is almost certainly yes.
 
 Sometimes you might need to pick up a game-breaking spell or two, or it might be that you need a mana fixer, or a couple of big creatures, or a removal spell, or a combat trick, or you might need a couple of these things.
 
-![](http://wizards.com//mtg/images/daily/li/li72_hope.jpg)  
+![](https://i.ormos.uk/5a/c7/5ac71bb4fd4abe7135c28ea0935290a2c76ca485613b49c62bf4dd31a5211def.jpg)  
 
 And that's perfectly okay. It's almost impossible to go into the third pack without needing at least a little something more for your deck. 
 
@@ -105,11 +105,11 @@ Brian David-Marshall and I were talking about draft picks the other day when he 
 
 Let's use some examples to unpack what that really means.
 
-![](http://wizards.com//mtg/images/daily/li/li72_3Cards1.jpg)  
+![](https://i.ormos.uk/34/24/3424371b3f9b26b482eeed3d4cf6ff58c25b8eb9cadfd724004bec441c57905a.jpg)  
 
 If you start your draft off with a [Trusty Machete](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trusty+Machete), a [Steppe Lynx](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx), and a [Kor Aeronaut](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut), then you will be just as happy to pick up additional early drops *or* mid to late drops with your subsequent picks. You can draft pretty much any card that is color-appropriate and, powerful in the abstract and it will be a welcome addition to your deck. In fact, if you continue to draft cheap spells, that will further expand your options as the draft progresses.
 
-![](http://wizards.com//mtg/images/daily/li/li72_3Cards2.jpg)  
+![](https://i.ormos.uk/1e/bd/1ebd95dc5ae1d3aecf709138e052191d6b048b366eb8e4738f1ea7f43957624d.jpg)  
 
 On the other hand, if you start your draft off with a [Living Tsunami](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Tsunami), a [Windrider Eel](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel), and a [Merfolk Seastalkers](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Seastalkers), you will have three high-quality stall breaking creatures in your deck. But your subsequent picks will also be quite constricted. At that point, only the fourth pick of the draft, you should be feeling a pretty strong pressure to begin picking up early drops as quickly as possible.
 
@@ -125,7 +125,7 @@ Those early drops put you in a position where you can take advantage of pretty m
 
 While picking up cheap spells will allow you to proceed in all sorts of different directions, taking expensive spells will constrain your options as the draft progresses.
 
-![](http://wizards.com//mtg/images/daily/li/li72_tops1.jpg)  
+![](https://i.ormos.uk/2e/1d/2e1dfca4eb09931817a9931ea1456f3d4b022c809296b98df102c1153b778c10.jpg)  
 
 If you go into the third pack and you have a bunch of mid to late drops and very few cards that have a relevant effect on the board on the first three turns, you will be desperately looking for early plays to fill out your deck. 
 
@@ -133,7 +133,7 @@ Not only will your picks be constrained, often forcing you to take even marginal
 
 In *Zendikar* Limited particularly, it's difficult to overstate just how devastating it can be to have a deck that's missing an early game. If you don't play anything until turn four, you're usually going to be miles behind your opponent. 
 
-![](http://wizards.com//mtg/images/daily/li/li72_tops2.jpg)  
+![](https://i.ormos.uk/29/ce/29ce829b6eae246dbec27f988f2f08a27ca28746a10da96145df72758984652b.jpg)  
 
 And even if the four-drop you end up playing is slightly better than your opponent's cards in the abstract, unless that somehow translates to a real advantage in the context of your deck or your games, then that abstract power advantage will mean very little. At the end of the game, if you're on 0 life, it simply doesn't matter how much "better" your cards are on an individual basis than your opponent's cards.
 
@@ -143,7 +143,7 @@ When You Want to Go Big
 
 As the draft progresses, you will be able to develop a pretty good sense of what your deck wants and needs. So, once you are well into the second or third packs, you should be prioritizing cards based primarily on how they will complement the cards that are already in your stack, not based on how they will set you up for the rest of the draft. (Please note that while there are times when it will be correct to make speculative picks well into a draft, those situations require a potent cocktail of needs and expectations to come about.)
 
-![](http://wizards.com//mtg/images/daily/li/li72_lynxVsEel.jpg)  
+![](https://i.ormos.uk/19/cc/19cce2dc80a476abd3d90d690f15e5f79a97f6f67eabb992014f1c50ee72c641.jpg)  
 
 I would recommend that you take a [Steppe Lynx](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) over a [Windrider Eel](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel) early in a draft, because the [Steppe Lynx](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) will likely make the rest of your draft go more smoothly. But if you are presented with that same choice in the second or third pack you will have to decide, based on what you already have and what you can reasonably expect to get, which of these two cards—which despite being quite different are similarly powerful in the abstract—will be better for your deck. 
 
@@ -151,7 +151,7 @@ Different Formats
 
 How many times have you been in the spot where it's the second or third pack and you've had to pass up a [Windrider Eel](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel) or a [Shatterskull Giant](https://web.archive.org/web/20100105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterskull+Giant) because you already had enough spells that cost four? Probably a good amount.
 
-![](http://wizards.com//mtg/images/daily/li/li72_zenCards.jpg)  
+![](https://i.ormos.uk/85/ac/85acec5ce8c350b1dea66c74605b892e5768cf62e5c6855af6973ab6eda1e81f.jpg)  
 
 Why?
 
@@ -161,7 +161,7 @@ However, it isn't a universal truth that good four drops are easy to come by and
 
 If you're drafting a set, like ***Magic** 2010*, that features an overabundance of reasonable two-drops and games that often go very long, then you're going to want to make sure that you pick up your fair share of game-breaking cards. You will almost never be wanting for 2/2s for two in a triple M10 draft, so you can go into the third pack needing a number of early spells without too much guilt.
 
-![](http://wizards.com//mtg/images/daily/li/li72_m10Cards.jpg)  
+![](https://i.ormos.uk/e7/d0/e7d0a2b597e998eb695db2bf614840ff900bffa6f8a127b5145ad51356db7701.jpg)  
 
 Instead, you need to prioritize cards that can enable you to develop a significant advantage on their own, because that's the class of cards that's hard to come by.
 

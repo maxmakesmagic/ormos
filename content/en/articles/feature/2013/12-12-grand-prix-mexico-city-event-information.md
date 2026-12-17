@@ -104,7 +104,7 @@ Many Grand Prix offer additional services to participants, such as Sleep-In Spec
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/events/promo/batterskull.jpg)
+![](https://i.ormos.uk/fc/56/fc56e675557ef92063e8a461daf557e6f3a3d37fbcfde13eb0f38c6849cd8ccb.jpg)
 
 Welcome to Mexico City, one of the largest cities in the world and home to more than 21 million souls. Grupo Necrotower is responsible for this great event, and we are proud to hold our fourth Grand Prix in the country. Once more we expect players from all over Mexico and the world to join us in this great celebration. 
 
@@ -204,7 +204,7 @@ Other Grand Prix Mexico City Trials will be run at WPN locations in the weeks le
 
 Find a Trial Near You!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_LargeStoreLocatorGOButton_Static.png)
+![](https://i.ormos.uk/99/2a/992a23607a652585b77e78194c845817398a9d553e5a0697b602f070dc562f84.png)
 
 Byes earned through Planeswalker Points are calculated using the Planeswalker Point totals from all reported events as of the Wednesday immediately before the Grand Prix. (For Grand Prix Mexico City, the cutoff date will be February 12th.) Points earned in tournaments held at the Grand Prix event site do not count toward earned byes at that Grand Prix. Byes will be given to players in the Grand Prix based on the following criteria: 
 

@@ -215,7 +215,7 @@ The key thing to remember about the [Goblin Guide](https://web.archive.org/web/2
 
 Is there anything more fun than making your opponent put an Elf in their graveyard? Of course there is: making them put lots of Elves in their graveyard! And when you absolutely, positively, just have to wipe out a whole tribe of Elves, you need the [Goblin Sharpshooter](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter).
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
  
 
@@ -237,7 +237,7 @@ You'll probably have heard blue mages gloating that card advantage is the key to
 
  
 
-<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Goblin Chieftain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Chieftain"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Goblin Warchief" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Warchief"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td>&#10;					<div>&#10;						<div><img alt="Goblin Chieftain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Chieftain"></div>&#10;					</div>&#10;				</td>&#10;				<td>&#10;					<div>&#10;						<div><img alt="Goblin Warchief" src="https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg"></div>&#10;					</div>&#10;				</td>&#10;			</tr></tbody></table>
 
 But the Chieftain in turn can't compare for pure speed to the [Goblin Warchief](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), which not only gives your Goblins haste, but also allows you to cast them for ![1 generic mana](/assets/mana/colorless1.svg) less. Although Goblins tend to be inexpensive to summon in the first place, this was particularly effective when combined with one or more [Goblin Piledriver](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)s, who would jump out of your hand for one mana and then hit your opponent for 1 damage, +2 for each other Goblin that you had lying around. The Piledriver even had protection from blue, to make those [Island](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)-lovers really suffer.
 
@@ -353,7 +353,7 @@ We will wait to see whether the [Warren Instigator](https://web.archive.org/web/
 
 But it turned out that an even more unfair Goblin was the [Goblin Recruiter](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter).
 
-![Goblin Recruiter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Recruiter)
+![Goblin Recruiter](https://i.ormos.uk/b7/87/b7873004a9082925dce0236757c80eb29f93c1e84118850c46f3d41036b7217b.jpg)
 
  
 
@@ -434,7 +434,7 @@ Six years on, the [Goblin Recruiter](https://web.archive.org/web/20091214000000/
 
 There are other, more powerful Goblins, as we have seen. But if you want the Goblin who has got it all, you need the [Mogg Fanatic](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic), a.k.a. Mogg *Fantastic*.
 
-![Mogg Fanatic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+![Mogg Fanatic](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 
  
 

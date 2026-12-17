@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Welcome to the *Lorwyn* Block edition of the [Lexicon](https://web.archive.org/web/20080214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive&tablefilter=lexicon), in which we explore the meanings of some of the more obscure words we use in the names of those cards. While many offbeat names in **Magic** (like “[Squeaking-Pie Grubfellows](https://web.archive.org/web/20080214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Squeaking-Pie%2BGrubfellows)”) are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
 
-![Stonybrook Banneret](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonybrook+Banneret)
+![Stonybrook Banneret](https://i.ormos.uk/c9/68/c9684bb4864ea5b9f45b31bf53aff7ecd33f9a9fa1bda8f7bee88488f0f57dfe.jpg)
 
 **ban•ner•et**  
 *noun*
@@ -78,14 +78,14 @@ Welcome to the *Lorwyn* Block edition of the [Lexicon](https://web.archive.org/w
 
 1.  A mound of stones erected as a memorial or marker.
 
-![Greatbow Doyen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greatbow+Doyen)
+![Greatbow Doyen](https://i.ormos.uk/97/ba/97ba9ff2f17d7a18a9ae3f7914772a3b386788bfd97a1b5e289d5402c1ce663b.jpg)
 
 **doy•en**  
 *noun*
 
 1.  A man who is the eldest or senior member of a group.
 
-![Deglamer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deglamer)
+![Deglamer](https://i.ormos.uk/b5/53/b5536daf2ae13ce440adac7105f73a77df547dda3d238ac753cc67f8d8719979.jpg)
 
 **glam•er** (also glam•our or glam•or)  
 *noun*

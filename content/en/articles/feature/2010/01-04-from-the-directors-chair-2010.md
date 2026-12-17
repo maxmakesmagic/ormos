@@ -79,13 +79,13 @@ render_recovery: []
 ---
 Each passing holiday season turns a page for all of us; we all get a year older and a year better, and we're afforded the opportunity to look back at all we've accomplished in the recent past while at the same time plan and dream for the near future. As I sat by the fire sipping eggnog and watching my children enjoy their new toys, I felt very content—not just for my home life, which is as pleasant as it has ever been, but for the state of my other top priority, **Magic: The Gathering**. The past year was more than just exciting for myself and my cohorts in R&D—it was amazing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_fire.jpg)
+![](https://i.ormos.uk/7f/dc/7fdceb4818b06ef97d99fcf80cb0a848fdceffae1b91ff492121d981e7ec2856.jpg)
 
 As 2009 began, I was heading up the last bit of development of the *Zendikar* expansion, a project I inherited when Henry Stern left the company. I thought the set had come together well, a great combination of Mark Rosewater's design vision and Brady Dommermuth's group's compelling worldbuilding, but there was still some doubt in my mind. Would players embrace a set built around one of the most mundane pieces of the game: land? Others in the building were wary. On different days I vacillated between supremely confident in the set and mildly uneasy. By the end of my work on it, I was certain that my team (the greater team, encompassing design, editing, and creative, not just the *Zendikar* development team proper) had done everything it could to give the set the best chance for success. All that was left to do was wait.
 
 The ultimate fate of *Zendikar* was but one of a series of stressful questions that loomed large for us in 2009, as we had taken quite a few calculated risks with our product lineup for the year. I was constantly in "hold my breath to see what people think" mode. How would an all-multicolored set be received? Was the ***Magic** 2010* rules change going to be disastrous for us? Would players accept the idea of new cards in a core set? Would people buy a video game version of **Magic** that didn't let you build your own decks? Are people interested in a product useful almost exclusively in multiplayer play?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_pill.jpg)
+![](https://i.ormos.uk/d7/e9/d7e917d4a03e81038e57e0270505ef320d266e9e2ecdd3c3056470a3b6c96ece.jpg)
 
 For me, it was the year of the antacid tablet.
 
@@ -95,25 +95,25 @@ Let me lay some of the goodness on you:
 
 > *   We have experienced a double-digit percentage increase worldwide in the number of players participating in sanctioned events versus a year ago. We are currently at an all-time high in active tournament players.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_fnm.jpg)
+![](https://i.ormos.uk/72/4a/724a2db668a78de9c0ef754aefdd141f31cb837fb0b422fddb151eeb5ee4b9a0.jpg)
 
 > *   The number of locations hosting Friday Night Magic has increased by nearly a third versus a year ago.
 > *   In its first six months, ***Magic** 2010* boosters outsold *Tenth Edition* boosters in the U.S. by over 70%. While that may not surprise you due to M10's large quantity of new content (which *Tenth* did not have), it sure surprised us!
 > *   In its first three months, *Zendikar* boosters outsold *Shards of Alara* boosters in the U.S. by over 55%! That is a huge leap for a single year—in many areas, we had difficulty keeping up with the demand.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_duels.jpg)
+![](https://i.ormos.uk/17/ad/17ade44c6582a450794f2f014f880fd7e276a3b3f1ab2ee5a668d2c61fe99b8f.jpg)
 
 > *   In the digital world, **Duels of the Planeswalkers** for Xbox LIVE Arcade debuted with a bang and spent many, many weeks as the #1 downloaded game on that platform. It is currently #4 on the best-selling Arcade games list, and it has achieved "evergreen" status.
 > *   The **Magic Online** player population is up almost half compared to the same time period last year, and their combined "tournament minutes"—a metric we use to measure how engaged our audience is in online organized play—is up a whopping 83% versus the same time period a year ago.
 > *   On the web, viewership of our online event coverage for this year's World Championships was the highest we've had for any event.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_webcomic.jpg)
+![](https://i.ormos.uk/92/0b/920b8db1625aa61cc4bb452eb0b4b5d810f2735097169650d2277786ae5ef9cc.jpg)
 
 > *   Our planeswalker-themed webcomics recently passed 1,000,000 combined page views.
 
 That is one seriously fine year! A big thank you is in order for all you players and fans who are helping **Magic** succeed. Hopefully you're feeling the game's success in your area as well—your store is busier, your tournaments are rowdier, your old gaming buddies are reinvigorated. It is an amazing time to be playing **Magic**, which is amazing considering the game is going to be seventeen years old next year!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_17.jpg)
+![](https://i.ormos.uk/5b/04/5b0439111748f59f8e7a9b7dfef77c02de85b51a861ac100a7126736d013e880.jpg)
 
 In retrospect, it makes perfect sense to me why this all worked out. The company had a vision and a plan, and we executed it. We have key people in every department who understand the game and its customers and will do everything in their power to make the brand better. The Xbox game opened some doors for us, and the products we made to follow it up were top-notch. Our tournament environments have been fun, if not perfectly balanced. The new rules are old hat by now and the new terminology (battlefield, exile) has been fully embraced.
 
@@ -123,7 +123,7 @@ So how do we follow it all up this year? With similar style and panache—and a 
 
 Here's a taste of what you can expect in 2010:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_gnovel.jpg)
+![](https://i.ormos.uk/97/be/97becc5ed7fb2be8f8531810162e1c173e9465b7ed93e4f50207f86b5659801a.jpg)
 
 > *   A beautiful graphic novel—*Path of the Planeswalker*—that collects our first seven planeswalker webcomics, plus some exclusive new content, will hit stores this week.
 > *   For all you non-Xboxers, **Duels of the Planeswalkers** will be released for the PC in the Summer. But fear not, Xbox fans, as there will be several expansions for the original game as well.
@@ -131,7 +131,7 @@ Here's a taste of what you can expect in 2010:
 > *   We have lots of cool social media planned, including an expanded presence on Facebook.
 > *   We'll be making a change to Intro Packs based on your feedback that will begin with *Worldwake* on **Magic Online** and the 2011 core set in paper. The intro decks will now be 60 cards rather than 41, the Intro Packs will still include a booster and a foil rare, and the MSRP of Intro Packs will go up less than a dollar, to $12.99. Enjoy!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_dueldeck.jpg)
+![](https://i.ormos.uk/8d/9f/8d9f2d0c93306309b73578b6550b233582149ab6deaa0203ba5aff5e578fcea8.jpg)
 
 > *   [*Duel Decks: Phyrexia vs. The Coalition*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/298) brings one of **Magic**'s most famous conflicts to life this spring, and there's another classic "planeswalker vs. planeswalker" *Duel Decks* coming up this fall.
 > *   We'll be rolling out some new products, such as the [Deck Builder's Toolkit](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/298) and a paper product based on **Duels of the Planeswalkers**.
@@ -141,7 +141,7 @@ Here's a taste of what you can expect in 2010:
 > *   And we'll be making sets, too! [*Worldwake*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/246), [*Rise of the Eldrazi*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/321), the 2011 core set, *Masters Edition IV* (for **Magic Online**), and the large fall set codenamed "Lights" will build on all that is right with **Magic**.
 > *   One of the rules changes we made for ***Magic** 2010* will be tweaked ever-so-slightly for the next core set.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature72_yayblue.jpg)
+![](https://i.ormos.uk/12/97/129711c385303fbc0792f42ecd473ee72dc29fefe2d6046ca534f09f56bfd0b5.jpg)
 
 > *   Some good blue cards will be printed!
 

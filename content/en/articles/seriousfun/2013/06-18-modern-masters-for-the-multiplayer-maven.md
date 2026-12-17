@@ -107,9 +107,9 @@ The staples are what I like to refer to as the "toolbox" cards. These are the ca
 
 **4\. [Lightning Helix](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix).** Spending two mana for 3 damage at instant speed may not be the gold standard ([Lightning Bolt](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) continues to rule the roost in that aspect), but the Helix does offer a 3-life bonus that should not be underestimated. The combination often results in an opponent losing a creature and your life total climbing out of the danger zone. It is a rare deck that plays red and white and shouldn't include this card. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
+[![](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -117,9 +117,9 @@ The staples are what I like to refer to as the "toolbox" cards. These are the ca
 
 **2\. [Krosan Grip](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip).** I always felt that enchantments and artifacts with activated abilities were somehow unfair. If I used a [Disenchant](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) to try to get rid of my opponent's [Pestilence](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence), the dreaded phrase, "in response" would ring out and my opponent would activate it, killing my creature. This was exactly what I didn't want to happen. It seemed somehow wrong that I had an answer, but I still lost out. [Krosan Grip](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) and [split second](https://web.archive.org/web/20130618000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5b%22Split+Second%22%5d) brought an end to all of that. You no longer had to live in dread of the [Pernicious Deed](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) that sits on the battlefield, staring at you, daring you to play another permanent. If you are running [Naturalize](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) in a deck, switch to [Krosan Grip](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip). The one extra mana is practically no downside at all compared to the upside. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
+[![](https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Naturalize"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize"><img alt="" src="https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -208,7 +208,7 @@ The deck was never an amazing all-star, but when [Roil Elemental](https://web.ar
 
 **1\. [Doubling Season](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season).** These have been the unattainable Nirvana for me. [Doubling Season](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) is a card that screams casual fun, yet very few people I know own one. They have been hard to find since so many people love to double up on counters. [Parallel Lives](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallel+Lives) is nice and [Vorel of the Hull Clade](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorel+of+the+Hull+Clade) is good, too, but no other card is as all-encompassing as [Doubling Season](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season). Being in *Modern Masters* means I expect to see these coming to my kitchen table games soon. 
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
+[![](https://i.ormos.uk/39/cc/39cca2638332fd2a719fb948c9ac8a42f0266046eeebb822628a6057f6cf736e.jpg)](https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallel+Lives"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Parallel+Lives"></a></div></div></td></tr></tbody></table>
 
@@ -234,7 +234,7 @@ These are the cards that offer a little more for multiplayer games. Generally, t
 
 \[card\]Gifts Ungiven\[/card\]
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fact+or+Fiction"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction"><img alt="" src="https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -244,9 +244,9 @@ I hope each Top 5 offered you something interesting, something exciting, and som
 
 [\[2\]](#footnotetop2)I will not say value, I will not say value, I will not say value![\[Return\]](#footnotetop2)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg)
 
@@ -258,7 +258,7 @@ I hope each Top 5 offered you something interesting, something exciting, and som
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20130618000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BDeep%20IQ%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130618000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

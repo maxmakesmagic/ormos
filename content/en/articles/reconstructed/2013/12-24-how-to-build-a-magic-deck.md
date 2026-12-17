@@ -164,7 +164,7 @@ For example, if you're building around the [Fauna Shaman](https://web.archive.or
 
 There are some exceptions—for example, a two-card combo that instantly wins you the game like [Pestermite](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) and [Kiki-Jiki](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) can be worth a deck's singular focus—but for the most part you want to add in additional options. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pestermite"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kiki-Jiki%2C+Mirror+Breaker"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pestermite"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker"><img alt="" src="https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -224,7 +224,7 @@ Now that you have your mission statement, and you've both selected and refined c
 
 This stage is where I find a lot of instants and sorceries get added. For example, perhaps the most common instance of gap filling is being short on removal spells. This is where you would look to add some additional pieces of removal. If you're an aggressive deck without a lot of ways to push through the last few points of damage, perhaps you'd want to consider some [direct-damage spells](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) or [pump effects](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Bolt"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant+Growth"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt"><img alt="" src="https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Giant+Growth"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -296,9 +296,9 @@ Gavin
 
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_Prerelease_Top.jpg)
 
@@ -310,7 +310,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/dimir_02.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20131224000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BHow%20to%20Build%20a%20Magic%20Deck%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  
 [ReConstructed Archive](https://web.archive.org/web/20131224000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=ReConstructedamp;description=ReConstructed)  

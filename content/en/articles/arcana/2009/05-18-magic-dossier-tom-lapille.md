@@ -99,7 +99,7 @@ In the summer of 2007, I realized how much I didn't want the normal career I wou
 
 **Other games you currently enjoy playing:** I love Rock Band drums. I played orchestral percussion in high school, and it feels awesome to be hitting drums with sticks again. I also play Dominion every weekend online with my dad and some friends that I met through Magic. Finally, I'm having a blast in a Legend of the Five Rings RPG game that Kelly Digges invited me to join. That campaign is so awesome that between all of the players and the GM we've produced around fifty thousand words of fiction about it.
 
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 **Favorite Magic card(s):** [Arcbound Ravager](https://web.archive.org/web/20090518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). If I could go back in time and add a single mana to the casting cost of only one card in Magic, this one would be it. However, Mirrodin Block Constructed was the format that made me a strong enough player to actually win Pro Tour Qualifiers and I have very fond memories of winning Ravager Affinity mirror matches in tournaments over and over despite people's claims that the mirror was random! If it weren't for Arcbound Ravager I don't know if I would have driven hundreds of miles to tournaments in the summer of 2004 and gained the experience that allowed me to be a strong player later. 
 

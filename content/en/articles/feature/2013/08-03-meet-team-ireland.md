@@ -67,7 +67,7 @@ The final round of Day One had just come to a close, and Ireland had just closed
 
 "It's awesome," said Sean FitzGerald, incredulous that he was even in the room in the first place, let alone at the top of the standings. One of the older members of the Irish national team, FitzGerald is infamous for finishing just shy of cracking through to make the national team.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/ireland_interview.jpg)  
+![](https://i.ormos.uk/9a/78/9a78b413cfe0d0016f2958c88860202b16442ad6a140b0eddd88ef6d5876a504.jpg)  
 *Team Ireland has been one of the Cinderella stories to come out of the World *Magic* Cup. The players, consisting of only a few Pro Tour appearances from each player, have been dominating all weekend.* 
 
 "Everyone back home knows I've been trying to get on the national team for like twelve years," he continued. "I have like four 9ths in twelve or thirteen years. I've missed Top 8 quite a few times, but after thirteen years, it's finally paid off. I said on Facebook that they obviously should have put me on the team years ago! I told you I was good at *Magic*!"
@@ -144,7 +144,7 @@ As strong as their performance was, Tuite admitted that they didn't really under
 
 "We actually thought we were pretty good at the start of the day because we got the bye," he joked. "You know, like all good teams do. We ended up starting and ending the day in the highest position, so it was pretty good, but we honestly weren't expecting it at all."
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teamireland.jpg)  
+![](https://i.ormos.uk/11/1f/111f42092671a5860b44cc7bb7280dc319701923ba596c41b11462d26193940b.jpg)  
 *Ireland continues to win match after match, as they battle their way to a Top 8 finish.* 
 
 FitzGerald admitted that it finally started to sink in about three quarters of the way through the day.

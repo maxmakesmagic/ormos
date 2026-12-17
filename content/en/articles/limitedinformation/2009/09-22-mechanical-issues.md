@@ -101,7 +101,7 @@ Steve's internal dialogue during the match:
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wild Mongrel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wild+Mongrel"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hallowed Healer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Healer"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wild Mongrel" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Hallowed Healer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Healer"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It turns out that I lost *because* my opponent was discarding cards to his [Wild Mongrel](https://web.archive.org/web/20090922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel), not in spite of the fact that my opponent was discarding cards.
 

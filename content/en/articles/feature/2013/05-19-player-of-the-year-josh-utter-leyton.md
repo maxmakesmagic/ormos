@@ -65,7 +65,7 @@ There is no event with as much on the line as the final Pro Tour of the season. 
 
 Yet underneath this tumult, there is an unmistakable, all too familiar patch of stability: Josh Utter-Leyton, the 2013 Player of the Year.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdgm13/leyton_poy.jpg)  
+![](https://i.ormos.uk/74/9b/749b837a22a69de4ee9507a81e41db2e2dc8335371b5d4118c8f111906bc1096.jpg)  
 *Congratulations to Josh Utter-Leyton, Player of the Year for the 2012-2013 season!* 
 
  

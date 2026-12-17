@@ -183,7 +183,7 @@ When I checked in on the coverage from Grand Prix–Brussels this past weekend m
 
 "The top 4 of GP–Brussels was certainly very impressive. I don't think it could have been much stronger even if you could pick any four players out of the 1,471 participants," said Kamiel. "However, I think the Top 8 of PT–Chicago was the best Top 8 I have ever played in. It consisted of all very good players, including both Kai Budde and Jon Finkel."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fin3_4.jpg)*And with that handshake from Jin Okamoto, Kamiel and Von Dutch became the champions of Pro Tour–Seattle 2004.*Kamiel was not surprised to experience success in the opening days of a new Limited format. He feels his skill at figuring out new formats has been a key factor in his success over the years. 
+![](https://i.ormos.uk/46/87/468727ae844039d42dc20c2da42fd7703fcadd53f5a89cbd11944e106c04ad72.jpg)*And with that handshake from Jin Okamoto, Kamiel and Von Dutch became the champions of Pro Tour–Seattle 2004.*Kamiel was not surprised to experience success in the opening days of a new Limited format. He feels his skill at figuring out new formats has been a key factor in his success over the years. 
 
 "I think I'm usually good at adapting to new formats and figuring out what is important in these formats," he explained. "I do much better in formats that are new than in older formats. Even when I started playing **Magic**, I always did relatively well in the prereleases. Later I had some success in the Limited GPs and PTs following the release of a new set." 
 

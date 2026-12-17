@@ -100,7 +100,7 @@ Knowing the kinds of cards that get me really geeked out on playing **Magic: The
 
 The reason a red deck—generally thought of as a strategy bound by the cards on the top of its deck—will play a [Lash Out](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out) is the same as the reason it will play a [Magma Jet](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet): These instants, whether via Scry or Clash, give the deck a small measure of card manipulation. That's the reason you play the card *over something else* ... but [Lash Out](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out) is a burn card, burning first and foremost (that's the reason you play the card *at all*).
 
-![Lash Out](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lash+Out)
+![Lash Out](https://i.ormos.uk/c3/71/c371f5b2c4d969fdcf337cfe26e1c9d1c7abf6b9c74135ac14d40ab1aff3e14b.jpg)
 
   
 

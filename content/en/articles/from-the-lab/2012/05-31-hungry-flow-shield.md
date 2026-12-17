@@ -305,4 +305,4 @@ Until next time!
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_FNM_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_FNM_Button01_Static.jpg)](https://web.archive.org/web/20120531000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/avacynrestored/productinfo)[![](http://wizards.com//mtg/images/daily/features/banners/AVR_ArticleFooterBanner_FNM_Button02_Static.jpg)](https://web.archive.org/web/20120531000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig)
+![](https://i.ormos.uk/6a/ba/6aba4c3740e87c0f0476942b486d7a86a2cdce8feb0d993c76feb3f92295ff11.jpg)[![](https://i.ormos.uk/ad/b7/adb72a34a325d67b73201494c8d8f5c540ce03b42fef1445ad9fadca0f9208bf.jpg)](https://web.archive.org/web/20120531000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/avacynrestored/productinfo)[![](https://i.ormos.uk/2f/5a/2f5a42239935047252b6e9f54bd242a8e1a5974b31c681005dfbe6e6f0a9714d.jpg)](https://web.archive.org/web/20120531000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/avacynrestored/cig)

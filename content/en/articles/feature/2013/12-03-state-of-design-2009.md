@@ -62,7 +62,7 @@ Let's begin with the areas where I felt design was on the top of its game.
 
 ### The Shards
 
-![Shards of Alara](http://archive.wizards.com/mtg/images/daily/mm/mm53_shards.jpg "Shards of Alara")
+![Shards of Alara](https://i.ormos.uk/36/92/3692ab79e5033ea8fef28212749910871c4825f3fbaf56d3f41e8fdb982d0cb1.jpg "Shards of Alara")
 
 The real home run of this year's design, in my not-so-humble opinion, was the creation of the shards. Let me start by giving huge props to the creative team as the idea of a world broken apart into five worlds, each devoid of two colors of mana came from them. I do feel that Design did a good job of mechanically matching the feel of each world. Each shard has its own agenda, its own tools, its own route for victory. As I talked about in last year's State of Design column, Design shines best when it is seamlessly intertwined with Creative. The shards are a perfect example of this done well.
 
@@ -102,7 +102,7 @@ If I could have changed one thing from *Shards of Alara* block, I think I would 
 
 ### Be More Conscious of Synergy
 
- ![Spellweaver_Volute](http://archive.wizards.com/magic/images/cardart/FUT/Spellweaver_Volute.jpg)
+ ![Spellweaver_Volute](https://i.ormos.uk/3f/86/3f86580c06bc4194425a412daf1c1d9d38ddb0b5a9da3fb03441b96e97cabf60.jpg)
 
 While I enjoy the design of the shards, the designer aesthetic in me wishes we had had more time to better line up synergies between them. I wish all adjacent shards had the interplay that Grixis / Jund or Naya / Bant had. As the lead designer of the Esper shard, my biggest regret was that the shard isolated itself so much mechanically from the shards around it. (I am happy, however, with the public response to the Esper shard.)
 
@@ -138,7 +138,7 @@ Two weeks ago, we spent all five days of **Magic** Arcana showing off ten cool n
 
 Click here to see two of them.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/arcana/252_tallisland2_zg521f73s4.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/arcana/254_tallmountain1_csog5qoe85.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2a/e5/2ae541354ed2c6870ef2ca53a31ce1233dcc43a9a40bc83aca1dfcaa49934bae.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/b0/50/b050d86fcea4e57f7e9e1610bc212db4456ea6bbe116a6e7878296f856156a61.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 What do full-art basic lands have to do with *Zendikar*'s theme? Let's just say our choice to do it came out of trying to maximize what *Zendikar* is trying to do. The decision was tied of *Zendikar*, not incidental. Two weeks from now previews will start, and I promise you all the info you could want.
 
@@ -146,7 +146,7 @@ I do want to note that even though we are purposely trying to branch out to new 
 
 You can click here if you'd like to see them.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/mm/mm53_card1_0k8hp6vye1.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/mm/mm53_card2_0k8hp6vye1.jpg"></div>&#10;			</td>&#10;		</tr><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/mm/mm53_card3_0k8hp6vye1.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/mm/mm53_card4_0k8hp6vye1.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/99/6a/996ae27d05ad2e384b913f0777113caf650858b416f7da875f3c164a24b7bdf2.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/f9/6d/f96d72ea9e61f89a8c1cd2aaa6c47d0382d76511966da2097fd1a6075a236115.jpg"></div>&#10;			</td>&#10;		</tr><tr><td>&#10;			<div><img src="https://i.ormos.uk/a1/36/a136f401d139dfa3d30975ddfd0015117c51aae54752bda29f21fb7fc3c26f13.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/af/4c/af4c2385f031129efa88b95923a5f5e14bfced03e85879d6d634b564ee6a18d8.jpg"></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 As you can see, the returning mechanic is kicker. This is the mechanic I was talking about in my mysterious " \[CENSORED\] without \[CENSORED\] " quote. The second blank, though, will not be known until it premieres in *Worldwake*. The design for it started in *Zendikar* but got pushed back when we realized we had more cool stuff than fit in one large set.
 
@@ -158,7 +158,7 @@ In the highlights of the year, I talked about the success of ***Magic** 2010*. W
 
 The big push for this upcoming year is to take the same sensibility and bring it to expansion sets. The idea is that if we are more archetypal in our card concepts, we can create richer, more flavorful cards. The best example of this from the cards revealed above is Whiplash Trap. We didn't make this card a Trap because it was the best flavor for the mechanic; rather, the mechanic was created because we felt the world of Zendikar needed traps. (And yes, you can expect to see a number of Traps in *Zendikar*.) Why did the world of Zendikar need traps? Because the type of world we were creating is the type of world where you would expect traps to exist. So we made them.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm53_trapart.jpg)
+![](https://i.ormos.uk/cf/3a/cf3a3f5ff71d522aca07b8aae7fd20ac274c9a5d5f63b6801c48f5505d8c666e.jpg)
 
  
 
@@ -170,7 +170,7 @@ I'm hoping that when I write next year's State of Design column, I can say all o
 
 A lot of attention has been made on **magicthegathering.com** in the last few years about how we are trying to streamline the game and make it more accessible for newer players. Unfortunately, this has created the misconception that we are spending the majority of our time focusing on newer players. The reality is that ninety-five percent of our time is spent making the established players happy. Which brings us to this goal.
 
-![Zendikar](http://archive.wizards.com/mtg/images/daily/mm/mm53_zendikar.jpg "Zendikar")
+![Zendikar](https://i.ormos.uk/c6/c2/c6c24d3c3aed0b258795b9b86c084c62d41c91626e4c2dc4b2c3dfd37f7d0f59.jpg "Zendikar")
 
 Part of the job of design is to keep the game fresh. We want to keep surprising you. In order for the game to constantly reinvent itself, design is forced to keep reinventing what it does. As such, one of our ongoing goals is to keep finding new areas to explore. *Zendikar* block will attempt to deliver in this area as well.
 

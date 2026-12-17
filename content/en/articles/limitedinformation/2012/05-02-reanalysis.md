@@ -228,7 +228,7 @@ I really wanted to play with my two copies of [Lightning Prowess](https://web.ar
 
 While [Barter in Blood](https://web.archive.org/web/20120502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) plus three copies of [Undead Executioner](https://web.archive.org/web/20120502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Executioner) were quite appealing, the rest of my black was pretty underwhelming—so I was able to set it aside as well.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Peel from Reality" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Peel+from+Reality"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Amass the Components" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Amass+the+Components"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Peel from Reality" src="https://i.ormos.uk/e9/d8/e9d8c6a2d2c05235c65ad9f16b3845f7fc20d6d3e18d9be604684f2420959dee.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Amass the Components" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Amass+the+Components"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 That left me to choose between my white and my green.
 

@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/stf/stf28_sharuumSplash.jpg)  
+![](https://i.ormos.uk/a8/dd/a8dddf129ec9e98cdc37c03464731ee084e7d3a34f1626987df4fd8c24c8acca.jpg)  
 
 The Conflux has brought the shards together in a violent collision, a collision that has shaken not just the physical planes but the cultures and ideologies within them. Today we take a look at how the Conflux has affected one shard's struggle to survive and adapt.
 
@@ -149,7 +149,7 @@ SHARUUM
 SCOUT  
  With respect, my lords, I'll do you one better.
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_seasideCitadelSplash.jpg)  
+![](https://i.ormos.uk/00/5d/005dc1e5715f29e029bbcace9f1a481f6c6cb73e30a69a3c13abe2ac47d75993.jpg)  
 
 The Conflux has meant different things to each of Alara's shards and their denizens. For Esper, it's a disaster to lose so much land and personnel—but the true loss is precious etherium. Quantities of the æther-infused metal are dwindling, which has begun to affect not only the Ethersworn's Noble Work to perfect Esper's life with the metal, but also the prosaic. The prosaic are Esperites who cannot wield magic—definitely a second-class citizen on a world that reveres wizardry. Many of Esper's prosaic citizens earn a living by scavenging etherium from the ugly cesspool quarters of the plane, as [Tezzeret's father did](https://web.archive.org/web/20090304000000/https://magic.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/22b). Even those who choose not to scavenge scrap etherium, though, have their lives inextricably linked to the metal, and to the invasion it inspires.
 
@@ -192,7 +192,7 @@ AGATHA
 
 *Agatha fires.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_armillarySphereSplash.jpg)  
+![](https://i.ormos.uk/c9/c4/c9c4f37078932da336ab62b1a3603ed0dfbf0ee7c3a1d311c3da62a409c4fa4a.jpg)  
 
 Recent years have seen a rise in the popularity of the Seekers of Carmot, the sect of mages dedicated to finding the red stone required to create new etherium. Their dogma is clear: send emissaries into the other shards, seeking that stone at any cost. Some mages have misgivings about the Seekers' zeal and single-mindedness, and deeply distrust their eagerness to leave Esper after the convergence of the shards. In truth, most Seekers have no idea that their quest has been motivated by the dragon planeswalker Nicol Bolas.
 
@@ -235,7 +235,7 @@ XORIN
 TRAVIUS  
  But... if I might suggest another strategy?
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_viewFromAboveSplash.jpg)  
+![](https://i.ormos.uk/b9/f0/b9f028aef0ae906e8b32fdc2faba8dc189ebc5ed2c2974c350b2bdc06b5aaca9.jpg)  
 
 Esper has Bant and Grixis encroaching on its planar flanks. Grixis definitely looks like a hell to those Esperites who've seen it—but from their perspective, even Bant is no heaven. Although Esper shares two colors of mana with Bant, the strange, strong-willed creatures and magics there are bewildering. Most of the Esperites who have experience with the creatures of Bant, in fact, are part of one particular mage sect.
 
@@ -301,7 +301,7 @@ CALLIO
 AGATHA  
  What - what *mission*?
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_scornfulAetherLichSplash.jpg)  
+![](https://i.ormos.uk/88/44/88442f81ac66b2b33e53e3290f5f7bff8326fd613b1bb4257fc4ed9a212199dc.jpg)  
 
 Though the Seekers have found no carmot in Bant or Grixis, the encounters with the bizarre, untamed denizens of those shards has only increased their devotion to their cause. Though many curse the name of Crucius the Mad—the brilliant sphinx whose gift of etherium gave rise to overzealous monstrosities like æther-liches—they're the ultimate soldiers for his cause. That Bolas co-opted their mission for his own purposes doesn't change their zeal.
 
@@ -342,7 +342,7 @@ XORIN
 
 *The Hegemon SHARUUM crosses her enormous front paws. Her glance jumps from skylight to skylights in the ceiling, as if trying to catch the eye of another sphinx she once knew, high above. But he's gone. Her expression changes, and she faces the others again, her decision made.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_etheriumSculptorSplash.jpg)  
+![](https://i.ormos.uk/a8/29/a8290d6c54c5319ea21e619e49ed561bfe330814b5a97f2e213a8e6aa4d4499b.jpg)  
 
 Swept up in the fervor surrounding the Seekers of Carmot are thousands of civilians, some of whom feel little or no allegiance with the Seekers' cause—but who, as part of Esper culture, are inseparable from concerns over the plane's supply of etherium. For good or for ill, life on Esper *means* a life with etherium. 
 
@@ -378,7 +378,7 @@ CALLIO
 
 *AGATHA touches her sister's pale cheek. Then she takes a few short, bracing breaths and dives off the tower into Bant's sea. She swims toward the shore of Jhess, leaving her weapon behind.*
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_worldlyCounselSplash.jpg)  
+![](https://i.ormos.uk/35/47/3547447d5e1dee839507b84971c1ce2bc07a1222b3f09d62d4aa4364b5125d00.jpg)  
 
 Though it is rare, desertion has affected the populations of every shard of Alara. Where mana flows, so flows a stream of new experiences and perspectives. For a small handful of Alarans, this represents an opportunity for a fresh start—rather than cause for war.
 
@@ -400,7 +400,7 @@ TRAVIUS
 
 Letter of the Week
 
-![](http://wizards.com//mtg/images/daily/stf/stf28_proBolasCross.jpg)  
+![](https://i.ormos.uk/d2/3c/d23c75e72999afc014e82acd9a58a01f515a53d928468dd7314f71e04bda61b3.jpg)  
 
 > Dear Doug Beyer,  
 >  Regarding your article "The Vorthos Awards: Conflux Edition":

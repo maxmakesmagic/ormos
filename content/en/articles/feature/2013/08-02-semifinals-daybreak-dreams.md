@@ -81,7 +81,7 @@ In the semifinals, Duke was facing Josh Utter-Leyton, the reigning Player of the
 
 The format for the Top 4 is Modern. Duke was playing Bogle, a deck based around creatures with hexproof such as the eponymous [Slippery Bogle](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle) and a ton of auras such as [Spider Umbra](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spider+Umbra). Utter-Leyton, touted by many as one of the top current deck builders in the game, went for individually good cards rather than synergy: he built around the creature trio of [Deathrite Shaman](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), [Tarmogoyf](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), and [Dark Confidant](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and opted to go for a two-color deck with [Tectonic Edge](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) rather than branching out for [Lightning Bolt](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_duke_utterleyton.jpg)  
+![](https://i.ormos.uk/03/db/03db56f3b5b8766de6a18cb049aa63c8b520e2d74c91dc43b14da34d744b4db5.jpg)  
 *Two incredible players face off in the World Championship semifinal. On one side, you have 2012-2013 Player of the Year Josh Utter-Leyton. On the other side, you have 2011* Magic Online *Championship Series winner Reid Duke, who has redeemed himself after a rough tournament in last year's Players Championship.* 
 
  
@@ -106,7 +106,7 @@ Being on the play was extremely important in this particular matchup because it 
 
 And indeed [Gladecover Scout](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout) came down on the first turn. Over the course of the subsequent two turns, Duke enchanted it with [Hyena Umbra](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra), [Keen Sense](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keen+Sense), and [Daybreak Coronet](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet), and went to town. That's a 5/5 creature with lifelink, vigilance, and first strike that would draw a card every time it connected.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_duke.jpg)  
+![](https://i.ormos.uk/ba/27/ba278a630a538029e43c6d95985a9d93b6974094ecf20916198168b6a0fc7c67.jpg)  
 *Duke looks to connect with his suited up creature.*
 
  
@@ -119,7 +119,7 @@ This game didn't start well for Duke. In search of a reasonable hand, he went do
 
 With [Inquisition of Kozilek](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), Utter-Leyton got to see those four cards: [Gladecover Scout](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), [Slippery Bogle](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slippery+Bogle), [Horizon Canopy](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy), and [Unflinching Courage](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage). He took out [Gladecover Scout](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout), and then [Unflinching Courage](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage) with another [Inquisition of Kozilek](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek). Stripped off relevant threats, Duke was never in this game. When Utter-Leyton started attacking with 4/5 [Tarmogoyf](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s, it was over.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_utterleyton.jpg)  
+![](https://i.ormos.uk/a6/2b/a62b378c74f630eca665b54ebdfdb601502e497a71a9af331c0fc79953ca1813.jpg)  
 *Utter-Leyton mounts a comeback and evens up the score.*
 
  
@@ -144,7 +144,7 @@ Utter-Leyton chose to bin [Kor Spiritdancer](https://web.archive.org/web/2013080
 
 A couple turns down the road, Duke merely had [Gladecover Scout](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gladecover+Scout) enchanted with [Hyena Umbra](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hyena+Umbra) in play, while Utter-Leyton was drowning in card advantage thanks to [Garruk Relentless](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless) and [Dark Confidant](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). Nevertheless, Utter-Leyton was still vulnerable to top-decked auras, and didn't want to take any risks. He played [Infest](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest), killing off his own [Deathrite Shaman](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), [Dark Confidant](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), and a Wolf token in the process, to get rid of the hexproof Glacecover Scout.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_utterleyton2.jpg)  
+![](https://i.ormos.uk/25/25/25252247b0790ef6f29372d6bf7f5a84c6c1dac561e7f6f8f843637d63193429.jpg)  
 *Utter-Leyton's discard effects begin to do their work.*
 
  
@@ -165,7 +165,7 @@ Duke fought back by re-assembling the [Gladecover Scout](https://web.archive.org
 
 In the previous game, Utter-Leyton drew his sideboarded [Infest](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) (which had replaced [Scavenging Ooze](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze)). In this fifth and final game, it was Duke's turn to draw his key sideboard card: [Leyline of Sanctity](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity) (which had replaced [Snake Umbra](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snake+Umbra)).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_duke2.jpg)  
+![](https://i.ormos.uk/97/f1/97f18efa9ac010db940e7dc7359a08dd899eb579ed56767fbc5af9ae6a00bcfb.jpg)  
 *Duke finally lands a turn zero [Leyline of Sanctity](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity), after multiple games of awkward turn two and turn four draws.*
 
  
@@ -178,7 +178,7 @@ Safe from a single [Abrupt Decay](https://web.archive.org/web/20130802000000/htt
 
 "Fetch," Utter-Leyton said as he cracked his land, deliberately choosing to take his last life by himself.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/sf_dukeshake.jpg)  
+![](https://i.ormos.uk/82/60/8260879fa448e555d81144c5ad77277786fa5df1830941c1262a0dbeb43c23ba.jpg)  
 *And with his fetch land crack, Utter-Leyton offered Duke the handshake.*
 
  

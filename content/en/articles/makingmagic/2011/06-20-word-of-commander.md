@@ -237,7 +237,7 @@ I often talk in my column about how R&D is always looking for rules it can kill.
 > **[Braids, Cabal Minion](https://web.archive.org/web/20110620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Cabal+Minion)**  
 > **[Rofellos, Llanowar Emissary](https://web.archive.org/web/20110620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rofellos%2C+Llanowar+Emissary)**
 
-<table><tbody><tr><td><div><div><img alt="Braids, Cabal Minion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Braids%2C+Cabal+Minion"></div></div></td><td><div><div><img alt="Rofellos, Llanowar Emissary" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rofellos%2C+Llanowar+Emissary"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></div></div></td><td><div><div><img alt="Rofellos, Llanowar Emissary" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rofellos%2C+Llanowar+Emissary"></div></div></td></tr></tbody></table>
 
 One of the necessary evils of a format with a lot of cards is the need for a banned list. The thing I appreciate most about the Commander list (which, I should stress, is not made by or kept up by Wizards of the Coast but rather an independent team—you can click [here](http://mtgcommander.net/rules.php) to see their website) is the fact that the list has been kept so short. I know this might seem like a long list, but when you are talking about a collection of over 12,000 cards, this list is pretty miniscule.
 

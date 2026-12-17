@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_11)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_11)
 
   
 [Josh Utter-Leyton  
@@ -81,7 +81,7 @@ Christian Calcano
 Robert Jurkovic  
 (Blue-Black Control)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
 
   
 [Jon Finkel  
@@ -96,7 +96,7 @@ Old school pro Robert Jurkovic had his Pro Tour debut at Mainz in 1997, but he d
 
 While Jurkovic has been playing in Pro Tours for nearly 15 years, Christian Calcano didn't debut on the tour until Pro Tour San Juan in 2010. Since then, Calcano has posted a Top 16 finish at Worlds in Chiba, and has come just short of making the Top 8 at quite a few other premier events.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r12_calcano_vs_jurkovic.jpg)
+![](https://i.ormos.uk/52/f1/52f10fd7ec1dafbdd76b5d69a34272be21f8e523ee126535a500981921800760.jpg)
 
 *Christian Calcano and Robert Jurkovic get their match underway.*
 
@@ -110,7 +110,7 @@ Jurkovic had a [Mana Leak](https://web.archive.org/web/20120211000000/https://ga
 
 Unfortunately for Jurkovic, Calcano had a [Sword of War and Peace](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) which allowed him to attack for lethal on turn five, even after Jurkovic had cast a [Black Sun's Zenith](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) just a turn prior.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r12_calcano.jpg)
+![](https://i.ormos.uk/22/e1/22e16ba47e3c3aff41c449dc886e417a7f57fd6ee9eeae9af8aaac174bf5863d.jpg)
 
 *[Black Sun's Zenith](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) just couldn't do enough to stop Calcano.* 
 
@@ -122,7 +122,7 @@ The second game didn't go much better for Jurkovic.
 
 Calcano opened on [Thalia, Guardian of Thraben](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) and [Mirran Crusader](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader), so Jurkovic could only [Black Sun's Zenith](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) for one on his fourth turn, leaving Calcano with a 1/1 [Mirran Crusader](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r12_jurkovic.jpg)
+![](https://i.ormos.uk/07/c3/07c349e3b011f4f497907abc97768806f85d1a24f525f86939651f1c96a61b2c.jpg)
 
 *Jurkovic's [Black Sun's Zenith](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith)s just can't seem to clean away Calcano's board.* 
 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 Remember the Nacatl? We caught a glimpse of these ferocious cat warriors in *Future Sight*. Blades drawn and fangs bared, the members of the Nacatl War-Pride prowled through an unknown jungle. Their origins remained mysterious—until now. In *Shards of Alara* we get to meet this proud and divided race, starting with Wild Nacatl:
 
-![Wild Nacatl](http://wizards.com//mtg/images/tcg/products/shardsofalara/496z90mo2y_EN.jpg)
+![Wild Nacatl](https://i.ormos.uk/8a/59/8a59237ea6c4a820cb8530287abaa5f20c286b0a6d88deaf13f91d0a79c84e74.jpg)
 
 The Nacatl come from Naya, a world of dense jungles and steep mountains, spiritual elves and hedonistic humans. This female leonin is one warrior of the tribe of cat-people known as the Wild Nacatl. The Nacatl live in the mountainous regions, spending their night stalking prey and their days sleeping in the vine-covered ruins of their lost empire. 
 
@@ -96,7 +96,7 @@ Aggressive to the core, Wild Nacatl plays well with lands that are both Plains a
 
 World-Building Basics
 
-![](http://wizards.com//mtg/images/daily/stf/stf3_tgjdfzse.jpg)
+![](https://i.ormos.uk/80/98/80981fb1436479b86d1e99f0fc96f111931126e948185fda9ecc62b0f0809014.jpg)
 
 At the end of last summer, creative lead Brady Dommermuth and the rest of the **Magic** creative team had already done a lot of world-building on the Alara setting when additional writers were set loose on the set. I wasn't on the creative team yet, but working as an outside writer, I was assigned the jungle shard of Naya and given these precepts as a starting line:
 
@@ -123,7 +123,7 @@ Whatever lives on the jungle floor must survive on what falls from or through th
 
 I began to think of Naya as having three distinct habitats, one for each of the dominant races: 
 
-![](http://wizards.com//mtg/images/daily/stf/stf3_plains.jpg)
+![](https://i.ormos.uk/16/75/1675116b82a139cbf5e157940b171e56147e7771859adc0ddd6491bdac0371e4.jpg)
 
 Humans inhabit the forest floor—the most dangerous place in Naya. Some of Naya's creatures, known as gargantuans, have grown to enormous size. A gargantuan can easily kill a tribe of humans or crush and entire settlement with one misplaced footstep. While many humans still live in primitive dwellings carved out of the trees, more and more humans are building permanent villages and clearing land for agriculture. Using domesticated pip fawns and trained gargantuans called plow beasts, the humans wage a constant war against the rampant jungle growth in their quest for open space. Despite the constant threat of predators, the humans have developed ingenious ways to survive in the jungle. 
 
@@ -139,7 +139,7 @@ The elves are expanding their territory in Naya and have surpassed the Nacatl as
 > "*The elves are territorial, but in a convoluted sense. There are shifting allegiances, complicated untraceable boundaries . . . There's an elven saying about leaving their handprint in the air. It's the idea that by living somewhere for a time, they then claim a fleeting ownership over that area of the canopy.*"  
 >  —Shards of Alara Style Guide
 
-![](http://wizards.com//mtg/images/daily/stf/stf3_mountain.jpg)
+![](https://i.ormos.uk/16/04/1604cd6fb3bf45c5d0848c5e694fd26a7a793a8955dc6addc3d1939745f93978.jpg)
 
 The Cloud Nacatl still have a few strongholds left in mountains, such as the city of Qasal. In these cities, the Nacatl still retain allegiance to the Coil, a complicated system of laws that were once recorded on a massive stone wall. By the time the empire fell, the Coil had become so convoluted that most Nacatl couldn't understand it or follow it even if they wanted to. The Coil was enforced at first by societal pressure. Eventually the Pride of Judges, an elite group of Nacatl, threatened the citizens with physical harm unless they followed the letter of the law. Soon there was open warfare in the streets as the Claws of Marisi and the Pride of Judges fought for dominance. In the end, Marisi's revolutionaries triumphed and the Coil was broken.
 
@@ -150,7 +150,7 @@ Many Wild Nacatl make their homes in the overgrown ruins of the Cloud Empire. It
 
 The Artful Predator
 
-![](http://wizards.com//mtg/images/daily/stf/stf3_wnfull.jpg)
+![](https://i.ormos.uk/f0/08/f008dd20a04b239f7daeb78bc232a7ec8932877eddcb495be18d9422d6c958ea.jpg)
 
 Painted by the amazing Wayne Reynolds, the art of Wild Nacatl embodies the contradictions of Naya itself: beautiful and savage; vicious and playful; the innocent warrior. You'll hear a lot more from the Nacatl as the *Shards of Alara* is revealed. Ajani Goldmane was born into a pride of Wild Nacatl, and his story begins on Naya. And the incredible behemoths who walk the plane will soon thunder onto the scene, pulverizing anything crazy enough to get in their way. 
 

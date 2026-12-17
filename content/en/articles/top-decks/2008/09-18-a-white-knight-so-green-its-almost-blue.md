@@ -98,7 +98,7 @@ The most prominent of these is probably the aforementioned [Tithe](https://web.a
 
 I think this is a pretty good first attempt:
 
-![Knight of the White Orchid](http://wizards.com//mtg/images/tcg/products/shardsofalara/pw1044q62v_EN.jpg)  
+![Knight of the White Orchid](https://i.ormos.uk/ca/da/cada5d6e369a39eb673900f3d5f45e809ddab2a7cdd5cb460cb587249725567d.jpg)  
 
 This creature is quite obviously Bant. That is, Knight of the White Orchid is from the white-centered shard of blue, green, and white (in another block they would chill at [Treva's Ruins](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treva%27s+Ruins)). You can tell its shard from the subtleties on the text box, even if you weren't overly familiar with the new names. 
 

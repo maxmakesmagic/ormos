@@ -228,7 +228,7 @@ The biggest addition is [Smallpox](https://web.archive.org/web/20120404000000/ht
 
 [Rise // Fall](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+%2F%2F+Fall) was the least impressive card in the original deck. I tried replacing it with [Wrench Mind](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+Mind) and was immediately impressed. [Rise // Fall](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+%2F%2F+Fall)'s mana cost was prohibitive, whereas you can cast [Wrench Mind](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+Mind) whenever you have two mana available. It also feels a lot safer to cast [Wrench Mind](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrench+Mind) on turn two.
 
-![Wrench Mind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrench+Mind)
+![Wrench Mind](https://i.ormos.uk/9f/94/9f9401ec1afd4d537e2a6b565edccf5525b543d8836608afdf1e8917f36a0883.jpg)
 
   
 
@@ -321,7 +321,7 @@ Aggro Loam is a nightmare matchup for the deck. [Life from the Loam](https://web
 
 I found that [Nihil Spellbomb](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nihil+Spellbomb) is a great sideboard card here. [Relic of Progenitus](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) isn't good because it affects both players' graveyards and that can mess up our [Lingering Souls](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls), [Sedraxis Specter](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter), [Bloodghast](https://web.archive.org/web/20120404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), etc. 
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
   
 

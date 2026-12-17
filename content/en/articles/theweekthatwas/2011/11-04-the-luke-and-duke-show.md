@@ -121,7 +121,7 @@ Reid has taken a different path than Bing. For one thing, he has been playing **
 
 In the twelve months since the last Championship, Duke has made the Top 8 of a Grand Prix for the first two times of his career and also made some deep runs in independent tournament series. Truly a breakout season for him.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppro11/t8Du.jpg)
+![](https://i.ormos.uk/a9/90/a990eb2777f6d2d1cc85b0f542344bdacd28dd73f1ba64fad8aa861400e5a69a.jpg)
 
 "I've improved a lot, largely in ways that I can't put my finger on," said Duke when asked about his recent Top 8 finishes. "I've branched out in terms of what decks I'm comfortable playing in Constructed. I have a better handle on the way the tournament community behaves. My technical play was already good last year, but I'm beginning to get a handle on how much more there is to the game than that. The better I get at **Magic**, the more room it seems there is to grow."
 
@@ -133,7 +133,7 @@ Knowing how hard it was to qualify for the **Magic Online** Championship, Duke f
 
 "I have huge respect for Brandon Burton, Bing Luke, and Florian Pils," said Duke when asked to take the measure of his competition. "I lost to Bing \[in the Championship\] last year and Florian gave me a fine beating at Pro Tour Paris. I don't want to take anything away from those guys, but for the sake of not copping out on the question, I'd have to say Ricky Sidher (\_SipitHolla). He's an excellent player from my experiences against him, and his results at the top level of MTGO competition are superhuman. He's particularly ruthless with blue control decks."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppro11/duke.JPG)  
+![](https://i.ormos.uk/71/81/718106565d3f5398dfea34962dd4395d32bff4ee0fd5029e08bab65f9bf2cb4c.jpg)  
 
 Duke made back to back Grand Prix Top 8s—Limited in Montreal and Legacy in Providence—and his ability to succeed with 40-card as well as 60-card should work to his advantage at Worlds. While many players tend to only focus on Standard and worry about the last day of Constructed when they get there, Duke was not approaching the tournament that way.
 

@@ -87,7 +87,7 @@ Of course, once something weird is embedded in the rules, it's fair game for *Un
 
 Since the original [Morphling](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) could do just about everything, the comedy version got to do even more than everything, including the ability to change its artist or expansion symbol. In an all-*Unhinged* game, that could actually come in handy, thanks to...
 
-![World-Bottling Kit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=World-Bottling+Kit)
+![World-Bottling Kit](https://i.ormos.uk/42/49/424967e9d20cddba15cbc939f1f4adf9b542f10354bafd69c5e04f836b82988e.jpg)
 
   
 

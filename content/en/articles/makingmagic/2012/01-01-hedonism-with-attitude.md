@@ -135,7 +135,7 @@ While the two colors do have a lot in common, they are not made of the same clot
 
 Now comes the fun part where I illuminate the guild through pop culture references. Fun, fun, fun.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_mr241_picMain_en.jpg)
+![](https://i.ormos.uk/f9/0d/f90d2335d70418a4c41d8c3307da67c74fea2aa85161371875b4f98fab4ff5d7.jpg)
 
 **The Joker** – I don’t know if a more black/red character exists. He’s selfish, yet still driven by a compulsion to entertain himself. He likes killing, but only if he can do it in the most chaotic way possible. He even has the telltale insanity.
 

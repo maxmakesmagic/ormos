@@ -113,7 +113,7 @@ I'm pretty sure the last time I did a Top Ten list was during last year's [Mana 
 
 **10**. [Leyline of Lightning](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Lightning). I rarely like to outright dismiss cards (especially quirky red rares!), but even after thoroughly seeing this card in casual decks over the years, I have to conclude that it's quite underwhelming.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+Lightning)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Lightning)
+[![](https://i.ormos.uk/98/22/9822ef69168b553b8d07a3530e00d5adb1138f98abf96ea362618de14e7317e6.jpg)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Lightning)
 
   
 
@@ -131,7 +131,7 @@ I'm pretty sure the last time I did a Top Ten list was during last year's [Mana 
 
 **7**. [Gemstone Caverns](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns). Whoa, a non-Leyline! Yes, the legendary Time Spiral land and **Magic** Invitational creation is the only other card to mention opening hands. It's not a game-changer, but it's certainly a hoot to throw one in a deck and get lucky here and there.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Caverns)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
+[![](https://i.ormos.uk/00/ff/00ff878d87b5e606873ceee85821be43e7caf623c997de30c4b4e9cfe707349e.jpg)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemstone+Caverns)
 
   
 
@@ -155,7 +155,7 @@ I'm pretty sure the last time I did a Top Ten list was during last year's [Mana 
 
 **3**. [Leyline of the Void](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void). Probably the most famous Leyline on this list, [Leyline of the Void](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) is unique for being the only original Leyline to make it to ***Magic** 2011*. When the dredge strategy (and other graveyard strategies such as [Flash](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) + [Protean Hulk](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)) became huge in Legacy and Vintage, I remember the scarcity of [Leyline of the Void](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) leaping substantially. For good reason, though: It straight up forbids any graveyard shenanigans.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+the+Void)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
+[![](https://i.ormos.uk/a0/ae/a0ae2c5c21b6b20f69cec89df0308eb25105630f2a058d4b5a58a8ea1eaeb664.jpg)](https://web.archive.org/web/20100819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)
 
   
 

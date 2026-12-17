@@ -77,7 +77,7 @@ Welcome to another edition of Sketches! Today we're looking at one of the rulers
 
 Artist [Raymond Swanland](https://web.archive.org/web/20081030000000/http://ww2.wizards.com/gatherer/index.aspx?term=Raymond%20swanland&Field_Artist=on&setfilter=All%20sets&output=Spoiler) made his **Magic** debut in *Future Sight*, illustrating two red cards:
 
-<table><tbody><tr><td><div><div><img alt="Fomori Nomad" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fomori+Nomad"></div></div></td><td><div><div><img alt="Pact of the Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pact+of+the+Titan"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Fomori Nomad" src="https://i.ormos.uk/fe/9e/fe9ed3f1a24660049401b412748b46508dbcf93ef4852ef44eb1161f1dea02c4.jpg"></div></div></td><td><div><div><img alt="Pact of the Titan" src="https://i.ormos.uk/90/15/901534411ed8a0a75af0bc4e36bfe1a2c4f7b87e8ff1e04053f017bf4058ae9f.jpg"></div></div></td></tr></tbody></table>
 
 Before working on **Magic**, [Raymond](http://www.raymondswanland.com/) made his mark as a designed on the *Oddworld* games.
 

@@ -74,7 +74,7 @@ render_recovery:
 
 Justin Gary defeated Your Move Games teammate and future Hall of Famer Rob Dougherty in the Finals to become the Pro Tour–Houston champion. In the fifth and deciding game, Gary, unable to win via his deck's usual [Oath of Druids](https://web.archive.org/web/20091113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) plan, tapped eight mana to cast a 12/12 flying[Cognivore](https://web.archive.org/web/20091113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Cognivore) the fair way. Shortly thereafter, Rob was extending the hand.
 
-<table><tbody><tr><td><div><div><img alt="Oath of Druids" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oath+of+Druids"></div></div></td><td><div><div><img alt="Cognivore" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cognivore"></div></div></td><td></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></div></div></td><td><div><div><img alt="Cognivore" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cognivore"></div></div></td><td></td></tr></tbody></table>
 
 Pro Tour–Houston was an incredible weekend for Team Your Move Games. They put three players in the Top 8—Gary, Dougherty, and Darwin Kastle—and didn't lose *a single game* except to one another. And that was with three different deck types—Turbo Oath, Mono-Black Reanimator, and black-green Rock.
 

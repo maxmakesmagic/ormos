@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Ron Brown's **[Fang Skulkin](https://web.archive.org/web/20080905000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fang+Skulkin)** from the *Eventide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1670_pic1_en.jpg)
+![](https://i.ormos.uk/ef/f0/eff0487cb539980588fe04b66ded7a97c3444cf1fd4240f7e63886f2138f97f7.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FangSkulkin_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FangSkulkin_1024x768.jpg)  

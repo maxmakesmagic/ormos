@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Unfortunately, a deck registration error was discovered in Deshaun Baylock's list before the Top 8, meaning he was starting the match a game down before even shuffling. Given Jared Boettcher's potentially explosive Sneak and Show deck, that didn't bode well for the Michigan native.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/qf_baylock.jpg)
+![](https://i.ormos.uk/44/d5/44d5ca70f828d9c69baaf02c8cc352aa7c95430707b97b5aecd548a4f11584bd.jpg)
 
   
 *Deshaun Baylock* 
@@ -79,7 +79,7 @@ But Baylock started strong, despite his reluctance with his hand and initial gam
 
 However, it didn't matter too much as Boettcher checked Baylock's hand with [Gitaxian Probe](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), made sure the way was clear, and [Show and Tell](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)ed an [Emrakul, the Aeons Torn](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn) into play on turn two off [Ancient Tomb](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb). When Baylock had no way to interact with the Eldrazi Legend and no way to keep his board intact through an attack, Baylock made a quick exit from the Top 8, but not before picking up his first Pro Tour invite.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpwas13/qf_boettcher.jpg)
+![](https://i.ormos.uk/84/16/8416326dc346d983979f4536935c3eaecab9ffb59b3dc472725d5254679811cc.jpg)
 
   
 *Jared Boettcher* 

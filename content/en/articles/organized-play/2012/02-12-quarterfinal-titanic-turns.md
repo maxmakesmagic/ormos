@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)
 
   
 [Quarterfinal  
@@ -78,7 +78,7 @@ Lukas Blohon
 Mamoru Nagai  
 (Three-Color Ramp)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
 
   
 [Quarterfinal  
@@ -97,7 +97,7 @@ The talk leading into Pro Tour *Dark Ascension* focused on two decks: Humans and
 
 That was fitting, because Blohon was one of Conley's team members in addition to being Nagai's opponent. The Czech Republic native had also opted to eschew the big two and brought Birthing Pod to the table, despite the fact most members of his team had also opted to run some form of Wolf Run or another.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_blohon_vs_nagai.jpg)
+![](https://i.ormos.uk/e8/ec/e8ec580930f00a92271f38d414be0a9a2e612d5f2ce1acd1de8ffa924dcc0228.jpg)
 
 *Delver and Humans: two popular archetypes that you will not be seeing in the quarterfinal match between Lukas Blohon and Mamoru Nagai.* 
 
@@ -111,7 +111,7 @@ Looking to rebuild, Blohon cast [Strangleroot Geist](https://web.archive.org/web
 
 For a moment it looked like the answer was no as Nagai cast a [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) to fetch up [Inkmoth Nexus](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and [Kessig Wolf Run](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run), but Blohon fired right back with the namesake artifact. He sacrificed [Strangleroot Geist](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) to fetch up [Fiend Hunter](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter), exiling his opponent's Titan. What had seemed for a moment like a blowout was becoming a slug fest!
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_nagai2.jpg)
+![](https://i.ormos.uk/4b/16/4b16549f71af48bd43020a48434cac1a41f2ed930439a3c8ab299793f8081106.jpg)
 
 *Nagai trades blows with his Czech opponent in the first game.* 
 
@@ -127,7 +127,7 @@ After a mulligan, Blohon started the second game off with a [Birds of Paradise](
 
 [Solemn Simulacrum](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) helped Nagai stabilize a bit, bumping his mana while providing him a blocker at the same time. The 2/2 traded for [Strangleroot Geist](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), though undying returned the Geist as a 3/2, but an [Acidic Slime](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) from Blohon undid the acceleration of the automaton. As a bonus, depriving Nagai of black mana would make it much harder for him to cast [Black Sun's Zenith](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith), a potentially devastating card for Blohon.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_blohon1.jpg)
+![](https://i.ormos.uk/23/89/23892896697c9f9f53d7ffa06b40e82ebf13a896206f3c1833d388deb175cb42.jpg)
 
 *Blohon went against his team's choice of Wolf Run for the unconventional and powerful Birthing Pod deck.* 
 
@@ -149,7 +149,7 @@ The Titan fetched up a [Kessig Wolf Run](https://web.archive.org/web/20120212000
 
 A [Birthing Pod](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) came crashing down for Blohon, turning his [Solemn Simulacrum](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) into an [Acidic Slime](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) and blowing up his opponent's [Kessig Wolf Run](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run). Did Nagai have another copy in his hand? Or had he over-stepped by not fetching more of the land up when he had the chance? An attack from the [Primeval Titan](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) allowed Nagai to search up his second copy of the Wolf Run, but he lost the 6/6 to an [Acidic Slime](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) block. He had a Slime of his own, however, and managed to knock out his opponent's [Birthing Pod](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod). That meant he had a chance to infect his opponent to death if Blohon didn't have anything, but could the Czech player simply be out of threats?
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_blohon2.jpg)
+![](https://i.ormos.uk/59/65/59651ca48a62d392f582be545fd9ba6f92d1f9dacee268c768e67c2df7d1f53f.jpg)
 
 *Blohon's Pod lets him upgrade his creatures each turn. But it does need to stay in play, which is not an easy feat against [Ancient Grudge](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge)s and [Acidic Slime](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime)s.* 
 
@@ -167,7 +167,7 @@ Across the table Nagai had to eschew his deck's preferred early game mode, "acce
 
 An emergency [Black Sun's Zenith](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Sun%27s+Zenith) for one helped Nagai cut his opponent's team down to size, but he still faced 5 points of beatdown each turn from a pumped [Strangleroot Geist](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and a minimized 2/2 Golem token. Post-combat Blohon agonized over a decision; what could he be thinking about casting as the last card in his hand? It turned out to be [Birthing Pod](https://web.archive.org/web/20120212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), and his reason for pause was evident: he couldn't activate it immediately opening it up for possible removal from his opponent.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_nagai1.jpg)
+![](https://i.ormos.uk/fa/04/fa04e1015edf9eb1fa7cd64952564c6c1c0caac7bd00d85b133f974acbca7b88.jpg)
 
 *Nagai shuffles up after one of the many Zeniths he played in the match.* 
 

@@ -92,7 +92,7 @@ render_recovery:
 ---
 Looking back to the end of 2008, one of the most anticipated tournaments at the World Championships in Memphis was the Win Gold tournament which awarded the winner—and only the winner—$10,000 in solid gold. The gold was on display throughout the event waiting for qualified competitors to sort out who would be going home with the bounty via a Sealed Deck tournament with a Top 8 booster draft on Sunday. 
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw16_gold1.jpg)  
+![](https://i.ormos.uk/1d/02/1d021d46a51e64160d4c3040b3750ab5694cfd32ec0191ba633aee38f826b1a4.jpg)  
 
 The event was similar to the [Win a Car tournament](https://web.archive.org/web/20090116000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/vroom) at the [2007 World Championships](https://web.archive.org/web/20090116000000/https://magic.wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds07/welcome) in New York which served as an introduction to that tournament's winner, Sam Black. Sam built on his success at the end of 2007 with a 2008 campaign that saw him make the U.S. National team and help hoist the Worlds Team Championship trophy alongside Michael Jacob and Paul Cheon, just a few weeks ago. 
 
@@ -107,7 +107,7 @@ Could any of the names that got churned to the top of the Win Gold tournament be
  7. Alex A. Kim  
  8. Galen Core
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw21_top8.jpg)  
+![](https://i.ormos.uk/fe/9f/fe9f4ecf713a8071aae2606c725cd048e2cbf8448510adbcde46ada4d333141e.jpg)  
 
 Seth Manfield's victory is all the more impressive when you consider that he nearly could not play in the event—*since he was one win away from making the Top 8 of Worlds the day before*, finishing in 13th place! The 18-year-old high school senior from Chevy Chase, Maryland has been considered an up-and-comer here on the East Coast for some time. Previously he had made Day Two of [Pro Tour–Geneva](https://web.archive.org/web/20090116000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptgen07/welcome), finished well at [Grand Prix–New Jersey](https://web.archive.org/web/20090116000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnj06/welcome), and won [Grand Prix–Daytona Beach](https://web.archive.org/web/20090116000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpday07/welcome), taking down Pro Tour superstar Paulo Vitor Damo da Rosa in the Finals.
 
@@ -115,7 +115,7 @@ Manfield earned his invite to Worlds—which he has now parlayed into a Kyoto in
 
 "I played in a 14-player tournament at Dream Wizards in Rockville, Maryland," said Manfield. "The qualifier was Standard and I played Kithkin which led me to a Top 4 at States."
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw21_manfield.jpg)
+![](https://i.ormos.uk/59/74/5974b7552a0107f6da06144533389f724e06c7962fea4591ca1a1b2937ea0590.jpg)
 
 Meanwhile, his opponent in the Win Gold Finals was building up a head of steam coming into the tournament at some big-money events that have sprung up around the country thanks to the efforts of entrepreneurial tournament organizers. Michael Lapine is a 22-year-old self-described rapper / pizza delivery guy / student who hails from Huntington Station, New York. He was already planning on making the trip to **Magic**'s year-end party—despite not being invited to Worlds—before he was even qualified to Win Gold. 
 
@@ -216,7 +216,7 @@ Despite his good fortune with rares, it was a deckbuilding decision involving a 
 
 Lapine did not have any similar anecdotes with his Sealed Deck: "I don't remember any cool plays from the Swiss, but I had to make one to win in the Top 4. My opponent was at 5 or so life facing just my [Undead Leotau](https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Leotau) with nothing out but an Obelisk and an [Executioner's Capsule](https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Executioner%27s+Capsule). He cast [Oblivion Ring](https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), and I responded by giving my zombie kitten +4/-4, which not only made him target his own Obelisk with the O-Ring, but let me unearth and attack for lethal the next turn."
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oblivion+Ring"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Leotau"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Undead+Leotau"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring"><img alt="" src="https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Leotau"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Undead+Leotau"></a></div></div></td></tr></tbody></table>
 
 "I've drafted too much in the past month to recall exactly what was in the packs I opened but I do remember being very happy with a first pick Kresh," grinned Lapine about his Top 8 draft. 
 
@@ -389,7 +389,7 @@ Lapine did not have any similar anecdotes with his Sealed Deck: "I don't remembe
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/twtw/twtw21_lapine.jpg)
+![](https://i.ormos.uk/55/b4/55b4c3c4d6bb8e8d05a412c33aba56ab04679b412d7e078ef5279f97a35bd61d.jpg)
 
 "At the very least, I want to play in a Pro Tour," said Lapine—still a rookie—of his **Magic** goals for the 2009 season. "Sounds reasonable, right? More ambitiously, I would like to actually win a large event, be it a GP, a 5K, or just a PTQ."
 

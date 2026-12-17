@@ -52,7 +52,7 @@ archive_source:
   sha256: e9adc1f38ddcdbefee8d0fdc487a7c2c78089287fac372cb34874e0e7b42328c
 render_recovery: []
 ---
-![Duels of the Planeswalkers](http://archive.wizards.com/mtg/images/daily/features/feature43c_dotpLogo.jpg "Duels of the Planeswalkers")
+![Duels of the Planeswalkers](https://i.ormos.uk/f0/bc/f0bc9c00c15285a839805ed6b8b984c79708a89b1c5e30d21cf4d73f9213319f.jpg "Duels of the Planeswalkers")
 
 Are you ready to take your **Magic: The Gathering – Duels of the Planeswalkers** experience to a higher level? You'll be able to do just that in 2010 as Wizards of the Coast will launch two more expansion packs plus extend the game to PC and PlayStation 3.
 

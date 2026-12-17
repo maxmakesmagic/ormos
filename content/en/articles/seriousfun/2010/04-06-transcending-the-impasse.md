@@ -92,11 +92,11 @@ render_recovery:
 ---
 Welcome to the second week of *Rise of the Eldrazi* previews! Last week showed us some pretty amazing things: [Sarkhan the Mad](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/84); [Ulamog, the Infinite Gyre](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/84); [Khalni Hydra](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/84); [Gideon Jura](https://web.archive.org/web/20100406000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/84); and [Kargan Dragonlord](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/84) are all cards that tip the scales in term of epic awesomeness. Big and bold is how I like both the flavor of my coffee *and* my fatties.
 
-![](http://wizards.com//mtg/images/daily/sf/sf85_cerealAndCoffee.jpg)  
+![](https://i.ormos.uk/cd/3f/cd3fb9007e4a7963561f32909a1f89d430f4b641f35edc2337b688714fd102b3.jpg)  
 
 Let's take a second look at Kargan Dragonlord: 
 
-![](http://wizards.com//mtg/images/daily/ld/ld84_1Card2.jpg)  
+![](https://i.ormos.uk/0a/b1/0ab14ae23ee4e3beda7048c74b83d29a32d5c56cc70f7f9890bd2d786b2d0cdc.jpg)  
 
 This is the kind of "leveler"—creature with level up, that is—I can really get behind. It doesn't matter if I'm just getting a creature on the board or going for broke with yet another angry red Dragon; I know I can be thrilled to see this pop up in any solidly red deck. I won't prattle on any more (as Mr. Flores has already covered the Dragonlord's strengths) other than to note that as an EDH fanatic I love creatures that fit extremely well into a monocolored deck. This is a "no-brainer" in terms of being a great inclusion for decks that pack red. 
 
@@ -104,7 +104,7 @@ But not every leveler is like Kargan Dragonlord (or [Lighthouse Chronoloist](htt
 
 Here is a creature that will transcend whatever mana issues you are having: 
 
-![](http://archive.wizards.com/mtg/images/tcg/products/riseoftheeldrazi/x1terpa6xh_EN.jpg)  
+![](https://i.ormos.uk/92/af/92af6d1fc514d9d725c4c99c35c5503ed6f32b9e21f4e83ed2413a812b2209a0.jpg)  
 
 I was going to place an exclamatory here, like "Woah!" or "Awesome!", but it takes a little time to read the Master and absorb just what it's all about. 
 
@@ -171,7 +171,7 @@ But this isn't the case for everyone, and sometimes it's really fun to mess with
 
 Knights riding into battle with their venerable cleric tailing along. Gallantly, bravely, they rush into the opposing hordes—but fall. Yet behind the lines of gleaming armor lies the most dangerous of the enemy's adversaries: the monumental power of the cleric.
 
-![](http://wizards.com//mtg/images/daily/sf/sf85_honor.jpg)  
+![](https://i.ormos.uk/62/3c/623ca041794c897db2fc24b5564d37a21baebbe955c1ddd6deaa991c55b587c7.jpg)  
 
 It's cheerfully flavorful and oddly striking. With the lines of Knights and their combat-friendly first strike standing in front of the Cleric, you'll certainly have the time for Transcendent Master to level up significantly. Alternatively, it doesn't slow you down if the knights can crash through the opposing castle's (or planeswalker's) defenders. It's a strangely unfamiliar balance to a deck type that usually falls against sufficiently mustered defenses. More importantly it presents some interesting opportunities in multiplayer games. A white weenie deck was one of the first decks I made (and it's still one I tinker around with some time to time), and the Transcendent Master is just the kind of long-game tough stuff I'm looking forward to throwing in. 
 
@@ -319,7 +319,7 @@ As I touched upon, however, the fact the Transcendent Master asks only for color
 
 It looks like a smattering of Clerics tossed with a side of randomness, but there's some subtle stuff going on. While the Clerics will be providing the mainstay of offense and support, it'll take teamwork and faith to push through. Things like [Pemmin's Aura](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pemmin%27s+Aura), [Chainer's Edict](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict), and [Sword of Light and Shadow](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Light+and+Shadow) certainly help things along. [Whipgrass Entangler](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler) and [Ghostly Prison](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison) should provide some deterrence against being attacked while [Shaman *en*-Kor](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+en-Kor) and [Eight-and-a-Half-Tails](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails) will make other avenues of damage difficult for your opponents to achieve. Doubtless One and our hero of the day Transcendent Master provide some seriously big numbers in the power and toughness departments for offensive purposes. [Leonin Abunas](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Abunas) and [Fountain Watch](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fountain+Watch) will protect the helper tools you'll probably want to throw onto [Beloved Chaplain](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beloved+Chaplain) (which shares a similarity with [Progenitus](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) in being immune to other creatures) and any other Cleric you have standing around. These proponents of peace can become frightening men-at-arms!
 
-![](http://wizards.com//mtg/images/daily/sf/sf85_chaplain.jpg)  
+![](https://i.ormos.uk/99/d0/99d085a9b19f3859b89f8f66215fdcbb34bac7b29bb4a152dee7e36e6860a8a9.jpg)  
 
 Transcendent Master really shines in a deck like this: early or late, you're glad to plop it down, as it ultimately provides the means to the end (of the game).
 
@@ -382,7 +382,7 @@ This is what he had to say:
 
 > So there are a few ways to get Hydras out. [Khalni Garden](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Garden) and [Seed the Land](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+the+Land) are affinity wannabes (as each land makes a creature and gives basically two mana toward the Hydra). The morph package makes a bunch of surprise tokens (except for [Willbender](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender), who's surprise enough). [Patagia Viper](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) and [Æther Mutation](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Mutation) provide ridiculous value. [Muraganda Petroglyphs](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muraganda+Petroglyphs) lets all the tokens beef up. And [Pack Hunt](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Hunt) either gets you either more token makers or all your Hydras once one is out.
 
-![](http://wizards.com//mtg/images/daily/sf/sf85_3Cards1.jpg)  
+![](https://i.ormos.uk/d1/48/d1482790cac9ada895a3dd811db3fc6171ba536936caf201ed37ad915dd10c0f.jpg)  
 
 I like what's going on with [Æther Mutation](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Mutation), though I think one interaction was overlooked in the rundown: bouncing Khalni Hydra gives you the eight green creature (tokens) required to replay it for free. Swing with Khalni Hydra, bounce with [Æther Mutation](https://web.archive.org/web/20100406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Mutation), then replay the Hydra for free, leaving you with at least 16 untapped defensive power for your opponent to handle. It will make your opponents green with envy!
 
@@ -390,4 +390,4 @@ I like what's going on with [Æther Mutation](https://web.archive.org/web/201004
 
 And with that taken care of I come to another challenge: Show me, and in turn potentially everyone else, how you plan to use Transcendent Master. Bonus credit for any other *Rise of Eldrazi* cards from the [Visual Spoiler](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/riseoftheeldrazi) that make sense to use (I'm not looking for a deck just crammed with new stuff). Like last week I'll need your deck by the evening of this Thursday (4/8) Eastern Standard Time. Let's see you transcend the barrier into *Rise of the Eldrazi*!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/PRE_ROE-Article-Banner-620-Wide-Template.jpg)](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)
+[![](https://i.ormos.uk/78/cc/78cc04a59f7a623fda0aa1814549ce495d7b9501cda25c783bb1c5958872cd4e.jpg)](https://web.archive.org/web/20100406000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts)

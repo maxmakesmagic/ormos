@@ -65,7 +65,7 @@ Of the Thai World *Magic* Cup team, three have never played on the Pro Tour befo
 
 The Thailand *Magic* scene is heavily focused on its capital, Bangkok. Three of the four team members hail from there, and play in various of the ten or so shops in the city. While Thailand has had just a single PTQ each season recently, it has had three players at the Pro Tour for much of the year, thanks to Marr's player level and snagging a *Magic* Online PTQ win. With the World *Magic* Cup and four players travelling to the USA, a real team spirit has come out, with dedicated testing sessions unlike anything seen in Thailand before.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Thailand.jpg)
+![](https://i.ormos.uk/fa/42/fa42364d8e0cdc0167730d7c849a42928dabeb0825e584fae569ab1789dde4bc.jpg)
 
 *Team Thailand hopes to improve on its previous international finishes and crack the Top 4 of the World *Magic* Cup.* 
 

@@ -118,7 +118,7 @@ That's a lot of restrictions all at once. Let's see what the DCI had to say abou
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fireball" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Fireball"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Fireball" src="https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 It's clear that the speed of Vintage games was a serious problem. The DCI felt that the format was in a state of emergency and that immediate action was required. To make sure that the problem was solved, the DCI chose to restrict a lot of cards.
 
@@ -162,7 +162,7 @@ We can also use the restricted list to change the format by removing cards from 
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Grim Monolith" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grim+Monolith"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Enlightened Tutor" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Enlightened+Tutor"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Grim Monolith" src="https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Enlightened Tutor" src="https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### [Enlightened Tutor](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) is unrestricted.
 

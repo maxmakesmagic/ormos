@@ -176,7 +176,7 @@ At the basic level, you sacrifice all of your artifacts for their various trinke
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Second Sunrise" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Second+Sunrise"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Faith's Reward" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Faith%27s+Reward"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Second Sunrise" src="https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Faith's Reward" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Faith%27s+Reward"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 How do you generate enough mana to do all of this? [Lotus Bloom](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). The oddball card [Reshape](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) can turn any of your artifacts into a [Lotus Bloom](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) for only two mana—and then once the [Lotus Bloom](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) is in the [Second Sunrise](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) loop, you create three mana each time you Sunrise.
 
@@ -186,7 +186,7 @@ The win condition? You can kill your opponents via [Disciple of the Vault](https
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pyrite Spellbomb" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pyrite+Spellbomb"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Conjurer's Bauble" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Conjurer%27s+Bauble"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pyrite Spellbomb" src="https://i.ormos.uk/6b/22/6b22dbaf55657faf4b73d6a1c55a6f8acbcce6c64a91f8793d3115f5c7d08731.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Conjurer's Bauble" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Conjurer%27s+Bauble"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 If this all sounds extremely odd, you're certainly not wrong. It's not only a combo deck—which very often play counter to most games of **Magic**—but it's an exceedingly strange combo deck at that. And this basic description is only just the beginning—there are all kinds of tiny intricacies throughout the deck that are worth knowing.
 
@@ -208,7 +208,7 @@ The best ones by far are the single-mana ones that enter the battlefield untappe
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Chromatic Sphere" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chromatic+Sphere"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chromatic Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chromatic+Star"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Chromatic Sphere" src="https://i.ormos.uk/23/b4/23b44e7e2cd6c147b30cf0d053b0aa57eb74ad5523dc248167d7bbba61eb10f0.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Chromatic Star" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chromatic+Star"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Note that [Terrarion](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion) doesn't fit into this category. I'm actually not a big fan of the card in this deck. You often have to loop artifacts many times while [Second Sunrise](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise)-ing, and entering the battlefield tapped is a big blow, since you can't easily loop it unless you're [Reshape](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)-ing it away. And if you draw it as you're going off, it's often a dud. I might want one or two just to create enough one-drop density, but that's it.
 
@@ -228,7 +228,7 @@ In the end, even though it's four mana, I still want four [Faith's Reward](https
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Reshape" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reshape"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wargate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wargate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Reshape" src="https://i.ormos.uk/67/15/6715947d5071d0d2c03e81cd4d7b9cf8144f7f7705686f4c56d1e053a0981f35.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Wargate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wargate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 On that note, you need [Lotus Bloom](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)s to operate. While in the [old Extended build](/en/articles/event-coverage/2006/12-01-deck-tech-take-a-walk-on-the-sunny-side) I couldn't see playing fewer than four copies, after goldfishing this deck a little bit it can actually kill on turn three a scary amount of the time. That means suspending [Lotus Bloom](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) is a less viable option, so I don't want to draw a lot of them. You need three so you can find two via [Reshape](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) even if one is stuck in your hand, but I'm fine excluding the fourth.
 
@@ -248,7 +248,7 @@ Joe has quite the kill spread: [Disciple of the Vault](https://web.archive.org/w
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Disciple of the Vault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Disciple+of+the+Vault"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Grapeshot" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grapeshot"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Disciple of the Vault" src="https://i.ormos.uk/67/ab/67ab66e332d265eb9cbd11644914bae0d358752d2fafeb292e93fcd3ce9ecb7f.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Grapeshot" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grapeshot"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Combo deck win conditions often eat up space and are dead draws until the end. The fewer I can play, the better. One reason to have different options is to change up your threats to fight against hate, but I don't really feel a need to diversify in Game 1. Any of these options will be just fine.
 
@@ -399,7 +399,7 @@ The one card I think you will want to sideboard in reasonably often is [Dark Con
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pithing Needle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Pithing+Needle"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Echoing Truth" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Echoing+Truth"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Pithing Needle" src="https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Echoing Truth" src="https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The one [Grapeshot](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) should come in when you suspect they have a permanent answer for your Spellbombs—[Extirpate](https://web.archive.org/web/20120821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate), or similar—and you want to diversify your kill conditions.
 

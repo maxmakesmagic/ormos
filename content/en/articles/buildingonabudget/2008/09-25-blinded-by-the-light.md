@@ -99,7 +99,7 @@ I learn a lot from chatting with Peter. He plays **Magic** because he enjoys pla
 
 Peter gave me a call to tell me about his newest concoction a few weeks back. He regaled me with stories of 6/7 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wilt-Leaf+Cavaliers) and 4/4 [Soltari Priest](https://web.archive.org/web/20080925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest)s attacking for huge amounts of damage on turn four.
 
-<table><tbody><tr><td><div><div><img alt="Wilt-Leaf Cavaliers" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wilt-Leaf+Cavaliers"></div></div></td><td><div><div><img alt="Soltari Priest" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Soltari+Priest"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Wilt-Leaf Cavaliers" src="https://i.ormos.uk/5d/09/5d0917cc282770aeefecc1460df9caa0b5c0233b8253f692696d0a8f93a82274.jpg"></div></div></td><td><div><div><img alt="Soltari Priest" src="https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg"></div></div></td></tr></tbody></table>
 
 Once he had told me about the general layout of the deck, I was pretty disinterested.
 

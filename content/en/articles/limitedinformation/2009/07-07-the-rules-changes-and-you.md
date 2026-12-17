@@ -83,7 +83,7 @@ render_recovery:
 ---
 Yesterday, the front page featured Tim Willoughby's [***Magic** 2010* Prerelease Primer](https://web.archive.org/web/20090707000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/46). Even if you have been to a bunch of tournaments before, I would recommend reading Tim's article. In addition to a general overview of the Prerelease experience, he approaches the rules changes from a very clear, fundamentally sound way, which is something that we can all benefit from.
 
-![](http://wizards.com//mtg/images/daily/li/li46_2010.jpg)  
+![](https://i.ormos.uk/02/e9/02e98223773abd8ce1c161727b465ac0256b54dc9e4e0a366ea17611dc0bf4a9.jpg)  
 
 While everything that he wrote about is very important, there are a lot of additional things that you, as a competitively minded person, will want to keep in mind when you're playing in the Prerelease.
 
@@ -93,7 +93,7 @@ This shouldn't make that much of a difference for you.
 
 Just remember that the player who is going first chooses whether or not he or she is going to mulligan, then the player who is going second chooses whether or not he or she is going to mulligan. 
 
-![](http://wizards.com//mtg/images/daily/li/li46_cardBacks.jpg)  
+![](https://i.ormos.uk/e2/60/e2609dd89a1bbb203d0c307beae0d3aa750886bfdd7c574fa3e36d383307ef15.jpg)  
 
 If your opponent, on the play, chooses to mulligan, and you decide not to, you cannot then mulligan if your opponent decides to mulligan a second time. 
 
@@ -107,7 +107,7 @@ These are purely cosmetic changes should have no impact on your physical game pl
 
 While this (admittedly minor) rules change is more likely to be noticed in Constructed, this could definitely have some corner-case implications in Limited. 
 
-![](http://wizards.com//mtg/images/daily/li/li46_icyTapped.jpg)  
+![](https://i.ormos.uk/18/79/1879ffefa51d2f1279d99ec53dd0ddce6076c1fb47cf6627f01ac5afde8e5a07.jpg)  
 
 One example that comes to mind is if your opponent uses an [Icy Manipulator](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) to tap your [Mountain](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) on your upkeep, you will no longer be able to float that mana into your draw step to see if you can use it on an instant that you draw (like [Lightning Bolt](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)). It doesn't come up much, but it can certainly matter when it does.
 
@@ -115,7 +115,7 @@ One example that comes to mind is if your opponent uses an [Icy Manipulator](htt
 
 "The owner of a token (on the rare occasions the game needs to know who that is) is now the player under whose control it entered the battlefield rather than the player who controlled the effect that made the token."
 
-![](http://wizards.com//mtg/images/daily/li/li46_tokens.jpg)  
+![](https://i.ormos.uk/77/1d/771dfe5eda08889bb4f1552c494df2b078efef2b1090a02c11a9daf833ea0abf.jpg)  
 
 While I'm sure there are going to be corner cases where this is relevant, I can't think of a single time in my ten years of playing Limited where this would have mattered for me.
 
@@ -142,7 +142,7 @@ In my very first Limited PTQ Top 8, a *Mirrodin* / *Mirrodin* / *Mirrodin* Roche
 
 My opponent declared his blockers, and I could already see myself sailing through the Finals and flying to play in my first Pro Tour.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Awe+Strike"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Awe+Strike"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike"><img alt="" src="https://i.ormos.uk/fa/ff/faff0748d9a81f94ae18e2a2ab81b17d120892953eac98e05d3af16d64510af3.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike"><img alt="" src="https://i.ormos.uk/fa/ff/faff0748d9a81f94ae18e2a2ab81b17d120892953eac98e05d3af16d64510af3.jpg"></a></div></div></td></tr></tbody></table>
 
 Then he cast [Awe Strike](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike), the only card that could beat me in that situation, as he gained the life before he died from lethal damage.
 
@@ -194,7 +194,7 @@ Now it *can* save them both. It *can* also lead to both of them dying. Let's rev
 
 Your opponent orders Soldier first, Goblin second. You then activate your [Kabuto Moth](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) to give your Soldier +1/+2. If your opponent has nothing, then both of your creatures will live while your opponent's [Elvish Warrior](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) will die.
 
-![](http://wizards.com//mtg/images/daily/li/li46_gameState1.jpg)  
+![](https://i.ormos.uk/01/00/0100781b3de9614ea0d5d368098bf792b6f190d66b8c67e0d435e3d60586a5eb.jpg)  
 
 But if your opponent has a [Lightning Bolt](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) for your Soldier token, then both of your blocking creatures will die, while the [Elvish Warrior](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) will live.
 
@@ -214,7 +214,7 @@ Let's say that you have a 6/4 Capricious Efreet that's being blocked by a [Grizz
 
 Your opponent then casts [Healing Salve](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healing+Salve) (or similar) to prevent 3 damage to his [Grizzly Bears](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears).
 
-![](http://wizards.com//mtg/images/daily/li/li46_gameState2.jpg)  
+![](https://i.ormos.uk/63/b3/63b3a75d72245e7e3114e587a25eef2a971396f04a7ace309ada169a4ca59411.jpg)  
 
 In this situation you don't need to deal the 5 damage that you would have to deal to kill that creature; you need only assign what would be lethal damage. In this case, that's 2 points of damage, allowing you to kill the more threatening [Canyon Minotaur](https://web.archive.org/web/20090707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Minotaur) with the remaining 4 despite the way you ordered them.
 
@@ -222,7 +222,7 @@ Same thing with trample damage. Imagine your opponent is blocking your 4/2 with 
 
 The big damage "prevention" spell in M10 is Harm's Way, previewed in Tim's primer.
 
-![](http://wizards.com//mtg/images/daily/li/li46_gameState3.jpg)  
+![](https://i.ormos.uk/c8/1e/c81e59650798bd373c409190501c0986ce791c42497173930e1c61d859f57217.jpg)  
 
 What's Really Changing
 
@@ -234,7 +234,7 @@ Over the last couple of years we've been playing a lot of tribal and multicolore
 
 But that's not what ***Magic** 2010* is about. M10 is about good-old fashioned **Magic**, with two-color decks, maybe splashing a third It's going to be about removal spells, fatties and combat tricks. It's going to be about small combos, not about synergistic Esper decks. It's going to be about pro-white creatures and sky-reaching spiders holding off armies.
 
-![](http://wizards.com//mtg/images/daily/li/li46_bKnight.jpg)  
+![](https://i.ormos.uk/fb/2b/fb2b06cf7ddf9f921bfe4cacda15e3263798f3d99c454a7a1c62fb7138a3c20a.jpg)  
 
 In other words, it's going to be about the fundamentals.
 
@@ -248,4 +248,4 @@ There's no reason to sour someone else's experience just because he or she isn't
 
 Oh, and most importantly, have some fun! I know I will.
 
-[![](http://wizards.com//mtg/images/daily/ads/m10_Pre2.jpg)](https://web.archive.org/web/20090707000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
+[![](https://i.ormos.uk/89/6b/896b69a2cb04d57021a1a1aa4d1925cf42b6d6d16662b7ddd78dc149c464060c.jpg)](https://web.archive.org/web/20090707000000/https://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

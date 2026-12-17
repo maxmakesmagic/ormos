@@ -72,15 +72,15 @@ As you may be aware, *Phyrexia vs. The Coalition* was played at [Pro Tour–San 
 
 The action looked like this.
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/391_playing.jpg)
+![](https://i.ormos.uk/c3/74/c3745dd8fedbe33af9cc0e8e68a2bffb0b79000fb9ec3bf35a0165cf4a4510db.jpg)
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/391_allfour.jpg)
+![](https://i.ormos.uk/2a/eb/2aeb58f95b4dd1ca70d10222d6824233352f7f1018e71c269fc42c03a2e057a4.jpg)
 
 And the decks looked like this!
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/391_deck1cards.jpg)
+![](https://i.ormos.uk/ba/49/ba490dd79ba1f2a085e1c35ac064c5846821589633dfa005c74508872095ea58.jpg)
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/391_deck2cards.jpg)
+![](https://i.ormos.uk/5a/27/5a27d2745c42debc34fc33c95c9aa176a230a57a4b58c5a96fc425cd18ae42f0.jpg)
 
 And now here are the decklists in somewhat more readable form. These decks will hit your local stores on March 19, 2010 and carry an MSRP of $19.99.
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 0a42c4e1dda7a27dee952172387e0d0fc1378aa13412d0da419230df8dfa8a5e
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r2FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r2FeatureMatch)
 
   
 [Team France  
@@ -74,7 +74,7 @@ vs.
 Team South Africa  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFIcelandEstonia)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFIcelandEstonia)
 
   
 [Team Iceland  
@@ -84,7 +84,7 @@ Team South Africa
 
 It was the last round of the last pool of the day, and there was a lot on the line: the Czech team needed a win to advance to the Sunday playoffs, but team South Africa stood in their way. There were two main stories to the match. First, the story of the Czech team trying to sidestep [Burning Earth](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Earth) with their deck configuration. Second, the story of team captain Stanislav Cifka trying to play three matches at once.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r6_czech_sa.jpg)  
+![](https://i.ormos.uk/0e/e3/0ee3821e7846616cf852b0fb43dd0aeafdea8b4b331119cf15401e0e8625c8ef.jpg)  
 *The Czech Republic and South Africa, facing off.* 
 
 Let's get on to the games!
@@ -97,7 +97,7 @@ In Game 2, Leach played [Lifebane Zombie](https://web.archive.org/web/2013080300
 
 In Game 3, Janda stared at the seven card hand of three [Ethereal Armor](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Armor), [Avacyn's Pilgrim](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim), [Temple Garden](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden), [Breeding Pool](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool), and [Sunpetal Grove](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunpetal+Grove). After consulting with his team captain Stanislav Cifka, as he had been doing all match long, he decided to take a mulligan. He received a good hand featuring [Geist of Saint Traft](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) and an [Unflinching Courage](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unflinching+Courage), but Leach quickly got [Skirsdag High Priest](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+High+Priest) and a slew of other creatures. This meant that Janda could not profitably attack: If Janda would attack with his [Geist of Saint Traft](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), Leach would just chumpblock with [Doomed Traveler](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler) and get a 5/5 Demon for his troubles. Janda couldn't break through, and when Leach assembled [Blood Artist](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and [Cartel Aristocrat](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat), the game was over. "I don't think he has any answers to High Priest in his deck," Leach said afterward.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r6_sa.jpg)  
+![](https://i.ormos.uk/17/cb/17cb2d6bceef170edc84147ffac0df865c75629665b4e36a2c747b9c5faf471f.jpg)  
 *South Africa rises above the power of hexproof to take an early lead.* 
 
 First match to Team South Africa. Now let me tell you what happened in the second match, which happened simultaneously.
@@ -118,7 +118,7 @@ In Game 1, Cifka was trading his countermagic and removal spells one-for-one for
 
 While shuffling up for game 2, Cifka was coaching his teammates left and right. Cifka then presented the same sixty cards as in his first game and...wait, what? Yes, you read that correctly. Cifka was advising on both sides and forgot to sideboard for game 2!
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r6_czech1.jpg)  
+![](https://i.ormos.uk/ca/ae/caae92ce1305ef366f2ad108b19ed381d59409a69ddb255da6eeb480a19f5188.jpg)  
 *With so much coaching action, Cifka forgot to sideboard for his own match! Would it matter?* 
 
 It didn't matter; he won the second game anyway. Although it took him some time before he could destroy both parts of Wright's [Strangleroot Geist](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), Cifka had [Snapcaster Mage](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Augur of Bolas](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) to attack Wright's [Domri Rade](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade), and Cifka's card-advantage creatures gave him access to more [Doom Blade](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)s to clear the way. It took many turns before Cifka's low-powered creatures could close out the game, but he was holding a grip full of countermagic and removal spells and was never in any real danger. On to the deciding Game 3 it was.

@@ -81,7 +81,7 @@ M**agic** R&D went out to lunch last Friday to celebrate my induction into the 2
 
 ### What Makes a Charm?
 
-![Funeral Charm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Funeral+Charm)
+![Funeral Charm](https://i.ormos.uk/bc/5a/bc5aee63b694b37b515bd318f65258645a15eb9616282326f0cfa60ccbd68f05.jpg)
 
 Before *Shards of Alara*, **Magic** has had 25 charms. Each color has had four charms, and *Invasion* had five gold charms. Charms always have three different abilities, and you always get to choose one. They are always instants, and have always cost one or three mana until *Planar Chaos* had three two-mana charms ([Dawn Charm](https://web.archive.org/web/20080919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Charm), [Evolution Charm](https://web.archive.org/web/20080919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Charm), and [Fury Charm](https://web.archive.org/web/20080919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+Charm)). The three mana charms were all from *Invasion* and cost CDE (in R&D speak, that means one colored mana and its two allied colors of mana).
 

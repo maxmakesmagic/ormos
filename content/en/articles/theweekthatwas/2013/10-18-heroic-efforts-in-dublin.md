@@ -216,7 +216,7 @@ Zatlkaj will be on the other side of the feature matches for his next handful of
 
 Rounding out the Top 16 was Switzerland's Nico Bohny, who was looking to add a third Pro Tour Top 8 to his resume, which also includes a [Worlds Team Championship](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/events.aspx?x=mtgevent/worlds07/welcome) and a Grand Prix title in [Torino](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gptori06/welcome). If you are looking at some Standard deck that did well but isn't on anyone's radar, then look no further than this black-green monstrosity that featured [Lotleth Troll](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotleth+Troll); [Polukranos, World Eater](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater); [Scavenging Ooze](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze); and [Varolz, the Scar-Striped](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Varolz%2C+the+Scar-Striped). 
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpmil11/blog_qq_bohny.jpg)
+![](https://i.ormos.uk/62/5e/625e5e37d57291dd7d3643a754bbe9b3b5d239d49e78569f4929c34848dbb719.jpg)
 
 *“#16 – Nico Bohny*
 
@@ -402,9 +402,9 @@ If you missed all the action, here are some enduring images from the Pro Tour ta
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 

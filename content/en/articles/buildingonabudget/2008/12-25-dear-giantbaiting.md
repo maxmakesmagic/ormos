@@ -104,7 +104,7 @@ Love,
 
 *As I lean down to pick up the [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) I realize that it has fallen on top of another card on the floor. I pick up both cards and hold one in each hand. [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) wants me to play with its friend, too.* 
 
-![Bramblewood Paragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramblewood+Paragon)
+![Bramblewood Paragon](https://i.ormos.uk/ea/b1/eab13e4dbfb5a9130cfc8d36c8e05c0586f4b5d90ef3dba726c8701e32f5dd4e.jpg)
 
 Just let it sink in for a second. Yep, that's right, with [Bramblewood Paragon](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon), [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) puts two 5/5 creatures with trample and haste into play. That's a lot of damage, and anyone who knows me well knows that the only thing I love doing more than playing awkward midrange control decks with late-game combos is playing ridiculously fast aggressive decks.
 
@@ -112,7 +112,7 @@ Now what other cards should I put in here? I'm playing with [Bramblewood Paragon
 
 ### The One-Drops
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 Most decks don't have the luxury of playing more than eight one casting cost creatures because they won't have much clout later on in the game and they'll weaken late game topdecking. A deck like this is special, though; [Obsidian Battle-Axe](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obsidian+Battle-Axe) makes my opponent's [Wrath of God](https://web.archive.org/web/20081225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wrath%2Bof%2BGod) effects a lot less impressive. I can draw any creature, play it, equip it, and bash for a significant amount of damage that very same turn. A deck like this can try to maximize its aggressive draws by playing at least twelve one-drops. Even when unequipped, my one-drops can conspire [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting).
 
@@ -138,7 +138,7 @@ Normally a good aggressive deck has anywhere from eight to sixteen two-cost card
 
 Usually when you're building a good aggressive deck you don't want more than eight cards that cost three mana. The reason I can get away with playing sixteen three-drops is the same reason I can get away with playing so few two-drops; [Llanowar Elves](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Boreal Druid](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) allow me to accelerate into some these cards with relative ease.
 
-![Obsidian Battle-Axe](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obsidian+Battle-Axe)
+![Obsidian Battle-Axe](https://i.ormos.uk/7d/f9/7df9e36d0b125a89c08b6f80c6f9a3b282b1c56e065e432a9764e2b168db2bb1.jpg)
 
 [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting), oh how I love thee. This card will enable a lot of turn-four kills with a deck like this and I'm pretty sure that's good enough for the pro tour, let alone the casual room. It's important to note that it isn't wise to just play a turn-two [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) because you played a mana accelerator on your first turn. [Giantbaiting](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting)s should be held until you can conspire them, preferably with a [Bramblewood Paragon](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) in play, unless you are swinging for lethal damage.
 
@@ -291,7 +291,7 @@ Dating Baiting 2, The Field 0
 
 In my third match, I win the play and see a no-land hand. I go to six and see another no-land hand. I go to five and, you guessed it, see another no-land hand. I get to keep a four-card hand with [Forest](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), Paragon, [Imperious Perfect](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect), Paragon. I miss my second land drop on turn two and get to play my first Paragon on turn three. At this point my opponent has played a [Thornbite Staff](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornbite+Staff), and I know I'm in trouble. He [Incinerate](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)s my Paragon and plays a Mogg War-Marshal. I get to play my Paragon, and he just passes the turn back. I play my Perfect and pass. He plays a [Lightning Crafter](https://web.archive.org/web/20081225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Crafter) and puts me in an awkward place. I don't draw the Perfect and concede to a machine gun that my deck just can't handle. Even if I had seven cards, I don't think I would have been able to handle a deck like this.
 
-<table><tbody><tr><td><div><div><img alt="Thornbite Staff" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thornbite+Staff"></div></div></td><td><div><div><img alt="Lightning Crafter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Crafter"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Thornbite Staff" src="https://i.ormos.uk/b4/4b/b44bb945df65dbbe34033edee2ae07effae253c77ed1d9945f4076254ea0318b.jpg"></div></div></td><td><div><div><img alt="Lightning Crafter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Crafter"></div></div></td></tr></tbody></table>
 
 Dating Baiting 2, The Field 1
 
@@ -370,7 +370,7 @@ After getting my feet wet with the deck I started noticing some things that coul
 
   
 
-<table><tbody><tr><td><div><div><img alt="Nettle Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nettle+Sentinel"></div></div></td><td><div><div><img alt="Treetop Village" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Treetop+Village"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Nettle Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nettle+Sentinel"></div></div></td><td><div><div><img alt="Treetop Village" src="https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg"></div></div></td></tr></tbody></table>
 
 I'd like to thank Bill Stark for coming up with the original Elfball deck. It's a lot different than this deck looks now, but if it weren't for my love affair with that archetype, I probably wouldn't have built this deck.
 

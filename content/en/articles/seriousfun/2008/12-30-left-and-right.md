@@ -132,7 +132,7 @@ I used a blue-black-red snow deck in honor of Grixis Week (although truthfully, 
 
 To my right was Laura, running a gigantic pile of Naya cards she wanted to try. She'd been working on the deck before the game, and rather than hold things up trying to cut it down to 60 cards, she just added enough lands to make it run and called it a deck. She did, however, put serious thought into her mana base. That, or world domination. It's hard to tell from these scribblings:
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_math.jpg)  
+![](https://i.ormos.uk/95/e8/95e885fd4b3892c10b3e47e8dc1714d597e08109b099c08b42447c90abf5b1cb.jpg)  
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Vengeant)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant)
 
@@ -144,7 +144,7 @@ This prompted a discussion about how the "Attack Left" rule applied to planeswal
 
 On Matt's next turn, things got worse when Ajani gained a partner in [Chandra Nalaar](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), who pinged Laura for 1. Ajani kept busy by locking down Dave's lone [Island](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), as indicated by a handy bottlecap reminder.
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_grave1.jpg)  
+![](https://i.ormos.uk/57/3f/573f54d2e807686dc309947b6acd43ab244752a4f59d8b98548e23678db8ad13.jpg)  
 
 After a few turns of this, things were looking grim.
 
@@ -164,7 +164,7 @@ Laura and I both built up our creatures, but it didn't matter much. When the tim
 
 Matt technically won the game, but I think we all know who the real winners were.
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_pw3.jpg)  
+![](https://i.ormos.uk/c7/3b/c73bf077d7a337a1a98ae37bf65764109ba24f0a0584b69322e08bf2a9864d77.jpg)  
 
 So, there was lesson one about this format: if one player's deck is stronger than the others, that player is at a huge advantage in this format. If this had been Free-for-All, it would have been really hard for Matt to defend Ajani and Chandra against all three of us. But because it was Attack Left, and Dave had no offense to speak of, Matt had a free pass to build up to total ridiculousness.
 
@@ -328,7 +328,7 @@ Matt, by the way, turned out to be playing green-blue—a man after my own heart
 
 Laura managed a turn-three [Taurean Mauler](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler) off of three different *Lorwyn* duals.
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_mauler.jpg)  
+![](https://i.ormos.uk/7a/f3/7af385f82781f08e5e58d75dafd464c43df2187cb9dbe69e7d7e78fe71751592.jpg)  
 
 The Mauler got hit by [Snakeform](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snakeform) when it attacked Matt, leaving it as a 1/1 with two +1/+1 counters—not actually that small, but small enough for a blocker to trade with it. My Canonist also died, to [Nameless Inversion](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) from Laura.
 
@@ -336,19 +336,19 @@ After playing down a few unremarkable Ogres, Dave played [Seizan, Perverter of T
 
 ...and that went double when Matt plunked down [Rites of Flourishing](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing). I love that card! "No more mana-screw," it says. "No more waiting for your big spells. No more running out of things to do. Let's go nuts!"
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seizan%2C+Perverter+of+Truth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Rites+of+Flourishing"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth"><img alt="" src="https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing"><img alt="" src="https://i.ormos.uk/55/98/5598ec6a8dbd42f742b4dd5d9f5eadffb8af8d935b1177b27a61be2c390aa808.jpg"></a></div></div></td></tr></tbody></table>
 
 That meant that Laura's fifth turn was even more eventful than Dave's.
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_king1.jpg)  
+![](https://i.ormos.uk/f2/47/f247a676f20bc3eb3f292509d2eccb7983a6a3c565301fceab06485221898db2.jpg)  
 
 Eventually Matt played a second [Rites of Flourishing](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing), along with an [Overbeing of Myth](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overbeing+of+Myth), so now everybody was drawing *five* cards a turn, playing three lands, and losing 2 life—except for Matt, who was drawing six cards. Nuts!
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_draw.jpg)  
+![](https://i.ormos.uk/fe/14/fe1484eaae08734dc6ef7cbfeed115e677d74c67cd3b8d2aac0a917f7f29f53e.jpg)  
 
 As you can see from that photo, the life totals were getting perilously low at this point. Even though there hadn't been many attacks—Laura's huge team had kept me back, which kept Dave back, which kept Matt back—[Seizan](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan) was exacting the price for his card-drawing assistance.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
+[![](https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)
 
 I managed to play a second [Ethersworn Canonist](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist), [Sphinx Sovereign](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+Sovereign), and [Master of Etherium](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Etherium), but Laura killed them all with a [Nameless Inversion](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) for the Canonist (again) and two changelings to destroy my heavy hitters, thanks to [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King). At this point Laura's board featured [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King), [Mad Auntie](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mad+Auntie), [Merrow Reejerey](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey), and [Sunrise Sovereign](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunrise+Sovereign) backing up [War-Spike Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Spike+Changeling) and [Amoeboid Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling). We noted that Laura could use [Amoeboid Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) to mess with Dave's Ogre / Demon dynamics, but it never happened, probably because [Amoeboid Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling) was a 6/6 trampler with better things to do.
 
@@ -360,11 +360,11 @@ I was sorry to see him—and his [Rites of Flourishing](https://web.archive.org/
 
 Meanwhile, Dave had pounded on me some after Laura killed my big creatures. He had enough Demons and Ogres to kill me as soon as I passed the turn. So, on my upkeep, I tapped [Scourglass](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourglass), going from this...
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_scour1.jpg)  
+![](https://i.ormos.uk/ab/bc/abbc4f1ad737cd0a620e8fda7835f8456e306c069b63403b5d08c4c1cd94fb1b.jpg)  
 
 ...to this:
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_scour2.jpg)  
+![](https://i.ormos.uk/df/0e/df0e21c64ee6a26a4ad921adec8a64e7cef14aac67f23462087ab5e1392b83cc.jpg)  
 
 I hadn't touched a single permanent of my own, but I'd taken out everybody else's creatures, with one notable exception: [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King), it turns out, is an artifact.
 
@@ -372,25 +372,25 @@ I hadn't touched a single permanent of my own, but I'd taken out everybody else'
 
 This, predictably, did not make Laura happy.
 
-![The shirt now seems inappropriate.](http://wizards.com//mtg/images/daily/sf/sf9_unhappy.jpg)  
+![The shirt now seems inappropriate.](https://i.ormos.uk/46/a8/46a872ee50fffce270fd2d5e3d7aa22803f952c3c940134a4c66fcc9cd7ff243.jpg)  
 
 Dave got back in the game quickly with a [Sootstoke Kindler](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootstoke+Kindler) and [Oni of Wild Places](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oni+of+Wild+Places), getting back a [Blood Speaker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Speaker) that had died to [Scourglass](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourglass). He didn't attack, despite the Oni having haste, for fear of [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King). He then passed the turn to Laura, who got her revenge on me when she drew [Shapesharer](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapesharer).
 
 [Shapesharer](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapesharer)'s [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) trigger let her kill one [Tidehollow Sculler](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidehollow+Sculler)...
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_sculler1.jpg)  
+![](https://i.ormos.uk/10/ba/10ba769dc46ccf0005511901c384c9fe865a132d843d07f566f1f7a1e8b0a750.jpg)  
 
 ...getting her [Nameless Inversion](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion) back to kill the other Sculler...
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_sculler2.jpg)  
+![](https://i.ormos.uk/ad/b1/adb1f58c676aa9ccd6838d49da52f3562c133ac798ef21677afe5291d5f508b6.jpg)  
 
 ...getting her [Avian Changeling](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avian+Changeling) back to trigger [Reaper King](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) again...
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_sculler3.jpg)  
+![](https://i.ormos.uk/32/91/3291e16f15e9f4de0a32967af0d5a76936e6429be589eb5464bcb01ad2637572.jpg)  
 
 ...and kill Tezzeret, just for good measure. One good turn deserves another, I suppose.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+the+Defiler)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler)
+[![](https://i.ormos.uk/b1/2b/b12b32bc5a2e79bc44c0c2613bac57dedf4b3b671ddad513534674c956447612.jpg)](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler)
 
 That pretty much wiped me out, but I was in trouble anyway. Remember how Dave returned [Blood Speaker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Speaker) to his hand? He played that, plus a [Scourge of Numai](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Numai) for good measure. Then all he had to do was weather an attack from Laura and, on his next upkeep, sacrifice [Blood Speaker](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Speaker) to search up [Rakdos the Defiler](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+the+Defiler), who is, of course, a Demon.
 
@@ -402,11 +402,11 @@ Now it was just Dave and Laura. But Laura didn't have a Scarecrow in hand to kil
 
 It didn't look like Dave had quite enough damage to finish the job... and then he played [Torrent of Souls](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls) (!), getting back a [Gutwrencher Oni](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni) that had died to [Scourglass](https://web.archive.org/web/20081230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourglass).
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_torrent.jpg)  
+![](https://i.ormos.uk/10/21/1021be432960cf870318c8c3780c3f2935fff04e7b810c9d4d442db3e41770f8.jpg)  
 
 Dave attacked Laura with every single one of his creatures, at the cost of all but two of his lands.
 
-![](http://wizards.com//mtg/images/daily/sf/sf9_team.jpg)  
+![](https://i.ormos.uk/fa/69/fa69b94225ad0e858ee91d0e8762934dd8570fce483b81d209e70216d4a2c56c.jpg)  
 
 The game belonged to Dave—and Ogredrive! Maybe it's not such a bad deck after all. I think I'll spice it up a little, swap out some of the weaker Ogres, and keep it around.
 

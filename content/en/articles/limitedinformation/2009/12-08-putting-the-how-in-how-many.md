@@ -83,19 +83,19 @@ render_recovery:
 ---
 If you are playing in the Top 8 of an event, or in a **Magic Online** queue, then there are always going to be eight players in your draft. But not all drafts have exactly eight players.
 
-![](http://wizards.com//mtg/images/daily/li/li68_8.jpg)  
+![](https://i.ormos.uk/c5/6b/c56b5ddc0a0d610fb3b9b622885582327bd5f01d1eba3ec5cbec31fc2e956533.jpg)  
 
 If thirteen players show up to your local Tuesday night draft, then your store probably isn't going to tell five people that they can't draft. Instead, you are probably going to have a six-person pod and a seven-person pod. 
 
-![](http://wizards.com//mtg/images/daily/li/li68_7.jpg)  
+![](https://i.ormos.uk/76/16/7616eb7a750892b5f4820053bb3f93d551c8b62dea1859c441d6214fe26043e0.jpg)  
 
 While being in a seven-person pod or a nine-person pod won't be a dramatically different drafting experience from the one you would have had with eight players, you will still have slightly different things to consider when you look at your packs.
 
-![](http://wizards.com//mtg/images/daily/li/li68_5.jpg)  
+![](https://i.ormos.uk/b8/af/b8af300d369e541dc8e7cfae693bfcaf5dc91e8882ae49eb1b73746b8cadd1ec.jpg)  
 
 However, if you are drafting in a five- or a ten-player pod, some of your strategic decisions will be dramatically different than they would have been if you had been in an eight-person pod.
 
-![](http://wizards.com//mtg/images/daily/li/li68_10.jpg)  
+![](https://i.ormos.uk/bf/c4/bfc4eee7d0dfedd5fb61ba9f4716ff3f9ec56d2075f683fd9b27eb2a620b1780.jpg)  
 
 So how should your draft strategies change if there are more or fewer than eight players in your draft?
 
@@ -107,7 +107,7 @@ When you're playing in an eight-person draft and you open up a pack that's chock
 
 For example, if the pack had four playable black cards when you passed it and none when it came back to you, then there are probably a good number of drafters at your table in black. If there was one really good blue card in the pack when you passed it and it made its way all the way back to you, then blue is probably being criminally underdrafted.
 
-![](http://wizards.com//mtg/images/daily/li/li68_cardTopsBacks.jpg)  
+![](https://i.ormos.uk/f3/fb/f3fbb64d645313c5ae0a0174e83628e9d3f9d47d83dfcf42135c9637114a62d6.jpg)  
 
 In a nine-plus-person draft, it becomes more difficult to learn anything from seeing what you get back out of a pack. Unless there are a ton of playable cards in your pack, then you probably won't be seeing anything of note the second time the pack comes around. And even if you do, there are so many players in the draft that it will be quite difficult to get an accurate read on the table from seeing one notable card that made its way back to you. Not only that, but even if you are able to learn something of substance about the table, that knowledge will pale in comparison with whatever knowledge you can glean about your immediate neighbors in a large draft.
 
@@ -123,7 +123,7 @@ How Fast?
 
 In general, decks tend to get weaker the fewer players are in the draft, with the average strength probably capping out somewhere around nine or ten players.
 
-![](http://wizards.com//mtg/images/daily/li/li68_howFast.jpg)  
+![](https://i.ormos.uk/a2/d8/a2d8877053987b511b43a4fc353fdfcb1c5edfd450c7db5d025045ab145ae0ff.jpg)  
 
 In drafts with very few players (five or fewer), decks tend to become noticeably weaker and slower than they would be in a draft with eight players. There simply aren't enough packs opened for people to be able to regularly construct the high-powered decks that you become accustomed to in eight-player drafts.
 
@@ -139,23 +139,23 @@ What Gets Better, What Gets Worse?
 
 If you are looking to draft a deck that takes advantage of having large quantities of cards that are of little value outside of the deck that you are drafting, then you are going to be hard pressed to put your deck together in a small draft. If you were trying to put together a mill deck in a five-person draft, you're going to have a hard time unless the perfect set of packs get opened.
 
-![](http://wizards.com//mtg/images/daily/li/li68_allyTops.jpg)  
+![](https://i.ormos.uk/19/a2/19a2812bea5601da7f6f3d8156e57e02f9b794fb3daa24f48bf7561cc4ce5400.jpg)  
 
 So while, say, a mono-red deck can be an extremely powerful force in an eight-person draft, if there are only five people at your table you're going to have a lot of trouble getting together 22 playable red cards no matter how hard you try. By the same token, the smaller your draft, the weaker Allies become. Fewer chances to open Allies means that you probably aren't going to be making your [Oran-Rief Survivalist](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oran-Rief+Survivalist)s huge anytime soon.
 
 But if you're in a really big draft (nine plus players), you're going to have some of the best opportunities of your life to draft a really gimmicky deck.
 
-![](http://wizards.com//mtg/images/daily/li/li68_tome.jpg)  
+![](https://i.ormos.uk/14/d2/14d2e81143e72bf518451bbaa49efde70ebbf7491b3a673bf01f00a265828621.jpg)  
 
 In a ten-person ***Magic** 2010* draft, you would be in an excellent position to draft a [Tome Scour](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+Scour) mill deck. Heck, if I were doing a twelve-person M10 draft, I would probably first-pick a [Megrim](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim), confident in my ability to pick up another [Megrim](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) (or two) allowing me to kill my opponents with Burning Inquiries.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Megrim"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Burning+Inquiry"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim"><img alt="" src="https://i.ormos.uk/77/23/7723b85d72dbf90239aaab280fbdac7d8aeaafb640bae58f84a2b254abb9a37c.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Inquiry"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Burning+Inquiry"></a></div></div></td></tr></tbody></table>
 
 If you are in a very large draft, be on the lookout for wacky things. You could very well be able to pull them off.
 
 Hate Drafting
 
-![](http://wizards.com//mtg/images/daily/li/li68_twin.jpg)
+![](https://i.ormos.uk/27/39/273920cbc880a715295add9f37c1e92134671c600880d6ae42c2f30151056ba2.jpg)
 
 For more on hate drafting in eight-person drafts, check out [this article](https://web.archive.org/web/20091208000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ss8) by Steve's evil twin.
 
@@ -189,11 +189,11 @@ Because you have an immense amount of knowledge about the decks that your oppone
 
 Didn't see any bounce spells or many removal spells in the draft? Suddenly those creature enchantments become pretty attractive. Did it seem like most of the people in your draft were going to be playing three colors? Well, your opponents should get ready to [spread 'em](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=spread+%27em).
 
-![](http://wizards.com//mtg/images/daily/li/li68_seasArt.jpg)  
+![](https://i.ormos.uk/be/9d/be9d8fc6198cc2718099f9f9e721a867ea5de8b740131d332da9fe9f75d70ee4.jpg)  
 
 Heck, you might even want to pick up a [Trapfinder's Trick](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trapfinder%27s+Trick) if you noticed that a bunch of [Pitfall Trap](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitfall+Trap)s and [Whiplash Trap](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whiplash+Trap)s went to the player to your left. And if you passed a couple of [Hedron Crab](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Crab)s you're going to want pick up that [Quest for Ancient Secrets](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ancient+Secrets).
 
-![](http://wizards.com//mtg/images/daily/li/li68_deadliestCatch.jpg)  
+![](https://i.ormos.uk/da/b5/dab5edf27b5e487fa05a375968648f86c1788ab7956bd8e2dba17d7ea87ed5ef.jpg)  
 
 By the same logic, if you passed a couple of [Seismic Shudder](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Shudder)s, you're going to want to look for creatures with at least 2 toughness whenever possible. If you passed a bunch of [Tajuru Archer](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tajuru+Archer)s, you're going to want to keep your creatures on the ground. If you passed some [Kor Sanctifiers](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Sanctifiers), you're going to want to stay away from those [Zektar Shrine Expedition](https://web.archive.org/web/20091208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zektar+Shrine+Expedition)s.
 

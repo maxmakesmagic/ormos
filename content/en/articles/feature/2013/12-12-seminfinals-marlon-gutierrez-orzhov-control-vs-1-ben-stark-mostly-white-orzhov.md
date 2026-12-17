@@ -70,7 +70,7 @@ Needless to say, the [Blood Barons](https://web.archive.org/web/20131212000000/h
 
 Gutierrez led with a first-turn [Thoughtseize](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), disposing Stark of [Xathrid Necromancer](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) and leaving him with [Imposing Sovereign](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imposing+Sovereign), [Boros Elite](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite), [Godless Shrine](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine), and three Plains. Stark led with his one mana creature, and then added the Sovereign to his board on the next turn, unable to attack with [Boros Elite](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite) due to Gutierrez's untapped [Mutavault](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault).
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/sf_gutierrez.jpg)
+![](https://i.ormos.uk/ef/22/ef22a1abd438625fb1a5160dce02051f54d3061fefc5b2c9481b6d991884d5cd.jpg)
 
   
 *Marlon Gutierrez* 
@@ -83,7 +83,7 @@ Eventually, Gutierrez reached five mana, and [Blood Baron of Vizkopa](https://we
 
 Gutierrez again led with [Thoughtseize](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the second game, seeing a hand of Banisher Preist, [Orzhov Charm](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm), [Precinct Captain](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain), [Dark Betrayal](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), and two [Mutavault](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s. He chose to discard Stark's [Dark Betrayal](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal), leaving Stark to cast [Daring Skyjek](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Skyjek) from off the top on the next turn. [Devour Flesh](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devour+Flesh) immediately disposed of the 3/1 creature, and Stark replaced it with [Precinct Captain](https://web.archive.org/web/20131212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) on the next turn.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/sf_stark.jpg)
+![](https://i.ormos.uk/dd/83/dd8354c6fcf5c60bc5c1de557df334bd4370088e40e204f9e3e279b739938b67.jpg)
 
   
 *No. 1 Ranked Player Ben Stark* 

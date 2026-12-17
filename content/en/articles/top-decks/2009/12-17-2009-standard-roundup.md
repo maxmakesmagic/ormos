@@ -91,7 +91,7 @@ render_recovery:
 ---
 This is the part where I usually post the breakdown of all the States (or Regionals, or the PTQs of the week) with different icons, blue and white boxes ... stuff like that. But in this case, it would be either too boring or just plain depressing. (Two large tournaments held elsewhere recently tell a slightly different story ... but we'll get to that.)
 
-![](http://wizards.com//mtg/images/daily/td/td69_thrinaxNo1.jpg)  
+![](https://i.ormos.uk/74/ad/74ad22b4960e61d1ff2c35b1aa95d7a39027d31adf81a505c4800c3462ce3714.jpg)  
 
 What you *would have* seen (had I gone through with posting the tallies that I took the time to count up, and am now shielding you from) is a line of Jund decks so long that it would not have been easily containable on a single line of digital space ... Something like 73 Jund Top 8 appearances with a dozen first-place showings ... and that is just reading 24 of 50 possible U.S. tournaments!
 
@@ -162,7 +162,7 @@ So to make a long story short, Jund is still the deck to beat, and more populous
 
 A question that you might not be asking yourself yet, but that will make a lot of sense when you start to think about it, is how the Jund v. Jund match-up goes.
 
-![](http://wizards.com//mtg/images/daily/td/td69_leechSlice.jpg)  
+![](https://i.ormos.uk/f3/24/f3248df8f6effde66386bc396226d0ded9bdb2593bce751127f8f9fbe59bcbbd.jpg)  
 
 There has been some talk about cutting [Putrid Leech](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Leech), playing [Rampant Growth](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) or even [Borderland Ranger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger) in its stead, and lifting the curve to accommodate [Siege-Gang Commander](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander).
 
@@ -174,7 +174,7 @@ My personal opinion is that [Blightning](https://web.archive.org/web/20091217000
 
 What ends up happening when one player hits the other with multiple [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s (which is what a successful mirror outing often comes down to) is that the player on the receiving end of the [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) beating ends up wasting like seven mana over the course of the game. He or she sits there with three or four (or sometimes more) mana available, but not enough to play that last expensive card in hand (which itself may be the victim of a future [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)). So a land that is discarded relatively early becomes the harbinger of highly inefficient mana usage sometime in the future.
 
-![](http://wizards.com//mtg/images/daily/td/td69_bbElfInto.jpg)  
+![](https://i.ormos.uk/a5/81/a5818fb2733a5b99547bfc883dca19d7ca7a89e12628f796130c235bf0503a4e.jpg)  
 
 Or in some games, players will have the [Terminate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), have the [Maelstrom Pulse](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse), have Bloodbraid Elves turning over [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)s and [Terminate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)s and [Maelstrom Pulse](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse)s, and one or both will be playing off the top. This is where a deck like Sean McKeown's second place version from New York looks good.
 
@@ -245,11 +245,11 @@ Or in some games, players will have the [Terminate](https://web.archive.org/web/
 
 Sean went through a pair of decorated local Pros on his way to the Finals—Adam Levitt and former New York State Champion Jim Davis, both with Jund—before Tom Visconti's [Sedraxis Specter](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter) deck took him out in the Finals.
 
-![](http://wizards.com//mtg/images/daily/td/td69_masterSlice.jpg)  
+![](https://i.ormos.uk/e5/88/e588ff6d2e4f3d9e0ba6530309830f2fc91232904f52511f7351161cb3dc1e26.jpg)  
 
 Sean templated between two and four cards depending on how you want to think about it, but they were highly effective in the mirror. One card was that main-deck [Mind Rot](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot). It gave him a fifth [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning), and a fifth potential [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) to flip off the [Bloodbraid Elf](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) in the mirror. He also played an extra land (see above) ... which he could play straight to the battlefield in the position that he was coming off the top (rather than having a relatively expensive card lost to an opposing [Blightning](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning)). And he played two copies of [Master of the Wild Hunt](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt) in the main. This is a card that might not immediately seem gangbusters in the mirror, but is pretty effective. It is faster than [Siege-Gang Commander](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) heads up, and is a relevant defensive measure against every threat in the opposing Jund deck's starting 60. It sticks around, can show up off a [Bituminous Blast](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast), and in lucky cases, can act as a source of recurring card advantage.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+the+Wild+Hunt"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Siege-Gang+Commander"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Wild+Hunt"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Master+of+the+Wild+Hunt"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander"><img alt="" src="https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg"></a></div></div></td></tr></tbody></table>
 
 Tom's [Sedraxis Specter](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter) deck proved an effective foil to traditional (or even slightly modified) Jund decks. Sean's mana did not come out in his match against Tom, and Tom capitalized mercilessly. The defining element is of course that four-pack of [Sedraxis Specter](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter)s, and they twist his configuration quite a bit afield of the expected Jund deck.
 
@@ -338,11 +338,11 @@ Here is a deck with as many game plans as it has cards:
 
 You can almost force a full card run-down here.
 
-![](http://wizards.com//mtg/images/daily/td/td69_openTheSlice.jpg)  
+![](https://i.ormos.uk/7f/b0/7fb04d5e22758cc943d5cd0a5bbbb64bbf2b3d4a5ab8d6597c8fc8a8e18ab151.jpg)  
 
 There is a full eight-pack of artifact creatures that cycle for one mana—[Architects of Will](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Architects+of+Will) and [Glassdust Hulk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassdust+Hulk)—to smooth out draws and ensure action from turn one. These cards of course have tremendous potential synergy with [Open the Vaults](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults)! You can cycle Cycle CYCLE into an [Open the Vaults](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults), simultaneously helping to get yourself to six mana and fueling your Open with a fair number of bodies. Of these, [Glassdust Hulk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassdust+Hulk) is actually a real threat; what happens if you have a [Glassdust Hulk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glassdust+Hulk) on the battlefield already when you run out an [Open the Vaults](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Open+the+Vaults)? It might accidentally kill the opponent on the spot! (It's not like blocking is an option.)
 
-![](http://wizards.com//mtg/images/daily/td/td69_3Cards1.jpg)  
+![](https://i.ormos.uk/48/e9/48e97c9cc96cbe7064e0c391e651a878ee758d71b2595b4543c1df0ee0821430.jpg)  
 
 One of the cards that made a lot of rain at the [World Championships](https://web.archive.org/web/20091217000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome) was [Great Sable Stag](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Sable+Stag) ... Jacob played a two-mana creature with protection from [Bloodbraid Elf](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf), [Terminate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate), and [Lightning Bolt](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) (and [Morphling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) knows what else) in the form of [Vedalken Outlander](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Outlander) (did we mention [Sprouting Thrinax](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax)?).
 
@@ -435,7 +435,7 @@ Like Conley Woods at Worlds, you too, can play a third turn [Violent Ultimatum](
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/td/td69_cobraSplash.jpg)  
+![](https://i.ormos.uk/12/c0/12c0bd79d673d7098ed154c466a00e6177dffc4326e460ee9041b9bd2aef6468.jpg)  
 
 The excitement of Magical Christmas Land is largely linked to the explosive potential of [Lotus Cobra](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra). Uninhibited, it can blow up all of the opponent's lands on turn three, and with the semi-transformative sideboard including two [Island](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, the deck can go [Cruel Ultimatum](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) in the alternative (because you can never have too many Ultimatums in Magical Christmas Land). The power level of this variation is much higher than the typical (or even [Sedraxis Specter](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedraxis+Specter)–enabled) Jund decks, though it does not play according to typical Jund parameters. Instead, look for this deck to make sweeping plays along the lines of [Caldera Hellion](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caldera+Hellion) blowing up any and all, or [Goblin Ruinblaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Ruinblaster) and even [Mold Shambler](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mold+Shambler) mana-screwing the opponent into conceding to, you know, the Magical Christmas Land *destruction.*
 
@@ -447,7 +447,7 @@ Last week we talked about some $5,000 tournaments around the country, including 
 
 Philadelphia
 
-![](http://wizards.com//mtg/images/daily/td/td69_chart1.jpg)  
+![](https://i.ormos.uk/9d/07/9d07329a15477a9683520ee1e7e3a8bec731e7132a8ba1d3d38023a3ee198fe5.jpg)  
 
 Once again, Jund was the victor, but we got to see a smattering of different decks along the way. Here are two very different looks at Mono-White (besides the third deck, reminiscent of the Top 8 of the World Championships):
 
@@ -522,7 +522,7 @@ Sixteen lands only! (Only eight of which produce mana!)
 
 This deck is long on highly efficient attackers, from the [Elite Vanguard](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) on one, through about a million sick twos, to ... is that ... is that really *[Kor Hookmaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Hookmaster)?*
 
-![](http://wizards.com//mtg/images/daily/td/td69_3Cards2.jpg)  
+![](https://i.ormos.uk/4d/bf/4dbfa2af7b36a9f617a4bcdb91e95bcf6d268fdb9f6d136167cec78bf9d3aa19.jpg)  
 
 Is that creature really worth three mana in a strategy as tight as this one?
 
@@ -609,7 +609,7 @@ I actually love this sit-there.
 
 It can win with [Baneslayer Angel](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), as can any of the [Baneslayer Angel](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) decks.
 
-![](http://wizards.com//mtg/images/daily/td/td69_sovSlice.jpg)  
+![](https://i.ormos.uk/35/38/35386682b64c52f7114b7d93cb297377530bd3e7749a7c5d178cbff096b6f4c9.jpg)  
 
 However, it can also just sit and gain a million life with [Wall of Reverence](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Reverence) (and [Baneslayer Angel](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) of course), and eventually win with [Felidar Sovereign](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Sovereign). The Sovereign is actually inexorable; in a long game it will come back and Back and BACK thanks to [Emeria, the Sky Ruin](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria%2C+the+Sky+Ruin), and the opponent's day will be well and truly ruined. Not only was said opponent completely unable to breach a line of high toughness harriers, but he or she died not honorably, skewered upon the slings and arrows of the red zone, but to the text box on [Felidar Sovereign](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felidar+Sovereign).
 
@@ -619,7 +619,7 @@ I don't know if I am 100% down with [Devout Lightcaster](https://web.archive.org
 
 St. Louis
 
-![](http://wizards.com//mtg/images/daily/td/td69_chart2.jpg)  
+![](https://i.ormos.uk/e8/27/e827beb90d5ea4ba48def944fe6885757273bdac5de09964110570b0d590289f.jpg)  
 
 <section class="archive-deck" data-deck id="richard_waynes_red_deck_wins">
 <h2>Richard Wayne's Red Deck Wins</h2>
@@ -678,7 +678,7 @@ St. Louis
 </section>
 
   
-![](http://wizards.com//mtg/images/daily/td/td69_quenchSlice.jpg)  
+![](https://i.ormos.uk/76/f0/76f0950755e09debfbd52d833f4965355ac6142211d448099216dbabc23773bd.jpg)  
 
 The popularity of Jund and the relative unpopularity of [Island](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) has made [Quenchable Fire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quenchable+Fire) a playable—even main-deck playable—card. Essentially it is four mana for 6 damage, more expectation against a Jund player than one of the innumerable possible [Blistering Firecat](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat)s in the format.
 
@@ -848,7 +848,7 @@ The rest of this deck is remarkably straightforward. The eight-pack of fetch lan
 
 No one is surprised to have two Jund decks in the Top 8 (except, maybe, that there are *only* two), but two identical Grixis control decks? That is a story!
 
-![](http://wizards.com//mtg/images/daily/td/td69_sorinSlice.jpg)  
+![](https://i.ormos.uk/4b/b7/4bb70d04415edb14a5d26e1b20c7f848a7fef9aa5991869fe0cc67dd23d8f341.jpg)  
 
 I think the exciting part about these decks is the black cards. [Sorin Markov](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin+Markov) joins a planeswalker set that includes [Chandra Nalaar](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), but strangely, no [Jace Beleren](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) (Jace being replaced in these decks by [Divination](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divination)). But look at those sideboards. There are important black cards—specifically black *creature* cards—galore.
 

@@ -87,7 +87,7 @@ render_recovery: []
 ---
 Surrounded by cheering fans, two combatants enter the pillar-lined ring. Their weapons carefully chosen and a lifetime of experience at their backs, they are prepared for only one outcome: victory. They know not what awaits them. It could be Knights and Rangers fighting for the [Honor of the Pure](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure). It could be a [Noble Hierarch](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) come to mete out the justice of their god. It could be a collection of wild animals. The only thing that's certain is that preparation, experience, and their wits are all the competitors have to rely on. They take their place in the ring, wait for the signal, and await their fate.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_1.jpg)
+![](https://i.ormos.uk/4f/f6/4ff61dd084f18793a804127253dd36cfdf601bb187654931f990fc52b02facbb.jpg)
 
  
 
@@ -95,7 +95,7 @@ Two thousand years ago, this scene would have been a commonplace one, as noble g
 
 In addition to the battle for the right to be named *Magic: The Gathering* World Champion, Worlds also provides recognition of feats of strength both current and old. During the opening ceremonies, before any play begins, the *Magic* community takes time to enshrine its newest class of Hall of Famers. These players are recognized as among the greatest to ever play the game, and they are a select company. On the other bookend of the weekend, the Player and Rookie of the year are decided and recognized. Usually, these contests come into Worlds as of yet undecided. A player's strong finish in Worlds can shift them into the lead while an abysmal one can drop a player out of contention.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_2.jpg)
+![](https://i.ormos.uk/78/34/783433b59847dbd2491d24a45353e9511a8dfee73cd4fa8e6f359f4e3509350d.jpg)
 
 *Frank Karsten, Kamiel Cornelissen, and Antoine Ruel.*  
   
@@ -104,7 +104,7 @@ Worlds is a unique event. It occupies the spot as the last Pro Tour event of the
 
 Let's say you aren't qualified (like me). You may be wondering why you should be interested in going to Worlds. Well that answer's easy. Just like any Pro Tour, there are dozens of public events to play in, including more side drafts, Constructed tournaments, and Sealed Deck tournaments than you could ever play in, not to mention the always huge and fun Super Friday Night *Magic*. Also, seeing as how Worlds is a unique Pro Tour, it has many unique events to play in, such as the Play the Game, See the World tournament. There are also Pro Tour qualifiers for each Pro Tour next year. There are generic Grand Prix trials, which allow you to use the byes at any Grand Prix you feel like attending. Lastly, and my personal favorite, there's a Draft Challenge on the last day that will see you pitted against other players, including some out-of-contention Worlds competitors, to see who the best drafter is. For a full list of the public event winners, stay tuned until the end of the story.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_3.jpg)
+![](https://i.ormos.uk/99/47/99472e700536db7878abb8a05dfeb5ad7d637aac950dd3140e51b3ccce74cffc.jpg)
 
  
 
@@ -114,28 +114,28 @@ The next big event for players interested is the Question Mark game show. While 
 
 I don't know about you, but I always find it intriguing to meet and play against some of the people who created the game. After all, who knows more about the cards than the guys who made them? The Champion Challenge is an arena set up where anyone who wants can challenge the famous names behind the game to a game of *Magic*. Some of the celebrities featured at this Champion Challenge include the Potato himself, Mike Turian; director of *Magic* R&D Aaron Forsythe; designer, developer, and Latest Developments contributor Tom LaPille; and a little-known gentleman named Richard Garfield. These guys are a blast to play against, and some of their stories about card development are incredibly entertaining.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_4.jpg)
+![](https://i.ormos.uk/a8/93/a89351a88b04a21fb7b8df65508f4348ce5a4a6d518bff93139bd5eda082d33c.jpg)
 
 *Aaron Forsythe and Mike Turian gunsling with attendees.*  
   
 
 Another major reason to attend Worlds is something I've cultivated over the past few years doing coverage: I absolutely love to watch *Magic*, especially when played at its highest level. Thanks to all of this exposure and watching, I'm playing at my highest level ever, and enjoying the game far more. At Worlds, there are four solid days of *Magic* to watch. Wander around, check out the matches being played in the main hall. Perhaps dip in to check out the matches going on in the Arena, which are hand-picked for their importance or because of the quality of the players in the match. On Sunday, curl up in the auditorium and watch the Top 8 as the guys in the booth give you the analysis and commentary. Rove through the PTQs or side drafts to watch how things are going. The possibilities for watching *Magic* are virtually endless, and I love it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_5.jpg)
+![](https://i.ormos.uk/08/c6/08c6c1026805c0869f6184b4c97a5bb727279c6a793af809032f5382a6c4b080.jpg)
 
 *Top 8 competitor Marijn Lybaert, Tim Willoughby, and … well, you know.*  
   
 
 The last thing I really want to mention in the ancillary events is something I don't think gets enough recognition: the artists. At every Pro Tour event, and many Grand Prix, Wizards of the Coast is kind enough to send a few artists out to experience the end result of all of their hard work. *Magic* is an incredibly visual game, and Wizards has worked incredibly hard in the past decade to marry the form and function of the game so that flavor is almost indistinguishable from design. I, for one, think they've done an excellent job. Artwork has a very special place in all of this.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_art1.jpg)
+![](https://i.ormos.uk/2c/18/2c18c80d13575f8d44e94c79276253eada148f1259224fc44c557ee1ecb13a55.jpg)
 
 *D. Alexander Gregory and Terese Nielsen.*  
   
 
 What do you think of when you see a massive red creature with flying? You think of a dragon, right? What if it was white? An angel. But the reason they resonate so well with you is that since the very first dragon and angel printed, you've been given tremendous examples of what these game mechanics translate into in the *Magic* world. Ask most longtime *Magic* players what the two most iconic cards ever printed are, and chances are they will say [Shivan Dragon](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) and [Serra Angel](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel). Why are they so iconic? I think the biggest reason comes down to their art. Thanks to the art, you aren't attacking with a 5/5 flying red creature with firebreathing, you're attacking with a *freaking dragon*! For those with a little [Vorthos](https://web.archive.org/web/20091202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr278) in you (and I contend that *everyone* has at least a little Vorthos in them), this is a major reason the game is so cool.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_art2.jpg)
+![](https://i.ormos.uk/58/3d/583d518f93168e01e00cec3a278b02f3f7baee9e40e6cd3a3b4d6762dc5b5afa.jpg)
 
 *Jeremy Jarvis and Aleksi Briclot.*  
   
@@ -150,7 +150,7 @@ My story begins in the Philadelphia International Airport. I've learned in my ma
 
 Upon getting on the plane, though, I was a little let down. It turned out we were a little too spread out for the draft to work logistically. Chapin spent much of the flight working on a project of his own. Gerard was nodding in and out of sleep. While he was conscious, he kept picking up the *Italian for Dummies* book he'd brought with him. When Olivier Ruel, who was right in front of me on the flight, saw what he was reading, he looked over at Gerard and asked him, "*Italian for Dummies*? What is 'Fabiano'?" Gerard just smiled and said with a shake of his head, "Italian. I don't want to show up and not know any of the language." After questioning Gerard, Olivier went back to the game he was playing with Martin Juza. It went a little something like this:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_sureyado.jpg)
+![](https://i.ormos.uk/66/b9/66b996aa81a59e2885e63af7de4b57221fd79dfb4524d3f3a49953e1547949ee.jpg)
 
 *Olivier Ruel and Martin Juza.*  
   
@@ -165,7 +165,7 @@ I want to preface this next part by saying that anyone who thinks that cab drive
 
 After a quick change out of my faux-Pacers uniform, I met up with Brian and Greg and we set out for the Vatican. This was my second trip to Rome, but this would be my first time in the center of Catholicism. Almost as soon as we step off the train, we ran right into a wall of people holding leaflets and shouting at us. No, it wasn't an underground kickboxing match. It was the dreaded tour guides. These people were more persistent than [Kitchen Finks](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) with an [Ajani Goldmane](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane) out. Despite our protestations that we weren't interested in a guide, one lady followed us all the way from the train station to the entrance to the Vatican, which is like a ten-minute walk. Eventually Brian had to step in and tell her that we were already meeting some people who had a tour lined up for us. Somehow that worked, and she faded back into the mob.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_fb1.jpg)
+![](https://i.ormos.uk/3b/53/3b53f9b1ec64e9b177ef6f5c301b1ba88438dae0440a47a5895bbdb12ea97640.jpg)
 
  
 
@@ -173,13 +173,13 @@ Now freed from the tour guides, we set about checking out the Vatican. During ou
 
 I think the most impressive part of the trip to the Vatican was our trip up to the Cupola. The Cupola is effectively the dome of St. Peter's Basilica, a structure that can be externally recognized from just about anywhere in Rome. After taking a short elevator ride, we had to take a few hundred steps through corridors straight out of Alice in Wonderland. Eventually, you get to the top and are rewarded with a view of Rome that is simply breathtaking.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_fb2.jpg)
+![](https://i.ormos.uk/04/0f/040f1df83ebe937a63e077766a9c7a6d5ce347659d355692d6d7f67e664c8eca.jpg)
 
  
 
 The last part of the first day in Rome was taken up with a trip to the Sistine Chapel, which was awe-inspiring. I don't think we spent more than ten minutes admiring any particular room of the Vatican Museums until we got to the final, iconic chamber. We spent about 45 minutes in that room. It was just so busy, and yet so well organized; it was really cool to see and recognize all of the patterns going around the room, like how one row is popes and another prophets. Not to mention that the quality of the art at some points was so amazing that it looked three-dimensional.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_fb3.jpg)
+![](https://i.ormos.uk/dc/9b/dc9bae44fbd61fac3096736bb6667db426129a281dc4ee5a26dfa6dcb101eeff.jpg)
 
 *Imagine Yakety Sax playing in the background of this painting.*
 
@@ -189,7 +189,7 @@ Upon arriving at the Colosseum's stop, we were once again assaulted by the zombi
 
 Like everything else we'd seen thus far in Rome, the Colosseum was pretty amazing. Thinking about the age of the place and what it must have been like at its peak is simply stunning. Glowing marble, raving spectators, and savage gladiators—they even filled the Colosseum with water sometimes to have massive mock naval battles! That's like playing Battleship with real battleships! I'm pretty sure I've been rudely awakened during that dream before.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_fb4.jpg)
+![](https://i.ormos.uk/65/6e/656e772b91d1d9931be1edc12b437087faa9d58001a96f814c7cb5a0f07a8b04.jpg)
 
  
 
@@ -203,7 +203,7 @@ As much fun as I was having just exploring Rome, I couldn't wait for Worlds to a
 
 I was amazed at my Sealed Deck pool. I'm used to seeing a collection of cards that I have to struggle to squeeze a 40-card deck out of. Instead, I was gifted by a pool that was almost too deep. Every color was a reasonable choice for inclusion. I had decent red and black removal, although there wasn't a whole lot of it. I had great green cards, including [Rampaging Baloths](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampaging+Baloths) and [Beastmaster Ascension](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster+Ascension). Ultimately, though, I went with a white-blue build that got to take advantage of double [Kazandu Blademaster](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazandu+Blademaster), double [Umara Raptor](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umara+Raptor), double [Welkin Tern](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welkin+Tern), [Celestial Mantle](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Mantle), and [Luminarch Ascension](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminarch+Ascension). The deck was ridiculously aggressive, and I managed to win multiple matches on the power of my Ascension protected by triple [Makindi Shieldmate](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makindi+Shieldmate).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_6.jpg)
+![](https://i.ormos.uk/57/2e/572e8db677df22e9c1c7b23f1c333b7e2693e8e3a36d1bf363769b6e7c4b0dd2.jpg)
 
  
 
@@ -215,7 +215,7 @@ I'm pretty sure I heard Pat Chapin say that no one has ever beaten a [Sorin Mark
 
 Now out of Top 8 contention, I dropped from the tournament fairly happy with my result. It was the first sanctioned *Magic* I'd played in a long time, and I felt very good about my play. I had to play pretty tight to win a few of the matches, and don't think I made any real mistakes in the matches I lost. All in all, barring the whole not winning thing, I considered it a successful tournament. With nothing else to do after my gracious exit from the PTQ, I headed down to watch some *Magic*. It was the beginning of the Worlds team rounds, and I immediately found the match I wanted to watch. Sporting some killer blue jerseys, Team Japan was facing off against Team Malaysia in a Ring of Fire grudge match. I love watching Shuhei Nakamura and Yuuya Watanabe play, so I stopped by to watch the matches.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_7.jpg)
+![](https://i.ormos.uk/1d/c0/1dc0d558607d083d8732ac923bbfcdd6c31fa90812cf964b544619c183283ac7.jpg)
 
 *Nate and Tom LaPille watch Yuuma Shiota and Frederico Bastos play.*  
   
@@ -230,21 +230,21 @@ Friday at Worlds is possibly my favorite day of the year in *Magic*—draft day.
 
 In addition, watching drafts gives me a bad case of what I call Mighty Ducks Syndrome. When I was a kid, every time I watched *The Mighty Ducks*, I was overwhelmed with this sudden desire to go play some hockey. Whenever I watch someone else drafting, I just get that itch and *have* to draft. I love drafting so much that I skipped the Extended PTQ just to watch the Worlds competitors draft.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_8.jpg)
+![](https://i.ormos.uk/09/df/09df186776b184fffd7d305e56e5123b956b7a9b0a77b74f27e8d30f47251215.jpg)
 
 *At Table 1 in Draft 2, the coverage team has the action, uh, covered.*  
   
 
 After getting my draft addiction under control (I taped a booster pack to my side like the patch), I headed out to play some *Magic*. As early in the day as it was, the Champion Challenge area was a little deserted, so I sat down to give the lonely-looking designers someone to battle. I played *Duel Decks: Liliana vs. Garruk* with Mike Turian (my Liliana was victorious), a little Elder Dragon Highlander with Aaron Forsythe (his [Endrek Sahr, Master Breeder](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder+) had an amazing comeback to beat my [Multani, Maro-Sorcerer](https://web.archive.org/web/20091202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Maro-Sorcerer)), and signed up to battle Richard Garfield. By the time Richard showed up, the area was packed. It had been steadily filling up ever since I sat down, so by this point, everyone had a deluge of opponents.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_missingphoto.jpg)
+![](https://i.ormos.uk/f4/a2/f4a24fae09270e4d8767d5b96851305bf59884a42e313abf14b336d85fc2b607.jpg)
 
 ***Magic** developer Mike Turian*  
   
 
 This was the second time I got the chance to play against Richard Garfield, the last coming at U.S. Nationals a few years ago in Baltimore. Usually, Richard spends a little time before coming to the Champion Challenge creating some unique cards that he slides into decks, waiting to play them on an unsuspecting, and usually giddy, opponent. Unfortunately, he had been so busy with the line of *one hundred or so* people waiting to get cards signed that he wasn't able to make any new cards. Instead, we just opted to play some more *Garruk vs. Liliana*, this time with me on the green machine. Throughout our match, people who hadn't gotten to wade through the line kept coming up and asking to get cards signed. It's really amazing to me how much people really love Richard. He's the ultimate *Magic* celebrity, and people just can't get enough of him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_9.jpg)
+![](https://i.ormos.uk/c8/83/c88303669762d83b6042909312df78cfc11ee278aae1bd9096644f68db64c821.jpg)
 
 *Richard Garfield and Nate.*  
   
@@ -265,14 +265,14 @@ After watching some things happen that could only happen to a Dredge deck (like 
 
 The AI for the game is pretty decent. I expected it to be better than the old Shandalar game, where opponents sometimes tapped their lands and mana burned for no reason, but I don't think I expected it to be as fluid as it was. Another thing I really like is the way you collect cards from winning games. I'm a glutton for punishment, so I love grinding aspects to games like this. I could easily see myself sitting in front of the game for hours as I painstakingly unlocked every card in the game. If it's worth doing, it's worth getting 100% on, if you ask me.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_10.jpg)
+![](https://i.ormos.uk/35/83/3583685403e89dd89f3a02e50cd1bdc09e30e6d82428f2a10e569be38f660b14.jpg)
 
 *Dueling the Planeswalkers*  
   
 
 On Saturday night, things got really fun. I put the call out earlier in the day to anyone who wanted to be on my three-man team for the Question Mark game show. When the time came, my team (named the Gerard Fabiano Fan Club) consisted of me, Tim Willoughby (the English me), and Claudia Nellessen, a German judge Tim introduced me to earlier in the weekend. The only teams we were really concerned about in the competition were reigning World Champion Antti Malin's team and the German team led by Andre Müller. Andre is like the Terminator of this game. Every event we've ever been at together, he's won Question Mark. This time, we were going to stop him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_11.jpg)
+![](https://i.ormos.uk/81/63/8163377b0e4a28f2ca3696d1db03bf1c401c03a6e46765b5fef30e155ecc06a4.jpg)
 
 *Team "Gerard Fabiano Fan Club": Tim, Nate, and Claudia*  
   
@@ -281,7 +281,7 @@ Things didn't start off too well. Tim and Claudia were a little late to the game
 
 ### Sunday
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_12.jpg)
+![](https://i.ormos.uk/21/6b/216bb84a93a09bbfbec57b4fa2e676eaebb3bd2b397aac74295c63e38ebf4aaa.jpg)
 
  
 
@@ -289,13 +289,13 @@ Sundays at Worlds always have a *ton* going on. The individual Top 8, Team Final
 
 After getting out from under the Sunday lights, I had to run over to the *Magic Online* area to cover the finals of the *Magic Online* World Championships. Whereas my paper *Magic* match had taken upwards of an hour, this match took twelve minutes. It went by so fast that I was almost unable to keep up with the action. Again, you can read about it [here](https://web.archive.org/web/20091202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/mtgofinals).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_13.jpg)
+![](https://i.ormos.uk/27/92/2792c11456bc4847588c2c6a9449423f11ee4ba2565c07524fda7c3e4b444702.jpg)
 
  
 
 After my match coverage duties were over, I got the chance to head over to the sick auditorium setup that Wizards had put together for the Top 8 webcast. This might have actually been the best setup they've ever had for this part of the event. It was seriously an auditorium, just like a movie theater, but with *Magic* being broadcast. The booth was set up with Randy Buehler and Brian David-Marshall providing the soundtrack for two great finals performances. The atmosphere in the auditorium was electric during the final game of the individual finals, with probably more than half of the 900 seats filled with cheering *Magic* fans. There was a large contingent of Portuguese and Brazilian players up front who started cheering at the top of their lungs every time David Reitbauer drew a blank against Andre Coimbra in the finals. When he extended his hand at the end of the match, the place erupted so loud I thought I'd have hearing problems for the next week.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/features/feature67a_14.jpg)
+![](https://i.ormos.uk/c7/1f/c71f3222fc1d0a91ffac9ab91c218cda710a63d95114ad80248af97e502516b5.jpg)
 
 *The Portuguese speakers, led by former World Champ Carlos Romao, cheer for Andre Coimbra.*  
   

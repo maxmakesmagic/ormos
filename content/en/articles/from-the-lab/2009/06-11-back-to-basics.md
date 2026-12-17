@@ -114,7 +114,7 @@ Similar to [Children of Korlis](https://web.archive.org/web/20090611000000/https
 
 Of course, I was all excited to be the combo player when an obvious solution hit me: lifelink. Regular old creature damage can turn on the Sigil as well, and it might as well be something that can give me even more life! Just to be different and not choose game-winners like [Exalted Angel](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) or [Windbrisk Raptor](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Raptor), I went with [Doubtless One](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubtless+One). [Ebonblade Reaper](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebonblade+Reaper) and [Stern Judge](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge) are Clerics, as is [Cabal Archon](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Archon) (who drains life and fills the graveyard—perfect!) and [Mutavault](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault). [Shields of Velis Vel](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel) is a clutch card in those situations.
 
-![Doubtless One](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubtless+One)
+![Doubtless One](https://i.ormos.uk/05/47/0547322b836484f903f439df18ffc665bc0673819b5af45cb0fc449da2e7621a.jpg)
 
  
 
@@ -275,7 +275,7 @@ Getting the [Channel the Suns](https://web.archive.org/web/20090611000000/https:
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Shriekmaw" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Shriekmaw"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bringer of the Black Dawn" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bringer+of+the+Black+Dawn"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Shriekmaw" src="https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bringer of the Black Dawn" src="https://i.ormos.uk/72/29/72296ef99e7570d6cece0c7ae2eeaca2574a0949b0e284fa1ac0820f0bfe1f60.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I added a [Maelstrom Nexus](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Nexus) as a singleton, and if you ask me, any cascade card makes a fun singleton. (Pay for it with [Channel the Suns](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel+the+Suns), of course.) Oh, what the heck. [Bituminous Blast](https://web.archive.org/web/20090611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bituminous+Blast)s enter, capping off a deck I just might build in real life.
 

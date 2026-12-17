@@ -190,7 +190,7 @@ Designers cannot be afraid to force things onto the players. Giving players opti
 
 Here's another **Magic** design lesson for you: creature combat is fun. I'm not talking about everything that leads up to it. Figuring out whether you should attack is not particularly fun for many. What I'm talking about is when two creatures finally meet, it's a visceral experience. With instants in the game, you never quite know what's going to happen and as action films have taught us, physical conflict is enjoyable.
 
-<table><tbody><tr><td><div><div><img alt="Lure" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lure"></div></div></td><td><div><div><img alt="Feral Throwback" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Feral+Throwback"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Lure" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lure"></div></div></td><td><div><div><img alt="Feral Throwback" src="https://i.ormos.uk/ea/01/ea01a00c825b39b70577e38ecc6a37847b19cce0af5c9d943cef986ce5f447c9.jpg"></div></div></td></tr></tbody></table>
 
 The big problem is that many players are scared of creature combat because they worry that they are not making the right choices and are going to regret whatever action they take. This is why most beginners, for example, will avoid attacking at all costs. Another important reason for evasion is that it helps beginners attack. ("Oh, I can attack with my flyer and my opponent can't block it? Okay.")
 
@@ -202,7 +202,7 @@ This subset follows the advice from above and says, "You know what? Creature com
 > *   **Haste** (red, black & green)
 > *   **"Relentless Assault – Attack More Than Once"** (red)
 
-<table><tbody><tr><td><div><div><img alt="Darksteel Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Sentinel"></div></div></td><td><div><div><img alt="Relentless Assault" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Relentless+Assault"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Darksteel Sentinel" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Sentinel"></div></div></td><td><div><div><img alt="Relentless Assault" src="https://i.ormos.uk/5c/77/5c77ffc316f2e4b6b2784665ebc91ab65b5e03c33e80998ebc613131d5fb83a8.jpg"></div></div></td></tr></tbody></table>
 
 Another important part of most games, and definitely **Magic**, is surprise. I've talked before about the importance of having some unpredictability and how it adds fun to the game. When talking combat that means having an attacker or even an attack that wasn't known about ahead of time. You don't want too much of this, otherwise it creates the problem above of players being dis-incentivized from attacking. Just think of surprise as salt. A little can give a lot of flavoring but too much can ruin everything.
 
@@ -244,7 +244,7 @@ My big limitation on attack triggers is that I like them to feel like they make 
 > *   **"When Blocked Deal Damage"** (red)
 > *   **"When Blocks, Sacrifice At End Of Turn"** (blue & red)
 
-<table><tbody><tr><td><div><div><img alt="Battle-Mad Ronin" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Battle-Mad+Ronin"></div></div></td><td><div><div><img alt="Craw Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Craw+Giant"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Battle-Mad Ronin" src="https://i.ormos.uk/9d/c5/9dc52ca10ed37505b2ac1289c13ef9a00785c1cc423f0891c12508e93fe0608e.jpg"></div></div></td><td><div><div><img alt="Craw Giant" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Craw+Giant"></div></div></td></tr></tbody></table>
 
 While I've grouped them together, this subset has two parts: triggers when blocked and triggers when blocking. You can be more aggressive with the first type of triggers because you have less control over them. When blocked triggers tend to want to feel like the combat itself causes the effect. When you allow this creature to get into a fight, this is what's going to happen. The blocking triggers tend to work best with more defensive effects.
 

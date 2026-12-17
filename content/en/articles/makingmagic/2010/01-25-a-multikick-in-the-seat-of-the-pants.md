@@ -160,7 +160,7 @@ Mark Gottlieb and I have very opposite roles. My job is to figure out how to do 
 
 When I first talked to him about augment, he was unimpressed. He explained that I had basically come up with a clunkier, more complex way of making X spells. For example, here is the card Blaze:
 
-![Blaze](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
+![Blaze](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)
 
  
 

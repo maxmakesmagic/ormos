@@ -151,7 +151,7 @@ Not bad for a mere two mana.
 
 Hands of Binding rewards evasive threats. Being able to encode this onto a creature with flying or unblockability is the way to go. This will allow you consistently hit your opponent and get the cipher activation turn after turn. Hands of Binding plays best in aggressive decks designed to attack evasively, and often. 
 
-![Risky Move](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Risky+Move)
+![Risky Move](https://i.ormos.uk/f1/ee/f1eecadb8b2f1973a0c21802e7ff871c7235d2b51662d969ba90ab6dc880970a.jpg)
 
   
 

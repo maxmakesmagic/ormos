@@ -114,11 +114,11 @@ Before we dive into lots of strategies, I'd recommend re-scouring that FAQ and s
 
 **Be Prepared:** Before we get into breaking this card, you should have a good defense for any instants or sorceries others cast that you might not want to. [Cursecatcher](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher) is a cheap way to counter your unwanted copy, and it's kind of wacky to have it counter a spell you control. [Spiketail Hatchling](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Hatchling) and [Daring Apprentice](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daring+Apprentice) work as well.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Cursecatcher" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cursecatcher"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Daring Apprentice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Daring+Apprentice"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Cursecatcher" src="https://i.ormos.uk/c4/39/c4397d0450d89315c06b8d5330b6c0a6d9a2acf1c0fd4bd1d3fc8976743ed32b.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Daring Apprentice" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Daring+Apprentice"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Evil, Evil Instants and Sorceries:** Does your opponent want to discard his or her hand? Whether that's a yes or no, [One with Nothing](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing) will make it happen courtesy of Hive Mind.
 
-![One With Nothing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=One+With+Nothing)
+![One With Nothing](https://i.ormos.uk/c2/9f/c29f50bbdea92556ebd5aee5b2e2cb9a6258400d2fa1e94447a3a424c9c26098.jpg)
 
  
 
@@ -130,7 +130,7 @@ Before we dive into lots of strategies, I'd recommend re-scouring that FAQ and s
 
 Spells with the epic ability are equally evil. Play an [Eternal Dominion](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dominion) sometime after dropping a Hive Mind. Your opponent will get a Dominion copy, and bam—no more spells for him or her. Sure, he or she fishes something out of your deck, but you've come prepared and played only instants, sorceries, lands, and Hive Minds. Meanwhile, every upkeep, you can fetch any creature to beat with, while your opponent is locked down.
 
-![Eternal Dominion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dominion)
+![Eternal Dominion](https://i.ormos.uk/9d/55/9d55f94b9a92574675013b314a1594304b79f621b9786e7eafefa1f7a510b796.jpg)
 
  
 
@@ -153,11 +153,11 @@ Does someone want to tell me what happens when you play [Final Fortune](https://
 
 **Restrictive spells:** [Flow of Ideas](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flow+of+Ideas) is the standard bearer of this subset. It's unlikely your opponent will have as many [Island](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s as you (if any), so you should get the better half of the deal. Sweep spells such as [Spiraling Embers](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers) work much the same way. Playing a tribal deck? [Distant Melody](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Melody) should swing in your favor. The Pulse spells from *Darksteel* become more likely to bounce back to your hand when both players are slinging them. [Mask of the Mimic](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+the+Mimic) is pretty restrictive, as your opponent is unlikely to have whatever you are searching for.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Flow of Ideas" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flow+of+Ideas"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mask of the Mimic" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mask+of+the+Mimic"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Flow of Ideas" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flow+of+Ideas"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Mask of the Mimic" src="https://i.ormos.uk/19/db/19db8136c8bc5c012016be3fb0e81327899c3f5602c3c9a5cd1b968ca8ce4bb0.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **No (GASP) Spells:** Go the gutsy route and run zero instants or sorceries, while planning to simply mooch off of your opponents'. Or, bend the rule slightly to include a couple copies of [Cunning Wish](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish), which can lead to all sorts of possibilities. (Note that due to the ***Magic** 2010* rules changes, [Cunning Wish](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) can no longer find another [Cunning Wish](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) a billion times finishing with a [Brain Freeze](https://web.archive.org/web/20090702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze), but it can still get something from your binder, or in tournament games, your sideboard. See the Exile section of the [***Magic** 2010* Rules Changes](https://web.archive.org/web/20090702000000/https://magic.wizards.com/en/node/683706).)
 
-![Cunning Wish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
 
  
 

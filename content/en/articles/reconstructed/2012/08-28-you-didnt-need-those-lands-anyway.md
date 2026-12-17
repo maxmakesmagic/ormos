@@ -244,13 +244,13 @@ A little added redundancy while providing you reuses on other cards we might wan
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ponder" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ponder"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Snapcaster Mage" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Snapcaster+Mage"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Ponder" src="https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **[Birds of Paradise](https://web.archive.org/web/20120828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)**
 
 Birds is very conducive to this deck's best possible draws. If I wanted to maximize this deck's ability to win with [Liquimetal Coating](https://web.archive.org/web/20120828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating), I would probably play a different version of this deck with tons of artifact removal, eight or twelve one-drop mana creatures, four [Ponder](https://web.archive.org/web/20120828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s, and some large card-drawing spells.
 
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
  
 

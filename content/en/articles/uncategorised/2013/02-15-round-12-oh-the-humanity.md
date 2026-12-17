@@ -85,7 +85,7 @@ Rietzl played a tapped [Sacred Foundry](https://web.archive.org/web/201302150000
 
 "What, you don't want to play an interesting game?" - Paul Rietzl
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r12_shenhar.jpg)  
+![](https://i.ormos.uk/d6/cf/d6cf78122b542f2f0338f646e1378098b22c3e09018fa80f59af6cdb40aa4be9.jpg)  
 *Shenhar's land-light Gruul Aggro deck can blaze out of the gates, which can be particularly painful for opponents running lands that can shock you.* 
 
 Shenhar paused to think here. He frowned and counted, then tapped two for [Burning-Tree Emissary](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary), and spent the two bonus mana on [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Mauler), soulbonding the two. His whole team hit the red zone. Now it was Rietzl's turn to think. He made a move, balked, double-checked his hand, then went with what looked like the natural blocks: Reckoner on the 3/3 [Stromkirk Noble](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromkirk+Noble) and the [Doomed Traveler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler) on [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Mauler). He was down to 4, but the Reckoner took care of the Boar. Shenhar was left with a pair of 2/2s opposite Rietzl's 1/1 spirit.
@@ -110,7 +110,7 @@ Shenhar kept six. Rietzl took two from [Sacred Foundry](https://web.archive.org/
 
 He didn't know the half of it. He played [Rootbound Crag](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootbound+Crag) and summoned [Ash Zealot](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ash+Zealot), then attacked with both, refusing to be suckered into a defensive stance. Rietzl blocked one with the Traveler and went to 14. That was all part of the plan, however. [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm) got back the Traveler and grew both his Champions, hitting Shenhar for 8 and leaving him at just 9.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r12_rietzl.jpg)  
+![](https://i.ormos.uk/ba/72/ba7227b9e3565efa2fbeb8f42a7d892faade44a5b8dd4978e547f07a4fb9f7ac.jpg)  
 *Rietzl doing what he does best: attacking with small white creatures.* 
 
 Shenhar played a third land and thought hard. He hit with both his creatures again. Again the Traveler jumped in front of an attacker. Shenhar cast a creature but Reitzl had yet another [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Charm) in hand, and the game was shortly over.

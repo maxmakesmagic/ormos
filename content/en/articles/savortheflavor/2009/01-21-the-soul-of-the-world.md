@@ -83,11 +83,11 @@ The elves believe that the hydra-god is both the origin and sustainer of life in
 
 The Soul of the World has returned.
 
-![Progenitus](http://wizards.com//mtg/images/tcg/products/conflux/i5h6maq7x_EN.jpg)
+![Progenitus](https://i.ormos.uk/03/52/0352d9b29b996d13c8a35af6538597e3571fb10d2ab6f62369e6daead1a70ace.jpg)
 
 Until the Conflux, most Nayans viewed life as a celebration. Resources were plentiful, conflict rare, and pleasure was a way to give thanks for the blessings of Progenitus. But one Nayan shouldered a heavy burden: [Mayael the Anima](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayael+the+Anima). A young female elf, Mayael was chosen from a line of female druids who had proven a connection to the awesome gargantuans who walk the plane. She carries in her blood a spiritual connection to Progenitus himself, infused with enough of his essence to grasp the fragility of the world in a way that her kin couldn't understand. The Cylian elves believe that the Anima is the only one who can understand the will of Progenitus; that she alone can tell them what they must do to satisfy his tempestuous nature.
 
-![](http://wizards.com//mtg/images/daily/stf/stf22_mayaeltheanima.jpg)
+![](https://i.ormos.uk/8b/0b/8b0b9ee50026761903c35527641f68cff09a0d199ba3b45accba986e760a93b1.jpg)
 
 Mayael was barely out of adolescence when the previous Anima summoned her to the Sacellum, a temple crafted from the living trees of the jungle. Near death, the Anima named Mayael as her successor and told the girl what was required of her before she could lead the elves. To become the Anima, Mayael must undergo a ritual called the Whitecover Gaze. During the ritual, Mayael's eyes would cloud over until they were the color of a pearl—emotionless, inscrutable, and flawless. Sight, the Anima explained, was an imperfect sense that only revealed only the thinnest layer of reality. Soon Mayael would be blessed with enhanced vision. She would be able to see the depth hidden underneath beneath the skin of the world. After the ritual, the very building blocks of creation would be revealed to her.
 
@@ -97,7 +97,7 @@ The previous Anima did not, however, warn Mayael about the pain and terror that 
 
 The world shattered. While the elves cowered in terror at the cataclysm, a young elf named Cylia climbed to the top of the mountain armed with a vial of poison and a dagger carved from a thorn. On the summit, she saw the face of Progenitus, the soul of the world.
 
-![](http://wizards.com//mtg/images/daily/stf/stf22_explodingborders.jpg)
+![](https://i.ormos.uk/51/a9/51a9637c7cc96117636114db569ec1e9eeede92a736a2b6e8aa5780c60e18813.jpg)
 
 In Mayael's vision, Progenitus had become displeased with creation and unleashed five storms to consume it: Wildfire, Earthquake, Windstorm, Flood, and Void. Falling to the ground in supplication, Cylia begged Progenitus not to scour life from the world. Furious at her impudence, Progenitus blinded the young girl and turned his back on her to watch the cleansing of creation. With blood from her mutilated eyes dripping into the vial, Cylia dipped the dagger into the poison and closed her senses to the destruction. She looked inward and in her stillness, she could hear each note of life's deathsong. She could feel the interconnected threads of life, from the terror of the fawn cowering in the forest to the heartbeat of the hawk soaring helplessly in the tempestuous sky.
 
@@ -117,7 +117,7 @@ While Progenitus is dormant, manifestations of him walk the earth in the form of
 
 Cylian elves believe that there are no coincidences in life. The world is composed of layer upon layer of meaning—a tapestry of interconnected, directorial events and omens, all waiting to be interpreted. The gargantuans are often a violent force, smashing a human settlement or altering the course of a river with their rampaging footfalls. Whether destructive or life-giving, the will of Progenitus must be interpreted and considered in future actions.
 
-![](http://wizards.com//mtg/images/daily/stf/stf22_whereancientstread.jpg)  
+![](https://i.ormos.uk/b2/61/b261c8f22250190934d238dc075734f8197b0e0578bdd112cfb6d5100fba828d.jpg)  
 *The Conflux*
 
 Although Mayael's Gaze grants her profound insight, she could not see beyond the boundaries of Naya. Isolated from the other shards, Mayael had no knowledge of the upcoming convergence. By the time Bant castles and Jund tar pits intruded in her verdant paradise, Mayael was powerless to stop it.
@@ -130,7 +130,7 @@ In Naya, as black mana from Jund and blue mana from Bant seeped into the jungle 
 
 The jungle trembled in his presence, and the valley wards fell to their knees in terror as the hydra towered into the clouds. But Mayael felt no fear. She perceived that the Anima's task was now complete. At the moment that Naya needed him most, Progenitus arose from his slumber. She saw that the hydra-god had been like the shards themselves: incomplete and unaware of its missing parts. She believed Progenitus to be essence of Alara itself: reunited, uncontainable, and brimming with rage. He is fueled by the chaos, but furiously defensive of his nascent world. To Mayael, Progenitus is part animalistic protector and part calculated destruction. He is the world made flesh.
 
-![](http://wizards.com//mtg/images/daily/stf/stf22_progenitus.jpg)
+![](https://i.ormos.uk/69/d1/69d1a53850657210d2229ac4607cfe174feb9f1687f315e45d263080c0edf8c8.jpg)
 
 As Alara explodes into a maelstrom of violence and war, Progenitus unleashes his fury on anything that stands in his way. His body again whole, the hydra-god is untouchable. This is the first creature with protection from everything—including creatures, which means he's unblockable. Progenitus is so formidable that even the most powerful planeswalkers struggle to deal with him. For example, [Ajani Vengeant](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant) can't keep him tapped or damage him, and [Sarkhan Vol](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Vol) can't gain control of him. But Elspeth can make a creature fly over him, and Chandra can burn his controller before he kills you.
 
@@ -147,4 +147,4 @@ Once Progenitus is on the table, there are a few options: mass removal that does
 
 Progenitus can still be affected by effects that don't target it or deal damage to it (such as [Wrath of God](https://web.archive.org/web/20090121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)).
 
-[![](http://wizards.com//mtg/images/daily/ads/Conflux-Prerelease-2.jpg)](https://web.archive.org/web/20090121000000/http://magic.wizards.com/en/game-info/products/card-set-archive/conflux)
+[![](https://i.ormos.uk/25/16/25169ec8586b6f4238f9fdc6fd4f34531ab0a0973b59157fd8022cbd074e15e9.jpg)](https://web.archive.org/web/20090121000000/http://magic.wizards.com/en/game-info/products/card-set-archive/conflux)

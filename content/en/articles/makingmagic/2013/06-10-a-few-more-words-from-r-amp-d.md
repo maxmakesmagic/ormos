@@ -251,7 +251,7 @@ To get a sense of how exciting the rare and mythic rares of a set are, we send a
 
 This is a tool that got created when we started doing New World Order (see above). Part of the process is laying down a series of rules about what shouldn't be done at common without us making a conscious decision to do so. Any card that breaks one of these rules is considered red flagged, which means it cannot stay in the file without the design or development team signing off on it. Red flags are a tool to make sure we are aware when we are breaking our own rules.
 
-![Skulking Ghost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulking+Ghost)
+![Skulking Ghost](https://i.ormos.uk/4e/d4/4ed41e498d94fb859b57ecaa3d916b76cfda8763616381a60476355d39523243.jpg)
 
 ### Skulking
 

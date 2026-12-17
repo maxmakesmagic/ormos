@@ -69,7 +69,7 @@ Cifka's Pro Tour debut wasn't the most auspicious of beginnings, finishing in 34
 
 You see, Stanislav Cifka is an international chess master, at points in his career ranking as the best junior or player in the Czech Republic. He is good enough that he played a game blindfolded against the trio of Martin Juza, Lukas Jaklovsky, and Lukas Blohon, where he reached a point roughly twenty turns in where he had checkmate in less than a dozen moves. They asked him to switch pieces from that point, and then had them in checkmate again, from the other side within ten moves.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/cifa_ptrtr.jpg)
+![](https://i.ormos.uk/34/37/3437e03478c9c71c94984599c02e4f0ee9f2505daa353dad25e7f0f40ad139ef.jpg)
 
 *Stanislav Cifka is an international chess master, but he's been proving to the world that he's also a *Magic* master this weekend.* 
 
@@ -95,7 +95,7 @@ It had become fairly common knowledge that Cifka's tendencies in Draft were a bi
 
 "We talked to Stan today about his draft decks from this tournament and just didn't understand why he was picking the cards he was. He was really confused. He asked if we would've made any different picks, and we told him, 'well, probably only like twenty or thirty of them.' And then he told us, 'I don't understand. I went 6-0, 12-0. How did you guys do?' Um... we didn't have a good answer for that."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/juza_ptrtr.jpg)
+![](https://i.ormos.uk/3f/23/3f231b07ac39281f3393697e827ee29d94e90149b6592e70214640a762b2c0d0.jpg)
 
 *Martin Juza and the other Czech pros have given Cifka a ribbing about his draft choices, but with their friend's astounding record here this weekend, Juza is happy that those choices are paying off.* 
 

@@ -106,7 +106,7 @@ This card is from *Odyssey*. What most people don't realize was that it was part
 
 *Odyssey*
 
-<table><tbody><tr><td><div><div><img alt="29942" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=29942"></div></div></td><td><div><div><img alt="Chance Encounter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chance+Encounter"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="29942" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;multiverseid=29942"></div></div></td><td><div><div><img alt="Chance Encounter" src="https://i.ormos.uk/8a/6f/8a6f61db78ca069b9415cd42a43312b571af9e1d68ec33923ef947d26c240ff5.jpg"></div></div></td></tr></tbody></table>
 
 *Torment*
 
@@ -116,7 +116,7 @@ This card is from *Odyssey*. What most people don't realize was that it was part
 
 *Judgment*
 
-<table><tbody><tr><td><div><div><img alt="Test of Endurance" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Test+of+Endurance"></div></div></td><td><div><div><img alt="Epic Struggle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Epic+Struggle"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Test of Endurance" src="https://i.ormos.uk/e5/ce/e5ce0ed8c7eb87fd88fd3461e489e1d03162ba44640015fb63f3124398d6b221.jpg"></div></div></td><td><div><div><img alt="Epic Struggle" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Epic+Struggle"></div></div></td></tr></tbody></table>
 
 Why did we spread them across the entire block? Because we felt five win condition cards in one set was a little too much. Why did we divide them as we did? It's pretty straightforward if you think about the sets. *Torment*, the black set (if you're unaware, the set had significantly more black cards than any other color), got the black one. *Judgment*, the white and green set (to off balance *Torment*, *Judgment* had more white and green cards, black's enemies) got the white and green ones. The blue and red ones ended up in the last set they could go in, which happened to be the first set. Another cool thing we did (note—I was in charge of names for *Odyssey*) was used a different word for "duel" in each of the card names.
 
@@ -138,7 +138,7 @@ Here's a little story most players don't know. For about six years [Clone](https
 
 I tried to bring the card back in *Urza's Saga* but the rules team at the time gave up and requested we change the card at the last minute. The art had already come back so we had to design a card that mechanically made sense with the art. Here's what the card became:
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
  
 
@@ -340,7 +340,7 @@ The free mechanic proved to be what we in R&D call "bah-roken" and it was one of
 
 What makes it so broken? Let's look at a card.
 
-![Cloud of Faeries](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloud+of+Faeries)
+![Cloud of Faeries](https://i.ormos.uk/77/8e/778e8cb366df824761e693040b8f1809bb42ac953995425461090f187ad986f1.jpg)
 
  
 

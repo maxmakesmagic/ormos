@@ -481,7 +481,7 @@ Max's deck is like a Bant-colored answer to Red-Green-Blue: tons of planeswalker
 
 [Mana Leak](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), [Preordain](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), [Gideon Jura](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura), and of course [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) are so good that you can build all different details around a solid framework of powerful cards and end up in a number of interesting places.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mana+Leak"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Preordain"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak"><img alt="" src="https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Preordain"></a></div></div></td></tr></tbody></table>
 
 Speaking of interesting, here is a deck that likes the other Jace better:
 
@@ -564,7 +564,7 @@ King's deck can present the elusive unbeatable opening hand. I mean what do you 
 
 Sure, this deck might not get along well with the Eldrazi Green decks that have crept back into the metagame (if even at a conservative clip relative to the many Caw-Blade decks)... but when you consider all the shuffling being done between the [Misty Rainforest](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest)s and Caw-Blade's eight-pack? There is a ton of opportunity here, especially when you consider the speed of [Jace Beleren](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and the endgame hammer that can come down on turn five with [Haunting Echoes](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes).
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Haunting+Echoes)](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes)
+[![](https://i.ormos.uk/44/15/4415850aee19fb9ec1315a9084e469dfd5343789ef7cad83eb3e2c19f3f87bf1.jpg)](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes)
 
   
 

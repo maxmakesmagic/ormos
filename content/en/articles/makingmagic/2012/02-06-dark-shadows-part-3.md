@@ -110,7 +110,7 @@ Welcome to Pro Tour *Dark Ascension* Week. From now on, we are going to lead int
 
 And that is how I've done a Making **Magic** first. Today is part three of a column and *it's* the theme week. Yes, I'm making the sacrifice of talking about *Dark Ascension* just days after it's been released. That's the kind of sacrifices I'm willing to make. With my intro out of the way, let's get back to talking about design stories of *Dark Ascension* cards.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm181_card01a.jpg)  
+![](https://i.ormos.uk/82/fe/82feb25960f1e64a1eaaba4bc70e8e0b34d9ade1a52eb98daaf69c7e3f6a77ab.jpg)  
 
 I've obviously talked before about [my sitcom-writer career](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/175). I've mentioned that I used to do stand-up (where I was mentored by Louis CK—but that's a story for another column) and that I started and acted in an improvisational troupe in college (Uncontrolled Substance). What I've never talked about, though, is how often I design cards that start out as a joke. Case in point: [Ravenous Demon](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Demon).
 
@@ -159,7 +159,7 @@ The only difference was the mana cost (3W vs. 2WW) and the reference of non-Spir
 
 The mana cost could easily change but the other thing was key to the flavor, so we couldn't just reprint [Field of Souls](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+of+Souls). But printing a card that was almost [Field of Souls](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+of+Souls) also didn't feel right, so the solution was to stick the ability on a creature rather than on an enchantment.
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm181_missingHeader2.jpg)  
+![](https://i.ormos.uk/dc/7f/dc7f4341da09b85e43f315e7a124978249726f6d8f8ac967aeaed3f9c80b7485.jpg)  
   
 
 Little girl wearing red cape. Grandmotherly woman. Woodsman with ax. All three turn into a big bad wolf. Is something going on here? Maybe.
@@ -316,4 +316,4 @@ Until then, may you know the joy of sharing the little stories.
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_Top.jpg)![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_LeftOfButton_01.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_Button01_Static.jpg)](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/darkascension12)![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_RightOfButton01.jpg)![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_LeftOfButton02.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_PT_Button02_Static.jpg)](http://www.facebook.com/MagicTheGathering?sk=app_319401148097860)
+![](https://i.ormos.uk/a8/24/a824b3bc006792504e3d5e36e55a26d5a363101fbdee2823a4a813cdcab97ca0.jpg)![](https://i.ormos.uk/74/58/7458e483c01e7f320b927735ad38da452d24399db7776234513ca4495cbc054f.jpg)[![](https://i.ormos.uk/8e/d2/8ed2ed775681f5a531305fd91707c9ceee16b05627103429fd4c5b7d6fb94d43.jpg)](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/darkascension12)![](https://i.ormos.uk/c0/3a/c03a59be84d636994665d2d9fac329c8ca96b761f0002cd5b4b0839598507433.jpg)![](https://i.ormos.uk/59/15/5915e19225248d6d099a16a8941eb4e94ef008738ac441c07fd9424d96b5201f.jpg)[![](https://i.ormos.uk/7e/e4/7ee41afbc585fa9d311bf6839fd6b01d2b353772ed1e3393b28a4faa0d57ffe5.jpg)](http://www.facebook.com/MagicTheGathering?sk=app_319401148097860)

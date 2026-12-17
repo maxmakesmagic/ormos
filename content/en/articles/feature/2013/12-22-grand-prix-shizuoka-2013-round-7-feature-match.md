@@ -56,7 +56,7 @@ It was nearly a month ago that these two players, Tomoharu Saito and Shota Yasoo
 
  
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpshi13/r7_saitoVSyasooka.jpg)
+![](https://i.ormos.uk/45/2d/452dc1fe3778419eca0929d39a353418a8b31ccc9ea844f3ec9db9e35e169791.jpg)
 
  
 

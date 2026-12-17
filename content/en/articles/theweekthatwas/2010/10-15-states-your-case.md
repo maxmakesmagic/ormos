@@ -677,7 +677,7 @@ When Vu looked through *Scars of Mirrodin* to fill out his deck he saw plenty of
 
 **[Elspeth Tirel](https://web.archive.org/web/20101015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth+Tirel):** "Great vs. aggro and control but too slow to have more than one."
 
-![Trinket Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
+![Trinket Mage](https://i.ormos.uk/f8/f4/f8f49a2e62b218f2a8d051b8f97ceb329c67266fc719fe8b3b002d8adddec601.jpg)
 
   
 

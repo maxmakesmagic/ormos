@@ -119,7 +119,7 @@ But when you clothe those zones in flavor, suddenly new mechanics occur to you t
 
 The flavor helps extend the designer's brain past what's simple or obvious to do within the rules. Sometimes it even forces rules text into strange contortions in order to fit the flavor intended. For example, haunt, the Orzhov guild's keyword ability in *Guildpact*, is not exactly easy to represent in rules terms (although its reminder text is much cleaner these days given the advent of "dies" and "exile"). But haunt's flavor of dead creatures haunting the living is nicely graspable, and it adds a cool, spectral angle to a guild led by a council of ghosts.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Belfry+Spirit"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Netherworld"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Call+to+the+Netherworld"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit"><img alt="" src="https://i.ormos.uk/dd/71/dd714c59930488625e16f6c5a413e6f7f6d2179c72559bbeeaa50452d6be7737.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+the+Netherworld"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Call+to+the+Netherworld"></a></div></div></td></tr></tbody></table>
 
 *Innistrad* takes this to its Vorthosian extreme. The *Innistrad* designers took the graveyard as their flavor inspiration and let that flavor lead them into the chilly, moonlit woods of 1790s European horror tales.
 
@@ -175,4 +175,4 @@ Hope you enjoy the rest of Graveyard Week! Next week, if all goes according to p
 
 * * *
 
-![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran_ArticleFooter_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran_ArticleFooter_Button_Static.jpg)](https://web.archive.org/web/20111116000000/http://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)
+![](https://i.ormos.uk/a4/dd/a4dd8ee6701025f49b296fb85637ee059df4fbd25b696a51d9ce3a901ab54d7a.jpg)[![](https://i.ormos.uk/3f/42/3f42bd08f4a28402f33f2ce76d7aef7bd5fd578bdcb0d1e3f2193f8d0d0b0065.jpg)](https://web.archive.org/web/20111116000000/http://magic.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)

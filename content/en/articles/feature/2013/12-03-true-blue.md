@@ -77,7 +77,7 @@ To accomplish this, the blue mage learns to value the most important resource in
 
 This thirst for knowledge can be seen mechanically in blue’s ability to draw cards and manipulate the library. When blue gets itself in a bind, it seeks out new answers. More than any other mage, blue understands that a magical duel is a battle of resources. The wizard with the most spells has a huge tactical advantage.
 
-![Accumulated Knowledge](http://archive.wizards.com/global/images/mtgcom_daily_mr84_pic1_en.jpg)
+![Accumulated Knowledge](https://i.ormos.uk/80/1b/801b8768e1d4d6607f9852ba461f37c829e07d658f6057af9c259b2bfcec8a07.jpg)
 
 ### What means does the color use to achieve these ends?
 
@@ -97,7 +97,7 @@ Blue is part student and part scientist. Blue’s ongoing quest is to collect as
 
  
 
-![Air Elemental](http://archive.wizards.com/global/images/mtgcom_daily_mr84_pic2_en.jpg)
+![Air Elemental](https://i.ormos.uk/07/f9/07f9db1ee80d780ecf8db589397c0288fbb6b842735603f05454bb36ec06f89f.jpg)
 
 ### What does the color despise? What negatively drives the color?
 
@@ -133,7 +133,7 @@ For each color philosophy I give some examples of the characters R&D used to hel
 
 **Lisa Simpson** – Lisa defines herself by her intelligence. It is very important to her that she knows more than everyone else. And hey, it’s important to have a Simpson represented in every color article.
 
-![Confiscate](http://archive.wizards.com/global/images/mtgcom_daily_mr84_pic3_en.jpg)
+![Confiscate](https://i.ormos.uk/bd/b1/bdb17babeb7a756f4f30ddd451865c5e2bff80cb7fa2b9aaf3d7a7a872f4ddc3.jpg)
 
 ### Something Blue
 

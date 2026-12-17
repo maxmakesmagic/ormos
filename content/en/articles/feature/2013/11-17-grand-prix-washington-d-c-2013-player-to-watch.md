@@ -58,7 +58,7 @@ But there are plenty of players who not only dedicate time to the format, but ha
 
 ### No. 3 Reid Duke
 
-![](http://staging.wizards.com/mtg/images/daily/events/wc13/Reid-Duke_portrait_2013.jpg)
+![](https://i.ormos.uk/ae/0a/ae0ad87f75a1f90caa7803ef661f01423d1b46ab66ee17328f47bf9c8e8ee5b4.jpg)
 
 Ranked 3rd in the world, picking Reid Duke as a player to watch is a little like saying "Hey, you should watch out for that Lebron James guy. I hear he's good."
 
@@ -70,7 +70,7 @@ Given all of this, I'd be more surprised to see Duke miss Day 2 than almost anyo
 
 ### No. 10 Sam Black
 
-![](http://staging.wizards.com/mtg/images/daily/events/ptths13/black1.jpg)
+![](https://i.ormos.uk/66/86/6686328647c36b2c6c48ab319d90d457474061f31384b28b7043d326094cc9cd.jpg)
 
 Whether we're watching 10th-ranked Sam Black for his overall skill level (hint: world class) or his penchant for building new, seemingly odd decks in Legacy (fairly high), you can rest assured we'll be keeping an eye on the innovative deckbuilder all weekend.
 
@@ -78,7 +78,7 @@ This was particularly on display back in 2012 at GP Atlanta, where Black took a 
 
 ### Ari Lax
 
-![](http://staging.wizards.com/mtg/images/daily/events/eternal13/trophy.jpg)
+![](https://i.ormos.uk/20/db/20dbab7fb703bd52e92badb580db7557b5d713aad752ec6addd61d0389fb5fe6.jpg)
 
 If Ari Lax were merely the 2013 Legacy Champion, he'd earn his spot on this list. But Lax is much more than that. A long-time leader in the Legacy format, and a champion of the [Ad Nauseam](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) Tendrils (ANT) deck, Lax has served as a voice for the format and one of the true masters of the metagame. Even when Legacy isn't on the minds of most players, you can read about the ebbs and flows in the format on an almost weekly basis from Ari. And all of that work paid off this year when Lax set aside his pet ANT deck and won the Legacy Championship with...White Weenie?
 
@@ -86,24 +86,24 @@ Basically the antithesis of Lax's pet combo deck, the Legacy champ proved his fl
 
 ### William Jensen
 
-![](http://staging.wizards.com/mtg/images/magazine/events/halloffame/2013/jensen_5.jpg)
+![](https://i.ormos.uk/3d/a5/3da53696a36af54601f80a70c8851aed099ad0416b89ea7f780b15de51265511.jpg)
 
 Ever since re-entering the game last year, newly crowned Hall of Famer William Jensen has staked his claim as a player to watch. One of the game's true old guard, and now firmly re-established as one of the best in the world once again, Jensen has showed he can handle Legacy as easily as he's been breezing through Standard and Limited as of late. He took second at the SCG Invitational—which was part Standard, part Legacy—and showed that wasn't a fluke with a second runner-up finish at SCG Los Angeles. He was piloting Sneak and Show at both tournaments, but that deck has had a target painted on its back in large part because of how Jensen has finished. The strength of that deck might be gauged simply by whether Jensen has opted to run it back for a third time.
 
 ### Gaudenis Vidugiris
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpatl12/Winner620.JPG)
+![](https://i.ormos.uk/07/7a/077a2ea1169c4d8d6ba3a384504d1559a70a51392edceb4c1c602cfa6e6efdd2.jpg)
 
 Gaudenis Vidugiris is one of the most dangerous players around and someone I keep an eye on personally every time I do coverage. Part of the reason I always pay attention is that I was there at GP Atlanta when Vidugiris won the whole thing after virtually audibling into his deck (and out of Sam Black's). He even had booked an early flight that he had to run to as soon as the Top 8 was finished, not actually expecting to do as well as he did. Vidugiris is a naturally adept magician and has shown his ability to win an entire Legacy GP. It would shock no one if he did it again.
 
 ### Osyp Lebedowicz
 
-![](http://staging.wizards.com/mtg/images/daily/events/eternal13/Osyp.jpg)
+![](https://i.ormos.uk/18/c9/18c9927ff78628ac7e13ab12002a6d3854fa1f438b7c8f57179d135ba7bc4ee7.jpg)
 
 Osyp Lebedowicz is another longtime player who seems to have a penchant for Legacy. He recently took second at the 2013 Legacy Championship with UR Delver and has excelled in older formats. The former Pro Tour winner doesn't have any Legacy GP Top 8s to his name, but it wouldn't be shocking to see him finally claim one in D.C.
 
 ### Jacob Wilson
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpstr13/t8_wilson.jpg)
+![](https://i.ormos.uk/16/dd/16dd03eaadab3e8cff4e82c971d3c514cdcc7e61ec3916e18b07ddab9f1a3232.jpg)
 
 One of the cool things about Eternal formats like Legacy is that you can often play the same deck for a long time. Jacob Wilson is one player who has taken advantage of that, winning the SCG Legacy Open in Seattle with RUG Delver as well as earning a GP Top 8 last April in Strasburg with the same exact archetype. Wilson has a penchant for performing at the Grand Prix Level, so keep an eye on him as the weekend progresses.

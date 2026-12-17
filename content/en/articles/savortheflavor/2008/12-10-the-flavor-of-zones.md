@@ -157,7 +157,7 @@ Agents of Artifice
 
 Hey! Don't forget: *Agents of Artifice* by Ari Marmell, the first planeswalker novel, releases January 27, 2009. It stars these people! I will give you an ISBN number when I have it.
 
-![Jace Beleren, Liliana Vess, and Tezzeret](http://wizards.com//mtg/images/daily/stf/stf16_splash.jpg)
+![Jace Beleren, Liliana Vess, and Tezzeret](https://i.ormos.uk/15/38/1538dba2cee457b9eaf63afa68cce3f6f65bdbe9840de24d8add7340e67e95bc.jpg)
 
 Letter of the Week
 

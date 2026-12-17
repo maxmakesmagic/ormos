@@ -64,7 +64,7 @@ From there, the players had to wait until that evening when the winner would be 
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/Invitation.jpg)
+![](https://i.ormos.uk/c9/48/c948ff86a9c433ed7bd324a227be19183fc355eb76e02d44cc79e8aeabaac735.jpg)
 
  
 
@@ -74,7 +74,7 @@ After a brief introduction from yours truly, Mark Rosewater and Randy Buehler st
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/Announcement.jpg)
+![](https://i.ormos.uk/e3/94/e394db33e2b0e6ec815014f033bfa0d9a67ce7c28912872ba4031389a72d7620.jpg)
 
  
 
@@ -82,7 +82,7 @@ Mark and Randy could be forgiven, though, since *all three* were offered interns
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/Finalists.jpg)
+![](https://i.ormos.uk/24/2f/242f0b2cb89c0c92444be8c620c5263933ef8af733c1a1b26befac78a63028a3.jpg)
 
  
 
@@ -98,7 +98,7 @@ As a special bow on this present, Darrell Riche, the illustrator of the Fruitcak
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/RicheElemental.jpg)
+![](https://i.ormos.uk/9e/54/9e542389b318d831a9e01ee1793f169f40107e51c175565c03d58d552edd34d8.jpg)
 
  
 
@@ -106,7 +106,7 @@ Darrell Riche wasn't the only VIP brought in for this special event. Paul Cheon,
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/USTeamPosed.jpg)
+![](https://i.ormos.uk/bb/4d/bb4dffbea1b3d3c7529a1ef1e8351181faa3c38f3adf8670718ff1b414c2d827.jpg)
 
  
 
@@ -114,7 +114,7 @@ In his spare time, R&D member Ryan Miller is a member of Seattle's [Jet City Imp
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/Improv2.jpg)
+![](https://i.ormos.uk/3e/c2/3ec281bf4b84c8909bc8eade17103927e6f434af04989294d75e50b7d0d1c46a.jpg)
 
  
 
@@ -122,7 +122,7 @@ Everyone was intrigued by the notion of a celebrity DJ, and it turned out to be 
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/RamirezDJ.jpg)
+![](https://i.ormos.uk/c1/9a/c19ae2e6597feede16b555d85994ae2a88dd97a9f4ccfd1cf1558e5a71e14e87.jpg)
 
  
 
@@ -130,7 +130,7 @@ Of course, not everyone danced. In addition to a spread of food, there was a bar
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/ManaMocktails.jpg)
+![](https://i.ormos.uk/95/c4/95c4222ecc31dd799de0b4b5afc0c34382dc041211a696fc1400417b59a2df19.jpg)
 
  
 
@@ -138,7 +138,7 @@ My beverage of choice was draft. Coincidentally, with my wife back at home, it w
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/BDMDrafting.jpg)
+![](https://i.ormos.uk/0e/7a/0e7a4c51095c65579840988fc14346a15f1fe5b91330e04b47f72cb62d657f76.jpg)
 
  
 
@@ -146,7 +146,7 @@ Other players in the draft included Aaron Forsythe, Randy Buehler and Paul Sotto
 
  
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/SottosantiBuehlerPlaying.jpg)
+![](https://i.ormos.uk/74/28/7428aa3cfb42ad1df4c22ddcdbe18896a403e375e6a560eb47436a12f1f84027.jpg)
 
  
 

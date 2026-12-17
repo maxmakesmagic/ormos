@@ -93,7 +93,7 @@ render_recovery:
 ---
 It's Johnny Week, and Johnny is all about combos, so you might think that this theme doesn't apply to Limited Information. But in Limited, just like anywhere else, you can put two cards together for added value. Limited combos, like Constructed combos, are often at their best when they are composed of two cards that are good on their own.
 
-![](http://wizards.com//mtg/images/daily/li/li50_cross1.jpg)  
+![](https://i.ormos.uk/44/c6/44c6a85138f08d4fbbad25658c842244042f65a25b3e130c061cc3187d302a54.jpg)  
 
 If you have an unopposed [Blinding Mage](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) plus [Royal Assassin](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) mowing through your opponent's team, then you are going to be pretty happy. But you're still going to be quite happy if you only draw the [Blinding Mage](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage), or the [Royal Assassin](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin). This is the type of combo that you can pick up completely incidentally. You'd be more than happy to first-pick a [Royal Assassin](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), and very content to first-pick a [Blinding Mage](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage). You can't do much of anything to improve your chance of getting this combo; you pretty much just have to be there when it happens. 
 
@@ -111,13 +111,13 @@ Because both cards are so good it isn't really going to change the way you draft
 
 Fragile Game-Winning Combos
 
-![](http://wizards.com//mtg/images/daily/li/li50_cross2.jpg)  
+![](https://i.ormos.uk/af/c6/afc68bf205e886bf6d1d77f9894a57fd97d51be4b7ba384bcad6044fa2cdd407.jpg)  
 
 If you have the potential to put together a game-winning combo, you should probably try your best to do so. But if it's very fragile, then you'd better have a good way of protecting it, or be able to put it together very consistently before you sacrifice too much to put together the pieces.
 
 In *Shadowmoor* / *Eventide* Limited, if you have a [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) and a [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike), you are going to have a billionty/billionty creature. This could either chomp one of your opponent's creatures every turn until they are dead, or get flung at your opponent's face with a [Rite of Consumption](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Consumption) to immediately end the game.
 
-![](http://wizards.com//mtg/images/daily/li/li50_3Cards1.jpg)  
+![](https://i.ormos.uk/af/ae/afaed64ad949b63fed8ed2299b28d87207584486db37a7a5243b943beb1cc385.jpg)  
 
 [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)s are pretty good on their own, so if you are drafting green you could easily have one, two, or even three of them in a draft. So when *Eventide* rolls around, if you managed to pick up a couple of [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)s, you should be ready to jump on any [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike)s you see.
 
@@ -125,7 +125,7 @@ Or should you?
 
 If you don't have any [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid)s, then [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) still might be OK, or even good, depending on how many persist creatures you have. If you have one [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid), then you should check to see how many other cards in your deck [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) can interact positively with. If it turns out that you only have one persist creature to go with your [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid), then [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) probably isn't going to be worth an early pick.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puncture+Bolt)](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt)
+[![](https://i.ormos.uk/29/11/2911893aa26881ff2743442fefe992d534fb2c381975c76a36726e27b93dc2cf.jpg)](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt)
 
 Sure, you might still play the [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) if you pick it up late, but with only one [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) to combo with there's no way that you should pick up an extremely situational combo piece—which can be stopped by even the lowliest removal spells such as [Scar](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) or a [Puncture Bolt](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt)—in favor of a consistently solid creature or removal spell.
 
@@ -137,7 +137,7 @@ That said, if my deck had three [Devoted Druid](https://web.archive.org/web/2009
 
 Stall-Breaking "Combos"
 
-![](http://wizards.com//mtg/images/daily/li/li50_cross3.jpg)  
+![](https://i.ormos.uk/92/94/9294e188b3be2794614f8ade8415b89b3fed5224ba1beeeb2f214c40cf70b144.jpg)  
 
 Some combinations of cards allow you to win otherwise drawn-out games. For example, if you have an [Alluring Siren](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alluring+Siren) and an [Inferno Elemental](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Elemental) in a drawn-out board, you are going to gradually work your way through your opponent's forces until you have a favorable enough board position to start attacking.
 
@@ -177,11 +177,11 @@ You might see an [Animal Boneyard](https://web.archive.org/web/20090804000000/ht
 
 Supporting a Combo
 
-![](http://wizards.com//mtg/images/daily/li/li50_cross5.jpg)  
+![](https://i.ormos.uk/56/ad/56adc4eaf47a5f011768165441fce06edec83af2538ae1111892b42bdd906ec5.jpg)  
 
 When you have something like a [Wild Mongrel](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and an [Arrogant Wurm](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm), a [Blinding Mage](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) and a [Royal Assassin](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin), or a [Quillspike](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quillspike) and a [Devoted Druid](https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid), it doesn't really matter what your other 21 cards are. Your combo is going to be good for you.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wild+Mongrel"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arrogant+Wurm"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel"><img alt="" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm"><img alt="" src="https://i.ormos.uk/e6/63/e6632160b19524e012f85bdedfa2e88a5cdaf93852c1aec52d72bcf04b4210b2.jpg"></a></div></div></td></tr></tbody></table>
 
 This sort of combo is going to be good if you draw it early, because your opponent might just lose to it on the spot, and it will be quite good if you draw it late because your opponent might have already used all of his or her removal spells, leaving him or her completely vulnerable.
 

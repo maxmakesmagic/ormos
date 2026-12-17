@@ -105,7 +105,7 @@ reprint_of:
 
 Welcome back, everybody! Today I've got a smattering of brilliant ideas from readers just like you. A recent wave of creativity has washed a bunch of crazy combos ashore, onto my metaphorical beach. Not a *Plastic Beach*, sadly, but some ideas did involve some "Superfast Jellyfish" ([Dormant Gomazoa](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Gomazoa)), and one reader was taken "To Binge" on Eldrazi ([Spawnsire of Ulamog](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog)). [Kiln Fiend](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) and [Splinter Twin](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), meanwhile, are just "Broken".
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_eldrazi.jpg)  
+![](https://i.ormos.uk/35/d4/35d414a4356d3af3a7f18ce627cf78c66319643857ac216c88b2ed571475eda4.jpg)  
 
 I guess it's obvious what band I'm listening to lately, but I want to thank all of my readers for listening to me and sending in ideas! Mailbag columns like this one wouldn't be possible otherwise!
 
@@ -115,7 +115,7 @@ Demon Days
 
 Recently, a reader by the name of Reinaldo decided to take on the task of cracking one of the more durable nuts from *Rise of the Eldrazi*, [Hellcarver Demon](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellcarver+Demon) (which, when used properly, really is nuts.) The Demon is statistically a flying 6/6 for six mana, which certainly means it can beat down like a champ. However, once (or whenever) you strike with the Demon, you can kiss your hand and the remainder of your permanents good-bye. Although you get the sweet power to cast any card from amongst the top six of your library for free!
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_demon.jpg)  
+![](https://i.ormos.uk/1b/0e/1b0e7e9c83ade3632eb3eaed2fe1e0b7d4a3c47d84b0e073466b89566b9f656b.jpg)  
 
 Now, that upside may not sound like it outweighs the downsides, but Reinaldo found the perfect card to tip the scales with: [Barren Glory](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory). If the Glory is within the top six cards when you hit with the [Hellcarver Demon](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellcarver+Demon), you will be able to cast it. The Demon has carved up your entire hand and board (except itself, but we'll address that soon.) Once you axe the Demon, [Barren Glory](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) can activate for the win!
 
@@ -125,7 +125,7 @@ Reinaldo suggested popping the Demon into play with the little used [Æthermage'
 
 What I like about this deck list is that, despite primarily winning with a white card and a black card, the base of the deck is blue and red. In fact, only [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) allows me to cast [Hellcarver Demon](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellcarver+Demon), and [Barren Glory](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) cannot be properly cast at all. A weakness, maybe, but I prefer the fun sudden shock of the Demon carving through to find the Glory. Meanwhile, the red and blue provide Arcane spells to splice [Through the Breach](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) onto, as well as general stability and library manipulation. Reinaldo included [See Beyond](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+Beyond) in his list to ditch Demon or Glory from his hand, which sounds brilliant to me. I've been waiting for a card like [See Beyond](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+Beyond) for a while, incidentally. ([Brainstorm](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) causes too many groans around the casual table.) 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_seeBeyond.jpg)  
+![](https://i.ormos.uk/5e/43/5e43078a168be1d4c8d4eee50d025c269d42984d6b66e8ab08da4ee3cc066363.jpg)  
 
 Hopefully you can get a turn five win here. Turn one, land. Turn two, land, [Mind Stone](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone). Turn three, land, random defensive spell. Turn four, land, [Through the Breach](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) into [Hellcarver Demon](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellcarver+Demon) into [Barren Glory](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Glory) for a Turn five upkeep victory. Awesome!
 
@@ -195,7 +195,7 @@ Superfast Jellyfish
 
 [Dormant Gomazoa](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Gomazoa) is the latest cheap fatty that is too often tapped for its own benefit. It's unfair drawback is due to the fact that it's a 5/5 flyer for three mana (which, even in the age of [Leatherback Baloth](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leatherback+Baloth), is too crazy to print drawback-less. Probably.) This poor Jellyfish is the opposite of super-fast! Who can help?
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_gomozoa.jpg)  
+![](https://i.ormos.uk/e9/54/e95422fdf9c535f82aa6f257a042a414e519f23cab499798d97d87f294c803ff.jpg)  
 
 [Renegade Doppelganger](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Renegade+Doppelganger), that's who! Another great product of the Doppelganger emails that took place a couple of weeks ago came from Tim Goldy, who suggested this straightforward but fun combo. Curve out with these two blue creatures to make the doppelganged [Gomazoa](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gomazoa) super fast, hitting for 5 on turn three!
 
@@ -262,11 +262,11 @@ Winter Splint
 
 [Splinter Twin](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin), like any eye-pleasing rare, was a joy to first read. While not quite as universally diverse as [Rite of Replication](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) (which in my opinion gets the [Doubling Season](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) award for being timelessly busted), this Aura can get out of hand quickly. 
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_splinter.jpg)  
+![](https://i.ormos.uk/0c/8a/0c8acbf537bac8f0ec19fd71e31b374c42a8974ba871b2b911b7e07039aaab90.jpg)  
 
 Reader Kelvin had the fun idea to put the [Splinter Twin](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) on a recent defender, [Mnemonic Wall](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall). At first, this seems less then ridiculous. Couldn't I enchant something cool, like [Gemini Engine](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemini+Engine) or [Stangg](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stangg)? Heck, I'll even take [Brothers Yamazaki](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brothers+Yamazaki). However, [Mnemonic Wall](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall) is not to be underestimated. Let's throw in an experimental instant, just to sweeten the pot.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_3Cards1.jpg)  
+![](https://i.ormos.uk/b9/24/b924b7f04844313be0e86058cc3da7f2cac215ff669dfa1c2222f62375c4cd2a.jpg)  
 
 [Cerulean Wisps](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Wisps). The blue member of the forgotten cycle of *Shadowmoor* color-changing instants comes up here to create the following engine. ![Blue mana](/assets/mana/blue.svg): Draw a card and put a 0/4 Wall token into play. Holy cricket. Target the Splintered Wall each time to untap it and draw a card (and turn it blue). Promptly tap the Wall to create another [Mnemonic Wall](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Wall), which will bring the Wisps back to your hand.
 
@@ -333,7 +333,7 @@ Spawn Battle
 
 Now, let's insert some insanity into our everyday From the Lab column. Here's an ominous disclaimer: I like concepts. I like crazy wins out of nowhere. I don't expect this deck to be built ... ever.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_spawn.jpg)  
+![](https://i.ormos.uk/07/a7/07a76bd2b8dc559aae6fe8c6b9a53dd561cdd35de2247760c47049c77d143b62.jpg)  
 
 I covered [Spawnsire of Ulamog](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawnsire+of+Ulamog) a while ago, and did some fun things with it and [Doubling Season](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) and [Essence Warden](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden). However, I received an email concerning it from Aaron Eichenberger that suggested the craziest Eldrazi combo of them all. Take it away, Aaron:
 
@@ -345,7 +345,7 @@ Have [Battle of Wits](https://web.archive.org/web/20101230000000/https://gathere
 
 Alternately (since you will probably have some other cards in your library to count towards the Battle's 200+ win condition) you just worry about having the Spawnsire on the battlefield and use one of the extra turns to play [Battle of Wits](https://web.archive.org/web/20101230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits) safely.
 
-![](http://wizards.com//mtg/images/daily/ftl/ftl91_emrakul.jpg)  
+![](https://i.ormos.uk/ce/8f/ce8fa8b417578cedfd1099617a12d1b7331ba37515896302bb1c7a295b74d2e8.jpg)  
 
 What do you think? Crazy sauce, right? I think it would be totally worth the expression on your opponent's face to make it happen. :)"
 

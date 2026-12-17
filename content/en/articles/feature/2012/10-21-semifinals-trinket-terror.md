@@ -73,7 +73,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
 
   
 [David Ochoa  
@@ -84,7 +84,7 @@ render_recovery:
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/final)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/final)
 
   
 [Stanislav Cifka  
@@ -107,7 +107,7 @@ Sitting across from Cifka is Hong Kong's Shi Tian Lee, and while this is his fir
 
 Both players opted to play combo decks this weekend, but unfortunately for Lee, his is just flat out slower than Cifka's. Lee is going to need to leverage his disruption spells to ensure he gets to cast his game-winning [Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) before Cifka can get his [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise) engine online.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_cifka_lee1.jpg) *Stanislav Cifka's Second Breakfast heads into a Semifinal match against Shi Tian Lee, who had access to a slower combo deck but also came packed with disruption.* 
+![](https://i.ormos.uk/c1/4d/c14d566005bb62ef26c70d161502fb64b78c47f71d06ac8a5ce40c07066e38e3.jpg) *Stanislav Cifka's Second Breakfast heads into a Semifinal match against Shi Tian Lee, who had access to a slower combo deck but also came packed with disruption.* 
 
 ### Game 1
 
@@ -117,7 +117,7 @@ He [Izzet Charm](https://web.archive.org/web/20121021000000/http://gatherer.wiza
 
 Weary of Cifka's deck, Lee played his fourth land, a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest), and passed back the turn, now potentially capable of disrupting Cifka with a [Cryptic Command](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_lee1.jpg) *Lee builds his lands up while keeping mana open to counter Cifka's turns.* 
+![](https://i.ormos.uk/d6/2d/d62df63be1777c64e443fd66d71aeb4afe5b5bd2a70494714a3460d9ae3eb941.jpg) *Lee builds his lands up while keeping mana open to counter Cifka's turns.* 
 
 Cifka cast [Sleight of Hand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand), keeping a [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape) and shipping a [Chromatic Sphere](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) to the bottom. He then cast [Silence](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence). Lee cracked his Misty rainforest to cast [Cryptic Command](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) on the [Silence](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence), and tried bouncing the [Ghost Quarter](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) with the second mode. Cifka sacrificed the Quarter to destroy his [Island](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) for the second time, this time fetching an [Island](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island).
 
@@ -133,7 +133,7 @@ Stanislav Cifka 1, Shi Tian Lee 0
 
 Lee had to mulligan to five in game 2, leading with a [Flooded Grove](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Grove), but failing to draw a second land until his fourth turn. By then, Cifka already had [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) half way through its suspended sentence, and several trinkets in play.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_cifka1.jpg) *Cifka's deck blooms while Lee's lands wilt.* 
+![](https://i.ormos.uk/ac/da/acdaca9e626b80ca081f4620d1bf3287848e57efa5360d41ab3dc48168ae5cb1.jpg) *Cifka's deck blooms while Lee's lands wilt.* 
 
 Lee suspended a [Search for Tomorrow](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), but when the Bloom came online, Cifka was ready with the [Silence](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence). Lee countered it with an [Izzet Charm](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Charm), and [Nature's Claim](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim)'d the Bloom before Cifka's main phase, but that still didn't stop him going off, this time with the help of a [Scalding Tarn](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) coming back again and again with each subsequent Sunrise or [Faith's Reward](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Reward). Lee watched intently, until Cifka tried to [Gitaxian Probe](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) him, when he scooped up his cards to avoid giving away any information unnecessarily.
 
@@ -141,7 +141,7 @@ Stanislav Cifka 2, Shi Tian Lee 0
 
 ### Game 3
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed%20Fountain)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed%20Fountain)
+[![](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed%20Fountain)
 
 Lee kept his hand this time, while Cifka sent his first hand back for six new cards. Lee played a [Breeding Pool](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) untapped, while Cifka played a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest), fetching an untapped [Hallowed Fountain](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Fountain), and playing a [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions).
 
@@ -153,7 +153,7 @@ The Clique attacked Cifka to 14, as Lee played a [Mountain](https://web.archive.
 
 Cifka played a land, and when Lee tried to [Nature's Claim](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) one of the Baubles at the end of his turn, he opted to cycle it away. Lee attacked him to 11, and played another [Mountain](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). Cifka cast yet another [Serum Visions](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) on his turn and played a [Ghost Quarter](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter). At the end of Cifka's turn, Lee summoned a [Snapcaster Mage](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), and reused his Claim on the second Bauble, which Cifka cycled as well.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_lee2.jpg) *Lee contemplates how quickly he needs to stop Cifka before his opponent goes off.* 
+![](https://i.ormos.uk/59/84/5984a322c55b424ae70a5323d37db7d4e24e65ff63b77433913dba63295e6a95.jpg) *Lee contemplates how quickly he needs to stop Cifka before his opponent goes off.* 
 
 Lee attacked Cifka to 6, and again passed back the turn with 5 mana available to him.
 
@@ -171,7 +171,7 @@ As the players shuffled, Yuuya Watanabe defeated David Ochoa on the other table.
 
 Cifka began with a [Ghost Quarter](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Quarter) and a [Chromatic Star](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star), while Lee suspended a [Search for Tomorrow](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) with a [Breeding Pool](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool). Cifka shaped his game plan with a [Sleight of Hand](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand), and a [Conjurer's Bauble](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conjurer%27s+Bauble), while Lee dropped to 15 to play an untapped [Steam Vents](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents). Cifka merely played a [Misty Rainforest](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) on his turn, and passed it back to Lee.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_cifka2.jpg)  
+![](https://i.ormos.uk/86/0f/860f1676a9ac93153a145b04062ebb4cb6f0f4ec3c2e605ee15bea65b570258d.jpg)  
 *Cifka crunches the numbers so he can make the most out of every draw.* 
 
 Lee's [Search for Tomorrow](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow) resolved, and he played a fourth land.
@@ -190,7 +190,7 @@ He Quartered again, leaving only one [Island](https://web.archive.org/web/201210
 
 With the coast now clear, Cifka continued to cycle through his trinkets until he could play another Sunrise. Without a [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) in the mix yet, things were not yet inevitable for Cifka. After another couple of Sunrises (and it certainly felt like a couple of days), he found the [Reshape](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape), and heaved a sigh of relief. With his engine joined by a [Lotus Bloom](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) and now at full capacity, he began to power through his cycles until Lee gave up waiting, and conceded the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/sf_cifka_lee2.jpg) *[Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) succumbs to [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise), as Stanislav Cifka advances onward.* 
+![](https://i.ormos.uk/3c/0c/3c0c88e93cddd90026281531d4d319a32b35090f15331cab84536fcbb4a52db6.jpg) *[Scapeshift](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) succumbs to [Second Sunrise](https://web.archive.org/web/20121021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise), as Stanislav Cifka advances onward.* 
 
 Stanislav Cifka defeats Shi Tian Lee 3-1 and advances to the Finals!
 

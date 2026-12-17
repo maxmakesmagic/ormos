@@ -91,7 +91,7 @@ Here are the participants:
 
 [Gavin Verhey](https://web.archive.org/web/20081010000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd341)
 
-![Gavin Verhey](http://wizards.com//magic/images/mtgcom/fcpics/week/bd341_Envelope.jpg)  
+![Gavin Verhey](https://i.ormos.uk/60/50/60500e975cd83ad5cfa99f6edd11db3f294761970458befb86fbc906e3aee5c6.jpg)  
 
 **Ag**e: 18  
 **Occupation**: College Student  
@@ -109,7 +109,7 @@ Here are the participants:
 
 [Sam Stoddard](http://www.starcitygames.com/php/news/article/15107.html)
 
-![Sam Stoddard](http://wizards.com//mtg/images/daily/twtw/twtw7_sam.jpg)  
+![Sam Stoddard](https://i.ormos.uk/0d/4d/0d4d4a4fb0c523ed4772a5bec945fb1e6d59ab3811b5175f60cdfda25a175b1b.jpg)  
 
 **Age**: 27  
 **Occupation**: Higher education consultant  
@@ -127,7 +127,7 @@ Here are the participants:
 
 [Nathan Waxer](https://web.archive.org/web/20081010000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/bd211)
 
-![Nathan Waxer](http://wizards.com//mtg/images/daily/twtw/twtw7_nathan.jpg)  
+![Nathan Waxer](https://i.ormos.uk/48/ff/48ff020e7f146242b711d20e3f7f964792ad1a1538b08c804054a09e6da8300d.jpg)  
 
 **Age**: 25  
 **Occupation**: Medical Student  
@@ -145,7 +145,7 @@ Here are the participants:
 
 [Gabe Carlton-Barnes](https://web.archive.org/web/20081010000000/https://magic.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/ss17)
 
-![Gabe Carlton-Barnes](http://wizards.com//mtg/images/daily/twtw/twtw7_gabe.jpg)  
+![Gabe Carlton-Barnes](https://i.ormos.uk/26/11/261158883957e01059115263913ee762f1d4540340f0df9bda7eec5a74aee03b.jpg)  
 
 **Age**: 29  
 **Occupation**: Operations Director at Immigration Equality, a small non-profit  
@@ -186,7 +186,7 @@ Here are the participants:
 
 **Nathan:** I've had an eye on the Pro Tour or high level play ever since I picked up the cards. I used to get the old Duelist Convocation right when it came out and I got one of the first DCI numbers (3870) back when it was nothing more than a piece of paper with a handwritten DCI number on it.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw7_gavin2.jpg)
+![](https://i.ormos.uk/55/a3/55a3695cbd45e438feedb5132e1c3c2325c469393c27b8765874d0bdae3e6a9b.jpg)
 
 **Gavin:** There was a point when I just realized that **Magic** wasn't just for kitchen tables, Friday Night Magic, and the occasional Prerelease. It was larger than anybody can possibly fathom when they buy their first booster, with a community of fantastic individuals. After being inspired by the pros, listening to people talk about the events, seeing the games community, and having a ton of fun while doing it, it was hard for me to not be interested in playing **Magic** on a professional level.
 
@@ -216,7 +216,7 @@ Here are the participants:
 
 ***BDM:** What is the key to winning a Limited PTQ—is it all just about opening well? How much do other things factor in like getting your mana right, mulliganing, etc.?*
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw7_nathan2.jpg)
+![](https://i.ormos.uk/69/ed/69ed67014655752d81e2224058f2e7c3f97a9c4069b208285942d7eb8e480457.jpg)
 
 **Nathan:** To win Limited PTQs you need to have a few things going for you. One, you need to build your Sealed Deck correctly, or rather the best you possibly can incorporating both consistency and power. Too many people don't even give themselves a chance to win by building their Sealed Deck improperly. Two, you need to have a good grasp on the format: know all the tricks, what an opponent can play at any given mana cost, not letting yourself get blown out with a two-for-one. Bluff if you can, leave mana open, or attack into a vital creature with a bad one if you have green open when they are tapped out; they usually won't block if they need that creature. Don't be afraid to mulligan, and make sure you shuffle really, really, really, really, *really* well.
 
@@ -228,7 +228,7 @@ Draft well. Try to find colors where you aren't fighting with your neighbors. It
 
 A little tip for the readers that's always applicable for Limited and has really helped my deckbuilding: if your card pool is strong, minimize the amount of chances you have to lose to random factors like manascrew or colorscrew by playing more lands and fewer colors. If your card pool is weak, you want to do the opposite because you need to maximize your risk vs. reward ratio: you're not going to beat the really powerful decks otherwise.
 
-![](http://wizards.com//mtg/images/daily/twtw/twtw7_gabe2.jpg)
+![](https://i.ormos.uk/c1/f1/c1f14059bce05c75c5f8c42aaa19d771d46c19763ac5926fb8192911dca9f537.jpg)
 
 **Gabe:** I've never actually won a Limited PTQ, only Constructed, but I've Top 8ed a few and finished 2nd at one last year. I think the way to win is to know the format, figure out how your Sealed pool can win, and stay focused. I had an amazing pool at a PTQ last year, but there were 9 rounds of Swiss and I would not have made Top 8 if I hadn't been very attentive to subtle sideboard changes and fought to win every game. More often than not, I have done poorly with great pools because I relied too heavily on my deck to do the winning. Never rely on your deck to win for you, and never let yourself feel defeated based on a perception of bad luck. You're in the PTQ until your record says different.
 
@@ -262,7 +262,7 @@ Seriously though, I try and practice both. Usually though, I just end up draftin
 
 ***BDM:** When you are opening a Sealed Deck pool would you rather see a bomb rare or a concentration of solid cards in one shard and why?*
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 
 **Sam:** A concentration in a shard, no question. I'd prefer a pool that is constant that I can have a solid game plan with than praying to draw my good card and that my opponent doesn't have an [Oblivion Ring](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring).
 
@@ -313,7 +313,7 @@ That said, does this question have an entwine cost?
 
 **Gabe:** At the first PTQ I won, I showed up broke, missing nine rares from my deck, and barely knowing anyone there. All the players I knew before college had quit when I came back to the game. I had briefly met two teenagers from Portland at my old store a few weeks before: Danny Flanagan and Chris Buker. They helped me fill out my deck even though they didn't remember my name, and as I made my run at Top 8 they joked with me that if I won the PTQ I was welcome to "join the team!" When I eliminated Chris in round 7, they were gracious, and hung around to watch me play. As a newcomer at the time, most of the Top 8 audience was rooting for my opponents, but Chris and Danny made sure my cheering section wasn't empty as I qualified for my first Pro Tour.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama+of+the+North+Tree)](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)
+[![](https://i.ormos.uk/48/e5/48e502e6725ccda1d674efe4120a88ac27fdafbeae5e0c4748bf7d43f315ef8c.jpg)](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)
 
 **Nathan:** I've got so many, but one good one was not losing a match with my teammates Zack and Nam as we went on to win our Charleston PTQ, but on the way we had to beat Ken Ho, PTR, and Ben Rubin in the semi's before winning. Ken was playing a Red-Green-Blue [Wildfire](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) Concoction against my Green-White Glare deck. Game 1 he accelerates into an early [Keiga](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga). I tap out the following turn to play a [Kodama of the North Tree](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree). We both have about 4-5 lands in play each and his eyes get wide as he can [Wildfire](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) to [Wrath](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) and [Armageddon](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) my board and blow me out. When he taps out to [Wildfire](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire), I play [Shining Shoal](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal) discarding a white card to redirect the 4 damage from the "untargetable" Kodama of the North to his [Keiga](https://web.archive.org/web/20081010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga). He looks at me dumbfounded and in shock says, "You can do that?" After that point, neither of us had any lands, but I had a 6/4, untargetable, trample creature still in play. I won that one.
 

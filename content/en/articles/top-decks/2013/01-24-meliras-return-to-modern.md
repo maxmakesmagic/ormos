@@ -338,7 +338,7 @@ Melira Pod was probably the best Modern deck last season. We've seen the deck re
 
 The more controlling white-blue decks have had scattered success in this format. The deck performs well against most combo strategies, but it can often be run over by the most aggressive decks. The deck leans hard on its [Vedalken Shackles](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) in most creature matchups and the ability to reliably deal with Shackles will often make or break your game here. The deck is also fairly die-roll dependent against decks that aren't full of two-drops. I expect this deck to enjoy success in the future, but the deck needs the format to oscillate toward blue combo decks in the coming weeks for it to be at its maximum potential.
 
-![Vedalken Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)
+![Vedalken Shackles](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)
 
  
 
@@ -753,7 +753,7 @@ Blue-Red-Green [Delver of Secrets](https://web.archive.org/web/20130124000000/ht
 
 From time to time, we see someone take the two strongest decks in a given format and smash them together, just to see what happens. \_GMac\_ decided to fuse Jund and [Splinter Twin](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) and it almost won \_GMac\_ a trip to the Pro Tour. This deck is difficult for me to evaluate on the fly, but I'm guessing it's an absolute nightmare to play against if you don't know what's happening. I wouldn't be afraid to tap out to an opponent who had cast [Tarmogoyf](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and [Deathrite Shaman](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman), but I would probably find myself facing down 10,000 [Pestermite](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite)s the following turn.
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
  
 
@@ -925,7 +925,7 @@ Melira Pod went from being a blast from the past to being the deck to beat in un
 
 Haumph is at it again, this time making it all the way to the finals with his Jund deck. It looks like Haumph cut an [Abrupt Decay](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) in favor of an extra [Terminate](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) to help combat cards like [Thundermaw Hellkite](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) and [Baneslayer Angel](https://web.archive.org/web/20130124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel), especially in Game 1s. I would use this Spirit Jund list for testing purposes this week; it's likely more up to date than the new lists you'll find tomorrow.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Abrupt Decay" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Abrupt+Decay"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Terminate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Terminate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Abrupt Decay" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Abrupt+Decay"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Terminate" src="https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 <section class="archive-deck" data-deck id="silverrockets_burn">
 <h2>SilverRocket's Burn</h2>

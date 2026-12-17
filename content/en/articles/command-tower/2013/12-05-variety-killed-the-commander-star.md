@@ -86,7 +86,7 @@ It's one of those ephemeral bits of wisdom that crystallizes as truth to each of
 
 A few weeks ago [I asked you to consider the *opposite* of staple cards for Commander](/en/articles/command-tower/2013/11-14-the-new-divide). Staples, as you may already know, are those ubiquitous cards of power that are all-too common in Commander decks. 
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Solemn Simulacrum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Solemn+Simulacrum"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Sol Ring" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sol+Ring"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Solemn Simulacrum" src="https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Sol Ring" src="https://i.ormos.uk/2c/a3/2ca3c596f792ffce9f75e8a7093aee227ca2370f7fb942bb42320427541a4439.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 <table><tbody><tr><td>&#10;						<div><div><img alt="Gilded Lotus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gilded+Lotus"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Temple of the False God" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Temple+of+the+False+God"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
@@ -100,7 +100,7 @@ There seemed to be two themes to the cards you shared as one-hit wonders. The fi
 
 > The first cards that came to mind for this question were, well... a whole lot of cards in my [Horobi, Death's Wail](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%2C+Death%27s+Wail) deck, but none more so than [Touch of Darkness](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Touch+of+Darkness). The card is generally awful, with virtually no use outside of Horobi, but in that deck it's a one-mana instant-speed [Plague Wind](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Wind).
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Horobi, Death's Wail" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Horobi%2C+Death%27s+Wail"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Touch of Darkness" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Touch+of+Darkness"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Horobi, Death's Wail" src="https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Touch of Darkness" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Touch+of+Darkness"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 > A lot of cards in my [Zedruu the Greathearted](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zedruu+the+Greathearted) deck apply as well, but most especially [Paradox Haze](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze). Two upkeeps for Zedruu to draw me extra cards and gain me extra life, as well as being prime fodder for giving away. What's not to love? 
 > 
@@ -110,7 +110,7 @@ There seemed to be two themes to the cards you shared as one-hit wonders. The fi
 > 
 > —Ethan
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Talrand, Sky Summoner" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Talrand%2C+Sky+Summoner"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Spellweaver Volute" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spellweaver+Volute"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Talrand, Sky Summoner" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Talrand%2C+Sky+Summoner"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Spellweaver Volute" src="https://i.ormos.uk/f6/89/f68911b616a364428141b9fe6824125c39397d3a0f84defa7935e1fb41e3901b.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 I have to admit that I needed to look up what [Touch of Darkness](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Touch+of+Darkness) did before giggling a bit and grinning at the efficiency of it with [Horobi, Death's Wail](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%2C+Death%27s+Wail) on the battlefield. 
 
@@ -126,7 +126,7 @@ I have to admit that I needed to look up what [Touch of Darkness](https://web.ar
 > 
 > —Andrew
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Cruel Deceiver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cruel+Deceiver"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Iname as One" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Iname+as+One"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Cruel Deceiver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Cruel+Deceiver"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Iname as One" src="https://i.ormos.uk/02/89/028927251dd474d9e89324e2a33f0fb28c2b5157a71a5e0f49fab2329bf7e7c4.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 As [a fan of the forgotten commons](/en/articles/seriousfun/2011/04-19-cheap-date) hidden in **Magic** sets, hearing how [Cruel Deceiver](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver) made the cut for Commander action was a highlight of my day. 
 
@@ -134,7 +134,7 @@ As [a fan of the forgotten commons](/en/articles/seriousfun/2011/04-19-cheap-dat
 > 
 > —Zack
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Doran, the Siege Tower" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doran%2C+the+Siege+Tower"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Vhati il-Dal" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vhati+il-Dal"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Doran, the Siege Tower" src="https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Vhati il-Dal" src="https://i.ormos.uk/d8/80/d8801781c743214330d6d9297fc6923373af09af27b63120013a62e07e39fa80.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 I remember when I tinkered with [Doran, the Siege Tower](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower) and [Slagwurm Armor](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagwurm+Armor) for a Commander deck. I never did figure out how to make it all work but I'm glad to hear I was on the right track! 
 
@@ -142,13 +142,13 @@ I remember when I tinkered with [Doran, the Siege Tower](https://web.archive.org
 > 
 > —Carl
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Hazezon Tamar" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hazezon+Tamar"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Knight of New Alara" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+New+Alara"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Hazezon Tamar" src="https://i.ormos.uk/d4/a7/d4a7d8e1a4dcb5d2cbd353211c3fbbadd734ade87ea4f033e13e6b7f7c855414.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Knight of New Alara" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Knight+of+New+Alara"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Another admission: I had to look up the current rules text for [Hazezon Tamar](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazezon+Tamar) to understand why [Knight of New Alara](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+New+Alara) was so bonkers with him. I was surprised and impressed. 
 
 > The card that I've most enjoyed in one deck, that has never really found a home in any of my other decks (I have about 110 Commander decks) is [Hunting Moa](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Moa) in my All-Creatures [Animar, Soul of Elements](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animar%2C+Soul+of+Elements) deck. Aside from lands to cast Animar ASAP, the Moa is probably my favorite card to see in an opening hand.
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Hunting Moa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hunting+Moa"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Animar, Soul of Elements" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Animar%2C+Soul+of+Elements"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Hunting Moa" src="https://i.ormos.uk/83/4a/834ae013ef7a6a2914dabb364d2f4fd731978c23c0cf4bf114d2294d79247352.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Animar, Soul of Elements" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Animar%2C+Soul+of+Elements"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 > In most decks in any format, two +1/+1 counters spread out over two turns for three mana (or six if you want to keep the Moa) isn't very strong, but in Animar, when it's suddenly three counters if the commander is in play, it can lead to absolutely explosive turns.
 > 
@@ -182,7 +182,7 @@ The other popular way to point out our darling cards of Commander was those that
 > 
 > —Breeze
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Piracy Charm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Piracy+Charm"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Might of the Nephilim" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Might+of+the+Nephilim"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Piracy Charm" src="https://i.ormos.uk/fe/6a/fe6a113150d160f5fa45eeab22ae73547f6ff0bf18b00e4f2d9d3c455b258b87.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Might of the Nephilim" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Might+of+the+Nephilim"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 I must say that Breeze's style is pretty cool. *Charming* even. Having answers for everything tutored up by a seven-mana instant isn't what I'd expect to see but it makes total sense here. 
 
@@ -194,7 +194,7 @@ I must say that Breeze's style is pretty cool. *Charming* even. Having answers f
 > 
 > —Archie
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Ertai's Meddling" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ertai%27s+Meddling"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Sacred Mesa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sacred+Mesa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Ertai's Meddling" src="https://i.ormos.uk/a0/f1/a0f1d39958a64522810f450dfcedf040f939ee7a224e10834d0b09b69a527d42.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Sacred Mesa" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sacred+Mesa"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 The possibilities with [Eon Hub](https://web.archive.org/web/20131205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) are pretty diverse when you get down to it, and Archie's list and choice of commander tie it together nicely. 
 

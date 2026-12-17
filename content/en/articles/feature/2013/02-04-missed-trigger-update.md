@@ -105,7 +105,7 @@ At Competitive and Professional RELs, we still want you to have fun, but we unde
 
 ### So what hasn't changed?
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 Quite a lot! You still can't "forget" your own triggered abilities on purpose. The text of the triggered ability doesn't much matter here. If you've controlled [Dark Confidant](https://web.archive.org/web/20130204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and successfully resolved its ability for seven turns in a row but now that you're at 3 life your memory gets a little faulty, expect a judge to launch an investigation.
 

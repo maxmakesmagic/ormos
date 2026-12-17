@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)
 
   
 [Samuele Estratti  
@@ -76,7 +76,7 @@ Brian Kibler
 Denniz Rachid  
 (Delver-Humans) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_2)
 
   
 [Quarterfinal  
@@ -95,7 +95,7 @@ Brian Kibler, American pro and Hall of Famer, has torn through this event with t
 
 Both players made minor small talk, but for the most part kept quiet as they shuffled up. Kibler was listening to his track of the tournament, Concrete Angel, once more before putting away his mp3 player, as the match got underway.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_kibler_vs_rachid.jpg)
+![](https://i.ormos.uk/61/93/61935d9528ea795cf904b48b998c71a1437e69c06b401bcef115491d4182b495.jpg)
 
 *Denniz Rachid's Delver-Humans can create an imposing army, but Brian Kibler's Wolf Run Ramp can do the same thanks to [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells).* 
 
@@ -105,7 +105,7 @@ Both players made minor small talk, but for the most part kept quiet as they shu
 
 Rachid led off with a [Gitaxian Probe](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), taking a peek at a hand that could accelerate out a turn three [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) or a [Thrun, the Last Troll](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=+Thrun%2C+the+Last+Troll+) . The Swedish player followed that up with [Gather the Townsfolk](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk), while Kibler used [Rampant Growth](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) to get his deck going.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_rachid1.jpg)
+![](https://i.ormos.uk/9f/05/9f0585b85b74cd40e8b11aa6b1f8d96a95c333b95c729eab27ff20044524a083.jpg)
 
 *Denniz Rachid's Delver-Humans can create an imposing army, but Brian Kibler's Wolf Run Ramp can do the same thanks to [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells).* 
 
@@ -115,7 +115,7 @@ The human tokens got in for some damage as Kibler played out his turn three [Hun
 
 [Vapor Snag](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) disposed of a wolf token, but an [Inferno Titan](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) from Kibler added more monsters to his army. A turn later, and Rachid scooped up his cards, staring down an army of wolves led by one massive titan.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_kibler1.jpg)
+![](https://i.ormos.uk/48/1d/481d497c093fbe2b2ca70bec073b9b65245e1248783172a983c93bcc3d1b7e0d.jpg)
 
 *Kibler's Huntmasters give him a large and ferocious army.* 
 
@@ -137,7 +137,7 @@ A [Geist of Saint Traft](https://web.archive.org/web/20120211000000/https://gath
 
 The Dungeon Geist proved to be a strong clock, as [Snapcaster Mage](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for [Mana Leak](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) held off a second [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells). Kibler fell to 7 on attacks from Rachid's two creatures on the next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_rachid2.jpg)
+![](https://i.ormos.uk/2a/22/2a220ab1d1be6019fbe585fb50fbb85cd952ec51abe5a35f4bd605f280f0117d.jpg)
 
 *Rachid's goal? Slow down Kibler's mana, and get in for damage while he can.* 
 
@@ -171,7 +171,7 @@ Kibler quickly answered the two creatures with [Whipflare](https://web.archive.o
 
 Kibler, having stabilized his life, started to play threats. [Thrun, the Last Troll](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) and [Huntmaster of the Fells](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) let the Hall of Famer go on the offensive, and the Huntmaster transformed when Rachid's deck couldn't cough up any spells. [Snapcaster Mage](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) for [Gather the Townsfolk](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+the+Townsfolk) at 2 life gave him an army of Humans, but it transformed Ravager of the Fells back.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_kibler2.jpg)
+![](https://i.ormos.uk/b6/f7/b6f765945949f0b63e0aa973e57a333b4dcc3bc2d63667b430ffb2c9fc0531b7.jpg)
 
 *Kibler, on the hunt.* 
 

@@ -79,7 +79,7 @@ The matchup itself was an interesting one, with Josh Utter-Leyton running a BG d
 
 "I definitely built it so that it didn't have great matchups, but I don't have bad ones either," he said. "You can call it White Jund, if you want."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r11_utterleyton_wescoe.jpg)  
+![](https://i.ormos.uk/51/5f/515f455a8960dd07a783cb96ef46e394da55719bd32acccf0670fd12e6875675.jpg)  
 *Josh Utter-Leyton and Craig Wescoe both had chances to squeek into the Top 4 of the 2013 *Magic* World Championship, should Hall of Famer Brian Kibler lose his Round 11 match against Ben Stark.* 
 
  
@@ -92,7 +92,7 @@ Game 1 was all about [Garruk Relentless](https://web.archive.org/web/20130801000
 
 Utter-Leyton agreed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r11_wescoe.jpg)  
+![](https://i.ormos.uk/7b/90/7b90923b37bc73c052431663d0ec494ebbb5cfcfde5590bcaa2fdad026cb57c2.jpg)  
 *Wescoe's correct gamble, unfortunately for him, did not pay off.* 
 
  
@@ -103,7 +103,7 @@ Game 2 was only a game in name. Utter-Leyton kept the following hand: [Forest](h
 
 "I am probably forced to throw that hand back on the play," Utter-Leyton said, "But I don't think I can ever mulligan that hand on the draw. All I need is a source of black mana by turn three and my hand is incredible."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r11_utterleyton.jpg)  
+![](https://i.ormos.uk/95/41/9541a01d0ebd95db8ac37993db2fa6a19d26db1d75864f981618e07a7e75e009.jpg)  
 *Utter-Leyton's Rock deck had plenty of firepower to tackle a format full of decks doing incredible things.* 
 
  

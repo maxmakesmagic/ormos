@@ -109,7 +109,7 @@ As you can see, threshold cards are structurally very similar. (Note that by "th
 
 Before we move on though, let's dig a little deeper into what exactly is a threshold mechanic. I'll begin with a very popular creature from **Magic**'s past.
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
   
 

@@ -185,7 +185,7 @@ So what should we be looking at?
 *   Card drawing—[Blue Sun's Zenith](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blue+Sun%27s+Zenith), [Stroke of Genius](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius)
 *   Theft—[Bribery](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery), [Control Magic](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic)
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Twincast" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Twincast"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Twincast" src="https://i.ormos.uk/ad/b5/adb58395ba01cb0c08b4c88e5d988e7129d2899b2f847aba505454dc0d704539.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Stroke of Genius" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stroke+of+Genius"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 ### Black
 
@@ -193,7 +193,7 @@ So what should we be looking at?
 *   Mass removal—[Mutilate](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate), [Damnation](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)
 *   Tutoring—[Diabolic Tutor](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Tutor), [Increasing Ambition](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Ambition)
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Phyrexian Arena" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Arena"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Increasing Ambition" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Increasing+Ambition"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Phyrexian Arena" src="https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Increasing Ambition" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Increasing+Ambition"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 ### Red
 
@@ -221,7 +221,7 @@ Every color's strengths are things that can carry over into Commander quite well
 *   [Chaos Warp](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Warp), [Oblation](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblation)—one thing becomes another randomly
 *   [Squall Line](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line), [Exsanguinate](https://web.archive.org/web/20131226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exsanguinate)—not all burn spells are red
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Ixidron" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ixidron"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Oblation" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oblation"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Ixidron" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ixidron"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Oblation" src="https://i.ormos.uk/e4/a0/e4a02df0361b3d030ed0b729ea7b31a9194c9e3bf1a84fb12cfcd86d6b9b5764.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 Putting what your chosen color does best into the spotlight doesn't necessarily mean giving up access to things that cover its weaknesses. In fact, sometimes the ways colors deal with weaknesses are more interesting than the alternatives you can find.
 

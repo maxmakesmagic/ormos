@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://wizards.com//mtg/images/daily/li/li61_packs.jpg)  
+![](https://i.ormos.uk/c5/2e/c52e7044d5d10759382d93e3b17dfe0168eeec5cea6d2e3c1b0a3b8423971057.jpg)  
 
 Triple *Zendikar* draft is a very fast format, and it's usually better to be attacking than blocking. The abundant number of creatures with landfall, intimidate, high power, and low toughness can make it really easy to come out fast, and really difficult to block effectively.
 
@@ -115,7 +115,7 @@ One of the big advantages to drafting a monocolored deck is that you never have 
 
 Sure you can still get mana screwed or mana flooded, but you won't ever have a time where you are forced to mulligan a hand because you don't have the ![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) you need for your [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut)—or, worse yet, keep a hand with a single [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and [Kor Aeronaut](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Aeronaut) and be unable to cast it until turn seven because it took you that long to draw your second [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains).
 
-![](http://wizards.com//mtg/images/daily/li/li61_korAnd2Lands.jpg)  
+![](https://i.ormos.uk/70/24/7024a795fa3abd187c7d3417730157e38fe623690ce6ce34db1c7f64cfbdfaf9.jpg)  
 
 If you are playing an aggressive deck, there's pretty much no worse feeling than having a two-drop in your hand and being unable to cast it because you don't have the necessary colored mana. With monocolored decks you will always have that second colored mana, and that alone can contribute to an extra win every twenty or so games. 
 
@@ -131,11 +131,11 @@ Whenever I'm at a table that doesn't have anyone who is interested in drafting a
 
 I've backed off from trying to force mono-red until I feel like I've gotten strong enough signals to go into it in my first five or so picks. If it feels like red is open by then, a ton more red cards are going to find their way into my stack—even if that means taking things like [Plated Geopede](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) or [Bladetusk Boar](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar) over otherwise more impressive [Hideous End](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+End)s or [Windrider Eel](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel)s.
 
-![](http://wizards.com//mtg/images/daily/li/li61_overlappedPicks.jpg)  
+![](https://i.ormos.uk/df/07/df0707e21630987cb73dfba974d1f82a64b74b9376e4f10cfee7d9541935507e.jpg)  
 
 If you are going to draft a monocolored deck, red is certainly the most powerful option in *Zendikar*. The cheap creatures are plentiful, and [Spire Barrage](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Barrage)s become absolutely ridiculous if you have 16+ [Mountain](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s.
 
-![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
+![](https://i.ormos.uk/b6/c0/b6c0b88a7559274a8773c016d93bd1078c5f3bde90f1b2db8bd3ccb6b4a4fe14.jpg)
 
 Don't try to force mono-red, but if you realize it's open you should feel free to go for it. However, if you don't get any [Spire Barrage](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Barrage)s, don't be afraid to dip into a second color.
 
@@ -143,7 +143,7 @@ Don't try to force mono-red, but if you realize it's open you should feel free t
 
 Black has some of the best aggressive common creatures out there. [Vampire Lacerator](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Lacerator), [Guul Draz Vampire](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guul+Draz+Vampire), [Surrakar Marauder](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrakar+Marauder), and [Blood Seeker](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Seeker) are all great ways to get your game started. Couple that with some of the best removal in the set in the form of [Hideous End](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+End) and [Disfigure](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure), and you have the ability to overwhelm your opponents pretty quickly.
 
-![](http://wizards.com//mtg/images/daily/li/li61_bloodSeekerSplash.jpg)  
+![](https://i.ormos.uk/0d/93/0d937728623ec6774b2ddd6b1ea8b2da5bd9d3c262619e819cd0270fce817bbf.jpg)  
 
 After a few turns of thwapping your opponent with your one- and two-drops and clearing the way with your cheap removal, you might find yourself crashing in with a big hasty [Crypt Ripper](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Ripper). With those types of cards and that large of a potential for strong openings, it would seem like black would lend itself particularly well to being drafted all by itself.
 
@@ -167,7 +167,7 @@ But that isn't even a color requirement. That's just a tribal requirement—a tr
 
 If you find yourself with a couple of [Crypt Ripper](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Ripper)s and a [Gatekeeper of Malakir](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatekeeper+of+Malakir), definitely consider playing mono-black. But if a [Burst Lightning](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning), a [Journey to Nowhere](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+to+Nowhere) or a [Windrider Eel](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel) present themselves to you in an otherwise weak pack, you shouldn't hesitate to jump on one of these very powerful cards with a light color requirement.
 
-![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
+![](https://i.ormos.uk/b6/c0/b6c0b88a7559274a8773c016d93bd1078c5f3bde90f1b2db8bd3ccb6b4a4fe14.jpg)
 
 Even if you have heavy black requirements, strongly consider bringing in a light second color so long as you will still be able to play eleven or twelve sources of ![Black mana](/assets/mana/black.svg).
 
@@ -181,7 +181,7 @@ So much has to go right for your mono-blue deck to come together. And for what? 
 
 There are not enough color requirements to require you to go mono-blue, and even if there were, *Zendikar* blue is filled with too many support cards to warrant playing without at least a light splash.
 
-![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
+![](https://i.ormos.uk/b6/c0/b6c0b88a7559274a8773c016d93bd1078c5f3bde90f1b2db8bd3ccb6b4a4fe14.jpg)
 
 Stay away from mono-blue at all costs!
 
@@ -199,7 +199,7 @@ If you are drafting a lot of green, make sure that you have a good early curve. 
 
 Unless you have a bunch of [Timbermaw Larva](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timbermaw+Larva)s and [Primal Bellow](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Bellow)s, you should look to grab some good removal and or evasion creatures from a different color. You don't want to regularly find yourself in a game where your biggest creature(s) are getting chump blocked while a [Bladetusk Boar](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar) or a [Windrider Eel](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windrider+Eel) makes short work of you.
 
-![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
+![](https://i.ormos.uk/b6/c0/b6c0b88a7559274a8773c016d93bd1078c5f3bde90f1b2db8bd3ccb6b4a4fe14.jpg)
 
 12-13 [Forest](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s are usually almost identical to 17 or 18. For that reason, be on the lookout for good cards of other colors, especially good removal spells or evasion creatures.
 
@@ -213,7 +213,7 @@ But if you play that second color you run a strong risk of not being able to cas
 
 Sure if you get enough [Cliff Threader](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cliff+Threader)s or one drops + [Kor Skyfisher](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Skyfisher)s, you won't need to play a ton of white, but if you don't get those specific early drops you are going to need a ton of [Plains](https://web.archive.org/web/20091020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) for your base white deck to function properly.
 
-![](http://wizards.com//mtg/images/daily/li/li61_verdict.jpg)
+![](https://i.ormos.uk/b6/c0/b6c0b88a7559274a8773c016d93bd1078c5f3bde90f1b2db8bd3ccb6b4a4fe14.jpg)
 
 *Zendikar* white tends to make a poor choice for mono-color, a good base color, a pretty poor support color, and a good splash color. If you're playing white, you should be looking to play ten or more white sources, or six or fewer white sources, while actively avoiding decks where you will only be able to play seven or eight white sources.
 

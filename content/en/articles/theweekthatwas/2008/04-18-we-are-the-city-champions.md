@@ -497,7 +497,7 @@ I started playing competitively throughout central Florida when I was about 16 a
 
  
 
-![Profane Command](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Profane+Command)
+![Profane Command](https://i.ormos.uk/27/40/2740b8dae0d2bb030af1aebe708dee5a51d425cfb45cf741ed45c31ca7eedd1b.jpg)
 
 My brother Frank has always been great at designing/tweaking decks as well as playing **Magic**. He helped me put the finishing touches on the Next Level Blue deck that I won the Mobile PTQ with. He had been working on a green-black Elves build for a while that he really liked. Fortunately for me, it was also just the style of deck that I wanted to play (Aggro-Control). I didn't have a fourth [Thoughtseize](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize), so I substituted a [Squall Line](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line) as [Profane Command](https://web.archive.org/web/20080418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) number five in the deck that I played at the store finals.
 

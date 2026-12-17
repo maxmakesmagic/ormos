@@ -96,7 +96,7 @@ Limited Pointing Exercise
 
 Let's get into the details of the pointing exercise. Overall, you did a fantastic job. First, I'll remind you of the benchmark values from last week: 
 
-![](http://wizards.com//mtg/images/daily/ld/ld78_pointedCards.jpg)  
+![](https://i.ormos.uk/37/71/37710832dcd7dd0fc95088371a0954c31d5b8c453ab29bea88838621cab8476a.jpg)  
 
 Now, I'll go card by card, giving your rating, Ramp;D's rating, and my commentary on how close the results were. 
 
@@ -261,7 +261,7 @@ You thought this card was a little more powerful than we did, but not by a ton. 
   
   
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksand)](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)
+[![](https://i.ormos.uk/85/b3/85b3f59085e95835ec01aec92a0386041a71b557010a916f2616287a681d175a.jpg)](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)
 
 [Quicksand](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)
 
@@ -313,7 +313,7 @@ Unfortunately, the data from the second set of exercises became corrupted, and I
 
 My answer: 3. [Admonition Angel](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Admonition+Angel) is a crazy, crazy Sealed Deck bomb that takes over the game as soon as it hits the table. [Searing Blaze](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze)s are nice, but two of them just can't compare to the dominating effect that one Angel has. Adding a third [Searing Blaze](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze), though, makes me wonder whether I want all three of them or the Angel. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld78_blaze.jpg)  
+![](https://i.ormos.uk/08/9b/089b11d14017a0a793543c3a7d19b9306384399a3bd2d9ca58549a622179435a.jpg)  
 
 **How many Searing Blazes would be just as good as one Wolfbriar Elemental?**
 
@@ -325,13 +325,13 @@ My answer: One is worse, but two is better. Cards that point at 2.5 and 3 are pr
 
 Some people in the forums expressed the sentiment that [Searing Blaze](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) should point higher than [Goliath Sphinx](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goliath+Sphinx). I disagree, and so did we when we pointed the set. In all-*Zendikar* draft, I think you'd be correct. However, we were pointing the set for *Zendikar* / *Worldwake* Sealed Deck. Sealed Deck is slower than draft, and *Worldwake* transforms the blisteringly fast world of *Zendikar* Limited into a slightly slower, more familiar world in which a seven-mana card like [Goliath Sphinx](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goliath+Sphinx) has time to shine. I stand behind these benchmark values. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld78_windZen.jpg)  
+![](https://i.ormos.uk/ff/c3/ffc3d403fb11def1bf821b586e65b2f9968e1efd75b2b93ea905deb503a5984e.jpg)  
 
 **How many Wind Zendikons would be just as good as one Searing Blaze?**
 
 My answer: 3. Although [Wind Zendikon](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Zendikon) costs ![Blue mana](/assets/mana/blue.svg), it's a dangerous card to play on your first turn because of all the [Burst Lightning](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning)s and [Disfigure](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure)s running around. Letting your opponent hit you with a [Stone Rain](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) on turn one is rather devastating, and I don't like to open myself up to that. I'd be willing to play a bunch of [Wind Zendikon](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Zendikon)s, but I treat them as four- or five-mana creatures with haste that require me to spend a land. [Searing Blaze](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) has no such issues, and is totally awesome. I actually think that three [Wind Zendikon](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Zendikon)s is slightly better than a [Searing Blaze](https://web.archive.org/web/20100219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze), but it is by such a tiny amount that I'm just going to say 3. 
 
-![](http://wizards.com//mtg/images/daily/ld/ld78_hurda.jpg)  
+![](https://i.ormos.uk/a2/1f/a21f7cb7ae073023b20f09797cfb22cfae98138a8dda110a6916e640170a4c94.jpg)  
 
 **How many Battle Hurdas would be just as good as one Searing Blaze?**
 
@@ -346,7 +346,7 @@ I hope you enjoyed this look into pointing. How much did you like last week's gu
 <table><tbody><tr><td colspan="3"><b> QUESTION HERE? </b></td></tr><tr><td>Yes, I will attend or have attended a local store Prerelease.</td><td>3191</td><td>50.0%</td></tr><tr><td>No, I will not have attended a Prerelease this weekend.</td><td>2107</td><td>33.0%</td></tr><tr><td>Yes, I will attend or have attended a large regional Prerelease.</td><td>811</td><td>12.7%</td></tr><tr><td>Yes, I will attend or have attended both kinds of Prerelease.</td><td>275</td><td>4.3%</td></tr><tr><td><b>Total</b></td><td><b>6384</b></td><td><b>100.0%</b></td></tr></tbody></table>
 
   
-![](http://wizards.com//mtg/images/daily/ld/ld78_snow.jpg)  
+![](https://i.ormos.uk/22/26/222680bbc639d9c6bf6253cd25ea164574c54968f5db357ca3d814eb3d6228ee.jpg)  
 
 Many players in the United States had to fight through winter weather to make it to their *Worldwake* Prerelease. I heard some truly heroic stories about journeys made to play **Magic** three weekends ago, including one of a valiant man who walked three miles each way through snow to get to the Nashville, Tennessee regional Prerelease. Thanks to everyone who made the trip, through adversity or otherwise. We hope you all had fun! 
 

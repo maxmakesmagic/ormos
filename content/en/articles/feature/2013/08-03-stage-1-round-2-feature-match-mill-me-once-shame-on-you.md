@@ -66,7 +66,7 @@ vs.
 Team Brazil  
 (Team Sealed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r3FeatureMatch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r3FeatureMatch)
 
   
 [Team Croatia  
@@ -78,7 +78,7 @@ Team Brazil
 
 This was a crucial match for both sides. Australia had dropped its first round to Iceland, and Brazil had gotten an unfortunate draw with Slovenia. Only one of these teams would have a shot at the Top 16.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r2_aus_brazil.jpg)  
+![](https://i.ormos.uk/9b/6d/9b6d0987166dd7e0c034cf560687e57c5f29a30422ce56cf076bc39f983b5f77.jpg)  
 *Australia and Brazil were down to the wire. Another loss would eliminate them from advancing to the Top 16.* 
 
 ### The Games
@@ -91,7 +91,7 @@ Sasha Markovic and Carlos Montenegro were forced to sit by and watch while they 
 
 Anderson may not have been able to break through, but he didn't seem to be in any danger. That is, until [Mirko Vosk, Mind Drinker](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirko+Vosk%2C+Mind+Drinker) hit play for Real. Anderson frowned at his conspicuous lack of fliers. When he failed to draw an answer, he conceded rather than give away the total contents of his deck. Brazil was up in two matches.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r2_brazil.jpg)  
+![](https://i.ormos.uk/73/3a/733a81b137e1781e8304ca419301b60995f116bba12e70ce4e196ee6da8d0b3d.jpg)  
 *Team Brazil locks away a few quick games early on.* 
 
 Cheung had better luck in the second game against Edel, his Hazada Snare Squad making it hard for Edel to defend. He was forced to keep his powerful creatures leashed to keep Cheung from running away with it.
@@ -108,7 +108,7 @@ The bad news kept on as Cheung stumbled on mana early for Game 3, and Edel's cur
 
 Markovic looked to be in control of the second game. Vraska, the Unseen had taken care of [Ogre Slumlord](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Slumlord), and Montenegro's board looked anemic. So it seemed that it would all come down to Edel vs. Cheung.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r2_aus.jpg)  
+![](https://i.ormos.uk/44/ef/44efa31ea06047b94430b8409cd589e673e6537a5e79b47f605a00db2cbca933.jpg)  
 *Australia doesn't let go, effectively bringing the battle to a showdown between team captains.* 
 
 Cheung had finally started to draw out of his predicament, thanks in part to Hazada Snare Squad doing its best roadblock impression, but then Edel played [Carnage Gladiator](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnage+Gladiator). Cheung couldn't get anywhere against it, and it ground him down, giving Brazil overall victory.

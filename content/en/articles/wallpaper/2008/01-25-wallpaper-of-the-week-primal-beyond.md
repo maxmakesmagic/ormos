@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Tedin's **[Primal Beyond](https://web.archive.org/web/20080125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Beyond)** from the *Morningtide* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1512_pic1_en.jpg)
+![](https://i.ormos.uk/49/6e/496e5b759bbb3da740442e75d5386d3346bd7f0cedb8982415038595d1d8197e.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PrimalBeyond_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PrimalBeyond_1024x768.jpg)  

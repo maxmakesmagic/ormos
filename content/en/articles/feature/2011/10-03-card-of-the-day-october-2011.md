@@ -61,7 +61,7 @@ archive_source:
   sha256: 24357f4270b9e87b72af5700ee4d28263a7e9b836c467a35cc10a885310381ec
 render_recovery: []
 ---
-![Sakashima the Impostor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakashima+the+Impostor)
+![Sakashima the Impostor](https://i.ormos.uk/5f/9d/5f9d8d0d1ebc25af972a7127ff755b644c948172267aa35225f1b229e864f282.jpg)
 
 **[Sakashima the Impostor](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakashima+the+Impostor)** – *Saviors of Kamigawa* rare. Kamigawa block was all about legends, both in the sense of "cards that can have only copy in play at a time" and "stories that have achieved mythic status." So in the run-up to the prereleases, the website told the legends behind the Legends. Here's [Sakashima the Impostor's story](https://web.archive.org/web/20111003000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/sok/sakashima).
 
@@ -77,7 +77,7 @@ render_recovery: []
 
 **[Moss Monster](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=45411)** – *Eighth Edition* common. *Eighth Edition* marked the tenth anniversary of **Magic: The Gathering** and it included at least one previously unreprinted card from each previous set. For *Legends*, that selection was difficult, because all the really sensible cards had already been reprinted. And that's why a ![3 generic mana](/assets/mana/colorless3.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg) 3/6 got the call!
 
-![Frankenstein's Monster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frankenstein%27s+Monster)
+![Frankenstein's Monster](https://i.ormos.uk/a3/6b/a36b6e1a3c1f30be0e1bcdc41ddeaf0ecb1e2d542d77b716db767da68eeeeecb.jpg)
 
 **[Frankenstein's Monster](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster)** – *The Dark* rare. There's no real explanation for why there's a **Magic** card for [Frankenstein's Monster](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frankenstein%27s+Monster) aside from "They did things differently in the early days of **Magic**."
 

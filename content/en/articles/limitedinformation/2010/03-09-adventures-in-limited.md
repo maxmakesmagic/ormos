@@ -96,7 +96,7 @@ But more significantly than the immediate adventure that takes place during any 
 
 Your experience over the course of a Limited format is an adventure, wherein you are forced to constantly learn and relearn things that you thought you knew in order to become the best you can be. The way in which your adventure through a Limited format takes place is completely unique to you. Your opinions of the format as a whole and the individual cards that will fill your Draft and Sealed decks are dictated primarily by your experiences, things that you've seen/read/heard, and your biases. So while you might think that card A is awesome while card B is bad, your friend might think card A is average while card B is bonkers. And you could both be right!
 
-![](http://wizards.com//mtg/images/daily/li/li81_bonkers.jpg)  
+![](https://i.ormos.uk/78/c4/78c4a84ad5e09b9e91c61b791a3b3e645268e18f3537c05c9cbc989e55cde7bd.jpg)  
 
 By acknowledging your preferences and thinking about cards in terms of how good they tend to be in the decks that you draft, rather than pretending that you are some sort of drafting robot who constantly makes utility-maximizing picks with no preference between colors or archetypes, you can realize that some of your perceptions of cards are very skewed by your own experiences. 
 
@@ -106,7 +106,7 @@ Let's look at some real cards to get a better sense of how our subjective experi
 
 ... doesn't mean that it's equally good for everyone. Simply being able to cast a card in no way insures that it will be as good in your deck as it will be in your neighbor's deck. In fact, many of the artifacts in *Zendikar / Worldwake* vary significantly in value depending on what type of a deck you have.
 
-![](http://wizards.com//mtg/images/daily/li/li81_gearSlice.jpg)  
+![](https://i.ormos.uk/25/12/25128e46f68aaa68dc6468f8d28df2965032c24cff8f75ad6e5a7cc86e412d2c.jpg)  
 
 Since we're already talking about adventures, let's talk about [Adventuring Gear](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear). I have no problem shouting about how much I love [Adventuring Gear](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear). I have a (now beat-up) copy of [Adventuring Gear](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adventuring+Gear) that I keep in my wallet at all times. You know, so I have my gear with me in case I decide to go adventuring. 
 
@@ -124,13 +124,13 @@ If, however, the drafting temperature changed, and it was no longer possible for
 
 A couple of weeks ago I wrote [an article on multikicker](https://web.archive.org/web/20100309000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/79) wherein I argued that [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is borderline unplayable in most decks. 
 
-![](http://wizards.com//mtg/images/daily/li/li81_chaliceSlice.jpg)  
+![](https://i.ormos.uk/4f/eb/4feb8225fdb1609f120edae1d95239a5873fde8315f5139768966809359b2e4e.jpg)  
 
 A few days after the article went live, I was talking to Brian David-Marshall on the phone and he explained that he actually thinks very highly of [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice). At first I was skeptical. I wanted to ask him, "Are you even playing the same format that I am? Why would you think that [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is good? Aren't your decks all trying to curve out with cheap efficient creatures and Equipment like mine are?"
 
 A few minutes later, I realized that our differences of opinion on [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) were arising not because we felt differently about proper applications for the card. While my decks are rarely looking to accelerate to four mana on turn three, Brian's decks often are. Brian is looking to cast [Bladetusk Boar](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar)s, [Shatterskull Giant](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterskull+Giant)s, [Mold Shambler](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mold+Shambler)s, and even [Sky Ruin Drake](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Ruin+Drake)s (which, by the way, is significantly better when it can be cast before turn five). Additionally, Brian often kicks his [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice)s twice to help power out [Vastwood Gorger](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger)s or the kicker ability on his [Mold Shambler](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mold+Shambler)s. 
 
-![](http://wizards.com//mtg/images/daily/li/li81_chaliceAndCards.jpg)  
+![](https://i.ormos.uk/11/56/1156cc94b53023ce490a7c6975f7cd0f14140e7b2f1a082631e94b8d1df0bfac.jpg)  
 
 When you are building your game plan around these types of cards, then it's pretty clear that [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is actually quite good for you. But when your deck's curve pretty much tops out at four and you are mostly trying to overpower your opponents with quick, aggressive creatures and equipment, [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is quite weak.
 
@@ -160,7 +160,7 @@ What this conversation has done is inspire me to think about a format with more 
 
 During your early experiences with a set, it will make a lot of sense to try to learn how to draft a small number of archetypes that you have a particular affinity for. As a format goes on and you become more comfortable with your knowledge, you should look to learn about how to best draft as many different strategies as possible. 
 
-![](http://wizards.com//mtg/images/daily/li/li81_wallet.jpg)  
+![](https://i.ormos.uk/9c/84/9c843d317ace5c01f37c42e1b1626cd35f0a7de8fef2844ec18fca28e9d4546f.jpg)  
 
 When you're going adventuring, you should always do your best to be prepared. Who knows when you're going to have to try something radically different?
 
@@ -223,7 +223,7 @@ You are playing in a *Zendikar / Worldwake* Sealed premier event on **Magic Onli
 
 You sit down for your first game of round one and you draw an opening hand of:
 
-![](http://wizards.com//mtg/images/daily/li/li81_handOfCards.jpg)  
+![](https://i.ormos.uk/fc/55/fc55320f4c3154418dfa4878528f0e32d89f2455cc79b3ba98ca010cbfd3cc13.jpg)  
 
 [Searing Blaze](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze), [Urge to Feed](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urge+to+Feed), [Surrakar Marauder](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surrakar+Marauder), [Ruthless Cullblade](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruthless+Cullblade), [Hedron Rover](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hedron+Rover), [Mountain](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Mountain](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)
 

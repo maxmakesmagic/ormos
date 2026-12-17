@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_2)
 
   
 [Quarterfinal  
@@ -78,7 +78,7 @@ Matt Costa
 Jon Finkel  
 (Delver-Spirits)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_4)
 
   
 [Quarterfinal  
@@ -98,7 +98,7 @@ Unless you're Jon Finkel, that is.
 
 When Jon Finkel was filling out his Top 8 profile for Pro Tour Kuala Lumpur (which he went on to win), he literally couldn't remember how many Pro Tour Top 8s he had under his belt! He thought that Kuala Lumpur was (roughly) his tenth Top 8, when it fact it was his twelfth.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_finkel2.jpg)
+![](https://i.ormos.uk/29/11/291187332d35094abe9eca01e90b9d65bd1b6a2134b17230441a0e9b6e34b4a0.jpg)
 
 *Jon Finkel has so many Pro Tour Top 8s that he loses count on how many he's got!* 
 
@@ -150,7 +150,7 @@ A flashed back [Lingering Souls](https://web.archive.org/web/20120211000000/http
 
 [Dungeon Geists](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) gave Finkel another good threat, and a [Drogskol Captain](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drogskol+Captain) showed up to make the flying spirit even more fearsome.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_finkel1.jpg)
+![](https://i.ormos.uk/6e/55/6e55a6dbdcb23eedb85b61067a3cfeaf1f2e1c22478a10f7774dfb097d87eadb.jpg)
 
 *Pondering over choices.* 
 
@@ -164,7 +164,7 @@ Matt Costa 0, Jon Finkel 2
 
 Costa got off to a quick start in the third game with two copies of [Delver of Secrets](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets), while Finkel spent his first couple of turns digging through his deck with [Gitaxian Probe](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe)s and a [Ponder](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/qf_costa2.jpg)
+![](https://i.ormos.uk/ba/94/ba94a386824bbe48bef69524bbcb65035e8c29f2c70068bfd539847f1170b701.jpg)
 
 *Costa comes out of the gates swinging with not one, but TWO copies of [Delver of Secrets](https://web.archive.org/web/20120211000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets).* 
 

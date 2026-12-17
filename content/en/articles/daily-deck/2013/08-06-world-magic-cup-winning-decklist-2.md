@@ -75,7 +75,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](http://staging.wizards.com/mtg/images/daily/events/wmc13/trophy.jpg)  
+![](https://i.ormos.uk/b2/e5/b2e5162ba7749597f2735e481b3530767d109de05f108fdca83cdb90a4ededca.jpg)  
 
 Congratulations to Yann Guthmann, Raphaël Lévy, Timothée Simonot, and Stephane Soubrier of France, World **Magic** Cup Champions. Check out the complete event coverage right [here](https://web.archive.org/web/20130806000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/welcome). 
 

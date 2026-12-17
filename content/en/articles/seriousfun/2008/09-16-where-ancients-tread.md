@@ -95,7 +95,7 @@ There are moments like that in **Magic**. When your friend draws a card and a bi
 
 There's a certain feeling you get at times like that. It feels a little something like this:
 
-![Where Ancients Tread](http://wizards.com//mtg/images/tcg/products/shardsofalara/6xzhax9icm_EN.jpg)
+![Where Ancients Tread](https://i.ormos.uk/37/dc/37dcf9088c7e68ddcd5f2152aa8eee1a3d254013d1f0b6dbbc6e45f9b0d2b85e.jpg)
 
 In the past—as recently as, say, [last week](https://web.archive.org/web/20220526071912/https://magic.wizards.com/en/articles/archive/serious-fun/mtg/daily/sf/3)—you've seen the "something big" previewed in this column. This time, I've got the rare treat of previewing the tremor that precedes it.
 
@@ -125,7 +125,7 @@ At five mana, Where Ancients Tread is perfectly poised to come down the turn bef
 
 Six mana is a sweet spot for fat creatures. The humble [Craw Wurm](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) and its red counterpart [Axegrinder Giant](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Axegrinder+Giant) cost six mana, as do a fair number of other commons, from [Moss Kami](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami) to [Lairwatch Giant](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lairwatch+Giant) to [Ronom Serpent](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Serpent). Moving up the rarity chain, six mana for 5 power (and usually 5 toughness) is an iconic set of stats, from [Mahamoti Djinn](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn) to [Necrosavant](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrosavant) to [Visara the Dreadful](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara+the+Dreadful) and on to more recent additions, such as [Midnight Banshee](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee), [Twilight Shepherd](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twilight+Shepherd), [Oona, Queen of the Fae](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae), and *Shards of Alara*'s Bull Cerodon:
 
-![Bull Cerodon](http://wizards.com//mtg/images/tcg/products/shardsofalara/wbw71xdm0w_EN.jpg)
+![Bull Cerodon](https://i.ormos.uk/91/80/9180576d1696a17dcdb13109b405d933ceac45c2bb9c8b418fbe5f8a38a2b5bc.jpg)
 
 (You may find yourself wondering what a "cerodon" is. The answer? It is *awesome*.)
 
@@ -135,7 +135,7 @@ So no, there's nothing wrong with curving up to good honest fatties in the six-s
 
 Moving up to seven mana and beyond, you'll find that most creatures hit the mark, including four of the five *Shadowmoor* "hideaway" creatures (such as [Knollspine Dragon](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knollspine+Dragon)), [Blazing Archon](https://web.archive.org/web/20080916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon), and, oh right, my second preview card, the premium foil rare from the Naya intro pack:
 
-![Spearbreaker Behemoth](http://wizards.com//mtg/images/tcg/products/shardsofalara/et48fl9n6b_EN.jpg)
+![Spearbreaker Behemoth](https://i.ormos.uk/11/ab/11abeb3c9051c5d4b64545ac45430610a32440366d019b1fbbac2bf28f4d243d.jpg)
 
 What a beater! Being indestructible doesn't solve all a fatty's problems, but it sure doesn't hurt.
 
@@ -155,7 +155,7 @@ One thing you can't do, unlike with [Pandemonium](https://web.archive.org/web/20
 
 That makes Naya's mechanical theme a great fit with the devour mechanic that Mark Rosewater [previewed yesterday](https://web.archive.org/web/20220526084515/https://magic.wizards.com/en/articles/archive/serious-fun/mtg/daily/mm/4). Devour is the signature mechanic of the black-green-red shard of Jund, but as long as you don't mind mixing shards (as some storyline enthusiasts very well might), devour and Naya's theme are a great fit. Take a look at these two cards:
 
-<table><tbody><tr><td><img alt="Caldera Hellion" src="http://wizards.com//mtg/images/tcg/products/shardsofalara/t1ffgw4m3z_EN.jpg"></td><td><img alt="Mycoloth" src="http://wizards.com//mtg/images/tcg/products/shardsofalara/k8nudkrmjk_EN.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Caldera Hellion" src="https://i.ormos.uk/89/57/89571a64df45c763562bed638ab703a267ace051efd0881ab4a27e5cd591d1f5.jpg"></td><td><img alt="Mycoloth" src="https://i.ormos.uk/82/1b/821b9b177bcd47d0c4b71d21b5da7f746f8a36565ac79f7fa0c8aee0c049dbd5.jpg"></td></tr></tbody></table>
 
 Neither of them naturally has power 5 or greater, but if you sacrifice a creature or two, they'll come into play with enough counters to trigger Where Ancients Tread.
 

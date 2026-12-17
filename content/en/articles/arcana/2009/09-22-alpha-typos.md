@@ -167,7 +167,7 @@ Fine. He doesn't say he's a merfolk, so he doesn't pump himself. But what about 
 
 Uh oh! Not only is "goblin" in his name, it's in his type line! It wasn't until *Revised* that he was corrected to say "Summon Lord" instead.
 
- ![](http://www.wizards.com/global/images/magic/revised/Goblin_King.jpg) 
+ ![](https://i.ormos.uk/e7/00/e7007f403aac5b4845b4ed353369e8fe9e4438090e18bdd803078aae24b234e9.jpg) 
 
   
 
@@ -179,4 +179,4 @@ Making this more complicated was the case of the *Alpha* Goblin Balloon Brigade
 
 What the? This clearly says it gives "goblins" flying. Who's to say it wouldn't give that ability to Mons's Goblin Raiders? Or, for that matter, Goblin King? Well, Richard Garfield, that's who! That wasn't his intent, so the wording was changed for *Revised*.
 
- ![](http://www.wizards.com/global/images/magic/revised/Goblin_Balloon_Brigade.jpg)
+ ![](https://i.ormos.uk/c0/99/c0998fd4d9d92be0d4bb65c2c0269361cf16f8c822000df3df54b40ff25b591a.jpg)

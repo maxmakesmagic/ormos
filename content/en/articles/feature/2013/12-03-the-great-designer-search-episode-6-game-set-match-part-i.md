@@ -91,7 +91,7 @@ So how did our five remaining applicants do? Let’s take a look.
 
 ### Mark Globus
 
-> ![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_mark-globus_picMain_en.jpg)**Ancestral Spirit** (common)  
+> ![](https://i.ormos.uk/9f/d2/9fd2ba18706ebf441f475c2a24561df2a95e22a9cf621dfd9db9334f22fd2802.jpg)**Ancestral Spirit** (common)  
 >  2W  
 >  Creature - Spirit  
 >  2/2  
@@ -177,7 +177,7 @@ Part of design is recognizing strong ideas and expanding on them.
 
 ### Graeme Hopkins
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_graeme-hopkins_picMain_en.jpg)
+![](https://i.ormos.uk/1c/b6/1cb650edf3801367b5eb73e98cc84c08ede467dd8d2b1cabe1e1a0c9e686ec78.jpg)
 
 Please note: Because the assumed common land cycle is quite significant, all 12 "black" commons are included below. If only 11 are to be allowed, please exclude the last common, "Sulrathi Depths."
 
@@ -289,7 +289,7 @@ Major focus was to make the set play well both with itself and with other sets.
 
 ### Alexis Janson
 
-![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_alexis-jansen_picMain_en.jpg)Set "Chicken":  
+![](https://i.ormos.uk/61/32/61320ceca9b7ef1e88939b33ec5b76b33cab011e8036f6b7d578de718ab783e2.jpg)Set "Chicken":  
  \[from the "Winner Winner / Chicken / Dinner" block\]
 
 > **Vile Praetor** (common)  
@@ -376,7 +376,7 @@ Mutations, consumption, subversive control of others. (Pawns) Keywords inspired 
 
 ### Kenneth Nagle
 
-> ![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_kenneth-nagle_picMain_en.jpg)**Rikt Initiate** (Common)  
+> ![](https://i.ormos.uk/b1/45/b145e8cd19a638de96f5866db343e7773e90157c9dbf5611141fadc8acf53075.jpg)**Rikt Initiate** (Common)  
 >  G  
 >  Creature - Insect Druid  
 >  Reveal a land card from your hand, Tap: Add one mana of any color the revealed land could produce to your mana pool.  
@@ -501,7 +501,7 @@ Playtested with *Time Spiral* G/R and G/B Sealed decks, which I humbly encourage
 
 ### Ryan Sutherland
 
-> ![](http://archive.wizards.com/global/images/mtgcom_designersearchprofile_ryan-sutherland_picMain_en.jpg)**Brute Strength** (Common)  
+> ![](https://i.ormos.uk/b7/8e/b78e7b125ba59b82812262e0fbd79714b6a1bd753f186f2182d1fcc11a9ca071.jpg)**Brute Strength** (Common)  
 >  1G  
 >  Instant  
 >  Choose one – Target creature gains +1/+1 and trample until end of turn, or target creature with trample gains +4/+4 until end of turn.

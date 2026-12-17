@@ -61,7 +61,7 @@ Greetings and welcome back to the little column we like to call Magic Academy. O
 
 ### Just the FAQs, ma'am
 
-![](http://archive.wizards.com/magic/images/academy/4_rulebook.jpg)
+![](https://i.ormos.uk/6f/69/6f6900f2e9dd84cb122097c7b3ce617255c6f1611df5ad165357528a83e83a69.jpg)
 
 All right, to start this adventure, allow me to point to two handy resources that you may not have accessed before, but that you will want to be aware of now and in the future. The first handy resource is the [basic rulebook](http://archive.wizards.com/magic/rules/mtg9edrulebook_en.pdf) (1 MB pdf). This is what I expect you to have some knowledge of as we stride forward into the great unknown. While I am going to repeat some of the information contained therein, it's possible that what we discuss today will be moderately confusing if you haven't walked through the basic rulebook at least once. The rulebook is written in an easy-to-understand fashion, and the info there is still good for an occasional refresher course even for the more advanced player. If questions should arise during your early playing days, go to the section of the basic rulebook that talks about whatever subject you are having a problem with and see if the answer presents itself.
 
@@ -77,7 +77,7 @@ Created with the addition of the Sixth Edition rules, the stack is where spells 
 
 How does it work? Well, a player (we'll call him Ben) with priority plays a spell or ability, and it is added to the stack. At this point, Ben has the option of adding additional spells or abilities on top of the stack (note: this means you can respond to your own spells or abilities), or they can choose to pass priority to their opponent (we'll call him Opie) and see if the spell or ability resolves. Once Opie has priority, he can then add spells or abilities to the stack on top of Ben's, or he can pass. Priority goes back and forth until both players pass in a row. When both players pass, the spell or ability on top of the stack (the last card played) resolves. This is commonly referred to as "Last In, First Out" or LIFO. After each spell or ability resolves, the active player (the player whose turn it is) gets priority again.
 
-![](http://archive.wizards.com/magic/images/academy/4_stack.jpg)
+![](https://i.ormos.uk/6f/06/6f06860267d90a3432388a4d6a0b5766bf080cb9828ad2cdf32f85928e345d60.jpg)
 
 At first that may sound complicated, but as you get used to using it in practice it will become second nature. To show this using an example, Ben decides he wants to cast Grizzly Bears, so he adds the Grizzly Bears to the stack. Opie doesn't have any way of stopping the Bears from resolving, so he passes, meaning the Grizzly Bears are now in play and the stack is now empty.
 
@@ -168,7 +168,7 @@ There are two things you will want to pay particular attention to regarding the 
 
 Cards that say "*at* end of turn" (like the Viashino Sandstalker below) have their trigger occur at the *beginning* of the end of turn step.
 
-![](http://archive.wizards.com/magic/images/academy/4_eot.jpg)
+![](https://i.ormos.uk/77/cd/77cdb3d3e8cdb65dfee99ca4ba3f2980e0e7f253649b00cb76e23540fd247a65.jpg)
 
 So, if you play a Viashino Sandstalker during your first main phase and then attack with it during your combat phase, once you get to the beginning of your "end of turn step" the Sandstalker's return to hand effect will trigger.
 
@@ -202,7 +202,7 @@ c) You don't get to just change steps - the game itself pulls you along. When al
 Ben is squaring off against Opie in the battle of the kitchen table. Ben is playing [our Green/Red deck from last week](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/3), while Opie has his own black/white concoction. The board currently looks like this:
 
 **Ben** (cards in hand): Giant Growth, Llanowar Elves, Trained Armodon, Verdant Force, Forest  
-![](http://archive.wizards.com/magic/images/academy/4_board1.jpg)  
+![](https://i.ormos.uk/a4/14/a414ac31967eae1dc066f7435b0d1c141454a6c9fed3f6d1427c7b7cd285c3cd.jpg)  
 **Opie** (cards in hand): Mending Hands, Dark Banishing, 2 Swamp
 
 Take a second to note how the cards are laid out on the board. Lands go in the green zone closest to the player. Creatures, artifacts, and enchantments go above that, and then the red zone is where you put creatures when you are attacking with them. Arranging your cards in this fashion is the standard at Grand Prix and Pro Tour events, and it makes it a lot easier to see what resources each player has so it's a good habit to get into right from the start.
@@ -225,7 +225,7 @@ It is now **Opie's turn**.
 
 *Beginning Phase*: Opie untaps his tapped permanents. At the beginning of his upkeep, Opie draws a card (Enfeeblement) and loses one life from his Phyrexian Arena. He then moves into his draw step and draws his card for the turn (a Swamp).
 
-![](http://archive.wizards.com/magic/images/academy/4_board2.jpg)
+![](https://i.ormos.uk/57/66/5766c9ddea4802ccacc1e7dfd15c1c90d22e9eb7f9fe09d06f984bf458cf137a.jpg)
 
 *First Main Phase*: Opie decides he wants to attack with his Giant Cockroach this turn, so he casts Enfeeblement on Ben's Trained Armodon. Neither player has any further actions, and the game moves into combat.
 
@@ -241,7 +241,7 @@ That's all I've got for today, folks. Next week we'll discuss how you figure out
 
 ### Additional Reading
 
-![](http://archive.wizards.com/magic/images/academy/4_counterspell.jpg)
+![](https://i.ormos.uk/30/df/30dfdf111ccbfefe03e4deefc6db1ec32064cedeaba34f7a4540e2611565d434.jpg)
 
 Nothing yields an enormous stack quite like a counterspell war. For those of you interested in a sample mammoth stack, check out this monster from a match during German Nationals in 2003, pictured to the right.
 

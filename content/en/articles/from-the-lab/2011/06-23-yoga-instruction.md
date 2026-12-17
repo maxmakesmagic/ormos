@@ -115,7 +115,7 @@ The weird Mirrodin rare gives me ![Green mana](/assets/mana/green.svg) for each 
 
 Although the [Haru-Onna](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haru-Onna)s could lend themselves to a Spirit/Arcane deck, I instead focused on Elementals. [Smokebraider](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokebraider) and [Mulldrifter](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) give the deck some juice. Among +1/+1 counter distributors, I gave the nod to [Forgotten Ancient](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) (perfect fit) and [Hunting Triad](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad) (a versatile pet card of mine.)
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Smokebraider" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Smokebraider"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Mulldrifter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mulldrifter"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Smokebraider" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Smokebraider"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Mulldrifter" src="https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 <section class="archive-deck" data-deck id="tanglesoul">
 <h2>Tanglesoul</h2>
@@ -273,7 +273,7 @@ Where to begin? The first obvious strategy I see is giving away permanents that 
 
 The most hilarious find was [Loxodon Peacekeeper](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Peacekeeper). A whopping 4/4 for two, this Elephant constantly takes the side of the lowest life total. Since I'm playing a bunch of the old pain lands anyway, I might get to swing with it once or twice. But once it eventually shuttles over to the other side, Zedruu will turn it into an extra life and card a turn. Sure, your opponent can whack you for 4, but then you might be in need of Peace. Mind games aplenty with this deck.
 
-![Loxodon Peacekeeper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Peacekeeper)
+![Loxodon Peacekeeper](https://i.ormos.uk/63/68/6368739eb3a27a1a05c4d5da9c81423c3a19b7de491e9452d6939ae29d1c9b45.jpg)
 
   
 
@@ -352,13 +352,13 @@ Here's another Zedruu deck, because I adore this gal so much. This deck is a bit
 
 See, while brainstorming for the Greathearted one, I stumbled across [Sky Swallower](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower), and had a good old laugh. A classic reject rare of its day, the maligned Leviathan (one of many maligned Leviathans) generates more amusement than actual time in a deck. I've a feeling, though, that Zedruu might very well trade the world for such a pet.
 
-![Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sky+Swallower)
+![Sky Swallower](https://i.ormos.uk/03/46/034618fdb84e4445b79a7509eb97aca99729ab4ca23d0904198eae65ca146bae.jpg)
 
   
 
 Of course, you don't want Zedruu shipped off your to your opponent as well. That's why you send her on an [Otherworldly Journey](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey) first. Come on, you think it's her first time on a spiritual sojourn? Let her chill in an eternal lava lamp for a while. Meanwhile, back in the physical realm, your 8/8 flyer has just SWALLOWED THE SKY. When Zedruu descends, you'll have accomplished your goal. However many permanents you gave away with [Sky Swallower](https://web.archive.org/web/20110623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) (ideally just lands or now-useless creatures with "enters the battlefield" abilities) will be the amount of life and cards you'll acquire from the Minotaur Monk's teachings every upkeep.
 
-![Otherworldly Journey](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Otherworldly+Journey)
+![Otherworldly Journey](https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg)
 
   
 

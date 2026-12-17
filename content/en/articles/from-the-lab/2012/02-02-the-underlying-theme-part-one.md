@@ -91,7 +91,7 @@ render_recovery:
 ---
 Hello and welcome back to the Lab. Although my attention has recently been devoured by *Dark Ascension* and all of its goodness, I have some thematic matters to attend to for this week and next. Before last year ran out, I announced another of my silly but endearing contests.
 
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl180_theme.jpg)  
+![](https://i.ormos.uk/cf/73/cf73bb9c4fc4550f608b698322e25c12160f6bfd85a154efa4e793eacf2a9560.jpg)  
 
 This contest was all about building a deck around an external theme of the submitter's choice, be it a film, game, character, or something like that. I was particularly looking for decks that somehow conveyed the elements of what they were based on through their gameplay or card choices. Many decks were really fun to read and analyze. I felt pained nearly each time I eliminated a deck, but I had to whittle the field down to a smallish number. I went with ten submissions in the end, sorted by media type and split up for this week and next.
 
@@ -107,7 +107,7 @@ Many submissions were based on films. Nick Sorensen sent in a great deck based a
 
 I won't spoil the film for anyone, but this looks like an accurate reflection to me. [Jace's Archivist](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist) essentially wipes your short term memories away, replacing them with a new set. And just like Leonard, you can [Ponder](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and [Brainstorm](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) to keep yourself on track.
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ponder"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Brainstorm"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder"><img alt="" src="https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm"><img alt="" src="https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg"></a></div></div></td></tr></tbody></table>
 
 The victory condition? "The lone [Megrim](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) is what ties this deck together. As Leonard, you have to hunt down your foe by using your cunningness." Having only one [Megrim](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) also reflects one of the deeper secrets in the film, as you could draw into it too late and lose your grasp on what actually happened and what your memories really reveal.
 
@@ -347,7 +347,7 @@ Hold your horses. Only one deck came in under this category. Don't freak out. I 
 
 He says, "My submission for the theme deck contest is a tribute to *Fullmetal Alchemist*. The general theme of this deck reflects the themes from *Fullmetal Alchemist* by utilizing cards that refer to alchemy specifically, convert resources via the law of 'equivalent exchange,' and use the transmute or transfigure mechanics to tutor out the appropriate card or combo for a win. Some darker flavor, especially via life payment and exchanges made with the graveyard, is meant to convey the ultimate taboo of 'Human Transmutation'—the attempt to use alchemy to create life or bring back the dead. The most coveted object in the world of alchemy is the Philosopher's Stone, and if **Magic** has ever printed such a card, I would like to point out that the card is [Umezawa's Jitte](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). I stray away from the concept of mana as the means by which the deck casts spells, because alchemy is about exchange, not about magic. For this reason, you might have to look a little deeper to understand the way that converting life into mana, counters into creatures, life into creatures, and damage into power reflect the theme."
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
+[![](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)](https://web.archive.org/web/20120202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)
 
   
 
@@ -434,7 +434,7 @@ Robert didn't have an extensive list of similarities, but that's okay; some are 
 </section>
 
   
-![](http://archive.wizards.com/mtg/images/daily/ftl/ftl180_starwars.jpg)
+![](https://i.ormos.uk/6e/88/6e889376496129ce6ad2e55ce3bdbc5a313ed8dba1f6124238290ffcd71c5807.jpg)
 
 Duel Decks?
 
@@ -672,4 +672,4 @@ Well then. Hope you all enjoyed these decks! Come back next week for more reader
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_Launch_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/DKA_ArticleFooterBanner_Launch_Button01_Static.jpg)](https://web.archive.org/web/20120202000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)
+![](https://i.ormos.uk/bb/4d/bb4d525556b5ceb9307ccc31bd5a17a5117731f63445853d57ee602ed56d79f4.jpg)[![](https://i.ormos.uk/26/ea/26ea1be8e1ea498476cabd0b0cd7589ee2afc6ea95481611c4516207c52e0219.jpg)](https://web.archive.org/web/20120202000000/https://magic.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/darkascension)

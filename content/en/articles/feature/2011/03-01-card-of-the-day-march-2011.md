@@ -89,11 +89,11 @@ render_recovery: []
 
 **[Galvanic Key](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Key)** – *Mirrodin* common. [Galvanic Key](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Key) is a reworking of [Voltaic Key](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key), except that it references Luigi Galvani rather than Alessandro Volta. Or they might just both be using terms related to electricity, rather than 18th-century Italian physicists. That seems more likely.
 
-![Chrome Mox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
+![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
 **[Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)** – *Mirrodin* rare. According to [this Arcana from 2004](https://web.archive.org/web/20110301000000/https://magic.wizards.com/en/articles/archive/artist-easter-eggs-2004-04-01), you can see Karn's reflection in [Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). But since that arcana also claims you can see Britney Spears in [Black Lotus](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and was on April First, it's possible that it's lying.
 
-![Chalice of the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)
+![Chalice of the Void](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)
 
 **[Chalice of the Void](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)** – *Mirrodin* rare. At the [2001 Magic Invitational](/en/articles/event-coverage/2015/09-02-2001-magic-invitational) in Cape Town, South Africa, Gary Wise submitted a card called [Artifact of Doom](/en/articles/event-coverage/2015/09-02-players-card-submissions) to be made if he won. He didn't win, but R&D liked the card and turned it into [Chalice of the Void](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). Wise's original version cost ![2 generic mana](/assets/mana/colorless2.svg) instead of ![X generic mana](/assets/mana/x.svg)![X generic mana](/assets/mana/x.svg), but that got changed pretty quickly.
 
@@ -105,7 +105,7 @@ render_recovery: []
 
 **[Rashka the Slayer](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashka+the+Slayer)** – *Homelands* uncommon. Christopher Rush requested to do the art for [Rashka the Slayer](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rashka+the+Slayer). "I wanted the [Baron Sengir](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) but he was taken, so I took the character that wanted to kill him," he explained in *Duelist 7*.
 
-![Urza's Bauble](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Bauble)
+![Urza's Bauble](https://i.ormos.uk/11/2f/112f3d869f3018aba598b208072dfa3d73567fa3ff6a5b7eed27d9776cde3e09.jpg)
 
 **[Urza's Bauble](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Bauble)** – *Ice Age* uncommon. The original flavor text for [Urza's Bauble](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Bauble) read, "This margin will not permit a description of the ingenious bauble." But it turned out to be too accurate: it wouldn't fit on the card.
 
@@ -121,7 +121,7 @@ render_recovery: []
 
 **[Animate Artifact](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Artifact)** – *Masters Edition IV* uncommon. Originally, [Animate Artifact](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Artifact) could affect artifacts that were already creatures, but when it was printed in *Revised*, it got the sentence "Has no effect on artifact creatures" added to its rules text.
 
-![Sword of Kaldra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+Kaldra)
+![Sword of Kaldra](https://i.ormos.uk/3e/4e/3e4e6aef6cf9a054795e6d5f8c97b1ba7c9b9255a705da3e878a335f105f5685.jpg)
 
 **[Sword of Kaldra](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)** – *Mirrodin* rare. Speaking of Living Weapons, how about a sword that can eventually generate something to carry it? It requires [Shield of Kaldra](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra) and [Helm of Kaldra](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) to work, but to be fair, Kaldra is a bit more impressive than a 0/0 Germ.
 

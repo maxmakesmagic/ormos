@@ -69,7 +69,7 @@ It has [Power](/en/articles/arcana/2003/10-15-the-power-nine-2)!
 
 It has... other fun cards, too!
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Elspeth, Sun's Champion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Elspeth%2C+Sun%27s+Champion"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Necropotence" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Necropotence"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Elspeth, Sun's Champion" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Elspeth%2C+Sun%27s+Champion"></div></div>&#10;					</td>&#10;					<td>&#10;						<div><div><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
 [More details here.](/en/articles/feature/2013/12-08-2013-holiday-cube-and-commander-2013) 
 

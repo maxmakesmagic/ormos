@@ -51,9 +51,9 @@ archive_source:
   sha256: f3ac0c2d99c5c3aac79535782a8dd7da3cee88894f61f456f4cf971a363d64e0
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/digital/newPlayerExp/EN_New_Player_Header.jpg)
 

@@ -71,6 +71,6 @@ This week's desktop wallpaper features Jim Murray's [Phyrexian Negator](https://
 [2560x1600 pixels](https://i.ormos.uk/76/b0/76b0596717593bb1ece6107c15ad057e1966914017b823f1f08c591202eaaa69.jpg)  
 [320x480 pixels (iPhone)](https://i.ormos.uk/8f/b3/8fb317b720697d8c817297833a42974d7f6a412e1d12b61787a8fad1132545bc.jpg)
 
-![](http://archive.wizards.com/mtg/images/tcg/products/phyrexiavsthecoalition/phyrexiavsthecoalition_productshot.jpg)
+![](https://i.ormos.uk/0b/2c/0b2cd46588d0fccd1bb50aac8b15f51a1e4c995de27666e860964f91c464d077.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20170818202603/http://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

@@ -61,7 +61,7 @@ archive_source:
   sha256: d8e709eb19a7c213210b955af36d0cd05c33b295a2742bf055f2605778e3e566
 render_recovery: []
 ---
-![Ajani Goldmane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+![Ajani Goldmane](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 
 Congratulations, you've found Ajani Goldmane. 
 

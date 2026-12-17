@@ -528,9 +528,9 @@ There are many thousands of flavor text gems that are near and dear to me that a
 
 Well, it's back to the flavor mines for me, but stay tuned, fellow Vorthosians! We're cooking up a bunch more future classics that are *en route* to a card store near you!
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Button01_Static.jpg)](https://web.archive.org/web/20130807000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_RightOfButton01.jpg)
 
@@ -545,7 +545,7 @@ Well, it's back to the flavor mines for me, but stay tuned, fellow Vorthosians! 
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Adam Lee](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_adamlee.jpg)**Adam Lee**  
+![Adam Lee](https://i.ormos.uk/24/06/2406e2ec701d1bd5594d048381f2906d3921a5ff21cc2a17f605b56c8828a458.jpg)**Adam Lee**  
   
 [Email Adam](https://web.archive.org/web/20130807000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Adam%20Leeamp;amp;headline=%5BTop%2020%20Flavor%20Text%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20130807000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Lee)  
 [Uncharted Realms Archive](https://web.archive.org/web/20130807000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=Uncharted%20Realmsamp;description=Uncharted%20Realms)  

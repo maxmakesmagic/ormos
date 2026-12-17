@@ -73,7 +73,7 @@ render_recovery: []
 ---
 In recent articles, you may have seen R&D playtest cards that looked like this:
 
-[![Smokebraider](http://archive.wizards.com/magic/images/mtgcom/fcpics/features/444_LRWPlaytest.jpg)](https://web.archive.org/web/20080304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smokebraider)
+[![Smokebraider](https://i.ormos.uk/48/87/4887b0c1a806fc6871dc10d336dc9c53e5cdbfd6ab073886ed270719bbe6cfbc.jpg)](https://web.archive.org/web/20080304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Smokebraider)
 
 …or even like this:
 
@@ -81,7 +81,7 @@ In recent articles, you may have seen R&D playtest cards that looked like this:
 
 But you've also seen R&D playtest cards that look like this:
 
-[![Vedalken Shackles](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/af13_hat.jpg)](https://web.archive.org/web/20080304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vedalken%2BShackles)
+[![Vedalken Shackles](https://i.ormos.uk/a0/9b/a09b103f6aca9d90a1e0a5f92a6b2617f9cae0ce55a84693017537c91de03a4c.jpg)](https://web.archive.org/web/20080304000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vedalken%2BShackles)
 
 …and it's these cards that R&D playtesters spend much of their time playing. The fancy printouts are primarily for Limited play during periods when the set's contents are relatively stable. But during heavy Constructed testing, when power, toughness, abilities, and even cost are switching all over the place, developers tend not to bother writing out all of the information that might just change anyway. They use shortcuts—like, say, this one:
 

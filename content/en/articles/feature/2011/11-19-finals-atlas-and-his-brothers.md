@@ -69,7 +69,7 @@ archive_source:
   sha256: d83f39379d6a2fb83100ec49c70e8fec4f3727892656e9b9c7acdcccdd3bc8c5
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
 
   
 [Richard Bland  
@@ -90,7 +90,7 @@ It is not often that I get to write about a fellow countryman in the finals of a
 
 Going into the Top 8, Bland had to face Luis Scott-Vargas, who was pushing to become player of the year. There he took it down in a tense five-game set, where mana issues made life rough for LSV, and a relentless sea of tokens from the unassuming Englishman capitalised on those issues. His semifinals saw him running over Canada's David Caplan in three lightning-fast games. There his deck was well positioned to do its thing without being disrupted by Caplan's burn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/finals_bland_vs_iyanaga.jpg)
+![](https://i.ormos.uk/5f/1d/5f1d580b4edfce14295fab53bd6e5724afc552faa41741acea2d769a0c57b043.jpg)
 
 *Great Britain versus Japan.* 
 
@@ -108,7 +108,7 @@ Bland had a turn-three [Blade Splicer](https://web.archive.org/web/2011111900000
 
 Despite starting on four cards, Richard Bland was making a game of it. He cast a [Hero of Bladehold](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold), which prompted a [Green Sun's Zenith](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) for [Thrun, the Last Troll](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) from Iyanaga. Bland fired back with a [Blade Splicer](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Splicer), to which Iyanaga found a [Primeval Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) fetching two copies of [Inkmoth Nexus](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus).
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/finals_iyanaga1.jpg)
+![](https://i.ormos.uk/17/ad/17ad5d94011e383acd6114e422a2ea65b95aa24bb9f723975de8010eeba7796b.jpg)
 
 *Iyanaga, having gone through some very rough competition, now stares down Green-White Token Town in the finals.* 
 
@@ -128,7 +128,7 @@ Iyanaga 1, Bland 0
 
 For the second game there were again mulligans, this time taking Bland to six cards, and Iyanaga to five, in spite of Bland's suggestion that it might be polite for Iyanaga to go down one more card.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/finals_bland.jpg)
+![](https://i.ormos.uk/00/cf/00cf1e213aa3ef2ffbdb753813342d9be317a3029a916c84e6828f118da141ff.jpg)
 
 *Richard Bland, down a game, was happy to see his opponent go to five.* 
 
@@ -142,7 +142,7 @@ A [Primeval Titan](https://web.archive.org/web/20111119000000/https://gatherer.w
 
 Iyanaga cast a [Sphere of the Suns](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns), and activated both copies of [Inkmoth Nexus](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus). He didn't attack with them though, instead choosing to cast [Galvanic Blast](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) to put Richard to 12 life. Another one made it 8 life. Richard laughed a little as a third [Galvanic Blast](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) came his way. When the fourth came, he had no response at all but to scoop up his cards.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/finals_iyanaga2.jpg)
+![](https://i.ormos.uk/e1/7f/e17f5a7b66d4d524db8851ad71d0c966a94105c28a25b3a5e467ee90594bcc6a.jpg)
 
 *Hey! The metalcraft on [Galvanic Blast](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) is explosive!* 
 
@@ -160,7 +160,7 @@ Bland had little to cast, while Iyanaga went still further up on mana with anoth
 
 The Titan that came along was [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), which killed off the Germ holding [Mortarpod](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) and got Bland for a cheeky point. Again Bland was short on white mana for just a little too long, being a turn or two late in casting [Hero of Bladehold](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold). A second [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) from Iyanaga dealt with the Hero and left Bland unable to block. One draw step later he was extending his hand, to be the first to congratulate Jun'ya Iyanaga of Japan, the 2011 *Magic* World Champion!
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/finals_outcome.jpg)
+![](https://i.ormos.uk/d7/81/d78187eb8a78be152ecbb8366d6eb63289bc42d8af98c0c77ee414030096cb00.jpg)
 
  
 

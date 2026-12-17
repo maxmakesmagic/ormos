@@ -140,7 +140,7 @@ First up we have [Crystalline Sliver](https://web.archive.org/web/20091109000000
 
 Next up we have [Magma Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver) versus [Crystalline Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver).
 
-<table><tbody><tr><td><div><div><img alt="Magma Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Magma+Sliver"></div></div></td><td><div><div><img alt="Crystalline Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crystalline+Sliver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Magma Sliver" src="https://i.ormos.uk/db/d7/dbd7230e7e1477c373761b64ddde0a43ab8b1a4c3162b4433d15b6bd4fa54f41.jpg"></div></div></td><td><div><div><img alt="Crystalline Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crystalline+Sliver"></div></div></td></tr></tbody></table>
 
 [Magma Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver) lets you skyrocket the power of your Slivers with its sick tap ability. However, it requires targeting your Slivers, which [Crystalline Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver) prevents. Even though we definitely enjoy the power boost of [Magma Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver), we've already chosen [Crystalline Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver) from above.
 
@@ -174,7 +174,7 @@ Since granting your Slivers double strike is just better than giving them first 
 
 Next up is [Heart Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Sliver) and [Firewake Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firewake+Sliver).
 
-<table><tbody><tr><td><div><div><img alt="Heart Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Heart+Sliver"></div></div></td><td><div><div><img alt="Firewake Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Firewake+Sliver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Heart Sliver" src="https://i.ormos.uk/ec/bd/ecbd5d2a22c77174b4913efdf278a2a78795054b88736bacd016626cface1be9.jpg"></div></div></td><td><div><div><img alt="Firewake Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Firewake+Sliver"></div></div></td></tr></tbody></table>
 
 Both of these Slivers grant haste. [Firewake Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firewake+Sliver) does some more weird stuff. While my main colors just happen to be red and green, [Firewake Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firewake+Sliver) has a targeted effect that gets hosed by my [Crystalline Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver). The straightforward [Heart Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+Sliver) does what I'm looking for without the weirdness attached.
 
@@ -223,7 +223,7 @@ Short answer: [Sliver Overlord](https://web.archive.org/web/20091109000000/https
 
 Next up is [Muscle Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver) and [Sinew Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinew+Sliver).
 
-<table><tbody><tr><td><div><div><img alt="Muscle Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Muscle+Sliver"></div></div></td><td><div><div><img alt="Sinew Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sinew+Sliver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Muscle Sliver" src="https://i.ormos.uk/7a/f1/7af1347da6301a78cb2def58a5c5c133cc1e243ae43f3993477fd39589efb9d1.jpg"></div></div></td><td><div><div><img alt="Sinew Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sinew+Sliver"></div></div></td></tr></tbody></table>
 
 Both these Slivers grant +1/+1, a "Lord" in the most traditional sense. [Muscle Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver) is particularly famous—IIRC the first ever "better than [Grizzly Bears](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears)" bear though it still avoids the "strictly better" comparison.
 
@@ -233,7 +233,7 @@ They literally do the same thing, so I chose the more famous and loved [Muscle S
 
 Next up is [Clot Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clot+Sliver) and [Crypt Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Sliver).
 
-<table><tbody><tr><td><div><div><img alt="Clot Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Clot+Sliver"></div></div></td><td><div><div><img alt="Crypt Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Crypt+Sliver"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Clot Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Clot+Sliver"></div></div></td><td><div><div><img alt="Crypt Sliver" src="https://i.ormos.uk/17/a4/17a488389a70c50e8e9bd5cddca68619f55eca4b5e27c02ad91b9d778f287e85.jpg"></div></div></td></tr></tbody></table>
 
 Both of these Slivers regenerate your Slivers. Clot costs ![2 generic mana](/assets/mana/colorless2.svg) while Crypt costs tapping (a Sliver without Summoning Sickness). The stickler is, again, that darned [Crystalline Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver) bomboing with [Crypt Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Sliver)'s targeting, so in goes never-been-foiled [Clot Sliver](https://web.archive.org/web/20091109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clot+Sliver).
 

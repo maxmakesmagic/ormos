@@ -63,7 +63,7 @@ The number in the bottom right corner of a planeswalker card is its "loyalty." A
 
 Planeswalkers have activated abilities. You can activate one of these abilities whenever you could cast a sorcery, but only one of a planeswalker's abilities may be activated during each of your turns.
 
-The cost to activate a planeswalker's ability is to add or remove loyalty counters from that planeswalker. For example, the symbol ![](http://archive.wizards.com/mtg/images/tcg/resources/plus1.jpg) means "Put 1 loyalty counter on this planeswalker," and the symbol ![](http://archive.wizards.com/mtg/images/tcg/resources/neg3.jpg) means "Remove 3 loyalty counters from this planeswalker." You can't activate an ability that removes loyalty counters unless the planeswalker has at least that many loyalty counters on it.
+The cost to activate a planeswalker's ability is to add or remove loyalty counters from that planeswalker. For example, the symbol ![](https://i.ormos.uk/40/d5/40d57dcdbdb4a8b54353f263b94ae10ae18012d573a93fd07a898bf9844a1623.jpg) means "Put 1 loyalty counter on this planeswalker," and the symbol ![](https://i.ormos.uk/7e/03/7e03e215edfd4e9d4d853e826e8484893016edaa8214b3464e1bf667759f1c31.jpg) means "Remove 3 loyalty counters from this planeswalker." You can't activate an ability that removes loyalty counters unless the planeswalker has at least that many loyalty counters on it.
 
 **Fighting a Planeswalker**
 

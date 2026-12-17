@@ -73,7 +73,7 @@ render_recovery: []
 
 **[Poisonbelly Ogre](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Poisonbelly+Ogre)** – *Guildpact* common. The flavor text for [Poisonbelly Ogre](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Poisonbelly+Ogre) speculates that it might be of either Simic or Golgari origin. Of the two, Golgari seems more likely, since the Simic guild doesn't involve black mana. Neither guild was in *Guildpact*, but the Ogre surely isn't Orzhov.
 
-![Metalworker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metalworker)
+![Metalworker](https://i.ormos.uk/c3/78/c378cacc1ace4ab2c2259400514c029d349d83ff617a13d1e3fefe047ebe2738.jpg)
 
 **[Metalworker](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)** – *Urza's Destiny* rare. Back in the days of 2000-2003, when [Metalworker](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) was tearing up tournaments, the deck was sometimes referred to as "mono-brown" because it was all artifacts. That name stopped working when artifacts stopped having brown card borders.
 
@@ -89,7 +89,7 @@ render_recovery: []
 
 **[Phyrexian Rager](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager)** – *Apocalypse* common. [Phyrexian Rager](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rager) first appeared in *Apocalypse*, then showed up in *Tenth Edition* and *Duel Decks: Garruk vs. Liliana*. And it's also in *Mirrodin Besieged*! That Horror sure gets around.
 
-![Mirrodin's Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
+![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
 **[Mirrodin's Core](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)** – *Darksteel* uncommon. According to the *Mirrodin* Style Guide, "The interior of Mirrodin is a vast, featureless expanse of silvery, dull metal. The only features of the landscape are the mycosynth, the occasional artifact creature, and Panopticon. The interior is lit by the mana-core sun, which washes everything in intense, pure-white light. The mana core appears as a giant sphere of pure white plasma suspended at the nucleus of the planar sphere."
 
@@ -109,7 +109,7 @@ render_recovery: []
 
 **[Look at Me, I'm R&D](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Look+at+Me%2C+I%27m+R%26D)** – *Unhinged* rare. [Look at Me, I'm R&D](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Look+at+Me%2C+I%27m+R%26D) is the only card in **Magic** with no artist credit. It also had no art!
 
-![Blade of the Sixth Pride](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+of+the+Sixth+Pride)
+![Blade of the Sixth Pride](https://i.ormos.uk/47/be/47beffa4dbb4331249a8b854ec21f55559859ddcdeac9a7bb9c1d97853c7663c.jpg)
 
 **[Blade of the Sixth Pride](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Sixth+Pride)** – *Future Sight* common. *Future Sight* brought the "future-shifted" card frame into **Magic**, and the future-shifted vanillas had their own textless version. There's room for eight mana symbols there, which ought to be enough for any creature. Well, any vanilla creature. Sorry, [Progenitus](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Progenitus) and [B.F.M. (Big Furry Monster)](https://web.archive.org/web/20110103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=B.F.M.%2B%2528Big%2BFurry%2BMonster%2529)!
 

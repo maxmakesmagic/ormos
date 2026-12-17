@@ -51,7 +51,7 @@ archive_source:
   sha256: 403979c1737bbf40e4782cda3f0f7e4b53fa2b46f77a141b0d43ccb36df49a81
 render_recovery: []
 ---
-[![](http://wizards.com//mtg/images/daily/events/gpmon14/129x129.jpg)
+[![](https://i.ormos.uk/8d/41/8d41b92afb556d8b424a1d31c9c4630151daa71e6e9f1bbd58f168effc549c3b.jpg)
 
 #### Fabiano Flies to Victory in Montreal](https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmon14/welcome)
 

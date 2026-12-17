@@ -112,7 +112,7 @@ Most Hellions are huge—about the size of freight trains. They should be 3/3 at
 
 Hellions are manifestations of nature's blind rage, and should have abilities that represent this feel in their mechanics. They should feel mighty, unpredictable, and hostile. Hellions love haste. They love abilities that damage other creatures. If you want to extend the fine tradition of Hellions, be sure to include mechanics that cause harm and chaos to the board, *now*. 
 
-![Volcano Hellion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcano+Hellion)
+![Volcano Hellion](https://i.ormos.uk/35/f7/35f741e7363660b68d207760382572b8925c7dd2a83b50c0bac8f64a6f973025.jpg)
 
 Maybe you've thought of a Hellion design of your own. Here's a quick quiz—is it red? Hellions are about as red-aligned as creatures come. If your design doesn't have red mana in the cost, it's probably not a proper Hellion, and you're probably a terrible person! I mean designer! The fact that Hellions lack flying helps distinguish them from some of red's other iconic creatures, such as Dragons, rocs, and Phoenixes.
 
@@ -134,7 +134,7 @@ Welcome back. We're looking at flavor-driven design principles of some of **Magi
 
 Creatures of the Lhurgoyf subtype are voracious eaters. The original Lhurgoyf gains power (and toughness) from devouring other creatures. [Cognivore](https://web.archive.org/web/20081224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) and [Magnivore](https://web.archive.org/web/20081224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) get stronger the more spells (instants and sorceries, respectively) are "consumed." And the latest member of the family, the ubiquitous *Future Sight* all-star [Tarmogoyf](https://web.archive.org/web/20081224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), devours **Magic**al energies of all kinds, and thrives on the diversity thereof.
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 What does this mean for you, designer? A few things. One, Lhurgoyfs should always have the flavor of consumption. As graveyards fill with discarded magics, think of the flavor of the Lhurgoyf getting a fuller and fuller belly. Futhermore, Lhurgoyfs don't discriminate on the source of their food. They get larger based on the amount of their chosen cuisine in *all* graveyards, regardless of who put it there or who controls the Lhurgoyf. Identical Lhurgoyfs should be of identical size at any one time, no matter on what side of the table they appear.
 

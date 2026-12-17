@@ -83,7 +83,7 @@ render_recovery:
 ---
 Unlike a lot of people, I don't have a regular "**Magic** night" or a group of friends I always get together with—the weekly Wednesday gathering I mentioned at one point only ended up actually meeting two or three times running, which rather stretches the meaning of "weekly." Partly that's because I'm lucky enough to know lots of people who play, and a regular night couldn't possibly accommodate all of them. Partly, of course, it's because we all lead busy lives, something I'm sure many of you can relate to.
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_teamSpirit.jpg)
+![](https://i.ormos.uk/de/0b/de0b9b49a9014705fb54ee9cfcf01014f0288714ea15b4ad8de66bb596d52b9b.jpg)
 
 Because I don't have a regular group, the number of people at the table varies wildly, from as many as a dozen (as when I played [Respawn **Magic**](https://web.archive.org/web/20090331000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/27)) down to two (such as when I discussed [Pack Wars](https://web.archive.org/web/20090331000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/1)) or even one (like [last week](https://web.archive.org/web/20090331000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/31), when I tested decks by myself). Again, I'm sure many of you can relate.
 
@@ -97,7 +97,7 @@ With that in mind, today I'd like to present a guide to **Magic** formats by the
 
 One
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_oneWithNothing.jpg)
+![](https://i.ormos.uk/f2/90/f290b1fcca9e793d6630a98c3ac9fafe3a1be84925531720a1c91546516edaf7.jpg)
 
 They say it's the loneliest number, and I'm inclined to agree. When you're all by your lonesome (and bored with building decks), the options are slim—but not quite as slim as you might think.
 
@@ -107,7 +107,7 @@ Last week, I asked how you test decks by yourself, and there was a clear favorit
 
 I've tested decks this way in the past and liked it. It's a little bit physically awkward, and I have to avoid second-guessing myself too much as far as what I "would do" if I weren't looking at both decks' hands, but it's good fun. It's also much better than "goldfishing" if you're trying to test a deck that's more reactive in nature.
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_kellyVsKelly.jpg)  
+![](https://i.ormos.uk/06/c7/06c70202b79cacc6c9ba25140820bec900eb4dc4ed4d8a6a99e4203ef86e64da.jpg)  
 
 If the decks you're testing are made for multiplayer, I suppose you could run more than two decks at a time. The sheer logistics of that are a bit dizzying, though—you'd have to keep all those decks and hands and decisions straight (I guess you could sit in the middle?). That said, I'm confident someone's done it.
 
@@ -121,7 +121,7 @@ If you don't have an account but frequently find yourself without opponents, you
 
 **Playing Your Pet**
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_petCross.jpg)  
+![](https://i.ormos.uk/12/18/1218c85595b714aa09b9f2a7af5e2a38db05a6516e29822ce26af6cefd2b8d1c.jpg)  
 
 Last week I talked about "goldfishing"—playing your deck against a defenseless opponent to get a sense for how it draws. It's a good way to kill time and get to know a deck. it's a quick, easy way to kill time and get to know a deck, and most players are familiar with it.
 
@@ -141,7 +141,7 @@ Three, of course, is where "multiplayer" begins. Free-for-All works fine with th
 
 **Attack Left or Right**
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_leftRight.jpg)  
+![](https://i.ormos.uk/3b/12/3b124845ef55baf9e16141678237a596322bcf4a8d84c404cc4a9fa0d88277ee.jpg)  
 
 To avoid that "two against one" problem, I recommend Attack Left or Right. As a refresher, in Attack Left or Right, you choose left or right before the game begins, and each player can attack only the adjacent player in that direction. Attack Left or Right is fine for any number of people, but I think tables of three or four work best.
 
@@ -153,7 +153,7 @@ Now we're talking. Four people can split into two groups of two for ordinary due
 
 **Two-Headed Giant**
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_twoHeaded.jpg)
+![](https://i.ormos.uk/55/5b/555b390c7c423d6a8661d632da8fa02195f82fa0914f0221c47a05ebdd571dcf.jpg)
 
 Two-Headed Giant (or 2HG) is a format that lets two players play together as a team against other two-player teams with a shared life total and a shared turn. Two-Headed Giant Sealed Deck is easily my favorite tournament format, and I love the "war council" feel that any 2HG provides.
 
@@ -171,7 +171,7 @@ Five is where things can start to get ... involved. Trips around the table get l
 
 In Star, five players sit in a circle. Each player has two enemies (the players across the circle) and two allies (the adjacent players), and the first player with no enemies remaining is the winner. Players can only attack their enemies, and (in the variant I favor) the turn is passed across the circle and to the left, to one of your enemies. (Another way to think of this is that every other player takes a turn.)
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_star.jpg)  
+![](https://i.ormos.uk/bf/ef/bfefebc75f59607ae2d8a72044996eeb9382e99eea4f190a571064d549498848.jpg)  
 
 The victory condition does mean that sometimes there are two winners—that's part of the format's charm—although one variant rule is that the last two players fight it out. I've also heard of people playing Star such that it collapses into normal Free-for-All as soon as a player is eliminated, but I've never tried that.
 
@@ -183,7 +183,7 @@ For more about Star, see [Star Power](https://web.archive.org/web/20090331000000
 
 Six
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_six.jpg)  
+![](https://i.ormos.uk/25/63/256336d095f3d210acf048f743bc5962a5ad6832b9d390ad927dd8bf239495b3.jpg)  
 
 Six is another good, flexible number. You still have the option of pairing off for dueling, of course, and you also have Two-Headed Giant. Additionally, six is often considered the minimum for Booster Draft (although you can do that with four if you hold your nose, or five if you play Star Draft), and I've been sucked into many an after-work draft by plaintive cries of, "You'd be our sixth!"
 
@@ -197,7 +197,7 @@ Yes, you can do this. No, you probably shouldn't. I've never gone there, but I m
 
 Emperor is a three-on-three team format, and as such, some groups treat it as the default when they have six. Each team consists of one Emperor and two Lieutenants. The Emperors sit in the middle of each team, and each player can only attack an adjacent enemy. Play proceeds clockwise, and each teammate takes a separate turn (unlike 2HG). A team loses when its Emperor is dead.
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_vectisSilencers.jpg)
+![](https://i.ormos.uk/c9/d5/c9d5712830882c9bcfc2afee33eb85d000935c26c2071922077029f55ee753fc.jpg)
 
 Often, spell ranges are limited such that the enemy Emperor can't be targeted unless the opposing Lieutenant "in the way" is dead. So, for example, an Emperor can aim a [Fireball](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) at a Lieutenant, but not at the opposing Emperor. When one of the enemy Lieutenants dies, the Emperor and the Lieutenant on that side can target the opposing Emperor. (I'm sure there are as many variants in the specifics of targeting as there are groups who play Emperor.)
 
@@ -207,7 +207,7 @@ Emperor Draft deserves a special mention. If you're into drafting, it's a unique
 
 For more about Emperor, see—oh, never mind .... I don't seem to have written that one yet.
 
-![](http://wizards.com//mtg/images/daily/sf/sf32_matca.jpg)
+![](https://i.ormos.uk/87/33/873367ae446e4db83945086012a8e713ff48e52e19868194b20fff7d285d9688.jpg)
 
 More
 

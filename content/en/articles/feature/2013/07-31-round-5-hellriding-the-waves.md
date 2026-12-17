@@ -79,7 +79,7 @@ The two players also tested extensively into the hours of last night with Channe
 
 "One of the problems that Jund had before was that its curve was too high, and you didn't start two-for-oning them until later," Ochoa explained. "[Lifebane Zombie](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) is good in the mirror for their [Thragtusk](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk)s and Huntmasters. It's good for being able to take away a creature that would get its owner value just by playing it."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r5_kibler_ochoa.jpg)  
+![](https://i.ormos.uk/b1/be/b1be445fead851cc83650b514f1dabd624cd3ba0f2503f627f05ab6e04d677c9.jpg)  
 *Friends and teammates, both Hall of Famer Brian Kibler and Pro Tour *Return to Ravnica* Top 8 competitor David Ochoa tested with their other teammates, Josh Utter-Leyton and Eric Froehlich, into the last hours before the tournament began.* 
 
 Kibler's preferred deck of choice, Domri Gruul, had to adapt to the existence of the 3/1 creature possibly being in the other competitor's Jund decks as well, as they could have also reached the same conclusion as his teammates. Instead of embracing his love for [Predator Ooze](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Ooze), a card that was originally in the list, he had to change.
@@ -100,7 +100,7 @@ Ochoa looked over his hand and opted to mulligan. Kibler, in faster fashion, too
 
 Unfortunately, the first game never really got off the ground after that, as Kibler's curve of creatures quickly sent Ochoa to his sideboard after his five-card hand denied him green mana to do anything.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r5_ochoa.jpg)  
+![](https://i.ormos.uk/c3/f6/c3f6911a9befffeea42ab068b159f76b5a2636788c6b36f41d34369dab087ccc.jpg)  
 *David Ochoa* 
 
 The second game offered more action, as [Elvish Mystic](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) suffered a [Tragic Slip](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip) from Ochoa and kept Kibler off of his favorite planeswalker. Ochoa even had [Lifebane Zombie](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) to follow, and it proceeded to hit...
@@ -111,7 +111,7 @@ However, Kibler was on a much different plan. His Mizzum Mortars and Domris gave
 
 [Dreadbore](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadbore) from Ochoa cleared away the the Rampager, and an untapped land let Ochoa deal 6 to Kibler (dropping him to 11) while destroying Domri, thanks in large part to the [Kessig Wolf Run](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) that gave his 3/3 beast 4 power to dispose of the planeswalker. However, the second [Mizzium Mortars](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mizzium+Mortars) reached critical mass with an overload on the next turn, taking out Ochoa's team. While Ochoa had [Putrefy](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) to take out Kibler's follow-up [Hellrider](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider), he was out of cards, and Kibler's second [Hellrider](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) and [Arbor Elf](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) gave him the advantage. Attacks dropped Ochoa to 13.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r5_kibler.jpg)  
+![](https://i.ormos.uk/14/44/144485958599d0f0717423033774fc69cbe21c9c4b5e3303d16497adaa8026d0.jpg)  
 *Brian Kibler* 
 
 That became 15 when Ochoa found [Huntmaster of the Fells](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) waiting on top. He passed with four open for [Kessig Wolf Run](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run). Kibler sought to go over the top on that with [Thundermaw Hellkite](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite), attacking in with it and dropping Ochoa to 9. Despite the tight play from both pros, a single top-deck could decide the game for either player, but for Kibler, the right draw would decide the match immediately.

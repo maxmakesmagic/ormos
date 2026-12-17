@@ -64,7 +64,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-![](http://archive.wizards.com/mtg/images/digital/magiconline/logo-mtgo-trim.jpg)  
+![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)  
 
 [Download **Magic Online**](https://web.archive.org/web/20131216000000/https://accounts.onlinegaming.wizards.com/)
 
@@ -107,7 +107,7 @@ That's just a taste—there’s a lot more to come this week, so be sure to visi
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Clayton Kroh](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_claytonkroh.jpg)**Clayton Kroh**  
+![Clayton Kroh](https://i.ormos.uk/96/1a/961aa3ab7ab2c0edc6dfb42c10ab8802df7dca54efeaa5d207bc47fa27cd0465.jpg)**Clayton Kroh**  
 [@claytonkroh](https://twitter.com/claytonkroh)  
 [Email Clayton](https://web.archive.org/web/20131216000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Clayton%20Krohamp;amp;headline=Magic%20Online%20Week%20Preview "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20131216000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Clayton%20Kroh)  

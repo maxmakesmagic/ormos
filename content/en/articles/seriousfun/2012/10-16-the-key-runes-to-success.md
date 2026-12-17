@@ -129,7 +129,7 @@ All of them have been replaced by the Guildgates: [Azorius Guildgate](https://we
 
 The languishing [Reaper King](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) and [Sliver Queen](https://web.archive.org/web/20121016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) on my short list of decks to make are pleased.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Reaper King" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reaper+King"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sliver Queen" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sliver+Queen"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Reaper King" src="https://i.ormos.uk/44/c0/44c027632c4cc1ef9981a79a17a3e027070f2d44f6e96f681522453ffc0e7801.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sliver Queen" src="https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### The Killing Moon Has Come Too Soon
 

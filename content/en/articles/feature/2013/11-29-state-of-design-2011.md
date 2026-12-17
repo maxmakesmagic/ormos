@@ -79,7 +79,7 @@ I always begin by asking the same question: How was the last year for **Magic** 
 
 To better explain, let's evaluate *Mirrodin* block against *Scars of Mirrodin* block. *Mirrodin* block was an artifact block. Every choice made in the set was to highlight the artifact theme. *Scars of Mirrodin*, on the other hand, was about something that happened on and to the plane of Mirrodin. There was an artifact component, but that was used not the understructure of the design; rather, it was a way to give mechanical identity to the Mirrans.
 
-![](http://archive.wizards.com/mtg/images/daily/arcana/409_11ek4w8efl.jpg)
+![](https://i.ormos.uk/84/3a/843a4020539c9ee5ea5b1b18ff28e1af358eb40637192a2e965e02f74b03ce31.jpg)
 
 An easier way to see this might be to talk a little bit about *Innistrad*. What is *Innistrad*'s design based upon? Nothing mechanical. *Innistrad* is about bringing the horror genre to life. Graveyard and tribal themes are mechanical tools to help do this, but neither of those themes drove the design. Both were tools to bring the design to life. (More on this next week as previews begin. Trust me, I'm dying to talk about the design of *Innistrad*.)
 

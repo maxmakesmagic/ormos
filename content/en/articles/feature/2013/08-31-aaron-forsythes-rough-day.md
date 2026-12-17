@@ -71,7 +71,7 @@ But just when things were starting to look really grim for Aaron, Community Team
 
 ...and brought him ice cream!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup13/icecream.jpg)  
+![](https://i.ormos.uk/a3/f2/a3f218041cde443e73ba0974140d09cda5d43f0fbfaf385547aa45a3f6844a44.jpg)  
 *Aaron Forsythe drowning his sorrows.*
 
   

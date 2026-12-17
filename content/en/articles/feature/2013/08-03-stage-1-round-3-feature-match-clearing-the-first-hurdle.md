@@ -63,7 +63,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r2FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s1r2FeatureMatch)
 
   
 [Team Australia  
@@ -76,7 +76,7 @@ vs.
 Team Estonia  
 (Team Sealed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r1FeatureMatch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r1FeatureMatch)
 
   
 [Team Belarus  
@@ -92,7 +92,7 @@ As the first stage of Day Two draws to a close, there is a great deal on the lin
 
 While Israel and the United States battled in one of these do or die matches under the lights and cameras of the stage, Estonia and Croatia quietly toiled away at Table 2, embroiled in their own match with the winner advancing to the final stage of play. Last year, at the inaugural World *Magic* Cup, both teams were able to advance past this first stage, with Croatia advancing as far as 5th place. Both teams return two members of their successful national squads, and all four are in play during this final Team Sealed round.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r3_croatia_estonia.jpg)  
+![](https://i.ormos.uk/fa/07/fa073b516ad934d0c5ef426fd2713a739b51f2171b650798f1572fa9e4f3e9b2.jpg)  
 *Two teams that made it through to the end of Day Two in last year's World *Magic* Cup were now competing this round to keep their country's hopes alive during this year's big event.* 
 
  
@@ -103,7 +103,7 @@ The first match, between the two national captains, was a classic matchup betwee
 
 The first game began with an expected fast start from Maretic. Running a pair of [Hellhole Flailer](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellhole+Flailer)s and a Gorehouse Chain-Walker, all unleashed, over the first turns of the game, Maretic jumped out to a massive lead. A lead that it only took Kerem one turn to evaporate. The Estonian captain had only upgraded a [Centaur's Herald](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur%27s+Herald) to a 3/3 Centaur token over his first few turns, passing the game back to AMretic with four mana open. When Maretic sent his team, Kerem used [Rootborn Defenses](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootborn+Defenses) to double his blockers, as well as give them the ability to survive the impending combat. With this one play, Kerem was able to eat both of Maretic's Flailers, only giving him the chance to throw one at him. This left Kerem at only five life, but he had complete control over the game by this point, winning the game turns later.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r3_estonia.jpg)  
+![](https://i.ormos.uk/aa/a4/aaa492d58a95205d8fedbc8a7626d67870c930b925756092b4908d360fde9273.jpg)  
 *Estonia navigates some speedy starts from their opponents.* 
 
  
@@ -118,7 +118,7 @@ Lujic never really found himself behind in the first game due to the fact that h
 
 The second game showcased exactly how to beat Selesnya with Boros: be the deck playing the bigger creatures. On the play, Kaasik was able to play Gorehouse Chain-Walker and [Splatter Thug](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splatter+Thug), both unleashed, and begin attacking. Even when Lujic was able to begin playing 3/3 creatures, Kaasik was able to prevent Lujic from blocking profitably through a combination of bloodrush and removal. Constantly a step behind, it wasn't long before Lujic simply fell to the strength of an unleashed [Splatter Thug](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splatter+Thug) on the play.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r3_croatia.jpg)  
+![](https://i.ormos.uk/cf/7c/cf7cea8ba9efe27350e6e55b15cdd3294e0e5a59a421046a1f74404cfd3b39df.jpg)  
 *Lujic seeks to even things up for his team.* 
 
  

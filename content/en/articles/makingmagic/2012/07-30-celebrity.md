@@ -141,7 +141,7 @@ I am honored every time someone comes up to talk with me or asks for an autograp
 
 Many years ago, my wife Lora, my baby daughter Rachel (Rachel's now twelve, to give you some time frame for this story), and I were flying home on a plane from a trip. Lora and Rachel were across the aisle while I was sitting next to a young couple named Seth and Marisol. We started talking and I found out that the couple were newlyweds and they were coming to Seattle for their honeymoon. We talked a bit about weddings and I shared some stories about my wedding. (I talked about it [in this column](https://web.archive.org/web/20120730000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/18) if you've never heard about my wedding.)
 
-![](http://archive.wizards.com/mtg/images/daily/mm/mm8_monopoly.jpg)  
+![](https://i.ormos.uk/07/07/0707ffb035fe9636b92b5661557ed74f6a1c74abf353def6e0e19248d9239a21.jpg)  
 
 My wedding had a game theme, so eventually it came up that I worked for a game company. When they asked what game I designed, I told them **Magic** and they said, "No way. We play **Magic**!" I then explained that I was one of the designers of the game (this was years before I became head designer) and the groom realized that he knew who I was. He had read many of my articles. (At the time, I was the editor-in-chief of *The Duelist* and wrote several columns each issue.)
 
@@ -219,8 +219,8 @@ Join me next week when the talk will be standard issue.
 
 Until then, please don't be afraid to say hi if you see me.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Top01.jpg)![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Top02.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Button01_Static.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts)![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Top03.jpg)![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Top04.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Button02_Static.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx)[![](http://wizards.com//mtg/images/daily/features/banners/EN_M13_ArticleFooterBanner_GameDay_Button03_Static.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/magic2013)
+![](https://i.ormos.uk/c3/58/c358948ffe79a59de2a2b2dceedb594d0618f042c232477f50a62bae4e9cf6c1.jpg)![](https://i.ormos.uk/3a/f7/3af7eb726b7fcf24f1bc94bd98b378de46bb8133dda8618b7d82dc1a865ab377.jpg)[![](https://i.ormos.uk/a0/84/a084c2ff0a38a8e8303b30d3088436da46aadd538e85e8fc04c36bd75346fe79.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts)![](https://i.ormos.uk/82/2c/822c0f5943f28ec5f685fbbb73f73a747427b6cd0651a1a4e3d2fe65e1a5c09c.jpg)![](https://i.ormos.uk/0c/f6/0cf624a813612a4087a5eec121f8d547506cc0b0645f3164e3cc430fcc95784f.jpg)[![](https://i.ormos.uk/0d/24/0d24c16e529b1b5decfb879a9960e7539a0d53140bfae8f2ae5c06dc0eed9c93.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx)[![](https://i.ormos.uk/09/43/0943657484c1b942840900eb50f40bad699d7998ea24056e749efab2b97c64c4.jpg)](https://web.archive.org/web/20120730000000/http://archive.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/magic2013)

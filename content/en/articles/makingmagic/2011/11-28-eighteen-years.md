@@ -145,7 +145,7 @@ The Fourth Dynasty
 
 Much as the Third Dynasty came about from Bill Rose's advancement, the Fourth Dynasty came about due to Randy Buehler's. Randy's reign as Director of **Magic** led him to get more established pros into Ramp;D. Mike Turian, Erik Lauer, and Nate Heiss (as well as Aaron Forsythe to a lesser extent) were former teammates of Randy's, and he helped bring them to **Magic** Ramp;D. Matt Place was another established pro—he and Randy had won their Pro Tours during the same season—and Randy welcomed him aboard when Matt expressed interest at working in Ramp;D.
 
-![](http://archive.wizards.com/magic/images/mtgcom/TheFinishLine/Banner1.jpg)  
+![](https://i.ormos.uk/99/03/9903325a4711d24651a5d126672b79fc6752aa17abca20c83ae3eba06012543b.jpg)  
 
 Randy greenlit my wacky idea for a reality-game-like event to find more designers called [*The Great Designer Search*](https://web.archive.org/web/20111128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/thefinishline). The top four—from first to fourth, Alexis Janson, Ken Nagle, Graeme Hopkins and Mark Globus—all found employment at Wizards, with Ken ending up with a full-time design job in **Magic** Ramp;D. Mark Globus would later become **Magic** Ramp;D's producer helping to bring order to Ramp;D's chaos. While Alexis and Graeme work for other sections of the company, both spend time serving on design and development teams, with Alexis currently leading "Sinker," the spring set for 2013.
 
@@ -182,4 +182,4 @@ Until then, may you have the joy of working with such interesting and passionate
 * * *
 
   
-![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/WorldsSanFran2_ArticleFooter_Button_Static.jpg)](https://web.archive.org/web/20111128000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)
+![](https://i.ormos.uk/f9/9e/f99e9a9d3c6a1d2420eada2e123cc6abea4a7b2f7c5947e92803e3be0a880153.jpg)[![](https://i.ormos.uk/4b/b4/4bb4bddab2ce635541e9d126179678afbafeb42ccc3186be8f8db7b3c785a7a3.jpg)](https://web.archive.org/web/20111128000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)

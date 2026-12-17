@@ -175,7 +175,7 @@ I decided that the deck should play a full playset of each of the on-color artif
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Seat of the Synod" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seat+of+the+Synod"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Arcane Sanctum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcane+Sanctum"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Seat of the Synod" src="https://i.ormos.uk/b0/db/b0dbe43ca67f1429e4c83e769832f1b1c3c681c89fd289e07c7e61f37f50685c.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Arcane Sanctum" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Arcane+Sanctum"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The deck plays [Arcane Sanctum](https://web.archive.org/web/20090402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Sanctum) because it fixes our mana and allows us to set an Explosives off for 3, this is surprisingly important. The white mana also gives us more sideboard options.
 
@@ -183,7 +183,7 @@ The deck plays [Arcane Sanctum](https://web.archive.org/web/20090402000000/http:
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Vault of Whispers" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vault+of+Whispers"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Seat of the Synod" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Seat+of+the+Synod"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Vault of Whispers" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vault+of+Whispers"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Seat of the Synod" src="https://i.ormos.uk/b0/db/b0dbe43ca67f1429e4c83e769832f1b1c3c681c89fd289e07c7e61f37f50685c.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The deck is surprisingly elegant. It doesn't play a single two-drop, so in most matches you want to be setting your [Chalice of the Void](https://web.archive.org/web/20090402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) at two counters. This isn't new tech; Kenny Öberg played a [Chalice of the Void](https://web.archive.org/web/20090402000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) deck that lacked two-drops and Top 8ed a [Pro Tour](https://web.archive.org/web/20170625011722/http://magic.wizards.com/en/node/502416) and a [Grand Prix](https://web.archive.org/web/20090402000000/http://magic.wizards.com/en/events/coverage/hometown-hero-takes-gold) with it. It won't come as a surprise to most people that Chalice for 2 is very powerful against most decks in Extended.
 

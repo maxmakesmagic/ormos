@@ -78,7 +78,7 @@ render_recovery: []
 ---
 One of the most useful, widely adopted, and versatile three-drop creatures of recent years is persist poster child, [Kitchen Finks](https://web.archive.org/web/20120119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks).
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
   
 

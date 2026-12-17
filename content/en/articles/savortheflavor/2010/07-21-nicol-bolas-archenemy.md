@@ -649,7 +649,7 @@ I've faithfully recreated the flavor of being humiliated by an evil millennia-ol
 
 Kelly finally manages to leave [The Hippodrome](https://web.archive.org/web/20100721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Hippodrome), planeswalking us to the [Panopticon](https://web.archive.org/web/20100721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panopticon) on Mirrodin. That's not so good for the archenemy, truth be told, as it allows us to draw three cards to his one. Plus he's mistakenly planeswalked after his attack, surely saving Jenna for another turn.
 
-![Verdant Force](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)
+![Verdant Force](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)
 
  
 

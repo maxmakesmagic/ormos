@@ -218,7 +218,7 @@ So we turned to a little-used technique in creature typing and gave it a Phyrexi
 
 Now check out [Arcanis the Omnipotent](https://web.archive.org/web/20110511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent) in [Gatherer](https://web.archive.org/web/20110511000000/http://gatherer.wizards.com/Pages/Default.aspx). Even after the Grand Creature Type Update, he's just a Wizard—no race type. Arcanis gets a lot of his cool from the fact that his hood and cloak completely obscure his race, so we didn't give him one. The only thing that's incontrovertible is that he's a Wizard, so a Wizard he is. Same idea as the classless Goblin (heh)—his subtype calls out whatever's clear about him, rather than making a judgment call that feels wrong for the card.
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
   
 

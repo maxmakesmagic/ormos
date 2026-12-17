@@ -61,7 +61,7 @@ archive_source:
   sha256: 0b19f6657084a2446a54cd9dc8c519bcbfbbdbbb1657057f4380a0e306934827
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFCzechHungary)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFCzechHungary)
 
   
 [Team Czech Republic  
@@ -74,7 +74,7 @@ vs.
 Team Iceland  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/FFranceHungary)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/FFranceHungary)
 
   
 [Team France  
@@ -88,7 +88,7 @@ Standing in Iceland's way is Team France, championed by Pro Tour Hall of Famer R
 
 It was a true David-versus-Goliath match, and Goliath knew it. Before the match, Raphaël Lévy looked confident. He mentioned that France had beaten Iceland in the swiss rounds before and that the matchups looked fine to him. Then again, anything could happen. The two teams sat down, shared hugs and high-fives to get pumped up for their matches, and shuffled up.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_france_iceland.jpg)  
+![](https://i.ormos.uk/10/d2/10d216fb9af6fba1782ac726738ed40032b580a3f45602f66db923279cded353.jpg)  
 *Iceland goes up against the Goliath of the day, Team France. Would David conquer Goliath, or would France reach one match away from claiming the only title is has not won in *Magic* history?* 
 
 ### Alvin Orri Gislason (Red-Green Aggro) vs. Raphaël Lévy (Mono-Green Aggro)
@@ -99,7 +99,7 @@ In Game 1, the key play was a turn two [Predator Ooze](https://web.archive.org/w
 
 In Game 2, Lévy had the turn two [Predator Ooze](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Ooze) once again. However, Gislason (who was on the play this game) had an aggressive draw with [Scavenging Ooze](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) and [Strangleroot Geist](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), forcing Lévy to hold back his [Predator Ooze](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Ooze) as an indestructible blocker. It acted as a brick wall against Gislason's ground creatures, but it was unable to block creatures with flying. [Thundermaw Hellkite](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite) came down, and Lévy was in trouble. He tried to make a damage race out of it with [Rancor](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Scavenging Ooze](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze), but Gislason had [Hellrider](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellrider) and [Ghor-Clan Rampager](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) to win the damage race, tying the match at one game apiece.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_iceland.jpg)  
+![](https://i.ormos.uk/01/28/0128bfad9b8e2edeb3f80c8c33791215a2b82994ef773dc6217d199364b00add.jpg)  
 *Lévy and Gislason clashed and traded off in games. The conclusion to their match, however, would have to wait for the other matches to finish.* 
 
 The third game of this Ooze-filled match was held while the players waited for the other two matches to conclude.
@@ -108,7 +108,7 @@ The third game of this Ooze-filled match was held while the players waited for t
 
 The first game was all about [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren). Jund is playing some of the best creatures in Standard, and the black-red Vampire is one of them. In particular, it handily pecked off the flimsy creatures in Junk Aristocrats, such as [Blood Artist](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Artist) and [Young Wolf](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Wolf). The important thing that Simonot did was to not expose his [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) to removal. After the match, he mentioned the importance of waiting until he had six mana so he could immediately turn his [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) into a 4/4. That way, he made sure that his crucially important [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) would not fall to [Garruk Relentless](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless). It worked, as [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) stayed in play, and took over the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_france.jpg)  
+![](https://i.ormos.uk/4c/13/4c1369883b1fb499042ff526af178cc494479e9f8edd2a3f8387427e51d077fa.jpg)  
 *France feels confident about their chances, but sometimes, upsets can happen.* 
 
 The second game was all about [Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned). [Lifebane Zombie](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) from Sigurdsson revealed that Simonot was holding a hand of [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren), [Tragic Slip](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tragic+Slip), [Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned), and lands. A pretty stacked hand, which would ensure that Jund would pull ahead in the long game. An interesting point came a couple turns later. Simonot had [Huntmaster of the Fells](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and five lands on the battlefield, with all the cards previously seen by [Lifebane Zombie](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) still in his hand. Facing [Lifebane Zombie](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie), [Young Wolf](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Wolf), and [Voice of Resurgence](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+Resurgence) on the other side of the table, Simonot had several options. He could pull the trigger on [Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned); he could rush out [Olivia Voldaren](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren); or he could pass the turn to kill [Lifebane Zombie](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) with a [Ravager of the Fells](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravager+of+the+Fells) trigger. Simonot thought for a while and chose the last line, saving [Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) for a more opportune time. "[Bonfire of the Damned](https://web.archive.org/web/20130804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) is the most important card in this matchup," the Frenchman told me after the match. "If you have it, just only have to pick a good time to play it." That time came a few turns down the road, and it was a beating. Sigurdsson lost all of his creatures, and had no comeback.
@@ -125,7 +125,7 @@ Early on in Game 2, Guthmann flashed in [Restoration Angel](https://web.archive.
 
 Having won two of the matches, France was through to the finals, and the good-natured Icelandic players offered their congratulations.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/sf_france2.jpg)  
+![](https://i.ormos.uk/8d/cd/8dcd10be3dcac5a468bd7f1089413b8a761b02c09c8597d638115cb15538e566.jpg)  
 *France ends Iceland's phenomenal run in the World *Magic* Cup, and puts themselves only a single win away from their only unclaimed title.* 
 
 "It was David versus Goliath," Icelandic team captain Gislason said afterwards. "No one expected us in Day Two, no one expected us in the Top 16, no one expected us in the Top 8, and no one expected us in the Top 4. We just wanted to play *Magic*, and kept on winning, but we can't win them all," His compatriot Haraldsson agreed: "I think we just lost to a better, more experienced team. They played very well."

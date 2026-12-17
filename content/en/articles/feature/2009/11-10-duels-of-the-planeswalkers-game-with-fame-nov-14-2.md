@@ -52,7 +52,7 @@ archive_source:
   sha256: c269cad97195111a8181fa741a953df4f501f4905c783b78ba671bd026e69aaf
 render_recovery: []
 ---
-![Duels of the Planeswalkers](http://archive.wizards.com/mtg/images/daily/features/feature43c_dotpLogo.jpg "Duels of the Planeswalkers")
+![Duels of the Planeswalkers](https://i.ormos.uk/f0/bc/f0bc9c00c15285a839805ed6b8b984c79708a89b1c5e30d21cf4d73f9213319f.jpg "Duels of the Planeswalkers")
 
 The first *Duels of the Planeswalkers* expansion just hit Xbox LIVE Arcade, and to celebrate Wizards of the Coast and Microsoft are organizing a Game with Fame event on Saturday, November 14 from 3-6 p.m. PT.
 

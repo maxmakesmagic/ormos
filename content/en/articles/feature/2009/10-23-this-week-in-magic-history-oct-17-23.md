@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ### October 20-22, 2006: Jan-Moritz Merkel Wins Pro Tour–Kobe
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Finals_Trophy.jpg)  
+![](https://i.ormos.uk/a6/07/a60701036be4d87b3f69dc50552d6a57cdd96f5256f746eaa06c34cf46c8a54f.jpg)  
 
 In the world of *Time Spiral* draft, Jan-Moritz Merkel proved himself the king. Drafting a blue-green creature-heavy deck with strong morph undertones, Merkel faced Willy Edel's army of saprolings in the Kobe finals. Merkel captured victory by morphing his [Brine Elemental](https://web.archive.org/web/20091023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) after Edel's miscalculated alpha strike. That locked Edel's defenses and the pseudo-Time Walk allowed Merkel's [Errant Ephemeron](https://web.archive.org/web/20091023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron) to strike twice to seal the win.
 

@@ -97,7 +97,7 @@ Hello everyone, and welcome back to Building on a Budget, the column dedicated t
 
 Click here to see what Counterintelligence is all about!
 
-![Power Conduit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)
+![Power Conduit](https://i.ormos.uk/43/49/434960b82be68e3bec0e7c7bc41184bf275f1206d3e0349160d8ba1a124bbf0f.jpg)
 
  
 
@@ -117,7 +117,7 @@ To boot: [Power Conduit](https://web.archive.org/web/20080702000000/https://gath
 
  
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 Peanut: [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit)
 
@@ -252,7 +252,7 @@ Record: 1-3
 
  
 
-![Sun Droplet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
+![Sun Droplet](https://i.ormos.uk/f8/69/f869e089618d30bc0df2ed7c2e9cb4d720e0bc2dda434e21b07c11a6ba5eca24.jpg)
 
 **Game 5: dimmer11 (White Weenie)**
 
@@ -324,7 +324,7 @@ Record: 2-4
 
  
 
-![Orochi Hatchery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Hatchery)
+![Orochi Hatchery](https://i.ormos.uk/d6/8c/d68c5a16073e968dfa57b545a34409b698da8e2e09af3d5f623df7ffa949c3c5.jpg)
 
 I get my set up with [Orochi Hatchery](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery) and [Power Conduit](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit), and IMPU2LATE then pulls off the [Guilty Conscience](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guilty+Conscience) / [Stuffy Doll](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) combo. I look at my top card: [Infused Arrows](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infused+Arrows). Wah!
 
@@ -354,7 +354,7 @@ Red gives me access to two cards that work great with what I already got: [Murde
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ion Storm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ion+Storm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Vivid Crag" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vivid+Crag"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Ion Storm" src="https://i.ormos.uk/8b/32/8b32b76085be81afcec1fb4114f676a553b3d63381fe789576624f10509fb522.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Vivid Crag" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vivid+Crag"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Since I'm going to two colors, I need more focus on getting my mana right, and less focus on sunburst. Accordingly, in come Talismans and lands that produce red and green, and out go Talismans and lands that don't. Simple and clean! I also take out the [Etched Oracle](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle)s and Orochi Hatcheries—the Oracles because I'm no longer playing sunburst, and the Hatcheries because they have proven to be wayyyyy too slow and clunky. I'll just dome people with [Ion Storm](https://web.archive.org/web/20080702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ion+Storm) instead. TO THE HEAD!
 

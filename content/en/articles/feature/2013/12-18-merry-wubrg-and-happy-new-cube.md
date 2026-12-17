@@ -105,7 +105,7 @@ You can categorize most Cube decks pretty easily. "I have a \[beatdown/ramp/cont
 
 Black has other limitations. Planeswalkers are very powerful in Cube. Normally, you default to fighting Planeswalkers with creatures, but again, black's creatures aren't too strong, so black struggles there. Powerful artifacts and enchantments run wild in Cube, and black can't remove [Vedalken Shackles](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) or [Moat](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat) without some artifacts of its own. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vedalken+Shackles"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Doom+Blade"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles"><img alt="" src="https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -115,7 +115,7 @@ So what's a black mage to do?
 
 The most powerful black cards in the Cube either generate a lot of value or feature prominently in reanimation strategies. Reanimator cards are virtually ubiquitous across Cubes, so we concentrated primarily on improving black's value proposition. Cards like [The Abyss](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss) and [Nether Void](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Void) are brutal in the midgame, with [Nether Void](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Void) in particular being very powerful against ramp strategies. We also brought the curve down on black's creatures; it's more important for black to be able to pressure the control decks than it is for black to outsize other creature decks. We also removed some of the all-Swamps reward cards, because in the Holiday Cube, even mono-black decks often have a lower Swamp count due to artifact mana or small splashes. These tweaks should bring black back in line with the other colors. 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=The+Abyss"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Void"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nether+Void"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Abyss"><img alt="" src="https://i.ormos.uk/49/d2/49d2a8f130e3ab00991a1f8da6fa31a936ee986ec8de8fc06827062d739277e6.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Void"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nether+Void"></a></div></div></td></tr></tbody></table>
 
   
   
@@ -162,7 +162,7 @@ Blue is relatively easy to balance for Cube. With most colors, when you're addin
 
 One thing that does come up with balancing blue is the importance of maintaining a reasonable mana curve. There are very few reasonable options for blue creatures under four mana. Worse, some of those cheap creatures are [Willbender](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender), [Phantasmal Image](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image), and [Voidmage Prodigy](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy), none of which are particularly exciting to play on turn two most of the time. There is a very low bar for cheap blue creatures in Cubes. (Incidentally, this is why [Phantasmal Bear](https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear)s is in the non-Holiday Cube.) 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace%2C+the+Mind+Sculptor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Willbender"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Jace%2C+the+Mind+Sculptor"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender"><img alt="" src="https://i.ormos.uk/f8/6d/f86dea3e9da7ff5b29efe5138d47611fddf14b6991d9a4105643b28542adc1fe.jpg"></a></div></div></td></tr></tbody></table>
 
   
   
@@ -200,9 +200,9 @@ Thanks!
 Max McCall  
 [@m\_mccall](https://twitter.com/@m_mccall)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131218000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131218000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 
@@ -212,7 +212,7 @@ Max McCall
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Max McCall](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_maxmccall.jpg)**Max McCall**  
+![Max McCall](https://i.ormos.uk/36/2b/362b9b8902548d4692f09924d01f0429d5ba1494d3c33b8acce1eeff05988df7.jpg)**Max McCall**  
 [@m\_mccall](https://twitter.com/m_mccall)  
 [Email Max](https://web.archive.org/web/20131218000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Max%20McCallamp;amp;headline=%5BINSERT%20HEADLINE%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131218000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Max%20McCall)  
   

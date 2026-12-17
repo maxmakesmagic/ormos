@@ -85,9 +85,9 @@ While deciding what to write for **Magic**'s 20th anniversary, nostalgia came in
 
 ![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_anthonyalongi.jpg)[Alongi](https://web.archive.org/web/20131224000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=anthony%20alongi).  
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_theferrett.jpg)[The Ferrett](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett).  
+![](https://i.ormos.uk/ec/15/ec156d974e07ef475e594d33e5677febf4770bd8e3df74be0f23d9a9d4889831.jpg)[The Ferrett](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett).  
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_KellyDigges.jpg)[Digges](https://web.archive.org/web/20131224000000/https://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Kelly%20Digges).  
+![](https://i.ormos.uk/e0/0c/e00c2900e4532fed44efdbc0223f486ee1518c0cf594bb289867319eeda0f043.jpg)[Digges](https://web.archive.org/web/20131224000000/https://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Kelly%20Digges).  
 
 ![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_adamstyborski.jpg)[Stybs](https://web.archive.org/web/20131224000000/https://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Adam%20Styborski).  
 
@@ -101,7 +101,7 @@ Anthony Alongi
 
 When Serious Fun launched, the good people at Wizards offered the inaugural column to me with the instruction that I was in charge of "Timmy"—the [generally well-known metaphor](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220) for the player who cares more about splashy, big cards and crazy formats than in meticulous combinations (Johnny) or tyrannical efficiency (Spike). No borders are absolute, and they gave me plenty of freedom to explore and write just about anything I wanted, bless them. To the extent anyone remembers my **Magic** writing at all, most would remember the [Multiplayer](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa142)[Hall](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa143) of [Fame](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa144) cards. I based my choices for the Hall on several animal elements, the most important of which was the "rattlesnake"—the card (usually a permanent) that warned off attention so that opponents would focus elsewhere. I found this to be a far more strategically reliable and emotionally healthy angle to multiplayer than either (a) hiding your head under your ass and hoping no one noticed you until your eighteen-piece combo fired off or (b) whining incessantly whenever someone dared to poke you in the back seat of the car ("He touched me!..." "She's holding his finger really close to my face!..." "He's looking at me!"). 
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Egg"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chimeric+Egg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Portal"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Possessed+Portal"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Egg"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Chimeric+Egg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Portal"><img alt="" src="https://i.ormos.uk/06/9d/069d58b15f2ce2ac875e1c820527aa08192dd0e51c5489895d3ec4503bca0920.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -231,7 +231,7 @@ I like basic lands. [Rampant Growth](https://web.archive.org/web/20131224000000/
 
 Cheap, at just two mana, it's the backbone for nearly every ramp deck (when you count its cousins [Kodama's Reach](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), [Cultivate](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate), [Sakura-Tribe Elder](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and at least a dozen other twists), and when I see it cast on turn two in a multiplayer game, my warning sirens start firing. If you want to shortcut to the powerful, late-game spells of any color, [Rampant Growth](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) is where you start. 
 
-<table><tbody><tr><td>[card]Rampant Growth[/card]</td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Kodama%27s+Reach"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td>[card]Rampant Growth[/card]</td><td><div><div><a href="https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach"><img alt="" src="https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg"></a></div></div></td></tr></tbody></table>
 
   
 
@@ -296,9 +296,9 @@ But most of the time I've found that when [Rites of Flourishing](https://web.arc
 
 My thanks to Anthony, The Ferrett, Kelly, and Stybs for doing this for me. It was a treat to get to work with each of them to celebrate twenty years of the best game in the world.
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Top.jpg)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_LeftOfButton01.jpg)[![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_Button01_Static.jpg)](https://web.archive.org/web/20131224000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday)![](http://media.wizards.com/images/magic/daily/footers/M14/EN_M14_ArticleFooter_GameDay_RightOfButton01.jpg)
 
@@ -313,7 +313,7 @@ My thanks to Anthony, The Ferrett, Kelly, and Stybs for doing this for me. It wa
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Bruce Richard](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_brucerichard.jpg)**Bruce Richard**  
+![Bruce Richard](https://i.ormos.uk/9f/9f/9f9f6858855f1fbb0efb9a2c9c3bda9a464e12f67b5a79627c1903901ced8cea.jpg)**Bruce Richard**  
 [@manaburned](https://twitter.com/manaburned)  
 [Email Bruce](https://web.archive.org/web/20131224000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Bruce%20Richardamp;amp;headline=%5BA%20Little%20Help%20from%20My%20Friends%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131224000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Bruce%20Richard)  
   

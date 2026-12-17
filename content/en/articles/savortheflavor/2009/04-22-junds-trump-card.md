@@ -93,7 +93,7 @@ Today's preview card is a dragon.
 
 Go ahead, check out [Part III](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704) of the comic—I'll wait.
 
-[![](http://wizards.com//mtg/images/daily/stf/stf35_comicLogo.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704)  
+[![](https://i.ormos.uk/78/ee/78ee179c198d6320070890fb549bf3b9cc720cc8206ff71f34d265f99f0907c7.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704)  
 
 ENOUGH WAITING! I'm impatient (just like today's preview card).
 
@@ -101,7 +101,7 @@ Today's preview card is a dragon, a massive hellkite native to Jund, and a king 
 
 Ready? Blammo.
 
-![Karrthus, Tyrant of Jund](http://wizards.com//mtg/images/tcg/products/alarareborn/70nvnl6jk8_EN.jpg)  
+![Karrthus, Tyrant of Jund](https://i.ormos.uk/08/9a/089ae7eb1ed6199e3164cef05be0137ab4707a82d7cd667f7f1a364804ba2978.jpg)  
 
 Hey. It's good to be the king.
 
@@ -111,7 +111,7 @@ The Two Karrthus Situations
 
 A planeswalker would only summon Karrthus in two situations. The first situation, which comes up pretty frequently—almost every game of **Magic**, handily enough—is when the planeswalker wants to *kill his or her opponent*, thereby winning the game. Karrthus is a hasty 7/7 flyer, you see. We were going to name him Karrthus "You are now one third of the way there" Tyrant of Jund, but it did not fit on the card. If you are interested in destroying enchantments, look elsewhere. If you are interested in manipulating the top three cards of your library, try another preview. If you are interested in killing opponents, well, Karrthus is there for you. Karrthus is a tool for killing opponents. Summon him, and he will kill them for you.
 
-![](http://wizards.com//mtg/images/daily/stf/stf35_849751.jpg)  
+![](https://i.ormos.uk/82/27/82274f5efd3bb64217c3d36e1ac18d3c15995d72756f47370ffd670fee7c9ca5.jpg)  
 
 The second kind of situation comes up less frequently, but has far, far more potential for grim hilarity. Ask anybody who knows me, and they will tell you—I am a man who enjoys grim hilarity. Grim hilarity happens when your opponent realizes that they have brought a knife to a thermonuclear warhead fight. It happens when your opponent realizes not only that they had been operating on a few bad assumptions, but that their entire familial bloodline has *redefined wrongness* by the sheer logic-disintegrating vastness of their incorrectitude. And there's an element of enjoyment in grim hilarity—your own. It's not just an experience of chuckling at their misfortune—it's an extended, almost embarrassingly tearful guffaw at the smoking corpse of what they had proffered forth as their "strategy." For "winning" the "game."
 
@@ -119,13 +119,13 @@ Not everyone digs on the grim hilarity. (If you are not that person, thank you f
 
 You see, the second kind of situation in which a planeswalker would summon Karrthus is when an opponent controls another dragon. Get your hanky ready, because this is when it gets so, so, tear-duct-engagingly good.
 
-![](http://wizards.com//mtg/images/daily/stf/stf35_dragonCross.jpg)  
+![](https://i.ormos.uk/01/72/01724eed3505008d657b6046da29b6c823a306c9c7de881ee5437366d3432293.jpg)  
 
 The hilarity is borne of the fact that they thought they were going to use that dragon over there to—get this—kill *you!* They had invested all that time, deck manipulation, and effort to get that big ol' dragon to appear on *their* side! They had paid all their mana, sacrificed all their devour victims as appropriate, and after plunking it down, had breathed a sigh—seriously—of *relief!*
 
 You and the Karrthus in your hand have my official permission to indulge in a devilish, conspiratorial, mutual *wink* right before he makes his dramatic entrance on the field of battle (actual [Dramatic Entrance](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dramatic+Entrance) optional).
 
-![](http://wizards.com//mtg/images/daily/stf/stf35_coming.jpg)  
+![](https://i.ormos.uk/11/5c/115c3f450c811ee864a2a59a151cd6e89636d3ce902e2560c4eafcf9fac3aeaa.jpg)  
 
 And—should your opponent have mustered up *more than one* dragon (maybe your foe was involved in the care and feeding of a [Dragon Broodmother](https://web.archive.org/web/20090422000000/https://magic.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/sf/34) and her brood, or perhaps he was attempting to get jiggy with a Kamigawa-style air force of a [Keiga](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga) and a [Kokusho](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kokusho)), then the situation is even *more* ripe for hideous laughter (actual [Hideous Laughter](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) optional). Karrthus, you see, isn't a Petty Middle Manager of Jund. He's not even a Legitimately Elected Official of Jund. He's the Tyrant. He gets *all them dragons.*
 
@@ -133,7 +133,7 @@ Getting Tricky with Karrthus
 
 That's probably plenty; having one amazing game in which you steal and attack with all your opponents' precious dragons will be enough to fuel your stories for generations. Your grandchildren will never tire of the Tale of the Karrthuspocalypse (Karrthusaster? Karrthastrophe?), I promise you. But should you be interested in getting a little clever, Karrthus has some fun additional rules interactions. All aboard the Johnny Train.
 
-![](http://wizards.com//mtg/images/daily/stf/stf35_nowYouAreADragon.jpg)  
+![](https://i.ormos.uk/aa/d7/aad7474bed093b9c05aa833ba32b5b240614cb811fcc63064d0287280714741a.jpg)  
 
 Of course, our first stop is Creature Type Depot. Karrthus's domineering ability is essentially a tribal mechanic, which means he steals all of your opponents' changelings and activated [Mutavault](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault)s for free. For a more proactive approach, you can use creature-type-changing effects like [Amoeboid Changeling](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amoeboid+Changeling), the perennial Johnny favorite [Unnatural Selection](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unnatural+Selection), or (the grimly hilarious) [Standardize](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standardize) to prepare the board for Karrthus's arrival. Congratulations, nasty creature, you're a Dragon until end of turn! Now get over here. Forever. (Karrthus's stealing ability doesn't end at the end of the turn, even if the creatures he steals stop being Dragons.)
 
@@ -177,11 +177,11 @@ Karrthus's Cameos
 
 Karrthus is more than just a force on the battlefield; he's also a player in the Alara storyline. I've mentioned that Karrthus appears in the web comic, [Flight of the White Cat, Part III](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704). 
 
-[![](http://wizards.com//mtg/images/daily/stf/stf35_karrthusFromComic.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704)  
+[![](https://i.ormos.uk/d8/30/d830da53c07707ae06a37a5a0e8aaecc4b2ddd1ae9c54a2c148b63753f949092.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Multiverse/Article.aspx?x=mtgcom/feature2/1704)  
 
 But he also appears later in the story of Alara's converging shards. In the block novel, [*Alara Unbroken*](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/alaraunbroken), [Sarkhan Vol](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Vol) acquires the power to summon this tyrannical brute personally. The two of them together form a fearsome force, wreaking havoc on the jungles of—well, you'll have to see what they wreak havoc on when the book comes out on May 5th. (I know, I know. I tease and I plug, and you can't even buy the book yet. I'm excited, is all—expect to see me fire off the Plug-o-Matic 3000 a few more times.)
 
-[![](http://wizards.com//mtg/images/daily/stf/stf35_alaraUnbrokenCta.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/alaraunbroken)  
+[![](https://i.ormos.uk/d5/dc/d5dcfef1fecca0714f709be00976697263c37884cd66409c1836741b203bb676.jpg)](https://web.archive.org/web/20090422000000/https://magic.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/alaraunbroken)  
 
 Letter of the Week
 
@@ -202,7 +202,7 @@ Today's letter comes from Keith, who not only displays great creativity regardin
 > 
 > --Keith
 
-<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Raven%27s+Crime"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Nath+of+the+Gilt-Leaf"></a></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven%27s+Crime"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Raven%27s+Crime"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf"><img alt="" src="https://i.ormos.uk/02/1e/021ecef06d56bd8a4b84b6c01e133ba4e76581ad5c991ae2f705d80f1969b943.jpg"></a></div></div></td></tr></tbody></table>
 
 I very much enjoyed your letter, Keith—I love seeing this kind of thought devoted to the planeswalker viewpoint. This really got me thinking—what other magics from other worlds could help in the plight of Alara's various shards? A planeswalker who knew how to summon an *Eventide*[Wickerbough Elder](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wickerbough+Elder) or a *Nemesis*[Woodripper](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodripper) or an *Urza's Destiny*[Viashino Heretic](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Heretic) would be a huge force against the forces of Esper. Similarly, a mage who imported knowledge of *Coldsnap*'s [Deathmark](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), *Dissension*'s [Pure // Simple](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pure+%2F%2F+Simple), or (heaven forbid) *Tempest*'s [Perish](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perish) would represent a devastating power against the behemoths of Naya.
 

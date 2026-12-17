@@ -167,7 +167,7 @@ Just because you have a single [Giant Spider](https://web.archive.org/web/201107
 
 [Azure Mage](https://web.archive.org/web/20110719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) is a very mana-intensive card. If you fall behind with it on the board, it's unlikely that you're going to be able to catch up while using it profitably. If your opponent is putting real pressure on you, and you don't block with your [Azure Mage](https://web.archive.org/web/20110719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) (either early when it would be most effective in combat, or a bit later when it could still stop the bleeding a bit) then you make your [Azure Mage](https://web.archive.org/web/20110719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) into an extremely fragile [Treasure Trove](https://web.archive.org/web/20110719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Trove)—which just isn't anything remarkable.
 
-![Merfolk Looter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)
+![Merfolk Looter](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)
 
   
 

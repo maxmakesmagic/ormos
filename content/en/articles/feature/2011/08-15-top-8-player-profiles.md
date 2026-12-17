@@ -61,7 +61,7 @@ archive_source:
   sha256: c3d7ad75261e5c3e7d9555374119d202a97b7d927220bcd07aaa0c50b0592583
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_michael_mueller.jpg)
+![](https://i.ormos.uk/1b/7f/1b7fd25b07265c0c63ffb03fe3320c66fb709134759549e5be6d2ba8b6af1585.jpg)
 
 **Name:** Michael Müller
 
@@ -81,7 +81,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_fabian_goerzgen.jpg)
+![](https://i.ormos.uk/79/23/7923376c6667d88ed3c248836e8cc6cdb5c9772b94be46301adf1e8315232ea7.jpg)
 
 **Name:** Fabian Görzgen
 
@@ -102,7 +102,7 @@ render_recovery: []
 **What's more important to you: being qualified for Worlds or being national champion?**  
  Worlds
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_michael_diezel.jpg)
+![](https://i.ormos.uk/3c/a6/3ca6a1ab84b43e492cbfa2dc097625c13d87ee157fbb57ea5a0acd682774a70b.jpg)
 
 **Name:** Michael Diezel
 
@@ -123,7 +123,7 @@ render_recovery: []
 **What's more important to you: being qualified for Worlds or being national champion?**  
  Champion!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_jan_hammerich.jpg)
+![](https://i.ormos.uk/d0/6f/d06fbf19ba57f74709b8945c1ab0cfe5437ab317a9e196a0bca2b09d94dd07ca.jpg)
 
 **Name:** Jan Hammerich
 
@@ -144,7 +144,7 @@ render_recovery: []
 **What's more important to you: being qualified for Worlds or being national champion?**  
  Worlds
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_martin_zimmermann.jpg)
+![](https://i.ormos.uk/0c/36/0c36de6f7b0fb5c43912a8818e5f968217550cbda12ded67364d57df294c7d4b.jpg)
 
 **Name:** Martin Zimmermann
 
@@ -164,7 +164,7 @@ render_recovery: []
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_Bernd_Brendemuehl.jpg)
+![](https://i.ormos.uk/2c/fc/2cfcdd1315bb338ae95bfe90346a1c2714aecbd67ee8c31521435f89dfa7f24a.jpg)
 
 **Name:** Bernd Brendemühl
 
@@ -185,7 +185,7 @@ render_recovery: []
 **What's more important to you: being qualified for Worlds or being national champion?**  
  Worlds
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_tobias_dreger.jpg)
+![](https://i.ormos.uk/8d/ab/8dab3f312aa23523c3795250c90ec020afabb8eee968bc01597dd61bc34f9eeb.jpg)
 
 **Name:** Tobias Dreger
 
@@ -206,7 +206,7 @@ render_recovery: []
 **What's more important to you: being qualified for Worlds or being national champion?**  
  Worlds
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gernat11/top8_helge_nelson.jpg)
+![](https://i.ormos.uk/51/5d/515df4ace615830be46ce4e8c556d254434208e783bba673648d82777ecda229.jpg)
 
 **Name:** Helge Nelson
 

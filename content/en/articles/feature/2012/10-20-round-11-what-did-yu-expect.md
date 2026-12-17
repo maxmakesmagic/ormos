@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
 
   
 [Frank Karsten  
@@ -80,7 +80,7 @@ Jarvis Yu
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
 
   
 [Orrin Beasley  
@@ -95,7 +95,7 @@ Jarvis Yu
 
 John Cuvelier is a recent *Magic Online* standout who has proven his chops by winning online qualifiers for both this tournament and Pro Tour Gatecrash. His opponent this round is Jarvis Yu, a prolific *Magic* writer who is famed for his extensive and in-depth deck analyses.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r11_cuvelier_yu.jpg)
+![](https://i.ormos.uk/c5/f7/c5f715663078be24b04071edfab827b4ee457097baff852a01f4cfd20cc5d835.jpg)
 
 *Both players have become prominent in their respective areas; John Cuvelier earned his respect by winning multiple *Magic Online* qualifiers, while Jarvis Yu has been contributing to the community with his writing.* 
 
@@ -115,7 +115,7 @@ It soon became clear why when the mild-mannered Yu unleashed his dark side, open
 
 Cuvelier had used his excellent "refusing to die" skills to survive the early game with a double-digit life total, a position that many fine minds believe is a fairly decent idea against Rakdos. This gave him plenty of time to leisurely stroll up to six mana, allowing him a chance to recruit the show-stopping [Necropolis Regent](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Regent). The [Corpsejack Menace](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsejack+Menace) that followed it stole the show from Yu. A single swing drove the Regent up to 18/17. Still, the show must go on, and Yu sent his whole team, dropping Cuvelier to 6.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r11_cavalier.jpg)
+![](https://i.ormos.uk/13/9b/139b9674b09765ac36955e4d236bc5b7eb76a4d2b833bd36522cdc57cad9dda3.jpg)
 
 *This is the face you make when you have [Corpsejack Menace](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpsejack+Menace) and an attacking [Necropolis Regent](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Regent) in play.* 
 
@@ -163,7 +163,7 @@ John Cuvelier 1, Travis Yu 1
 
 Fortunately, both players were fine with their opening draws, and Cuvelier started the ball rolling. For the third game in a row, Yu had a [Rakdos Cackler](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler), but this time he brought a friend. A [Rakdos Shred-Freak](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Shred-Freak) joined the Cackler on the second turn to drop Cuvelier to 14, but that was the last damage they'd deal for a little while. Cuvelier hit his stride, setting up a [Centaur's Herald](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur%27s+Herald) and an [Ogre Jailbreaker](https://web.archive.org/web/20121020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Jailbreaker). Their powers combined, they held the fort down from thereafter, keeping Yu's creatures at bay.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptrtr12/r11_yu.jpg)
+![](https://i.ormos.uk/cc/3c/cc3c0ced305c619eee745e1393f57e78f7b9aa67219e82614257879b4468a721.jpg)
 
 *Yu's Rakdos deck comes out of the gates swinging, but it also has a couple of powerful puppies with dreams of flying ready to unleash.* 
 

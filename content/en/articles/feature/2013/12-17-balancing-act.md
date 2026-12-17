@@ -97,7 +97,7 @@ I'm Mike Turian, the digital product manager for **Magic Online**. My role consi
 
 I started this new role in June of this year. My diverse background with Wizards has given me plenty of opportunity to build up the experience needed for this new role. I have been working at Wizards of the Coast for close to ten years. Most recently, before joining the **Magic Online** team, I was a producer on the technology team at Wizards, working on projects such as launching [Planeswalker Points](https://web.archive.org/web/20131217000000/http://archive.wizards.com/magic/planeswalkerpoints) and the [Store Locator](https://web.archive.org/web/20131217000000/http://locator.wizards.com/). I also worked as part of the team responsible for improving the Wizards event reporter software and our internal systems. Before joining technology, I was part of organized play, where I ran the organized play data analyst team. I was also working on programs such as Prereleases, Friday Night **Magic**, and Premier Play. I started with Wizards in 2004 with the **Magic** Ramp;D team as a card developer. While in **Magic** Ramp;D I led five **Magic** sets, including *Scars of Mirrodin*, *Future Sight*, and *Worldwake*. I was also the lead for *Planechase*, a couple of Duel Decks products, collation, and Ramp;D's market research efforts. 
 
-![](http://archive.wizards.com/mtg/images/magazine/events/halloffame/2008/turian1.jpg)  
+![](https://i.ormos.uk/99/28/99288c7520e45b5f1300fcb123d5ddc4ccb27daade9aa40764cc2905e1d57716.jpg)  
 *Mike putting together a deck back in* Invasion/Planeshift *Limited.*
 
   
@@ -134,9 +134,9 @@ Mike Turian
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Details_Static.png)](https://web.archive.org/web/20131217000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/fnm)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_Info_Static.png)](https://web.archive.org/web/20131217000000/http://archive.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_FNM_CIG_Static.png)](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%20Theros%20%5D)
 

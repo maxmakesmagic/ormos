@@ -213,9 +213,9 @@ On the whole, these cards are just so integral that I still want plenty of them.
 
 In addition, I'd like to add some copies of [Liliana of the Veil](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil). She's too strong in Modern to not play in a deck like this, and she ironically gives your excess discard spells a second use as fodder to discard to her in case you were going to be discarding another card. Modern is a format with plenty of single threats, and Liliana both picks off those creatures and fights your opponent's hand. Sign me up for three. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
+[![](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+[![](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 
   
 
@@ -229,7 +229,7 @@ However, while there are certainly decks where I'd be interested in playing both
 
 Because this deck has [Snapcaster Mage](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), I'm actually a fan of mixing and matching on some spells. I'd rather draw one copy of each and then have Snapcaster flexibility than draw two of a single counterspell. I'm going to split them here two-and-two, leaving me with four two-mana counterspells but retaining some variety. 
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+[![](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 
 An important lesson to remember is that every card we play comes at the cost of excluding another card. While if I could just snap my fingers and have [Serum Visions](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) materialize in my hand at a random point in the game I'd certainly do that, putting it in our deck over another card means we are drawing this instead of our other card. 
 
@@ -1003,9 +1003,9 @@ I'll be back next week with a take on heroic for Heroic Week! Talk to you then!
 Gavin  
 [@GavinVerhey](https://twitter.com/GavinVerhey)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 [![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Details_Static.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/gameday-facts)[![](http://media.wizards.com/images/magic/daily/footers/THS/EN_THS_ArticleFooter_GameDay_Minisite_Static.png)](https://web.archive.org/web/20131015000000/http://archive.wizards.com/Magic/TCG/Products.aspx?x=mtg/tcg/products/theros)
 
@@ -1015,7 +1015,7 @@ Gavin
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Gavin Verhey](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_gavinverhey.jpg)**Gavin Verhey**  
+![Gavin Verhey](https://i.ormos.uk/89/be/89be87cd13e85cdfa6301f157dc41afff82903d838483860ee14e4361d9d5e30.jpg)**Gavin Verhey**  
 [@GavinVerhey](https://twitter.com/gavinverhey)  
 [Email Gavin](https://web.archive.org/web/20131015000000/http://magic.wizards.com/company/emailtoauthor.asp?author=Gavin%20Verheyamp;amp;headline=%5BA%20Modern%20Nightmare%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20131015000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gavin%20Verhey)  
 [ReConstructed Archive](https://web.archive.org/web/20131015000000/http://magic.wizards.com/Magic/Magazine/Archive.aspx?tag=ReConstructedamp;description=ReConstructed)  

@@ -104,7 +104,7 @@ A global [Goblin Lore](https://web.archive.org/web/20090709000000/https://gather
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Goblin Lore" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Goblin+Lore"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Orcish Librarian" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Orcish+Librarian"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Goblin Lore" src="https://i.ormos.uk/c2/ca/c2ca9a6697cd7ffc34707bf2c185457bc39af21726467eb99585e1af9ba10ffa.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Orcish Librarian" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Orcish+Librarian"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 As I did in [my preview article](/en/articles/from-the-lab/2009/07-02-within-the-hive-mind) for Hive Mind, let's go through some different strategies for those who might want to use Burning Inquiry.
 
@@ -118,7 +118,7 @@ Let's just quickly reread the text of this spicy ***Magic** 2010* common. *Each 
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Underworld Dreams" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Underworld+Dreams"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spiteful Visions" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spiteful+Visions"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Underworld Dreams" src="https://i.ormos.uk/17/e0/17e044abfe126eaeb822fe05267cc561836c8ee19d627a3f012fe0190c9979b8.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Spiteful Visions" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Spiteful+Visions"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Punish your opponent for discarding.** The options here excite me a great deal. [Megrim](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim), of course, is the standard discard-to-damage converter, but there are some other neat cards to break here. [Geth's Grimoire](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%27s+Grimoire) seems amazing; you'll draw three, discard three at random, and then draw three more. [Abyssal Nocturnus](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Nocturnus) is basically [Megrim](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) in creature form. [Nath of the Gilt-Leaf](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath+of+the+Gilt-Leaf) is way off color, but it gives you a boost of Elf Warrior tokens while acting as a [Honden of Night's Reach](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Night%27s+Reach) by itself.
 
@@ -134,7 +134,7 @@ Note that any of these options get insane in group play, as so many cards nowada
 
  
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Niv-Mizzet, the Firemind" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Niv-Mizzet%2C+the+Firemind"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Grim Lavamancer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Grim+Lavamancer"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Niv-Mizzet, the Firemind" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Niv-Mizzet%2C+the+Firemind"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Grim Lavamancer" src="https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 For some reason, the white cards here are quite appealing to me. [Hoofprints of the Stag](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoofprints+of+the+Stag) will get loaded with hoofprint counters once you play one measly Burning Inquiry. If you could somehow play a Burning Inquiry with an extra ![2 generic mana](/assets/mana/colorless2.svg)![White mana](/assets/mana/white.svg) available every turn, you'd get a constant stream of white Elemental tokens. Some ways to copy and play sorceries each turn include the always-mentionable [Panoptic Mirror](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror) and my beloved [Spellweaver Helix](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellweaver+Helix).
 
@@ -221,7 +221,7 @@ This next deck is completely unexpected, as it doesn't use any of the above stra
 
 Then I had a bit of a [Mind Spring](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring), er, [Braingeyser](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser), er, [Brainstorm](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm). (Got it finally.) Burning Inquiry does quite a bit for only one red mana. What if I paired it with ... [Djinn Illuminatus](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Djinn+Illuminatus)! The genie lord of replication loves working with [Book Burning](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning) anyway. Let's say you land the Djinn on turn five, thanks to a [Seething Song](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song). Next turn, lay a red producing land, play a Burning Inquiry, and replicate it five times. That's 18 cards from a single spell! [Book Burning](https://web.archive.org/web/20090709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning), as I said, is painful as well.
 
-![Djinn Illuminatus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Djinn+Illuminatus)
+![Djinn Illuminatus](https://i.ormos.uk/5c/fc/5cfc26179e88b0000886a8714632c47d684451b5e03f08a5fef94e589097160f.jpg)
 
  
 

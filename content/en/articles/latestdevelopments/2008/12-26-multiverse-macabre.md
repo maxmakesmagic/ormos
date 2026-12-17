@@ -209,7 +209,7 @@ First, that meant bringing [Faerie Macabre](https://web.archive.org/web/20081226
 
  
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 Based on our internal Future Future League results and our data from real world Standard up through *Future Sight*, what were the powerful graveyard strategies available in Standard? Some of the most prominent included [Makeshift Mannequin](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mannequin), [Reveillark](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), [Tarmogoyf](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Epochrasite](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epochrasite), [Mystical Teachings](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), [Dread Return](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return), [Torrent of Souls](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls), and persist.
 

@@ -244,7 +244,7 @@ Being a mana-hungry deck that relies on said creatures, ensuring we keep a stock
 
 But there is one spell that can really push things into overdrive: [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy). We're dealing with tokens here too, after all. Transforming a very innocuous-looking deck into an overrunning Vampire horde is a snap.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
+[![](https://i.ormos.uk/5f/83/5f83faa40f41afbbfc34810c269942d6ecce01df2fb9fe854680413a9341d831.jpg)](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy)
 
   
 
@@ -374,4 +374,4 @@ Join us next week when all will be revealed! See you then!
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Top.jpg)[![](http://wizards.com//mtg/images/daily/features/banners/ISD_ArticleFooterBanner_Pre_Button01_Static.jpg)](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)
+![](https://i.ormos.uk/fb/c4/fbc4ec842d117bc0e1d2beb771c8d285b99ef14fe2e300114efc6489dc3981e4.jpg)[![](https://i.ormos.uk/58/3d/583deafdbc74e69fe24a858729aece1e9a6b026ffe3c13c1c574d2de92f2e5ea.jpg)](https://web.archive.org/web/20110913000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)

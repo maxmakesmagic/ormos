@@ -112,7 +112,7 @@ render_recovery: []
 
 **[Fencer Clique](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fencer+Clique)** – *Morningtide* common. *Morningtide* was a set where what mattered was class, rather than race. So while [Fencer Clique](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fencer+Clique) and [Vendilion Clique](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) were both Faeries, it was more important that one was a Wizard and the other was a Soldier.
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 **[Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)** – *Onslaught* rare. Richard Garfield's original concept for [Goblin Sharpshooter](https://web.archive.org/web/20120801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter) was "Goblin Gatling Gunner," a goblin with a clunky, crank-powered gun he couldn't control. The whole story behind the card was told [in this Latest Developments article](/en/articles/latestdevelopments/2002/10-11-goblins-with-guns) ten years ago by Randy Buehler.
 

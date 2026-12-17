@@ -67,9 +67,9 @@ During play you will see Hero Avatars on the battlefield in the Wide Beta Client
 
 As part of your Hero's Path choice, you will receive one of these five Prerelease Hero Avatars that you can use during the Face the Hydra Challenge:
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_white_theprotector.jpg"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_blue_thephilosopher.jpg"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_black_theavenger.jpg"></td>&#10;		</tr><tr><td><strong>The Protector</strong><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png">: Prevent the next 1 damage that would be dealt to target creature or player this turn.</td>&#10;			<td><strong>The Philosopher</strong><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_colorless_2.png">, <img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png">: Tap target creature.</td>&#10;			<td><strong>The Avenger</strong><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_colorless_3.png">, <img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png">: Target creature you control gains deathtouch until end of turn.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6c/80/6c80cd9887bca11565292bcd193b9637db56901eeec92f498d46b5ef032ced43.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/94/b9/94b97d825b182b8a8c7bf9cd7d68f00cc28b2072ba56c42551e7e37329489af9.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/3e/bf/3ebf3299882f66f5d1d4a68a3ecf33fe6226e2af28852a8a89ad95b4859984ce.jpg"></td>&#10;		</tr><tr><td><strong>The Protector</strong><br><img src="https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png">: Prevent the next 1 damage that would be dealt to target creature or player this turn.</td>&#10;			<td><strong>The Philosopher</strong><br><img src="https://i.ormos.uk/8b/ea/8beacd52b0217feef9bbcaea436a13dbe3dde84cf3368d3b343c875eabe655bf.png">, <img src="https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png">: Tap target creature.</td>&#10;			<td><strong>The Avenger</strong><br><img src="https://i.ormos.uk/ec/9b/ec9b8f6180f1b8eece3c9b634722d0e1d9b0611a4e99964ec265658d3ad6b8bb.png">, <img src="https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png">: Target creature you control gains deathtouch until end of turn.</td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_red_thewarrior.jpg"></td>&#10;			<td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/herospath_green_thehunter.jpg"></td>&#10;		</tr><tr><td><strong>The Warrior</strong><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png">: Target creature you control gains haste until end of turn.</td>&#10;			<td><strong>The Hunter</strong><br><img src="http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png">: Target creature you control gets +1/+1 until end of turn.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/15/49/15493e006386f08c8fcaab2f7d95605371c70ed6c9fcb42a33a375438cf2b7c7.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/d2/82/d2823e2689107e0dd38713538aa4d2948e16dd9ed10f1803d75ce6ec276fcca6.jpg"></td>&#10;		</tr><tr><td><strong>The Warrior</strong><br><img src="https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png">: Target creature you control gains haste until end of turn.</td>&#10;			<td><strong>The Hunter</strong><br><img src="https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png">: Target creature you control gets +1/+1 until end of turn.</td>&#10;		</tr></tbody></table>
 
  
 
@@ -77,9 +77,9 @@ As part of your Hero's Path choice, you will receive one of these five Prereleas
 
 **The Harvester**  
  Release Avatar  
-![](http://archive.wizards.com/mtg/images/digital/magiconline/mana_tap.png): Draw a card, then discard a card.
+![](https://i.ormos.uk/b7/3f/b73f5fff2dcbb24945a020686a9c61dd004d9776a463ff06bb7ac675d1770665.png): Draw a card, then discard a card.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatars_THS_theharvester.jpg)
+![](https://i.ormos.uk/0b/4a/0b4a826346a36798720e589dd0cd4f9b1dae91eb6c3d31f4a13a0bece40000de.jpg)
 
 Then, starting October 24, bring your Hero's Path Standard-legal deck to one of five the five Face the Hydra Challenge Preliminaries which are scheduled through October 28. Here you will earn another Hero Avatar for your collection, The Slayer.
 
@@ -87,7 +87,7 @@ Then, starting October 24, bring your Hero's Path Standard-legal deck to one of 
  Face the Hydra Challenge Avatar  
  You start the game with an additional 7 life.
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatars_THS_theslayer.jpg)
+![](https://i.ormos.uk/89/a0/89a0f692e1292c2794ba28744bcbe53d58f441f52a8049d96232302120eb82b6.jpg)
 
 Five heroes will emerge from the preliminaries as the chosen champions, battle-hardened and ready to face the ultimate opponent in the Finals: the Hydra. Members of the R&D team will assume the form of the terrifying Hydra, wielding a powerful Hydra-themed deck and bent on the destruction of all foolhardy heroes! Select events from the Face the Hydra Challenge Finals will be streamed live on our [**Magic** Twitch.tv channel](http://twitch.tv/magic/).
 
@@ -121,7 +121,7 @@ If at least three of the five champions are victorious over their Hydra opponent
 
 **The Hydra Avatar**
 
-![](http://archive.wizards.com/mtg/images/digital/magiconline/avatar_THS_hydra.jpg)
+![](https://i.ormos.uk/35/93/3593c0f479331b1406dadf70cf3a7372ecaee397c21cba4bd9769493e23e0be4.jpg)
 
 **Hero's Path Standard Hydra Challenge Finals**
 

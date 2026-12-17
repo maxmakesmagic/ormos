@@ -291,4 +291,4 @@ I'll see you all next week!
 
 \*"Any" being relative to the community size posting. I don't believe a sudden influx of hundreds of thousands of players trying to post simultaneously will occur. Of course, feel free to prove me wrong!
 
-[![](http://archive.wizards.com/mtg/images/daily/features/MTGOReleaseM11ArticleBanner.jpg)](https://web.archive.org/web/20100720000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)
+[![](https://i.ormos.uk/16/db/16dbe0ac881e02a455caf551c7488edc692e5d8c3ea4a7254bdaa6679a535bd9.jpg)](https://web.archive.org/web/20100720000000/http://archive.wizards.com/magic/Digital/MagicOnline.aspx)

@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
 
   
 [Jon Finkel  
@@ -81,7 +81,7 @@ Jason Schousboe
 Paulo Vitor Damo da Rosa  
 (Wolf Run Ramp)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_15)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_15)
 
   
 [Mamoru Nagai  
@@ -102,7 +102,7 @@ Under most circumstances, winning a PTQ, and then going 10-3 to start your first
 
 For a while, it looked like Schousboe might not be able to play at all this weekend, but after a bit of haggling and pleading with his airline representatives he was able to find a series of flights that got him into Honolulu at 6am on Friday, giving himself just enough time to drop his bags off at his hotel before (sleepily) cruising his way to within three match wins of the Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r14_schousboe_vs_pv.jpg)
+![](https://i.ormos.uk/9f/47/9f473c2718b8d7758268835d1bfeaf923ee93080f0c2818e06d9c7da5ebdadfb.jpg)
 
 *Jason Schousboe went through quite a tiring ordeal in order to get to the Pro Tour with mere hours to spare. Now he's fighting for the Top 8. His opponent? Brazilian pro and ChannelFireball member Paulo Vitor Damo da Rosa.*
 
@@ -114,7 +114,7 @@ Schousboe tried to pull away with a [Sword of War and Peace](https://web.archive
 
 A couple of [Primeval Titan](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)s later, and PV had taken the first game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r14_pv.jpg)
+![](https://i.ormos.uk/73/fc/73fc9dab49ab12bd384a63a352e93ebe5387506ef0aec907f5b696216e526c58.jpg)
 
 *PV presses on in the first game.*
 
@@ -136,7 +136,7 @@ At this point, PV no doubt thought that he had the game in hand, but Schousboe d
 
 PV attacked with his [Inferno Titan](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), killing the Bird and knocking Schousboe down to 5, but with morbid now turned on, Schousboe was able to use his [Brimstone Volley](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) to knock PV from 5 to exactly 0.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r14_schousboe.jpg)
+![](https://i.ormos.uk/82/c4/82c4f1a1be8a90aa6f6043e5f3debfa982231dda7a4fd5e2b0b89473dfb3e49c.jpg)
 
 *Schousboe overcomes a near loss with some morbid [Brimstone Volley](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) action.* 
 

@@ -95,7 +95,7 @@ As I have been anticipating this showdown it got me to thinking about some of th
 
 A showdown between two enshrined Hall of Famers is coming in at number five? You have to keep in mind that while Kai Budde was already known as the German Juggernaut by the time this Standard Pro Tour rolled into the Windy City, Kamiel Cornelissen was hardly a household name at this point. This was the Dutch player's breakout performance—although he did finish one win out of the Top 8 in his Pro Tour debut during the Masques Block Constructed Pro Tour in New York—and his path to the finals was littered with the bodies of Hall of Famers Jon Finkel and Rob Dougherty before he ran afoul of Budde in the finals.
 
-![](http://archive.wizards.com/sideboard/images%5CPTCHI00%5C646.jpg)  
+![](https://i.ormos.uk/32/c5/32c5d92eb9b586de257e3837e55425dc4e70121e770d5c682188b94196d8100a.jpg)  
 
 Budde made short work of Cornelissen in three games, which actually culminated with Budde uttering the German name for his title clinching [Armageddon](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) in the third game ... "Götterdämmerung."
 
@@ -123,7 +123,7 @@ Mike Flores had a booth-side seat for the match and recalled it vividly:
 
 "Kenji was the most impressive player at the time, coming off an Atlanta Top 4 where he showed a mental game light years beyond his fellow elite Japanese countrymen—before Kenji we all assumed they were "merely" great technical players—and the road through the quarterfinals came on the back of a dramatic last-second—literally last-second—mind trick that combined Kenji's mastery of the rules and verbal timing to escape the game-winning Blessed Breath. For history, it was another domino in the long line of superb Tsumura finishes, and for Gadiel, the first U.S. Pro Tour victory since 2003."
 
-![](http://archive.wizards.com/sideboard/images/ptphi05/fin3.jpg)  
+![](https://i.ormos.uk/aa/02/aa02793e5364b05f084255df6b2cd5b2b609c97471aa570126d6bcd915e7d046.jpg)  
 
 #3. Pro Tour Houston: [Justin Gary vs. Rob Dougherty](https://web.archive.org/web/20110204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/finals)
 
@@ -153,7 +153,7 @@ Coverage reporter Nate Price recalled the change in atmosphere in the Arena as s
 
 It is hard to imagine another showdown between two players at their height of power topping this match but allow me to present two friends playing a mirror match in the finals of a World Championship during a year that ends in a 0 ...
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptkyo09/banner_sunday.jpg)  
+![](https://i.ormos.uk/32/4f/324f5261aec7b0c4ac2530c5c2d84c3e3dd62ed7b17c3de66f92f3cfa5601fa1.jpg)  
 
 #1. 2000 World Championships: [Jon Finkel vs. Bob Maher, Jr.](https://web.archive.org/web/20110204000000/http://archive.wizards.com/sideboard/worlds2000/article.asp?xf=651finalsamp;top=10amp;index=xmlBin/index_coverage.xml)
 
@@ -169,7 +169,7 @@ Hall of Famer Randy Buehler got to call this match for ESPN2 and he vividly reca
 
 "Bob then won the next two games—one blow-out and one mana screw—but Jon came back with some quick 19/19 Processor tokens in Game 4. Of course this match was destined to go to Game 5, right? The final game was another good one with Bob establishing a tenuous amount of control thanks to a [Tangle Wire](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) that tapped down Jon's [Phyrexian Colossus](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Colossus). However, some nifty brainstorming from Jon allowed him to get [Voltaic Key](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) down and untap his Colossus without having to pay any life. Bob then tried to come up with the three blockers he needed, but Jon's own [Tangle Wire](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) iced the game and completed the greatest run of Jon's career, making him the second ever two-time Pro Tour winner, and the first to ever win both the individual and team World Championships at the same time."
 
-![](http://archive.wizards.com/sideboard/worlds2000/images/478.jpg)  
+![](https://i.ormos.uk/0a/26/0a26ce25c6c10a5f3db3eb56c5bec1f10cb83bfeb0fa45ca93514180e3594262.jpg)  
 
 Make sure to tune in next Saturday for the live webcast of an unprecedented showdown between two of today's top players as they vie for the unresolved title of Player of the Year—plus there is gonna be coverage of a whole Pro Tour and Grand Prix to boot! Join us for [**Magic** Weekend Paris](https://web.archive.org/web/20110204000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/event/magicweekend/paris11)!
 

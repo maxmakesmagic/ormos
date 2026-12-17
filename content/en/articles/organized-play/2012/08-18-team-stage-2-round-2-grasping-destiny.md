@@ -62,7 +62,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm1)
 
   
 [Scotland  
@@ -75,7 +75,7 @@ vs.
 Puerto Rico  
 (Team Contructed)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
 
   
 [Philippines  
@@ -91,7 +91,7 @@ So a funny thing happened on the way to the Team Constructed rounds. Team Urugua
 
 After their super-nice deed of the day, the Puerto Rican team was rewarded with a first-round win over France, putting themselves within striking distance of the Top 8. As the bottom seeded team in their pool, they couldn't rely on tiebreakers to advance. It was all about wins. This round, they faced off against the Ukrainian team that defeated the top seeded, very stacked Slovakian team.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Ukr-PR1.jpg)  
+![](https://i.ormos.uk/b1/75/b17539d503104654ebc1c7cf837123b403a84d289e1c5be81bd5b64e12baa5c7.jpg)  
 *Team Ukraine and Team Puerto Rico begin their matches to determine who reaches the Top 8.* 
 
  
@@ -118,7 +118,7 @@ With the [Tracker](https://web.archive.org/web/20120818000000/http://gatherer.wi
 
 Puerto Rico 1, Ukraine 0
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Ukr-PR2.jpg)  
+![](https://i.ormos.uk/2f/b3/2fb3879800aefabda7994cad808123fc63dba85bc02d3afb6d8ca2081b0ad7bb.jpg)  
 *Team Puerto Rico captures the first match win...* 
 
  
@@ -129,7 +129,7 @@ The players began building their boards off the tops of their decks, with Soto g
 
 Puerto Rico 1, Ukraine 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Ukr-PR3.jpg)  
+![](https://i.ormos.uk/3b/d8/3bd87a15238b38a3d35e0f7d611fe31b9b87a9959b14a95530b00236d5f7aca5.jpg)  
 *...but Team Ukraine quickly evens up the record, putting all the pressure on the third and final match.* 
 
  

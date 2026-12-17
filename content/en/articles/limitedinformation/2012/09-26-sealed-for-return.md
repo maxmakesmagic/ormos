@@ -123,7 +123,7 @@ While you might be able to get away with a lower total percentage of lands in yo
 
 So while you can get stuck on two lands for a couple of turns with your Delver deck and still be in great shape (since the bulk of your spells cost one or two mana), if you run into those kinds of land problems in a Sealed Deck game, it's unlikely you're going to survive (since the majority of your spells will end up costing three or more mana).
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Hallowed Fountain" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Hallowed+Fountain"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Steam Vents" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steam+Vents"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Hallowed Fountain" src="https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Steam Vents" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Steam+Vents"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Make sure you have good mana-fixing if you want to play three colors**
 

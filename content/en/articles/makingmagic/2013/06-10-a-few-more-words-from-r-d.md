@@ -328,9 +328,9 @@ My **Magic**-themed comic (which I post on social media) turned two, so I dedica
 *   [**Episode 34**](https://media.ormos.uk/e2/37/e237da960296d184409ff445ec3c28389c34e28500925fa5bdb45f6038f381b6.mp3): *Future Sight, Part 3* (10.2 MB)
 *   [**Episode 33**](https://media.ormos.uk/b7/63/b76379a935d2ff85815f9dcf05ba3d1b241c4f67c5d517b22dd74ca9f457653c.mp3): *Future Sight, Part 2* (10.0 MB)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_FNM_Top.jpg)
 

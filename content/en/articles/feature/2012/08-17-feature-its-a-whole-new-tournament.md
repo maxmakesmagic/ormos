@@ -114,7 +114,7 @@ So, to recap so far, players have to consider what other teams played on Day 1, 
 
 And then there's the sideboard.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient%20Grudge)](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient%20Grudge) [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient%20Grudge)](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient%20Grudge) [![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20120817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
  
 

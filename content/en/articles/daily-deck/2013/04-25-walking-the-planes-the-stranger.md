@@ -79,9 +79,9 @@ Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walkt
 
   
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/SmallStoreLocator_Background_Left.png)
+![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 
-![](http://archive.wizards.com/mtg/images/widgets/storelocator/EN_SmallStoreLocatorGOText.png)
+![](https://i.ormos.uk/9f/a0/9fa07821341a1a7999cfdc7cf7ffde57ad6a1ed6d0d939432d442e456796dd88.png)
 
 ![](http://media.wizards.com/images/magic/daily/footers/DGM/EN_DGM_ArticleFooter_Prerelease_Top.jpg)
 
@@ -95,7 +95,7 @@ Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walkt
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/orzhov_02.jpg)
 
-![Nathan Holt and Shawn Kornhauser](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_nathanholtandshawnkornhauser.jpg)**Nathan Holt and Shawn Kornhauser**  
+![Nathan Holt and Shawn Kornhauser](https://i.ormos.uk/f4/bb/f4bb382501e4a3704eb00763ebb4da231d6187878cf4f3d2d5c8c31beadbd794.jpg)**Nathan Holt and Shawn Kornhauser**  
 [@WalkThePlanes](https://twitter.com/WalkThePlanes)  
   
   

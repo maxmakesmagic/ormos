@@ -85,13 +85,13 @@ Compared to Black-Red, there's not a whole lot of synergy to be found in Black-G
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quag%20Sickness)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag%20Sickness)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
+[![](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer)
 
 *Black-White*
 
 Along with [Mark of the Vampire](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Vampire), [Pacifism](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), [Blightcaster](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightcaster), and [Ajani's Chosen](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Chosen), the enchantment theme is one that should not be underestimated. Not many other players at the table will be interested in [Auramancer](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auramancer), but if it can return a solid removal spell in [Quag Sickness](https://web.archive.org/web/20130801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) upon entering the graveyard, it shoots up in value.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%20Rot)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
+[![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%20Rot)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disperse)](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse)
 

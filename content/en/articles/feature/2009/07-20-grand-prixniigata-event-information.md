@@ -191,7 +191,7 @@ Be sure to visit Niigata for special promotional events featuring a not-yet-rele
 
 **Sunday**
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 **Original Art Tournament**  
  Sunday, August 30  

@@ -289,7 +289,7 @@ I hope you get a chance to draft this awesome deck in *Gatecrash*. With any luck
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)
 
-![Marshall Sutcliffe](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg)**Marshall Sutcliffe**  
+![Marshall Sutcliffe](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)**Marshall Sutcliffe**  
 [@Marshall\_LR](https://twitter.com/marshall_lr)  
 [Email Marshall](https://web.archive.org/web/20130313000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Marshall%20Sutcliffeamp;amp;headline=%5BGuild%20Guide:%20Simic%5D "Click to send email to the author.")  
 [Author Archive](https://web.archive.org/web/20130313000000/http://staging.wizards.com/Magic/Magazine/Archive.aspx?author=Marshall%20Sutcliffe)  

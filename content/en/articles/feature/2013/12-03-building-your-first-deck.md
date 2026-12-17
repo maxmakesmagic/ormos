@@ -62,7 +62,7 @@ So you want to build a deck, do you? You say all of your friends are doing it an
 
 ### Find Your Focus
 
-![Smart_Ass](http://archive.wizards.com/magic/images/cardart/UNH/Smart_Ass.jpg)
+![Smart_Ass](https://i.ormos.uk/16/3d/163d1de53f17c3c50df15b645fdb875abd7c35e291c421aeab1d33d73145cdb5.jpg)
 
 By this point I assume you have some cards in your collection to build with. The trick will be choosing which specific ones to put in a deck. Regardless of how big your collection happens to be, I recommend choosing just two colors when building early decks. This makes it easier to figure out your mana base (which lands of which colors you will play in your deck), and also simplifies your life by a good chunk in your early days of slinging spells. There are literally thousands of **Magic** cards in print, and while you *can* take everything you own and mash it into one giant deck, you will be more successful if you narrow your options.
 
@@ -78,7 +78,7 @@ Now where were we? Oh yes, besides the two color thing and the 60 card thing, I 
 
 ### Creatures and Spells
 
-![Team_Spirit](http://archive.wizards.com/magic/images/cardart/UG/Team_Spirit.jpg)
+![Team_Spirit](https://i.ormos.uk/05/4d/054dd61b2154daa07bf1234be2b5c9505adff59de971f7ee1a1c2b3c83ea11d2.jpg)
 
 Now that you have presumably chosen two of the five colors to build your deck with, it is time to focus on what types of cards you have in those colors. Narrowing down to two may be tough at first, but remember, you'll be building lots of decks and you'll have plenty of opportunities to try all those other ideas you're interested in. That's the whole point of building decks in the first place: it's fun! For now, you just need a starting point.
 
@@ -110,9 +110,9 @@ Here's what the deck looks like without any mana added to it yet:
 
 And, thanks to the handy screens of Magic Online (a little more on this later) here's what the stats for this deck look like. For now, pay particular attention to that mana curve area on the lower left.
 
-![](http://archive.wizards.com/magic/images/academy/3_manacurve.jpg)
+![](https://i.ormos.uk/2a/2a/2a2af53362d14a7691e19c12ca2c4be832e4e00e12735b46f9c0bd1fb8165ae2.jpg)
 
-![](http://archive.wizards.com/magic/images/academy/3_bbq.jpg)
+![](https://i.ormos.uk/1a/af/1aaf366286af89e4b13ad6b074048ab565400e4c7d962994357bacaeb4844122.jpg)
 
 So what we have here is a Red/Green deck composed of mostly cheap creatures and burn spells, plus Blanchwood Armor, since I figure the deck is likely to play a lot of Forests. The deck is not *all* cheap creatures though - there are definitely some fatties like Llanowar Behemoth, Shivan Dragon, and Verdant Force at the very top of the curve. There aren't too many fatties though, because those guys are expensive and having too many in the deck would cause them to just sit in our hand unused until we finally draw enough mana to cast them. Thus we have a deck with elves, dragons, elephants, lightning and flaming balls of fire - your typical summer barbecue in Seattle.
 
@@ -120,7 +120,7 @@ Looking just at the mana curve, notice the heavy emphasis on playing cards (part
 
 ### Building Your Mana Base
 
-![](http://archive.wizards.com/magic/images/academy/3_lands.jpg)
+![](https://i.ormos.uk/f5/b8/f5b8b0f52febb0ca80df7aba115d515a301e0e62674d7645888a5025279645f0.jpg)
 
 All right, now that we know what creatures and spells we are playing, it is time to figure out what lands we are going to play. The land composition of any deck is generally referred to as its mana base. Building a great mana base is one of the trickiest elements of **Magic** deck design, and getting it exactly right is as much art as it is science. Luckily, for those of you out there who are not yet Picasso when it comes to building **Magic** decks, there are some basic (though slightly technical) guidelines to help you out.
 
@@ -138,7 +138,7 @@ What I mean by this is that our deck right now shows 38 green and 12 red mana sy
 
 I'm going to leave this topic now, lest I bog you down with too much technical stuff, but know that we will come back to it eventually, particularly since we're only dealing with basic lands here, and you're definitely going to want to include other ways to help get the right mana into play. Also be aware that there is additional reading listed below that has a lot more to say on this topic than I have included here.
 
-![](http://archive.wizards.com/magic/images/academy/3_stats.jpg)*Side Note about **Magic** Online*: You know that part about mana curves and also the part about adding up the mana symbols in your deck? Well, if you're playing on ***Magic** Online* it will do all of this for you automagically when you are building decks in the program. All you have to do to see it is click on the "Stats" button. In fact, ***Magic** Online* is capable of producing a ton of useful information when it comes to deckbuilding, many of which are beyond the scope of today's article. Regardless, I highly recommend you check it out if you get a chance.
+![](https://i.ormos.uk/92/5d/925d959956e39b1689b46cd36e38d83feb1602a32c89b04e73764745f9ad686e.jpg)*Side Note about **Magic** Online*: You know that part about mana curves and also the part about adding up the mana symbols in your deck? Well, if you're playing on ***Magic** Online* it will do all of this for you automagically when you are building decks in the program. All you have to do to see it is click on the "Stats" button. In fact, ***Magic** Online* is capable of producing a ton of useful information when it comes to deckbuilding, many of which are beyond the scope of today's article. Regardless, I highly recommend you check it out if you get a chance.
 
 ### Sideboards
 
@@ -167,7 +167,7 @@ Now that I have filled your brain with tasty deckbuilding morsels, I shall take 
 
 ### Additional Reading
 
-![Mine_Mine_Mine](http://archive.wizards.com/magic/images/cardart/UG/Mine_Mine_Mine.jpg)
+![Mine_Mine_Mine](https://i.ormos.uk/e7/20/e7207730979ce5ef85863616ce0a178f55a330733462078dc411735f0165ef38.jpg)
 
 Just a few months into his run on our Building on a Budget column, Ben Bleiweiss turned in [Deckbuilding 101: 5 Tips for Better Deckbuilding](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb62). While this article discusses some of the material already covered above, it also features a lot of different material as well, presented in Ben's own unique style. In fact, if you are interested in learning more about building Constructed decks, check out [the archives of the Building on a Budget column](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive), which features years of excellent material geared towards novice deckbuilders.
 

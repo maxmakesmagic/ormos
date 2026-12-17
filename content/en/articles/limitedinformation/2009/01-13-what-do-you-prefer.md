@@ -184,7 +184,7 @@ Then there are preferences that you find yourself sticking with for a long time.
 
 For this example, we're going to have to rewind a couple of years. Back in *Ravnica* / *Guildpact* / *Dissension* Limited, I used to love drafting aggressive decks based around [Skarrgan Pit-Skulk](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Pit-Skulk), [Silhana Ledgewalker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Ledgewalker), and graft creatures such as [Vigean Hydropon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigean+Hydropon). [Skarrgan Pit-Skulk](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Pit-Skulk) was a card that was considered nearly unplayable by many, yet I would often take it pretty early in the pack.
 
-![Skarrgan Pit-Skulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Pit-Skulk)
+![Skarrgan Pit-Skulk](https://i.ormos.uk/05/14/05142f383e257b6bfb738290eee397305efad64ad9ab8304783c8b7e0670abb7.jpg)
 
   
 
@@ -195,7 +195,7 @@ If you thought that [Skarrgan Pit-Skulk](https://web.archive.org/web/20090113000
 
 Preference is the reason why "What is the best common?" and "What is the common you most want to open?" are two different questions. I think that [Oblivion Ring](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) is the best common, but I'd rather open a [Vithian Stinger](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vithian+Stinger) because it fits into more of the decks that I want to draft right now. 
 
-<table><tbody><tr><td><div><div><img alt="Oblivion Ring" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Oblivion+Ring"></div></div></td><td><div><div><img alt="Vithian Stinger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vithian+Stinger"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Oblivion Ring" src="https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg"></div></div></td><td><div><div><img alt="Vithian Stinger" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vithian+Stinger"></div></div></td></tr></tbody></table>
 
 ### Personal Card Preference
 

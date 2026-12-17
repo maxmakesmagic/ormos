@@ -78,7 +78,7 @@ Stark and Juza are both highly respected Limited masters, adding to the tension 
 
 Stark admits freely that *Modern Masters* is easily one of his favorite Booster Draft formats. As such, he has put a tremendous amount of time into the format, more for fun than for understanding. It was no surprise when he brought a paragon of the blue-white Affinity archetype to the table. Juza's deck is another of the major archetypes in the field, Five-Color Green. While the sheer aggression of Stark's deck would usually be enough to push a deck like Juza's around, Juza's list is stocked with targeted removal and a key pair of [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator)s.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r1_juza_stark.jpg)  
+![](https://i.ormos.uk/f6/9e/f69e800f241b5c0fc7cc0aa266fa25a04af4ad65c9b0bb207815f10aaa690a8d.jpg)  
 *While Ben Stark's Blue-White Affinity deck was juiced with powerful counters, Juza's deck had two copies of [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) waiting to munch on Stark's cards.* 
 
 "Your deck is really good against mine," Stark admitted to Juza after looking through his list. "I mean, mine is probably better in a vacuum, but yours is much better in this matchup. I'm really not happy."
@@ -95,7 +95,7 @@ In truth, Juza's keep was far closer than it first appeared. His hand contained 
 
 In the end, Juza was able to find himself a second [Forest](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), and he was off to the races.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r1_juza.jpg)  
+![](https://i.ormos.uk/aa/24/aa246cc6616177cdd210745b2da470f7a81746d30f566b7c3cac910794008e23.jpg)  
 *Juza fights through the first game with a risky but potentially powerful start.* 
 
 And boy were the races ever fast.
@@ -108,7 +108,7 @@ As predicted, an army of [Etherium Sculptor](https://web.archive.org/web/2013073
 
 "I took this over a Meloku, the Clouded Mirror," Stark said about the Gargoyle. "It was the hardest draft pick I've ever made in my life."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wc13/r1_stark.jpg)  
+![](https://i.ormos.uk/93/ca/93ca7c040c56d3c767b1ef9df15b6687430023a0cbfd6b32b67b5a462a44b1f4.jpg)  
 *Not many people could take a [Sanctum Gargoyle](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Gargoyle) over [Meloku the Clouded Mirror](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror), but Ben Stark is one of the few players in the world capable of staying on target.* 
 
 The immediate recovery was all Stark needed to take complete control of the game. It took Juza a turn to regrow his [Torrent of Stone](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone) with an [Eternal Witness](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), and in that turn Stark was able to add yet another large creature to his side of the board. This kept him one creature ahead of the curve, and Juza died shortly thereafter. In a match that Stark felt would hinge on the presence of [Trygon Predator](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator), Juza's "best card by a mile," things began on a positive note for Stark.

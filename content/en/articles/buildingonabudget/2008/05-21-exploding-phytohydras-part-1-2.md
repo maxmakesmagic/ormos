@@ -96,7 +96,7 @@ Each of these different aspects of the card is important to take into considerat
 
  
 
-![Auriok Champion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Champion)
+![Auriok Champion](https://i.ormos.uk/37/11/37115e47e32539b4f523fc9c77513f544aca1d27eb9f397bcb54bb94a0dbb169.jpg)
 
 **Goal Number One: Gain Infinite Life!**
 
@@ -118,7 +118,7 @@ Johnny favorite [Fecundity](https://web.archive.org/web/20080521000000/http://ga
 
  
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 **Goal Number Five: Trigger your Inner Goblin!**
 
@@ -134,7 +134,7 @@ So, now we both understand the anatomy of the [Sprouting Phytohydra](https://web
 
  
 
-![Llanowar Elves](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+![Llanowar Elves](https://i.ormos.uk/f3/0f/f30f2ef8679008acaeaa1f2f00210b8d33693a30b1b2bc092dc0598fd756831d.jpg)
 
 **Method One: Acceleration!**
 

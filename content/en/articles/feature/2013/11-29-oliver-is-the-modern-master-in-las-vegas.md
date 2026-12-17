@@ -52,7 +52,7 @@ archive_source:
   sha256: f193d8ce91c0f2e87b6a410ab801ce81598751ef48646dfb9aa296ad5dc3dc94
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/trophy.jpg)
+![](https://i.ormos.uk/cc/86/cc86b71c9e63832138da3bba319710c52a97f7c09d51ad2c6d1f1d3f32d37154.jpg)
 
  
 
@@ -90,7 +90,7 @@ Congratulations to Neal Oliver, Champion of Grand Prix Las Vegas, the largest **
   
   
 
- [![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)  
+ [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
  Day 2 Coverage](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpveg13/day2) 
 
  [![](http://archive.wizards.com/mtg/images/daily/events/arrowRR.png)  
@@ -122,7 +122,7 @@ Congratulations to Neal Oliver, Champion of Grand Prix Las Vegas, the largest **
 *    
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Oliver.jpg)
+![](https://i.ormos.uk/b2/f6/b2f6362a686c80fde26911bb2f4d452c786c53a61bb6290b117066ee3ebda90e.jpg)
 
  
 
@@ -152,7 +152,7 @@ Adarkar Valkyrie, Maelstrom Pulse
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Psyhos.jpg)
+![](https://i.ormos.uk/4e/a2/4ea2c68e18f25e2b6631344b0c20d6a4c2f1257abefb0496b49143b598d0186e.jpg)
 
  
 
@@ -182,7 +182,7 @@ Sword of Fire and Ice, Kodama's Reach
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Collins.jpg)
+![](https://i.ormos.uk/5c/f6/5cf6c7f2b7f55b966f956714108fb08b70a755c6b95c3055fc222d632b26e3b0.jpg)
 
  
 
@@ -212,7 +212,7 @@ Gleam of Resistance stopping Eyewitness Cryptic Lock
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Cahill.jpg)
+![](https://i.ormos.uk/59/aa/59aa6d826d6c47f5ad8f2567920e26178aac29cca7ec249168a95191e788620b.jpg)
 
  
 
@@ -243,7 +243,7 @@ Errant Ephemeron, Giant Dustwasp
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Ochoa.jpg)
+![](https://i.ormos.uk/d6/80/d680af9bd6e309c915e5e999407ec209d2b3a16cd20d778920aed866512e1411.jpg)
 
  
 
@@ -275,7 +275,7 @@ Meloku the Clouded Mirror, Vedalken Shackles
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Jonas.jpg)
+![](https://i.ormos.uk/4e/1b/4e1b682226b848a09f10c7633955b33abf4c4c658ce604bf7048ffe83a978a6f.jpg)
 
  
 
@@ -305,7 +305,7 @@ Stinkdrinker Daredevil into two Cloudgoat Rangers. Suddenly, the board was overf
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Hartbarger.jpg)
+![](https://i.ormos.uk/06/27/06273222f6e8073a7904226dec03417b9d818988f74c7c2f5e486bf6a66a3e5b.jpg)
 
  
 
@@ -335,7 +335,7 @@ Kokusho, the Evening Star, Skeletal Vampire, Tromp the Domains, Rude Awakening
  
 
   
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/T8Nguyen.jpg)
+![](https://i.ormos.uk/0a/e4/0ae49464c9d8328c6150ba7dd7632bfad41af7b95c175aabd6b6641673b988c7.jpg)
 
  
 
@@ -821,7 +821,7 @@ Beat Steve Cahill's Affinity deck.
 
 Neal's Blue-White midrange deck looked like a bit of a dog to Cahill's fast artifact-fueled beatdown coming into the match. It looked even worse after losing a fast game one. But by slowing the game down and giving himself enough time to combine Auriok Salvagers and Pyrite Spellbomb in games two and three, Oliver moved on to the semifinals in exciting fashion.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Cahill-Quarters.jpg)  
+![](https://i.ormos.uk/3c/7a/3c7a9c84df49a165d6b09f582a11103d9648a6a054ebbc97360fc49f3120d3d8.jpg)  
 *Steve Cahill*
 
  
@@ -842,7 +842,7 @@ He clearly learned his lesson from the first game, where Cahill came out of the 
 
 In the second, Cahill mulled into a slow six-card hand and never really stood a chance. He didn't land a real creature until turn four, and by then Oliver was already set up with Auriok Salvagers and Pyrite Spellbomb.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Neal-Quarters.jpg)  
+![](https://i.ormos.uk/d1/69/d169e1297982a279ebe699f47dc9505ab0c13543e5a505032462d69f1090a492.jpg)  
 *Oliver Neal*
 
  
@@ -879,7 +879,7 @@ So how did he feel now that his deck had proven itself to be incredibly powerful
 
 "Better," he said, relaxing after making 50 million Pestermites thanks to Kiki-Jiki. "There are a million things you can do with Kiki Jiki, and you don't even see them till they're there."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Jonas-quarters.jpg)  
+![](https://i.ormos.uk/02/ab/02aba7a35e89db7bd651a453a81e2437c06b75c01386982ccfe2179bd82a0c88.jpg)  
 *Madison Jones quickly found out just how powerful his deck was.*
 
  
@@ -900,7 +900,7 @@ The players jockeyed back and forth from that point. A Plumeveil was countered, 
 
 The match was an excellent example of the power *Modern Masters* can bring to bear even in just limited. Kiki-Jiki/Pestermite is a top tier constructed strategy, and Vedalken Shackles is one of the primary draws to playing Island-heavy decks in Modern. In fact, several people we've talked with this weekend said that Vedalken Shackles was the card they'd most like to see staring back at them from the booster pack.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Collins-Quarters.jpg)  
+![](https://i.ormos.uk/c6/38/c638e607b428d7937605145fd91e1cbfe379c07bb6c242a093b2d5195ea6cad8.jpg)  
 *Sean Collins had plenty of power in his Blue White. But even his bombs weren't enough to beat the Mythics staring at him from across the board.*
 
  
@@ -935,7 +935,7 @@ Ochoa was able to overcome an incredibly well-timed Death Cloud for 5 in the fin
 
 "I'm nervous," Psyhos said as he sat down to the table. "This is my first Grand Prix Day 2 ever. This is only my third Grand Prix ever, now I'm qualified for the Pro Tour!"
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/psyhos-q.jpg)  
+![](https://i.ormos.uk/e0/55/e055abe1e62f37dc649df6134f6b5c5f4bc88271caddb9e7be5b9cba1d929612.jpg)  
 *Jeff Psyhos*
 
  
@@ -944,7 +944,7 @@ Ochoa, meanwhile, is no stranger to the rigors of Sunday play, having graced the
 
 Still, he pressed on. Using Kodoma's Reach, Ochoa was able to run out a pair of kicked Citanul Woodreaders, blowing through his deck. As the Baloths came off of suspend, they joined the fray. The first ran headlong into the Stinkweed Imp. The other, hitting play a turn before the Phthisis, ran right into an Epochrasite.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/psyhos-v-ochoa.jpg)
+![](https://i.ormos.uk/28/06/2806188ec6374257d3ac12d94c8d174d1e976a24bc269b529077283b4a733d5d.jpg)
 
  
 
@@ -952,7 +952,7 @@ This was a blessing in disguise for Ochoa. The damage from the Epochrasite allow
 
 Yet one more masterful reversal remained. Ochoa filled the void with creatures of his own, taking the lead on the board. Now in significant peril, Psyhos tapped out for a Death Cloud for 5, killing all creatures, crushing life totals, emptying hands, and going to three lands apiece. It was a demolishing turn of events. The cherry on top was that this came with one turn left on his Epochrasite's suspension. Next turn, he'd have a hasty 4/4 attacker joining his side. Even worse, a dredged Stinkweed Imp would give Psyhos another evasive attacker.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/ochoa-q.jpg)  
+![](https://i.ormos.uk/7b/56/7b564bea93961b01069d2ee871cf561cb80b39fd4d5c290e9b5a425d451e97e4.jpg)  
 *Dusty Ochoa*
 
  
@@ -981,7 +981,7 @@ I can't help but feel sympathy when I see a person mulligan in every game of a G
 
 Hartbarger's three-color Thallid deck was forced to mulligan in each of the three games he played in his Quarterfinals match, but it didn't stop him from putting together the cards he needed to win the match. In the end, it was Justin Nguyen and his BW Rebels deck that I felt sorry for, as he ended Game 3 with a pair of Amrou Scouts in play, but only three Plains behind them.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/nguyen-q.jpg)  
+![](https://i.ormos.uk/4c/1a/4c1a79b013c3f4b065d860beae8708f06f71cb2a9ab760b09b0a3edd4508b41c.jpg)  
 *Justin Nguyen*
 
  
@@ -992,7 +992,7 @@ Hartbarger began every one of his games in this Quarterfinals with a mulligan, a
 
 In the first game, it helped his two-land opening hand power into Kitchen Finks, Penumbra Spider, and eventually Ryusei, the Falling Star. Watching him peel out of his terrible open was very impressive, and he got back on track quickly.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/hartbarger-v-nguyen.jpg)
+![](https://i.ormos.uk/bf/fc/bffcfcd7d5b79ae101c05cb0b4c8b42415d17c00d659333573ea297b8644e2c8.jpg)
 
  
 
@@ -1002,7 +1002,7 @@ Nguyen didn't sit idle, though. His draw had a few cards that were perfect foils
 
 While this was surely depressing enough, Hartbarger looked even more upset when he was forced to mulligan yet again. This second mulligan resulted in a one-land hand with Search for Tomorrow and Giant Dustwasp. His deck once again provided the tools he needed to peel out of it, but this time it provided him an offense that was even more difficult to stymie. A pair of Thallid Shell-Dwellers and a Sporesower Thallid made an unreasonably large number of spore counters incredibly quickly. Nguyen had a pair of Rathi Trappers, but Hartbarger's threats were more diffuse, and the swarm began to build.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/hartbarger-q.jpg)  
+![](https://i.ormos.uk/47/ff/47ffef44432f4d9758fe94b3020761b37a0412d3e8a52f3c9d53fb8d7672d363.jpg)  
 *Lance Hartbarger*
 
  
@@ -1031,7 +1031,7 @@ If you ever questioned why cards like Mothdust Changeling are in *Modern Masters
 
 On the strength of Bonesplitter, Blinkmoth Nexus, and Mothdust Changeling, Neal Oliver managed to win an incredibly thrilling race in to close out his three-game Semifinals match against Dusty Ochoa's three-color green deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/ochoa-s.jpg)  
+![](https://i.ormos.uk/2c/5d/2c5da672912f8477b6bc7e341c743a5bd900d0dac2c261210379558b17037470.jpg)  
 *Dusty Ochoa*
 
  
@@ -1040,7 +1040,7 @@ The first game was all Ochoa, as Penumbra Spider shut down Oliver's offense. Whi
 
 Down a game, Oliver was able to really showcase the power of his deck in the second game. Opening with a fast Bonesplitter/Mothdust Changeling/Spellstutter Sprite draw, Oliver's draw was all about dealing damage now and worrying about the rest later. Ochoa, meanwhile, was building for the future, suspending a pair of Durkwood Baloths and setting up for later control. But Oliver's draw was just too fast. Taking surprisingly large chunks of Ochoa's life total away every turn, Oliver had managed to reduce Ochoa to a mere 6 before his first Baloth even sniffed the board. With things so close to finishing, Oliver added a Flickerwisp to his team, handing it a Bonesplitter for the final attack. Between it, his other flier, and a Pyrite Spellbomb, Oliver managed a quick turn-seven kill.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/ochoa-v-oliver-s.jpg)
+![](https://i.ormos.uk/47/89/4789dea4fe476d666200dc4181d9f616127a66d0842f11d32e5690d24c34dbf0.jpg)
 
  
 
@@ -1048,7 +1048,7 @@ The final game, though, was on a whole new level. After displaying the sheer spe
 
 Now that the big guns were out, Oliver started to have to use his creatures for defense. Fortunately, Bonesplitter made even the most modest of creatures a fearsome defender. Avian Changeling traded with the Ancient. Flickerwisp would have eaten a Durkwood Baloth if Torrent of Stone hadn't intervened. Little by little, Oliver found ways to keep himself alive in the face of large attackers.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/oliver-s.jpg)  
+![](https://i.ormos.uk/23/f7/23f7d3f4866c5f1e2b877921a5f732e643004fefbc10e2ef8c630a54ea3d0174.jpg)  
 *Neal Oliver*
 
  
@@ -1057,7 +1057,7 @@ All this time, Oliver was basically Lightning Bolting Ochoa every turn. Mothdust
 
 With Ochoa at 10, Oliver put his racing boots on overdrive. The Pyrite Spellbomb that had acted as a deterrent went straight at Ochoa's face. The Mothdust Changeling sent for another three. A Lightning Helix did three and allowed Oliver to survive a lethal next attack. Then, from the top of his deck, another Pyrite Spellbomb sealed the deal. It was an incredible turn of events, and it was all thanks to the utter power of Bonesplitter. Without the efficient Equipment, Oliver wouldn't have been able to block and trade effectively, and he wouldn't have been able to attack either. Bonesplitter effectively did ten damage to Ochoa over the course of the game, and much more to creatures. It nearly single-handedly lifted Oliver up and into the finals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/oliver-handshake.jpg)
+![](https://i.ormos.uk/fe/43/fe438cb0bf22abfa0336e0936792a64cddc98f5851b58c767b34799311ce9ece.jpg)
 
   
   
@@ -1085,7 +1085,7 @@ Game 1 was a ticking time bomb from about turn four. While Hartbarger was on the
 
 Let the great sweat begin.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/heartbarger-s.jpg)  
+![](https://i.ormos.uk/e7/cd/e7cda82c6e6f6b0a8a2bd724e911adeb31c4f6ef757befc5e6de9110c5e261da.jpg)  
 *Lance Hartbarger*
 
  
@@ -1096,7 +1096,7 @@ Hartbarger had used Kodoma's Reach to set up a board with a Thallid Shell-Dwelle
 
 Hartbarger's Kitchen Finks and Saproling Tokens continued their assault, however, and Jonas found his life total dipping into the red. While at 2 life, he had a chance to Erratic Mutation and Rift Bolt Ryusei if needed, which would have cleared the board, but he didn't make the play. Instead, he let the final attack finish him off. Kiki-Jiki ended the game in his hand, staring at the two useless Mountains in front of Jonas.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/jonas-hartbarger-s.jpg)
+![](https://i.ormos.uk/5a/1c/5a1ce87c4ea96afffc73e2654119d8c3f67c196e88b1a18b866266f6ee9193a4.jpg)
 
  
 
@@ -1108,7 +1108,7 @@ That was all about to end. Hartbarger ripped for his turn, tapped all of his lan
 
 So far, the bomb had passed hands multiple times. This time, it would explode for the final time.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/jonas-s.jpg)  
+![](https://i.ormos.uk/06/d6/06d6870c4d19ee749c0c975f95d738d16478e6fa777f6d359bb5d4bbdf4e24b4.jpg)  
 *Madison Jonas*
 
  
@@ -1141,7 +1141,7 @@ Oliver, who nearly dropped after starting the tournament 0-1 with zero byes, rat
 
 "Never won a PTQ, always lose the first round of the Top 8," Oliver said. "This is ridiculous."
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Jonas-f.jpg)  
+![](https://i.ormos.uk/29/95/299540898840c89a89ed7e843b419e4cf69d1f8cc48b95c6f6b89f80dbde7dbf.jpg)  
 *Madison Jonas*
 
  
@@ -1154,7 +1154,7 @@ But what he didn't have, apparently, was the ability to stop the rampaging Mothd
 
 The first game of the finals was Oliver's to lose right from the start, as Jonas was forced to mull to five cards after seeing successive one-land hands. Nonetheless, Jonas started picking apart Oliver's tiny flying force bit by bit, only to be stymied by a Spellstutter Sprite that had enough friends to counter a Torrent of Stone.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/jonas-v-oliver.jpg)
+![](https://i.ormos.uk/4a/ba/4abaff9791b3b64e1c0432423b812cfe7a6bb309b1245d326e2533f0b89eb582.jpg)
 
  
 
@@ -1168,7 +1168,7 @@ And to think, it all might not have been.
 
 After dropping his first match of the day, Oliver gave serious consideration to dropping and emphasizing the vacation part of the weekend over the **Magic** portion. He told himself he'd drop if he lost just one more time.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/oliver-f.jpg)  
+![](https://i.ormos.uk/1d/00/1d00be3025be468219634867550de2dfed87b255efdc6a9282eb451c77d0d50d.jpg)  
 *Neal Oliver*
 
  
@@ -1181,7 +1181,7 @@ Even before the win, Oliver was awed to be in the Top 8 of a tournament we won't
 
 He's not just a part of it any more. Neal Oliver has made history as the Champion of Grand Prix Las Vegas.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/finals-handshake.jpg)
+![](https://i.ormos.uk/6e/3e/6e3e5e73c51ceeddc01205dbf7a4dd1bae27c87d77a16daee6d567ea414ea631.jpg)
 
   
   

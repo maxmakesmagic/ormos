@@ -71,7 +71,7 @@ While both of these players were out of Top 8 contention at 8-5, this was still 
 
 "I did not have good Drafts," Cox told Watanabe. "First I got a bye, then I went 2-3. It was kind of disappointing," he said, laughing along with Watanabe. While neither player had started their weekend off well, they were running strong now, and pressing for a high enough finish to net them an acceptable number of Pro Points.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r14_cox_watanabe.jpg)  
+![](https://i.ormos.uk/40/b1/40b1c4fe8e5da1e70ee44353989b1f2e00612d00d73947611ef2d1527011587c.jpg)  
 *Pat Cox and Yuuya Watanabe have had some rough roads through the Booster Draft rounds, but both players battled on, their Constructed decks serving them well.* 
 
 ### Game 1
@@ -82,7 +82,7 @@ Both players began by spreading themselves out across their three colors over th
 
 Cox began to attack. Rather than trade off his [Snap](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster, Watanabe took the 2 and dropped to 18. A second Huntmaster once again filled Cox's board, and Watanabe found himself quickly approaching a turning point. That turning point came in the form of [Gideon, Champion of Justice](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice). Immediately activating Gideon's first ability, Gideon shot up to eight loyalty. Gideon was still going to need a couple of turns to prime up his ultimate, and Watanabe needed to find a way to ensure that happened.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r14_watanabe.jpg)  
+![](https://i.ormos.uk/fa/c6/fac6192ffeb4deb57dbee5d7703692b9f1e451259e2b87871225ba90d3d605d5.jpg)  
 *Magic World Champion Yuuya Watanabe allies himself with [Gideon, Champion of Justice](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Champion+of+Justice).* 
 
 Cox calmly untapped and then decimated Watanabe, dashing any hopes of a comeback. First, a [Dead Weight](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Weight) took the [Snap](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)caster out, Watanabe's lone defender. Then, his team attacked Gideon down to two loyalty. Finally, with his last card in hand, Cox aimed a [Rakdos's Return](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) at Watanabe, forcing him to discard is hand and redirecting the damage to kill Gideon. Drawing off the top of his deck, Watanabe found a [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) to potentially provide some defense, but it fell to a [Victim of Night](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victim+of+Night), allowing Cox free access to finish him off.
@@ -107,7 +107,7 @@ Cox took the Verdict, his only target, and passed the turn to Watanabe. The Japa
 
 Cox attacked. When Watanabe tapped four mana for a [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), it became clear that Watanabe had some sort of two mana instant up his sleeve. Watanabe again missed with his flickered Augur before sticking it in front of the [Thragtusk](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk). Before damage, Cox killed it with [Victim of Night](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victim+of+Night). Watanabe thought before accepting. When Cox tried to play Liliana after combat, Watanabe used a [Negate](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) to keep it away. Still the damage was being done. Watanabe was at 11 life and in danger of losing more every turn. On his turn, Watanabe refilled with an [Augur of Bolas](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) and a very important [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner). Now able to safely defend, Watanabe attacked with his Angel and passed the turn to Cox.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r14_cox.jpg)  
+![](https://i.ormos.uk/26/9f/269f90c820fb07c22c7565765a3c5bfe253417c02684e359f767ffe3d2114cd9.jpg)  
 *Cox shows off what his Jund deck can do.* 
 
 Cox chose not to attack into the Reckoner, especially since Watanabe had enough mana to give it first strike. Instead, he chose to aim a [Rakdos's Return](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos%27s+Return) at Watanabe for three, dropping him to 8. Over the next couple of turns, Cox's first-turn Shaman proved his worth, eating instant after sorcery, and taking Watanabe to 0 one two-point chunk at a time.
