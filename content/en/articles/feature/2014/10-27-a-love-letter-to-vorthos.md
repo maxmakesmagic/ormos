@@ -8,8 +8,11 @@ published: '2014-10-27'
 column_slug: feature
 column: Feature
 authors:
-- slug: ethan-fleischer-and-ian-duke-671a5869
-  name: Ethan Fleischer and Ian Duke
+- slug: ethan-fleischer-9ff0be68
+  name: Ethan Fleischer
+- slug: ian-duke-4e99a22e
+  name: Ian Duke
+display_byline: Ethan Fleischer and Ian Duke
 detected_lang: en
 metadata_evidence:
   title:

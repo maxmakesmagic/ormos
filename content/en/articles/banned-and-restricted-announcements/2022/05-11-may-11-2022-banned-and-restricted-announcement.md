@@ -8,8 +8,11 @@ published: '2022-05-11'
 column_slug: banned-and-restricted-announcements
 column: Banned and Restricted Announcements
 authors:
-- slug: donald-smith-and-andy-clautice-350a1f57
-  name: Donald Smith and Andy Clautice
+- slug: donald-smith-1c368cc4
+  name: Donald Smith
+- slug: andy-clautice-ba2719fb
+  name: Andy Clautice
+display_byline: Donald Smith and Andy Clautice
 detected_lang: en
 metadata_evidence:
   title:

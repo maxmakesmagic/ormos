@@ -8,8 +8,11 @@ published: '2006-08-21'
 column_slug: feature
 column: Feature
 authors:
-- slug: mark-rosewater-and-henry-stern-0a5b3b70
-  name: Mark Rosewater and Henry Stern
+- slug: markrosewater
+  name: Mark Rosewater
+- slug: henry-stern-58c173d2
+  name: Henry Stern
+display_byline: Mark Rosewater and Henry Stern
 detected_lang: en
 metadata_evidence:
   title:

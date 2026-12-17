@@ -8,8 +8,14 @@ published: '2021-11-12'
 column_slug: feature
 column: Feature
 authors:
-- slug: doug-beyer-ari-zirulnik-and-grace-fong-2404e2b9
-  name: Doug Beyer, Ari Zirulnik, and Grace Fong
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
+display_byline: Doug Beyer, Ari Zirulnik, and Grace Fong
 detected_lang: en
 metadata_evidence:
   title:

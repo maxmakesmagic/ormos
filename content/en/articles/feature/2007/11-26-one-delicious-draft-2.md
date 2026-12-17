@@ -8,8 +8,12 @@ published: '2007-11-26'
 column_slug: feature
 column: Feature
 authors:
-- slug: kelly-digges-and-the-wizards-draft-club-5e4dbd1b
-  name: Kelly Digges and the Wizards Draft Club
+- slug: kellydigges
+  name: Kelly Digges
+- slug: wizards-draft-club-86e01f01
+  name: Wizards Draft Club
+  byline: the Wizards Draft Club
+display_byline: Kelly Digges and the Wizards Draft Club
 detected_lang: en
 metadata_evidence:
   title:

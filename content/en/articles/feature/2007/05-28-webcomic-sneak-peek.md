@@ -8,8 +8,11 @@ published: '2007-05-28'
 column_slug: feature
 column: Feature
 authors:
-- slug: yawgatog-and-thom-beckman-a91bb32e
-  name: Yawgatog and Thom Beckman
+- slug: yawgatog-a6d88af0
+  name: Yawgatog
+- slug: thom-beckman-c8239491
+  name: Thom Beckman
+display_byline: Yawgatog and Thom Beckman
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,9 @@ published: '2007-12-26'
 column_slug: feature
 column: Feature
 authors:
-- slug: mago-mago-mago-mago-mago-mago-mago-mago-mago-mago-and-mago-9dc50fa8
-  name: Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, and Mago
+- slug: markgottlieb
+  name: Mark Gottlieb
+  byline: Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, Mago, and Mago
 detected_lang: en
 metadata_evidence:
   title:

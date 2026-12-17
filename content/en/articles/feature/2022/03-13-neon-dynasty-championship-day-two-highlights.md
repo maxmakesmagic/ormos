@@ -8,8 +8,11 @@ published: '2022-03-13'
 column_slug: feature
 column: Feature
 authors:
-- slug: corbin-hosler-and-adam-styborski-675d13e0
-  name: Corbin Hosler and Adam Styborski
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
+display_byline: Corbin Hosler and Adam Styborski
 detected_lang: en
 metadata_evidence:
   title:

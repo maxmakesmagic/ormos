@@ -8,8 +8,11 @@ published: '2011-09-03'
 column_slug: feature
 column: Feature
 authors:
-- slug: craig-gibson-and-rashad-miller-c1246151
-  name: Craig Gibson and Rashad Miller
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
+- slug: rashad-miller-726a7b12
+  name: Rashad Miller
+display_byline: Craig Gibson and Rashad Miller
 detected_lang: en
 metadata_evidence:
   title:

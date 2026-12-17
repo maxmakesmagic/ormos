@@ -8,8 +8,11 @@ published: '2021-01-21'
 column_slug: feature
 column: Feature
 authors:
-- slug: ari-zirulnik-and-jenna-helland-1f1396dd
-  name: Ari Zirulnik and Jenna Helland
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: jennahelland
+  name: Jenna Helland
+display_byline: Ari Zirulnik and Jenna Helland
 detected_lang: en
 metadata_evidence:
   title:

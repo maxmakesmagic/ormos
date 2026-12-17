@@ -8,8 +8,12 @@ published: '2011-04-20'
 column_slug: feature
 column: Feature
 authors:
-- slug: will-mcdermott-jess-lebow-cory-herndon-ef08487f
-  name: Will McDermott, Jess Lebow, Cory Herndon
+- slug: willmcdermott
+  name: Will McDermott
+- slug: jesslebow
+  name: Jess Lebow
+- slug: cory-herndon-e2ab97af
+  name: Cory Herndon
 detected_lang: en
 metadata_evidence:
   title:

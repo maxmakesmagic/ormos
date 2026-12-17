@@ -8,8 +8,11 @@ published: '2013-05-29'
 column_slug: makingmagic
 column: Making Magic
 authors:
-- slug: rich-hagon-and-brian-david-marshall-338eb0a0
-  name: Rich Hagon and Brian David-Marshall
+- slug: rich-hagon-a21ed988
+  name: Rich Hagon
+- slug: briandavidmarshall
+  name: Brian David-Marshall
+display_byline: Rich Hagon and Brian David-Marshall
 detected_lang: en
 metadata_evidence:
   title:

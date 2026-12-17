@@ -8,8 +8,11 @@ published: '2015-09-02'
 column_slug: arcana
 column: Arcana
 authors:
-- slug: chapman-sim-and-craig-gibson-62ecdf76
-  name: Chapman Sim and Craig Gibson
+- slug: chapman-sim-ebd72977
+  name: Chapman Sim
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
+display_byline: Chapman Sim and Craig Gibson
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2017-08-28'
 column_slug: feature
 column: Feature
 authors:
-- slug: scott-kelly-and-blake-rasmussen-2d7d62f2
-  name: Scott Kelly and Blake Rasmussen
+- slug: scott-kelly-6a719b8c
+  name: Scott Kelly
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
+display_byline: Scott Kelly and Blake Rasmussen
 detected_lang: en
 metadata_evidence:
   title:

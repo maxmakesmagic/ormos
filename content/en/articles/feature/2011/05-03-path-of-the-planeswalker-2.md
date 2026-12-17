@@ -8,8 +8,12 @@ published: '2011-05-03'
 column_slug: feature
 column: Feature
 authors:
-- slug: doug-beyer-brady-dommermuth-jenna-helland-180a2774
-  name: Doug Beyer, Brady Dommermuth, Jenna Helland
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: bradydommermuth
+  name: Brady Dommermuth
+- slug: jennahelland
+  name: Jenna Helland
 detected_lang: en
 metadata_evidence:
   title:

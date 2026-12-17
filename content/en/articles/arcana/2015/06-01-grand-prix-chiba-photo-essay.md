@@ -8,8 +8,11 @@ published: '2015-06-01'
 column_slug: arcana
 column: Arcana
 authors:
-- slug: mike-rosenberg-and-neale-talbot-8963fb8d
-  name: Mike Rosenberg and Neale Talbot
+- slug: mike-rosenberg-59307b90
+  name: Mike Rosenberg
+- slug: neale-talbot-52f9abe7
+  name: Neale Talbot
+display_byline: Mike Rosenberg and Neale Talbot
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2016-06-26'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: corbin-hosler-and-marc-calderaro-4dbf6d41
-  name: Corbin Hosler and Marc Calderaro
+- slug: corbin-hosler-64016cda
+  name: Corbin Hosler
+- slug: marc-calderaro-9c70bf34
+  name: Marc Calderaro
+display_byline: Corbin Hosler and Marc Calderaro
 detected_lang: en
 metadata_evidence:
   column_correction:

@@ -8,8 +8,11 @@ published: '2007-04-21'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: keita-mori-and-craig-gibson-af2d9a90
-  name: Keita Mori and Craig Gibson
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
+display_byline: Keita Mori and Craig Gibson
 detected_lang: en
 metadata_evidence:
   column_correction:

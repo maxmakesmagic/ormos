@@ -8,8 +8,11 @@ published: '2016-02-24'
 column_slug: uncategorised
 column: uncategorised
 authors:
-- slug: chris-kiritz-and-lee-sharpe-06730d47
-  name: Chris Kiritz and Lee Sharpe
+- slug: chris-kiritz-55019ce1
+  name: Chris Kiritz
+- slug: lee-sharpe-29bdd696
+  name: Lee Sharpe
+display_byline: Chris Kiritz and Lee Sharpe
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2012-06-21'
 column_slug: feature
 column: Feature
 authors:
-- slug: worth-wollpert-chris-kiritz-63f8bd99
-  name: Worth Wollpert & Chris Kiritz
+- slug: worth-wollpert-f1893be8
+  name: Worth Wollpert
+- slug: chris-kiritz-55019ce1
+  name: Chris Kiritz
+display_byline: Worth Wollpert & Chris Kiritz
 detected_lang: en
 metadata_evidence:
   title:

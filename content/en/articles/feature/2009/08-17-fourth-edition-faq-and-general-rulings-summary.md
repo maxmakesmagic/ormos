@@ -8,8 +8,15 @@ published: '2009-08-17'
 column_slug: feature
 column: Feature
 authors:
-- slug: adam-conus-tom-wylie-jim-lin-and-rich-redman-e02bc740
-  name: Adam Conus, Tom Wylie, Jim Lin, and Rich Redman
+- slug: adam-conus-ea71cb40
+  name: Adam Conus
+- slug: tom-wylie-5c36bb35
+  name: Tom Wylie
+- slug: jim-lin-4369d31a
+  name: Jim Lin
+- slug: rich-redman-bb03d556
+  name: Rich Redman
+display_byline: Adam Conus, Tom Wylie, Jim Lin, and Rich Redman
 detected_lang: en
 metadata_evidence:
   title:

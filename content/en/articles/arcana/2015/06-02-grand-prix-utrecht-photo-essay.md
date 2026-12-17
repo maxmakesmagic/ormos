@@ -8,8 +8,13 @@ published: '2015-06-02'
 column_slug: arcana
 column: Arcana
 authors:
-- slug: olle-rade-tobi-henke-and-craig-gibson-d5958673
-  name: Olle Rade, Tobi Henke and Craig Gibson
+- slug: olle-rade-387a0bb2
+  name: Olle Rade
+- slug: tobi-henke-411929ab
+  name: Tobi Henke
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
+display_byline: Olle Rade, Tobi Henke and Craig Gibson
 detected_lang: en
 metadata_evidence:
   title:

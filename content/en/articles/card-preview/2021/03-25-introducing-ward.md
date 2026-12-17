@@ -8,8 +8,11 @@ published: '2021-03-25'
 column_slug: card-preview
 column: Card Preview
 authors:
-- slug: andrew-brown-and-jules-robins-613a3634
-  name: Andrew Brown and Jules Robins
+- slug: andrew-brown-f7ed0296
+  name: Andrew Brown
+- slug: jules-robins-9b56bf44
+  name: Jules Robins
+display_byline: Andrew Brown and Jules Robins
 detected_lang: en
 metadata_evidence:
   title:

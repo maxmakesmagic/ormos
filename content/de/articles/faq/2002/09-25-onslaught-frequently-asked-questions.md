@@ -8,9 +8,18 @@ published: '2002-09-25'
 column_slug: faq
 column: FAQ
 authors:
-- slug: compiled-by-paul-barclay-david-delaney-jeff-jordan-del-laugel-and-mark-gottlieb-0025de5c
-  name: Compiled by Paul Barclay David DeLaney, Jeff Jordan, Del Laugel, and Mark
-    Gottlieb
+- slug: paulbarclay
+  name: Paul Barclay
+- slug: david-delaney-28960bc1
+  name: David DeLaney
+- slug: jeff-jordan-68131a01
+  name: Jeff Jordan
+- slug: dellaugel
+  name: Del Laugel
+- slug: markgottlieb
+  name: Mark Gottlieb
+byline_prefix: Compiled by
+display_byline: Paul Barclay David DeLaney, Jeff Jordan, Del Laugel, and Mark Gottlieb
 translation_of: 7eh11897
 detected_lang: de
 metadata_evidence:

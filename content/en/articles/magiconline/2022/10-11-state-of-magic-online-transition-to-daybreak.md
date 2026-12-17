@@ -8,8 +8,11 @@ published: '2022-10-11'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: wizards-of-the-coast-and-daybreak-games-70e3431b
-  name: Wizards of the Coast and Daybreak Games
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
+- slug: daybreak-games-5d7e18ed
+  name: Daybreak Games
+display_byline: Wizards of the Coast and Daybreak Games
 detected_lang: en
 metadata_evidence:
   title:

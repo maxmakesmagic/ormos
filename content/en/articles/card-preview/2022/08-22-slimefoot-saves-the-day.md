@@ -8,8 +8,11 @@ published: '2022-08-22'
 column_slug: card-preview
 column: Card Preview
 authors:
-- slug: adam-styborski-and-clayton-kroh-186f51da
-  name: Adam Styborski and Clayton Kroh
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
+- slug: clayton-kroh-bb6a9cb0
+  name: Clayton Kroh
+display_byline: Adam Styborski and Clayton Kroh
 detected_lang: en
 metadata_evidence:
   title:

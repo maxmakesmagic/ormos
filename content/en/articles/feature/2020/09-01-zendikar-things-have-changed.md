@@ -8,8 +8,11 @@ published: '2020-09-01'
 column_slug: feature
 column: Feature
 authors:
-- slug: ari-zirulnik-and-james-wyatt-21f573a0
-  name: Ari Zirulnik and James Wyatt
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: james-wyatt-7e5ba610
+  name: James Wyatt
+display_byline: Ari Zirulnik and James Wyatt
 detected_lang: en
 metadata_evidence:
   title:

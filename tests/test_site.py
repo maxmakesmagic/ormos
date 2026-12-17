@@ -470,6 +470,62 @@ def test_author_tables_show_all_articles_in_date_order(
         ]
 
 
+@pytest.mark.parametrize("prefix", ["By", "Compiled by"])
+def test_joint_byline_links_each_author(tmp_path: Path, prefix: str) -> None:
+    """Preserve the credit while listing the article under both writers."""
+    document = Document.read(
+        {
+            "id": "story",
+            "kind": "article",
+            "lang": "en",
+            "path": "/en/articles/story",
+            "byline_prefix": prefix,
+            "display_byline": "Blake Rasmussen & Alison Luhrs",
+            "authors": [
+                {"slug": "blake", "name": "Blake Rasmussen"},
+                {"slug": "alison", "name": "Alison Lührs", "byline": "Alison Luhrs"},
+            ],
+        }
+    )
+    _write_navigation(tmp_path, [document])
+    article = site_file(tmp_path, document.path).read_text(encoding="utf-8")
+    assert (
+        '<a href="/en/authors/blake">Blake Rasmussen</a> &amp; '
+        '<a href="/en/authors/alison">Alison Luhrs</a>' in article
+    )
+    assert f'<span>{prefix} <span data-pagefind-meta="author">' in article
+    assert (
+        f'property="og:description" content="{prefix} Blake Rasmussen &amp; Alison Luhrs"'
+        in article
+    )
+    assert SearchIndex.document_filters(document)["author"] == {
+        "blake": "Blake Rasmussen",
+        "alison": "Alison Lührs",
+    }
+    for scope in ("", "/en"):
+        for slug in ("alison", "blake"):
+            profile = site_file(tmp_path, f"{scope}/authors/{slug}").read_text(
+                encoding="utf-8"
+            )
+            assert profile.count(f'href="{document.path}"') == 1
+
+
+def test_collective_byline_keeps_unnamed_writers_on_their_profiles(
+    tmp_path: Path,
+) -> None:
+    """An article can name members of a team only in its body."""
+    document = replace(
+        _document("story", "2011-10-24"),
+        authors=(Person("ryan", "Ryan Miller"), Person("jenna", "Jenna Helland")),
+        display_byline="Ryan Miller and Team",
+    )
+    _write_navigation(tmp_path, [document])
+    article = site_file(tmp_path, document.path).read_text(encoding="utf-8")
+    assert '<a href="/en/authors/ryan">Ryan Miller</a> and Team' in article
+    profile = site_file(tmp_path, "/authors/jenna").read_text(encoding="utf-8")
+    assert f'href="{document.path}"' in profile
+
+
 def test_translator_credits_and_profiles(tmp_path: Path) -> None:
     """Keep translation credits separate from authorship on articles and profiles."""
     translated = Document.read(

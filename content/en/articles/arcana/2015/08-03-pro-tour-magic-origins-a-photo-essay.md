@@ -8,8 +8,11 @@ published: '2015-08-03'
 column_slug: arcana
 column: Arcana
 authors:
-- slug: craig-gibson-and-josh-bennett-d3f77b7d
-  name: Craig Gibson and Josh Bennett
+- slug: craig-gibson-cf21cc59
+  name: Craig Gibson
+- slug: joshbennett
+  name: Josh Bennett
+display_byline: Craig Gibson and Josh Bennett
 detected_lang: en
 metadata_evidence:
   title:

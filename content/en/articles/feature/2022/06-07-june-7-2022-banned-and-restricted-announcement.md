@@ -8,8 +8,11 @@ published: '2022-06-07'
 column_slug: feature
 column: Feature
 authors:
-- slug: michael-majors-and-ian-duke-7ab23963
-  name: Michael Majors and Ian Duke
+- slug: michael-majors-88dce12b
+  name: Michael Majors
+- slug: ian-duke-4e99a22e
+  name: Ian Duke
+display_byline: Michael Majors and Ian Duke
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,12 @@ published: '2017-05-17'
 column_slug: magic-story
 column: Magic Story
 authors:
-- slug: doug-beyer-and-alison-luhrs-3fe00e2b
-  name: Doug Beyer and Alison Luhrs
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: alison-luhrs
+  name: Alison Lührs
+  byline: Alison Luhrs
+display_byline: Doug Beyer and Alison Luhrs
 detected_lang: en
 metadata_evidence:
   title:

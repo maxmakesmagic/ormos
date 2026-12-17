@@ -8,8 +8,11 @@ published: '2022-08-31'
 column_slug: feature
 column: Feature
 authors:
-- slug: roy-graham-and-ethan-fleischer-a41e2408
-  name: Roy Graham and Ethan Fleischer
+- slug: roy-graham-77ddacee
+  name: Roy Graham
+- slug: ethan-fleischer-9ff0be68
+  name: Ethan Fleischer
+display_byline: Roy Graham and Ethan Fleischer
 detected_lang: en
 metadata_evidence:
   title:

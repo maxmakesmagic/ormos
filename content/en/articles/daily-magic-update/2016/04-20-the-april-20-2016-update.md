@@ -8,8 +8,12 @@ published: '2016-04-20'
 column_slug: daily-magic-update
 column: Daily Magic Update
 authors:
-- slug: chris-peeler-and-alison-luhrs-d117ff81
-  name: Chris Peeler and Alison Luhrs
+- slug: chris-peeler-78d65835
+  name: Chris Peeler
+- slug: alison-luhrs
+  name: Alison Lührs
+  byline: Alison Luhrs
+display_byline: Chris Peeler and Alison Luhrs
 detected_lang: en
 metadata_evidence:
   title:

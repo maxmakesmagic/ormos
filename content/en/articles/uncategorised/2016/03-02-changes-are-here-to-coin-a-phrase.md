@@ -8,8 +8,11 @@ published: '2016-03-02'
 column_slug: uncategorised
 column: uncategorised
 authors:
-- slug: matt-tabak-and-drew-nolosco-3464d01e
-  name: Matt Tabak and Drew Nolosco
+- slug: matt-tabak-25905907
+  name: Matt Tabak
+- slug: drew-nolosco-535c6e00
+  name: Drew Nolosco
+display_byline: Matt Tabak and Drew Nolosco
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2008-03-10'
 column_slug: feature
 column: Feature
 authors:
-- slug: laura-casperson-and-kelly-digges-27e47ef8
-  name: Laura Casperson and Kelly Digges
+- slug: laura-casperson-21a1d7bc
+  name: Laura Casperson
+- slug: kellydigges
+  name: Kelly Digges
+display_byline: Laura Casperson and Kelly Digges
 detected_lang: en
 metadata_evidence:
   title:

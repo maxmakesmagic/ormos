@@ -8,8 +8,17 @@ published: '2011-10-24'
 column_slug: feature
 column: Feature
 authors:
-- slug: ryan-miller-and-team-3a409ec7
-  name: Ryan Miller and Team
+- slug: ryan-miller-23abb3ab
+  name: Ryan Miller
+- slug: jennahelland
+  name: Jenna Helland
+- slug: matt-tabak-25905907
+  name: Matt Tabak
+- slug: bruce-cordell-f76d4603
+  name: Bruce Cordell
+- slug: josh-brauer-1e5a159b
+  name: Josh Brauer
+display_byline: Ryan Miller and Team
 detected_lang: en
 metadata_evidence:
   title:

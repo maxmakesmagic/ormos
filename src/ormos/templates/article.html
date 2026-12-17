@@ -29,7 +29,11 @@
 <header class="article-header">
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.authors or document.translated_by or day or document.column_slug or event_path %}<div class="byline">
-{%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ contributor_links(document.authors, document.lang, use_byline=true) }}</span></span>{% endif -%}
+{%- if document.authors %}<span>{{ document.byline_prefix | escape_html }} <span data-pagefind-meta="author">
+{%- for text, slug in document.byline_parts() -%}
+{{ link("/" ~ document.lang ~ "/authors/" ~ slug, text) if slug else text | escape_html }}
+{%- endfor -%}
+</span></span>{% endif -%}
 {% if document.translated_by %}<span>Translated by {{ contributor_links(document.translated_by, document.lang, use_byline=true) }}</span>{% endif -%}
 {% if day and document.presentation_date %}<span>Published {{ publication_time(day) }}</span>{% else %}{{ publication_time(day) }}{% endif %}
 {%- if document.column_slug -%}

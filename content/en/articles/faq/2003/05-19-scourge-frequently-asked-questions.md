@@ -8,8 +8,14 @@ published: '2003-05-19'
 column_slug: faq
 column: FAQ
 authors:
-- slug: compiled-by-paul-barclay-david-delaney-and-jeff-jordan-df383486
-  name: Compiled by Paul Barclay, David DeLaney, and Jeff Jordan
+- slug: paulbarclay
+  name: Paul Barclay
+- slug: david-delaney-28960bc1
+  name: David DeLaney
+- slug: jeff-jordan-68131a01
+  name: Jeff Jordan
+byline_prefix: Compiled by
+display_byline: Paul Barclay, David DeLaney, and Jeff Jordan
 detected_lang: en
 metadata_evidence:
   title:

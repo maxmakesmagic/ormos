@@ -8,8 +8,11 @@ published: '2022-10-07'
 column_slug: feature
 column: Feature
 authors:
-- slug: mark-rosewater-and-jess-dunks-7a7b22cb
-  name: Mark Rosewater and Jess Dunks
+- slug: markrosewater
+  name: Mark Rosewater
+- slug: jess-dunks-ac6aaab2
+  name: Jess Dunks
+display_byline: Mark Rosewater and Jess Dunks
 detected_lang: en
 metadata_evidence:
   title:

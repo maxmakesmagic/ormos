@@ -8,8 +8,12 @@ published: '2009-09-03'
 column_slug: feature
 column: Feature
 authors:
-- slug: lynn-abbey-j-robert-king-loren-l-coleman-e18cbd8b
-  name: Lynn Abbey, J. Robert King, Loren L. Coleman
+- slug: lynn-abbey-6f2733a7
+  name: Lynn Abbey
+- slug: j-robert-king-02b1b839
+  name: J. Robert King
+- slug: loren-l-coleman-9b207380
+  name: Loren L. Coleman
 detected_lang: en
 metadata_evidence:
   title:
