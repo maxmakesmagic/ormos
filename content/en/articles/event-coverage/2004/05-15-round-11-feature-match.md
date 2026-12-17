@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Ben Stark vs. Frank Karsten
 
-![Ben Stark](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm21_1.jpg)
+![Ben Stark](https://i.ormos.uk/3a/b0/3ab0cfe3876ed56d76281181f1097bfb49aee67be55f827a6b8f6acae1f47722.jpg)
 
 USA's Ben Stark and the Netherlands' Frank Karsten are both looking good at 8-2. Stark made the Top 8 of the most recent Pro Tout (Kobe) with an affinity deck, so it is fitting that he sits down with a draft version of the same deck. His opponent, Frank Karsten, is one of the best Dutch players and has had great success in the team format.
 
@@ -77,7 +77,7 @@ Karsten 1 - Stark 0
 
 Karsten's [Alpha Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) traded with Stark's [Nim Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Replica), then his own Replica traded with Stark's [Bottle Gnomes](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes). [Duskworker](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskworker) was the first creature that got to stick around for a while, and it was joined on Karsten's side by [Ogre Leadfoot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot).
 
-![Frank Karsten](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm21_2.jpg)
+![Frank Karsten](https://i.ormos.uk/52/c4/52c402ec6f47548e6d800f2906cc241130fd23ae9f00d80b2195fad1314b8481.jpg)
 
 Stark had been putting out equipment again--Longbow and Mask--and got back his Gnomes with a [Moriok Scavenger](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Scavenger). But Karsten had the beats going again. The Longbow was hit with a Monkey, and [Icy Manipulator](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) came into play again. Karsten kept the pressure up, and when it looked as if Stark would stabilize at 1 life (with [Bottle Gnomes](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) in play), Karsten flashed him [Pulse of the Forge](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge) and Stark scooped up his cards amidst the cheers of the onlooking Dutch contingent.
 

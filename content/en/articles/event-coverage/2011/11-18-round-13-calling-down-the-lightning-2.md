@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm12)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm12)
 
   
 [Raphael Levy  
@@ -73,7 +73,7 @@ Matthias Hunt
 Conley Woods  
 (CounterCat)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
 
   
 [Anton Jonsson  
@@ -88,7 +88,7 @@ If you were playing here at the World Champs this weekend, the person you'd leas
 
 But of course, Hunt first has to contend with Woods.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r13_hunt_vs_woods.jpg)
+![](https://i.ormos.uk/74/7c/747c6c1f65525bcb68336b808e62d2eb12718f1e55976c424cd4a532df346f79.jpg)
 
 *Matthias Hunt is nearing the finish line for Rookie of the Year. There's just one problem: he has to get through Conley Woods, who has been on an undefeated run all weekend.*
 
@@ -104,7 +104,7 @@ With the board now clear, Hunt found and played another [Treetop Village](https:
 
 Hunt 0, Woods 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r13_hunt.jpg)
+![](https://i.ormos.uk/62/2f/622f06c3938798657d0530349e8adbe517db83d7b73260ed696ccbc0c9ce3989.jpg)
 
 *Matthias Hunt may be down a game, but his [Death Cloud](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) deck can still get him a match win if he plays carefully!* 
 
@@ -128,7 +128,7 @@ Now, a quick aside on Conley Woods this weekend. He has been playing very aggres
 
 Nope. As Hunt passed back his turn, Woods's hand went into motion, slamming a third [Lightning Helix](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) onto the table, swiftly untapping, throwing down a [Snapcaster Mage](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), and flipping a [Lightning Bolt](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) out of his graveyard and into the middle of the table. And with that, Hunt was dead.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r13_woods.jpg)
+![](https://i.ormos.uk/c4/0d/c40dfe8fcfa37507f2aa31ce01ed3f6f8631f9decd1e9940f4cfef9018f403fd.jpg)
 
 *Helix you, Helix you, Helix you, Bolt you. Good game?*
 

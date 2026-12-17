@@ -54,7 +54,7 @@ Osyp ran with a green-white beat machine, while Sol brought an aggressive black-
 
 Sol dropped a turn-one Castle and Isamaru, while Osyp went into accel mode with Llanowar Elves. They traded beats for a turn and Osyp dropped [Watchwolf](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) and put the brakes on the suddenly smallish hound.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm3_malka.jpg)*Sol's life total began to feel Bob's wrath.*
+![](https://i.ormos.uk/1d/da/1dda1341eba7452ac652abae84fc52043180ed5477a877849d50630a082db98c.jpg)*Sol's life total began to feel Bob's wrath.*
 
 Sol made [Dark Confidant](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and passed it over with a nearly audible sigh. After Osyp sent and Sol declined to offer a speed bump, Osyp played Maslow and dropped Hierarch, further placing the burden of "get a move on" onto Sol's shoulder.
 
@@ -76,7 +76,7 @@ Osyp drew and passed lighting quick, probably excited about the possibility of, 
 
 The players compliment each other on their good draws, but with Osyp at 14 and Sol at 3 and no mana left to play Ghost Council, the upper hand appeared to belong to the guy who actually looks forward to the mystery that is "the top card of my deck." Sol thought some more, then dropped another Bob. Osyp pauses for a moment, then peels…
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 [Glare of Subdual](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual).
 
@@ -98,7 +98,7 @@ Sol sent in the Kami, and then, since he sided out a Kami, plays another and a b
 
 A Jitte sneaked onto the board from nowhere, finding its way onto a Kami. Osyp declined to block and took four to the face, going to 16. More importantly for Sol, the Jitte got two counters, one of which he used immediately to kill the Elves. Bob joins the crowded house on Sol's side.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm3_osyp.jpg)*Ray Charles impression or contemplative Magic player…you decide.*
+![](https://i.ormos.uk/f6/1f/f61fe930e3a41edc0470545ec63c1a20f17141e2dd0e620b7df022656229336f.jpg)*Ray Charles impression or contemplative Magic player…you decide.*
 
 Osyp, yawn, just plays, er, Yosei, go ahead.
 

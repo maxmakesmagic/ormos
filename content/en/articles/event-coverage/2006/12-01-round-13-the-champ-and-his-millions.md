@@ -44,7 +44,7 @@ archive_source:
   sha256: 895fa0bba62bea8cf04fa2b5ecc9d7b785aabe8081cd4817c430fe4dfcb752d4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R13_Cheon_Rade.jpg)*Hall of Famer Olle Råde and his Goblins face off against Paul U.S. National Champion Paul Cheon with Gifts Rock.*
+![](https://i.ormos.uk/3f/f6/3ff68c3dfbb3b39e755c7b2c7b88181c95a06e064638bedd0428111d46b35b7c.jpg)*Hall of Famer Olle Råde and his Goblins face off against Paul U.S. National Champion Paul Cheon with Gifts Rock.*
 
 Olle Råde has been on a tear this weekend, going 4-2 in Standard with a crazy Building on a Budget deck, and then bettering that performance yesterday with a sterling 5-1 record in draft. Today he faces the toughest format for someone who hasn't been deeply involved in the game - Extended. What deck does one play if one doesn't know the format? Why, Goblins, of course! Olle's opponent this round is the U.S. National Champ, Paul Cheon. Cheon said that the two decks he was trying to choose from were Affinity and Gifts Rock, but with a heavy Boros presence a certainty, he decided to take the safer route and pick good ol' Rock.
 
@@ -58,7 +58,7 @@ Cheon 1 - 0 Råde
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R13_Cheon.jpg)*Cheon rocks Gifts Rock.*
+![](https://i.ormos.uk/3b/d8/3bd8457b7c32a6409df1002df7db63e7fe2c813fd3096d3a9f327c8a40ae9f08.jpg)*Cheon rocks Gifts Rock.*
 
 Råde had to mulligan for Game 2 due to that whole "not drawing any lands" thing. His second hand was pretty bad as well, but had a turn-two [Blood Moon](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) if he wanted it. Sadly Cheon played a [Forest](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Birds of Paradise](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) on his first turn, making that plan considerably less sexy. Instead Olle went with [Goblin Warchief](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), which got smacked down right quick by [Smother](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother). Gifts from Cheon grabbed [Plow Under](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under), [Eternal Witness](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), [Living Wish](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish), and [Genesis](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) again. The Plow and the Witness were shipped to the graveyard this time, and with Olle's draw giving him essentially nothing, Cheon extended his record on the weekend to 10-3.
 

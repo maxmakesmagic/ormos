@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d016f663362d606199d3921ff96e8bf22cc541c93d011101db03eed7623e3f5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a715.jpg)*Richard Oleksak***What is your name?**  
+![](https://i.ormos.uk/8a/04/8a04635f104523eaf43047cd978a5b01540ec9427ef4ffbad622643abe9972c0.jpg)*Richard Oleksak***What is your name?**  
  Richard Oleksak  
 **Where do you regularly play Magic? (Store, City it's in, Shameless PLUG!)**  
  Wild Pitch Sports Cards in Milwaukee, OR.  
@@ -86,7 +86,7 @@ render_recovery: []
 **How did you qualify?**  
  Won a JSS Challenge in Idaho with Upheaval-Infestation.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a712.jpg)*Daniel Bryan***What is your name?**  
+![](https://i.ormos.uk/7e/d9/7ed982390bd49ea84fc7cdbda20365305d7f0b2052945d2ca138cfe72b2bdb9a.jpg)*Daniel Bryan***What is your name?**  
  Daniel Bryan  
 **Where do you regularly play Magic? (Store, City it's in, Shameless PLUG!)**  
  Wherever I can. I play FNM at the Wizards store in Silverdale, WA.  
@@ -107,7 +107,7 @@ render_recovery: []
 **How did you qualify for this?**  
  Placed 3rd in a JSS Challenge in Tacoma with Black-Green Cemetery.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a714.jpg)*Kyle Goodman***What is your name?**  
+![](https://i.ormos.uk/6f/c2/6fc2b43769df4665a8ef00570b1afd39ff4bee162767f0ae5620a9ad0e4485af.jpg)*Kyle Goodman***What is your name?**  
  Kyle Goodman  
 **Where do you regularly play Magic? (Store, City it's in, Shameless PLUG!)**  
  Pandemonium, in Garden City, MI.  
@@ -128,7 +128,7 @@ render_recovery: []
 **How did you qualify for this event?**  
  I won a qualifier in Grand Rapids, MI with mono-black control.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a708.jpg)*Josh Tabak***What is your name?**  
+![](https://i.ormos.uk/1b/50/1b50e920d2c81dd9a91393e5f21fbe54b3434c67ba27685626df83b90a78e8b6.jpg)*Josh Tabak***What is your name?**  
  Josh Tabak  
 **Where do you regularly play Magic? (Store, City it's in, Shameless PLUG!)**  
  Misty Mountain Games in Madison, WI.  
@@ -149,7 +149,7 @@ render_recovery: []
 **How did you qualify?**  
  Through a JSS Challenge in Madison.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a710.jpg)*Peter Matson***What is your name?**  
+![](https://i.ormos.uk/2c/b4/2cb430dbfd8e90a023b614267bde1426cf3a567d91d3acd8dd09a06b87d52257.jpg)*Peter Matson***What is your name?**  
  Peter Matson  
 **Where do you regularly play Magic? (Store, City it's in, Shameless PLUG!)**  
  Online  
@@ -170,7 +170,7 @@ render_recovery: []
 **How did you qualify?**  
  I won a JSS challenge in Syracuse playing Monastery control.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a713.jpg)*Sam Stein***What is your name?**  
+![](https://i.ormos.uk/87/fc/87fc207d23b6f083b1ec4417afba0ef263251e9703a4813f39e13ca667b7d401.jpg)*Sam Stein***What is your name?**  
  Sam Stein  
 **Where do you regularly Magic?**  
  Costa Mesa Woman's Club  

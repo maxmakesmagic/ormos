@@ -89,7 +89,7 @@ Both players are seasoned veterans of high-level magic competition and they kidd
 
 Don't think for a moment that this means that they didn't want to win--they were just being realistic. They are both excellent players and one of them was going to be eliminated and there was nothing either of them could do about it. 
 
-![Basking Rootwalla](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
+![Basking Rootwalla](https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg)
 
 Dave had to mulligan for the second game in a row and his good humor began to unravel. Antonio evened things out with a mulligan of his own. Both players kept their next six cards.
 

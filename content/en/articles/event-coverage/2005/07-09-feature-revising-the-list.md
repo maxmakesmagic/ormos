@@ -44,7 +44,7 @@ archive_source:
   sha256: b8a8098e07d0e71daf390f0069ddfa4b5148a3db36c971abdf6732d9748ea76b
 render_recovery: []
 ---
-Frank Karsten is an interesting character. On the outside, he appears to be a quiet Dutchie, thoughtful but somewhat shy. Once you get him talking about something that interests him, he turns downright chatty. After his success in Nagoya and another Day Two appearance here in London, we decided to check in with Frank on the evolution of his vaunted Limited list. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/feat9_karsten.jpg)*Karsten revamped The List for London.*
+Frank Karsten is an interesting character. On the outside, he appears to be a quiet Dutchie, thoughtful but somewhat shy. Once you get him talking about something that interests him, he turns downright chatty. After his success in Nagoya and another Day Two appearance here in London, we decided to check in with Frank on the evolution of his vaunted Limited list. ![](https://i.ormos.uk/4f/be/4fbe756983df0a8b540bf7bc1783f3919d7a1cf85c429a59a2d0abdaf5377a2d.jpg)*Karsten revamped The List for London.*
 
 The latest edition of The List actually involves moveable card images in a Word file created by Roel of "Roel de Spoel" fame that players can rearrange as they choose. The Word file only contains commons and uncommons for *Champions* and *Betrayers*, so unlike Frank's list in Nagoya, rares are not included here.
 
@@ -52,7 +52,7 @@ The latest edition of The List actually involves moveable card images in a Word 
 
 "We did something a little different this time in that I tried to break down the pick order more by color archetypes as well as by overall power. Honestly, I think for multiple sets the value of the list goes down because what you pick is just so dependent on what else is already in your deck. However, for single sets, I think there's a lot of value in making something like this. Expect to see it again around *Ravnica* time.
 
-![Shining Shoal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shining+Shoal)
+![Shining Shoal](https://i.ormos.uk/cb/b9/cbb9a695357f0fbcc07902579e5b833e1f178db1686c1e88fc6d4e7beac86c8c.jpg)
 
 "Oh, and before you go, I guess I have a kind of interesting strategy that I came up with before this weekend. If I feel like the neighbor on my right is in white and I only see a couple of good white cards come through from that side, I will often try to move into white myself. What this does is allow the two of us to corner the market on white and sets me up to receive all the best white cards in *Betrayers*, where white is clearly the strongest. Doing this in an earlier draft helped me get a fourth-pick [Shining Shoal](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal), so I guess it's working."
 

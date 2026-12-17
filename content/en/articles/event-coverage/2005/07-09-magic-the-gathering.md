@@ -44,7 +44,7 @@ archive_source:
   sha256: d7155c51de6463c070b39315958671a39743b57afe178744ac249d8ee49cbac0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bhead1.jpg)
+![](https://i.ormos.uk/1c/37/1c375d53de7bd16a5fa54f8aa32cc9d523949754095ec8c2a4c73c2e5b57e3db.jpg)
 
 ## BLOG ARCHIVE
 
@@ -70,7 +70,7 @@ Got a story suggestion? [Discuss 2005 Pro Tour London](https://web.archive.org/w
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bhoaen_bdm.jpg)*BDM lurks behind draftmaster Rich Hoaen.*
+![](https://i.ormos.uk/a7/55/a755152aee20dbde9498f6c382e16846f7718ea40a140aff126b52b2851a5304.jpg)*BDM lurks behind draftmaster Rich Hoaen.*
 
 Ah London, home of 70 degree July weather, food products that look reasonably priced but actually cost twice as much as you expect them to, and this weekend's Booster Draft Pro Tour. I'm on blog duty to start things off and then senior citizen Brian David-Marshall will pick up my slack for Saturday's edition of all the Pro Tour gossip (\*ahem\* and strategy) that's fit to print. I figure we'll ease into things with some human-interest stories to start and work from there.
 
@@ -169,7 +169,7 @@ Local yokel Tim Willoughby Nicolai Herzog
 
 *by Ted Knutson and Craig Gibson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_antonio.jpg)*If you are going to be stuck in Green/White, these are the cards you want to open.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_egreen.jpg)*Osyp Lebedowicz feature match or strange publicity stunt for Willy Wonka and the Chocolate Factory? You decide.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_pbear.jpg)*There are more girlfriends and wives here than usual, but few are quite as doll-like in features as Ryo Takada.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_antag.jpg)*Believe it or not, Anton looks like this when he's not playing Magic as well.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_treats.jpg)*Welcome to the low-fat English Breakfast - croissants and puff pastries for all!*  
+![](https://i.ormos.uk/01/a2/01a24606730bd4b29e67906060d150334c534fa0f640e8f2a753972798604da9.jpg)*If you are going to be stuck in Green/White, these are the cards you want to open.*![](https://i.ormos.uk/50/df/50df2b92c2d0d2360fe6e6f042fb8ba5df82f1e4af21043837902f69f5b6ecd6.jpg)*Osyp Lebedowicz feature match or strange publicity stunt for Willy Wonka and the Chocolate Factory? You decide.*![](https://i.ormos.uk/dc/de/dcde4751e7f722921abba208028ea9aaecbfd95824ce88721deaf9f659187c72.jpg)*There are more girlfriends and wives here than usual, but few are quite as doll-like in features as Ryo Takada.*![](https://i.ormos.uk/c8/ba/c8ba7a146753cf0e48af5d551e87d90631e4e4ae80574b56c48272db408ab78d.jpg)*Believe it or not, Anton looks like this when he's not playing Magic as well.*![](https://i.ormos.uk/7e/94/7e9486d82d498708856f43eac0156d3f27152f9fb91dd57b05161e8d30504fe5.jpg)*Welcome to the low-fat English Breakfast - croissants and puff pastries for all!*  
 
 ## Friday, July 8: 2:15 pm - Art So Real You Can Touch It
 
@@ -181,7 +181,7 @@ There are five of the figurines on display and available for purchase currently,
 
 Director Darren Martin also informed us that there will be at least three more figurines from 9th Edition coming later this year, including Elvish Champion and Serra Angel, plus one “skeletal dragony thing” that has yet to be revealed as part of the set on MagictheGathering.com. The figures themselves are impressive enough to tempt even normally intractable people like me who aren't interested in sculptures, but I brought my wife along on this trip and she has already vetoed any possible purchases of this vein.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/inkeyes.jpg)*Ink-Eyes, Servant of Oni*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/meloku.jpg)*Meloku the Clouded Mirror*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/kodama.jpg)*Kodama of the North Tree*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/kikijiki.jpg)*Kiki-Jiki, Mirror Breaker*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/8tails.jpg)*Eight-and-a-Half-Tails*  
+![](https://i.ormos.uk/00/c7/00c707336b885256f6386a178c287e3b00e5ee9b7541f06ff593e05268175262.jpg)*Ink-Eyes, Servant of Oni*![](https://i.ormos.uk/39/1f/391f5f4afe6fd3bba5050f8795ba087c79e2f21723b6250ddb7358f2921013f5.jpg)*Meloku the Clouded Mirror*![](https://i.ormos.uk/d9/6e/d96ebe4f3800c2c6fb581920076fea98963dac2599953c74ca15438b5f77f00e.jpg)*Kodama of the North Tree*![](https://i.ormos.uk/31/19/3119480ea034d4a5e1c6102deb4926e2e11aad5642360a50ac66fbc574a6f803.jpg)*Kiki-Jiki, Mirror Breaker*![](https://i.ormos.uk/61/ea/61ea63eb5332373e33d2a5c8b24b67bfa41add679f1e323b73171ad0ec65af1b.jpg)*Eight-and-a-Half-Tails*  
 
 ## Friday, July 8: 2:50 pm - News and Notes Volume 1
 
@@ -191,7 +191,7 @@ Apparently when I choose a player to make a Top 8 appearance, it signals an imme
 
 Nicolai Herzog and Gabriel Nassif are both 3-0 after the first draft, as is Richie Hoaen, whom I can't believe I left off my Top 8 predictions.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/osyp_point.jpg)*3-0, here I come!*
+![](https://i.ormos.uk/5f/52/5f5293c4ce1f5b1464805f0a98905e5df316574e7c35ce27a259eaee5700cc45.jpg)*3-0, here I come!*
 
 "I played in three drafts yesterday at the LCQ site that cost me one pound each, and effectively doubled my preparation for this event." - Pro Tour-Atlanta winner David Rood, commenting on the £1 drafts set up by the Wizards' United Kingdom office and Jason Howlett from [The Gamers Club](http://www.thegamesclub.org/).
 
@@ -207,7 +207,7 @@ Sebastien Roux was disqualified from the tournament after the first draft for ge
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_nico_genju.jpg)*Certainly a reason to play five colors.*
+![](https://i.ormos.uk/0f/05/0f0543b91b5a01d33e9e445262379bb8064eef75da0dcbc0091cadb3ceb49ca0.jpg)*Certainly a reason to play five colors.*
 
 Nicolai Herzog is astounding. He took almost 10 months off from the game after Worlds last year, reportedly did very little practice for this event, and then immediately posted a 3-0 record at his first draft table. This draft, however, may not have gone quite so well for the Norwegian. When I was walking up to his table, I saw him sorting the cards from his deck. My jaw dropped right about the time he threw [Genju of the Realm](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Realm) down in the five-mana slot, causing me to look twice at the rest of what he had drafted.
 
@@ -223,7 +223,7 @@ Apparently Nicolai ended up drafting five-color green, and not a particularly go
 
 Honest Q: What's your record?
 
- **![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bharvey2.jpg)***Genius, or Evil Genius…you decide.*
+ **![](https://i.ormos.uk/b2/7b/b27b087cee8d789a78c5bde72e78a546f7ab6f9034c69f58f6ccfb32cf276b81.jpg)***Genius, or Evil Genius…you decide.*
 
 A: 5-0.
 
@@ -245,7 +245,7 @@ A: Yeah, okay the talent helps, but the rares really have done most of the work.
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_candygrab.jpg)*These are the only prizes Cory Eisenhard took home this weekend.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_gibson.jpg)*Photographer Craig Gibson seems strangely at home here in England.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_emaillounge.jpg)*Those who can't win, write*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_ruelpeace.jpg)*In France, all gang colors include pink.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_blurredvision.jpg)*You are getting sleeeeepy. Veeeery Sleeeepy.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_eugeniusgrip.jpg)*Kashi-Tribe Warriors are never better than when they do five to the nug.*  
+![](https://i.ormos.uk/be/27/be272ad0594f235acf557840ea09b011782938eb01ada562daa636a45994d816.jpg)*These are the only prizes Cory Eisenhard took home this weekend.*![](https://i.ormos.uk/16/e6/16e6f17f57ffa53556fea904b28050782d9434aab330cb52885d7cece2b67131.jpg)*Photographer Craig Gibson seems strangely at home here in England.*![](https://i.ormos.uk/f7/2c/f72c710e94d2ce2e6483e7c9d7550a9cccdc06163c5903b3494dc35257157a6d.jpg)*Those who can't win, write*![](https://i.ormos.uk/52/de/52ded221c620905481f2c03fec50015cd105b951d5b8e07da024da152d2b33aa.jpg)*In France, all gang colors include pink.*![](https://i.ormos.uk/02/23/0223a1eb2984db6c4d874451b173c7205519e165ba7825254483e6b78e1738e2.jpg)*You are getting sleeeeepy. Veeeery Sleeeepy.*![](https://i.ormos.uk/78/36/7836965b62160261a5fe3ad2a08bcb18bbf7387197a570497576090599de819c.jpg)*Kashi-Tribe Warriors are never better than when they do five to the nug.*  
 
 ## Friday, July 8: 9:44 pm - Round 7 Roundup
 
@@ -253,7 +253,7 @@ A: Yeah, okay the talent helps, but the rares really have done most of the work.
 
 The true feature match for this round was a hot one (Oiso vs. Siron), but with two other undefeated matches going on plus a third featuring Antoine Ruel vs. Bram Snepvangers, we decided to supplement the normal match coverage with some quick and dirty recaps here.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm7_nassifharvey.jpg)*Tokens were everywhere on Eugene's side of the board.*
+![](https://i.ormos.uk/a0/94/a094e131e0b2bb8d389b1d8709f482d9b753054d64adeacd3fcfa347e6f2b2d7.jpg)*Tokens were everywhere on Eugene's side of the board.*
 
 Gabriel Nassif (5-0-1) vs. Eugene Harvey (6-0) Harvey took an early lead by earning a two-for-one with a very large [Shinen of Life's Roar](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar), courtesy of [Inner Calm, Outer Strength](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Calm%2C+Outer+Strength), but Nassif managed to stay in things with a Barrel-Down Sokenzan on Harvey's [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow) while [Sokenzan Spellblade](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Spellblade) locked down the board. Unfortunately for Nassif, Harvey never ran out of pump spells for his Shinen, adding insult to injury by casting [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+Jukai) to put away Game 1.
 
@@ -264,7 +264,7 @@ Johan Sadegphour (6-0) vs. Arnost Zidek (6-0)
 
 Zidek got out to a very fast start with [Nezumi Cutthroat](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat), [Ogre Marauder](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Marauder), and [O-Naginata](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=O-Naginata), while Johan tried to play a defensive game with [Split-Tail Miko](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko). The Swede fought valiantly but was eventually overcome by his inability to draw action.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm7_aruel.jpg)*Round 7 was not a happy time for Antoine.*
+![](https://i.ormos.uk/68/55/6855fe9d59af53ec8460955148bd9a5a02e1346efabffe5ed74de1fd99e85264.jpg)*Round 7 was not a happy time for Antoine.*
 
 Game 2 looked to be the exact reverse of Game 1, as it was now Sadegphour that had the hot start with some early pressure before he wrecked Zidek's hand. That wasn't enough to earn him the win though, as Zidek kept topdecking more men while Johan drew nothing of note, and not even Nagao wielding a Ronin Warhammer could save him.
 
@@ -277,7 +277,7 @@ Antoine Ruel (5-1) vs. Bram Snepvangers (5-1)
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_herberholz.jpg)*Please sir, may I have some more?*
+![](https://i.ormos.uk/02/91/0291b57180dc040fae9a549fb7e1725418c23e4aeb29220b90b113ffa7484783.jpg)*Please sir, may I have some more?*
 
 We leave you Friday with two brief stories, one from Round 1, and one from Round 6. The first is a quote from Jeroen Remie discussing the venue: "I'm quite disappointed that all the trash cans around here have lids on them," said the jolly Dutch giant, referring obliquely to the older pros' habit of placing World Champion Julien Nuijten in trashcans when the boy's arrogance gets to be too much. "I'm sure we'll get him in there eventually, but it might take a little effort than usual."
 

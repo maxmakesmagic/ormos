@@ -52,7 +52,7 @@ In Seat C Oliver Ruel's blue-white deck was matched against Alex Witt with green
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a971.jpg)
+![](https://i.ormos.uk/cd/83/cd83b5f7da8707c4eedda479f6a088c70c0fa5bcb6f6465068af2846c45e407f.jpg)
 
 Witt ramped up to a turn 3 face up [Snarling Undorak](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snarling+Undorak) with a [Wirewood Elf](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) while Olivier summoned a [Callous Oppressor](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Oppressor). [Pinpoint Avalanche](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche) brought down the Cephalid. Olivier replaced it with an [Aphetto Runecaster](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Runecaster) and toughened it up with [Improvised Armor](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Improvised+Armor). It was needed on defense as Witt started building up an army of beasts. A [Treespring Lorian](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) and [Brontotherium](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium) marched menacingly onto his side.
 
@@ -78,7 +78,7 @@ Antoine Ruel equalized in the center to go 1-1 in his match.
 
 Witt 1-0 Olivier Ruel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a968.jpg)
+![](https://i.ormos.uk/3a/76/3a76e4a48f5a195379b049a74ad534caa53f96fd4a466d069ed748dd32776fda.jpg)
 
 In the center Brock Parker beat Antoine Ruel 2-1 to give Dan Clegg Uncut a lead.
 
@@ -100,7 +100,7 @@ Jeudon leveled his match to leave the whole match open.
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a969.jpg)
+![](https://i.ormos.uk/ef/ac/efac667f45977c6659bcf9f70eaf7ee9675703ce0b07e75b3c460dbccbb924ba.jpg)
 
 Olivier got caught out early in game 3 as he gambled running in a facedown [Willbender](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) against Witt's freshly summoned 3/3 [Canopy Crawler](https://web.archive.org/web/20030607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canopy+Crawler). With 2 white and 2 blue open Olivier figured Witt couldn't afford to block. Unfortunately for him Witt made an excellent call, blocked it and sent the dangerous morph to graveyard for nothing.
 

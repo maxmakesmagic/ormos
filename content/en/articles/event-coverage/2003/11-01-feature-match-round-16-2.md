@@ -44,7 +44,7 @@ archive_source:
   sha256: cb24d076066906fc00ecf54142a3db2e60dd9aae736370d3919a67397fba8ded
 render_recovery: []
 ---
-![Feature Match: Wright vs. Cato](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/835.jpg)
+![Feature Match: Wright vs. Cato](https://i.ormos.uk/58/c0/58c091f780123fd2c133af623afca75515c09f5ae5d1ec333589e963f728404b.jpg)
 
 Stuart Wright came into this match with an 11-3-1 record piloting the popular [Mana Severance](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Severance)/Charbelcher combo deck. Dan Cato was also doing just fine at 11-4 with a new build of Red Deck Wins that uses a full complement of four [Slith Firewalker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker)s. The winner of this match would advance to the Top 8.
 
@@ -56,7 +56,7 @@ Dan's next turn consisted of [Bloodstained Mire](https://web.archive.org/web/200
 
 "With your deck you actually have something to think about, with mine it's just cast guys, push them into the red zone…" - Dan
 
-![Stuart Wright gets ready to belch](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/837.jpg)
+![Stuart Wright gets ready to belch](https://i.ormos.uk/32/0e/320e3a7ad83da66ce8f62fbe5c208db778624777c9ee036509c9eba2bc47bbd8.jpg)
 
 Stuart played an [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), tapped it to pay for a [Talisman of Progress](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress), and then tapped that and his [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) for a [Grim Monolith](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith). Dan's response was to sacrifice another [Bloodstained Mire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire), again for a [Mountain](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), and place down a [Tangle Wire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire).
 
@@ -76,7 +76,7 @@ Dan Cato 1 - Stuart Wright 0
 
 Stuart stared at his hand thoughtfully for about a minute before he announced that he was willing to keep. Dan, on the other hand, mulliganed with, "I'm not \[keeping this\]…I'm not gonna beat you down with one Port."
 
-![Dan Cato slumps](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/836.jpg)
+![Dan Cato slumps](https://i.ormos.uk/59/8f/598f2657266d1f6362d4668001dde0f6c8d8506bc95ed410a5d98151deeefa0f.jpg)
 
 Stuart started things off with [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) that tapped for [Talisman of Progress](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Progress). Dan went straight for the dome with "[Mountain](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Firebolt](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) you" to which Stuart responded, "Well I [Firebolt](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)ed myself on turn one, so it seems fair."
 
@@ -94,7 +94,7 @@ A brief pause was experienced as part of the Feature Match table fell apart.
 
 Stuart allowed his [Island](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to be tapped and then played a [Grim Monolith](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) off an [Ancient Tomb](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb). [Jackal Pup](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) attacked and Dan used his [Wasteland](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) to destroy the Tomb, followed by again Porting Stuart on upkeep. Stuart tapped it this turn and cast [Mystical Tutor](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor). He reflexively paused as if to ask if that could resolve.
 
-![Jackal Pup](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)
+![Jackal Pup](https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg)
 
 "[Jackal Pup](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) says okay," joked Dan.
 

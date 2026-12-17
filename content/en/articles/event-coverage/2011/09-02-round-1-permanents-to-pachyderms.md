@@ -53,7 +53,7 @@ render_recovery:
 ---
 2010 was a big year for Adam Yurchik. After losing the finals of GP Oakland to champion Matt Nass, he bounced right back and took his first major event win at Grand Prix Houston just two months later. Now in 2011 he's pushing himself to even greater heights, with a Top 16 at Pro Tour Paris and a Top 32 at Pro Tour Nagoya. He's hoping this weekend will bring him his first PT Top 8.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm1_Boggemes_Yurchick.jpg)
+![](https://i.ormos.uk/18/85/18858ccfa185aed3f0d425f11f573270e6a48262769f985dc2a857a30f7b7b1b.jpg)
 
 *Adam Yurchick and Kyle Boggemes face the "Americans playing Twelvepost" mirror match.*
 
@@ -71,7 +71,7 @@ Yurchick 1, Boggemes 0
 
 This time Boggemes got to play with a full grip, and kicked off with [Green Sun's Zenith](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) for [Dryad Arbor](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor). Yurchick played a [Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost). Boggemes hit for 1 and played an [Overgrown Battlement](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement). [Glimmerpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmerpost) from Yurchick gave him three mana, enough for a pair of [Gruul Signet](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Signet)s. Boggemes played a [Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) and a [Wall of Roots](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots), then went for [Beast Within](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within) on [Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) in Yurchick's upkeep. Yurchick did the same.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm1_Boggemes.jpg)
+![](https://i.ormos.uk/a1/3c/a13cd8ca9ba66bd0e69baa28bac66660990699400bffb399dbec664bc9bf1f3b.jpg)
 
 *That all you got?*
 
@@ -89,7 +89,7 @@ Yurchick laughed. "We'll see."
 
 Both players found their openers acceptable. They played out matching [Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)s, giving Yurchick three mana on his second turn, enabling a [Green Sun's Zenith](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) for [Overgrown Battlement](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement). Boggemes found a [Beast Within](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within) the [Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) on Yurchick's upkeep, and Yurchick played out a second Battlement and a [Vesuva](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)-[Cloudpost](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost). Boggemes untapped and went into the tank.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm1_Yurchick.jpg)
+![](https://i.ormos.uk/67/01/67011d488efaa561bc146940e0e9a41f429b00e2252cb0dc97e406f0638e372c.jpg)
 
 *Yurchick unleashes the [Beast Within](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Within).*
 

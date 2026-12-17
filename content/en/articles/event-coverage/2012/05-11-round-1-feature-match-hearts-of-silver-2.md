@@ -57,7 +57,7 @@ Antonino De Rosa
 Luis Scott-Vargas  
 (White-Green Humans)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
 
   
 [Gabriel Nassif  
@@ -68,7 +68,7 @@ The last time Antonino De Rosa and Luis Scott-Vargas (LSV) played against each o
 
 LSV managed to pull off (what was then considered) a stunning upset, defeating De Rosa, and ultimately earning himself a spot on the U.S. National Team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r1_derosa_vs_lsv.jpg)
+![](https://i.ormos.uk/83/d1/83d183b7fa90728bb5154d58889297d8dd395ce8d950d5ae88215ef193cb500e.jpg)
 
 *The last time Antonino De Rosa and Luis Scott-Vargas played was in the 2006 U.S. Nationals, where LSV claimed victory. Will history repeat itself?*
 
@@ -80,7 +80,7 @@ LSV opened on [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/http
 
 Antonino De Rosa 0, Luis Scott-Vargas 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r1_derosa.jpg)
+![](https://i.ormos.uk/d9/64/d9647f384516b1589d7fe5f537f894d3f4fc76f28e951db3167131ac5dc798fa.jpg)
 
 *De Rosa: "Sorry I couldn't make that game more exciting."*
 
@@ -96,7 +96,7 @@ Antonino De Rosa 1, Luis Scott-Vargas 1
 
 LSV took a mulligan, but he was able to get off to quick lead with two copies of [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim), [Champion of the Parish](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish), and a [Slayer of the Wicked](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slayer+of+the+Wicked) (which took out De Rosa's [Scorned Villager](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorned+Villager)).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r1_lsv.jpg)
+![](https://i.ormos.uk/84/6e/846e07d25fcc56da650a3c7a59c274c63821b4225ddff4ab5afc08b665365107.jpg)
 
 *"LSV starts the game out with a lead..."*
 

@@ -108,7 +108,7 @@ Having turned 2-2 into 4-2 by the end of the first draft, the perennial Player o
 
 He opened with [Throne of Empires](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Empires), the kind of card that makes casual players everywhere think 'get all three, get all three' and players like PV think 'I can get a 1/1 every turn with this'. [Gorehorn Minotaurs](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorehorn+Minotaurs) was next, followed by [Æther Adept](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept) and [Belltower Sphinx](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx). In truth there's not much more to report from the first booster, which finished with a distinct feeling that all had not gone well. All the cards that had rounded out the pack were likely useless to Paulo, barring a radical switch ([Vastwood Gorger](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger) into green, or [Drifting Shade](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade) wanting a huge push to black).
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/branat11/One%20pack%20down%2C%20two%20to%20go.jpg)
+![](https://i.ormos.uk/81/7f/817f3ea8eeb317c98fa7aea82f85f05a23ff2594ce3cb8569a7dd120f20b8f6e.jpg)
 
 *One pack down, two to go*
 
@@ -116,7 +116,7 @@ He opened with [Throne of Empires](https://web.archive.org/web/20110918000000/ht
 
 Now we're at pick ten, and you're really not expecting much. [Act of Treason](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) in an aggro deck? That'll do nicely. Now we're at pick eleven, and you're really not expecting much. [Act of Treason](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) in an aggro deck? That'll do nicely too.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/branat11/On%20the%20left%2C%20Incinerate.%20On%20the%20right%2C%20Gideon%20Jura.jpg)
+![](https://i.ormos.uk/ca/0d/ca0d5c463c9c146373dd9cbf0f1be987a087ec4d0b146d52df8a0498fd17cdff.jpg)
 
 *On the left, Incinerate. On the right, Gideon Jura!*
 
@@ -286,7 +286,7 @@ It's no surprise to see Counter-Cat and [Splinter Twin](https://web.archive.org/
 
 Another who narrowly missed out was Australia's Jeremy Neeman, playing Goblin Storm, using [Goblin Bushwhacker](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker) (what else would an Australian deck use?) to turn [Empty the Warrens](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) into an 'instant' kill. There's almost certainly a lot more to come from [Pyromancer Ascension](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension)/Goblin Storm/Swath Storm decks.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Aether Vial" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Aether+Vial"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Aether Vial" src="https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Bitterblossom" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bitterblossom"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Of course, not all the decks on this list are necessarily going to get the job done in Modern. Vial Merfolk, Eggs, and Faeries all seem like choices that wouldn't get you all that far, although there's every chance that the initial banned list will be altered. Who knows? Maybe [Bitterblossom](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) will be available to Faeries players by the time Modern next rolls around.
 

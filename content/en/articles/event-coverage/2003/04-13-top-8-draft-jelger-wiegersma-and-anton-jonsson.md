@@ -44,7 +44,7 @@ archive_source:
   sha256: ed2bd02b27cdf9d8de4dd666ea46afdd50dc95e350848bda85ede90b2eff3342
 render_recovery: []
 ---
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)
 
 These 2 established Pro's sat down at the top 8 table with their reputations firmly established. Both have PT and GP top 8's, both have GP wins, Jelger in Cologne, Anton, more recently, in Seville. They are here for the money, and for the gaming of course.
 

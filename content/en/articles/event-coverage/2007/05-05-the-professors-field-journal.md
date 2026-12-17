@@ -64,7 +64,7 @@ Experience the intense excitement of Professional **Magic** from the perspective
 
 Welcome to the Pro \[faded has-been\] Player Blog. Once again I, Craig Jones, will be your host and give a player's eye perspective of the proceedings as they unravel. (in my sense usually literally)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/hotel.jpg)*Quite posh.*
+![](https://i.ormos.uk/3e/9f/3e9f68add27447a3b4b996e6fca724f2b3c6e65d109b69a843f2e1b545433ed9.jpg)*Quite posh.*
 
 This weekend I'm in sunny Stockholm \[Upplands-Väsby\] for the second European Grand Prix of 2007. The venue is at the Scandic Infra City Hotel and although it's a fair way outside of Stockholm itself, it's actually closer to the airport I landed at (Arlanda). It's also quite posh.
 
@@ -410,7 +410,7 @@ I imagine I'll be returned to earth with a crash in the last round as some Drago
 
 Well if you'd told me I'd be here, actually playing for day two with the cards I opened nine hours ago, I'd have called you a liar. Sometimes ordinary looking decks with a solid curve and enough guys can still fight.
 
-![Greater Gargadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)
+![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
 Also my two rares, [Greater Gargadon](https://web.archive.org/web/20070505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) and [Chronosavant](https://web.archive.org/web/20070505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant), really worked double time throughout the day. I've definitely got a new appreciation for [Chronosavant](https://web.archive.org/web/20070505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant) backed up with a discard outlet.
 

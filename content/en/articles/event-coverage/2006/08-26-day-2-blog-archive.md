@@ -408,7 +408,7 @@ Shimizu played first and had a bounce land on turn two. Suzuki avoided casting [
 
 Shimizu attempted to casta [Jester's Scepter](https://web.archive.org/web/20060826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter), and Suzuki seemed to just let it resolve, where, actually the only counter in his hand was a Muddle the mixture and a [Remove Soul](https://web.archive.org/web/20060826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remove+Soul), which suddenly seemed less techy as they did on the deck list. He was able to play a Top on the following turn, and both player built up their situation for the next few turns. Shimizu attempted a Kokusho, but was countered by [Remand](https://web.archive.org/web/20060826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand).
 
-![Remand](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
+![Remand](https://i.ormos.uk/fa/a8/faa841c7d214391a3ef7e8ff3967f714ebd4acf78d66a2aab1ccfdfd393d5b74.jpg)
 
 Suzuki then took a minute to read [Jester's Scepter](https://web.archive.org/web/20060826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter), and make sure he knew what it did.
 

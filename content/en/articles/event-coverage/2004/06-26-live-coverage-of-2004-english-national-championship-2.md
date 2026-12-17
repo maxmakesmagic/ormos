@@ -44,7 +44,7 @@ archive_source:
   sha256: afb20c396c315838b600e57efd8e71642fe23088f2037cc4ed4d05069cb9b1c4
 render_recovery: []
 ---
-![Krark-Clan Ironworks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
+![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
 Out of a field of 146 competitors comes an incredibly varied Standard metagame. There were eight different major archetypes, and a host of rogue decks, several of which under the control of highly skilled players. By the end of the tournament, we'll have some clues about which decks are really the best in the field, but after the first three rounds, there was no consensus among the players as to which decks are the best.
 
@@ -97,7 +97,7 @@ With the [Eternal Witness](https://web.archive.org/web/20040626000000/https://ga
 
 Ponza. It never really goes away.
 
-![Obliterate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
+![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)
 
 **7 [Obliterate](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) Decks**  
  5 R/U [Obliterate](https://web.archive.org/web/20040626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)  

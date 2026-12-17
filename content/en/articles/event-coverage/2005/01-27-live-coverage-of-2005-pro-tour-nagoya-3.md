@@ -57,7 +57,7 @@ We all know about the effect Wizards of the Coast R&D has on Constructed environ
 **Have their been any surprises to come out of *Champions* Limited?**  
 **PS:** Spirit/arcane was obviously going to be big. There's still discussion about [Rend Spirit](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Spirit) vs. [Rend Flesh](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) and which cards is better, so it means that things are pretty balanced. We expected Bushido to be strong in Limited as well -- I saw it as a balancing factor for non-Spirit world. We all knew that spiritcraft was going to be big, so we felt like we had to give the non-spirits cards something as well, and Bushido is part of that.
 
-![Rend Flesh](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
+![Rend Flesh](https://i.ormos.uk/95/af/95afc3a8ef0eb22c3ffdb4aa7a852c3f74c3d07a3dec817ab176d29c08b7b92b.jpg)
 
 **RB:** The Legends theme was a big deal for us too -- we wanted to have splashy Legends in the set, but we know from experience that broken rare creatures can make Limited less fun. In *Onslaught* we did something similar, but people complained a lot -- this set is essentially applied *Onslaught* where we used the lessons we learned there to good effect. We made sure to put plenty of answers as commons so that you could deal with the broken rares and uncommons. Thus you have more great rares in this set, but fewer people complaining about the brokenness here.
 
@@ -70,7 +70,7 @@ We all know about the effect Wizards of the Coast R&D has on Constructed environ
 **How will *Betrayers* shake up the environment?**  
 **PS:** Ninjas obviously have the greatest effect. Blue and Black get a flashy mechanic that can be very strong. We played around a lot with strength of mechanic during development. It initially came in a little weak, so we pumped the level up a bit. Okiba-Gang Shinobi came in with a cost as ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) and it was a hotly contested issue around the office that it was too powerful. It was eventually pushed back to four mana, but you can see how we wanted to push the power level. The ninjutsu cost for Ninja of Deep Hours was one for a bit, but I think we found the sweet spot at two.
 
-![Okiba-Gang Shinobi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
+![Okiba-Gang Shinobi](https://i.ormos.uk/74/4c/744ccd18dbb5e0b4f5163d456274c4fcb7dd90d19d4359d467ab3767bb71fd70.jpg)
 
 **RB:** Black is probably the best color. Many of the nerfs we made at the last minute were in Black so that we could even it out. Having alternate splice costs twists things -- the environment doesn't fundamentally change, but it provides new wrinkles. The no-mana alternate costs at rare allowing players to tap out but still trigger spiritcraft is cool, and it provides some interesting strategic elements to the format.
 

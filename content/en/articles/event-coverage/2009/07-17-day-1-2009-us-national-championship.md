@@ -235,7 +235,7 @@ Sam Stein 2, Tim Landale 1
 
  
 
-![Warren Weirding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warren+Weirding)
+![Warren Weirding](https://i.ormos.uk/7d/2d/7d2dd79f72987bdb8c844a6231ffafacd6faa1aa71bfa8fdc47585f10a82675e.jpg)
 
   
 

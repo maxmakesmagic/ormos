@@ -44,7 +44,7 @@ archive_source:
   sha256: 1676c7005216c07c45327c873fea1ba01fbe8e1e60fff6c8b91e640353ea120b
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a920.jpg)
+![](https://i.ormos.uk/4b/ad/4bad0d401435b38273c382bd88b2195c7e2b4e3537807ec7b2eacdbfb3fd062f.jpg)
 
 The stoic Ryouma Shiozu has a pair of Grand Prix Top 8's to his name, once with his teammates in NAGOYAN, and a solo Top 4 at Shizuoka. His opponent, Tomohiro Kaji boasts no such resume. Both are within a match win of Top 8, but the smart money is on Shiozu, whose deck has apparently dialed "R" for "Ridiculousness".
 

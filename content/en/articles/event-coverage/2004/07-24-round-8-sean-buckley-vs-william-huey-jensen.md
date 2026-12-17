@@ -44,7 +44,7 @@ archive_source:
   sha256: edcd048c364fbdc67c28c292630417bfc07dc629960460c1154d26e0e2cd3b9b
 render_recovery: []
 ---
-![Sean Buckley](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm4_1.jpg)
+![Sean Buckley](https://i.ormos.uk/8c/60/8c60bfed05ee1b6aace37e11e13094aad9e07f51ef186734fe9c42894b9d4c3a.jpg)
 
 Sean Buckley is a seventeen-year-old Magic player from Connecticut whose only Pro Tour points are from Grand Prix: Atlanta, though he says he is already qualified for Pro Tour: Columbus. William Jensen, or "Baby Huey" as he is more widely known, is a name that need little introduction He has four Pro Tour top 8 finishes, including a win with his team The Brockafellers at Pro Tour: Boston. Huey is widely considered one of the best Limited players in the world, and one of the best American Magic players period, though many Pros wonder what kind of success he could have if he actually played more consistently. His attendance at Magic events has been sporadic lately, to the point where it's actually a surprise to see him attend a non-Pro Tour caliber tournament.
 

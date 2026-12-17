@@ -48,13 +48,13 @@ The two non-teenaged Europeans were facing off for this Top 8 match. Thomas Didi
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptkob06/QF_Didierjean_Snepvangers.jpg)*Newcomer Thomas Didierjean faces off against the well-established Bram Snepvangers.*
+![](https://i.ormos.uk/c5/8d/c58d140b180757e32a8b6e23c6abce8b309e5d2a7a55533848ab5b8a5306393a.jpg)*Newcomer Thomas Didierjean faces off against the well-established Bram Snepvangers.*
 
 Thomas and Bram each began with a third-turn creature. Thomas went with [Flowstone Channeler](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler), while Bram cast a [Zhalfirin Commander](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhalfirin+Commander). Thomas had to read the purple flanker; rather ironic given that he had passed the Commander in pack one, pick one. Channeler hit once while Bram simply continued to play lands and keep the Commander home on defense.
 
 Sensing weakness, Thomas played a [Corpulent Corpse](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpulent+Corpse), and [Bogardan Rager](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Rager) to increase the damage. Feeling it was time to clean the board, Bram tapped out to play his most powerful spell, a kicked [Desolation Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Giant). Thomas appeared unconcerned with losing all of his creatures. The reason for his indifference became apparent when Thomas played *his* most powerful spell, [Kaervek the Merciless](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless).
 
-![Evangelize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evangelize)
+![Evangelize](https://i.ormos.uk/66/3c/663c1f537d5b8e4abeedcc813e2084ef3e477aaf40560d014cb2cca40e3d41d1.jpg)
 
 Kaervek was the strongest card Thomas could play here, but once again, Bram had the trump. [Evangelize](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangelize) was cast, targeting the Legend, Thomas's only creature. At this point, Thomas made a big error. With five points of damage to assign, his best move was simply to kill his own [Kaervek the Merciless](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless). Had he done this, he may have been able to get back in the game. However, Thomas simply dealt five points of damage to his opponent and let the creature go. Not able to muster any defense to the Giant and the legend, Thomas quickly fell in the first game of this best of five series.
 
@@ -72,7 +72,7 @@ On his own turn, Bram attempted a [Firemaw Kavu](https://web.archive.org/web/200
 
 Snepvangers 1 - Didierjean 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptkob06/QF_Snepvangers.jpg)*Bram sees a Stoker.*
+![](https://i.ormos.uk/b5/76/b576900aef8fa42915148bae97c769c62787a1d976fa48a55fdc44344d25daa1.jpg)*Bram sees a Stoker.*
 
 As Thomas was reviewing his deck for third game, he paused for a moment over his copy of [Stuffy Doll](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll). With an invulnerability to [Desolation Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Giant) and an adequate defense against [Evangelize](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evangelize), Thomas knew the [Stuffy Doll](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll) could be a major player in the rest of the series.
 
@@ -88,7 +88,7 @@ Snepvangers 2 - Didierjean 1
 
 Both players started off with creatures in the beginning of this fourth game. Bram suspended an [Ivory Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant) and played a third-turn morph. Thomas's [Flowstone Channeler](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler) was excellent against either of Bram's face-up morph guys, but face-down, the morph was a credible threat. A [Mana Skimmer](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Skimmer) from Thomas gave him some evasion to work with. Bram decided to give his creature a [Fire Whip](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Whip), and after everything attacked on the next turn, used both cards to trade with both of Thomas's.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptkob06/QF_Didierjean.jpg)*For a moment, Thomas seems to doubt his chances.*
+![](https://i.ormos.uk/98/b7/98b7046f27ab43136c2b34e466acf0cd31c29ddd3a26a8ba6b19ce595edcb9ca.jpg)*For a moment, Thomas seems to doubt his chances.*
 
 Didierjean replaced his depleted board with [Coal Stoker](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coal+Stoker) into [Phyrexian Totem](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem). Bram merely passed the turn, allowing both of the creatures to hit for 8 life. The turn before [Ivory Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant) was set to hit, Bram played his big timeshifted special, the [Desolation Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Giant). It didn't stop the Totem problem though, and after the Wrath-man went down to [Strangling Soot](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot), the Totem slammed in for another 5. Things slowed down a bit after that, although Bram was at a precarious life total. He started trying to equalize that problem with [Venser's Sliver](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%27s+Sliver), while Thomas remained uninterested in using his graveyard Soot to kill it. Finally the artifact creature fell to an [Assassinate](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) from Thomas, and he played another damage source in [Faceless Devourer](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Devourer).
 
@@ -104,7 +104,7 @@ For the first time of the match, Bram took a mulligan. His next six were accepta
 
  
 
-![Kaervek the Merciless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaervek+the+Merciless)
+![Kaervek the Merciless](https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg)
 
 Clearly needing a [Desolation Giant](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Giant), the best Bram could manage was [Eternity Snare](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternity+Snare) on the [Mana Skimmer](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Skimmer) before the Corpse came into play. Another 7 points of damage from the Devourer, the Corpse, and a [Basal Sliver](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) took Bram down to the single digits. Thomas's final play, much to the appreciation of the spectating audience, was a sacrificed Sliver to cast out [Kaervek the Merciless](https://web.archive.org/web/20061022000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless). Bram couldn't come back from that, and conceded the game and match.
 

@@ -84,7 +84,7 @@ render_recovery:
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/abec.jpg)*Teams featuring Masashiro Kuroda don't lose often*
+![](https://i.ormos.uk/9c/c6/9cc6ece53703ebb4c2ef109cf20061459d6f2af8fc0110fbef730fb9d4cb6278.jpg)*Teams featuring Masashiro Kuroda don't lose often*
 
 **ABEC** - Osamu and Tsuyoshi Fujita can often be found battling together during teams season, but this time they have the masterful Masashiro Kuroda on their team as well. This team is surely one of the favorites this weekend.
 
@@ -116,7 +116,7 @@ Rob Alexander has been a busy man in the last couple of years, coming off of a t
 
 **Primary Medium:** Recently it's been predominantly oil paint, though a lot of my older work is watercolor.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/exalted_angel.jpg)*Alexander's Exalted Angel*
+![](https://i.ormos.uk/e0/7e/e07ebeaca622540e45a7682485d5a932e727d2558eefc9550958f8f63921dbfb.jpg)*Alexander's Exalted Angel*
 
 **Formal Training:** Two years in Calgary at the Alberta College of Art and then 1.5 years in Seattle at the School for Visual Concepts. My freelance work picked up so much my senior year that I had time either to do my school work or to do my freelance work and make money. I figured that I might as well get paid to learn.
 
@@ -128,7 +128,7 @@ I have to admit that I also quite like [Exalted Angel](https://web.archive.org/w
 *You've had a sizeable influence in setting the style for recent Magic sets…*  
 **RA:** Yeah, I've been on the style guide teams for Kamigawa, Ravnica, and Time Spiral. Doing that has been a lot of fun, and it's a very different experience from doing regular card art.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/sacred_foundry.jpg)*Sacred Foundry*
+![](https://i.ormos.uk/52/ad/52ade1a73ce07cf1124fbc94c9eeb4a3e15a8f18fbd53f658689c04912de196a.jpg)*Sacred Foundry*
 
 *What do you like most about working on Magical cards?*  
 **RA:** I've been lucky in that I've been able to do a great deal of exploration and experimentation in terms of designing lands. You often don't have as many descriptive constraints in creating [Mountain](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s or [Swamp](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s as you do with creating characters or monsters, so that's given me a lot of freedom.
@@ -139,7 +139,7 @@ The concept work has also delivered a lot of freedom in a totally different way.
 
 ## Saturday, April 8: 2:50 p.m. - Round 3 Feature Match - Limit Break vs. The Fireball
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/jfm3_1.jpg)
+![](https://i.ormos.uk/43/a3/43a3ac6956217b3af5c8ee70de9a2e28facb89a527c71b905137cf1c3df1c7d5.jpg)
 
 Takuya Oosawa v. Jin Okamoto  
  Ryou Ogura v. Tsuyoshi Ikeda  
@@ -149,7 +149,7 @@ All of these guys are are old hands. Last Emperor Jin Okamoto claims he's retire
 
 Nobushita's discard-heavy Hand in Hand Orzhov fared poorly in the first match against Ishida. He tried to put [Ravenous Rats](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Dark Confidant](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) on the table, but Ishida's Izzet [Magnivore](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) build kept threw [Stone Rain](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)s, [Electrolyze](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze)s, and [Boomerang](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang)s to keep the Orzhov army away. An [Ebony Owl Netsuke](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) nipped away at his life, pushing Nobushita into the fangs of a hungry [Magnivore](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/jfm3_fireball.jpg)*The Fireball*
+![](https://i.ormos.uk/b0/b9/b0b9541afc025c2bc0e24137f4f9c913931cbc0de3632bac80a58468aa3c2932.jpg)*The Fireball*
 
 Ikeda wrinkled his brow as he piloted the Zoo against Ryou Ogura's Orzhov Descent deck. He dialed up [Isamaru, Hound of Konda](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda), [Kird Ape](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), and [Watchwolf](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf), but Ogura used [Mortify](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) and [Last Gasp](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) for defense. Ogura made a Jitte and suited up a [Descendant of Kiyomaro](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Kiyomaro), and a [Ghost Council of Orzhova](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova) put Ikeda away.
 
@@ -163,7 +163,7 @@ Limit Break defeats The Fireball 2-1.
 
 ## Saturday, April 8: 4:00 p.m. - Round 5 Feature Match - Neck Cut Style v. One Spin
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/jfm5_saito.jpg)*Tomoharu Saito*
+![](https://i.ormos.uk/74/23/74235725c785e29c10f559758961367f4a35f5fa5dd604f79752b30f54fde142.jpg)*Tomoharu Saito*
 
 Makihito Mihara vs Tomoharu Saitou  
  Ippei Sogube vs. Tomohiro Kaji  
@@ -177,7 +177,7 @@ Team leader Mihara's Greater Gifts deck raced ahead of Tomoharu Saitou, ramping 
 
 Saitou's thin lips smiled. He went for a sideboard plan of [Sakura-Tribe Elder](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), [Kodama's Reach](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), [Godo, Bandit Warlord](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godo%2C+Bandit+Warlord), Greater Solifuge, [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tatsumasa%2C+the+Dragon%27s+Fang), and his own Yoseis. Mihara anticipated more Zoo aggro and reached for his [Ghostly Prison](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)s. He was in for a rude surprise. Saitou ramped up his mana in the second game. His beefier creatures slammed into his opponent to force a third match. Mihara never had an opportunity to effectively utilize his [Ghostly Prison](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostly+Prison)s.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/jfm5_kaji.jpg)*Tomohiro Kaji*
+![](https://i.ormos.uk/3a/2d/3a2dacdd67dbee898406a955974391c25537d1dcdf05814c2b37b4ba7f42a80d.jpg)*Tomohiro Kaji*
 
 Meanwhile, Kaji faced Sogube in the center seat. Both players were running Owling Mine. Sogube rolled his eyes as Kaji made an [Ebony Owl Netsuke](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke), and followed it up with [Howling Mine](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)s. Sogube kept Kaji at bay for a few turns with [Exhaustion](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhaustion), but didn't draw enough counters and [Sudden Impact](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact)s to have the opportunity to go for the kill. Kaji forced Sogube to tap out, and played [Sudden Impact](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) and [Twincast](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) for the win.
 
@@ -258,7 +258,7 @@ French's teammate Aaron Lewis wanted to add that he will be marrying the love of
 
 ## Saturday, April 8: 5:21 p.m. - Round 7 Feature Match - You Can Do It! Vs. Limit Break
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/fm7.jpg)
+![](https://i.ormos.uk/08/35/0835c6b1d0a3563ab8968e35c5257f11d7cb2481fda382eb286dbe4819682bd1.jpg)
 
 Seat A - Takuya Oosawa (Zoo) vs. X (Ghazi Beats)  
  Seat B - Ryo Ogura (Hand in Hand) vs. Kentaro Nonaka (Izzetron)  
@@ -276,7 +276,7 @@ Norihito 2 - Ishida 0
 
 The nice part about teams is that even if you get smashed in 13 minutes or so, you still have two other guys at your back, and Ishida's teammates both won their first games, keeping Limit Break in things. In fact, Sasagawa finished his entire match in the A seat nearly as fast as Ishida lost, leaving the match result riding on the Seat B outcome.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/fm7.jpg)*Limit Break*
+![](https://i.ormos.uk/08/35/0835c6b1d0a3563ab8968e35c5257f11d7cb2481fda382eb286dbe4819682bd1.jpg)*Limit Break*
 
 Ogura hit Nonaka with a turn 2 [Castigate](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate), stealing [Electrolyze](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrolyze) while revealing 2 [Pyroclasm](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)s, [Blaze](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), and [Keiga, the Tide Star](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star). [Phyrexian Arena](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) for Ogura gave him a huge edge, and a second [Castigate](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) a turn later stole Keiga, leaving Nonaka with a bunch of cards in hand to answer currently irrelevant questions. With Ogura drawing twice as many cards as he was, Nonaka never looked like he was in the game… until he drew Meloku with the full Tron on the table. Ogura had resolved an [Umezawa's Jitte](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) turns ago, but couldn't keep a threat on the board to go with it, meaning the Arena damage plus two turns of beats from Meloku and friends would be lethal. Ghost Council of the Orzhova finally gave Ogura a Jitte-wielder, but nine and nine is more than 13 - 1 + 4, and Seat B was headed to game 3.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 8978c2ea4a076f026d5857dab067309a8ce8def2fea0752987bdac272ded0d78
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r10fm1_1.jpg)
+![](https://i.ormos.uk/7b/f8/7bf880dc6d017c58a4e3917378a3f53a9bebfaeab08cdde2d238e795dfa171ea.jpg)
 
 ### Game 1
 

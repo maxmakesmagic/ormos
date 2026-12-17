@@ -48,7 +48,7 @@ Katsuhiro Mori and Tomohiro Kaji are tearing up this tournament. At 13-1 and 12-
 
 *\[Warning: This feature match report includes lengthy descriptions of a match between two decks with very few win conditions, many counterspells, [Sensei's Divining Top](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s, and [Wrath of God](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)s. Continue at your own risk.\]*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm14_mori.jpg)*Mori had Kaji's number at Worlds.*
+![](https://i.ormos.uk/25/4a/254a7de668f18f4c2132095cd9733aeb1b9a6b72a712d8429e233b4fb1093df8.jpg)*Mori had Kaji's number at Worlds.*
 
 ### Game 1
 
@@ -84,7 +84,7 @@ Kaji contemplated sided in his Katakis to go for some early beatdown, but eventu
 
 Mori took full advantage of playing first and resolved a turn-two Scepter imprinting [Counterspell](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Kaji had a land and Scepter but no good imprint targets and had to pass the turn back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm14_kajimori.jpg)*Mirror, mirror…hey look, a counterspell!*
+![](https://i.ormos.uk/6c/86/6c8659af781e722cffae9fcf3ca157d29f6cf83fcf63b3530103422a84582e53.jpg)*Mirror, mirror…hey look, a counterspell!*
 
 They each headed straight to five lands. On end step, Kaji kicked up [Orim's Chant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) and Mori hit it with [Counterspell](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Kaji then tried Thirst of Knowledge and Mori let it resolve, perhaps not wanting to tap out. Or perhaps he had no countermagic, because Kaji untapped and resolved a Scepter imprinting [Fire](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice).
 
@@ -96,7 +96,7 @@ Kaji's next play was obvious: [Isochron Scepter](https://web.archive.org/web/200
 
 You can't imagine how fun this match was to watch.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm14_kaji.jpg)*Hey Paul, watch the match!*
+![](https://i.ormos.uk/40/59/40598feff929b3027db008ae729ad879fc89e847631244838d8a7bf8150f7ce7.jpg)*Hey Paul, watch the match!*
 
 Anyway, there was some more [Fact or Fiction](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)ing, and Mori cycled [Slice and Dice](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) to kill the soldier and stay above 10 life. He clearly had other problems though, as evidenced by the round timer slowly ticking away and his dwindling library.
 

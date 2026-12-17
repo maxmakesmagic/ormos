@@ -46,7 +46,7 @@ render_recovery: []
 ---
 This quarterfinal saw Eric James square off against Aaron Breider. Neither was particularly thrilled with their decks after the draft. James went so far as to say that he’d be thrilled to drop in the semis. Breider was somewhat more tight-lipped, but it was clear he’d have a tough road of things assuming he dispatched James. Breider is a former Michigan State Champion, and a well-respected commodity. That goes double for Eric James, whose appearance in this Top 8 was predicted by none other than William Jensen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a886.jpg)
+![](https://i.ormos.uk/de/84/de848c4585cc056077dfc9116a99e7bb9d9e0aea59428ade5ddedf7c62f76fa3.jpg)
 
 James led with [Stonewood Invoker](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker) and was matched by Breider. However, James’s third turn had just a cycled [Dirge of Dread](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirge+of+Dread) and an attack for two, whereas Breider beat back and made [Timberwatch Elf](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). He barely reacted when James cycled [Gempalm Polluter](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) during his main phase. He played [Screeching Buzzard](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard) and gave it back.
 

@@ -52,7 +52,7 @@ Both players kept their opening hands, da Silva showing Red-white and Degaspare 
 
 A [Mountain](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) arrived for Degaspare, Dispeling the mono-black possibility, and making future [Consume Spirit](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)s less worrisome. What *was* worrisome was sending the [Duskhunter Bat](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat) blindly into the first-striking [Peregrine Griffin](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peregrine+Griffin), which Degaspare hadn't realized. He dropped [Drifting Shade](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade) into play, still shaking his head over his error. More pressure came from da Silva, who attacked for five, then added four more power to the table in the form of [Bonebreaker Giant](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonebreaker+Giant). Degaspare had [Brink of Disaster](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brink+of+Disaster) ready, and was happy to send his [Drifting Shade](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade) in for one damage. As the saying goes, if it isn't blocking, it's got no business not attacking.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm7%20adrien%20degaspare.jpg)
+![](https://i.ormos.uk/35/38/35387041d29bad29d276ae19f8da1e08ab96bf4b9337aa6c8a6b2836d156445d.jpg)
 
 *Adrien Degaspare*
 
@@ -68,7 +68,7 @@ Into game two, and Degaspare opened with the perfect [Goblin Fireslinger](https:
 
 Still, the Crown saved him another two life the following turn as it again tapped down the [Duskhunter Bat](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat), and Degaspare couldn't shorten the clock significantly. [Mountain](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) number five led to [Bonebreaker Giant](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonebreaker+Giant) for da Silva, and now he looked to be gaining the time he needed to find his white mana. [Duskhunter Bat](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat) attacked him to 11, his own [Goblin Fireslinger](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) pinging Degaspare at end of turn, who in turn was down to 16.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm7%20reinaldo%20da%20silva.jpg)
+![](https://i.ormos.uk/3a/12/3a122b7a80fe18b9f0b37d7940cad937a36d97c770b3ada93e24d85f0be0a5e8.jpg)
 
 *Reinaldo da Silva*
 

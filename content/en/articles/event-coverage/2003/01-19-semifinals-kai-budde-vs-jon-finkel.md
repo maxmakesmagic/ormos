@@ -107,7 +107,7 @@ Finkel 1 – Budde 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a654.jpg)
+![](https://i.ormos.uk/9c/ba/9cba97b91345174fd0bf48929058e469493ee035ec513dc0f94b2671a275e67d.jpg)
 
 Finkel started this game by tearing through his deck with cycling cards before playing a facedown creature on turn three. Budde cycled [Barren Moor](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor) and [Shock](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ed it. It was [Skirk Commando](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando). He followed up with [Severed Legion](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion), which fell to Finkel's [Erratic Explosion](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion), and then got in with morph and face-up [Fallen Cleric](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric). Finkel's [Riptide Shapeshifter](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Shapeshifter) stood in the way. Budde added Husk and morph to his army, building his forces. Finkel's abundance of land enabled a [Slipstream Eel](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slipstream+Eel).
 
@@ -139,7 +139,7 @@ Budde 2 – Finkel 1
 
 "Jonny! 7-0 Eagles!" – Worth Wollpert, from the crowd
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a665.jpg)
+![](https://i.ormos.uk/26/a0/26a0e5580ac74ac2b10457760cc80977c8a6fc78894f3611fdf800106d80f6c8.jpg)
 
 Finkel's opener was five lands, [Mage's Guile](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage%27s+Guile) and [Solar Blast](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast). He cycled the Guile into a land, and drew another. Not auspicious. Budde was kind enough to play a [Sparksmith](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) for Finkel's [Solar Blast](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast), and the cheers from the crowd made it clear they were on Finkel's side.
 

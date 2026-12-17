@@ -44,7 +44,7 @@ archive_source:
   sha256: f278d3230c36ec40a5a9a6bb602d9940e243db873e55f5a9934af3fefdef2b90
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R8_Scott-Vargas.jpg)*Luis Scott-Vargas is hoping to make another trip to Worlds with the U.S. National Team.*
+![](https://i.ormos.uk/f8/bd/f8bd3867edd0a8996f80e462f3d369c9d90457f3b61642cba4450ecc194aafe4.jpg)*Luis Scott-Vargas is hoping to make another trip to Worlds with the U.S. National Team.*
 
 Luis Scott-Vargas has received a bit of coverage this weekend, making a nice run at this year's Nationals and trying to make a second National Team appearance. Standing in his way is Grand Prix-Columbus champion Steve Sadin. Steve has managed to battle his way to a 6-1 record without the virtue of his first choice for the Standard portion of the event, and it appears that he hasn't lost a handle on his Draft decks either. Scott-Vargas is also 6-1, and both players are looking fine to make a dash for Top 8.
 
@@ -66,7 +66,7 @@ Sadin 1 - Scott-Vargas 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R8_Sadin.jpg)*Steve Sadin proves that he's no slouch when it comes to 40-card decks.*
+![](https://i.ormos.uk/34/5d/345dd69e7c6945c5259b4ea5985ec26d253b927fe2121ac0f490004866f5a6f7.jpg)*Steve Sadin proves that he's no slouch when it comes to 40-card decks.*
 
 Steve made the first aggressive moves of the game, suspending an [Infiltrator il-Kor](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltrator+il-Kor) and an [Arc Blade](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Blade) on consecutive turns, which was a great start for a deck that has the storm-enabled finishing power his has. Luis had a 3-power creature of his own, though, in [Dodecapod](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dodecapod), to try and keep up in the race. Just as in the first game, the [Dodecapod](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dodecapod) met with an early demise at the hands of a [Shatter](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter), I mean [Fury Charm](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fury+Charm). Luis decided to [Piracy Charm](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piracy+Charm) Steve's Infiltrator in retaliation, and that left the board clear. He then added a [Dreamscape Artist](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamscape+Artist) to the board knowing full well it would die to the [Arc Blade](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Blade), but he figured it was worth the activation it would get off before it died. 
 

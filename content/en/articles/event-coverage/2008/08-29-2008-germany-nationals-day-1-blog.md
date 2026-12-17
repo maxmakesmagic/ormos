@@ -336,7 +336,7 @@ Jan Ruess 0 – 2 Arne Meier
 
 Jan Ruess, Pro Tour: Hollywood finalist, has had a pretty bad streak thus far. He won just one match until the end of round 5, totalling out at 1-3-1: one win, three losses and a draw.
 
-![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swans+of+Bryn+Argoll)
+![Swans of Bryn Argoll](https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg)
 
 Ruess attributed his losses in the draft rounds to bad luck in the first match, as he lost those two games to mana flood and mana screw. After the second match (the round 5 feature match), he riffed through his deck throughfully, but couldn’t find fault. The green-white Elves deck with a little Kithkin called Brigid should serve him well.
 

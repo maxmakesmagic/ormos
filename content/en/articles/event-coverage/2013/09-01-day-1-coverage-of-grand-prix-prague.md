@@ -187,7 +187,7 @@ Although limited wasn't as fully explored then, one of the big stories of the dr
 
 Fast forward 17 years and *M14* saw it's first big event at Grand Prix Rimini earlier this summer. Over a thousand players enjoyed the format and the tournament serves as a great example of how both set construction and player skill has improved over the years. As core sets go the consensus among players is that it is one of the best ever. Top pro Ben Stark has even gone as far as calling it "the best non Modern Masters limited format of the past 5 years".
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
  
 
@@ -611,7 +611,7 @@ My colleagues and I may sometimes give the impression that the coverage team onl
 
 While the proponents of green and blue couldn't really agree, even among the green faction there was no doubt that blue had to be respected. "For example, I'd always play a [Windstorm](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windstorm) in my main deck," said one player. "Same goes for [Plummet](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet)."
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Windstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Windstorm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Negate" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Negate"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Windstorm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Windstorm"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Negate" src="https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 But that may have had more to do with the nature of the Sealed Deck format in general than it was a testament to the strength of blue in particular. "In draft, only some players will have fliers, whereas in Sealed everyone plays theirs, whether it's [Messenger Drake](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Messenger+Drake), [Sengir Vampire](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire), [Charging Griffin](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Griffin), or [Shivan Dragon](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon). They don't have to be blue for you to get a good use out of [Plummet](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet)." [Negate](https://web.archive.org/web/20130901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) was mentioned as a similar example. "In Sealed, virtually everybody has a good target."
 

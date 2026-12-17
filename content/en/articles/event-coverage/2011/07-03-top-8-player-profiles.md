@@ -50,7 +50,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Du%20Xuetong%20%28Old%20Du%20Undefeated%29.jpg)  
+  ![](https://i.ormos.uk/b3/de/b3ded592c51293147b7f562a624fb2ab07f0634e0a8665371ffc40009fe2cf57.jpg)  
   
 
 **Name:** Du Xuetong   
@@ -64,7 +64,7 @@ render_recovery: []
 **Previous achievements:** 1 previous Nationals Top 8
 
 \_\_\_\_\_\_\_\_\_  
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Chen%20Zhuang%20%28Squee%20the%20Voyager%29.jpg)  
+  ![](https://i.ormos.uk/d3/ec/d3ec53be649f3bf0dfa24781ec957e75bef8fb348cfb54ba3fe20d377a80bdb6.jpg)  
   
 
 **Name:** Chen Zhuang   
@@ -79,7 +79,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Wang%20Xuan%20Ji%20%28Ascendant%20Wirecat%29.jpg)  
+  ![](https://i.ormos.uk/81/64/8164b3b79c9e79b0dc57b13106a43b039874f54c38b834670ebf8a82a991ad16.jpg)  
   
 
 **Name:** Wang Xuan Ji   
@@ -95,7 +95,7 @@ render_recovery: []
   
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Li%20Meng%20%28Danny%20the%20Wisher%29.jpg)  
+  ![](https://i.ormos.uk/16/82/1682ecd6e5b0aa2c16a1f00d69c40bfa93f79f7266194f353415daf8d361e83a.jpg)  
   
 
 **Name:** Li Meng   
@@ -110,7 +110,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Lei%20Yusheng%20%28Lei%20Yusheng%20the%20Rocker%29.jpg)  
+  ![](https://i.ormos.uk/48/0b/480b5006d3393ecc058745ae860459048568ea77c7746784f0da57b3d50d57ec.jpg)  
   
 
 **Name:** Lei Yusheng   
@@ -125,7 +125,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Lu%20Jiachong%20%28Little%20Fella%20Jiachong%29.jpg)  
+  ![](https://i.ormos.uk/f7/29/f7290ee1b31c7570c85491e90f26460a232f146cb4c09fa8149ea53fc190a5e9.jpg)  
   
 
 **Name:** Lü Jiachong   
@@ -140,7 +140,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Xu%20Bin%20%28Max%20the%20United%29.jpg)  
+  ![](https://i.ormos.uk/53/c2/53c2eac46217824bf008119aeb1a4c62eca6bd2a6bb88df62797fd9a7943173f.jpg)  
   
 
 **Name:** Xu Bin   
@@ -155,7 +155,7 @@ render_recovery: []
 
   
   
-  ![](http://archive.wizards.com/mtg/images/daily/events/chnat11/Gao%20Tan%20%28Kidd%20Gao%20the%20Soy%20Saucer%29.jpg)  
+  ![](https://i.ormos.uk/d7/fe/d7feb5484ab887046dd0fdfabfddd2c09f132629d7700ff7de61c6271c4cdb3a.jpg)  
   
 
 **Name:** Gao Tan   

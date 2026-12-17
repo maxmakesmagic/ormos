@@ -55,7 +55,7 @@ These two colorful personalities found themselves facing off in the C seat of th
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a791.jpg)
+![](https://i.ormos.uk/99/1c/991c0d75a88a29da4c7dd66f28f2fc5cca072be9dd5926eae26673e4831d81f2.jpg)
 
 The game started with a flurry of creatures and removal spells, with a [Spark Spray](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Spray) finishing off an [Aven Farseer](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Farseer) and [Shock](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) finishing off a Delftblade Elite to make sure Baberowski's [Festering Goblin](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) would keep the beats on. Both a [Zombie Cutthroat](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Cutthroat) and an Aven Redeeemer were next to fall to Baberowski's removal--this time a pair of [Crested Craghorn](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn)s. Still, the pressure wasn't up too much, with Baberowski's [Festering Goblin](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) only pecking away 1 life per turn. It was blocked next turn by Linde's morphed [Disruptive Pitmage](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disruptive+Pitmage), taking away all pressure there was. Both players seemed to be out of gas until Baberoswki finally drew a [Skirk Volcanist](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Volcanist), which he morphed into play. Linde already had an answer to it in [Wing Shards](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards), and he played that as soon as the morph entered the Red Zone.
 
@@ -73,7 +73,7 @@ Linde 1 - Baberowski 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a786.jpg)
+![](https://i.ormos.uk/fe/c7/fec78461829c16e8d915b44a6f47606f779e98401e3ffc0013249383336c9160.jpg)
 
 By this time, Kai Budde had lost his match to William Jensen and both these players knew that the Pro Tour finals were on line. Linde was on the play in game 3, which should be a huge advantage in the matchup. He started off by morphing two decidedly mediocre morphs into play--two [Disruptive Pitmage](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disruptive+Pitmage)s. One of them traded with Baberowski's morph in combat, but the German's morph was definitely worse--an off-color [Daru Sanctifier](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Sanctifier). The other Pitmage would nibble off more of Baberowski's life, though, and took the German down to 16 before he found an answer in [Gangrenous Goliath](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gangrenous+Goliath).
 

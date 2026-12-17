@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f85dbd63937559a691f0c1f0f4e73957575857133c2c4c139f0b8da2909aedd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm7_4.jpg)*Olivier Ruel uses excellent body language*
+![](https://i.ormos.uk/6c/81/6c817f462755840de367eaaf9ed12ef932918484ca90d962b4e5f561f93e35e0.jpg)*Olivier Ruel uses excellent body language*
 
 Both players need very little introduction and are cruising at perfect 6-0 records.  
  Olivier feels that he is heavily an underdog in this match since he thinks that he always loses to Tiago. Tiago on the other hand isn't quite that confidant in his changes as he also knows this is all part of Olivier act.
@@ -77,7 +77,7 @@ On turn 4 Tiago plays his trademark Mossdog that gets answered by a [Centaur Saf
 
 When Tiago comes out of his little think tank the only thing he can muster is returning a land to put a [Selesnya Sanctuary](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary) in play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm7_3.jpg)*This is Tiego Chan's 'I own Olivier' face*
+![](https://i.ormos.uk/7a/27/7a275881eaa176948be0b3dbdf95ed3f14c9c96b2a0f22f1fd253c706d44741e.jpg)*This is Tiego Chan's 'I own Olivier' face*
 
 Olivier is very fast putting a [Faith's Fetters](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) on Tiago's creature but that was exactly what Tiago was anticipating and [Fiery Conclusion](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion)'s finishes Olivier's [Mortipede](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede).
 

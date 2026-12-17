@@ -120,7 +120,7 @@ For the first time ever in Italian Magic, more than 1000 players have converged 
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/charming_olivier_ruel.jpg)*No girl can resist this charming Frenchman*
+![](https://i.ormos.uk/81/0e/810ed70eaa47433cb83bad1a896660f5d4f6691f0c47766455722c83cf34c273.jpg)*No girl can resist this charming Frenchman*
 
 A very happy Olivier Ruel came by this morning. He told us an extremely romantic story about a girl he met at GP San Francisco, who asked him to marry her. He said yes! She even put a love song up on the internet for him. You can find it on [YouTube](http://www.youtube.com/watch?v=3cgnQgp0t4o).
 
@@ -131,7 +131,7 @@ A very happy Olivier Ruel came by this morning. He told us an extremely romantic
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/martinbreuergeroharkamper.jpg)*Martin and Gero from Germany, ready for battle*
+![](https://i.ormos.uk/41/68/4168ecd53e453e318eaf1458401b01be75142251ba8eaa6e59d97b884ce9ec5b.jpg)*Martin and Gero from Germany, ready for battle*
 
 There are always some players who choose to have their first tournament be a Grand Prix. Usually, these players are local - they heard about this big tournament from their friends or in the store, and they decide to show up. For Martin Breuer and Gero Harkämpfer, the story was quite different: The German radio station Big.FM held a competition in one of their shows, and Martin and Gero managed to win to free trips to Italy. While they had a little trouble with the hotel and with their decks (they didn't know what format it was until they showed up), they are very excited to get the opportunity to compete with such a big crowd of people. Unfortunately, they both lost their first game, but they are quite confident that they will pick up a win or two somewhere along the way.
 
@@ -154,7 +154,7 @@ As the morning sun continues to blaze down on this gorgeous city, more and more 
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/Sugaya.jpg)*Hironobu Sugaya*
+![](https://i.ormos.uk/d1/b3/d1b3431fe07ed3cb63f6a1ba4eee3fcfd1dfe5bbaa2f200dd687a612f02a6f2b.jpg)*Hironobu Sugaya*
 
 *Time Spiral* block has done a lot of strange things. It even colorshifted Dan Paskins! The Brit who is famous for only playing red decks is here with a deck he likes to call Blue Deck Wins. It features small creatures, [Unstable Mutation](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation), and [Psionic Blast](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Blast), so it may actually be very much like playing a red deck from old days.
 
@@ -164,7 +164,7 @@ Dan misses a land drop in turn 2, but still manages to get a 4/4 flyer into play
 
 Dan Paskins - Hironobu Sugaya 0-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/Paskins.jpg)*Dan Paskins*
+![](https://i.ormos.uk/33/93/3393e27ff25f4d59ed9223285f8e742e2d58c8bd0136613eac79460e2d241017.jpg)*Dan Paskins*
 
 Again, Dan has a blazing fast start, this time with [Drifter il-Dal](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifter+il-Dal) and [Unstable Mutation](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation). Hironobu  
  gets a [Kavu Predator](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator), and Dan seems to be out of gas - but in fact, he has [Delay](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay) times two, which he uses to keep [Fiery Justice](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) and [Disintegrate](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) away, and his Drifter on the table. When the Drifter dies, Hironobu is only on three life. Dan plays [Gossamer Phantasm](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gossamer+Phantasm), and it looks like that may be enough - but Hironobu has [Llanowar Reborn](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Reborn) in play and moves a graft-counter to it, and the Phantasm dies. Soon after, Dan dies to a bunch of creatures, and another [Disintegrate](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate).
@@ -192,7 +192,7 @@ Enrico gets some beatdown going, with [Riftwing Cloudskate](https://web.archive.
 
 Antoine - Enrico 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/FM5Ruel.jpg)*Antoine hasn't realised yet that his sideboard left him*
+![](https://i.ormos.uk/8b/6d/8b6d0f41ead15358d21474c5cf53c08f1bbfb3e87f80b336e6d7bc6e78dfd931.jpg)*Antoine hasn't realised yet that his sideboard left him*
 
 The players proceed to sideboarding. Or at least, they try to: Antoine can't find his sideboard. We all agree that he had it before we moved to the feature match area, and as it is not at their original table, it must have vanished into thin air. A judge is called over, and Antoine will have to continue without a sideboard in this game. Luckily for him, because of the circumstances, the standard penalty of a game loss is downgraded to a warning.
 
@@ -222,7 +222,7 @@ A few players have been disqualified today. Two of the disqualifications were ba
 *by Jörn Martin Hajek*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/windows.jpg)*Architecture can be dangerous to Magic players*
+![](https://i.ormos.uk/23/81/23819a6ef67d5345458fafcd74ccd23391ef0a669286e9dfca700d5c012cb506.jpg)*Architecture can be dangerous to Magic players*
 
 Since people have been playing poker in the Wild West, scrupulous players have been trying to place their opponents in front of mirrors. By that, they were hoping to see some cards they were not supposed to see without the victim noticing. An old, and fairly simple trick.
 
@@ -252,7 +252,7 @@ Antonino de Rosa calls him "the best player no one knows", but judging from the 
 
 Kenji Tsumura is also a player some people may have heard about, though he is not as well-known as Mario - at least not in this crowd...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpfir07/FM8TsumuraPascoli.jpg)*Kenji and Mario getting ready for Game 1*
+![](https://i.ormos.uk/27/f1/27f1cd9d55d040c3373cd27990ae53b4c9530d6caec23c7dd74af287fb0b9804.jpg)*Kenji and Mario getting ready for Game 1*
 
 Kenji was playing the well-known [Pickles deck](http://forums.gleemax.com/showpost.php?p=12255882&postcount=103), while Mario packed a version of the [Haze of Rage](https://web.archive.org/web/20070909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haze+of+Rage) deck Kenji played in San Francisco.
 

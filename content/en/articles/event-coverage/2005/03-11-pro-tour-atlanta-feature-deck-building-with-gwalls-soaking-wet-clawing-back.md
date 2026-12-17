@@ -55,7 +55,7 @@ There were plenty of teams mired in the 0-2 muck at the bottom of the standings 
 
 TOGIT, a New Jersey-based store that is home to Osyp Lebedowicz, Harvey, and reigning National Champion Craig Krempels (among countless others) has played host to Kai and the Dutch for the past week in preparation for this event. After non-stop playtesting Team Rochester, to say that Patrick Sullivan's team would be disappointed to not have an opportunity to put that knowledge to the test would be a gross understatement.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/db_gwalls.jpg)*An 0-2 hole isn't insurmountable…*
+![](https://i.ormos.uk/25/4f/254f958818b27272a5082e3e4b19be54f19cfa93a2814e6532b4fb71aac60eec.jpg)*An 0-2 hole isn't insurmountable…*
 
 "Seriously, if we can get to tomorrow…" explained Sullivan, rising from his chair for emphasis. "I think it is safe to say that with the exception of maybe six or seven teams, we can embarrass any other team in the room."
 
@@ -67,7 +67,7 @@ Harvey was busying himself with the green cards and trying to not get caught up 
 
 Harvey was shaking his head. "Yeah but we have four --" he pulled a [Mirror Gallery](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Gallery) from a pile of chaff in front of Patrick and corrected himself. "-- five rare artifacts and a rare land." I won't bother with the inventory list, but [Long-Forgotten Gohei](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Forgotten+Gohei) was the only one not better off long-forgotten.
 
-![Long-Forgotten Gohei](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Forgotten+Gohei)
+![Long-Forgotten Gohei](https://i.ormos.uk/ff/a2/ffa2800f49c799277e11537a1c22878581c9fe356020aa071c450cdc06ebb81b.jpg)
 
 While many players would be very happy to see a card like the Gohei, it seemed to give Sullivan pause. "That is an awkward card. You can end up getting really greedy with it. If you get a deck where its naturally good that's fine but when you start trying to work things in around it…"
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a963.jpg)
+![](https://i.ormos.uk/c1/8e/c18e52fb86e217c2e725ad3a18b22a727ebb570731975c50a53c440d91ef04e6.jpg)
 
 Antonio DeRosa has been doing great things with [Wild Mongrel](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) lately. No shock that he should be playing Blue-Green madness today. Pro Tour regular James Stroud downplays his own accomplishments, but his double-digit appearances at the big dance say otherwise. He is with the blue-green Tradewind deck that's been tearing up the PTQ circuit.
 
@@ -65,7 +65,7 @@ DeRosa won the die roll, but his start was short of explosive. He led with Loote
 
 "Gotta put my hat on, for the picture, for the ladies." - Antonio DeRosa
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a962.jpg)
+![](https://i.ormos.uk/87/53/87538c40d2f817d6499f678b2ee7a259254c648ac8eac299bbb9aafb51acfc0e.jpg)
 
 He decided to power out [Birds of Paradise](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Wild Mongrel](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). DeRosa simply waited, then when Stroud sent his [Waterfront Bouncer](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterfront+Bouncer) back to his hand, responded by Bouncing the Tradewind with a madnessed [Arrogant Wurm](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm). Stroud frowned. He untapped and [Living Wish](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)ed for [Llawan, Cephalid Empress](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llawan%2C+Cephalid+Empress), putting her into play. DeRosa Looted twice but found nothing of value.
 
@@ -75,7 +75,7 @@ DeRosa 1 - Stroud 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a961.jpg)
+![](https://i.ormos.uk/ee/36/ee3636beb45cf445125e9c6f2ccdcf37e9145b1167a515cb467730cda63751fa.jpg)
 
 "I can't wait until I get home to Florida. It's so cold here. You know, you figure a fat guy like me would have enough layers to warm up." - Antonio DeRosa
 

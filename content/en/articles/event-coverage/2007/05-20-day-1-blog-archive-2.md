@@ -139,7 +139,7 @@ For this event Antonino had opted for what appeared to be a Fish deck although h
 
 So if his deck was not Fish then what was it?
 
-![Enlightened Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
+![Enlightened Tutor](https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg)
 
 "Bigger Fish," beamed DeRosa but his smile faded quickly as he turned his attention to his friend/opponent. "I am going to lose so fast he is playing Goblins."
 
@@ -181,7 +181,7 @@ DeRosa - 1 Sonne - 0
 
 "That was a painful game," groaned DeRosa. "This is a bad match-up and I think it is actually better for me Game 1 than after board."
 
-![Vedalken Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)
+![Vedalken Shackles](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)
 
 DeRosa took a mulligan on a hand featuring three land, Shadowmage, two Brainstorm, and [Vedalken Shackles](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) obviously looking for some answers to the explosive starts the goblin deck is capable of. He kept his next six which showcased one land, [Chrome Mox](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), Swords to Plowshares, [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), Massacre, and Shadowmage. Sonne offered up a turn two Piledriver and DeRosa debated but ultimately removed it with the white instant.
 
@@ -222,7 +222,7 @@ Stephen chose not to go down that path and played the slightly bigger but cleane
 
 ### Game 1
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 On the draw Stephen played a land and Lotus Bloom and took a deep breath before offering up a [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash). Gearhart Played [Daze](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze). Menedian [Force of Will](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)ed and David Forced back Stephen slumped back in his chair. The two players traded [Duress](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)es. Stephen whiffed on two [Protean Hulk](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)s while David saw Hulk, [Mystical Tutor](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor), and Lim-Dul's Vault -- he took the Tutor.
 
@@ -256,7 +256,7 @@ Stephen took the [Duress](https://web.archive.org/web/20070520000000/https://gat
 
 David dug through his deck with Lim-Dul's Vault paying life after life. Stephen did a quick tally of David's graveyard and hand: "Oooh too bad for you. Your deck is left in fives. You never see new combinations of cards."
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 It was not even clear that David had enough life to work with. Finally he stopped on six when he found the card he needed. [Lotus Petal](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal) came off the top of his deck from the Confidant, raising an eyebrow from Stephen: "Interesting. Let's see the [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)."
 
@@ -396,7 +396,7 @@ Cheon tried to get a little info about his matchup and asked: "What did you draw
 
 "Well then."
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) failed to dig up a second land for Cheon. Jeff attempted a Dryad and Cheon had to pitch an ironic [Spell Snare](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) to [Force of Will](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) it. Jeff found another one on the next turn but thanks to a second [Duress](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from Cheon had to pass the turn without any counters on his Dryad.
 
@@ -410,7 +410,7 @@ Rabovsky - 1 Cheon - 0
 
 ### Game 2
 
-![Nimble Mongoose](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Mongoose)
+![Nimble Mongoose](https://i.ormos.uk/54/5b/545b79c5638c4fde768793acc0457332584b2a318764fff1dde1857d51050d8e.jpg)
 
 [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) came down for Cheon on turn two naming [Quirion Dryad](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Dryad) and drawing a [Swords to Plowshares](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). Jeff made a [Nimble Mongoose](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) and [Force of Will](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)ed [Dark Confidant](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). He tapped UU to counter the next Confidant from Cheon. [Nimble Mongoose](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) number two came down but Jeff was still four cards away from having them be serious threats. Not that it would have mattered with Cheon playing [Engineered Explosives](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives) on one.
 

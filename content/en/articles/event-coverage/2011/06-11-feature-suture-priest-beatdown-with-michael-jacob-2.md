@@ -158,4 +158,4 @@ MJ then likes to top off his curve with a couple of burn spells that he can use 
 
 So if you're looking to beat down in New Phyrexia Limited and you have the chance to pick up a couple of [Suture Priest](https://web.archive.org/web/20110611000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suture+Priest)s, you should give this deck a try!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/featuresut.jpg)
+![](https://i.ormos.uk/e7/40/e740cab523b307aa8bb24566e6a9578ebd5638ac0f6f0e1eb6540963e0ce97bf.jpg)

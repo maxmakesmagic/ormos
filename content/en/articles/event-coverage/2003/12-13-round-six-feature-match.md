@@ -87,7 +87,7 @@ The Tog got in for one on the next turn and Brian played another. Rob played a M
 
 Finally-after much math-remember Rob could 'prevent' a point with Stifle-he began to pump one of his Togs. When he started removing cards from his graveyard with no cards in hand Rob did Stifle the tenth pump and took twelve leaving Brian with nothing in hand and two cards in the yard. Rob was at two.
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 He sent the turn back with no action and Kibler did the same. On Rob's next turn he played a Soltari Priest. Rib actually got his beat on for one turn before Kibler sent all of his men into the red zone again with three cards in hand and two in the bin. Rob put a man in front of each and saved his Mage with the Mother when the Tog was pumped. 
 

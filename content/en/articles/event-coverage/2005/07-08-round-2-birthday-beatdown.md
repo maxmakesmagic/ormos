@@ -44,7 +44,7 @@ archive_source:
   sha256: ed79a93e5289089a5a16fc11001ce06da882f0fe477120ec28046d15daf98560
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm2_ellis.jpg)*Ellis celebrated his birthday at the Pro Tour.*
+![](https://i.ormos.uk/51/b1/51b1b6e1f7f1063b6dafa4b46b1697e453da3ceb49a0e5323f93715aa705df7d.jpg)*Ellis celebrated his birthday at the Pro Tour.*
 
 Having just turned 38, Chad Ellis is one of the "old men" of the Pro Tour now. He is what we refer to over here as an OBG, an oldie but a goodie. As one of the only Your Move Games players here, he is representing with the traditional red dragon shirt. His opponent, Itaru Ishida, doesn't hold the age advantage, but holds huge amounts of experience on the Pro Tour, being eligible for the Hall of Fame vote next season and having had a Top 8 at Pro Tour-Seattle, along with countless Grand Prix Top 8s to his name -- including a win this season in Singapore.
 
@@ -64,7 +64,7 @@ Itaru Ishida 1, Chad Ellis 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm2_ishida.jpg)*Ishida's stone face takes a break.*
+![](https://i.ormos.uk/51/f2/51f23522d262d2bbfd99253d0c6e07cb2dd3198022062735439a73205e6422b6.jpg)*Ishida's stone face takes a break.*
 
 With the play in Game 2, Ellis was again forced to ship his hand.
 
@@ -78,7 +78,7 @@ Rather than bringing the snake back for a second chance at the spotlight, [Budok
 
 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonbow+Illusionist) got a little tricky with Ellis' land, presumably to increase the size of Ishida's hand, which is now so much more important with *Saviors of Kamigawa* in the mix. An [Eye of Nowhere](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) splicing [Psychic Puppetry](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Puppetry) to bounce the Pupil and tap Ellis' last blocker seemed like it would lead to massive card advantage with Ishida's ninja being able to swing unopposed, but Ellis had a Yamabushi's flame and the single mountain he needed to cast it. While Ishida had achieved the sublime, Ellis was loathe to allow too many ridiculous turns for his opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm2_ishida_ellis.jpg)*Things were looking grim for Chad.*
+![](https://i.ormos.uk/10/d7/10d7e1aaa249fded32cf0696d4304d67688339a3c3f6be8ac6f47bf9d2e38418.jpg)*Things were looking grim for Chad.*
 
 [Kabuto Moth](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) briefly came out to play for Chad, but was savagely [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)ed before he could even get active. Kissed goodbye by the YMGer, things were pretty even on both board position and life totals despite Ishida's best efforts to the contrary. His fliers allowed a [Throat Slitter](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throat+Slitter) to do his dirty work, killing the normally very powerful "lure guy" Kami of Life's [Roar](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar), and getting an audible frown from Chad. Apparently a frown actually sounds like the word frown -- onomatopoeia strikes again. It got turned upside-down in short order though, as Chad played a Commune With Nature into a second tempting lure spirit.
 

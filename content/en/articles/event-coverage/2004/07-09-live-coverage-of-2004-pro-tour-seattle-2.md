@@ -44,7 +44,7 @@ archive_source:
   sha256: b73423309b8a0bc38a4d4044883a1808994e9b5a2eed1e4f8a71ed7fa7e08de0
 render_recovery: []
 ---
-Bottom Set faced off against The Brockafellers in a match as likely to be played in the Feature Match area as over a table of green felt. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm1_1.jpg)
+Bottom Set faced off against The Brockafellers in a match as likely to be played in the Feature Match area as over a table of green felt. ![](https://i.ormos.uk/8f/6e/8f6e045980628aa7d201e61580b4aa8aa4c1abf81a4c1319bf6f09efb2bc7030.jpg)
 
 At Pro Tour Boston, The Brockafellers (William Jensen, Brock Parker, and Matt Linde) took home the PT Team title and came to Seattle looking to defend it. Bottom Set (Bob Maher, David Williams, and Neil Reeves) barely missed out on Top 4 in Boston, losing in the last round of competition to finish sixth. Maher has accomplished everything that can be done in Magic -- with his win at this year's Magic Invitational, he won the right to create his own Magic card. Bottom Set also features Magic's newest celebrity in Williams, who placed second in this year's World Series of Poker.
 
@@ -86,7 +86,7 @@ When Linde's [Arcbound Bruiser](https://web.archive.org/web/20040709000000/https
 
 Linde built his board position even further by killing the Whelp with a [Murderous Spoils](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Spoils). Things were looking bad for Maher but he had an ace up his sleeve -- [Grab the Reins](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins). With it he took Linde's [Spire Golem](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) and threw it back in his face.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm1_2.jpg)
+![](https://i.ormos.uk/bc/9e/bc9e1d957d147075601a4e4ac6a6aa42f251a0c75560b3c6d73195c62066b805.jpg)
 
 Ultimately, the match between The Brockafellers and Bottom Set came down to Maher being on one life while Linde was on two. Maher kept up the offense with a [Goblin Brawler](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Brawler) and a [Goblin Replica](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). Linde was forced to trade his [Advanced Hoverguard](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Advanced+Hoverguard) and to chump-block with his Engineer just to stay alive. Maher only had the [Goblin Brawler](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Brawler) out, but when Linde failed to draw a spell the Brawler ran over to deal the final two points of damage.
 

@@ -50,7 +50,7 @@ Through the years, the game has evolved, from casual to competitive, simple to c
 
 Since that time, the debate has raged as to whether the 'Net deck is within the spirit of the game. Ask a casual gamer and they'll likely tell you that the 'Net deck is completely against the whole point of the game. "Magic is supposed to be fun AND creative," they would say. The deck as a concept was meant to be a reflection of the wizard-player. Aggressive and angry? Play red. Calm and manipulative? You're a control player. To merely strip a deck from someone else's mind, at least from that perspective, would be a soulless act. You have to go with what you know.
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 While these beliefs are often set aside in the face of competition, this weekend has shown us that even those decks that lie far from the beaten path can survive in today's extended environment. Sure, most of Day 2's decks fall into those all-too-familiar headings, like Reanimator, Red Deck Wins, Rock, Tog, etc., but the lesser represented are still around, fighting the good fight, to the chagrin of tournament players ho think they should have all the answers and the delight of casual players everywhere.
 

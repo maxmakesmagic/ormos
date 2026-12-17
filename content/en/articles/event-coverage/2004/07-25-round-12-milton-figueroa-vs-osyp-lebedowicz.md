@@ -44,7 +44,7 @@ archive_source:
   sha256: c6b2819b584d82cc68984fc6a4e3f82238e3cf816f7617f848f0478e7e4a4406
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm12_1.jpg)
+![](https://i.ormos.uk/f1/88/f1881d0ca8687c930f7aa4d4986baa79d9a70620275c85ef1e7d7d9d5337ab74.jpg)
 
 Milton Figueroa is a Puerto Rican semi-pro Magic player who now lives in Miami. He was undefeated in the tournament thus far going into Round 10, but lost there and now has another tough match against a hung over Osyp Lebedowicz. Osyp is a Team TOGIT member, ladies man, man's man, and man about town who already has a Pro Tour title in Block Constructed, and would like to add a Grand Prix title to his resume.
 
@@ -58,7 +58,7 @@ The attack was complicated, as Osyp attacked with a 6/1 [Disciple of the Vault](
 
 "Aw man, if I had just blocked the [Myr Enforcer](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), I would have won that match. No good to realize that now."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm12_2.jpg)
+![](https://i.ormos.uk/3c/d5/3cd55381c669aa8baccf4c24bc7f469218b0cb194b55e39b003a1c652d595d48.jpg)
 
 A turn one [Oxidize](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) from Osyp on Milton's land resulted in another play mistake from Figueroa, as he used [Welding Jar](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) to try and regenerate the land, but was informed that the land died anyway. Figueroa drew another card and then scooped after Osyp played a second turn Ravager, saying there was no way he could stay in the match with no land and an early Ravager. In spite of the play mistake, Milton's real problem was probably keeping a sketchy hand.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b37bc90bfa4079e02361cdd3c61c48f0d57c4378e536dca6d9b8db1c37de3e9
 render_recovery: []
 ---
-![Oh, c'mere and gimmie a hug, you!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/turian.jpg)Mike Turian has failed.
+![Oh, c'mere and gimmie a hug, you!](https://i.ormos.uk/53/85/538519e9a01f503a4826f12cddca64c21f8fc18a491b17f43ec555f5bbe92ca1.jpg)Mike Turian has failed.
 
 How has he failed?
 
@@ -64,7 +64,7 @@ The rest of the pack yeilded a [Nim Shambler](https://web.archive.org/web/200402
 
 Mike's Darksteel pack yeilded a frown. The pack had several good White cards and an [Echoing Ruin](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin), but really nothing for Mike's Green/Black deck. He finally settled on first picking [Arcbound Hybrid](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Hybrid+) \- not stellar by any means, but at least it was good with [Skeleton Shard](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard). Mike then second picked a [Tangle Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) over [Chittering Rats](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), then 3rd picked the [Juggernaut](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) over another [Chittering Rats](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) and a [Tangle Spider](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider).
 
-![Arcbound Stinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Stinger)
+![Arcbound Stinger](https://i.ormos.uk/65/b8/65b825f524395457455b6a892d36fbeee3c226ec996b79268642f74a8605d868.jpg)
 
 I would like to take a second to give tribute to the [Juggernaut](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut). You see, back home in Pittsburgh where Mike lives, the [Juggernaut](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) has been a part of a running joke for a long time now. Needless to say, he was hoping to win the GP with an attack from the most aggressive creature in Magic. 
 

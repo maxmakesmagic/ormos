@@ -44,7 +44,7 @@ archive_source:
   sha256: f2f94c149fd0d7c0bd5f8287451a2ed82d09b897f0806285ac6d925279d04787
 render_recovery: []
 ---
-![Those aren't ID cards, baby.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/qf2_1.jpg)
+![Those aren't ID cards, baby.](https://i.ormos.uk/71/10/711006a77c84ee78670be5ef4e66e1f732e82d73dc25712b79e4ad68b1cb12fc.jpg)
 
 Ben Rubin and Ken Ho are old friends from the Bay Area. They play together frequently although both players profess to have little more than a passing interest in professional Magic. While they were shuffling Patrick Sullivan walked by and laughed at the former Pro Tour Champion Ken Ho. "I told you you'd be back!"
 
@@ -94,7 +94,7 @@ Ben's land was still avoiding him and he played [Sculpting Steel](https://web.ar
 
 Both players were taking agonizing amounts of time debating each turn. Ken finally decided to play a [Disciple of the Vault](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) and attacked with the [Pewter Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and the flier. Ben blocked the Golem with his Gnomes and gained three life and only fell to twelve. 
 
-![Arcbound Stinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Stinger)
+![Arcbound Stinger](https://i.ormos.uk/65/b8/65b825f524395457455b6a892d36fbeee3c226ec996b79268642f74a8605d868.jpg)
 
 Ben played an [Arcbound Stinger](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger) and attacked with his 4/4 Crusher. After Ken took the four Ben played a [Krark-Clan Shaman](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Shaman) that he had sided in. Ben chump blocked Ken's next attack and made his copied Crusher bigger by sac'ing the Stinger before his Shaman died in combat. With the Disciple, Ben lost an additional two and Ken took him down to six with a four point [Consume Spirit](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit). Ken went to fourteen.
 
@@ -116,7 +116,7 @@ Ben played a [Chromescale Drake](https://web.archive.org/web/20040208000000/http
 
 Ken had his head in his hands when Ben tapped three mana but it was only for [Thoughtcast](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). He played the Warhammer that he had just drawn but only had two mana left-not enough to equip. Ben was forced to chump with the Drake. When ken played out two more creatures it was all but over. 
 
-![He could kill you with his mind!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/qf2_2.jpg)
+![He could kill you with his mind!](https://i.ormos.uk/02/f8/02f8cd6ddf33da9a8832fccb0cda2f3ecd541f9b2510f5c313094d7e625b4920.jpg)
 
 Ben [Shatter](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed a [Pewter Golem](https://web.archive.org/web/20040208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and machinated for four cards but he could not survive another turn.
 

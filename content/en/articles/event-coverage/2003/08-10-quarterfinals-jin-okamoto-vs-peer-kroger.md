@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a519.jpg)
+![](https://i.ormos.uk/af/8c/af8ce7254ddb7aaa4d6ec99889bd0123cee3bbb164c91aad031819bbf0e1bffb.jpg)
 
 Of the three German players to advance into the single elimination rounds, Peer Kröger is certainly the representative of old-school. He was winning money on the Pro Tour likely before the other two discovered competitive Magic. To his credit are top 8 finishes at Pro Tour: Dallas and on home turf at Pro Tour: Mainz. This is a first Pro Tour top 8 for Okamoto, but he is no rookie with two Grand Prix top 8 finishes. Okamoto has come tantalizingly close to making Pro Tour top 8 twice before. He finished ninth in San Diego and 10th at worlds in Toronto, missing out on tiebreakers both times. This weekend he finally realized his dream. In fact, he was guaranteed a top 8 slot even after conceding in the last round of swiss to Dave Humpherys so the American could also make the top 8. Okamoto is now the fifth Japanese player to make a Pro Tour top 8. 
 
@@ -73,7 +73,7 @@ Okamoto: +3 [Stifle](https://web.archive.org/web/20030810000000/https://gatherer
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a532.jpg)
+![](https://i.ormos.uk/50/6f/506f629e725666576d0b88170bec1a127eb4b10a63b73468192ad093a1c9f1b2.jpg)
 
 Kröger was off to a solid start as he cast [Entomb](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) on turn one putting a [Symbiotic Wurm](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Wurm) in his graveyard and then cast [Burning Wish](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) for [Last Rites](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Rites), holding several of his reanimation targets in hand. Problem is, he failed to play land three for five turns. He actually went on to discard several cards manually. In the meantime, Okamoto had all the time in the world. He used a [Cunning Wish](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to find [Krosan Reclamation](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation) – holding it as an answer to any potential reanimating of creatures Kröger might attempt. He then played a [Mirari's Wake](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake). 
 
@@ -87,7 +87,7 @@ Kröger kept an average hand in the third game, but he was able to make it a lot
 
 When Kröger finally went for it, he started by casting [Cabal Therapy](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), which Okamoto countered by hard-casting [Circular Logic](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). He could have cycled it, but he only had two [Island](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in play and that would have left him without any defense against the German's next spell. Okamoto used [Cunning Wish](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to get [Krosan Reclamation](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation), buying more time to prevent Kröger from getting a large man into play. Okamoto then laid Wake, doubling his mana supply.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a531.jpg)
+![](https://i.ormos.uk/cc/c1/ccc144f2b3a6c15f4175b67e57137e59fdc92bdd1ac2e62d95cab384593bd70f.jpg)
 
 Kröger had to go for it, since he knew that a huge [Decree of Justice](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) could not be that far off. He used [Stitch Together](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitch+Together), targeting a [Symbiotic Wurm](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Wurm). When Okamoto cast [Krosan Reclamation](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation) to shuffle it back into the library, Kröger targeted the Wurm with [Doomed Necromancer](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer) in response. Once again, Okamoto was ready with a [Stifle](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle). 
 

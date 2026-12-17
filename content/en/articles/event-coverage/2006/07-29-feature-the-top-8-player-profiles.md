@@ -44,7 +44,7 @@ archive_source:
   sha256: 7a2dd709a219bca45b1ee83699d8e30f9b41dc2ef917928389896055b8e4d7ec
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_sittner.jpg)*Alex Sittner* 
+![](https://i.ormos.uk/f4/10/f410795629dc46e4e2b107f1938eb576d79fac0fb1a0bc1a86fe705db0654495.jpg)*Alex Sittner* 
 
 ### Alex (John) Sittner
 
@@ -109,7 +109,7 @@ White-blue-black Reanimator. No idea.
 **What strategy did you use for the *Coldsnap* draft?**  
  None.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_kudlick.jpg)*Alex Kudlick* 
+![](https://i.ormos.uk/ff/9c/ff9c67acfd0e1939631a70bccc8eaebc860363b56dfae56d3d78b7a9f146cf12.jpg)*Alex Kudlick* 
 
 ### Alex Kudlick
 
@@ -141,7 +141,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 **What strategy did you use for the *Coldsnap* draft?**  
  I tried to read signals. I went green-red.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_zoz.jpg)*Ben Zoz* 
+![](https://i.ormos.uk/95/f5/95f5fb53f5891f961df8cdba3bea67f4ba535d9c088dac38ac2897282f8b77c4.jpg)*Ben Zoz* 
 
 ### Ben Zoz
 
@@ -171,7 +171,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 **What strategy did you use for the *Coldsnap* draft?**  
  Blue-black Illusions and other flyers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_lundquist.jpg)*Benjamin Lundquist* 
+![](https://i.ormos.uk/bd/14/bd1486e806c07d396ae534614258c7ac8f3d2a12d93846ecafaa92d68bc8e98f.jpg)*Benjamin Lundquist* 
 
 ### Benjamin Lundquist
 
@@ -199,7 +199,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 **What strategy did you use for the *Coldsnap* draft?**  
  I draft whatever comes my way and try to be friendly with my neighbors.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_scottvargas.jpg)*Luis Scott-Vargas* 
+![](https://i.ormos.uk/5c/0d/5c0d37437d85291575ccb67b2ae533bf5036a6c8cab7db62ee343555503a874a.jpg)*Luis Scott-Vargas* 
 
 ### Luis Scott-Vargas
 
@@ -229,7 +229,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 **What strategy did you use for the *Coldsnap* draft?**  
  Draft Blue-black-red snow.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_derosa.jpg)*Antonino DeRosa* 
+![](https://i.ormos.uk/36/a3/36a3a90775b9ffe7059479291b854c4ff149160607be545ec2c39a59ef274083.jpg)*Antonino DeRosa* 
 
 ### Antonino De Rosa
 
@@ -259,7 +259,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 **What strategy did you use for the *Coldsnap* draft?**  
  Don't touch a green card while forcing snow.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/top8_aten.jpg)*Tim Aten* 
+![](https://i.ormos.uk/88/60/88604718eb6df29aebc28a365a5618d9a26f6c95cc1a34c66860d19e96f341ea.jpg)*Tim Aten* 
 
 ### Tim Aten
 

@@ -58,7 +58,7 @@ After the game, Jöns mulled over if he should have used his Pyroclasm earlier t
 
 Klaus Jöns 0 – 1 Jörg Unfried
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm3_Joerg_Unfried.jpg"></div>&#10;&#10;			<div><i>Jörg Unfried</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b1/63/b1638d4901df88715c8dd36e51c44142acde2e83cdf4d7e066f410b8cdd5e46c.jpg"></div>&#10;&#10;			<div><i>Jörg Unfried</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -72,7 +72,7 @@ One attack from the Titan would allow him to search for the last Mountain and Va
 
 Klaus Jöns 1 – 1 Jörg Unfried
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm3_Klaus_Joens.JPG"></div>&#10;&#10;			<div><i>Klaus Jöns</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/42/0b/420b2b4c11999a344411747eb42e539e1ecbab3f01c3392f3084b6f6ad884c73.jpg"></div>&#10;&#10;			<div><i>Klaus Jöns</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

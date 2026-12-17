@@ -82,7 +82,7 @@ It was a scene with all the pomp and circumstance befitting the game's first-eve
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/spectacle.jpg)
+![](https://i.ormos.uk/ee/c6/eec6480af34cc8abf73bf6b92f9fee21fd49ceeaa1e8688e2cb3e624c2315e92.jpg)
 
  
 
@@ -96,7 +96,7 @@ When the players got the go-ahead to begin, Matignon's happy-go-lucky attitude w
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/matignon2.jpg"></div>&#10;&#10;			<div><i>Guillaume Matignon wants to return the Player of the Year trophy to France, where it's been absent since Gabriel Nassif's victory in 2004.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/13/51/135114b1c24845e28f162a02b130fabe858f67410c3a39bc679855de2da2696b.jpg"></div>&#10;&#10;			<div><i>Guillaume Matignon wants to return the Player of the Year trophy to France, where it's been absent since Gabriel Nassif's victory in 2004.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -122,7 +122,7 @@ Matignon had [Creeping Tar Pit](https://web.archive.org/web/20120212000000/https
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/nelson1.jpg"></div>&#10;&#10;			<div><i>Brad Nelson, meanwhile, would be the first American Player of the year since Bob Maher in 2000.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6b/3d/6b3d9f51a742c7288150caba62d9f0610adcf969e3de870e53f689c985e55ce0.jpg"></div>&#10;&#10;			<div><i>Brad Nelson, meanwhile, would be the first American Player of the year since Bob Maher in 2000.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -142,7 +142,7 @@ Matignon 1, Nelson 1
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/tokens.jpg"></div>&#10;&#10;			<div><i>Brad Wolf tokens.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4a/8c/4a8c1daef925d79162d18ecaaa124792bc80a6bfe82f80d316813fd6588a26d9.jpg"></div>&#10;&#10;			<div><i>Brad Wolf tokens.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -176,7 +176,7 @@ Nelson kept his defenses up, adding [Necropede](https://web.archive.org/web/2012
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/cameras.jpg"></div>&#10;&#10;			<div><i>The Player of the Year showdown match continues, with the crowd and the cameras watching.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c1/92/c192d11924e312d9ec248a5d2ff22fd1a1517201f93928bee2753d57afed56c0.jpg"></div>&#10;&#10;			<div><i>The Player of the Year showdown match continues, with the crowd and the cameras watching.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -204,7 +204,7 @@ Nelson swung in for two poison, then played a [Trigon of Corruption](https://web
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/matignon3.jpg"></div>&#10;&#10;			<div><i>Matignon gets serious.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5c/1d/5c1dba931ab904b5d213f4133853c3b5922b79ea05733c68249a54179bcdcfc9.jpg"></div>&#10;&#10;			<div><i>Matignon gets serious.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -244,7 +244,7 @@ Nelson looked over his options and decided to play [Gideon Jura](https://web.arc
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/matignon_nelson.jpg"></div>&#10;&#10;			<div><i>Matignon checks the math.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/dd/f3/ddf3a892778933c90fbfe2f1899eac72909f3df247a089bb62149bd71277d014.jpg"></div>&#10;&#10;			<div><i>Matignon checks the math.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -262,7 +262,7 @@ Nelson [Preordain](https://web.archive.org/web/20120212000000/https://gatherer.w
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/fingers.jpg)
+![](https://i.ormos.uk/0c/09/0c098a59b064e4486d4c6e66d0b98a83967cc6f6ec6fa663cd2dbe7e67792b1d.jpg)
 
  
 
@@ -270,7 +270,7 @@ Matignon refused to go quietly. [Pyroclasm](https://web.archive.org/web/20120212
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/shake.jpg)
+![](https://i.ormos.uk/01/34/013484ee07361f142fc04f5f33e6cad25ddc62b9a7853b52112d10f4a7b72fb2.jpg)
 
  
 
@@ -278,7 +278,7 @@ Immediately the crowd roared with applause. Corey Baumeister jumped up and ran t
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/hugs.jpg)
+![](https://i.ormos.uk/49/00/49005ebcd1e983c048dfecf7752b2d755f72bf064c3075cfedf0d74332ae076a.jpg)
 
  
 
@@ -288,4 +288,4 @@ Brad Nelson defeats Guillaume Matignon 4-2, and is the 2010 Player of the Year!
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/trophy.jpg)
+![](https://i.ormos.uk/dc/b2/dcb2262863be982c9be6d0b9537d4d0e1b07b93cef9017dcef42ad4ce356a30b.jpg)

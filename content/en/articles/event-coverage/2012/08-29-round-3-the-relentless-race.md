@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm2)
 
   
 [Martin Juza  
@@ -64,7 +64,7 @@ vs.
 Samuele Estratti  
 (Cube Draft)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
 
   
 [Shuuhei Nakamura  
@@ -80,7 +80,7 @@ Samuele Estratti came in sporting a white weenie deck that many Cube drafters ma
 
 Meanwhile, Alexander Hayne has a sweet deck. I mean, most Cube decks are pretty sweet, but this is something special. A perfect example of the Reanimator archetype, Hayne has dispatched both of his previous opponents thanks to the [Recurring Nightmare](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare)/[Survival of the Fittest](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) combo that was good enough to give Brian Selden a World Championship win back in the day.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r3_estratti_v_hayne.jpg)
+![](https://i.ormos.uk/d8/d3/d8d38a80a19d1d4e466a26802d2ef714ed5bce2e0236c784be4f27ed0d23badf.jpg)
 
 *Both Samuele Estratti and Alexander Hayne had great success with their respective archetypes in the Cube Draft.* 
 
@@ -114,7 +114,7 @@ Estratti repopulated his side, albeit slowly. He made a [Figure of Destiny](http
 
 "Enough."
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r3_estratti.jpg)
+![](https://i.ormos.uk/c0/3c/c03c02405e957432aaec5de16f39eb15ffbc047e424dc2316c2bd6bda097ceae.jpg)
 
 *Tidbits of info, one word at a time.* 
 
@@ -144,7 +144,7 @@ After both players mulliganed in the final game, Estratti assumed the role he wa
 
 Unfortunately, he was only on two lands, and Hayne was trucking along. When Hayne added a [Garruk Relentless](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless) to his team, things looked really bad for Estratti. The planeswalker began churning out Wolves at a rate that outpaced Estratti's own creature production. All Estratti could do was continue to use his two [Plains](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) to play the occasional dork, such as a [Leonin Relic-Warder](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Relic-Warder), which had nothing to ward. Hayne upped the ante with a [Shriekmaw](https://web.archive.org/web/20120829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) to kill the Figure, and Estratti fell further behind.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r3_hayne.jpg)
+![](https://i.ormos.uk/e2/e4/e2e4928c2f20c28b1fb39d7b0912bf3f39586b7eb9461f5f3e807278ce10756f.jpg)
 
 *Hayne slowly pushes his lead, intent on leaving the Cube Drafts undefeated.* 
 

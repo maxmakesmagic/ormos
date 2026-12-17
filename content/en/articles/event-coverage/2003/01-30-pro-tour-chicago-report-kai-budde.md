@@ -1009,7 +1009,7 @@ With that in mind, I sat down at my first draft table:
 7.  Maki, Kouichirou
 8.  Krouner, Ken
 
-![](http://www.wizards.com/sideboard/images/ptchi03/982.jpg)
+![](https://i.ormos.uk/95/04/950485049e763220d84fb8b860ea9b9c463da1ed30b31e81df9992156e1a4bc6.jpg)
 
 A pretty average table overall, not easy, but not scary, either. Randy immediately proved that by taking Blistering Firecat over Solar Blast first. Mayuzumi went into green-black and Steven forced blue-red. Yuval took a red card and I got stuck with something black. Eventually, both my neighbours ended up going white-red while Randy ended up being the third white mage, also with red as his second color. Ken went into blue-red right from the start, but got screwed by Kouichirou, who went into red with a Tephraderm in pack 2 and ended up being green with a splash of both red and black. Even though my seat was perfect for green with two guys in front and one behind me not touching it, there was no green coming. Instead, I ended up with a really good heavy black deck. The only green cards I ran were a Barkhide Mauler and a Spitting Gourna along with three forests and a Tranquil Thicket. There were two zombie avatars, but Shin’ichi grabbed the second one before I got a chance at it. When everything was said and done, his deck seemed to be the best. His green was very good and he got two pretty late Cruel Revivals. Plus he had the avatar, which was very scary for me with my zombies.
 
@@ -1337,7 +1337,7 @@ Quarterfinal: Wiliam Jensen, white-red, [Sideboard Coverage](/en/events/2003/ptc
 
 3-1
 
-![](http://www.wizards.com/sideboard/images/ptchi03/655.jpg)Semifinal: Jon Finkel, blue-red, [Sideboard Coverage](/en/events/2003/ptchi03/semifinals-kai-budde-vs-jon-finkel)  
+![](https://i.ormos.uk/55/71/5571e956a8d99452182b579b5080e90f01c4bfe7915d81c0cc16b57bade578e7.jpg)Semifinal: Jon Finkel, blue-red, [Sideboard Coverage](/en/events/2003/ptchi03/semifinals-kai-budde-vs-jon-finkel)  
  This would have been such a beating if we met in the finals. If there ever was something like a WotC-Fix, they should’ve applied it right here. Sadly, there wasn’t and we had to game in the semis. Before the match started, Jon high fived Dustin Stern and yelled “USA”. Nico and I just looked at each other, shrugged and sat down to play.  
  Game 1, he got the good draw and dropped some guys, including a turn 5 Menacing Ogre. I proceeded to draw ten of my fourteen basic lands and didn’t end up casting too many spells that game. I was still in a good mood and pretty confident, as my deck was just better then Jon’s. That showed in the next three games. Jon drew too many lands in those games too, but even Voidmage Prodigy couldn’t really help him there.
 

@@ -99,7 +99,7 @@ render_recovery:
 
 While a lot of attention at these events goes to the pros, there's another side to the Grand Prix experience. They're the people who have chosen to make their very first tournament ever a GP, and they're doing it at Grand Prix San Francisco. I caught up with a couple of these players to see what brought them to the tournament, and how their experience is going so far.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/ZachJones.jpg)*Zach Jones* 
+![](https://i.ormos.uk/4f/9c/4f9c65ca92e3527674c33d0198b35c182dabb71c338af0f533af4f95c5e761b4.jpg)*Zach Jones* 
 
 **What's your name and where are you from?**
 
@@ -129,7 +129,7 @@ That seems about right.
 
 I've drawn so many lands with my white weenie. I'm playing 22 lands, I keep drawing eight each game!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/JamesDuong.jpg)*James Duong* 
+![](https://i.ormos.uk/00/44/0044a71c16c2853d9e5bea239ba00446d227863c09906525119314a5e3700886.jpg)*James Duong* 
 
 **What's your name and where are you from?**
 
@@ -165,7 +165,7 @@ Absolutely anyone who can play should play. You get meet such great people, hear
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Wily.jpg)*Willy Edel*
+![](https://i.ormos.uk/54/2c/542c0862068fe9a9b5102b1670ff7cc3736eb24d54a6f71cc794997a30003bad.jpg)*Willy Edel*
 
 Things started with a bang for these two competitors' first round, the tournament's fourth. On the one side was popular player and writer Tiago Chan, Europe's choice for the **Magic** Invitational. Squaring off against Tiago was Willy Edel, South America's pick for the **Magic** Invitational. As the competitors were shuffling, Tiago turned and explained to me the match wouldn't take long; "Willy always plays with the latest beatdown deck of the format". While I obviously couldn't take Tiago at his word, this time he was telling the truth. Chan's U/B/r control was against Edel's G/W/r nouveau beatdown. The players exchanged pleasantries in whatever language intersected between the two, but when it was go time, the competitors were all business.
 
@@ -184,7 +184,7 @@ Game 2: Edel looked at his initial seven and declared them "lovely", to which Ti
 
 However it was supposed to play out, Edel looked at his next six and gave a weak thumbs up. Tiago did have a new opportunity to throw his hand back, unusual, but again declared his keep, which made perfect sense. Both players started light on action, Willy with no green mana and Chan with only two lands. Tiago missed a beat and had to discard a [Mystical Teachings](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings), but bounced back a turn later with a land, [Shadowmage Infiltrator](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator). Willy grimaced at the Invitational card, or perhaps began figuring a better submission of his own. Either way, [Fiery Justice](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Justice) was a long way away for the mono-white seeming Brazilian.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Tiago.jpg)*Tiago Chan*
+![](https://i.ormos.uk/48/aa/48aa718acb0a7c7c33c5c5c7f8dadcd5f19030d0fcf2608d6d8253e38e9abd87.jpg)*Tiago Chan*
 
 In came Finkel, many times. Edel did find his green mana and began to lay threats, ending in the sideboarded [Heartwood Storyteller](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartwood+Storyteller) and [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). His board was looking better and he was getting damage in, but that Shadowmage was a very steep uphill affair. Willy clawed a bit of card advantage back with a slick move: A 3/4 [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) attacked into Tiago's Venser and facedown creature. Both of Tiago's creatures blocked, with the damaged morph turning into a copy of the 'Goyf. It looked like Edel's Tarmogyof would die and Tiago's would live, but Willy turned the tables with [Stonecloaker](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonecloaker), saving a creature on the way to the graveyard and shrinking a creature enough to go there. It was the perfect play, and in a parity situation it could easily have tipped the scales. Unfortunately for Edel, there was no parity here; Chan's card advantage steadily mounted. A [Damnation](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) took care of Edel's Shadowmage problems briefly, but Tiago was quick to replace him. A last ditch [Stormbind](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) from Willy was a slim opportunity, but Tiago reversed with a Take Poessession on the enchantment. With no chances left Edel had to lay down his cards and offer the hand. Chan had all the answers.
 
@@ -195,7 +195,7 @@ Chan-2
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/SliverQueen.jpg)*Sliver Queen*
+![](https://i.ormos.uk/4f/b1/4fb1dbae346f06270e86f80a06abe9332270c44c22460dda75067823c39e8714.jpg)*Sliver Queen*
 
 Stories had been circulating around the hall about one of the dealer tables having some very impressive pieces of card art. The rumors were true and I caught up with David "Hazer" Hayes, owner of the Black and Blue **Magic** table, to shed some light on how he came in possession of these unique pieces of art.
 
@@ -203,7 +203,7 @@ Stories had been circulating around the hall about one of the dealer tables havi
 
 This was a pet project of mine. I had this idea after reading an article about Ron Spencer doing these over-the-top art alterations. I contacted some of the more popular artists, including Ron Spencer, and asked if they were interested. Most were very excited by the challenge, and we got some great pieces. I really liked how this came out for the casual side, giving more emphasis on the art and artists than just card strength. It's fun to focus on a different aspect of the game. From a marketing side, it's also a nice hook to get people looking at the site. Actually that can be challenging sometimes, since these cards aren't actually for sale. I'm a dealer and buying and selling is what I do, but these are just a part of my private collection that I like to show around.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/EternalWitness.jpg)*Eternal Witness*
+![](https://i.ormos.uk/ab/f0/abf09f942fe567e25a9a32df25f3cf449dbf68e704a237d9e544f68234ae360b.jpg)*Eternal Witness*
 
 **So these are one of a kind?**
 
@@ -215,7 +215,7 @@ Matt Cavotta is really enthusiastic about a doing a Goblin Piledriver. Apparentl
 
 **What about the 3-D card? That's pretty rare to see around here.**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Flagstones.jpg)*Rob Alexander's Flagstones of Trokair*
+![](https://i.ormos.uk/01/b0/01b0939f684588a1a678098fdf54996d67706374ad2edd49402ded5b211fc03f.jpg)*Rob Alexander's Flagstones of Trokair*
 
 Yeah, that's the work of Master Ookuba. I met him in PT Yokohama. He was a cool guy, and I was blown away with his skill and craftsmanship and attention to detail. He has a policy that he never sells cards, and really doesn't like to do rares. But there was a charity auction happening on the site, and I made a big donation, and then he agreed to do it, on the promise I would never, ever sell it. I gave him all the cards, and it took him a good four hours. I of course was incredibly happy with the way it turned out.
 
@@ -223,7 +223,7 @@ Yeah, that's the work of Master Ookuba. I met him in PT Yokohama. He was a cool 
 
 Thank you! These cards can be found at [http://www.blackandbluemagic.com/gallery.html](http://www.blackandbluemagic.com/gallery.html)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/TradewindRider.jpg)*Tradewind Space Cowboy*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Morphling.jpg)*A singular Morphling*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/AdarkarValkyrieA.jpg)*3D Adarkar Valkyrie*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/AdarkarValkyrieB.jpg)  
+![](https://i.ormos.uk/c4/eb/c4eb1eeaf987693cf21b99f832b8a0c0fc1e81485a344a831e8c17da2f578b75.jpg)*Tradewind Space Cowboy*![](https://i.ormos.uk/08/01/08013b2d6606127dd249f40cfb7001d733a97ce270b366dae7c901f8a985326f.jpg)*A singular Morphling*![](https://i.ormos.uk/91/9a/919ac5e5a3512352c92637753c9b24162e214098231e78bb5b6c86c55c29e0b9.jpg)*3D Adarkar Valkyrie*![](https://i.ormos.uk/5d/65/5d65dc5596914515a97b838d8b785f3718c53a88cfa29e0c665138a67c2b82bb.jpg)  
 
 ## Saturday, Aug 25: 7:00 p.m. - Quick Questions
 
@@ -231,13 +231,13 @@ Thank you! These cards can be found at [http://www.blackandbluemagic.com/gallery
 
 ### What is your favorite creature type?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_harvey.jpg)*Eugene Harvey: "Elves"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_nakamura.jpg)*Shuhei Nakamura: "Rebels"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_cheon.jpg)*Paul Cheon: "Wizards"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_darosa.jpg)*Paulo Vitor Damo Da Rosa: "Wizards"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_levy.jpg)*Raphael Levy: "Humans"* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/QQ_coimbra.jpg)*Andre Coimbra: "Lhurgoyfs"*
+![](https://i.ormos.uk/de/2a/de2ad8a87b0b27a3e58f2860a140abbeffb3110d84fbf2d9cc4989127b9adac4.jpg)*Eugene Harvey: "Elves"* ![](https://i.ormos.uk/d5/ec/d5ec4dc09af6114f4790ac53653d6a69ba8040b3acf3864a4fa98198fdfaabed.jpg)*Shuhei Nakamura: "Rebels"* ![](https://i.ormos.uk/0c/8d/0c8db6fbe195650a5460a8a22fc922bf96579fe591e3c3420d78ceecf7729007.jpg)*Paul Cheon: "Wizards"* ![](https://i.ormos.uk/17/20/172086f2723810b61d70a9ec172bf4cf319722e98c515cffea535a99ded76067.jpg)*Paulo Vitor Damo Da Rosa: "Wizards"* ![](https://i.ormos.uk/b1/e6/b1e6b471d576c0671c9843180d08ebc475402e7049b016980ba4310ed72dcfb5.jpg)*Raphael Levy: "Humans"* ![](https://i.ormos.uk/b3/e7/b3e704e1ad9c60beb48a44b8dc6c6af739733514ef76626daa783f52924596f7.jpg)*Andre Coimbra: "Lhurgoyfs"*
 
 ## Saturday, Aug 25: 7:54 p.m. - Round 6: Olivier Ruel vs. Tomoharu Saito
 
 *by Eric Reasoner*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Tomoharu.jpg)*Tomoharu Saito*
+![](https://i.ormos.uk/49/d6/49d6b2e43b025397fbbc07ff3a339ef91521f7379c7dab89a0e3ce22131e16de.jpg)*Tomoharu Saito*
 
 Another Invitationalist battle! As the two players sat down, Ruel let tell how awful this match-up was for him. The creatures in Saito's G/W were just bigger and scarier than Ruel's R/G version. [Mogg War Marshal](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)s have a hard time dealing with [Call of the Herd](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) tokens and [Serra Avenger](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger)s.
 
@@ -257,7 +257,7 @@ Ruel: 0
 
 Ruel cut the [Keldon Marauders](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders) and a couple of [Mountain](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s for [Vesuva](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuva)s, Jaya Ballards and 1 [Greater Gargadon](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Olivier.jpg)*Olivier Ruel with his thinking cap*
+![](https://i.ormos.uk/d4/12/d4122aad74e6c1e1a0c205ee7a7eac6c8b234d25084d08e7e25eb787da3b92fb.jpg)*Olivier Ruel with his thinking cap*
 
 Game 2:  
  More face-slapping by Saito was all that the crowd heard from either player. It was all business now.
@@ -271,7 +271,7 @@ Ruel was in serious trouble at this point. Facing down larger and greater number
 Ruel: 1  
  Saito: 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Art.jpg)*Scariest goblin token \*ever\**
+![](https://i.ormos.uk/5d/a2/5da25fcacd2b3a815971ede60f6f1a7f0075d23afdb1e4329b5b6e0eeec89dd8.jpg)*Scariest goblin token \*ever\**
 
 Game 3:  
  The players had a mere 10 minutes to finish the last game, and with the creature stalls that can easily happen and Saito's glacial playing pace, both players felt the pressure of the clock. This game proved to be a lesson in mage slaughtering, with Ruel getting taken to school.
@@ -290,7 +290,7 @@ Ruel: 1
 
 *by Eric Reasoner*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Kenji.jpg)*Kenji Tsumura is probably not asleep*
+![](https://i.ormos.uk/ea/d8/ead869bbeea3c3dbb24b53c982c53c57abeeffae30ece9d15bb31f81953efaf6.jpg)*Kenji Tsumura is probably not asleep*
 
 Kenji has great hair.
 
@@ -311,7 +311,7 @@ Thompson: 1
 Game 2:  
  With Kenji on the play this game and Thompson taking a double mulligan, things looked bad for Minnesota's hero.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Study-1.jpg)*Gerry Thompson studies the board, and is studied as well*
+![](https://i.ormos.uk/dd/84/dd84e9e192f059645536d924c22956642ca6720b6bc615b3ac0035c2edf97dac.jpg)*Gerry Thompson studies the board, and is studied as well*
 
 And it was. Kenji came flying out of the gates with a grafted [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) into [Call of the Herd](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) with a [Haze of Rage](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haze+of+Rage) on the next turn to put Thompson very low, very early. A [Void](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) for 2 gave Gerry some game, but it was not to be as Kenji kept applying the hurt with more beats and a [Rift Bolt](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) to finish.
 
@@ -325,7 +325,7 @@ This game followed the familiar back and forth of aggro on control. Make a guy, 
 
 Eventually, hoping Thompson was out of answers, Kenji cast a [Summoner's Pact](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) for a large [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). No such luck. A [Void](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) for 2 removed the [Tarmogoyf](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) and revealed that Kenji had no more action than an [Uktabi Drake](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Buddy.jpg)*Kenji and Rich are the best of pals*
+![](https://i.ormos.uk/33/9c/339c52cfec7e688a54f5cf0a7e6f86aea418610c94e49e9023b9cd85c8b753fc.jpg)*Kenji and Rich are the best of pals*
 
 [Slaughter Pact](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact)s dealt with the next couple of creatures Kenji played, but all the while he was building up a flock of [Kher Keep](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kher+Keep) tokens. Finally it came time for them to hit. With an elephant token and 4 kobold tokens on the board, Kenji flashbacked [Call of the Herd](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) then played [Haze of Rage](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haze+of+Rage) with buyback and sent them all in. Yet another [Slaughter Pact](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) removed the elephant, with the remaining putting Thompson on 4. But a Tendrils brought him out of the danger zone and he was free to search up a Hellkite with [Mystical Teachings](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings). Kenji kept putting up *token* resistance, but all it took was a few hits from the Hellkite to end the match in Thompson's favor.
 
@@ -362,7 +362,7 @@ Paulo - 1, Eugene - 0
 
 Meanwhile, Rich Hoaen was diving into the red zone on Kenji's board. Watch out Gerry!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Harvey.jpg)*Eugene Harvey checks the sideboard*
+![](https://i.ormos.uk/ad/06/ad06ef4dd987b9b0ca0746e97b82909d6b8083d568e5d8fc9945a8cfab4b2739.jpg)*Eugene Harvey checks the sideboard*
 
 Game 2:  
  Both players again kept their opening hand, and now came Eugene's turn to accelerate with [Prismatic Lens](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens), while Paulo just had land. Eugene cast a [Shadowmage Infiltrator](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator), quickly matched by Paulo's own. An Urborg-powered Tendrils from Eugene took out Paulo's Finkel, allowing one hit from Eugene's. Paulo found an answer with a [Mystical Teachings](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) for [Strangling Soot](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) at the end of the turn.
@@ -397,7 +397,7 @@ Paulo advanced to round 8 with 19 points! How the Teachings mirror finished befo
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Murray.jpg)*Murray 'The Mauler' Evans*
+![](https://i.ormos.uk/30/52/3052d3e3a7bf3407f53a69f7aef8d6520b7bd8930eca9047e549fe458f81a79a.jpg)*Murray 'The Mauler' Evans*
 
 Both players entered this round with a loss and a draw, needing to win out to enter the rarefield territory of top 64. The players discussed their positioning and pro player cards for a bit, but most of the attention was taking by the feature match one over, Ben Rubin against Casey McCarrel. The Casey/Ben match seemed to draw a lot of buzz from the spectators, at least the more GP-prolific ones.
 
@@ -418,7 +418,7 @@ Levy: 1
 
 While the players were sideboarding, McCarrel and Rubin came back with some Tenth Edition boosters. Deciding that the feature match space was theirs until the end of the round, they began a one-on-one 10e draft on the gaming floor. Spectators were split between the two drafters and the two block players, which probably has significance somehow.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Time.jpg)*Time is on my side…*
+![](https://i.ormos.uk/d4/22/d42239deb8d28b732f2ef54fde620cfc41c5c0f6b02fe202cd58627cf20daed6.jpg)*Time is on my side…*
 
 McCarrel: "Oooh, black borders!"
 
@@ -428,7 +428,7 @@ Game 2: This time it was Raphael's turn to spin down to six, while the Mauler wa
 
 At this point the game looked all but over. Murray was at a robust 13, his hand full of countermagic and removal. Levy had exactly one card in hand, and while his Gargadons only had two counters apiece, they'd have a tough time getting through Teferi's mystic effect on the rules of the game. Onto to Game 3, right?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Smolder.jpg)*Raphael Levy smolders for the camera*
+![](https://i.ormos.uk/94/80/948081ce14cfd9415041962e7a4b78156068de34dfd54bada38cf310a1f86eee.jpg)*Raphael Levy smolders for the camera*
 
 Not so fast. Let's ask a question: If you had a smoke bomb that gave you a few minutes to steal whatever you wanted, what would you grab? Money? Cheesecake? Well if you're smart, you'd take the watch that lets you're freeze time. With that kind of window, you could execute all kinds of nefarious plots.
 
@@ -641,20 +641,20 @@ Levy: 2
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Kurihara.jpg)*Shingou Kurihara*
+![](https://i.ormos.uk/95/f1/95f18f445e5abf23cf6eef2e6761b225021a082a2ec6b779ca0f795b9d92219b.jpg)*Shingou Kurihara*
 
 After a very long day, interspersed with delays, [Delay](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay), and intensity, we've reached the finale for one competitor. The winner of this match continues on to six more rounds in day two, while the loser must contend with sleeping in and drafting, as he sees fit.
 
 Moreno came to the tournament with a new concoction piloted by a few other members of his test group: a [Rites of Flourishing](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing) deck. Personally, I felt [Rites of Flourishing](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing)'s best use was to be cast when you had to get a doctor's appointment, but clearly Moreno's brain trust felt otherwise. With Rites in play, they're able to cast and recast [Walk the Aeons](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Walk+the+Aeons), to obviously solid effect. Opposite Moreno was Shingou Kurihara, flying in from Japan, packing an exceptionally controlling U/B deck. Neither player was much for chatter, but pleasantries were exchanged before this final round.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Chronicler.jpg)*Aeon Chronicler versus the enchantments*
+![](https://i.ormos.uk/7d/0f/7d0f5820df555d5b2af6550cbc9161d2e13e6b7e2f5a27df3b27430f5447a514.jpg)*Aeon Chronicler versus the enchantments*
 
 Game 1: Both players started with accelerants, Kurihara with a Lens and Moreno with the trademark [Rites of Flourishing](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Flourishing). Kurihara had to pick up and read the green enchantment, bringing a small smile to Moreno's face. Kurihara shrugged and used his double mana to find and suspend [Aeon Chronicler](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) for one. You might think [Maro](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) trumps [Howling Mine](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine), and you'd be right. Moreno put together his hand and mana as best as possible, ending in a protected [Stormbind](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind). Yet Chronicler was getting awfully big, awfully fast. In two swift hits Moreno was down to seven, and was forced to throw a bunch of cards at the Avatar (my favorite creature type!). The game ground to a standstill for a few turns, or as much as a game with symmetrical double card draws and double land lays can. [Urza's Factory](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Factory) was doing good work for both players. Eventually Kurihara made his move, playing Teferi with plenty of backup. [Cancel](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)s and [Delay](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay)s pushed the legend through. Teferi managed to live through [Stormbind](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind)'s inaction, Moreno more interested in hoarding cards for a later damage push. It was not to be, as Kurihara spent the end of the next turn flashing out [Triskelavus](https://web.archive.org/web/20070826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus). Still at a low life from the early beats, Moreno had to concede Game 1.
 
 Kurihara: 1  
  Moreno: 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsf07/Moreno.jpg)*Billy Moreno kept his cool, but his deck didn't cooperate*
+![](https://i.ormos.uk/12/cb/12cb09fd9876e46f962389d90952953dd408077076d73eb78c03178e7a962193.jpg)*Billy Moreno kept his cool, but his deck didn't cooperate*
 
 Billy explained that while the standard Teachings matchup was tough but beatable, the version Kurihara was packing with extra countermagic was brutal. Hopefully Moreno's sideboard addressed the issue.
 

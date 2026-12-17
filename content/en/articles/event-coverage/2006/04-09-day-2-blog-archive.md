@@ -91,7 +91,7 @@ render_recovery:
 
 Yesterday was an odd one here in Hamamatsu. The Top 32 of a Grand Prix here usually reads like a who's who of Japanese Magic, which in the last year also reads like who's who at the Pro Tour. The pros *always* seem to succeed here, which is what made yesterday's results so shocking. Out of the teams to watch that we listed yesterday, only Itaru Ishida and Akira Asahara could be considered household names, while virtually every other Japanese star was left sitting on the sidelines for Day 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/maki.jpg)*The Face is clearly awesome.*
+![](https://i.ormos.uk/b3/f0/b3f0eff58825d47e567844f7f0ef4e1c130fc51acdca1058be4bb8e3b948308d.jpg)*The Face is clearly awesome.*
 
 I asked both coverage reporters and players what they thought of yesterday's results, and heard a variety of theories about why things went down the way they did. Noted Japanese Coverage Reporter Koichiro "The Face" Maki said that he thought the format was a little luck-based in that the chances of getting bad matchups dramatically increase in the Team Constructed format. Also, the deck structure of unified Constructed means that a lot of the fine-tuning that Japanese pros normally get out of formats disappears due to card pool constraints, leaving decks slightly crippled and unable to do as much to fix bad matchups as they normally would.
 
@@ -121,7 +121,7 @@ Seat A: Taiga Watanabe (B/W Husk) v. Takuya Oosawa (Zoo)
  Seat B: Hidehisa Taniguchi (Zoo) v. Ryou Ogura (Orzhov Aggro)  
  Seat C: Kazuki Kurashima (U/R [Wildfire](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)) v. Itaru Ishida (U/R [Magnivore](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) with [Ebony Owl Netsuke](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke))
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/r8_ishida.jpg)*Itaru Ishida*
+![](https://i.ormos.uk/70/82/7082bca0f4b9ed830eb8d1e2fedf8d69634a11b21caeb1f7f4527fab201b5a8f.jpg)*Itaru Ishida*
 
 In a battle of undefeated teams, Limit Break brought more experience to the table than Paper Addiction. But they forgot to bring a deck. Takuya Oosawa came to the table and made a frantic search of his deck. He apologized to the judges and dashed back to his hotel room, returning just in time with one minute to spare. He gladly took the game loss.
 
@@ -133,7 +133,7 @@ Both players checked in with their teammates. Oosawa had a handful of burn to pl
 
 "Yeah, this should go much more smoothly this time." Ishida sideboarded in several copies of [Sowing Salt](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sowing+Salt), [Shattering Spree](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Spree), and [Thoughts of Ruin](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughts+of+Ruin) to focus his attack on Kurashima's lands. His plans came to fruition. Ishida's [Annex](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex)es and land kill kept Kurashima from stabilizing. Kurashima had a few moments where he thought his Keiga could stay on the table, but Itaru used [Eye of Nowhere](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) and [Wildfire](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) to banish the Dragon. [Shattering Spree](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Spree) cleared away two [Izzet Signet](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet)s, and another [Wildfire](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) set up Ishida's lethal [Magnivore](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/r8_kurashima.jpg)*Kazuki Kurashima*
+![](https://i.ormos.uk/c3/c8/c3c8d257c8bcd6ec3b37dd198063fe50b334cd57f26b5b92b4e93211a489de4f.jpg)*Kazuki Kurashima*
 
 1-1 Kurashima - Ishida
 
@@ -430,7 +430,7 @@ A normal metagame breakdown is kind of an odd thing to do in this format because
 
 ## Sunday, April 9: 2:09 p.m. - Round 10 Feature Match - Limit Break v. Dirty Nurse
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/dirtynurse.jpg)*Dirty Nurse*
+![](https://i.ormos.uk/3f/9e/3f9eacf8e1043ea387b295610616a554e1d7133ca8c81456af68ee5a3fc01c99.jpg)*Dirty Nurse*
 
 A - Takuya Oosawa (Zoo) v. Oliver Oks (Ghost Dad)  
  B - Ryou Ogura (Orzhov Descent) v. Jun Minato (Heartbeat)  
@@ -443,7 +443,7 @@ Australian Oliver Oks has been working in Japan and playing the best Magic of hi
 
 Oosawa swapped out [Volcanic Hammer](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer), [Savannah Lions](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions), and Isamaru for larger fare. [Selesnya Guildmage](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)s, [Loxodon Hierarch](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)s, and [Glare of Subdual](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) transformed his deck into one that resembled Katsuhiro Mori's at Worlds 2005, with a touch of burn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/r10limitb.jpg)*Limit Break*
+![](https://i.ormos.uk/c9/96/c9961a10bc4c95deacb45ea443531d162fc6cb36044b71f24c11e9746eaddca4.jpg)*Limit Break*
 
 Oliver did his best to stabilize his position in the second game, but Oosawa's [Glare of Subdual](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) and [Selesnya Guildmage](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)s forced the Australian to expend all his removal. He managed to clear the board once with Orzhoff Pontiff, [Plagued Rusalka](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka), and an Isamaru, but [Dark Confidant](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)s kept eating into his life total. He dropped the ball with a critical error, sacrificing an unwanted Bob Maher to a [Plagued Rusalka](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) instead of keeping himself out of [Char](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) range. Bob's demands were too great, and Oosawa stole a win.
 
@@ -533,7 +533,7 @@ Seat A: Masaki Yokoi vs. Kotatsu Saito
  Seat B: Kentaro Nonaka vs. Takahiro Katayama  
  Seat C: Norihito Nishimura vs. Yusuke Tanii
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)
 
 This is it - one of these teams is going to the Top 4, while the other is going home (and to be fair, probably to [Char](https://web.archive.org/web/20060409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)leston as well). It's a battle to the death with fame, glory, and hot Magic groupies on the line - let's see how it plays out.
 

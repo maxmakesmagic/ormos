@@ -53,7 +53,7 @@ render_recovery:
 ---
 Taylor Parnell has been to two Pro Tours previously, but is not a name that you would associate with anything Magical prior to this weekend. Now though, he can be recognized as the creator of one of the unique decks at GP: Orlando, a deck he designed named D.C. Green. We sat down with him to figure out why he chose this deck and how a relative unknown managed to take a little time out of his vacation to pilot it to a top 4 finish on the weekend.
 
-![Greater Harvester](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Harvester)
+![Greater Harvester](https://i.ormos.uk/70/14/7014a63213e4cfed810e361700d2892b6f50844ddcffe9ab7bfb42750471b9ce.jpg)
 
 **Sideboard:** Where'd deck come from?  
 **Taylor Parnell:** I made it all by myself. We actually have another version that is also very good, but it runs more black so that it can play spells like [Greater Harvester](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester).

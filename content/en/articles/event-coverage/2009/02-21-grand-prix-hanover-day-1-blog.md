@@ -372,7 +372,7 @@ The first of these is [Brooding Saurian](https://web.archive.org/web/20090221000
 
 Tobi Henke has already tracked down another Coldsnap rare that is doing the rounds – [Haakon, Stromgald Scourge](https://web.archive.org/web/20090221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge). The number of synergies going on in that Loam deck variant are so expansive that we'll have a full write up later, but rest assured it is pretty exciting.
 
-![Brooding Saurian](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brooding+Saurian)
+![Brooding Saurian](https://i.ormos.uk/f5/87/f587af66358854c8bae2ee5fb39ab9f904e22639ca873463b403b6b586a828ee.jpg)
 
 Another notable at this point is [Proclamation of Rebirth](https://web.archive.org/web/20090221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) getting wider outings than just in mono-white control. There are some more zoo like decks that are trying it out as a long game threat if they can't quite get in the damage they need early.
 

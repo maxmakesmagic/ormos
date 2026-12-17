@@ -44,7 +44,7 @@ archive_source:
   sha256: 0b6480fd82731a60227578288e810aeec6d8b9cbb52c732f0256b9506d19374c
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qfstoll.jpg)
+![](https://i.ormos.uk/3e/dc/3edc33ea90e1af08b70ea3e5d1d9977991be81d4ce93f1f1ff20c1f790c0986a.jpg)
 
 *Kyle Stoll*
 
@@ -64,7 +64,7 @@ Kyle Stoll 0 – 1 Gerard Fabiano
 
 ### Game 2
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qffabiano.jpg)
+![](https://i.ormos.uk/02/96/0296ff210fa33fa5f471d9b3ca2f181771d11a029fdf95dd59f7d138b931e54d.jpg)
 
 *Gerard Fabiano*
 

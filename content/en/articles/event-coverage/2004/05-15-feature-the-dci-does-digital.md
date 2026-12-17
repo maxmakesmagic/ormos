@@ -44,7 +44,7 @@ archive_source:
   sha256: a13ae99258029a3e36dc5ea8d25fea4eda2648a465afa2b03bd3c759531c0ed9
 render_recovery: []
 ---
-![Get her digits, dawg!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/feat4_2.jpg)
+![Get her digits, dawg!](https://i.ormos.uk/43/a0/43a034590d9918fa8e52eef87cce74b65fe5d6ce8b0cda1b1007fdffaae1ec65.jpg)
 
 The word "technology" gets tossed around quite a bit in these circles, and it usually refers to advancements in deck building within a metagame. Not this time; this article deals with an actual technological advance that impacts players here at the Pro Tour.
 
@@ -56,7 +56,7 @@ The service, still in "trial mode," had a few glitches on Day 1, "…but now it 
 
 Any player that has braved the waters of large-scale Magic tournaments can relate to the discomfort of being swept up in a throng of players crammed around the standings board each round to see where they should be sitting. The text-message service alleviates that problem, allowing users to find their opponents quickly and easily without going near the stampede.
 
-![We don't make your cellphone, we make your cellphone better.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/feat4_1.jpg)
+![We don't make your cellphone, we make your cellphone better.](https://i.ormos.uk/cf/0f/cf0f203c34acf3269ee7c39f8e7d3e53e1d4716bbc8f38413f1be53aaa5fc4bd.jpg)
 
 OP Data Systems Manager Didier Monin, here at the Pro Tour as the official scorekeeper, cautions that the text messaging service is still being tested. It stopped working yesterday because the system couldn't recognize a special character in a European player's name (he believes it was a 'Z' with little eyebrows). The service also only works for cell phone providers in the US and parts of Canada, but research is being done regarding bringing it to European and Japanese players as well.
 

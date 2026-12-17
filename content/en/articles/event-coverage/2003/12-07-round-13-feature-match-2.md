@@ -87,7 +87,7 @@ With that, Antonino played a first turn Aether Spellbomb, a second turn Myr, a t
 Antonino: "I don't remember if you have [Regress](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regress) or not."  
  Ruud: "I probably do. Or I'm trying to bluff my way around your Warhammer."
 
-![Frogmite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogmite)
+![Frogmite](https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg)
 
 Either way, the Italian decided his best options was playing his fifth creature and sit back. Ruud did have Regress and he used on Hemanite Golem.
 

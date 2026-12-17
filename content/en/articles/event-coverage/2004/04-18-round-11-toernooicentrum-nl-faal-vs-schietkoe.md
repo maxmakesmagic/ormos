@@ -44,7 +44,7 @@ archive_source:
   sha256: ccc2bac7bf503324835c76b82ea10eebe1f6bad8de4d5553d19c36eafdf4ab14
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fm10_1.jpg)
+![](https://i.ormos.uk/34/35/3435ba5725587306aad8733199d1596b5d794614dafb8cf93005c45cecc285dd.jpg)
 
 The Dutch rampage at Grand Prix Bochum continues. Yesterday these two teams slugged it out in the last round to see who would go into day two as tournament leaders. Schietkoe were victorious that time and now it was time for a rematch. The winner would book a place in the top 4, the loser would have a second chance in the next round.
 
@@ -80,7 +80,7 @@ As I said earlier, a typical Bram deck.
 
 Over on the other table Stijn Cornelissen won his match 2-0 to give Schietkoe a 1-0 lead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fm10_2.jpg)
+![](https://i.ormos.uk/4a/c7/4ac721202bd0d4bbce4b9bf2d8e57c78b3b09128795b8439c85258b949110192.jpg)
 
 Van de Logt summoned a [Loxodon Mystic](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic) and when Snepvangers killed it with an [Essence Drain](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) he packed up deciding enough insanity was enough.
 

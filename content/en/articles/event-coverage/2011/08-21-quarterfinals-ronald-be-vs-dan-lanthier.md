@@ -48,7 +48,7 @@ Be had to ship his opening hand, and Lanthier did the same. Their sixes were acc
 
 Be started by fetching a mountain. Lanthier fetched island, and began sculpting his hand with [Preordain](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), denying both cards. Be fetched again on turn two and played [Immolating Souleater](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immolating+Souleater). Lanthier played [Halimar Depths](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halimar+Depths) and passed. Be hit with Souleater, pumping thrice with his mana, and then spending a further twelve life. Lanthier calmly showed him a backbreaking [Twisted Image](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/qfbe.jpg)
+![](https://i.ormos.uk/06/cc/06cce2711f907f4943974c332dfd2cc5b67dd57d35c0923d09497e72152dc13f.jpg)
 
 *Dan Lanthier*
 
@@ -62,7 +62,7 @@ This game Be started off right, with [Goblin](https://web.archive.org/web/201108
 
 Be swung in, and after Lanthier blocked, he cast [Lightning Bolt](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Lanthier tried to save with [Mutagenic Growth](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth), but Be had a second Bolt, killing the [Spellskite](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and saving his Guide. Lanthier played out a [Shrine of Piercing Vision](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Piercing+Vision). Be dropped another Peaks, and though the Guide gave Lanthier an [Arid Mesa](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa), he was already down to eight.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/qflanthier.jpg)
+![](https://i.ormos.uk/c4/c0/c4c0b852aa987c30cf4c3abff441efe2439a8b9377c0515c7311e07b9ee32cfd.jpg)
 
 *Ronald Be*
 

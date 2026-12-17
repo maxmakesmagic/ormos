@@ -48,7 +48,7 @@ Conventional draft wisdom states to never counter-draft. It just doesn't make se
 
 Thumbs down means one thing: take one for the team. Look, it is [Yosei, the Morning Star](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star) and your teammate who is about to draft isn't playing white -- give Yosei the thumbs down and you won't have to worry about playing against Yosei, either. Shermans March did just that as Jon Sonne proudly showed off the white dragon in his sideboard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f_thumb.jpg)*Get to know this sign.*
+![](https://i.ormos.uk/1d/5d/1d5dbf2a826ae204c6b583541f5f26a10c42f3ee6dcf074b3a9bf93826fde5a8.jpg)*Get to know this sign.*
 
 In regular Booster Draft, you have a potential of seven different opponents while in Team Rochester Draft you know exactly who you will be playing. This fundamental difference is why so many players hate-draft in Team Rochester.
 
@@ -58,7 +58,7 @@ Gabe Walls had a whole handful of cards that he had counter-drafted from his opp
 
 Osyp Lebedowicz's team, NFC, probably needs to use the thumbs down signal more than any other team in the room. When I sat down at their table, I couldn't get a word in. The "chatter" between Lebedowicz and teammates Gerard Fabiano and John Fiorillo went on non-stop. Of course, the only way to communicate to these three is through signals.
 
-![Consuming Vortex](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consuming+Vortex)
+![Consuming Vortex](https://i.ormos.uk/65/4b/654b35d2069b7a9e5433259e2a33d6d8cbe15a2f965d68c4fc28e895628ca0b7.jpg)
 
 Grand Prix-winning Thaaaat's Me, with Bill Stead, Chris Fennell, and Chris Gandy, didn't even draft blue at all. Instead they hate-drafted a few of the critical blue cards in the draft and played four colors. They picked up a [Consuming Vortex](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) and a [Genju of the Falls](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls), but aside from that let their opponents take all the other blue cards.
 

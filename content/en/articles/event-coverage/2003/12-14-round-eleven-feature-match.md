@@ -57,7 +57,7 @@ His opponent was a local player and former JSS standout Blake Quelle. Blake has 
 
 ### Game 1
 
-![Phyrexian Negator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Negator)
+![Phyrexian Negator](https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg)
 
 Neither player had a die and when they flipped Blake announced, "Tails never fails!"
 
@@ -85,7 +85,7 @@ That was fine with Blake who was content to beat with Village. He did just that 
 
 Blake got in a quick plug, "What's going on here? Some shuffling and some cutting dot com?"
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 Brian played a Scepter and Imprinted [Fire](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) on it. Blake was ready with an Uktabi but it was countered. Blake was ready with another one and played it and it resolved. "That seems like a good plan." Brian Tutored during Blake's EOT for [Fact or Fiction](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction).
 

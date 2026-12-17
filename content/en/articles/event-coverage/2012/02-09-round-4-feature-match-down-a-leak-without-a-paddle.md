@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
 
   
 [Willy Edel  
@@ -66,7 +66,7 @@ Matthew Costa
 Paulo Vitor Damo da Rosa  
 (Wolf Run Ramp)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_5)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_5)
 
   
 [Andre Mueller  
@@ -83,7 +83,7 @@ Going into the fourth round, Matthew Costa face a tough opponent in the form of 
 
 PV, the Brazilian representative from ChannelFireball, is on an extended holiday in the USA, playing Magic around schoolwork, and by most accounts had a good year in 2011 also. With a Top 8 finish at Worlds and a win at Grand Prix Singapore, he couldn't complain, especially when 2012 had already seen him spend a couple of weeks in Hawaii testing for this event.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptdka12/r4_costa_vs_pv.jpg)
+![](https://i.ormos.uk/cd/87/cd876f253b9a08942723af9f4ff4defe195f1a13970cfbd4ed34112a36099fed.jpg)
 
 *Both Matthew Costa and Paulo Vitor Damo da Rosa had successful showings last year, and both are looking to improve on that in 2012.*
 
@@ -101,7 +101,7 @@ Costa played an [Invisible Stalker](https://web.archive.org/web/20120209000000/h
 
 PV thought for a little before his next play. Rather than bringing the [Inferno Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) back out, he cast an [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime), meaning he had enough mana to pay for [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), while still having mana up to activate an [Inkmoth Nexus](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) should he need to block an Angel token. It was a smart play from the Brazilian, as Costa did indeed have a [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) to tap him down low.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r4_costa.jpg)
+![](https://i.ormos.uk/af/56/af56faf3c0179e31fe2994316fef53dd2ed4accf6432a15a7c0198358eca01a9.jpg)
 
 *Matthew Costa lays down some [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) traps for his Brazilian opponent.* 
 
@@ -115,7 +115,7 @@ PV was on the play, and saw the same start from Costa as in game one – a [Gita
 
 From here, PV's early plays were fairly scripted. He used [Sphere of the Suns](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns) to power out an early [Thrun](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun), but soon lost it to [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image) copying the legend. An [Invisible Stalker](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) from Costa joined the game early, while PV played out a [Huntmaster of the Fells](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) just as soon as he had enough lands in play to be safe from [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r4_pv.jpg)
+![](https://i.ormos.uk/71/f9/71f98b9a244f57ae7a987875fa707aeb8a210899487759828dcc8dc74379c793.jpg)
 
 *PV plays around leaks, rendering the soft counterspell with far less for his opponent.* 
 

@@ -56,7 +56,7 @@ vs.
 Luis Scott-Vargas  
 (Cube Draft)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm2)
 
   
 [Martin Juza  
@@ -74,7 +74,7 @@ Inspired by the dominance of team ChannelFireball, a contingent of Canadian play
 
 Despite only working together seriously for a few months, their efforts are already paying off in a serious way as Pascal Maynard has made multiple Grand Prix Top 8s and, most notably, Hayne was able to win Pro Tour *Avacyn Restored*.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/round%201_hayne_lsv.jpg)
+![](https://i.ormos.uk/fa/8c/fa8c328c93ea7d0f4374b2ef4e5cb0e0c30daec76d6271552756f1415e275138.jpg)
 
 *On one side, the winner of Pro Tour *Avacyn Restored*. On the other side, one of the most consistent players in the game and a member of Team ChannelFireball. Who will come out on top in the first round of the *Magic* Players Championship?* 
 
@@ -90,7 +90,7 @@ LSV won the roll, and both players began with a mulligan.
 
 Hayne opened on [Joraga Treespeaker](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker), followed by [Survival of the Fittest](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest), while LSV spent his first few turns casting an [Ankh of Mishra](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ankh+of+Mishra) and using a Char to kill off the [Joraga Treespeaker](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker). When Hayne cast a [Recurring Nightmare](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare) (to go along with his [Survival of the Fittest](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest)) on his third turn, LSV knew that he wouldn't have much time to burn out his foe.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/round1_lsv.jpg)
+![](https://i.ormos.uk/b6/f0/b6f0db7707ae841fbfe77e75bb1c6b007e02eb0f69513aa2f9944781554fa25f.jpg)
 
 *LSV started off behind, and was in dire need of outracing* 
 
@@ -108,7 +108,7 @@ LSV threatened to put Hayne away quickly with a [Tin Street Hooligan](https://we
 
 [Grim Lavamancer](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer), [Genju of the Spires](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Spires), and [Teetering Peaks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teetering+Peaks) allowed LSV to punch through a bunch of damage, but Hayne (unsurprisingly) used his [Recurring Nightmare](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare) to turn his [Treetop Village](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) into [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) and buy himself a bit more time.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/round1_hayne.jpg)
+![](https://i.ormos.uk/6a/b9/6ab97dc30e2221c69042134264e566f2566f9558a9d47841977ea6bbf46a1037.jpg)
 
 *[Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) is often the [Recurring Nightmare](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare) for any mono-red player.* 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 9ba88f764a40b2a7240bb946374a35d5948833d943fbaef7183b65c4267f77eb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm13_1.jpg)
+![](https://i.ormos.uk/66/21/66214d281c77e9b48ba86ee41c7de6e3a6a24d067c794b420590c79dc2e14c33.jpg)
 
 Rene Kraft is a German player who's found success on the GP circuit in recent times, just missing out on taking the title back in Birmingham earlier this year. Bernardo da Costa Cabral is one of the host nation's finest and came close to a GP title himself before falling to the Juggernaut in Madrid at the start of the year.
 
@@ -76,7 +76,7 @@ A second [Wood Elves](https://web.archive.org/web/20040530000000/https://gathere
 
 Da Costa Cabral found a second island, but had no [Bribery](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery). Not that it mattered, Kraft had the Colossus and even after casting the enormous monster still had mana to replay some [Wood Elves](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm13_2.jpg)
+![](https://i.ormos.uk/7b/27/7b275da03938f13abade096ae916a897ffe5ea00be4f4c02f7cadec0e6add5d1.jpg)
 
 Unconcerned Bernardo cycled Decree for 3 soldiers and removed the Colossus from the game with a [Duplicant](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant). Sometimes indestructible just isn't quite enough. This did leave Bernado effectively tapped out. Kraft dropped a [Vernal Bloom](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Bloom) to double his already ludicrous mana and then cast an entwined [Tooth and Nail](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) to fetch Kamahl and a [Triskelion](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion). Three of Bernado's plains found themselves "up against the wall." A [Viridian Shaman](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) for the [Duplicant](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) topped off a fairly ridiculous turn.
 

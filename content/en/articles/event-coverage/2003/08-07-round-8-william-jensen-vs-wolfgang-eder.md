@@ -44,7 +44,7 @@ archive_source:
   sha256: d1d25f20175623c5c1aff97e9ed1df6c8546bf484a061dd9bbc6e3880fdcbb13
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a826.jpg)
+![](https://i.ormos.uk/9a/55/9a5535e563dd87ec04df6cdc5d178aa3684ee9335acf6711545e662223c81d82.jpg)
 
 William Jensen is considered one of the elite drafters in the world. Ask any Pro to make a short list of the drafters they would want by their side for a team draft and William Jensen is likely to be the most common selection.
 
@@ -76,7 +76,7 @@ Eder played the Smokespew but Jensen had a [Shock](https://web.archive.org/web/2
 
 Eder regrouped with a Polluter—if he could get out ahead of Huey he had the Decree in hand—and Jensen frustrated him with [Elvish Aberration](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Aberration). Jensen chose not to block and Eder added a grey [Embalmed Brawler](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embalmed+Brawler) to the board. The elf mutant got in for four and a [Treespring Lorian](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) was assigned to watch the gate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a825.jpg)
+![](https://i.ormos.uk/81/59/8159af18da6a1884c7a5e3006bfa6406aa930b9d7442995cef2b155b7a09f9df.jpg)
 
 [Magma Sliver](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver) and [Severed Legion](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion) came down around a null turn from Huey. Jensen played a [Wirewood Symbiote](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) and was able to attack with the mutant then bounced and replays it. 
 

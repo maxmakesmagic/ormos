@@ -52,7 +52,7 @@ This round featured two players who were doing very well so far at this year's N
 
 "Yeah, the guy to my left in the draft apparently hadn't drafted the format before. I just kept shipping him all the black goods and they somehow ended up in your deck," Osyp sighed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/fm7_osyp.jpg)*You can't always believe Osyp's eyes*
+![](https://i.ormos.uk/4d/ab/4dabf27710fe991700163eaeff05cd1f475fbd7da0783f11fa0ce5d449240aee.jpg)*You can't always believe Osyp's eyes*
 
 ### Game 1
 
@@ -68,7 +68,7 @@ After Osyp [Careful Consideration](https://web.archive.org/web/20070727000000/ht
 
 During Osyp's next attack, though, Jacob was able to swing things in his favor. A [Death Rattle](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Rattle) killed Osyp's Malach, and that left Osyp with a board that was at parity to Jacob. Factor in the fact that Jacob actually had a hand, and things were starting to look up. Both players played matching [Lucent Liminid](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid)s, but Jacob, with his higher card count, was able to continue adding threats to the board in the form of a [Spitting Sliver](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Sliver) and a [Sinew Sliver](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinew+Sliver). Osyp found another random dork in [Spiketail Drakeling](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling), but he was still just working with the top of his deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/fm7_jacob.jpg)*A smiling Michael Jacob, probably caused by some Death Rattling goodness.*
+![](https://i.ormos.uk/1a/c0/1ac0ae201680aaaeb3fbcb38681dfa56e1e7f9c7088db3cd4a02ef2dee364da7.jpg)*A smiling Michael Jacob, probably caused by some Death Rattling goodness.*
 
 With the board now in his favor, Jacob began the arduous task of taking Osyp down by sending his [Stonecloaker](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonecloaker) into enemy territory. A turn later and the Liminids met mutual demise. The following turn, Jacob took the board completely over by sending his team into the red zone. Osyp blocked the [Stonecloaker](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonecloaker) with his flier and the [Sinew Sliver](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sinew+Sliver) with his en-Kor. When Osyp went to redirect the first strike damage, Jacob had another [Death Rattle](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Rattle) to effectively kill Osyp's whole team. When Jacob dropped his [Sacred Mesa](https://web.archive.org/web/20070727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa) on the table, Osyp packed it in.
 

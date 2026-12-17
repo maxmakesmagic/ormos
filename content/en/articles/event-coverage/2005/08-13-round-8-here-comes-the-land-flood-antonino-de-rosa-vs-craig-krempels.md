@@ -60,7 +60,7 @@ While shuffling up, De Rosa decided to lend some encouragement to Neil Reeves si
 
 De Rosa led off Game 2 with [Blinding Powder](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Powder) and [Kabuto Moth](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth), while Krempels played [Nikko-Onna](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nikko-Onna) and [Mothrider Samurai](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai). [Kitsune Loreweaver](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Loreweaver) from De Rosa further gummed up the board and it looked like the two white decks would once again stalemate. Just like last game though, Krempels eventually stopped playing spells while he kept laying lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm8_derosa.jpg)*De Rosa continued his undefeated ways.*
+![](https://i.ormos.uk/75/c6/75c697992196f4318b4dabbc41ccd5c1f58efed7b1ebc1066024de16b5d088db.jpg)*De Rosa continued his undefeated ways.*
 
 "Just wait for that dragon to show up..." said Krempels.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
 
   
 [Rich Hoaen  
@@ -66,7 +66,7 @@ Brian Kibler
 Steven O'Mahoney Schwartz  
 (Mono Red)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
 
   
 [Raphael Levy  
@@ -79,7 +79,7 @@ Steven O'Mahoney Schwartz
 
 Coming into the fourth round at 3-0, 2011 Hall of Fame inductee Steve O'Mahoney-Schwartz was paired with 2010 inductee Brian Kibler. It was no surprise they were quickly ushered into the feature match area.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r4_kibler_vs_oms.jpg)
+![](https://i.ormos.uk/ae/70/ae70297e3af1f0f0e6cbc8d452e871cd1dc875db90d3aa4a49b33599bc1f3433.jpg)
 
 *Two Hall of Famers makes for one excellent feature match!* 
 
@@ -93,7 +93,7 @@ The game began with a [Mountain](https://web.archive.org/web/20111117000000/http
 
 With the opening formalities out of the way, both players made bids for the mid-game. OMS went for the skies with a [Chandra's Phoenix](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix), and the ground with a [Stormblood Berserker](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker), while Kibler summoned a [Glint Hawk Idol](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol), and a metal-crafty [Etched Champion](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r4_kibler.jpg)
+![](https://i.ormos.uk/25/6d/256d5e8c74034ae1202b5c72b3920e1ec3957b2c822bb9c53b084ba8898aeb10.jpg)
 
 *Brian Kibler lays some beats down with his [Etched Champion](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion)s.* 
 
@@ -115,7 +115,7 @@ Both players kept their opening hands in game two, but Kibler's draw was much le
 
 OMS got aggressive with a pair of [Chandra's Phoenix](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix)es, dropping Kibler to 15, before he [Dispatch](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch)ed them both, and again summoned an [Etched Champion](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion). Creatures continued to trade on both sides of the table, but Kibler managed milk a little extra from his with a [Moorland Haunt](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moorland+Haunt), just barely keeping enough artifacts in play to keep his Champion out of harm's way. OMS pushed his point with a [Stormblood Berserker](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormblood+Berserker), Kibler falling to 13 as he tried to manage his artifact count.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r4_oms.jpg)
+![](https://i.ormos.uk/73/6d/736d97eacf911eabcf45d325db61319d54d752fe4a91daad0701088b25d6a34b.jpg)
 
 *Steven O'Mahoney Schwartz's red spells started off sizzling, but his deck was eventually snuffed out by machines.* 
 

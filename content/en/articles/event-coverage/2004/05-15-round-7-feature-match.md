@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Nicolai Herzog vs. Jin Okamoto
 
-![Nicolai Herzog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm14_1.jpg)
+![Nicolai Herzog](https://i.ormos.uk/32/37/323729a82dbf125403cde12672206bf28e7ae2de66b2000e8428659dc70929d9.jpg)
 
 After spending years on the competitive Magic circuit with an impressive number of top finishes, Nicolai Herzog finally won a Pro Tour last season, beating Osamu Fujita in the finals of Amsterdam. In fact, Herzog has been cleaning up in Limited Pro Tours, placing in the Top 24 of every one since Barcelona. With a 5-1 start so far, his consistency shows no signs of faltering. Jin Okamoto, "The Last Emperor", played in the Invitational a few days ago, and is also on his way to another strong finish thus far. Japanese Magic has been growing in strength with every passing event, and Okamoto, who came in second at Worlds last summer, is definitely a candidate to carry that trend even further.
 
@@ -75,7 +75,7 @@ Herzog- 1 Okamoto- 1
 
 ### Game 3
 
-![Jin Okamoto](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm14_2.jpg)
+![Jin Okamoto](https://i.ormos.uk/92/a4/92a46512c480040b93cf9166b38c556884c87c123d874cbffaeebe2db113fad0.jpg)
 
 Okamoto once again started with a Bola, and Herzog had [Pyrite Spellbomb](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb). Herzog accelerated with a second turn Talisman, while Okamoto's [Nuisance Engine](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine) was [Annul](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul)ed. Herzog played a second Talisman, followed by [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard). Okamoto summoned an [Atog](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) and gave it the Bola, and Herzog's Hoverguard attacked for three. [Pewter Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) died to [Shrapnel Blast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) as Okamoto sacrificed a [Great Furnace](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace), and Herzog put another creature in the air when he played [Neurok Prodigy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Prodigy). [Echoing Ruin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) destroyed the Bola to increase the clock, and even Okamoto's [Arcbound Crusher](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher) died to [Dismantle](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismantle). [Nim Shrieker](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker) made a bad situation far worse, giving Herzog the game and the match.
 

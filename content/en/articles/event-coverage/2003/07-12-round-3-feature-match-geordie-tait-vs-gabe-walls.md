@@ -44,7 +44,7 @@ archive_source:
   sha256: db155bb135bf5d1e628eba7ed4830645a347275126b1828bd62ee0e8ea52d736
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a983.jpg)
+![](https://i.ormos.uk/5e/50/5e50052717df2e7e0870fc1036a0be190a9ed42de5037217d2c9f2d2aa584481.jpg)
 
 This round saw internet personality Geordie Tait square off against U.S. National Finalist Gabe Walls. The charismatic Walls was in fine form, with many a “Yaus!” for his many spectators. Tait was more reserved, intent on victory. He, like so many others, is playing Goblins. Walls’s deck choice raised a few eyebrows. Boasting a ludicrous mana base, it is a blue-red control deck that splashes, SPLASHES mind you, for Explosive Vegetation. Board sweepers, Complicate and Discombobulate, and Future Sight and Form of the Dragon round things out. He claims Goblins is its best matchup, this would be an acid test.
 
@@ -56,7 +56,7 @@ Tait followed up with another mountain and a Piledriver.
 
 “Oh, it’s the mirror alright!” – Gabe Walls
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a984.jpg)
+![](https://i.ormos.uk/50/ec/50ecf65ea30021576d2fa76b37f7d9424063a72a664fd638d129ed179065cb88.jpg)
 
 Tait didn’t bite. He hit for one and made another Piledriver. Walls continued to play lands. Tait played a Burrows and swung in with both. Walls showed him a Shock, and Tait decided to let it stay at just one damage. He cycled away a Gempalm Incinerator and gave it back to Walls. He continued to build his mana. Tait started hitting for three a turn. Soon Walls tired of the Piledriver and Sliced it away. Goblin Warchief put Walls to seven. Walls was “stuck” at six land, obviously anxious to get a Form into play. Chain of Vapor sent the Warchief home on the next attack.
 
@@ -88,7 +88,7 @@ They shuffled up for the second game, and Tait declined a cut on Walls’s deck.
 
 “That might be the biggest mistake of your life.” – Gabe Walls
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a985.jpg)
+![](https://i.ormos.uk/75/29/7529d019e33cb19c05cdb92cf3495d20ac4f9da922af0ebb35f4b1ae0e1c272e.jpg)
 
 Tait got the ball rolling with a Goblin Sledder on the second turn. He tried to hit for three on the third turn, but Walls Sliced it away. He untapped and showed the Vegetation, giggling at his excellent draw. Tait returned with Sulfuric Vortex, ahead on life thanks to Walls’s Grand Coliseum. Walls busted out a big Silklash Spider.
 

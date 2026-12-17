@@ -94,7 +94,7 @@ This can be a dangerous tactic (aside from making your opponent want to come ove
 
 I came over to a rather glum looking Karsten at the end of Round 13 and assumed he had lost the match, but it turned out that he had actually won a rather tight three game set with Affinity. "I am the only player who could go to time in a Boros on Affinity matchup," laughed Karsten as he was describing the source of his dismay, which was of course the slow roll contest.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B1_Karsten.jpg)
+![](https://i.ormos.uk/c0/87/c087d8b4a62ff20db79223cc3558f518d5d09c151297f630ea6c642b0ae3afa3.jpg)
 
 "I had it," he explained. "But he was at four and I had [Barbarian Ring](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Ring) in play and [Sudden Shock](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) in my hand. The problem was that I only had six cards in my graveyard. I had to use the [Sudden Shock](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) to get threshold so I could finish him with the Ring. He was playing [Shrapnel Blast](https://web.archive.org/web/20061202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) so he could have killed me if he had it."
 
@@ -124,7 +124,7 @@ But until he got there, Scott Johns and I were stifling laughter as we watched h
 
 "It is like watching a monkey wash a cat," he declared. "It looks like something a human would do, but it's just wrong."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B1_Stark.jpg)
+![](https://i.ormos.uk/e5/64/e564fbaf363bb078435506326c719cfdda5dbab8d4de1f9fceb366e311e5854c.jpg)
 
 And now the deck has a name:
 
@@ -203,7 +203,7 @@ And now the deck has a name:
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Spectators.jpg)
+![](https://i.ormos.uk/31/b1/31b1281cb1b6ee1d7fd1bcd10c9f001fc08735c8cc87ee66f1562a938c8be6ed.jpg)
 
 Oh you thought I meant a *Pro Player* Fantasy Pick? No this is the first pick in the Spectator Fantasy Draft. Just about everyone seemed to be crushed into the Feature Match area to watch the battle between Tiago Chan and local hero Jonathan Rispal. The towering dude in the hat is clearly the lottery pick for that draft - he has tremendous wing *and* attention span, as the analysts might say.
 
@@ -293,7 +293,7 @@ Our choice for the deck's name has been:
 
 Don't look down…
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/ShotaShrug.jpg)
+![](https://i.ormos.uk/45/c9/45c9ee1e79264ae25b209215dd275967f0e126f22b17ab08fb043eda94852639.jpg)
 
 Coming into World Championships it looked like a sure thing that Shoto Yasooka would run away from the Player of the Year pack. The Japanese 60-card master had a fat lead and two Constructed formats to run rampant in, but that is not how things have played out.
 
@@ -322,7 +322,7 @@ Tiago already had well over the recommended number of roommates when he left for
 
 Somewhere in the last round, Tiago found out that he and all the Portuguese players in the two rooms had been kicked out of the hotel by an irate manager when he was greeted by the site of his roommates lugging all their luggage into the venue.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B4_Tiago.jpg)*Tiago Chan may end up sleeping on the floor.*
+![](https://i.ormos.uk/41/0e/410eb5e770b7e94443121637d12382e9b9d055ac70983e13cd63142a09967161.jpg)*Tiago Chan may end up sleeping on the floor.*
 
 "I am trying not to worry about it right now," sighed Tiago. "All I want to do is get my draw."
 

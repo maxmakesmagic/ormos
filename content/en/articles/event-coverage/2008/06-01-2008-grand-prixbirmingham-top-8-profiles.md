@@ -67,7 +67,7 @@ Every match-up is fifty-fifty.
 
 The sideboard is pretty bad.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/t8_kuenzler.jpg)
+![](https://i.ormos.uk/d6/6c/d66c19f49414ca1e5f49518c0ae105ab8b8258f3b4c83f1a5cd09f75f4f3bb54.jpg)
 
 **Name:** Matthias Künzler  
 **Age:** 27  
@@ -137,7 +137,7 @@ Don’t know.
 
 Complete change. I got bored with White Weenie...
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/t8_malin.jpg)
+![](https://i.ormos.uk/12/20/1220e483bffe82a2028286e81f1f153f0f27b32736505913df5957af72482354.jpg)
 
 **Name:** Antti Malin  
 **Age:** 25  
@@ -161,7 +161,7 @@ Decent... Happy to be here.
 
 I’d add one or two [Peppersmoke](https://web.archive.org/web/20080601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peppersmoke) to the sideboard.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/t8_levy.jpg)
+![](https://i.ormos.uk/a4/6d/a46d44ce527ac1b573ab9cda3e68eedb7951724ce184d024108a3049eff86bb9.jpg)
 
 **Name:** Raphael Levy  
 **Age:** 26  
@@ -186,7 +186,7 @@ I would probably change a couple of cards, depending on how popular the elementa
 Grand merci a Anthony!!  
  Et Yo... t’es aussi NAC!
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/t8_randle.jpg)
+![](https://i.ormos.uk/25/4e/254ee31d9f9c37154e5982aa6a578caf176ad0d19f02716e1ae14f77693c24d9.jpg)
 
 **Name:** Jonathan Randle  
 **Age:** 26  
@@ -201,7 +201,7 @@ Testing with Gavin Goh
 
 [Goldmeadow Stalwart](https://web.archive.org/web/20080601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Stalwart)
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/t8_fortier.jpg)
+![](https://i.ormos.uk/e1/48/e148d32af4d1059f5e1ae29ddf672694262fc274f902739eba672e58d146605b.jpg)
 
 **Name:** Remi Fortier  
 **Age:** 17  
@@ -224,4 +224,4 @@ The mirror is like a coin flip.
 
 75 cards.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpbir08/top8_all.jpg)
+![](https://i.ormos.uk/0d/db/0ddb1bc7c7ca4e70e85c162d45c2d4ac432ac8cf6fa47769f275d4fa172b2e99.jpg)

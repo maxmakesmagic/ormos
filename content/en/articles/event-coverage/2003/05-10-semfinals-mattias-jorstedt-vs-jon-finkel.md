@@ -44,7 +44,7 @@ archive_source:
   sha256: 216bc48b25eed5e0ca5cd0c2e9fc83265ce27cc1512cfc0bcbe7c13ade9d64c5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a692.jpg)
+![](https://i.ormos.uk/5b/0f/5b0f53e7a915de526c3b711d9d99fb57815bc01cab8f52bc65fa6dfd4b66e37c.jpg)
 
 Mattias has had his breakout season this year, making his third top eight in just four events. In the previous editions of Pro Tour Sundays he hadn't made it past the quarterfinals though. He did accomplish the quarterfinals win this time around but had to face Jonny Magic on his way to the Pro Tour Finals; Jonny Magic – arguably the best player the game has ever known. That title still goes to Kai Budde but the American wouldn't settle for second place and has started playing in Pro Tour Sundays again as well. 
 
@@ -54,7 +54,7 @@ Jorstedt won the flip and started off with a [Goblin Taskmaster](https://web.arc
 
 Jorstedt unmorphed his unblocked [Haunted Cadaver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver) and tore apart Finkel's hand. Finkel kept his [Elvish Warrior](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) and [Wirewood Elf](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) after discarding a pair of Bronthotheriums. Those two came out next turn and the second [Elvish Warrior](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior) traded with Jorstedt's [Goblin Taskmaster](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Taskmaster). Jorstedt however hadn't drawn a single spell besides those three so far and Finkel's elves beat the Swede down to 8 before he drew his next spell – a [Wretched Anurid](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a698.jpg)
+![](https://i.ormos.uk/91/b0/91b05bf77deceecadebb207c1f856a8427f31cfd695b5b28c85e0234f71f13fa.jpg)
 
 Finkel hadn't drawn any extra spells either until the [Wretched Anurid](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid) went into the Red Zone. Finkel answered it with a morphed [Skirk Commando](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando). An [Anurid Murkdiver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Murkdiver) came down for Jorstedt next turn, taking Jorstedt down to 6 life. The [Wretched Anurid](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid) kept on beating and took Finkel down to 10 life. With a [Crested Craghorn](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn) and [Wave of Indifference](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave+of+Indifference) in hand and a bunch of land on the table Jorstedt dodged Finkel's amazing deck in Game 1.
 
@@ -68,7 +68,7 @@ A morphed [Shaleskin Plower](https://web.archive.org/web/20030510000000/https://
 
 On his sixth turn, Finkel finally cast an extra spell – a [Brontotherium](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium). It blocked Jorstedt's [Shaleskin Plower](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower) and after damage was on the stack, Finkel tried to pump it with his [Timberwatch Elf](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf). The elf fell to a [Shock](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) however and [Brontotherium](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium) died to the Plower. On top of that, Jorstedt unmorphed on of his [Haunted Cadaver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunted+Cadaver) and it took Finkel's hand. Jorstedt added a [Vile Deacon](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Deacon) to his side of the board on the next turn and they took down Finkel in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a697.jpg)Jorstedt 2 – Finkel 0
+![](https://i.ormos.uk/05/4b/054baf8d30a4965e74626a82668ae9d10f3baaa6b08af5a236894adf2a34d5d0.jpg)Jorstedt 2 – Finkel 0
 
 ### Game 3
 

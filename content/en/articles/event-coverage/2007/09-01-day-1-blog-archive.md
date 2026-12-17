@@ -921,7 +921,7 @@ There are sure to be some pretty big stars occupying the Feature Match action th
 
 **Ryota Endo vs. Shuhei Nakamura**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R1Endo.jpg)*Endo*
+![](https://i.ormos.uk/1c/91/1c9178974fac46b3ed901b3012c7a313728a0c2aefd9eacca1b788808534e781.jpg)*Endo*
 
 If Ryota's name sounds familiar to you it is likely because I just featured his deck in the Grinder round-up to open the coverage. He was playing what looked to be the same MonoGreen concoction complete with Pit-Skulks. Ryota seemed a tad star-struck by his illustrious opponent and two-time Level 6 mage, Shuhei Nakamura.
 
@@ -931,7 +931,7 @@ Shuhei - 2 Ryota - 0
 
 **Itaru Ishida vs. Takuya Oosawa**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R1ItaruOsawa.jpg)*Itaru and Osawa*
+![](https://i.ormos.uk/aa/f5/aaf543f3793820e1a0297b327026298e9f4c2e21dcc368f2745c37642bc258e2.jpg)*Itaru and Osawa*
 
 There were no grinder winner's in this match-up. Itaru Ishida has been playing **Magic** for longer than it has been available in Japan. In fact he became eligible for the Hall of Fame - one of five players in the room currently on the ballot - as part of the year two class. Although Itaru has only one Pro Tour Top 8 he has a staggering seventeen Grand Prix Top 8 s and is one of the best deckbuilders in the world. I certainly had to push my coverage reporter's version of the poker face to the limits when I glanced at his hand and saw [Dragonstorm](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) tucked away to one side.
 
@@ -945,7 +945,7 @@ Takuya - 2 Itaru - 0
 
 **Akira Asahara vs. Tsuyoshi Fujita**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R2AsaharaFujita.jpg)*Asahara vs. Fujita*
+![](https://i.ormos.uk/27/8d/278d6d76cd72ea62578b8a423152a10a6eb52915c0de2a95999a0c494790d042.jpg)*Asahara vs. Fujita*
 
 When I walked over to this pairing of two of Japan's greatest deckbuilders Hall of Fame candidate Tsuyoshi Fujita was groaning that the match-up was nigh unwinnable for him. Akira was hoping to revive AggroLoam for its brief period of legality in Standard thanks to the reprinting of [Seismic Assault](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault). Tsuyoshi was playing a Gruul deck that bore more than a passing resemblance to the Gruul deck his girlfriend Asami qualified with on Thursday.
 
@@ -955,7 +955,7 @@ Akira - 2 Tsuyoshi - 0
 
 **Shu Komuro vs. Kenji Tsumura**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R2KomuroKenji.jpg)*Komuro vs. Tsumura*
+![](https://i.ormos.uk/ac/fc/acfce9347a4298ef30b6e3a93021a74d9cbfc4947a71df29dd91f2f896ca4d95.jpg)*Komuro vs. Tsumura*
 
 Despite Kenji's much longer resume Shu Komuro's contains one thing that Kenji can still not put on his. Despite the five times Kenji has played on Sunday at a Pro Tour he still does not have a winner's trophy to show for his efforts. Shu is batting 1.000 in that regard with one Top 8 and one trophy in his career, winning Pro Tour Nagoya a couple of years ago. Neither player was going to be able to pad that section of their resume this weekend but making a National team - especially in this room - would be no small feat for either of them.
 
@@ -973,7 +973,7 @@ The dream of twelve deck from twelve players came crashing to Earth this round w
 
 **Yuuya Watanabe vs. Yuuta Takahashi**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R3TakahasiWatanabe.jpg)*Takahasi vs. Watanabe*
+![](https://i.ormos.uk/5e/4f/5e4f1f870d89dc898b80d61c36a7e4dda04c2e1bfadd1bfb25978888b4673e86.jpg)*Takahasi vs. Watanabe*
 
 Watanabe is a rising star on the Japanese scene who made the Top 8 of the Finals last year and recently won Grand Prix Kyoto as an amateur. He was piloting the AngelFire deck that seems to be the darling of many of the Tokyo players. His opponent this round was Yuuta Takahashi, last seen making the Top 4 of Pro Tour San Diego. These players have surely faced off in the past as they are both regulars at the Ikebukuro Ogre card shop in Tokyo. Yuuta must have missed the AngelFire memo and was playing a blue-black Teachings deck which emerged victorious in three games that I will confess to missing. I was paying more attention to the other match and one of my favorite players of all time.
 
@@ -981,7 +981,7 @@ Yuuta - 2 Yuuya - 1
 
 **Masashiro Kuroda vs. Ryouma Shiuzu**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/R3ShiozuKuroda.jpg)*Shiozu vs. Kuroda*
+![](https://i.ormos.uk/e0/18/e018f420523f60ee2951aaf9fa7a9f9d29ae0d5d4a04c307cae09af3a3c2f883.jpg)*Shiozu vs. Kuroda*
 
 Masashiro Kuroda is the first Japanese player to win a Pro Tour opening a floodgate that the rest of the world has barely been able to slow down much less close. Kuroda has played the game intermittently since his win as a wife, baby, and real-life career have conspired to keep him from the travel demands of the Players Club. I was happy to learn that the Pro Tour champion managed to get vacation time to coincide with Pro Tour Valencia where he will attempt to add a third Pro Tour Top 8 to his prodigious list of accomplishments. Kuroda recently crossed the 100 Pro Point threshold and will find himself on the 2008 Hall of Fame ballot.
 
@@ -1007,7 +1007,7 @@ There's no money riding on my initial picks, but Yuuya Watanabe and Ryou Ogura c
 
 Pod 3 was jammed with talent. Level 6 mage Shuuhei Nakamura, persistent money winner Chikara Nakajima, Pro Tour Nagoya winner Shuu Komura, and member of the 2006 National team Hideaki Katayama were waiting in the wings. Also at the table was Masami Ibamoto, a deckbuilding prodigy from years past. Ibamoto is leaving professional play to join Wizards' Japanese office later this year, and he wanted to punctuate his professional **Magic** run with an exclamation point. Two of Tokyo's hottest up and coming talents, Masaki Yokoi and Kunihiro Yano, rounded out the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/Draft1%281%29.jpg)*Ogura*
+![](https://i.ormos.uk/08/ce/08cecc2696a7276f2c1d97562ad5ce4e462994f41f1591bf8f44af616dee5e88.jpg)*Ogura*
 
 Before the draft, Ogura said he preferred drafting Blue and Red, but seeing many familiar faces at the table, he shifted gears. His first pack offered up [Coral Trickster](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster), [Outrider en-Kor](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Outrider+en-Kor), [Gemhide Sliver](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver), and [Durkwood Baloth](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Durkwood+Baloth). He went for the stout Baloth. Red presented an option with [Rift Bolt](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) in the second pack, but Ogura signed up a [Penumbra Spider](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Penumbra+Spider) instead. He reached for tempo pick with [Benalish Cavalry](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Cavalry), then a gassy [Yavimaya Dryad](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Dryad). Late picks included [Saffi Eriksdotter](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter), [Deathspore Thallid](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathspore+Thallid), and two copies of [Pull from Eternity](https://web.archive.org/web/20070901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+from+Eternity). He sent a loud and clear signal to his left that he was declaring Green to be his turf.
 

@@ -70,6 +70,6 @@ With his stomach finally able to come out of his throat, Turtenwald was able to 
 
 While his victory is tinged with a touch of sadness at his teammates inability to take the World title, I'm sure that they are just as happy for him as he is himself. After all, what are teammates, and friends, for?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/2011poty.jpg)
+![](https://i.ormos.uk/5a/40/5a404bbb1e6c6e665f1d2470e5ddb65c9965653783cab98b96424b8a38177b69.jpg)
 
 *Congratulations to Owen Turtenwald, your 2011 Player of the Year!* 

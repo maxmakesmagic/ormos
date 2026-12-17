@@ -46,7 +46,7 @@ render_recovery: []
 ---
 In honor of Magic's Tenth Anniversary and the release of the new Core Set, Eighth Edition has been made legal for this year's World Championships. A number of tournament staples have been sent to the wayside, and plenty of interesting cards coming back. This has given the Worlds competitors a bit of a puzzle to unravel in the Standard Constructed environment. 
 
-![Decree of Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Justice)
+![Decree of Justice](https://i.ormos.uk/52/83/528363df7d44b7ea747de28f0d381fa5afbfa41d26c014c38358595bfe440d96.jpg)
 
 The last signpost was Grand Prix – Bangkok, where the Japanese showed their stuff by putting three players in the Top 8 with their surprise Goblin-Bidding deck. Tsuyoshi Fujita steered it all the way to the number one spot. Unfortunately, the addition of Eighth Edition has thrown a monkey wrench into the proceedings.
 

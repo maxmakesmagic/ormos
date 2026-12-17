@@ -44,7 +44,7 @@ archive_source:
   sha256: bab406e4e2e1df3020a6ff490d394d4dc327daea460a52dcff4bf70549a59121
 render_recovery: []
 ---
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_ito.jpg"></div>&#10;&#10;			<div><i>Motoaki Itou</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/5c/f4/5cf4b05be970ba05b26741e4cc8b5d6071d084a4f28ea14518034f8385aa545e.jpg"></div>&#10;&#10;			<div><i>Motoaki Itou</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Motoaki Itou  
 **Hometown:** Kawasaki  
@@ -65,7 +65,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_kibler.jpg"></div>&#10;&#10;			<div><i>Brian Kibler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8b/ce/8bce41e18910853005c9c01db58c15676e62c27bcfcd45b76bef6e77660ab37b.jpg"></div>&#10;&#10;			<div><i>Brian Kibler</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Brian Kibler  
 **Hometown:** San Diego  
@@ -86,7 +86,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_shimoya.jpg"></div>&#10;&#10;			<div><i>Hiroyuki Shimoya</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/09/28/092859abbb5d9c1876deb0816101b3f0c3418126f8af0ac2fa4e1b00c248be22.jpg"></div>&#10;&#10;			<div><i>Hiroyuki Shimoya</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Hiroyuki Shimoya  
 **Hometown:** Sapporo  
@@ -107,7 +107,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_ozawa.jpg"></div>&#10;&#10;			<div><i>Takeshi Ozawa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c2/e1/c2e1b0f44a4ceec7c8b82b6324c35dbf37bb549644f718a230c5bb943497ec97.jpg"></div>&#10;&#10;			<div><i>Takeshi Ozawa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Takeshi Ozawa  
 **Hometown:** Miyagi Prefecture  
@@ -128,7 +128,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_tasaki.jpg"></div>&#10;&#10;			<div><i>Ryou Tasaki</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e6/de/e6deada67b41257c6ddd623b2e64ee0c45380800c6f91a7bdb0c3af0a096cb8a.jpg"></div>&#10;&#10;			<div><i>Ryou Tasaki</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Ryou Tasaki  
 **Hometown:** Tokyo  
@@ -149,7 +149,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_mihara.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d8/8a/d88a799e6f39b1fd5d8bcaa98c8164bad61fbe39b048f81e908c3898c9867546.jpg"></div>&#10;&#10;			<div><i>Makihito Mihara</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Makihito Mihara  
 **Hometown:** Chiba  
@@ -170,7 +170,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_yaso.jpg"></div>&#10;&#10;			<div><i>Shouta Yasooka</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9b/ba/9bbafeea9c6fae9d01d6296ff5bc7f4606dba4242582e7444661c1efaf0a3d12.jpg"></div>&#10;&#10;			<div><i>Shouta Yasooka</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Shouta Yasooka  
 **Hometown:** Tokyo  
@@ -191,7 +191,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/top8_watanabe.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ff/49/ff492fb5f82959851f3c173f847df1e48462b79464a004539657587538d8d144.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Yuuya Watanabe  
 **Hometown:** Kanagawa Prefecture  

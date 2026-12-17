@@ -132,7 +132,7 @@ render_recovery:
 
 In addition to switching to this reward system, DCI unveiled a number of other changes last week. Most notable is their initiative to switch **Magic** “seasons” to standard calendar years, rather than beginning and ending them in August. This will be a two year long process, with 2004 season ending in September, and 2005 season ending in December. This also means that the current season will include an extra Pro Tour stop – a Team Pro Tour which has been moved from autumn to late summer – and finally culminate in Worlds which have been moved to September. We will also see the **Magic** Invitational pushed back a few months to November-December.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPNAP02/868.jpg"><br><i>Rotelli, left, awarding a trophy to Jelger Wiegersma at Grand Prix-Naples</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5a/db/5adbd89ed4c3d55ae0455fff2e5de6c2860950492329cf926c714276fd4eca55.jpg"><br><i>Rotelli, left, awarding a trophy to Jelger Wiegersma at Grand Prix-Naples</i></td></tr></tbody></table>
 
 Another change may be an extended number of rounds at each Pro Tour stop. The DCI is experimenting with this in New Orleans, where we will play 8 rounds on Day 1 and 8 rounds on Day 2. The Day 2 threshold has not been announced, but one can assume it will be 5-3. This will eliminate a large number of intentional draws in the last round of each PT, where it takes a 4-2-1 record to advance to the second day. Although this makes a Pro Tour schedule even more grueling for players and especially judges, it is hard to imagine that this innovation will not end up being adapted for future events.
 
@@ -162,7 +162,7 @@ This tournament did not disappoint in size with just over 800 players attending.
 
 ### Grand Prix-London
 
-![](http://www.wizards.com/sideboard/images/gplon03/846.jpg)
+![](https://i.ormos.uk/29/cd/29cdfa904daca82eed0e808d1e7293a7fcc63e4d3194e4e42b4c894f1147b112.jpg)
 
 Since GP-London was held only a couple of weeks after Worlds, many pros ended up traveling around Europe for a while in order to attend this event. Many of these – including Canada National Champion Josh Rider, Jose Barbero, Antonino de Rosa and eventual winner Diego Ostrovich ended up in Top 8. 
 

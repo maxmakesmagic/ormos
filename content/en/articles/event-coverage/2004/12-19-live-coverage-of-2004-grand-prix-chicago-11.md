@@ -46,7 +46,7 @@ render_recovery: []
 ---
 He's not our dad", Alana 'platy' Burman said as she pointed to Eric "Danger" Taylor. So THAT'S where they got the name. EDT doesn't quite look old enough to have sired her and Chris McDaniel (otherwise known on the 'net as the Star Wars Kid), but perhaps it's the sequined shirt.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b12.jpg)*He's Not Our Dad, far, vs. Old School*
+![](https://i.ormos.uk/a6/2a/a62a7258461c9728cfa14840fe08bfbc8b17c3b5295cc3d1beb23789afb76b0e.jpg)*He's Not Our Dad, far, vs. Old School*
 
 At least one of the members of Old School, on the other hand, might have been able to. The three mustachioed (and goateed) gentleman from St. Louis are on their first Day 2 of a GP, though they've all been playing for at least eight years. In this round, John Parks' flyer-heavy Red/White deck would face Burman's somewhat shaky but creature-heavy Green/White, while Jason Bush and edt had the aggressive Black mirror (each player also had a single [Devouring Greed](https://web.archive.org/web/20041219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed)), Taylor coupling it with Red and Bush with Blue.
 

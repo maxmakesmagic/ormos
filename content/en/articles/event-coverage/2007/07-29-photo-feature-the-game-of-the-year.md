@@ -59,7 +59,7 @@ Did I mention the cards are almost three feet tall? And the playmat has a square
 
 Richard and Alan are giants of the **Magic** world, but even they needed to find some help with cards that big (24 inches by 33 inches, to be precise). The search method? Hand out hundreds of free cards, two of which are the "golden tickets" that will put their bearers in the thick of the action. Everybody, mob DCI head Scott Larabee for those cards!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Mob.jpg)
+![](https://i.ormos.uk/9e/85/9e85335dea28e91335ea29a24b98826bbe00d4066270eef1f96dea3b45f02b4d.jpg)
 
 The first volunteer to be called up would get to pick whether to pair up with Alan or Richard, and the second would get to pick, based on a broad description, which of the two decks to use. What were the choices? Let's see…
 
@@ -187,11 +187,11 @@ Meanwhile, the mob had thinned out and the winners had been selected: Dillon Rei
 
 Dillon got first pick of partners, and he bucked tradition by taking Comer over Garfield. With his choice of white deck or black deck, Ian chose white.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Richard_Ian.jpg)*It's hard to resist describing Ian as 'tiny.'*
+![](https://i.ormos.uk/57/14/5714c3779f00ba997d57a36d2662b6db238f17877a56ec6a962bd8d4612d8193.jpg)*It's hard to resist describing Ian as 'tiny.'*
 
 Color commentators Randy Buehler and Jake Theis got the crowd fired up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Jake_Witney.jpg)*Jake Theis, dapper as always, consults with Show Manager Witney Williams*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Randy.jpg)*Randy Buehler is an old hand at working a crowd of excited Magic players.*
+![](https://i.ormos.uk/81/6b/816b61a76b97de8e3c4655703e4bf061ca932d7c2a79658f48b09c786f705a18.jpg)*Jake Theis, dapper as always, consults with Show Manager Witney Williams*![](https://i.ormos.uk/85/f8/85f8663ef61ddc760c18f669ac945accd4c7ee707fe849b5bb1f38f745af8fb5.jpg)*Randy Buehler is an old hand at working a crowd of excited Magic players.*
 
 "Alan insists that you destroyed him last year," Randy said to Richard, fishing for some trash-talk.
 
@@ -201,11 +201,11 @@ Meanwhile, Wizards staffers handed out giant foam hands and flags-red for Comer,
 
 "I almost actually lost a hand giving out hands," said unofficial Pro Tour morale officer Christian Anderson.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Crowd3_Red.jpg)*The red team cheers on Dillon and Alan.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Crowd4_Blue.jpg)*The blue team-including Ian's family, front left-cheers for Ian and Richard.*
+![](https://i.ormos.uk/ca/8e/ca8e5a1ecebef8fe337c5c987ffce36d22ba4d48197989f4bee3533fd4da7003.jpg)*The red team cheers on Dillon and Alan.*![](https://i.ormos.uk/87/1d/871d43556e86ad2d582e6f7a187c3e9afc9e25fae3afb2d78f55f2cff17844a3.jpg)*The blue team-including Ian's family, front left-cheers for Ian and Richard.*
 
 Randy and Jake introduced presiding judge Sheldon Menery, who briefed the competitors, saying that he wanted "a good, clean game."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/CleanGame.jpg)*Comer and Garfield stare each other down while Dillon and Ian listen to Sheldon.*
+![](https://i.ormos.uk/83/4e/834e5baaff7f591801139a326c23497058762684267b4ed77da27c43b74338a8.jpg)*Comer and Garfield stare each other down while Dillon and Ian listen to Sheldon.*
 
 Ian and Dillon rolled off with, appropriately, an oversized foam d20. Ian's 14 beat Dillon's 10, and after some consideration, Ian and Richard elected to play first. Volunteers from the audience helped riffle-shuffle the enormous decks, after which Richard crossed the floor to cut Alan's deck.
 
@@ -215,7 +215,7 @@ Richard: "It's the rules!"
 
 Each team drew their opening hand, pulling more volunteers from the audience-one to tend each card from in hand to in play to in the graveyard. Both teams cheered as they saw the goodies in their openers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Crowd5_Red.jpg)*The crowd goes wild.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Alan_Smile.jpg)*Alan looks sanguine about his chances.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Schuyler.jpg)*Schuyler Garfield cheers for his father.*
+![](https://i.ormos.uk/1e/9d/1e9d76b8c4a2e536a8031c41893425101d7641056cad344aabad63957396af46.jpg)*The crowd goes wild.*![](https://i.ormos.uk/27/bf/27bf7d2f28a1136d14731de6dbbdf0500c0d415778ac4717a7b17425adbaae7b.jpg)*Alan looks sanguine about his chances.*![](https://i.ormos.uk/e4/3f/e43f3edaf21855c812e04265291386f432456af18ed0eff11ec26e30224c93c1.jpg)*Schuyler Garfield cheers for his father.*
 
 The game started slowly, with both teams laying lands and passing. Alan's team had apparently kept a land-light hand; they cheered when the third [Swamp](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) showed up.
 
@@ -225,25 +225,25 @@ Alan and Dillon were able to outdo that, hitting their fourth [Swamp](https://we
 
 The blue team cheered at their draw for the turn, and Richard paused to read the card, then smiled. Down came… [Bound in Silence](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bound+in+Silence)!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Bound.jpg)*Oh, no way!*
+![](https://i.ormos.uk/cd/37/cd37fe74f8857e543b8c64734f3c89d5ab46135b5f11f5805d6428e8b39341c2.jpg)*Oh, no way!*
 
 But Alan and Dillon's next turn proved that Mirri had just been bait, as down came a fifth [Swamp](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and a monster threat: [Korlash, Heir to Blackblade](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Korlash.jpg)*Korlash: Definitely more fun than being a Bound in Silence.*
+![](https://i.ormos.uk/a0/7b/a07b036fc513fcf8b6a13d94bcc396bbe953f41a6d7e2b69340999ced8dd59e8.jpg)*Korlash: Definitely more fun than being a Bound in Silence.*
 
 Richard walked over to examine the *Future Sight* timeshiftee, and then literally rolled up his sleeves and set to work. His and Ian's next turn saw [Malach of the Dawn](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malach+of+the+Dawn) come down for them with no mana up-a "potential Korlash answer," as Randy remarked.
 
 The crowd was out for blood on Alan and Dillon's turn, and Korlash crashed in past the Malach for 5, dropping the blue team's life total to 12. Alan and Dillon played a [Graven Cairns](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graven+Cairns) and passed the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Long1.jpg)*Go Korlash go!*
+![](https://i.ormos.uk/4d/30/4d30abd88de532373ab4f1acfc16128477ba8af7b6492a774191b33e48db90bc.jpg)*Go Korlash go!*
 
 Richard and Ian played a [Plains](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and surveyed their options. Their [Ivory Giant](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant) was still two crabs from resolving, and while the regenerating Angel could hold off Korlash, they weren't going to get ahead. A [Griffin Guide](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide) on [Malach of the Dawn](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malach+of+the+Dawn) seemed like a risky move, leaving it unable to regenerate if Alan's team could muster another [Swamp](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) to make Korlash a 6/6… but then down came-you'd better sit down for this-[Daybreak Coronet](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Coronet)!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Malach_Big.jpg)*The crowd cheers for the ultimate Build-Your-Own Monster.*
+![](https://i.ormos.uk/8c/58/8c58a05822840c2bbc63b81a67d68878bc0c69b14576b3f98710cf9f35c82fca.jpg)*The crowd cheers for the ultimate Build-Your-Own Monster.*
 
 Randy rattled off the thing's impressive stats. "First strike, vigilance, lifelink… 7 power, 9 toughness, it slices, it dices…."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Malach_Big_Attack.jpg)*Malach slides into the red zone, with its attendant Auras.*
+![](https://i.ormos.uk/22/58/2258f6c415f21649ddfab35868713ede1e7af8b45392a574fc792a259365dfe0.jpg)*Malach slides into the red zone, with its attendant Auras.*
 
 The Malach crashed in to the immense red zone. Red team had Darkness to stave off the beatings for a turn, but they needed a way to get around the 7/9 Angel.
 
@@ -253,14 +253,14 @@ The crowd behind Richard and Ian was divided… block or no block? Richard decid
 
 Alan cruised confidently back to his hand, tagging three lands to tap along the way, but when he got there he exclaimed, "It's the wrong card!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Block.jpg)*Lifelink puts Alan and Dillon in the unenviable position of making an attack that increases their opponents' life total.*
+![](https://i.ormos.uk/1c/d7/1cd767750dabf64a4f88acf310b5e823084490f822444f2af50b4074d1a654aa.jpg)*Lifelink puts Alan and Dillon in the unenviable position of making an attack that increases their opponents' life total.*
 
 Whatever they had, it wasn't what Alan had thought. He untapped one of his [Swamp](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s and regenerated Korlash, but the fruitless attack had put Garfield's team back up to 19. A [Shrouded Lore](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrouded+Lore) pulled back the only card in their graveyard, Darkness, and they attempted to ship the turn.
 
 An end-step [Celestial Crusader](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Crusader) met the [Strangling Soot](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot) that Alan had thought was something else, but Richard and Ian didn't really need it. That Malach was going to do the job.  
  On blue team's turn, [Ivory Giant](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant) finally shed its last time crab, and both creatures jumped into the red zone, leaving the life totals at 26-13.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Giant.jpg)
+![](https://i.ormos.uk/47/f2/47f2aec769015328d399c512c79ae4f644800b048c907b7f64e8c5371658deee.jpg)
 
 Alan and Dillon briefly ran a trick chaining their second [Shrouded Lore](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrouded+Lore) into [Shrouded Lore](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrouded+Lore), bluffing some kind of storm combo ("One spell cast this turn!" he announced), but Richard and Ian didn't buy it, letting red team have the Darkness after one iteration.
 
@@ -268,17 +268,17 @@ One more attack met a Darkness, but then another got through (33-6). Things look
 
 The ever-vigilant Sheldon, however, put a stop to those shenanigans, issuing red team a warning for unsportsmanlike conduct. Alan, however, wasn't satisfied, and proceeded to eject his lands from the game!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Swamps.jpg)*Alan and Dillon's lands, before they went rogue.*
+![](https://i.ormos.uk/ca/19/ca193b8cd21959ddd7ed76aabe5ec79f0878db70262c3adbd44b3057c88829fa.jpg)*Alan and Dillon's lands, before they went rogue.*
 
 The card they wanted so badly? [Faceless Butcher](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher).
 
 With Alan and Dillon's life total ticking down fast and Richard and Ian's going the other way, the game didn't last much longer. One more attack and it was all over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Malach_Hurry.jpg)*Malach of the Dawn slides into the red zone so fast that its Auras struggle to keep up.*
+![](https://i.ormos.uk/e2/47/e247d342d57fb2bf0227a6b0500859f2becc869b4eb7fefe82aed4dc51048aba.jpg)*Malach of the Dawn slides into the red zone so fast that its Auras struggle to keep up.*
 
 As the winner, Ian got first pick of giant cards to take home, and quickly picked up a copy of [Korlash, Heir to Blackblade](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade) that's almost as tall as he is. Dillon grabbed a [Serra Avenger](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Ian_Korlash.jpg)*The fruits of victory.*
+![](https://i.ormos.uk/a1/ed/a1ed1f9b56f72a395c424c236c688085dedf3cfa9caaa7dad68c007584d79864.jpg)*The fruits of victory.*
 
 "I thought we had a chance," said Alan, "especially until I realized I'd misread a card…"
 

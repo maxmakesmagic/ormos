@@ -48,7 +48,7 @@ The Extended Metagame at Worlds was not quite what it was hyped up to be. To hea
 
 **Goblins – 78**
 
-![Goblin Warchief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
+![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 If you thought Extended Goblins were ridiculous before, you should see them after the release of *Scourge*. [Goblin Warchief](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) speeds up the whole works, while Lackeying out a [Siege-Gang Commander](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) is a sickening turn two. The actual configuration of men varies from build to build. In fact, this number is a little misleading, containing a couple of Red Deck Wins, and also [the sensational Gob-Vantage](/en/articles/event-coverage/2003/08-08-extended-get-the-gob-vantage) from the members of Japanese Team Fireball.
 
@@ -62,7 +62,7 @@ The old standby, Rock plays the disruption game, packing Walls of Blossoms and D
 
 **[Mind's Desire](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) – 26**
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 Ah, the boogeyman. The deck keys off "free" spells like [Snap](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap), [Cloud of Faeries](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries) and [Frantic Search](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search), netting mana thanks to a discount from [Sapphire Medallion](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion). With [Merchant Scroll](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll)s, [Intuition](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) and [Accumulated Knowledge](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) for draw power, it usually has no trouble getting off a quick [Mind's Desire](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) for six or more. That's usually all she wrote. The kill comes either from flipping up a maindeck [Tendrils of Agony](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony), or from [Cunning Wish](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)ing for [Brain Freeze](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze), decking the opponent. Last year's champion, Carlos Romao, was seen working this intricate jigsaw puzzle
 
@@ -76,7 +76,7 @@ Played by Bob Maher, Jr. to a first-place finish at the last Master's Series, [T
 
 **Angry Hermit – 18**
 
-![Hermit Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
+![Hermit Druid](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)
 
 The Dutch masterpiece that thrilled Houston also got a touch-up after *Scourge* in an unlikely card: [Dragon Breath](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Breath). Now the deck didn't need to run a mountain and [Anger](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) in order to have a hasty Ghoul swinging for the win. Some versions went even farther, and packed [Dragon Tyrant](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tyrant) and [Dragon Shadow](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow) for extra zaniness. If the Hermit falls to burn, the deck can still function as a Reanimator with bad mana, which can often be enough.
 
@@ -94,7 +94,7 @@ Pedigreed after Fiends, but without the too-painful three-tone manabase, this Wh
 
 **[Aluren](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) – 4**
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 Despite falling out of favor since Houston, [Aluren](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) still finds a few players willing to give it a try. The kill is even easier with [Tendrils of Agony](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) in the Environment, because a [Cavern Harpy](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy) can bounce itself to get instant Storm action.
 

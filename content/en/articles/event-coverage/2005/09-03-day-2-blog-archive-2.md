@@ -101,7 +101,7 @@ render_recovery:
 
 ## Saturday, 11:07 a.m. - Morita Sticks To His Guns
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_morita.jpg)*Masahiko Morita*
+![](https://i.ormos.uk/f2/a3/f2a387398c1bdca1c777be72980b25ecf1d895d47c39ae7eb6ad0a94abb1cf99.jpg)*Masahiko Morita*
 
 As I sat down behind Masahiko Morita to cover his draft the spectators along the rail nodded approvingly. Morita is still something of an unknown outside of Japan when compared to his more famous countrymen. Most of his anonymity can be tied to a reluctance to travel outside of Japan for the Pro Tour. It is only this past season that Morita has started attending every Pro Tour event. He has even begun to travel outside of his time zone for Grand Prix events, going to tournaments in Boston and Seattle. Andy why not? He is one of the most successful Grand Prix players of all time with 14 Top 8 appearances and three trophies.
 
@@ -127,7 +127,7 @@ I asked Morita about his choices after the draft, specifically about the late gr
 
 ## Saturday, 11:40 a.m. - Round 8: Masahiko Morita vs. Jun Nobushita
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b8_nobushita.jpg)*Jun Nobushita*
+![](https://i.ormos.uk/1f/b3/1fb3bc8f3d7387ce6cdd9ef620a54b96ef90cf3574c28ec6a7e0b0b6bad8f8af.jpg)*Jun Nobushita*
 
 Scorekeeper Yuu Kanazawa's eyes bulged as he fanned through Nobushita's mono-black monstrosity. While watching Morita draft I was struck by two things. The first was that green seemed underdrafted. The second was that so was black with late [Scuttling Death](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death)s and [Befoul](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)s being passed around the table like hot potatoes. It all made its way to Jun's waiting hands and his deck featured [Befoul](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul), Clutch of Kagemaro, [Horobi's Whisper](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper), two Throatslitters, [Devouring Greed](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed), and [Dance of Shadows](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows).
 
@@ -137,7 +137,7 @@ Game 2 saw Jun mulligan and although he again had a turn two play that turned in
 
 Morita had Charge in his opening hand for Game 3 as well as [Kami of False Hope](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope), [Minamo Sightbender](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Sightbender), and [Genju of the Falls](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls). With a little help from Raving-Oni Slave he had Jun down to ten on four. The only problem was that Jun was matching him swing for swing with the Slave and a [Skullsnatcher](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher). Morita's turn three Waxmane could have been the difference maker but a clutch Clutch on turn four cleared the path for five more points of beats.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b8_morita.jpg)*Masahiko Morita*
+![](https://i.ormos.uk/2f/7b/2f7ba8329806495c766d29c1a2600e760e01fcb3c5903171a16636ef38c50386.jpg)*Masahiko Morita*
 
 Morita lost his [Kami of False Hope](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+False+Hope) while attacking to [Horobi's Whisper](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper). The only attack he was able to mount was with his Genju which effectively neutered his Charge in hand until he could hit eight mana. Without the Kami the race suddenly shifted in Jun's favor and he attacked Morita down to two and Morita could not attack on the next turn.
 
@@ -149,7 +149,7 @@ Jun was scared of [Mending Hands](https://web.archive.org/web/20050903000000/htt
 
 ## Saturday, 12:21 p.m. - Draft Like the Wind, Rogues!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_asahara.jpg)*Akira Asahara*
+![](https://i.ormos.uk/a5/62/a5620c473a95c0f68bfd5f36c38a0384a53d8c65d1cd45a9a359e12e9bc28d35.jpg)*Akira Asahara*
 
 Hopefully Akira Asahara, Ryouta Imai, and Oliver Oks have solid draft decks for the first three rounds of action on Day Two. I am throwing journalistic impartiality right out the window and rooting for these three players with unusual decklists to reach the Top 8 and spare me another set of elimination matches with nothing but Viridian Rats and Bluetooth.
 
@@ -221,7 +221,7 @@ Akira Asahara was in 12th place after 8 rounds of action and stood the best chan
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_oks.jpg)*Oliver Oks*
+![](https://i.ormos.uk/fd/a7/fda7c3b597d653b5cf8c74ddcea920b65570d83bfe6af5735d01a390b70a0ca0.jpg)*Oliver Oks*
 
 Oliver Oks is an Australian ex-patriot living in Japan teaching English. He has done well at a number of recent Grand Prix and has been accepted into the inner circles of Japanese Magic. He will often sport the latest deck innovations that the top Pros bring to events but for this event he looked homeward. He found and old mate on Magic Online who he hadn't spoken with in some time and he suggested the green-red Kird Ape deck that Oliver was running this weekend. After eight rounds Oliver was in 18th place with a 6-2 record - one loss in each format.
 
@@ -285,7 +285,7 @@ Oliver Oks is an Australian ex-patriot living in Japan teaching English. He has 
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_imai.jpg)*Ryouta Imai*
+![](https://i.ormos.uk/ac/8f/ac8fc8e0155f68eb282e042b151ef801e5dd671522f2d006e050632076b6ab57.jpg)*Ryouta Imai*
 
 Ryouta Imai is a top ranked Japanese player who was invited to this event by virtue of his high composite rating. Even the most seasoned reporters on the Japanese coverage team were familiar with this young man who seemed to come out of nowhere and sweep the first three rounds with his blue-white ninja deck. He was in 22nd place after 8 rounds and had picked up two Limited losses after getting off to such a hot start.
 
@@ -354,12 +354,12 @@ Hopefully all three of these players will be involved in meaningful matches come
 
 ## Saturday, 1:29 p.m. - 20th Century Boys
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_fujiken.jpg)
+![](https://i.ormos.uk/e3/6a/e36add429d20503b1b11ff58e9bc0b82dc1da943129a42e91f59b56b3f41e707.jpg)
 
 This is the tenth anniversary of Japanese Nationals. There is only one player who has played in all ten of those events and that is Ken'ichi Fujita. Ken'ichi and players of his vintage are playfully called the 20th Century Boys ([the name of a popular manga](http://www.spi-net.jp/20century/20century.html)) because they have been playing for so long. He began playing the game around the release of the Dark when he and his friends had to use a Japanese/English dictionary to puzzle out the cards. He went on to win the first Asian Grand Prix in Tokyo during the 96-97 season and took another title in Taipei during 98-99.
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_99jteam.jpg)
+![](https://i.ormos.uk/db/bf/dbbf9be22515583a26b13087fec1dae1f1c0038a788df00bc14ff0bf224a616f.jpg)
 
 After nine rounds of play Ken'ichi has shown that he still has what it takes to play with those fancy thinking machines from the future. He dispatched Tomaharu Saito in the eighth round and climbed up to 26th place in the standings. Should Ken'ichi hold on and make the National team it would be the second time he achieved that honor since…well…the 20th century. He was on the National team in 1999 alongside another player who has had success on both sides of the century mark - Masashiro Kuroda.
 
@@ -387,13 +387,13 @@ Oliver Oks and Akira Asahara both have taken the critical fourth loss before cro
 
 ## Saturday, 3:00 p.m. - Draw Go
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_fujita.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/f9/55/f955b76a727a6b3fe525e01425b2fb40fc71922a5d9f5ad9e48ef7fd4454160e.jpg)*Tsuyoshi Fujita*
 
 Katsuhiro Mori and Tsuyoshi Fujita locked up in what looked like an 11th round elimination match. Both players had 3 losses and a 4th seemed like it would be fatal. Both players chose to play mono-blue decks for this tournament and they settled in for a long match.
 
 Mori was playing BlueTooth - the same exact deck as Masashi Oiso - while the Resident Genius and reigning National Champion Fujita was playing the Neil Reeves-ish Jushi Control with a couple of minor tweaks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/b_mori.jpg)*Katsuhiro Mori*
+![](https://i.ormos.uk/e3/bc/e3bcc7b25acf79467f563807c437c9c1369dbd956747d685adf4bbb3f59d062e.jpg)*Katsuhiro Mori*
 
 After two long, drawn-out, and rules-intensive games (weeks after U.S. Nats and players are still confused about the interactions between [Vedalken Shackles](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) and [Memnarch](https://web.archive.org/web/20050903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch)) the two players were too spent to keep fighting. After a brief discussion they decided to take their chances with a draw and preserve both players' chances.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d7695e539906beafffdb3798d1e50aac92c2419e72a07bc671a1debd93c5373
 render_recovery: []
 ---
-![Brian Kibler](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/dr3.jpg)
+![Brian Kibler](https://i.ormos.uk/72/19/7219e77c9af9cde1c692f2ad24ad5e89c6d5f24ca4812898065959c3e7d3a9f0.jpg)
 
 Brian Kibler went on a tear at Nationals last year, going undefeated before clinching his Top 8 spot and making a few draws and concessions in the final rounds. Despite dominating the swiss, he had a bad matchup in the Quarterfinals, and had to go home without a spot on the National team. Thus far he's on the same track as last year, finishing yesterday's swiss rounds in first place. He's hoping to keep the momentum going today, and take that final step on Sunday towards being a member of the American team for the first time in his career.
 

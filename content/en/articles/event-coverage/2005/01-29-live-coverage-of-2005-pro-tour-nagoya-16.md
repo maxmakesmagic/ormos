@@ -68,7 +68,7 @@ Lets see how you did:
 
 It seems that, at least insofar as the No. 1 common in each color is concerned, there is little disagreement: [Waxmane Baku](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) and [Horobi's Whisper](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) take the top slots with little challenge -- although Rich Hoaen seems to think that the Spike Tail might edge out the Waxmane some of the time.
 
-![Okiba-Gang Shinobi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
+![Okiba-Gang Shinobi](https://i.ormos.uk/74/4c/744ccd18dbb5e0b4f5163d456274c4fcb7dd90d19d4359d467ab3767bb71fd70.jpg)
 
 Instead, it seems that the murkiness comes with respect whether Okiba-Gang Shinobi, (the 3/2 double-discard Ninja) or [Takenuma Bleeder](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder) (a 3/3 beater for ![2 generic mana](/assets/mana/colorless2.svg)![Black mana](/assets/mana/black.svg) -- who also happens to be an Ogre) wins the silver -- an issue on which the pros seem split. Antonio DeRosa and Gadiel Szleifer are reluctant to give up the tempo on turn 4 by casting Okiba-Gang Shinobi (or facing the real possibility that they may not have a unblocked turn four animal), preferring the straightforward aggressiveness of the Bleeder.
 

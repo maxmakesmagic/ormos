@@ -44,7 +44,7 @@ archive_source:
   sha256: 2c127d98920fac4da0d6801b620bea691d7c9cd767e193a4ea69699c11151dfb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/sf1_1.jpg)Luca is playing red green while Florian runs mono green [Tooth and Nail](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).  
+![](https://i.ormos.uk/4d/50/4d50b7b9336614ee2c696b942b89de4a973b254d01b4f39b297f1e3036d9d73b.jpg)Luca is playing red green while Florian runs mono green [Tooth and Nail](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail).  
  Luca wins the dice roll and elects to play but it is only a small advantage.  
  Indeed, not only does he have to take a mulligan, he also misses land drops on turn three and four.
 
@@ -71,7 +71,7 @@ At this point, things look really bad for Luca, with only two 2 powered creature
 
 That's when Luca tries his last chance, casts a slogger despite his three mountains and Florian'slaver, shoots Solemn and attack for four more (20-10). On his turn, the German sacrifices his slaver. Luca stands up, and invite his opponent to take his seat, provoking laughs and applauding of the crowd. Going around the table, he shoots Slogger with itself.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/sf1_2.jpg)
+![](https://i.ormos.uk/53/fa/53fa727fea2326dc098e5f3613e734a8dbc2d7e00d9c579bc57aa579ba3a41cd.jpg)
 
 Luca "How many cards in your library?"  
  Florian "mine?"  

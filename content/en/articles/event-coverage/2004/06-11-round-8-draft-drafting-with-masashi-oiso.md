@@ -44,7 +44,7 @@ archive_source:
   sha256: b573efb05bfde21a517980d15cb5d378541f5624f4f70f2a5850b056733ca665
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/dr3_1.jpg)
+![](https://i.ormos.uk/cf/77/cf777d4bb33d6193111957de9c7e5f887c9f476cef00e584ca0601ce157b1acb.jpg)
 
 Masashii Oiso has had a hot season, making 3 of the last 6 Pro Tour Top Eights. His chances at his home country's nationals, on the other hand, are a bit long. Seated in Pod 2, he has difficult but possible odds of reaching the Championship. Sitting down between Shinosuke Hayashi and Shunsuke Kamei, he had nothing but a serious, thoughtful expression on his face.
 

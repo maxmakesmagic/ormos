@@ -57,7 +57,7 @@ In the fourth draft of the event, Nicolai started out strong (well, perhaps too 
 
  
 
-![Shriekmaw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
+![Shriekmaw](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)
 
 The next pack served up [Hostility](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hostility), [Fodder Launch](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fodder+Launch) and [Moonglove Extract](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Extract) and he went with the unexciting but always dependable "Seal of Fire." He then took a [Wizened Cenn](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) over the [Cloudthresher](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher) (having already passed [Imperious Perfect](https://web.archive.org/web/20080216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect)), hoping to keep his options open.
 

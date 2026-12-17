@@ -44,7 +44,7 @@ archive_source:
   sha256: caaa05ed5a417f5b79a1c47f930819786c861a3a60d73686789c5b2234f55747
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/draft2_walamies.jpg)*Tomi, showing his sullen side. This cracks them up at the comedy clubs.*
+![](https://i.ormos.uk/95/0e/950e65cefe7965086364f4d85fcee2f4e387e334662a6a3c7c4de15bec0a09ed.jpg)*Tomi, showing his sullen side. This cracks them up at the comedy clubs.*
 
 Of all the people that I have watched draft, I think that I like watching Tomi the most. Articulate and thoughtful, he is more likely than most to think outside the box and find the best option in any situation. If there is ever a good person to learn the potential of cards from in draft, Tomi is your man.
 
@@ -56,7 +56,7 @@ Having come to Prague early and spent most of the week drafting with various Sca
 
 The decision in the first pack was between [Disembowel](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel) and [Moroii](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii). Given that Tomi likes to remain pretty flexible in his drafting, the [Disembowel](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel) was the logical choice. One way or another, it would definitely get played, and as such, made it into the pile. If anything, pack two was tougher, with [Vedalken Dismisser](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser), [Golgari Guildmage](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Guildmage), [Char](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) and [Overwhelm](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overwhelm). For Tomi, the [Char](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) was the safe card to take, though he was definitely tempted by the Dismisser. Passing along on [Moroii](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) and Dismisser seemed like a pretty good signal to the player to his left to go into blue, and it looked that Tomi was going to eschew the straightforward route to card advantage offered by blue.
 
-![Agrus Kos, Wojek Veteran](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agrus+Kos%2C+Wojek+Veteran)
+![Agrus Kos, Wojek Veteran](https://i.ormos.uk/4b/4e/4b4ed4dd7563be8fcb2f981764ef4aeb49671da6648a0ee2f2cde95c3ff654db.jpg)
 
 He took a third pick Argus Kos, Wojek Veteran, and suddenly had a nice little three-colour tripod together: Boros for pack one, Orzhov for pack two and Rakdos for the final pack. An aggressive build on this trinity worked very well for Masashi Oiso in pod one, and indeed Tomi went 3-0 with a more controlling style. Given the fights going on for blue and green, it looked like a nice metagame call.
 

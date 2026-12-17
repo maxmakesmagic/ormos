@@ -93,7 +93,7 @@ Hello, this is Craig Jones, and I'll be giving you a player's eye view of the 20
 
 Please feel free to cheer me on. All donations of karmic well-wishing gratefully accepted (And I really need all the help I can get!)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Masses1.jpg)
+![](https://i.ormos.uk/3b/18/3b184e6b55bde178e60b3c906b247a724cd67dc9b1fd0bf81aa1a5bf2074f0a7.jpg)
 
 Tomorrow will see me at my fifth World Championships, fourth as a player. I am not on a National Team, although I will of course be cheering on the English team (and the Scots, Welsh and Irish). In the Player of the Year race I'm kind of in no-man's land. Even if I win the whole event I still won't be able to catch Shouta Yasooka. Reaching Level 5 is a valid target, although for that I'd need to reach the Top 8. Hmm… that might need a lot of cheering.
 
@@ -119,7 +119,7 @@ Anyway, time to get a good night's sleep and be ready for action tomorrow.
 
 Aah, so nice to be in a hotel in walking distance of the venue. All I had to do this morning is fall out of bed and then I'm there.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/flags1.jpg)
+![](https://i.ormos.uk/3a/1b/3a1bbe85ff7bff2d5442a8e4968669a94ec36849e70cf6dfbdd7ceaa6b076116.jpg)
 
 Normal Pro Tours kick off around 10 in the morning, but this is a little special as we're at the World Championships. A very long queue for the PTQ had to be displaced. Yes, shoo shoo, out of the room, it's time for the opening ceremony.
 
@@ -211,7 +211,7 @@ Okay, so it's not exactly original, but I did get a turn-two kill out of it last
 
 In case you've been living under a rock for the last month or so, the object of the deck is to ramp up to nine mana as fast as possible and then bust out a [Dragonstorm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) with a storm count of three. The three copies, plus the original, allow you to fetch four [Bogardan Hellkite](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) out of the deck, and that will be 20 damage to the face thank you very much.
 
-![Bogardan Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)
+![Bogardan Hellkite](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)
 
 To be honest I was reluctant to play it as I expect they'll be a lot of hate tomorrow, but it's hard to argue with the raw power. The deck kills on turn four with frightening consistency. That's too fast for most beatdown decks, and while control decks have counterspells, the deck can trump that by tapping all their land at end of turn with [Gigadrowse](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) .
 
@@ -225,7 +225,7 @@ The deck isn't original and most players will have tested against it, but it per
 
 Oh dear, that's one of the problems with going in with an obvious target deck. People are gunning for it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round1Players.jpg)
+![](https://i.ormos.uk/7c/ab/7cabf086a1fb511a63816946b9ee1ab497b176f445727401c797c5aa34e99fac.jpg)
 
 This was kind of an odd pairing. I was paired against Rasmus for Round 1 of last year's World Championship. He won that one, so I at least had a shot at revenge this year.
 
@@ -249,7 +249,7 @@ Curse you Big Oots! I will have my revenge!
 
 Hmm, probably should have picked a faster deck. Round two I got to take on the Hall of Fame in the form of Darwin Kastle. This was in the feature match area out in the lobby.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/CraigJones.jpg)*The Professor*
+![](https://i.ormos.uk/45/ee/45eee36c62910dc9ccd420bcff5df0e513f1cc660d40381a79b98888be389b8d.jpg)*The Professor*
 
 Darwin was running Blinking Snake, which in theory should be a good matchup. I get to tap him out at end of turn and then go off without worrying about any [Rewind](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind) malarkey. Unfortunately, my [Gigadrowse](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) s decided not to come to the table. He did present me with the opening for the fourth turn kill, but the deck missed the window, and after that he had enough guys to knock me down and [Mystic Snake](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) s to stop me going off. Come on deck, wake up, dammit!
 
@@ -259,7 +259,7 @@ Game 3. Yep, still kicking myself about this one. At one point I felt I couldn't
 
 The first was to go for [Gigadrowse](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) too early. He was able to counter one copy with [Mystic Snake](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) and then have guys available to tap my Lotus and prevent me from going off. When I did go off, he had a [Voidslime](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidslime) to counter the storm trigger. The one Hellkite did allow me remove the Arbiter, but I then made another mistake: my forgetting to use Niv-Mizzet in concert with the remaining two damage to kill his Viper. With Glare out I really needed to kill as many creatures as possible. The game went into extra turns and got very tight. I was able to force down another Hellkite, but on the third extra turn, Darwin cast Supply for seven men.
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 In my last turn I had a very tough choice. As Darwin was tapped out, I could cast the third Hellkite in my hand to try and kill as many creatures as I could and settle for the draw. I calculated this wouldn't be enough to stop him from tapping my dragons and attacking for the win. My only out was to go straight to his head and then hope the top of my library would yield either the fourth Hellkite or one of the three [Dragonstorm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) to fetch it (I had a lot of counters on storage lands). [Telling Time](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) gave me more hope, but alas, it was not to be. Oh well, can't topdeck all the time.
 
@@ -303,7 +303,7 @@ Predictably, the British contingent is wallowing in mid-table mediocrity and eve
 
 So of course I lost the first game. I mulled to 5 and made a procession of [Lotus Bloom](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) s that got switched off with Glare.
 
-![Persecute](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persecute)
+![Persecute](https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg)
 
 Game 2 was also hairy. I had the turn-four kill off turn one suspended Bloom, two [Seething Song](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) , and [Dragonstorm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) in hand. Unfortunately I had no hand protection and had to sweat out Stuart not ramping up to turn 3 [Persecute](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) . He had the [Persecute](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) (two in fact!), but no second black mana source.
 
@@ -327,7 +327,7 @@ Fortunately none of those are particularly fast, so I can afford to wait until t
 
 Then I had the tricky situation of wondering what to sideboard. I opted to bin [Grozoth](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth) , Niv-Mizzet and a [Telling Time](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) to bring in [Repeal](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) s as anti-CoP measure and general Signet irritant.
 
-![Trickbind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickbind)
+![Trickbind](https://i.ormos.uk/50/4e/504e9f58c573429a0828a8707c17ee276030815599a7e239b3cec8cef0f40f0a.jpg)
 
 Game 3 was cagey despite Hayrynen stumbling on lands. I wasn't able to take advantage and saw two [Lotus Bloom](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) s come in, to eventually be disenchanted. Hayrynen had hit me with an early [Lightning Helix](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and was at an irritatingly safe 22 life, especially as I'd drawn one of my Hellkites. I again failed to draw [Gigadrowse](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) and went for it a little on the premature side (basically I was so pleased to see only one blue mana rather than two blue for [Shadow of Doubt](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt) , I forgot about the equally sideboard-friendly [Trickbind](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickbind) ).
 
@@ -339,7 +339,7 @@ So I managed to turn an 0-2 deficit into a nice 4-2. This sets me up nicely for 
 
 C'mon Let's Hear Those Cheers
 
-![Gigadrowse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gigadrowse)
+![Gigadrowse](https://i.ormos.uk/7f/6f/7f6f77a36502f1c7d09c59d58a13d736085ab15214ff4caaca2d469f164bd43d.jpg)
 
 Overall the [Dragonstorm](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) deck felt very powerful. There are some bad matchups (the [Proclamation of Rebirth](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proclamation+of+Rebirth) life deck immediately springs to mind), but that's true of every deck in Standard at the moment. In such a diverse field, playing the deck that kills on turn four or sooner isn't a bad call. Other versions run a Tron mana base, but I've been really pleased with [Gigadrowse](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) . I tend to keep them in even against the aggro decks.
 
@@ -393,7 +393,7 @@ Ben Coleman: "*Ravnica*."
 
 Craig S: "Gimme those lands!"
 
-![Jaya Ballard, Task Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jaya+Ballard%2C+Task+Mage)
+![Jaya Ballard, Task Mage](https://i.ormos.uk/a9/96/a99670529fa85475ab0bd0f3e52e5565cbde4b8652759f241c016093c0e9fb23.jpg)
 
 The draft lapsed into further comedy when what was supposed to be a quick draft was delayed when a game between Ribchester and Brian Connolly dragged on forever and actually went to Game 5. The reason? Well Jaya does have a third ability, the Inferno one, that everyone forgets about. "Both take 6, start again." Sigh.
 
@@ -631,7 +631,7 @@ As an interesting aside, since arriving here, I've been asked by about four diff
 
 ## Friday, December 1: 11:00 am - Round 13 vs. Arnost Zidek
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 Okay, so I get to play my very first game with this deck. Preparation is over-rated.
 
@@ -643,7 +643,7 @@ Unfortunately, my mighty pachyderm army got shut off at the pass or something, a
 
 Oh yeah, I used to play red decks. Should have seen that coming. And that means… ulp… he'll probably have [Flametongue Kavu](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu) as well. Oh dear, this doesn't feel that good a matchup any more.
 
-![Fledgling Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fledgling+Dragon)
+![Fledgling Dragon](https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg)
 
 Game 3 was actually really close, and I didn't even draw [Wild Mongrel](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) until later on. Instead I played out two [Dark Confidant](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) s (against Boros? Why not, living dangerous is fun.) and charged them in on suicide missions with [Tin Street Hooligan](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tin+Street+Hooligan) s into a [Silver Knight](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight) . I tried to get Zidek down into burn range, but he was able to gain 3 precious life from a [Lightning Helix](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) . A baby Dragon came in fully fledged, and I was in trouble.
 
@@ -669,7 +669,7 @@ Game 2, and Duncan put a stop to that plan straight away when he put [Sacred Gro
 
 *(I may have used my own Pro Player card as an Elephant token and then pitched two extra cards to the mongrel because I thought it was a 1/1 but we won't talk about that. It's early in the morning afternoon.)*
 
-![Reshape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reshape)
+![Reshape](https://i.ormos.uk/67/15/6715947d5071d0d2c03e81cd4d7b9cf8144f7f7705686f4c56d1e053a0981f35.jpg)
 
 As the match was over fairly swiftly I got to see the brain-bending concoction Guillaume Wafo-Tapa and fellow French had brought to the party. Pierre Canali had told Rich Hagon yesterday that they were playing possibly the most complicated deck in the history of **Magic**. Wafo-Tapa's hapless Japanese opponent had to summon a judge just to ask what the cards in Wafo-Tapa's deck were. At the end he still didn't understand what the deck did as Wafo-Tapa fizzled both games.
 
@@ -695,7 +695,7 @@ Although Goblins is an aggro deck, I boarded in three of the [Cabal Therapy](htt
 
 So a win would probably net me some cash and two wins would be a nice amount of cash. Unfortunately, I've got to get through Jelger Wiegersma, one of the best players in the world and just two wins away from enough points to make level 6. He's running [Mind's Desire](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) with sac lands and tons of rituals. Against normal aggro decks it should be a walk in the park for him, but my deck has a combo that can kill him on turn two if I lay [Destructive Flow](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Flow) , and after boarding I can try and disrupt him with [Cabal Therapy](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) .
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 Game 1 I don't get [Destructive Flow](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Flow) , and Jelger goes off with a low storm count but hits a second [Mind's Desire](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) off the fourth and last card.
 
@@ -737,7 +737,7 @@ MOUNTAIN!!!!!!
 
 That was unreal. I think I revealed/drew around 12 or 14 cards and only saw a couple of land. Meanwhile, Bob is picking away at my life total and I'm just not going anywhere as my hand is completely log-jammed.
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 I was also desperate for a [Cabal Therapy](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) . That would allow me to take out the [Wrath](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) Siira is sitting on and remove the [Dark Confidant](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) . But no, I can't draw that either. When a second red source finally appears about a billion turns too late, Siira finally decides to wipe the board with [Wrath](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) and then mops up with a second Descendant.
 

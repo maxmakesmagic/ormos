@@ -44,7 +44,7 @@ archive_source:
   sha256: 566c41cf6eac7f6dd7c69f7bcf57015ce68f4a9cbec7eac5ec143b2f8c869964
 render_recovery: []
 ---
-![Nassif v Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm12_1.jpg)
+![Nassif v Rubin](https://i.ormos.uk/33/d2/33d27651a3f08c053f3a9c2c366274a2ed6e8a99684374037f9741f85b8811ae.jpg)
 
 All of the players in the Feature Match Area were facing elimination. Anyone without twelve points would be done for the day and the who's who of Magic that sat on the stage all had two losses pressing into their backs. Gabriel Nassif saw many a Day 2 and his fair share of Sundays last season. 
 
@@ -60,7 +60,7 @@ Ben just shook his head slowly and noted sadly, "...and you don't have a die eit
 
 ### Game 1
 
-![Gabriel Nassif](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm12_3.jpg)
+![Gabriel Nassif](https://i.ormos.uk/0e/00/0e001d0fe2edf2cb2e2f4ba045bde3b750f8c45f2cff4cb737769a4e925653da.jpg)
 
 Gabriel opened with a [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) and Ben played an [Ancient Den](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den) and a [Lifespark Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespark+Spellbomb). Gabriel frowned at his turn two [Alpha Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr), "Why aren't you a Den-Guard?" He attcked for two on the next turn and equipped the Myr after playing his third land.
 
@@ -74,7 +74,7 @@ Gabriel tried to muster his trademark smile while he looked through his sideboar
 
 ### Game 2
 
-![Ben Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm12_2.jpg)
+![Ben Rubin](https://i.ormos.uk/01/0b/010b7ead1670648e968ac3eee14a0374b38d2835a7003f9b5802be3769d2a09b.jpg)
 
 Gabriel sent back a five land hand after an intense internal struggle. The next hand had three lands and that was all he would manage for most of the game. His [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) allowed him to [Detonate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate) a Wizard replica and cast an Icy but he could never quite get in the game despite a slower start from Ben. 
 

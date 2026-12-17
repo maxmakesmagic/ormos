@@ -60,7 +60,7 @@ Gabriel Nassif's Decree.dec from the European Championships piqued more than a f
 
 Despite a lack or recent successes, [Psychatog](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) players continue to tinker with various builds, searching for the magic potion that will return the deck to its former glory. More than a few players were seen registering [Darkwater Catacombs](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkwater+Catacombs) and [Deep Analysis](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) this morning—are they playing Tog or UZI? Or both?
 
-![Trade Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trade+Secrets)
+![Trade Secrets](https://i.ormos.uk/00/8b/008b9ffb32199b914779d4d2f0cd09ad4a4b2c7a8ba7f1879b30ccd1721d84d8.jpg)
 
 [Mind's Desire](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) decks were on everyone's minds last night. There were three different builds floating around. While the consensus seems to be that the Tight Sight version that was played by Kai Budde and his teammates during the Euros is not very good, the Japanese players yesterday seemed fond of Olivier Ruel's [Trade Secrets](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trade+Secrets)/[Nostalgic Dreams](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams) build that carried him to a 6-1 record in the constructed portion of the same event.
 

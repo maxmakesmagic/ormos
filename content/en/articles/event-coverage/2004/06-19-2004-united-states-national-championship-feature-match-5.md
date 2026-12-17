@@ -44,7 +44,7 @@ archive_source:
   sha256: b3272cd8dba6df0c0f67ae2589f09bea4dce932997beb4b0195728d9f6b72819
 render_recovery: []
 ---
-![Mike Hall](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm13_1.jpg)
+![Mike Hall](https://i.ormos.uk/56/00/56004e19ff4ba775af91e479b73a03a7440eb827ef50ff7269c42301f916a0b0.jpg)
 
 Mike Hall made it into this tournament at the last possible chance: the midnight Constructed Grinder. Since then he's only posted a disappointing 2-3 in Constructed, but his perfect record in the draft rounds means that he has a good chance at Top 8. Alex Melnikow is an excellent player from Syracuse who's been on the Pro Tour for a while but hasn't yet had a high profile finish. He qualified for this tournament based on his rating.
 
@@ -58,7 +58,7 @@ Alex, like Elf and Nail players all around the world, started with [Forest](http
 
 Alex found a Wooded Foothills waiting for him and immediately cracked it for a [Forest](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). He used that mana for a Wirewood Herald and clamped it, drawing two cards first and then searching up a [Viridian Shaman](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman). He ended his turn with an untapped Birds, not wanting to trade in precious mana for additional cards.
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
 Mike had another [Thoughtcast](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) and a [Great Furnace](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace). He Clamped his [Frogmite](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and added [Chromatic Sphere](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) and [Myr Enforcer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). [Frogmite](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and [Arcbound Worker](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) reduced Alex to fourteen life. Alex played a [Forest](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and then [Viridian Shaman](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) with an interesting choice of targets. [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) or [Myr Enforcer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer)?
 
@@ -95,7 +95,7 @@ Mike: "You drew a [Pyroclasm](https://web.archive.org/web/20040619000000/https:/
 
 Alex cleared the board and drew two for his troubles. Mike still couldn't get anything going, and Alex just ran the first half of [Tooth and Nail](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), fetching Symbiote and Shaman. Mike could only play [Great Furnace](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace), shaking his head at his misfortune. Alex hit the Vault with Shaman, then made a Symbiote, then tried to remake the Shaman again but ran right into [Mana Leak](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). He grimaced at his mistake; he should have killed the Seat instead. He tossed the Symbiote into the Clamp to try to salvage the situation.
 
-![Alex Melnikow](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm13_2.jpg)
+![Alex Melnikow](https://i.ormos.uk/c8/ec/c8ecc0d155ed05872b0af8f65304b63b78b40195986a8cd9c282a81fb38487aa.jpg)
 
 Mike drew and played Ravager, fidgeting with a towel much like the one carried by Gerard Fabiano. Alex found Wirewood Herald and sent it into the Clamp, getting his fourth Shaman to take out the Ravager. A few turns later he entwined [Tooth and Nail](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) for [Triskelion](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Darksteel Colossus](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus).
 

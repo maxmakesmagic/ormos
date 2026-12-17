@@ -44,7 +44,7 @@ archive_source:
   sha256: 66c3d29bbb130f157833ffc756f3ee8260ffa01be86acaa6d68bc4ce6831b9a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a897.jpg)
+![](https://i.ormos.uk/45/50/4550dd83d7599c0e09dc1fbc18f1f239288bdf6b4d35286ed945ab882731d6d8.jpg)
 
 Wolfgang is a player with a very good resume. Why haven't we heard too much about him? He's from Germany, nuff said. Daniel is the undefeated amateur of Grand Prix Lyon, so when he keeps up the pace, he can net not only whatever he wins in the main event, but also leaves Lyon with the amateur prize money - $1500. Not bad a deal for playing Magic for one weekend. There are times I don't make that kind of money playing...
 
@@ -64,7 +64,7 @@ It got replaced by another one, while Daniel could only make a Goblin Replica.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a898.jpg)
+![](https://i.ormos.uk/4d/a5/4da572670f0794841420a7f5fa0e78db7fedd47db43ccfc9b0c091f5fcc8afcc.jpg)
 
 Daniel kept and Wolfgang could handle his opening hand too.
 
@@ -78,7 +78,7 @@ Wolfgang had a 4 land, 3 equipment opening hand while Daniel had to start, so he
 
 Wolfgang would not take any more risks and mulliganed after not too much thought. Both players talked a little about their decks while Wolfgang tried to shuffle his deck some more and both were agreed in playing 14 creatures this match; friendly atmosphere. Wolfgang mulliganned again, so he would have to try to beat Daniel with only 5 cards in his opening hand AND start the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a899.jpg)
+![](https://i.ormos.uk/0b/f6/0bf6168ecc24c60a1e905baa6a7b03fd579510fe9072037facddfb5c42efdb4e.jpg)
 
 Daniel seemed to be the most relaxed guy in the world right now and Pyrite spellbomb for Daniel and Leonin Den-Guard for Wolfgang were the first plays of the last game. The Den Guard got Terrored, but he was followed by Yotian Soldier and Neurok Hoversail.
 

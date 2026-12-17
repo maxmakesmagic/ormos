@@ -48,7 +48,7 @@ Jonathan Melamed and Matias Soler are studies in contrasting styles. Melamed, a 
 
 Standing in his way was Soler, an Argentinian with no previous high-level experience and an aggressive Green Red Monsters deck full of the biggest, baddest creatures in Standard today.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Quarters%20Soler.jpg)
+![](https://i.ormos.uk/1e/f6/1ef6b1648361fc17206924ddba6467d8d9fc6b2d6a9fb9836ed6b29d0a92640c.jpg)
 
 *Matias Soler*
 
@@ -64,7 +64,7 @@ Eventually, he was able to evolve his [Cloudfin Raptor](https://web.archive.org/
 
 Now with plenty of mana and the play, Melamed seized the early initiative, tapping down an [Elvish Mystic](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic) with [Tidebinder Mage](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) and following up with [Nightveil Specter](https://web.archive.org/web/20131107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) and a Nykthos, Shrine of Nyx. That, in turn, let Melamed zip ahead and out-mana the otherwise explosive Green Red deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpsnt13/Quarters%20Melamed.jpg)
+![](https://i.ormos.uk/91/ca/91ca504b0ac3b2523c6155df07bba18ea259950cae67ffab1817f8d89d664ee5.jpg)
 
 *Jonathan Melamed*
 

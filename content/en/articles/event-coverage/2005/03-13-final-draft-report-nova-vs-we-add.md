@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-Nova and We Add are two teams with very different stories. The former boasts lots of Sunday experience in Team Limited -- Gabriel Nassif burst onto the pro **Magic** scene as a part of Les Plus Class, the PTNY 2001 finalists, and B-seater David Rood finished second at Pro Tour-Boston the next year with the Canadian team 2020 (both teams were defeated by Kai Budde's Phoenix Foundation). Nova's third, Gab Tsang, is one of the game's grizzled veterans, and was playing in Top 8's before his teammates had even thought of the Pro Tour ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/final_draft.jpg)*The six players squared off for their final draft of the weekend.*
+Nova and We Add are two teams with very different stories. The former boasts lots of Sunday experience in Team Limited -- Gabriel Nassif burst onto the pro **Magic** scene as a part of Les Plus Class, the PTNY 2001 finalists, and B-seater David Rood finished second at Pro Tour-Boston the next year with the Canadian team 2020 (both teams were defeated by Kai Budde's Phoenix Foundation). Nova's third, Gab Tsang, is one of the game's grizzled veterans, and was playing in Top 8's before his teammates had even thought of the Pro Tour ![](https://i.ormos.uk/8a/22/8a2257c7f7c3b5e8ed3c553a30b570d32b06cbf607dc965d4db1a890c9051c72.jpg)*The six players squared off for their final draft of the weekend.*
 
 We Add is the quintessential Cinderella story. Adam Chambers, a young player with a lot of potential, found himself with no team coming into the event, so he hooked up with Andrew Pacifico for the Last Chance Qualifier and won a slot the night before the Pro Tour. From there, We Add never looked back, and rolled over the field, landing here in the finals.
 
@@ -65,7 +65,7 @@ Smith started picking up little red and black creatures, and Tsang was ready wit
 
 At least one Blademaster was passed because Pacifico drafted the first real bomb -- [Yosei, the Morning Star](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star). If he could stall the early game, it looked he'd have a great chance against Rood's deck, which was sorely lacking in removal and bounce to this point.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/finaldraft_add.jpg)*We Add rapidly reviews picks and color choices.*
+![](https://i.ormos.uk/95/8c/958ca37adfa9c81e7de4e384f1294f57bd521e5c71cbc5d8030f8476f92c7f82.jpg)*We Add rapidly reviews picks and color choices.*
 
 Rood took [Soratami Mirror-Guard](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard) (his favorite card, the one he considers the most important in the format), allowing the blue Honden to float to Chambers. If Rood's deck was going to be all creatures, they might as well be good ones. Actually, he was just getting started. His next two picks were Meloku the Clouded Mirror (a.k.a. the Clouded Mirror of Victory, a.k.a. The Best Finisher of All Time, a.k.a. GG) and [Soratami Savant](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant).
 

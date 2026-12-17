@@ -417,7 +417,7 @@ Of note was Ryan Mark Beley’s Kithkin deck that took out the last Trial. He th
 
 *by Noel Neo*
 
-![Stillmoon Cavalier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stillmoon+Cavalier)
+![Stillmoon Cavalier](https://i.ormos.uk/09/16/091657c43f6a0480079284013ef013d40b53368c678c99bd4321cca9d8fff3d5.jpg)
 
 If there is a card that defines this event, it would be [Stillmoon Cavalier](https://web.archive.org/web/20080829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier). With Kithkin being a dominant deck in the format and the plenitude of black creatures and removal spells in Faerie, Doran and Aggro Red decks, the Cavalier often doubles as an impassable wall and an unblockable attacker that cannot be removed.
 
@@ -604,7 +604,7 @@ A [Wilt-Leaf Liege](https://web.archive.org/web/20080829000000/http://gatherer.w
 
 With his options dwindling rapidly, Raphael balanced the need to defend himself against the need to win the game before his own enchantments took him out, and chose to send two tokens into the red zone. At Joselito’s next attack step, Raphael then played [Cryptic Command](https://web.archive.org/web/20080829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), opting to tap all creatures and send the Liege back to Joselito’s hand. Nonetheless, [Mutavault](https://web.archive.org/web/20080829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) could still attack to force a chump block.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpman08/Raphael%27s%20Bane%20and%20Boon.JPG)
+![](https://i.ormos.uk/46/5f/465ffec2a9b9261d57a14dd671dca2c6c48759d13516d89235994f6133d3e41f.jpg)
 
 Raphael continued to send half of his four tokens into attack, barely enough to maintain the life total balance, and nowhere near what would be required to catch up. When Joselito next swung with his creatures, Raphael allowed them in before blocking with [Mutavault](https://web.archive.org/web/20080829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault) and two tokens a piece. With damage on the stack, [Scion of Oona](https://web.archive.org/web/20080829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) came in for Raphael to ensure his creatures remained in play (*a moment of confusion ensued at this point as Joselito had not explicitly said that he would assign one damage to each token, nonetheless the final judge ruling was that the implicit implication was sufficient*).
 

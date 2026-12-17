@@ -705,7 +705,7 @@ Dealers tend to have a unique finger on the pulse of any given tournament. For o
 
  
 
-![Humility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humility)
+![Humility](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)
 
 This weekend, with Legacy taking the stage, a number of players were looking for older, harder to find cards. Cards that haven't seen a PTQ in years, if ever, came out in force as dealers sold [Wasteland](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), Sinkhole, [Null Rod](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Rod), [Misdirection](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misdirection), [Back to Basics](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics), Rishidan Port, [Vindicate](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate), [Humility](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility), and [Moat](https://web.archive.org/web/20090307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat) were all strong sellers on the weekend.
 

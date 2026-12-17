@@ -48,7 +48,7 @@ Every year at US Nationals, hundreds of players show up on Thursday to try their
 
 There have been many high-profile players who have qualified in the Grinders in the past. Eugene Harvey made the National team in 2001 after winning the first Grinder of the day. Craig Wescoe, Jon Finkel, Bryce Currence, and Ben Stark are all name players who have emerged victorious from at least one of these grueling tournaments.
 
-![Oxidize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidize)
+![Oxidize](https://i.ormos.uk/56/d5/56d55919a8d6687f8dfefc1a87c44d3adf0ce46ab97ee00d7c6aafc85c4cd80e.jpg)
 
 This time, though, the only notable thing about the list of winners is the lack of how notable it actually is. Out of twenty-eight Grinder winners, there is a single Grand Prix Top 8 (contributed by Michael Krumb at the last event in Kansas City) and no other premier finishes. Josh Lytle has made a name for himself as an occasional Internet writer. Beyond that, well, there are a bunch of players who now have the chance to show the world what they can do with the Magical cards.
 

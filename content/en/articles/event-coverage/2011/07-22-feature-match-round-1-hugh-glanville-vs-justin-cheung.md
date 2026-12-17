@@ -50,7 +50,7 @@ And the winner was a worthy one indeed. Hugh Glanville represented Australia in 
 
 Glanville got his tournament started in the worst way possible, with a mulligan to four. Cheung mulliganed to six, and eying up Glanville's lone [Island](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) in play, chose to summon an [Overgrown Battlement](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) instead of casting a [Rampant Growth](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r1_cheung.jpg"></div>&#10;&#10;			<div><i>Justin ''Juzza'' Cheung.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1a/a2/1aa28382a47cfdd49acd84be099bd10ea71230ec36324ddaec31fe6b138c2057.jpg"></div>&#10;&#10;			<div><i>Justin ''Juzza'' Cheung.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -60,7 +60,7 @@ Glanville placed a [Twisted Image](https://web.archive.org/web/20110722000000/ht
 
 With the wind taken out of Cheung's sails, both players settled into playing lands and passing their turns. Cheung made the first move, tapping out for a [Primeval Titan](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), which resolved. Cheung followed up with a [Mountain](https://web.archive.org/web/20110722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), tagging Glanville in the face.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r1_glanville.jpg"></div>&#10;&#10;			<div><i>Hugh ''don't call me Granville!'' Glanville.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fe/9b/fe9bfcaa63cafc33707f3546a5ee774ee7315c92392157e312eba411d575930c.jpg"></div>&#10;&#10;			<div><i>Hugh ''don't call me Granville!'' Glanville.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

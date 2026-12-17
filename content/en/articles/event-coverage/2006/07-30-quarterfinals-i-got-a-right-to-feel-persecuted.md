@@ -48,7 +48,7 @@ render_recovery: []
 
 Both players shuffled in complete silence, and though they brought their A-game, neither brought a die. Gravy trainer Tim Aten was looking to continue the ride, while Ben Zoz was a member of the 2004 National team and anxious to don the red, white and blue for Team USA once again. 
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat06/QF_Zoz.jpg)*Ben Zoz, true patriot.*
+![](https://i.ormos.uk/3d/6a/3d6a5572744ce957686b03d1ae5f45a1489af9036caa6e7dd7ea6eb77e76b3a2.jpg)*Ben Zoz, true patriot.*
 
 Zoz brought his Solar Flare, with tricks and tools and fatties aplenty, while Aten went with his trusty 'Tron build, with pretty much the same things but in different colors.
 
@@ -84,7 +84,7 @@ With four Signets but only one piece of the 'Tron in play, Aten tried to steal a
 
 Yosei joined Ben's team, then met [Confiscate](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) and turncoated over to Tim's side. [Angel of Despair](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair) brought Yosei back for a tearful reunion, and Tim was forced to [Demonfire](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) it into the RFG.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat06/QF_Aten_Zoz.jpg)*Nationals Top 8 players, A to Z*
+![](https://i.ormos.uk/9d/fc/9dfc3df17ee6a5407f323a8ea5c81168af56880700ea6274db195de1e6be39a7.jpg)*Nationals Top 8 players, A to Z*
 
 The Angel went into the zone, and when Ben announced [Cranial Extraction](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), Tim conceded.
 
@@ -124,7 +124,7 @@ Aten topped [Remand](https://web.archive.org/web/20060730000000/http://gatherer.
 
 With a half-dozen 'Tron pieces and five other lands, Tim couldn't find anything worth spending it on. Water, water everywhere, and not a drop to drink.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/usnat06/QF_Aten.jpg)*Tim Aten tries to suck out his lip ring.*
+![](https://i.ormos.uk/64/05/640541334476315206bf3080dc26eddf0462a9debb10c9ca9881df51da1b153b.jpg)*Tim Aten tries to suck out his lip ring.*
 
 An [Angel of Despair](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair) found its way into Ben's 'yard, but Aten cast another [Tidings](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings), still with dozens of mana available. He cast *another* [Tidings](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings) and drew his ninth card this turn, *still* with a boatload of mana at the ready. After the flurry of card drawing, Aten merely shipped the turn.
 
@@ -149,7 +149,7 @@ Aten's turn-four [Annex](https://web.archive.org/web/20060730000000/http://gathe
 
 [Annex](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annex), [Remand](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), [Remand](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), Keiga, [Compulsive Research](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), [Compulsive Research](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and [Confiscate](https://web.archive.org/web/20060730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) hit the yard.
 
-![Persecute](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persecute)
+![Persecute](https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg)
 
 Best Rats Ever much?
 

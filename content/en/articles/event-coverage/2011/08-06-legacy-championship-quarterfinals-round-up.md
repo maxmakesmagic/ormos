@@ -68,7 +68,7 @@ This game was pretty epic; things went back and forth through a good portion of 
 
 **Bernie Wen 2 – 0 Mark Larson**
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/line.png)
+![](https://i.ormos.uk/54/07/5407c3ef29627f4dea8751fbe3a5ff86f172fc10012c3a677f1f78fb3c742d05.png)
 
 ### Eric Markowicz (Reanimator) vs. Reed Hartman (NO-RUG)
 
@@ -88,7 +88,7 @@ Hartman's board was [Sylvan Library](https://web.archive.org/web/20110806000000/
 
 **Reed Hartman wins 2 – 0 over Eric Markowicz** 
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/line.png)
+![](https://i.ormos.uk/54/07/5407c3ef29627f4dea8751fbe3a5ff86f172fc10012c3a677f1f78fb3c742d05.png)
 
 ### David Gleicher (Team America) vs. Ian Rogerson (Dredge without LED
 
@@ -112,7 +112,7 @@ David Gleicher said the hardest decision to be made in this match-up is on the f
 
 **David Gleicher wins 2 - 1 over Ian Rogerson** 
 
-![](http://archive.wizards.com/mtg/images/daily/events/usnat11/line.png)
+![](https://i.ormos.uk/54/07/5407c3ef29627f4dea8751fbe3a5ff86f172fc10012c3a677f1f78fb3c742d05.png)
 
 ### Mark Sun (NO-RUG) vs. Jared Kohler (Merfolk)
 

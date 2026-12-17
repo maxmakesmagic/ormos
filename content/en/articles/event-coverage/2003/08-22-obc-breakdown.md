@@ -48,7 +48,7 @@ render_recovery: []
 
 **• White Control—342 players**
 
-![Eternal Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
+![Eternal Dragon](https://i.ormos.uk/df/ff/dfffa845c1601932931a9864c222ea0b94bb9a3b1a83177b6c0563ce3dcf980e.jpg)
 
 This deck type was pegged from before the tournament as being the most popular. There are several different versions being played today, including some mono-colored decks. Two of the more popular builds are analyzed below.
 
@@ -62,7 +62,7 @@ This deck has access to spot removal in the form of [Smother](https://web.archiv
 
 **• Goblins (including Red-Black)—137 players**
 
-![Goblin Warchief](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Warchief)
+![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
 The Goblin deck, which has become associated with Japan since GP Bangkok, is out in force at Yokohama, with 137 players choosing it to place their hopes of making Day 2 on it. This deck got a huge boost from *Scourge*, with the addition of the [Goblin Warchief](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), who speeds up the entire deck, and the [Siege-Gang Commander](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), whose mere presence signifies a game-ending threat. Players are clearly attracted to this deck by its raw damage-dealing potential.
 
@@ -70,7 +70,7 @@ Some of the players running Goblins are playing a version that includes Black fo
 
 **• Patriarch's Bidding—172 players (Zombies—111 players/Goblins—61 players)**
 
-![Patriarch's Bidding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Bidding)
+![Patriarch's Bidding](https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg)
 
 If the White cycling decks are the rock, and the Goblins are the scissors, then these decks are the paper of the environment. They start off with 1 and 2 mana creatures for early beats, hoping to draw into a [Patriarch's Bidding](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) with a timely [Read the Runes](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes). The Goblin version uses [Goblin Warchief](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) and [Goblin Piledriver](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) to finish off the opponent, while the Zombie version uses [Noxious Ghoul](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul) to wipe out any resistance and then [Gempalm Polluter](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) for the win. Since the introduction of *Scourge*, there has been an increase in the incidence of both Goblins and Zombies, as these two tribes benefited greatly from a number of powerful cards in that set. However, as these decks have both a combo element and a creature element, if the cards don't come together the deck simply folds, making it more of an advanced player's choice.
 

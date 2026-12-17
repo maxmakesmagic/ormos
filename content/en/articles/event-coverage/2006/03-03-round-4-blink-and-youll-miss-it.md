@@ -44,7 +44,7 @@ archive_source:
   sha256: f089a22c561d78411e1756bf9c6913493f8f29f5b66ca921ebae4785357c98be
 render_recovery: []
 ---
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 The Pro Tour can be a fast-paced place. One second I'm tapping away at something for the blog, the next minute there is a feature match that needs covering, starting one minute ago. So here goes!
 
@@ -62,7 +62,7 @@ So I actually had something to write about, I tried to figure out what each play
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm4_nassifruel.jpg)*Nassif steamrolled Ruel in two quick games*
+![](https://i.ormos.uk/71/61/716160111768b40dc5cd6d5899e0cdd561849edc6434d956d10a1fbe1c5ec92e.jpg)*Nassif steamrolled Ruel in two quick games*
 
 After shuffling up for Game 2, Olivier pondered his hand for a while before his eyes suddenly tried to leap forward out of his head. He flopped his hand out at Nassif to show that he came *this close* to keeping a one-lander, where that solitary land was an [Orzhov Basilica](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Basilica). I'm sure there will be someone out there this weekend a little less observant that Ruel who will undoubtedly shoot themselves squarely in the foot thanks to some frighteningly similar artwork.
 

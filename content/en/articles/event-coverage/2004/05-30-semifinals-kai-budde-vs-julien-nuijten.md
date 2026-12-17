@@ -44,7 +44,7 @@ archive_source:
   sha256: e703c287b6c85ec302d89c0bc7b0ee42415e67d331c10fef391c2cd7c2298177
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/sf2_1.jpg)
+![](https://i.ormos.uk/60/4a/604a9e611531375cd6d6384d7eac37326504b77ed220cbdb2ee28d8bce30eb8f.jpg)
 
 This semifinal sees the veteran of the game versus one of it´s youngest stars. This is not your average ´best player of the world versus new guy that nobody knows´ Well, actually it is, but Julien is no slouch. He does repeatedly well in Dutch tournaments and is seen by the Dutch pro scene as their youngest addition and is tipped off by many to win his Nationals this year.
 
@@ -66,7 +66,7 @@ Kai 1 - Julien 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/sf2_2.jpg)
+![](https://i.ormos.uk/56/6e/566e1f486b4d0cd82b06d61c984e65f3710c5743051f5fa6cfebbd48c6490796.jpg)
 
 In the deciding game of this nailbiter semifinal Julien is faced with yet another tough mulligan, shipping away a removal heavy hand with only one land for a nice Skullclamp fueled package. Kai gets a clamp of his own so the unfairness of this format can now begin. Clamping up his Workers gets Kai to a clamped [Frogmite](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), with a [Welding Jar](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) protecting both. Julien clamps his way to a clamped Warchief. With Kai having a full hand it does look dangerous for the youngster, even though he is well on his way to one of his sideboarded Furnace Dragons. Kai in the meantime is looking for a way to deliver the final points of damage, probably with Ravager/Disciple. So the race is on, Furnace Dragon versus Ravager, who´ll draw it first?
 

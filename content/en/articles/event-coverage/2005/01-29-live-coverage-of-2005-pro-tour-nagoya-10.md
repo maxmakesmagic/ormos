@@ -78,7 +78,7 @@ Anton looked flat out nervous. He had been in the driver's seat throughout most 
 
 [Devoted Retainer](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Retainer) with no follow-up on turn two was Kentaurou's opening. Turn three saw a Rainshaper make a brief appearance before being bounced end of turn with [Consuming Vortex](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex). Anton untapped into [River Kaijin](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin). All Ino could do was replay his Rainshaper.
 
-![Kumano, Master Yamabushi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
+![Kumano, Master Yamabushi](https://i.ormos.uk/0f/c3/0fc3c34d597976f2a7214b70b3c5f67fea2447f2a3796913d3cfb6b1efabc4da.jpg)
 
 Anton's [Soratami Savant](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant) was a tad better with Kumano was in the wings. The red legend made his debut shortly after Ino's [Callous Deceiver](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver). Anton took two from the flier and waited to untap with his Masticore at the ready. Ino had another Retainer but that was not going to raise any sweat on Anton's brow.
 

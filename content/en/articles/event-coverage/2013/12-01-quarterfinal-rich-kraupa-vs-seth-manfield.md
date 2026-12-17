@@ -48,7 +48,7 @@ render_recovery: []
 
 Rich Kraupa spent his qualifying season in a series of near-misses, only to earn an invitation to Pro Tour *Born of the Gods* the hard way with his Top 8 appearance here at Toronto. Two-Time Grand Prix Champion Seth Manfield also scored an invite to Valencia, which lets him defer his Silver Status invite to Pro Tour *Journey into Nyx* in Atlanta. Now it's time to battle for gold and glory.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_kraupa.jpg)
+![](https://i.ormos.uk/35/18/3518f0668371aa8e55dbed64cb4446d2d013b649120be0dde246c010999f90d6.jpg)
 
 *Richard Kraupa*
 
@@ -60,7 +60,7 @@ Game one was a brutal lopsided affair. Kraupa's first play of [Returned Phalanx]
 
 Game two was more Kraupa's speed. Manfield stumbled off the starting blocks, and after trading [Sedge Scorpion](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion) for [Fleshmad Steed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshmad+Steed) he couldn't find another threat until [Ill-Tempered Cyclops](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops). When Manfield went for the monstrous, Kraupa was ready with [Lash of the Whip](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+of+the+Whip). [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Phenax) made sure the path was clear, and then Kraupa started chaining enchantments on [Triton Fortune Hunter](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Fortune+Hunter). The game was soon his.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_manfield.jpg)
+![](https://i.ormos.uk/2e/2a/2e2ab83ab5f95a8f59363f8b8a155f3cd0f1ddacb8c291a18d6abe91c44a13fb.jpg)
 
 *Seth Manfield*
 

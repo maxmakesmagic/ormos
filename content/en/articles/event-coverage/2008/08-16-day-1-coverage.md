@@ -44,7 +44,7 @@ archive_source:
   sha256: b92bbe0287fc303a12af9781944d34b2cd240dca758116cd1818f2ec9ea99876
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/End-day-1-pic.jpg)
+![](https://i.ormos.uk/76/3f/763f923cde4fb59dd67b80b3b1af950e937fa5a142662b929c573bb8ce660147.jpg)
 
 Day one of the Great Britain Nationals is at an end!
 
@@ -142,7 +142,7 @@ Will the red decks win? Can Swans storm it or Storm swan into the top 8? Stay tu
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/r1simon.jpg)*Simon O'Keeffe*
+![](https://i.ormos.uk/7f/c0/7fc0a0f6406a7d07baed06805d1d4521cfdea3a3c7d72d8f4563cb6baf532dfc.jpg)*Simon O'Keeffe*
 
 Glenn is something of a legend when it comes to Magic in Great Britain. With his Big Green Deck he is a regular on the GP circuit, known as much for his banter as his solid play. Having made it in from a grinder, Glenn found himself against regular 2HG teammate Simon O'Keeffe, originally from Ireland, but now living in London, who was in the top 8 of GB Nationals just last year.
 
@@ -154,7 +154,7 @@ Simon won the roll, and started with just a [Plains](https://web.archive.org/web
 
 The first play of the game was a [Kitchen Finks](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) from Simon, which would make that whole ‘dealing 20 damage' plan rather weak, as all of a sudden there was 22 to deal. Glenn had a [Lotus Bloom](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) to suspend, while Simon had a [Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) after his attacks. Unfortunately for Simon, he wasn't quite careful enough. He accidentally drew an extra card with his [Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) and while both players were friends, Glenn had to call a judge, what with it being nationals and all. Drawing extra cards at a professional level is a game loss no matter which way you slice it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/r1glenn.jpg)*Glenn Goldsworthy*
+![](https://i.ormos.uk/f4/b0/f4b08c6298ea98885ef1a7c4cc8e2c503163406709d6a0e64523667e12db5a83.jpg)*Glenn Goldsworthy*
 
 Simon was pretty philosophical about it all.
 
@@ -168,7 +168,7 @@ At this point things descended into a bizarre interlude with a sheep called Clif
 
 When Simon had to mulligan for game 2, the otherworldly ramblings got even more random, with talk of Clifford's girlfriend Bessie, who left him, making Clifford vengefully insane, declaring "America, you are next!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Theneckhug.jpg)*The Neck Hug*
+![](https://i.ormos.uk/e5/0a/e50a8d8095f07095499c636945907bd407c2b968988d0b88a0598f28237a3d74.jpg)*The Neck Hug*
 
 Conveniently at this point the second game began, much the same as the first, with a [Spinerock Knoll](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinerock+Knoll) from Goldsworthy, and a turn two [Lotus Bloom](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). Simon had a [Mirror Entity](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) for turn three, who ran in for one, and was joined by its twin. Meanwhile Glenn was busy building up charge counters on [Molten Slagheap](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Slagheap), and letting counters tick down on [Lotus Bloom](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom). The Mirror Entities swung for 8, taking Glenn to 11. He would be dead the next turn as things stood.
 
@@ -210,7 +210,7 @@ More attacks from Riggers put Jonathan on just 7, and though Randle had played j
 
 When Jonathan tried for a [Scion of Oona](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona), Riggers went for [Unmake](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unmake). A Rune Snag came from Randle, but there was enough mana there that it's tax was easily paid. A second [Scion of Oona](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona) did stick, and allowed Randle to start attacking. A [Spectral Procession](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) came from Riggers, but he was unwilling to commit to the red zone. He lost a [Knight of Meadowgrain](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Meadowgrain) at the end of turn to [Nameless Inversion](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion), not helping the plan of building a force with which to overwhelm.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/riggers.jpg)
+![](https://i.ormos.uk/9b/47/9b472c4e21064447da48ded5b42c7f39d3b0be3db349aaabcac974c63a58c084.jpg)
 
 Each play took to playing draw-go for a few turns, looking to refuel. It was Riggers that found gas first, in the form of a [Thistledown Liege](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thistledown+Liege), which resolved at the end of turn. This meant he could swing in the following turn. He tried for a [Mirrorweave](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) targeting the Liege after it was clear that he was getting through with enough attackers. Jonathan calmly responded with a [Slaughter Pact](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slaughter+Pact) targeting the blue/white Liege. A second [Mirrorweave](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) came out from under [Windbrisk Heights](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights), only to be countered by a Rune Snag. A [Wizened Cenn](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) came out from other another [Windbrisk Heights](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windbrisk+Heights), to make the damage that was getting through up to 3, but the turn had really not gone as Riggers had hoped.
 
@@ -224,7 +224,7 @@ Jonathan Randle 1 – 0 Neil Rigby
 
 Neil was kicking himself as he shuffled up for the second game, declaring that he'd played one of his turns very badly. Had he led with his [Wizened Cenn](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) on the big [Mirrorweave](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave) turn, he could have forced Randle to act first, and taken the game right there. He was quick to take his opening hand for the second though, and nodded as Randle had to mulligan down to 6.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/randle.jpg)
+![](https://i.ormos.uk/40/20/402040e21bd8ed649ea1275ae69127762ff387ad3c89d86201e5b6d4da742ac9.jpg)
 
 [Figure of Destiny](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) came down to begin game 2, and found himself racing an [Ancestral Vision](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)s from Randle. [Wizened Cenn](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Cenn) was the next play from Riggers, which prompted a Rune Snag from Randle. This was countered by Riggers though, with a [Mana Tithe](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Tithe). Randle nodded to himself. This was why that [Figure of Destiny](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) had only attacked for one on turn two!
 
@@ -250,7 +250,7 @@ Normally I would wait until lingerie entrepreneur Quentin Martin is in the limit
 
 Quentin won the die roll and started out with a [Vivid Creek](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Creek), followed by a pair of copies of [Vivid Marsh](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Marsh). Will's mana base was not super exciting, but he did get the first beater on the board in the form of [Stonybrook Banneret](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonybrook+Banneret). He followed up with [Wake Thrasher](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+Thrasher), only to see it die to a [Murderous Redcap](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) from Quentin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/willdunn.jpg)
+![](https://i.ormos.uk/94/8c/948ca41c8d171161a336f95992a72e2260c88fe7864894ceda986d29f7a48ad5.jpg)
 
 Merrow Reejeray was the next monster on Will's cavalcade of fish, and he had a [Sage's Dousing](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Dousing) to stop [Demigod of Revenge](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) from Quentin, whose mana was miraculously just working. That Redcap was making attacking tough though, and those turns passing while Quentin's ‘Q and Toast' deck got going weren't necessarily working in Dunn's favour.
 
@@ -262,7 +262,7 @@ Quentin was very happy with his seven, and led with [Vivid Creek](https://web.ar
 
 A pair of copies of Pyroclasm killed off the lords, forcing Will to rebuild, which he began with [Sygg, River Guide](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sygg%2C+River+Guide) and another [Lord of Atlantis](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis). [Murderous Redcap](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) killed off the lord, and for the first time in the game, Will didn't have more creatures to follow up with, preferring to hold back with lands up and 3 cards in hand.
 
-[Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) from Quentin forced a [Cryptic Command](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) from Will, to counter and bounce [Dreadship Reef](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef). Quentin Floated mana, and used it to cast [Mind Spring](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) for 3. One way or another he would get his cards.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/quentinstare.jpg) After taking a hit from Will, Quentin was again playing the card drawing game, with another [Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration).
+[Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) from Quentin forced a [Cryptic Command](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) from Will, to counter and bounce [Dreadship Reef](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef). Quentin Floated mana, and used it to cast [Mind Spring](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) for 3. One way or another he would get his cards.![](https://i.ormos.uk/91/36/9136dde72c47290fba0228beca460c2599373813a9687cffcb65f8960b4e61fd.jpg) After taking a hit from Will, Quentin was again playing the card drawing game, with another [Careful Consideration](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration).
 
 When Will attacked with [Lord of Atlantis](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) and [Sygg, River Guide](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sygg%2C+River+Guide), Quentin was quick to block Sygg, who survived thanks to his protection ability. This did tap Will down below [Cryptic Command](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) mana though, meaning that [Demigod of Revenge](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) from Quentin on his turn was able to resolve, as there was only a [Sage's Dousing](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Dousing) from Will, and this could be paid for.
 
@@ -284,7 +284,7 @@ Quentin Martin wins 2 - 1
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/quentindraft.jpg)*Quentin is ready to draft it up!*
+![](https://i.ormos.uk/5d/d3/5dd34d37ea918c01b7374732e6c47464281c13603f1a32a4be1d72d521f4ec8f.jpg)*Quentin is ready to draft it up!*
 
 Going into the first draft of the weekend, there were some very good players at 3 – 0 with varying levels of confidence in *Lorwyn/Morningtide.* Quentin Martin, a self styled ‘limited specialist', he still has a good feel for the format following all his testing for Pro Tour Kuala Lumpur.
 
@@ -298,7 +298,7 @@ What do you do when you're in England and don't know what to do about a format? 
 
 Richard went with the plan all in, and it paid off for him well in the end. He first picked a [Moonglove Extract](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Extract) from an unexciting booster, and then [Avian Changeling](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avian+Changeling) in a heartbeat over [Warren Pilferers](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warren+Pilferers). Moore ended up with a pretty classic Kithkin deck. No bomb rares, but a solid curve, and the reinforce tricks and removal to be able to cause some serious mischief.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/buddyjesus.jpg)*Richard Moore moonlights as Buddy Jesus*
+![](https://i.ormos.uk/3b/73/3b737342989caacf8ba324fab7d35d9de2574b14a23601058127a71e42a395d4.jpg)*Richard Moore moonlights as Buddy Jesus*
 
 Quentin, meanwhile, had a little more sauce going on in his deck. With first and second pick [Nameless Inversion](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion)s, he tried to slide into being a Faerie deck, but when that window closed to him, he seemed more than happy to take a [Cloudcrown Oak](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudcrown+Oak), and move into Treefolk. This is an archetype that Martin describes as one of the best in the format, and he ended up with a lot of very powerful cards in his pile. He picked [Epic Proportions](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Proportions) fourth in pack two, and got a sixth pick [Colfenor's Plans](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colfenor%27s+Plans), which he cits as a sleeper card in the format. With a [Rootgrapple](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootgrapple), he had no compunctions about playing the powerful enchantment to get him some gas.
 
@@ -312,7 +312,7 @@ In pack 3, Quentin had a really tough choice for his first pick. There were plen
 
 "Er... no."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Dan-Sanders.jpg)
+![](https://i.ormos.uk/db/d8/dbd85d7d26a368b20b67003868f154bd00d487ab592c31a865acfadf3a4c4a27.jpg)
 
 After the obligatory pose-off at the start of the round, in which Richard got bested, in part by some impressive facial hair, Richard Moore, former English National Champion won the die roll. Moore's start was impressive, with [Order of the Golden Cricket](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Golden+Cricket), then [Kithkin Zephyrnaut](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Zephyrnaut)s, while Ben's first play of the match was a [Diviner's Wand](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diviner%27s+Wand). Kinsbaile Baloonist and [Plover Knights](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plover+Knights) were the next plays from Rich. He kept missing on his kinship, but it didn't matter, as Moore was curving out beautifully.
 
@@ -328,7 +328,7 @@ Richard Moore 1 - 0 Ben Sanders
 
 "If I win this, then I drafted Kithkin between 2 other white drafters, and I'll have beaten them both" crowed Moore, clearly pleased with the way his nationals was going. Back when he won English Nationals he was playing white weenie, and he was clearly loving attacking with little white creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Richard-Moore.jpg)
+![](https://i.ormos.uk/5e/d3/5ed3e5a87af7f21bf7f9bbb331c1b9d3c4f116d08423baf04daa412cb12f5b88.jpg)
 
 Ben had a look at his hand and declared "Yup, I'm going to get lucky. I'll keep this."
 
@@ -384,7 +384,7 @@ When Stuart evoked [Spitebellows](https://web.archive.org/web/20080816000000/htt
 
 Stuart played [Giant Harbinger](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Harbinger), finding a Blindspot Giant with the search ability. Between [Cenn's Tactician](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cenn%27s+Tactician), [Moonglove Extract](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Extract) and [Silvergill Douser](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Douser), that Skirmisher got to beat up [Giant Harbinger](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Harbinger) without dying. While that Blindspot Giant and [Moonglove Changeling](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Changeling) came down, Stuart made an uncharacteristic misplay in blocking [Kinsbaile Skirmisher](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Skirmisher) with Blindspot Giant, and losing it to [Cenn's Tactician](https://web.archive.org/web/20080816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cenn%27s+Tactician) continuing to pump the 2/2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/jones.jpg)
+![](https://i.ormos.uk/59/ab/59ab460077c71292b25d1a358ae25839af4b84622f000b6480b1be981559d17b.jpg)
 
 “Man... I just forgot how to count!”
 
@@ -412,7 +412,7 @@ Stuart enjoyed the fact that he'd nearly sideboarded out that [Black Poplar Sham
 
 Stuart Wright 1 – 1 Matteo Orsini-Jones
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/wright.jpg)
+![](https://i.ormos.uk/1d/26/1d265a435a19c439216328f703fcd71357ca817a297a11779dff9ee076bf6883.jpg)
 
 Matteo led with [Kinsbaile Skirmisher](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Skirmisher) on turn 2, and followed with [Paperfin Rascal](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paperfin+Rascal). He revealed [Notorious Throng](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notorious+Throng), winning that clash easily. All Stuart had at this point was [Blightsoil Druid](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsoil+Druid). He used the druid to power out a [Lowland Oaf](https://web.archive.org/web/20080816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lowland+Oaf), which traded with the merfolk.
 

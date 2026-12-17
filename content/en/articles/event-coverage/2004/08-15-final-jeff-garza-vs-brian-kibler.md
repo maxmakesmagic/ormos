@@ -44,7 +44,7 @@ archive_source:
   sha256: 82c1055a230a28042619d7d3dbeb98e6a3b2d063aef04989ac231f18d1b17494
 render_recovery: []
 ---
-![Brian Kibler even looks like a new man!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/kibler.jpg)
+![Brian Kibler even looks like a new man!](https://i.ormos.uk/e6/6d/e66de7f9094d9e030b15ebc88cc6bd9b8d5e2aac0f0a6b96a94d4781e0e88a3b.jpg)
 
 At the end of day 1, Brian Kibler was actually complaining that he hadn't played well in about a year. Then he spent the evening after day 1 hanging out with out with his ex-girlfriend in NYC, and he was like a new man virtually overnight. Jeff Garza is like a new man in the sense that he's only sixteen and fresh off of a win at the JSS Championships and a top 8 appearance at Grand Prix: Orlando. Jeroen Remie remarked upon Garza's success in the semifinals, telling Jeff that he might just be "the future of U.S. Magic."
 
@@ -72,7 +72,7 @@ Garza jawed back at him a bit, now smiling because he was suddenly much closer t
 
 Garza continued to slowly build his mana base, taking four a turn from a 3/3 [Frogmite](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and a Nexus, as Kibler struggled to find any pressure at all. As Brian passed the turn back to Garza he begged, "Please don't cast [Tooth and Nail](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) right now. Anything else would be okay." Garza had had the bomb in hand for ages though, and cast it during his turn, fetching [Triskelion](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Eternal Witness](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) and putting them into play. 
 
-![Jeff Garza Wins!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/fin_2.jpg)
+![Jeff Garza Wins!](https://i.ormos.uk/e0/dc/e0dc08efd0b59bef53e1a93ead5ee464ca5d543bba28767dcee896f9323a35c0.jpg)
 
 Kibler had a monster turn during his next untap, casting [Thoughtcast](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast), [Shrapnel Blast](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)ing the Trike (losing his [Frogmite](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) in the process, and then casting [Disciple of the Vault](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), before a Worker traded with Garza's Witness. This left Brian with little gas, but cleared Garza's board as well. Unfortunately for Kibler, Garza just fetched the Angel/Abunas combo that had been so good for him all day and challenged Brian to draw enough cards to break it.
 

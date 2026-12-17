@@ -44,7 +44,7 @@ archive_source:
   sha256: dea49037683a5832d3189a940087de5a1e9e980d1ea81c14db2202aae1c836d8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm15_1.jpg)
+![](https://i.ormos.uk/26/b7/26b70c154f4886d577cc15e9062f5a10fb8edc0c5373292d02852d6f1a7715b4.jpg)
 
 Mr.Kazuhiko Mitsuya has been here before. He has won the National Championship and is seeking to represent Japan again. But he's pitting off against his good friend Chikara Nakajima. Both players were smiling and jovial, though both wish they weren't facing each other. Mitsuya's Black/Blue deck has many of Fifth Dawn's powerful Sunburst Cards, as does Nakajima. With such a recent release, this match will be a good opportunity to see the mechanic at its best.
 
@@ -68,7 +68,7 @@ This time, Nakajima didn't have to mulligan. He topdecked a Viridian Longbow on 
 
 With an Electrostatic Bolt and a Suntouched Myr in hand, Mitsuya decided to simply play the Suntouched Myr as a 2/2 and use the Wayfarer's Bauble to search out a Mountain. Nakajima played a Tel-Jilad Lifebreather, but Mitsuya would have no regeneration tricks happen against him, and he Bolted the Lifebreather away. He played a Neurok Stealthsuit and left two blue mana open for quick equipping. With more creatures on the table, Mitsuya felt it was time to press the attack, despite the fact that Nakajima did not equip his Sylvok Explorer with the Viridian Longbow when he had the opportunity. He attacked again, and this time Nakajima was able to get 3 counters on his Baton of Courage. Mitsuya licked his wounds as he fell prey to the same combat trick twice. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm15_2.jpg)
+![](https://i.ormos.uk/71/70/71701ee99eedb7c76ee159e20a73313bce16bb833711f0ac177af467e7be5daa.jpg)
 
 Mitsuya emptied his hand, playing a Trinket Mage, fetching a Seat of the Synod and a Quicksilver Behemoth. But this brought a smile to Nakajima's face as he played a Tanglewalker and a Blind Creeper. After crunching the numbers, Nakajima sent his unblockable army through Mitsuya's defenses. Mitsuya drew and had a single card in his hand. He launched an alpha strike in response, but that wasn't enough to put Nakajima away. Nakajima did the math, and sent his army again in the third alpha strike of the game. He had just enough to knock Mitsuya down to zero life. But Mitsuya played, of all unlikely tricks, a Scale of Chiss-Goria, shrinking the Blind Creeper and preventing the one point of damage that would have killed him. The following alpha strike was too much, and Nakajima extended the hand in respect. Spectators agreed that this had been one hard fought match.
 

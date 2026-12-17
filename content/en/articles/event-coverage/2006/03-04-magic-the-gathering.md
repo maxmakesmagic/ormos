@@ -79,7 +79,7 @@ Looking for the [most current articles](/en/articles/event-coverage/2006/03-03-m
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/b_bdm.jpg)*The clothes make the man*
+![](https://i.ormos.uk/c9/b9/c9b93217b526a1bd93325c338ec2b0aa40da7840536bd8c60b801b1587918daf.jpg)*The clothes make the man*
 
 "I believe this is the biggest Pro Tour of all time!" - Randy Buehler
 
@@ -97,7 +97,7 @@ With 410 competitors opting to attend the nicest Pro Tour venue in a decade of e
 
 That was the exchange between Osyp and Mike after Joe Black had to face off against Tsuyoshi Fujita in round one of Friday's action. Osyp was playing a blue-red tron deck that Mike had a hand in designing while Tsuyoshi Fujita was playing a zoo deck that he called Borosnya Zoo for its creatures from both Boros and Selesnya.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/b_osyp.jpg)*Osyp wonders why the Magic gods have cursed him with tough Round One matchups*
+![](https://i.ormos.uk/fe/00/fe002ca1f7b62cd553d038b2a7aa49de38ea56d262d71824c3579b586ccb8b16.jpg)*Osyp wonders why the Magic gods have cursed him with tough Round One matchups*
 
 In that first game Osyp could have [Blaze](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze)d a biggie-sized [Kird Ape](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) and [Pyroclasm](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)ed away it and Isamaru. Instead he chose to draw three cards with Invoke the Firemind and found himself too far back after Fujita starting firing missiles at Osyp's life total.
 
@@ -115,7 +115,7 @@ Osyp was able to clear the first wave of Fujita's men out of the way but the sec
 
 So you would assume now that you know what Tsuyoshi Fujita was playing that you would also know what Shuhei Nakamura was playing. You would be wrong.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/b_fujita.jpg)*Tsuyoshi Fujita brought a zoo with him to Honolulu*
+![](https://i.ormos.uk/5a/ec/5aec6743377c117471b76e5c9897233319bef4bfcde0ae15884c8bc1f7648ae5.jpg)*Tsuyoshi Fujita brought a zoo with him to Honolulu*
 
 Despite the fact that Shuhei played card-for-card copies of Tsuyoshi decks at three constructed events - to the tune of two Top 8s and a ninth-place finish - they seem to have parted ways on the deck front. Instead he is playing a copy of Tomohiro Kaji's blue-red burn deck.
 
@@ -133,7 +133,7 @@ The third Japanese deck is being played by World Champion Katsuhiro Mori, Masash
 
 **First Ring Ding**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/b_ringding.jpg)*Mmmmm….chocolate.*
+![](https://i.ormos.uk/3a/70/3a70c897c4b1604b6122d962d669a96410e1d7ac14627d602a0c749baaa46106.jpg)*Mmmmm….chocolate.*
 
 New Zealand's blisterguy looked down at the plate of food that he skulked off with from the judges luncheon. Sitting on the edge of the plate was a Ring-Ding.
 
@@ -159,7 +159,7 @@ Now I have made no secret of my membership in the Neil Reeves Fan Club and apolo
 
 Much has been made of the decision to hold a Pro Tour in Hawaii and Wizards did not cut corners on making sure everyone remembers the experience. When players arrived Thursday for registration there was a luau complete with a Hawaiian band and hula dancers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_member.jpg)*Membership has its privileges*
+![](https://i.ormos.uk/ce/11/ce11e532d462517c5fdaaf409814a4536413a9d14eb2f818d69c65e0a6569149.jpg)*Membership has its privileges*
 
 The food was exceptional, from the papaya seed vinaigrette on the salad to the kalua pork to the pineapple upside down cake. Potential Hall of Famer Rob Dougherty was impressed.
 
@@ -181,7 +181,7 @@ Gravy-trained players were able to skip ahead through a special line reserved fo
 
 Players were given a bag of goodies when they showed up that included a draft set, sleeves, a Hawaiian competitor's shirt and a pair of special Pro Tour flip-flops with "Pro Tour" carved out of the bottom to leave the words pressed into the sand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_fashion.jpg)*Our fabulous models show off the 2006 summer line*
+![](https://i.ormos.uk/b3/09/b30915d555a53344e3321debed0ed69122a67372f14b82f8f5f7629d6e397a06.jpg)*Our fabulous models show off the 2006 summer line*
 
 The biggest hit in the goodie bag was clearly the Hawaiian shirts. "I am trying to get a second one for my girlfriend," announced the freshly shaven Billy Moreno.
 
@@ -527,7 +527,7 @@ South Africa (3)
 
  
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 You want tech? I got tech, but I think it has caused my brain to melt in conjunction with the tropical island heat (brag, brag). People out there, people who you know and see at the top of the standings are playing with cards that you, yes you, can pick up pretty cheap right now. The catch is, they'll only be cheap for the next day or two at *most*. The minute one of these plucky lads walks away a check (albeit a large one that may or may not fit in the overhead luggage compartment) these cards are going get the upgrade of their lives.
 
@@ -557,7 +557,7 @@ So there you guy, snap these up before you're forced to pay through the nose.
 
 As we crossed the halfway mark on Friday, I malingered around the top tables to catch a glimpse of what was being played by some of the people on the wrong side of the Feature Match Area's velvet ropes. People you might not know yet but will want to keep a close eye on Saturday.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_zamora.jpg)*Zamora shows off his key cards*
+![](https://i.ormos.uk/d5/43/d5435346be423212c02ee2444eef660b90c5eabca574da3b41cd9ef294164d2d.jpg)*Zamora shows off his key cards*
 
 Table one saw Craig Jones and Texan Nathan Zamora do battle. Jones is the beat reporter for the European Grand Prix scene and was last spotted in Los Angeles on an 8-0 run that did not yield a Top 8 berth. He came to Honolulu packing Zoo this time but the blue-red [Magnivore](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) deck was too much for him. In Game 1 Zamora pinned the mana-light Jones to the mat with a pair of [Stone Rain](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)s and in Game 2 a steady stream of [Threads of Disloyalty](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threads+of+Disloyalty) went card for card with [Kird Ape](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), Isamaru, and Tin-Street Hooligan.
 
@@ -567,7 +567,7 @@ There would be no 8-0 sprint and stumble for Jones this weekend. Perhaps getting
 
 An instant in a [Magnivore](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) deck?
 
-![Magnivore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magnivore)
+![Magnivore](https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg)
 
 "Everyone kept telling me that the deck just autoloses to [Cranial Extraction](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) so a [Mana Leak](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) can easily stop that. Then you just Wildfire and kill them. There are only three of them in the deck and thirty sorceries. I figure that is plenty since you are using [Sleight of Hand](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sleight+of+Hand) and [Compulsive Research](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research)."
 
@@ -593,7 +593,7 @@ Stay tuned.
 
  
 
-![Sudden Impact](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Impact)
+![Sudden Impact](https://i.ormos.uk/c4/b1/c4b1348fc769d29c4d30512f530bede5a993373f5d70c31f6da27d3a659555ee.jpg)
 
 So I was checkin' it all out, havin' a look at what's goin' on. I remember at the start of the day looking at the tables the players were on and thinking "hey, that's not many players" and then catching sight of the other two thirds of the room for a hearty "wait, wait… that's a ton."
 
@@ -603,7 +603,7 @@ Just now, I cruised past the feature match area, and thought about how it's a sh
 
 I saw Arnost Zidek putting on quite the bemused face at Jim Roy tapping a [Waterveil Cavern](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waterveil+Cavern) to play out a turn-two [Izzet Guildmage](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Guildmage). I saw Stewart Shinkins peeking as he drew his card, happily finding the [Nekrataal](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) he needed to stay alive in the face of Tomohide Sasagawa's Cloaked-up [Kird Ape](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape), and then despite that topdeck, Sasagawa then ripped a perfect [Flames of the Blood Hand](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand) for the win anyway.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_crowd.jpg)*410 players really fills a room*
+![](https://i.ormos.uk/1f/97/1f97d891561035fe9e502159b5e3a363e6fb98cbb3be83db33a7fef883d91862.jpg)*410 players really fills a room*
 
 And the faces they pull! Ruel spinning in his chair when he heard that Billy Moreno had just taken down Gabriel Nassif to move to 5-0 at the remaining feature match table. Morofuji looking like he had seen a ghost when he confused his removed-from-the-game pile with his graveyard, thinking that he had *just* missed an opportunity to [Goryo's Vengeance](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) a Yosei into play while he had a [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) in play. The good-natured Shinkins laughing off Sasagawa's Flames to the face. This is the stuff you can't see at home, so if ever the Pro Tour stops in your town, you'd be a fool to miss it.
 
@@ -615,7 +615,7 @@ And the faces they pull! Ruel spinning in his chair when he heard that Billy Mor
 
 Round 6 on Friday saw Last Chance Qualifier survivor J. Evan Dean get paired with Billy Moreno at 5-0. Billy was playing a Zoo variant that included [Frenzied Goblin](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzied+Goblin) while Dean was playing the same deck that carried him through Thursday's 90-plus person LCQ field where he did not lose a round, going 6-0-2 for that tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_dean.jpg)*J. Evan Dean's GhaziChord had him 6-0 after going 6-0-2 to grind in at the LCQ*
+![](https://i.ormos.uk/fe/07/fe0729521e940196b3f802508b4372a272f4c834c0240bc6325af1f10a822e83.jpg)*J. Evan Dean's GhaziChord had him 6-0 after going 6-0-2 to grind in at the LCQ*
 
 "I am playing GhaziChord," Dean explained. "It is based on the GhaziGlare deck from Worlds in so far that it has the Wood Elves, the Hierarchs, the Guildmages, and the Tribe Elders but the key change that I made is to take out the Congregations and Glares. The key card I put in was [Chord of Calling](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) and it has been just so good all weekend long. All creatures are better at instant speed especially instant speed Yosei and instant speed [Angel of Despair](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)."
 
@@ -685,7 +685,7 @@ At which point Osyp began to thrash wildly and I thought it prudent to back away
 
  
 
-![Shadow of Doubt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+of+Doubt)
+![Shadow of Doubt](https://i.ormos.uk/0d/04/0d04ac520c44c3b46f7ac937a15655cbf76cce5517f31877ec3b226fa9bcf03c.jpg)
 
 Wesimo Al-Bacha is a first-time German Pro in a good position going into Day Two. After defeating Billy Moreno in the final round he was 6-2 with his Heartbeat combo deck. The deck itself was designed by fellow German Maximilian Bracht who was also 6-2 at the end of Day One.
 

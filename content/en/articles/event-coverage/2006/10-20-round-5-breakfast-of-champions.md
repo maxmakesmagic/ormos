@@ -44,7 +44,7 @@ archive_source:
   sha256: 24ca15a665b8e93d836a264189898d3afdf6931c1c76ca8fb5384f9a454c0d6c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round5_VandeLogt.jpg)*Tom Van de Logt, a blast from the past.*
+![](https://i.ormos.uk/4b/f7/4bf79c961c59d83e7d660b3d6680d811192bdaacf6a69f87fe5a79a919b316e1.jpg)*Tom Van de Logt, a blast from the past.*
 
 Looks like a former World Champion was timeshifted into our midst. Tom Van de Logt was the 2001 Magic world champ, but hasn't been a Pro Tour regular in many years. Shuhei Nakamura has merely taken seventh place at a worlds, in 2005. Shuhei's recent victory at Grand Prix Hiroshima may indicate he's does have some game. Regardless, both of these players find themselves at the 2-2 stage entering this round. Champion statuses notwithstanding, the loser of this match would not be playing Day Two of Pro Tour - Kobe.
 
@@ -68,7 +68,7 @@ Nakamura - 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round5_Shuhei_Van%20de%20Logt.jpg)*Shuhei and Tom are held in suspense.*
+![](https://i.ormos.uk/f8/ff/f8fff3e6c822fbc6cf795583081f8bf16cb91e8746400f497a289be7bf83b1be.jpg)*Shuhei and Tom are held in suspense.*
 
 Each player started with a mulligan in the final game. Tom started off well with suspended Deepwalker into a suspended [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron). Shuhei again had the answer with Pull From Eternity, and followed up with very reasonable creatures. By the time Deepwalker came into play, Tom was still stuck on two lands against Shuhei's [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watcher+Sliver), [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castle+Raptors), and a [Celestial Crusader](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Crusader). Tom couldn't get past his opponent's quality creatures and his own mana troubles and was forced to concede the game and match.
 

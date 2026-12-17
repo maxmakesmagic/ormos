@@ -147,7 +147,7 @@ Julien Nuijten:
 
 Big Oots is Rasmus Sibast. Do you want the full explanation? He is from Denmark and is like 17 or 18 years old. I met him through Gadiel Szleifer, who would always tell me things like, "Big Oots is classic" and stuff like that. He got on the gravy train last year with the help of Gadiel. He stayed at Gadiel's house during the week between Salt Lake City and Mexico. Now he is doing pretty well on the PT, I hear.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/blog_sibast.jpg)*This is Big Oots*
+![](https://i.ormos.uk/c6/c5/c6c5938d407b6bb10afa1eeae13105010e2729cea79b51551eaac3d124b6a04e.jpg)*This is Big Oots*
 
 ## Saturday, May 6: 1:34 pm - Bad Beat Battle
 
@@ -191,7 +191,7 @@ Yesterday's 400+ person release tournament for Dissension was a fascinating proc
 
 Blood-Graft decks were among the most successful archetypes to reach the height of the Day One learning curve. As the players took their seats for the first draft on Saturday I planted myself behind Justin Gary to see how he navigated his picks sitting between Terry Soh on his right and Frank Karsten on his left. Both Justin and Terry had successfully drafted Blood-Graft in the first two drafts. When they sat down next to each other in the third draft yesterday - technically the first draft after the cut to Day Two - Justin tried to avoid blue-green acknowledging Terry's preference and more dominating position at the table - to his right.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/justin-gary.jpg)*Justin was all smiles yesterday, but today Terry Soh has been his nemesis.*
+![](https://i.ormos.uk/6a/d2/6ad2fa94601a6e6a73f94ce10680613f8238b90749e414040b033205a06beaaf.jpg)*Justin was all smiles yesterday, but today Terry Soh has been his nemesis.*
 
 Justin drafted with Azorius in mind in that draft and got well paid for his efforts as he had eight-straight high quality picks from that guild. Despite his high quality cards they were accompanied by low-quality mana and, after picking up his seventh win, Justin took back-to-back losses to close the third draft.
 
@@ -211,7 +211,7 @@ And what was happening to his left with Frank Karsten?
 
 He took the [Vedalken Dismisser](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser) as expected, followed by [Drooling Groodion](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drooling+Groodion) - not leaving him a lot of room to maneuver in the second set of packs but it was paying off. He got a fourth pick [Brainspoil](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil) and then a gift with the fifth pick.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/happykarsten.jpg)*It's good to get passed the goods!*
+![](https://i.ormos.uk/77/22/7722421841bb332b33d01ec0603f3c3f20d8a2d54bf575d117cbd44ea4540a3d.jpg)*It's good to get passed the goods!*
 
 "For some reason I got a fifth pick [Moroii](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii), which is absurd because it is a clear first pick. The card is really good. I got passed some more green blue and black cards and then I had to find a strategy for Guildpact. I did not want to give up on any of my cards because they were all very good but if you stay in those colors there is no guild in Guildpact. My plan was to pick up some Izzet and Gruul cards and splash them so I have a couple of [Gruul Turf](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+Turf)s but no red cards - which is kind of strange. My first two picks were [Douse in Gloom](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Douse+in+Gloom)s over cards like [Izzet Chronarch](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) and [Blind Hunter](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter). I ended up still being blue, black, and green after Guildpact. "
 
@@ -430,7 +430,7 @@ If you want to get a first hand look at drafting this format be sure to avail yo
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/quentin.jpg)*Would you trust this man?*
+![](https://i.ormos.uk/d3/64/d3646a1d8752a2dcaaece5d7fb3953363daf256bf9312c5b6c063db1ab8bb497.jpg)*Would you trust this man?*
 
 I was finally starting to warm up to Quentin Martin. The guy can be something of an acquired taste. He is gruff about the edges with an odd sense of humor that occasionally rubs people the wrong way. Normally I can take the guy with a grain of salt - what comes out of Britain that couldn't use a little salt? -- but this time the guy has gone too far.
 
@@ -452,11 +452,11 @@ I am not too big a man to admit a little piece of me died inside but the cycle o
 
 Wizards will be celebrating the 10th anniversary of the Pro Tour at each stop this season with birthday cake for all the competitors. The cake nearly ran dry - or I should say 'ran out' as the cake itself was quite moist and delicious - in Hawaii with so many competitors. When they trotted out the cake for this event there was more than enough even for this larger crowd.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/cake.jpg)
+![](https://i.ormos.uk/a9/c9/a9c9a55d66a757d91e0ef9ad52f2f6d2f8a632d8a7b0f22230b654bf6a48b77a.jpg)
 
 How much cake did they bring? All I know is that the cake weighed more than coverage reporter Tim Willoughby.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/cake2.jpg)*With a cake that big, \*everyone\* can have their cake and eat it too!*
+![](https://i.ormos.uk/b3/ef/b3ef054bf35fdf6203ef3960212fec79c25370e8a6c3a6374da233057a32b3ef.jpg)*With a cake that big, \*everyone\* can have their cake and eat it too!*
 
 ## Saturday, May 6: 8:08 pm - Kuroda Warrior
 
@@ -464,7 +464,7 @@ How much cake did they bring? All I know is that the cake weighed more than cove
 
 Jon Becker's favorite Pro is Masashiro Kuroda. Not hard to understand actually, as the Pro Tour-Kobe champion is one charismatic son-of-a-gun. He is the first Japanese player to ever win a Pro Tour, speaks excellent English, and is an engaging conversationalist. It doesn't hurt that he comes off as a villainous badass on his Player Card.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/blog_becker.jpg)*Jon shows off his Kuroda prize.*
+![](https://i.ormos.uk/60/d4/60d488098d3f21125a04133b4b6a429fd6a972b33da833eed9252721146925d9.jpg)*Jon shows off his Kuroda prize.*
 
 Becker kicked himself when he learned that Kuroda was in attendance this weekend. Kuroda can rarely attend events outside of Japan but was able to make an appearance in Europe - only his second non-Japanese PT - because it is Golden Week in Japan.
 
@@ -478,7 +478,7 @@ Jon found himself in something of a pickle. The only person with any Kurodas for
 
 That has been the question all weekend long in regard to draft strategy. Either way, players have to make a sacrifice. If you want to draft a consistent deck around a specific strategy you need to forgo the temptations of off-color power cards as they pass around the table to your potential competition. On the other hand, the so-called power decks have stretched out mana bases you wouldn't want to bring home to mother.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/blog_aruel.jpg)*Antoine just drafts for fun.*
+![](https://i.ormos.uk/2c/6e/2c6e10a182aad94ba249f5493e284d6308a90163d67a91017b4d9f6558877782.jpg)*Antoine just drafts for fun.*
 
 I caught up with two players to get their takes on the new draft format with five pods in the rear view mirror. Julien Nuijten was the ringleader of the Dutch slumber party that prepared for this event at his house while his parents were away on vacation. While Julian was team drafting on the unused tables from Friday, many of the guests from his house party were doing very well - most notably Frank Karsten.
 

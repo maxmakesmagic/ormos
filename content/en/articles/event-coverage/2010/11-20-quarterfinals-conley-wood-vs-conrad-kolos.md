@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Headed into Grand Prix—Nashville, Conley Woods had publicly stated he wanted a big finish to help propel his final tally of Pro Points for the year. Well, with a Top 8 he got the finish he was looking for. His opponent in the Quarterfinals, Conrad Kolos, was having quite a year himself. A member of the U.S. National team, he was hoping the extra Pro Points he would be getting from the team competition at Worlds would combine with his performance in Nashville to mean big things for his Pro level in 2011.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qfconleywoods.jpg)
+![](https://i.ormos.uk/a4/00/a400791b33e27b17846789115a612ba2a1eb6cfcc52fe41694e9bc2756a65775.jpg)
 
 *Conley Wood*
 
@@ -64,7 +64,7 @@ The play put Conrad in a position to steal a win. With [Blight Mamba](https://we
 
 Conrad drew, then drew again from his cantrip Defiance. He got there! He played the extra land, then turned his team sideways. Conley blocked his opponent's 3/1, but had to allow [Blight Mamba](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Mamba) through. "You got it?" The pro asked, worried about his fate.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qfconradkolos.jpg)
+![](https://i.ormos.uk/bf/0a/bf0af04b1da289a13fab6633b4f50670856c51ba3e61472f746f27e55e128ae2.jpg)
 
 *Conrad Kolos*
 

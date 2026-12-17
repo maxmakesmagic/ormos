@@ -52,7 +52,7 @@ Round two of Pro Tour-Yokohama saw a squaring off of two European stars. Antoine
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R2_Antoine.jpg)*Antoine Ruel turns on the charm.*
+![](https://i.ormos.uk/a4/aa/a4aa1e8989391027c985e12cdb7c03e735c900166633b73ac98f3184977a67e5.jpg)*Antoine Ruel turns on the charm.*
 
 Rogier, winning some bizarre Euro dice game, kicked things off with a mulligan. His second hand was full of goodness, but for that single [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) staring back. Rogier struggled with the hand for a good while. He decided to keep, confident at least that his opponent wouldn't Strip Mine the land with an Urborg of his own. Antoine nonchalantly kept his initial seven, and they began the game in earnest. Rogier led with his Urborg, drawing a raised eyebrow from Ruel, but it was only when Rogier passed on the second turn that Antoine nodded sympathetically. A quick glance from this reporter saw that Maaten had received the worst-case scenario: a second Urborg off the top.
 

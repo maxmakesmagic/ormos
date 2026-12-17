@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fdraft1.jpg)
+![](https://i.ormos.uk/6f/11/6f11705c7f81b41c38a1eb72bb149fe0845faf5ec4893d00beb23a6db98aecf5.jpg)
 
 The final draft of the Pro Tour had all of the excitement a final deserves. The Japanese team of [www.shop-fireball.com2](http://www.shop-fireball.com2/) (Ishida, Ikeda, Okamoto) won the flip and chose to open the first pack instead of letting the Von Dutch (Cornelissen, Wiegersma, Remie) go first. Had they seen the packs in advance, they may have decided otherwise.
 
@@ -87,7 +87,7 @@ The Japanese passed [Pulse of the Fields](https://web.archive.org/web/2004071100
 
 Okamoto going green was rewarded as he opened [Tornado Elemental](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tornado+Elemental). Cornelissen kept up with his sunburst strategy but Ishida prevented him from getting a second [Opaline Bracers](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Bracers). Hate drafting to manipulate matches was a bigger part of the Japanese plan in this draft. Multiple times they have deliberately stopped the Dutch from grabbing the card they really wanted.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fdraft2.jpg)
+![](https://i.ormos.uk/4c/af/4caf354785690809a8e7daf8d8898d8598765a14d87d9921301caf7e508a6d6c.jpg)
 
 When Remie opened his pack, however, the Japanese could do nothing about the cards the Dutch received. Remie helped out his black/red deck with [Cranial Plating](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating); Wiegersma grabbed the efficient [Loxodon Anchorite](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Anchorite) for the mirror. With only a few packs left, it seemed unlikely that the Scepter would end up in Remie's deck.
 

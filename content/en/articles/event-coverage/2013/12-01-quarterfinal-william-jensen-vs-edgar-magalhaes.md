@@ -48,7 +48,7 @@ render_recovery: []
 
 David and Goliath. William Jensen is a Hall of Famer and widely considered one of the Top 5 Limited players of all time. Edgar Magalhaes is an amateur taking his first steps into the professional world. Welcome to the big leagues, kid.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_jensen.jpg)
+![](https://i.ormos.uk/77/52/7752a3569ef1fa7eaf685f9a655d56acacd32bbb10e462d56263fa779c950c8e.jpg)
 
 *William Jensen*
 
@@ -58,7 +58,7 @@ Magalhaes has drafted a Green-Black deck with a white splash. Jensen drafted his
 
 Magalhaes started the first game on the offensive. He played out turn-two [Fleecemane Lion](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) and then [Agent of Horizons](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons). Jensen summoned [Blood-Toll Harpy](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) and traded it off for the 3/2. Magalhaes had another copy at the ready. Jensen put up [Sealock Monster](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster) as a roadblock. Magalhaes made his [Fleecemane Lion](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion) monstrous. Still it looked like a comfortable spot for Jensen. [Pharika's Cure](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) took care of the second Agent and they both built up their forces.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_magalhaes.jpg)
+![](https://i.ormos.uk/1e/40/1e40376e3b065b9c173a37311a09bd62fd16a7d7af3c523a83ae2edd068f9d80.jpg)
 
 *Edgar Magalhaes*
 

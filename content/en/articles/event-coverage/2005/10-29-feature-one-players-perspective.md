@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/blog_floresfm.jpg)*Michael J took a spin as a player in LA.*
+![](https://i.ormos.uk/95/6a/956aad87057160f2be58f89cf1daf83225cf0be3a02d0542ecbcb10d604112c1.jpg)*Michael J took a spin as a player in LA.*
 
 One of the main differences between a Constructed Pro Tour and a PTQ (or Regional Championships, or other local event) is the degree to which the field is established. For example, after the conclusion of *this* tournament, you will have a much better idea of what decks are good, what new ideas should never be heard from again, what you should prepare for, and maybe what you should play yourself if you want to win a Qualifier… but the players who are establishing that metagame did not have the same luxury.
 

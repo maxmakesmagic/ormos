@@ -44,7 +44,7 @@ archive_source:
   sha256: 295df7782207d6d33977c0b2f66ba045a2bf24f7b1e9a12fafb784ce378ae33e
 render_recovery: []
 ---
-![Graveborn Muse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graveborn+Muse)
+![Graveborn Muse](https://i.ormos.uk/95/9a/959aa4c574f9d1a08cfc06e029e2c68a2243744986e74d625972803faba0f9fe.jpg)
 
 The final round of swiss sees local Singapore champion Yujian Zhou take on American Antonino De Rosa. This isn't their first high profile match, the met in the final of the $10,000 Australian Open, the premiere side event at the 2002 Worlds Championships in Sydney which ended in a tense standoff where both players agreed to split. Unfortunately, only one could win today as the victor would make top 8 – In the event of a draw it would be likely that neither player would qualify.
 

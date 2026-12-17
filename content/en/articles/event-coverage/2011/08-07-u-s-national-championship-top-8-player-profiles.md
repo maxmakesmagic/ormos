@@ -52,13 +52,13 @@ archive_source:
   sha256: 94491d32b2cf7f0e09b03114e3aa3f60ae9d8b97bdb3e0d824ea2d2577dd5b92
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/nats%20top%208.jpg)
+![](https://i.ormos.uk/b7/b8/b7b85cb830ded99cd50bf47b7907d7da903193a1a1a3da7bfa11c2bd442b26b7.jpg)
 
  
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20ali.jpg)**Name**: Ali Aintrazi  
+![](https://i.ormos.uk/c0/fd/c0fd58e4802ff294b0f741e4efb19b6b7d99323e846ba1e529674745a551172b.jpg)**Name**: Ali Aintrazi  
   
 **Age**: 24  
   
@@ -85,7 +85,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20mccleod.jpg)**Name**: James McLeod  
+![](https://i.ormos.uk/d6/c0/d6c0dc7f27878afbcb7116862bfde846c983f9df7baf976d31691aca519152c4.jpg)**Name**: James McLeod  
   
 **Age**: 19  
   
@@ -110,7 +110,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20hu.jpg)**Name**: Haibing Hu  
+![](https://i.ormos.uk/aa/64/aa6464ca56b30a911abe6d0abe6d23939a65098da5a22f1e06abaa2e09d6a147.jpg)**Name**: Haibing Hu  
   
 **Age**: 30  
   
@@ -135,7 +135,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20owen.jpg)**Name**: Owen Turtenwald  
+![](https://i.ormos.uk/4a/b3/4ab355d2b4ef94616cd11ae5dcba5cd483f53dd8a801179ae85818de9928710a.jpg)**Name**: Owen Turtenwald  
   
 **Age**: 22  
   
@@ -160,7 +160,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20ochoa.jpg)**Name**: David Ochoa  
+![](https://i.ormos.uk/7b/8b/7b8bfe03230aa55056d16350a11c9beb049fd081594fa86e018b724476e7acc6.jpg)**Name**: David Ochoa  
   
 **Age**: 30  
   
@@ -185,7 +185,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20koessel.jpg)**Name**: Noah T Koessel  
+![](https://i.ormos.uk/68/ef/68efb76aee6b2c5056b4accc82aca7ca7726e9625cfa0300eae52db0cecac349.jpg)**Name**: Noah T Koessel  
   
 **Age**: 18  
   
@@ -210,7 +210,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20nelson.jpg)**Name**: Brandon Nelson  
+![](https://i.ormos.uk/27/8b/278b5fd45f7632d85f36b2fbe4b87dfe178ee13c8a4ef74ae6379ede0180efcf.jpg)**Name**: Brandon Nelson  
   
 **Age**: 26  
   
@@ -234,7 +234,7 @@ render_recovery: []
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/t8%20lsv.jpg)**Name**: Luis Scott-Vargas  
+![](https://i.ormos.uk/14/e0/14e016eb9ef2e960d1cb417847b967370464025a3e46fa1df4c80a701e55e782.jpg)**Name**: Luis Scott-Vargas  
   
 **Age**: 28  
   

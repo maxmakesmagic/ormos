@@ -60,7 +60,7 @@ Brandon Nelson is a veteran of the Midwest grinder scene, who has the ability to
 
 Nelson qualified for the first two Pro Tours of the season via PTQs and came into this weekend with 8 Pro Points on the year. Consequently, Nelson has a lot more at stake here than "just" a spot on the U.S. National Team, as a win here would put Nelson on (at least) 16 Pro Points for the season – bumping himself up to Level 3 in the Pro Player's Club, earning himself an invitation to Pro Tour Philadelphia, and will need to pick up only the bare minimum two points from attending Philadelphia and Worlds to insure himself Level 4 status, and the automatic qualification for every Pro Tour that comes with it, for the remainder of this year, and next year.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20ochoa%20nelson.jpg)
+![](https://i.ormos.uk/1e/61/1e61b3a4774e23048ba1750d5b3b49f176174cb84dac756d48a83aae62f5606e.jpg)
 
 ### Game One
 
@@ -88,7 +88,7 @@ An [Into the Roil](https://web.archive.org/web/20110806000000/https://gatherer.w
 
 **David Ochoa 1 – Brandon Nelson 0**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20nelson.jpg)
+![](https://i.ormos.uk/68/b5/68b54b71b1bd851cd202793895abbe0bc06f8e4c8f26d474978e98530e765c13.jpg)
 
 ### Game Two
 
@@ -108,7 +108,7 @@ While Ochoa was able to briefly get his opponent's [Gideon Jura](https://web.arc
 
 **David Ochoa 1 – Brandon Nelson 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20ochoa.jpg"></div>&#10;&#10;			<div><em>David Ochoa</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/97/ca/97caeedb0f8c4ece1e49cafe4bfadd19d83590f9ec1e97f614b3ee2da3f23e8a.jpg"></div>&#10;&#10;			<div><em>David Ochoa</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 
@@ -134,7 +134,7 @@ While Nelson was able to stay alive for a few turns, by chump blocking with his 
 
 **David Ochoa 2 – Brandon Nelson 1**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20ochoa%20nelson.jpg)
+![](https://i.ormos.uk/1e/61/1e61b3a4774e23048ba1750d5b3b49f176174cb84dac756d48a83aae62f5606e.jpg)
 
 ### Game Four
 

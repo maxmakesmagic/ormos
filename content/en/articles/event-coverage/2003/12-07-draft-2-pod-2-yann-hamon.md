@@ -68,7 +68,7 @@ Yann Hamon started the second set of boosters with a [Talisman of Dominance](htt
 
 ### Third Booster
 
-![Nightmare Lash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightmare+Lash)
+![Nightmare Lash](https://i.ormos.uk/cb/29/cb29462a3c65f8304514beed9cbaddbf93738e81962ffa0365be034851886be0.jpg)
 
 His draft in the third series started with his third Terror pick and ended with his fourth one. Yann got pretty solid stuff - two [Talismann of Indulgence](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talismann+of+Indulgence) to avoid color screw and accelerate his deck, some late game power in the form of [Pewter Golem](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and [Nightmare Lash](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Lash), which could be a huge nightmare for his opponents. However at this point, his deck was lacking artefact removal, so he took a [Goblin Replica](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) from the pack he opened. It also combined well with his 2 [Muriok Scavenger](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muriok+Scavenger)s and the [Woebearer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebearer) he got next. Fear seems weakened in this format, but Yann himself showed in the Top 8 of Lyon the power of Woebearer. 
 

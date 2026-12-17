@@ -63,7 +63,7 @@ Cimera started with quick beats thanks to a curve of [Lantern Kami](https://web.
 
 Cimera kept up the pressure with [Umezawa's Jitte](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). Before things could get any crazier, Tsumura swept the board with [Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). Cimera's hand was short on monsters. He played [Samurai of the Pale Curtain](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain) and equipped it.
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 The momentary reprieve was all Tsumura needed. Soon he had a clear board and was powering Meloku, the Clouded Mirror with a [Heartbeat of Spring](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring). A swarm of spirits cut Cimera down from 20 to 0.
 
@@ -81,7 +81,7 @@ The pace of the third game seemed to favor Tsumura. Cimera's first threat was Ei
 
 Tsumura played another land and gave the turn back. Cimera, as expected, equipped and swung, but when Tsumura tried to bust up the party with [Hideous Laughter](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), Cimera was ready with [Indomitable Will](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will). Tsumura accepted the pain and dispatched the legend with [Horobi's Whisper](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) while Cimera was tapped out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/qf2_1.jpg)*Cimera and Tsumura battled deep into Game 5.*
+![](https://i.ormos.uk/79/af/79af284ff43cf852c142b3426f48c625b912df773e9cb56a54f4895ae2bda546.jpg)*Cimera and Tsumura battled deep into Game 5.*
 
 Cimera rebounded with [Kami of Ancient Law](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) and equipped it. Tsumura took his time, Reaching again and giving Cimera another attack. He dutifully hit for six, recharging his Jitte, but made no other play. Tsumura played an expected [Gifts Ungiven](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven). He gave Cimera his pick of [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), [Wear Away](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away), [Hero's Demise](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Demise), and [Time Stop](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop). Cimera let him have the latter.
 

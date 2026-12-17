@@ -44,7 +44,7 @@ archive_source:
   sha256: 5f05dec9b234c5edcfc9ba919ea0e50a9d894f3aefed3a9f1b4d6f538ba6d68b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a802.jpg)
+![](https://i.ormos.uk/28/c4/28c4975059e5b77b24b2d6dd1a49691bb3883737d3dbdb1bef3aebf175c6c6fb.jpg)
 
 There are few drafters in the world who command as much respect as William Jensen does. The man they call Huey has long been considered one of the best in the business, but this season he's built his resume with a pair of Pro Tour Top 8's. Draft is his specialty, though, and even with a deck he considers sub-optimal he's managed a 2-0 record so far. Up against all that is the self-effacing Steve Wolfman, the Canadian best known as one-third of 2020, the team that had the honor of losing to Phoenix Foundation at Pro Tour – Boston. Wolfman's managed a tough road, dispatching both Brian Kibler and Dirk Baberowski on his way to face the big man, and he hopes his blue-red deck can pull out one more win.
 
@@ -60,7 +60,7 @@ Wolfman 1 – Jensen 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a803.jpg)
+![](https://i.ormos.uk/88/bc/88bca7b383ec6b09cf870bba8cfab73e4340f8f71279a5cd91dfb88a5ad308f3.jpg)
 
 Jensen had a quality curve against Wolfman for Game 2. He hit [Lightning Rift](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) on the second turn, then followed up with [Blade Sliver](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver) and [Serpentine Basilisk](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Basilisk). Wolfman meantime found a Rift of his own, and hoped that [Mistform Wall](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall) would hold the ground. [Crested Craghorn](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn) ensured it would not.
 
@@ -74,7 +74,7 @@ Wolfman 1 – Jensen 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a801.jpg)
+![](https://i.ormos.uk/36/4a/364a028bd673cc711ad27f05dec2e15388fd971e3a026e6f57deaabe94abc481.jpg)
 
 Jensen mulliganed his opening hand but stayed on his six. Wolfman's seven were slow. He made no play for the first four turns. Jensen cycled [Break Asunder](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Break+Asunder) and thought his [Serpentine Basilisk](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Basilisk) would fall to [Hindering Touch](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hindering+Touch), but it resolved. Wolfman finally got on the board with [Covert Operative](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covert+Operative). Jensen cleared it out with [Shock](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and played a morph.
 

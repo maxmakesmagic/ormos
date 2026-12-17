@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a785.jpg)
+![](https://i.ormos.uk/09/cb/09cb15dcdb2f1f4451cd194f51331aa07bfb167bc5d58ab83215fe57795ee40f.jpg)
 
 These two could be twins. Both are stocky of build, short of hair, and stern of visage, lick a couple of thugs that would rough you up under the bleachers of a soccer match.
 
@@ -61,7 +61,7 @@ Larkin played first, but Dirk had the first man down—a turn-2 [Elvish Warrior]
 
 Larkin attacked, and then made the mistake of letting Dirk untap before attempting to [Swat](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat) the [Wirewood Savage](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). Dirk had [Tribal Unity](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity), casting it for 2 and turning his little Elves in a 15-point strike force. Larkin fell to 1, and then lost on the next turn to Dirk's [Dirge of Dread](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirge+of+Dread).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a786.jpg)Baberowski 1 – Larkin 0
+![](https://i.ormos.uk/dc/cf/dccf425d00222061215368c3b0dc243297d49021e3646141e0a46729d848b115.jpg)Baberowski 1 – Larkin 0
 
 Larkin: "I really wanted \[to face Raphael\] Levy. I definitely would have beaten his deck."
 
@@ -73,7 +73,7 @@ Then the game got dumb. Baberowski played out two [Wellwisher](https://web.archi
 
 Up and up went the German's life... 46, 52, 63.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a784.jpg)
+![](https://i.ormos.uk/43/94/43942303b5c5bd8b72353ceb75ada3c28bd142981eac216c885c47714b525344.jpg)
 
 "This is ridiculous," said Larkin, "and there wasn't even a single [Crown of Suspicion](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) in the draft."
 

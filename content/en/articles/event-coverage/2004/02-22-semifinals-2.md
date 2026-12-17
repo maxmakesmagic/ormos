@@ -44,7 +44,7 @@ archive_source:
   sha256: ec4bb4c529bb52bbc07c9fef2738601a0936536b9435a4c880b1e2497bc1bd60
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/sf2_1.jpg)
+![](https://i.ormos.uk/8a/78/8a78daaafe5f8d0cb95d2ac50f8b6ddca8f62b0031bb933379720e2534d3b214.jpg)
 
 This is a classic match-up between speed and control. Hein's deck is all about fast, small "reusable" creatures (ie, Arcbound buddies) while Cabral's is all about [Crystal Shard](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard), [Oblivion Stone](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone), [Barter in Blood](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood) and the like. Let's see who comes out on top of this eternal clash, this time with a Grand Prix finals slot on the line.
 
@@ -73,7 +73,7 @@ Both players mulligan their hands.
 
 Now it was Dirk's turn to have mana problems. And Bernardo's [Crystal Shard](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) didn't help matters. Luckilly for him, all the pressure he recevied was from a measly [Neurok Familiar](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Familiar). But then Bernardo started drawing lots of cards with the [Skullclamp](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), playing real threats and making cool plays.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/sf2_2.jpg)
+![](https://i.ormos.uk/89/3f/893fdd1d98f1e7012583a556e18fc111afeac6d090e141eb2c2e02e8d8b4aff1.jpg)
 
 First he returned the Overseer to his hand and cast [Barter in Blood](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood), killing his [Skullclamp](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)ed [Steel Wall](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) and Dirk's two creatures. The following turns saw him play the Overseer, a [Steel Wall](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall), [Spire Golem](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) and [Disciple of the Vault](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). Dirk had a [Bonesplitter](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)ed [Skyhunter Cub](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub), a [Pteron Ghost](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) and [Arcbound Stinger](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger).
 

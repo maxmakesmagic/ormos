@@ -44,7 +44,7 @@ archive_source:
   sha256: 2a15a63a0cfd4c95a6faf413c1aea62da5c10a9219446c727c4a302c3435868a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a918.jpg)
+![](https://i.ormos.uk/9c/9a/9c9aeb90b43e2b095ba390e6bc488bb9aa1851984ba5d0910200677756fe9f11.jpg)
 
 Ideally, these two giants would be sitting across from each other with the title on the line. Last year they crossed swords in the Top 8, with Stern emerging the victor on his way to a second-place finish. They both put on a good show at Yokohama, with Stern finishing eighteenth, and Hoaen eighth. Now the winner of this match will advance to Sunday, while the loser will be reduced to spectator status. Whatever happens, you'll get to watch for these two teaming together with Gab Tsang at the upcoming Pro Tour – Boston. 
 
@@ -74,7 +74,7 @@ Hoaen 1 – Stern 0
 
 "I run the peek at every opportunity." – Richard Hoaen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a920.jpg)
+![](https://i.ormos.uk/a6/25/a6250880c58e3176487433eff265b346b213209c234b768966a8302903a6ab4f.jpg)
 
 Stern led with [Krosan Verge](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge), and was exposed by a [Duress](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) from Hoaen. He had two forests, a [Lonely Sandbar](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lonely+Sandbar), [Memory Lapse](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) and [Counterspell](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Hoaen took the Lapse. Stern played the Sandbar, letting Hoaen bust out [Compulsion](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion). Stern played his third land and a morph. He waited for a [Smother](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) from Hoaen, but none came. He just played his third land and was done. If Stern could draw a white source, he could steal this game.
 

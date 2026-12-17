@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The Day 1 Field of a Grand Prix is always a mixed bag. The good and the bad are out in varying proportions, and until eight rounds of swiss can determine the successful, it's pretty much anything goes. Today is no exception. Netdecks and homegrown concoctions appear with equal frequency. 
 
-![Tinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
+![Tinker](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)
 
 As expected, there is a lot of red out there, as well as strong showings of blue-green madness and [Psychatog](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). Oath is nowhere to be seen, supplanted almost entirely by Zvi Mowshowitz's TurboLand. Rock is around as always, mutating to the appropriate subset of cards for the current metagame. As for surprises, there are groups of players rallying behind such decks as Suicide Black, Enchantress, and strangely, Mono-Black Control.
 
@@ -60,7 +60,7 @@ Just yesterday at the Trial I watched a player get locked under [Mishra's Helix]
 
 **The Descendents of Fiends**
 
-![Parallax Wave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallax+Wave)
+![Parallax Wave](https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg)
 
 Seen lurking around PTQ's since its breakthrough performance at Reims, Fiends is another of those decks that had been written off as firmly Tier 2. In defiance of that, it's shown up here this weekend. There are a bunch of de facto Fiends decks being played, but most have tightened up their designs to sleek two-tone weenie decks. The heart and soul of the deck is still in place, though. The short rebel chain and aggressive two drops are all there, as well as the mighty [Parallax Wave](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave), whose strength in such a creature-heavy environment is not to be ignored. The old fragility is there too, however. [Pernicious Deed](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) still sweeps the board with ease, and [Meddling Mage](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) is often the only line of defense. Good thing [Exalted Angel](https://web.archive.org/web/20030124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel), now a standard feature, "costs" six.
 

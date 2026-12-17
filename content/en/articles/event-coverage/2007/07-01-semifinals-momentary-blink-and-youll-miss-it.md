@@ -44,7 +44,7 @@ archive_source:
   sha256: 2854fa6497a8525bab4fc21ab078bc5f1cf0c1221dedbda5a8baf031d709e835
 render_recovery: []
 ---
-![Virulent Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
+![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
 The semifinals displayed a clash of **Time Spiral** Block Tribes. Lachmann/Van Lunen held fast to the turbo-Sliver strategy they've followed for seven out of eight drafts this weekend, while Kaneko/Taru took the road less traveled by: turbo-*[Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s*. The Top 4 matches would still be one game each, so each team had to come out swinging. Genki Taru controls the actual [Thallid](https://web.archive.org/web/20070701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid)s in his green-white-black deck, while Masami Kaneko supports him with blue-black.
 

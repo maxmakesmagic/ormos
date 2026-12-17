@@ -52,7 +52,7 @@ The Hall of Famer has a well-deserved reputation as a man who can pick up a draf
 
 So there was virtually no way that we weren't sitting down with Johnny *Magic* himself to talk Draft, **Magic* 2013* and even a bit on how he evaluates new sets.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/finkel_draft.JPG)  
+![](https://i.ormos.uk/fb/2e/fb2e13f35677036469b87c9be0af8bc6b20d9218acbc5e5e68cfce4ce7976b24.jpg)  
 *Jon Finkel – Still a master.*
 
 You have a reputation as someone who can evaluate and assimilate formats pretty quickly. What do you look for in a new draft format?

@@ -237,7 +237,7 @@ In Sam's case, however, he's put together a powerful Artifacts concoction that l
 
 Unless you're used to seeing [Empty the Warrens](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) alongside [Etherium Sculptor](https://web.archive.org/web/20130623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etherium+Sculptor) .
 
-![Empty the Warrens](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Warrens)
+![Empty the Warrens](https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg)
 
 ![Etherium Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etherium+Sculptor)
 

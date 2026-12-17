@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a901.jpg)
+![](https://i.ormos.uk/59/5b/595bbb6d976ec1a2ecbc0d54b14c885eba16ced8fa4d8ba07f449e9b372ef69f.jpg)
 
 Masashi Ooiso always seems to be in a bit of a fog. It might just be his own success getting to him. He recently edged ahead of Craig Krempels in the Rookie of the Year Race, and now he's poised to extend his lead. Facing him is Hayashi Tanaka, one of Japan's top-ranked players. Ooiso was one of only two white drafters at the table, and ended up with a near-mono deck. Tanaka went for the safe road, drafting red-green.
 
@@ -69,7 +69,7 @@ Tanaka 1 – Ooiso 0
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a900.jpg)
+![](https://i.ormos.uk/6b/4e/6b4ee58e193ee76b18ab7f06fdc1e383e9c3dbf221de2b82f31cac4f1089764a.jpg)
 
 Game 2 opened in a very similar vein. Tanaka had [Goblin Sledder](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder) and [Wellwisher](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), then the two made morphs. Oosio was happy to take to the air with [Dive Bomber](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber), but Tanaka's next play was [Timberwatch Elf](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf), sending Ooiso back into his chair. His deck was short on ways to handle the green [Sparksmith](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). He played his fifth land and thought. He decided on [Improvised Armor](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Improvised+Armor) for his [Dive Bomber](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber). Tanaka tapped his five for something much more impressive: [Menacing Ogre](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Menacing+Ogre). He won the bid five to zero and swung in for seven. [Daru Healer](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer) made it six.
 

@@ -67,7 +67,7 @@ Collins 0 - Ishida 1
 
 ### Game 2
 
-![Slith Firewalker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slith+Firewalker)
+![Slith Firewalker](https://i.ormos.uk/1d/b9/1db94f8c54b21ce11467c1069fcbf28e23d54aead8eefc702bd42cf028c4a5ed.jpg)
 
 Lenny plays and opens with a [Slith Firewalker](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker), for a 2 early hits, putting Ishida on 17. Ishida's situation looks grim with no 3rd turn drop, taking another 3 from the dervish-like slith, and also allowing Collins to play a rearguard [Tel-Jilad Exile](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile). It's not often they go for 4 in a row unchecked, by Ishida's [Nim Shrieker](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker) has to be replace with a second due to Collins' [Electrostatic Bolt](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt).
 

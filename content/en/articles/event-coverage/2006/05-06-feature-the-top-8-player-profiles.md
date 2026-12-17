@@ -44,7 +44,7 @@ archive_source:
   sha256: ef867bc239142adc13518e2b94156993821de9252c56f85c1a41460075fa800a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_sibast.jpg)*Rasmus Sibast* 
+![](https://i.ormos.uk/b6/07/b60714912c0af8da3af2c29bd24340024528ceaa7afb41367979145b0c5c4080.jpg)*Rasmus Sibast* 
 
 **Rasmus Sibast**
 
@@ -86,7 +86,7 @@ Didn't have any.
 
 [Ogre Savant](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_nakamura.jpg)*Shuhei Nakamura* 
+![](https://i.ormos.uk/a8/65/a865ecd59bb7fa9f92fe5309eaf33d92e80ca730de8e613f7fd93b5964ca7c93.jpg)*Shuhei Nakamura* 
 
 **Shuhei Nakamura**
 
@@ -128,7 +128,7 @@ I like the Orzhov guild. I played WB-x 5 times at the Pro Tour
 
 WB-x with some two-mana creatures like [Ghost Warden](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Warden), [Mourning Thrull](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull), and if I'm getting greedy, Guildmages.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_derosa.jpg)*Antonino De Rosa* 
+![](https://i.ormos.uk/03/63/0363152d3e4d0a427e17e3cd35b2028a450371a13678739cb6bcbb0e723754ad.jpg)*Antonino De Rosa* 
 
 **Antonino De Rosa**
 
@@ -170,7 +170,7 @@ Draft what comes, and don't be afraid of higher costs; 7/8/9 cost things are rea
 
 4-color Green, with plenty of bounce lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_brackmann.jpg)*Aaron Brackmann* 
+![](https://i.ormos.uk/74/b1/74b1b4e5e3a344bfe4a692c2b314d03acf51bc4069fba338e8d14cbf14630a6d.jpg)*Aaron Brackmann* 
 
 **Aaron Brackmann**
 
@@ -212,7 +212,7 @@ Graft.
 
 Red/Green/Blue and Black/White
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_huttenberger.jpg)*Christian Huttenberger* 
+![](https://i.ormos.uk/da/5c/da5c886c62f66dcb2cc45b797f055d66e86eb19b2f4300a11cc6bc482cd3ef63.jpg)*Christian Huttenberger* 
 
 **Christian Huttenberger**
 
@@ -254,7 +254,7 @@ I didn't start with a draft strategy, but after the third draft, I started picki
 
 Black/White.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_osawa.jpg)*Takuya Osawa* 
+![](https://i.ormos.uk/a4/e8/a4e8b92b351db6ba9976f7353ff71010bfce10cb340df32cf9d5fe3ea559f204.jpg)*Takuya Osawa* 
 
 **Takuya Osawa**
 
@@ -294,7 +294,7 @@ I have played a fast deck strategy all weekend.
 
 RGb with bloodthirst creatures.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_crosby.jpg)*Joseph Crosby* 
+![](https://i.ormos.uk/8a/3b/8a3bb687b30fa972c07edf81ae0894d150a45899aac437269feee93ca91052f5.jpg)*Joseph Crosby* 
 
 **Joseph Crosby**
 
@@ -332,7 +332,7 @@ Trust that I have what it takes to win, and play it by feel. Specifically, an op
 
 U/G/R, with Peel From Reality from Ravnica, setting up to get good Izzet in pack two, followed by graft and early drops from Dissension.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/t8_martin.jpg)*Quentin Martin* 
+![](https://i.ormos.uk/62/84/6284545447d48569a819a86aeb90bb6e2fa46ae591495dfcf2a1384243a54c4e.jpg)*Quentin Martin* 
 
 **Quentin Martin**
 

@@ -58,7 +58,7 @@ First, let's take a look at possibly the coolest and most powerful deck [(Alexan
 
 If you're anything like me and have been playing for a million years (approximate), the first thing that's going to catch your eye is this beauty of an old-school combo that once ruled the roost:
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)![Survival of the Fittest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Survival+of+the+Fittest)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)![Survival of the Fittest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Survival+of+the+Fittest)
 
 *"Two cards you don't want to be staring down, as Hayne's opponents would nod their heads to.* 
 

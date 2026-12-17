@@ -44,7 +44,7 @@ archive_source:
   sha256: 551c331a820aa3dbd78ffb775af698557ffcd6d9e375310d99d8f7b0dbd7b33e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/fm15_crowd.jpg)*A huge crowd gathered around the feature match pit.*Going into the final round, there were still many players playing for Top 8. Kenji Tsumura wasn't playing for his Top 8 though. That spot was assured. He was playing against Sebastian Thaler specifically to improve the chances of his friends and countrymen Tomohiro Saito and Katsuhiro Mori, who with the right results could both potentially make it into the Top 8. The tension was heightened by Mori and Saito being only a few feet away at another feature match table.
+![](https://i.ormos.uk/6f/3a/6f3a6655997bf9ad4a5b192956f489b61f9ec2e0d523b3e07fc7ecfee08d8ffe.jpg)*A huge crowd gathered around the feature match pit.*Going into the final round, there were still many players playing for Top 8. Kenji Tsumura wasn't playing for his Top 8 though. That spot was assured. He was playing against Sebastian Thaler specifically to improve the chances of his friends and countrymen Tomohiro Saito and Katsuhiro Mori, who with the right results could both potentially make it into the Top 8. The tension was heightened by Mori and Saito being only a few feet away at another feature match table.
 
 ### Game 1
 
@@ -62,7 +62,7 @@ Tsumura 1, Thaler 0
 
 For the second game there were to be no mulligans, and Thaler led with Looter *il-*Kor, which was hit with a quick [Feebleness](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feebleness). It was followed up by a morph, which got in for two when Kenji elected not to block with a freshly played [Flowstone Channeler](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler). [Primal Plasma](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Plasma) (as a 3/3) was the next of Thaler's curve of creatures, and it soon became the only one in play when Kenji used an [Assassinate](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate) on the morph - which turned out to be a [Brine Elemental](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental).
 
-![Prodigal Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Pyromancer)
+![Prodigal Pyromancer](https://i.ormos.uk/71/b3/71b3995e8dfe9edeacc4ee787fbcde8a0eb9d02447172566991de58967e8a024.jpg)
 
 Thaler played [Prodigal Pyromancer](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) and passed. The Wizard was not going to live long, though, as [Flowstone Channeler](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler) gave it +1/-1 *and* enabled a [Reckless Wurm](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Wurm) to be played via madness along the way. The new threat crashed in and was soon joined by the [Thick-Skinned Goblin](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin) that made the [Flamecore Elemental](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamecore+Elemental)s in Tsumura's deck so effective. 
 
@@ -80,7 +80,7 @@ Tsumura 1, Thaler 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/fm15_thalertsumura.jpg)*Kenji showed no remorse until after the match was over.*
+![](https://i.ormos.uk/f3/4d/f34de7dc0d5f506fb77738cb6ab3b6c3634098e479cbac064ca6467a7674d676.jpg)*Kenji showed no remorse until after the match was over.*
 
 For the deciding game, both players had a mulligan, but it was Kenji who seemed most immediately to draw out of it. While Thaler had a turn-two suspended [Riftwing Cloudskate](https://web.archive.org/web/20070210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), he didn't have another land to go with his turn-three suspended Veiled Oddity. 
 

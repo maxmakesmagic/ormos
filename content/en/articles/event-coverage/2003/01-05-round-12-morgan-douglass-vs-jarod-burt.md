@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a948.jpg)
+![](https://i.ormos.uk/9c/4f/9c4f720a165ca5237f5490cc7dc6f4f8aea3441eb9833321999d8a9e5ac049e9.jpg)
 
 Despite a mulligan, Burt was at a considerable advantage early in the match. He was able to [Force Spike](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) Douglass' [Metalworker](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) and resolved a [Fact or Fiction](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) to make up for the loss of card economy accrued when going first and mulliganing. Douglass resolved a [Grim Monolith](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) and [Thran Dynamo](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo) but did not manage to present any threats at this time. Burt cast [Cunning Wish](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and took a while finally choosing [Fact or Fiction](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) over [Vampiric Tutor](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor). Douglass forestalled the second [Fact or Fiction](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) casting a [Masticore](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore), so that Burt had to spend some of his mana to counter it, but FoF resolved next turn, further beefing up Burt's hand.
 
@@ -71,7 +71,7 @@ Douglass took out his [Masticore](https://web.archive.org/web/20030105000000/htt
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a947.jpg)
+![](https://i.ormos.uk/77/fa/77fa45ba197d070dcff117cebb9d24720c3c73dd9d3c7511c59ace301f7a3f80.jpg)
 
 Unlike the previous game, Douglass' strategy was very aggressive this time around. He used [Ancient Tomb](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb) to get both [Grim Monolith](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith) and [Voltaic Key](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) into play on his first turn. He proceeded to cast [Thran Dynamo](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo) and [Tangle Wire](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire), leaving his opponent defenseless for whatever would come next. Burt cast [Accumulated Knowledge](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge) at the end of that turn and another on his upkeep, utilizing the lands that would get tapped anyway and drawing plenty of cards. 
 

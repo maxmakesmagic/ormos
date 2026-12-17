@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/GB-Nats-top-8.jpg)
+![](https://i.ormos.uk/b6/58/b6583f451f7fd8498c71bb3ea05bc55c8aeef5eaf4072b75495aa0342a3ee46a.jpg)
 
 Welcome to the final day of GB Nationals here at M-Fest in Birmingham!
 
@@ -159,7 +159,7 @@ In a format full of hybrid cards, the idea of being flexible was very highly tal
 
 In pod 3 sat Quentin Martin and Stuart Wright. Quentin was intent on avoiding red if at all possible, as it doesn't particularly suit his play style, and Stuart took a more laissez faire approach, seeing what he could get when he opened his boosters. While Quentin did end up with both [Flame Javelin](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) and [Knollspine Invocation](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knollspine+Invocation) in his pile, and was possibly in a rather awkward position overall colour-wise, Stuarts plan of ‘going with the good cards' seemed solid.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/swlucky.jpg)
+![](https://i.ormos.uk/b4/ec/b4ecc99941ca9b8c4888c0e113e1322215597c579746f66c1c9fd5940acaf37e.jpg)
 
 In his first pack, Stuart went for [Kulrath Knight](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kulrath+Knight) as the only good red card in the pack, while passing on a few blue/white hybrid goodies. His early picks showed that he could happily be either red or black, with a [Faerie Macabre](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Macabre) and a [Tattermunge Duo](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Duo) in otherwise unexciting packs. A fifth pick [Giantbaiting](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) looked like it might be a signal that it was good to be in red.
 
@@ -178,7 +178,7 @@ I turns out that Stuarts luck didn't stop there though. Due to a disqualificatio
 Both David and Craig have seen top 8 of Nationals before, back when Craig won English nats in 2006. Now they are each 6-1 and in good shape to get there again. Both players like the red decks in this format, so we might well be in for a quick match.
 
 Craig won the roll and chose to play first. Both kept, and Craig led off with a pair of [Island](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s and [Puresight Merrow](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow). David had [Rustrazor Butcher](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustrazor+Butcher) off a two [Mountain](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. A [Mountain](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) was the third land from Craig, and he had an [Elsewhere Flask](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask). [Mudbrawler Raiders](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudbrawler+Raiders) came down for Craig, but was somewhat trumped by [Boartusk Liege](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege).  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/cs.jpg)*Craig Stevenson, the Smiling Demon*  
+![](https://i.ormos.uk/2d/7a/2d7a204bf3b6ed2c21240a556f67b923381c24417a4fb91a862a4e45339173a3.jpg)*Craig Stevenson, the Smiling Demon*  
  Stevenson, the Starcitygames.com editor, did not seem too bothered. One [Power of Fire](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire) on his [Puresight Merrow](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puresight+Merrow), and he was able to leverage 3 [Island](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s into one dead liege, and a slightly improved draw. Kerpow!
 
 "That was pretty good." declared Yendall, as he played a [Burn Trail](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Trail) on the Merrow.
@@ -192,7 +192,7 @@ Craig was all about the big plays, having a [Banishing Knack](https://web.archiv
 Unfortunately for Yendall, 3 is definitely not dead, and a [Puncture Blast](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Blast) from Craig was enough to seal Game 1.
 
 Craig Stevenson 1 – 0 David Yendall  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/gunshow.jpg)*Tickets to Yendall's Gun Show: £5*  
+![](https://i.ormos.uk/c5/00/c500f757f7561ccd0203157a2ae676ad89c9e307fec11e8920594463bf9c11c4.jpg)*Tickets to Yendall's Gun Show: £5*  
  For game 2, Yendall elected to draw first, looking to make the most of that extra card, and be able to get card advantage from killing off multiple creatures with spells like [Burn Trail](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Trail) and [Fire at Will](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+at+Will). A mulligan from him hurt this plan a little, but he seemed to have a solid enough defence, with both [Rustrazor Butcher](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustrazor+Butcher) to hold off [Spiteflame Witch](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch), and [Hobgoblin Dragoon](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hobgoblin+Dragoon) to deal with [Dream Thief](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Thief).
 
 There was a conspired [Burn Trail](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Trail) from Yendall which killed off a [Shrewd Hatchling](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrewd+Hatchling) and the [Dream Thief](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Thief), leaving Stevenson with just a [Spiteflame Witch](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch). He followed up with [Sootwalkers](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootwalkers), and soon later a [Mudbrawler Raiders](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudbrawler+Raiders). While Yendall had a [Slinking Giant](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slinking+Giant), Stevenson was rebuilding quite a team, with both [Inkfathom Infiltrator](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkfathom+Infiltrator) and [Noggle Bandit](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noggle+Bandit).
@@ -209,7 +209,7 @@ Craig Stevenson wins 2 - 0!
 
 *by Rich and Elizabeth Hagon*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Good-Games.jpg)*Good Games*It's always nice to have a helping hand on the Coverage team, especially when it comes in the form of my 6 year old daughter Elizabeth. Already a veteran of assorted Trading Card Games, she is busy counting the months to her eighth birthday in January 2010, when Daddy will take her to her first ever Pre-Release tournament.
+![](https://i.ormos.uk/24/8f/248fcd9b7822989240bcaddc58c735ee6b886cabe6075b66193a9a9dd06cbde2.jpg)*Good Games*It's always nice to have a helping hand on the Coverage team, especially when it comes in the form of my 6 year old daughter Elizabeth. Already a veteran of assorted Trading Card Games, she is busy counting the months to her eighth birthday in January 2010, when Daddy will take her to her first ever Pre-Release tournament.
 
 “What do you want for your birthday?”  
  “A DCI number Daddy!”
@@ -218,11 +218,11 @@ Good girl.
 
 Still, three days of Magical spells and fantastical creatures could test the patience of even the most saintly child (which for those relatives reading she obviously is). Thankfully, there's another of our favorite activities to while away some time. It's not exactly that I'm obsessive, but I do have roughly seventy different Monopoly sets at home. I've played thousands and thousands of games. Designed dozens of themed boards. Hundreds of game variations. It's a good job I'm already married, because I can feel my eligibility status falling with every syllable.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/To-Jail-Daddy-To-Jail.jpg)*To Jail Daddy To Jail*
+![](https://i.ormos.uk/b2/36/b2366ecd5d85769d5fe1271bd9257ac74b94fd8cf95a033906817d10589643b7.jpg)*To Jail Daddy To Jail*
 
 I have to admit though that I'm more than a little excited by the fact that just a few yards away from our Coverage station, players from around the country have congregated for the Monopoly Regional Championship, with a potential trip to Worlds in Las Vegas on the line. With three ninety minute games to successfully wheel and deal their way through, there's less luck to the game than you might suppose. Best set? The oranges. Worst? The greens. Winning with the green set is like winning with a 1/1 over 20 turns. Possible, but not very likely.
 
-Meanwhile, I've been giving a crash course in Monopoly theory to multiple Day One dropouts from Magic Nationals who fancy a crack at an alternative gaming experience. Right now though it's back to the Main Event for Hagon Senior and Hagon Junior, no mean Monopoly player herself, and coming to a Pro Tour near you circa 2015. Oh, and the average match length of a two-player game? I reckon somewhere round about 7.5 minutes. Yep, about 8 games an hour. Want proof? Just bring me a board at one of these great events, and I'll be happy to show you. And so will Elizabeth.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Justice-is-served.jpg)*Justice is Served*
+Meanwhile, I've been giving a crash course in Monopoly theory to multiple Day One dropouts from Magic Nationals who fancy a crack at an alternative gaming experience. Right now though it's back to the Main Event for Hagon Senior and Hagon Junior, no mean Monopoly player herself, and coming to a Pro Tour near you circa 2015. Oh, and the average match length of a two-player game? I reckon somewhere round about 7.5 minutes. Yep, about 8 games an hour. Want proof? Just bring me a board at one of these great events, and I'll be happy to show you. And so will Elizabeth.![](https://i.ormos.uk/e9/c0/e9c098f74cef99015cc92c94e6afef0c5f52c582ca370ef9dbab3c0a26a55a62.jpg)*Justice is Served*
 
 ## Round 10 Feature Match: Quentin Martin vs Stuart Wright
 
@@ -230,7 +230,7 @@ Meanwhile, I've been giving a crash course in Monopoly theory to multiple Day On
 
 Prior to this round, Stuart came up to me and told me not to give Quentin a feature match, as a penalty for his cheekiness, sitting in the feature match area before pairings were ever called. Unfortunately we don't have so many players who play on the Pro Tour in England, so he got away with it this time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/stu.jpg)*Stuart's all Wright*
+![](https://i.ormos.uk/f3/72/f3727b39aee45ed92e40f1202f538e6791a3be7d6aebc142448910c3f91a52a9.jpg)*Stuart's all Wright*
 
 The only real punishment for Quentin is that he has to play against Stuart's monster red deck, which sports a full 4 [Riverfall Mimic](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riverfall+Mimic), and three more red/blue cards, including [Call the Skybreaker](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+the+Skybreaker). None too shabby.
 
@@ -246,7 +246,7 @@ Stuart Wright 1 - 0 Quentin Martin
 
 "I'll see if I can draw *all* my mimics this game. The fourth was on the top of my deck at the end of the last one!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/quentin.jpg)*Quentin takes a big handshake from Stu*
+![](https://i.ormos.uk/d6/d4/d6d4f0011f68fc4c1b78b03c2af070121e31c44e29aea7f1e1fe948f6bc0e4ca.jpg)*Quentin takes a big handshake from Stu*
 
 Stuart had the turn 2 Mimic, turn 3 Mimic again, while Quentin had a [Dream Thief](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Thief). There wasn't a third Mimic this time, just a [Giantbaiting](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giantbaiting) to allow an attack for 8. Quentin had a [Mudbrawler Raiders](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudbrawler+Raiders) and an [Old Ghastbark](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Ghastbark). He kept attacking, and played a Barrenton Cragheads. This was a race.
 
@@ -299,7 +299,7 @@ Richard won the die roll and starting singing to himself.
 
 Even coverage reporter Tim Willoughby laughed at Rich when he rocked up to GB Nationals with a [Swans of Bryn Argoll](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll) deck, but so far he is undefeated with his constructed deck. Dr. Stocking pile shuffled Rich's deck, and casually asked “61 cards?”.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/dr.jpg)*Dr Stocking Works It Out*
+![](https://i.ormos.uk/37/2d/372dc15dc22e423abf3815f4933311b1d5227a12ed6619e6dda2c9366576b583.jpg)*Dr Stocking Works It Out*
 
 “Nope...”
 
@@ -323,7 +323,7 @@ Chris found 14 cards to sideboard in – Hypnotic Specters, [Thoughtseize](https
 
 “Some of these cards are a little bit suspect. I haven't really tested this match so much.”
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/win.jpg)*Win Moore*
+![](https://i.ormos.uk/93/a9/93a986701e3f152189bb7cc0b55aab0f7adea0b98c8172feb7af9e4cc06342b7.jpg)*Win Moore*
 
 Fortunately for Chris, it seemed that the 27 land deck with 4 [Lotus Bloom](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom) was unable to draw mana sources. He went to 6.
 
@@ -403,7 +403,7 @@ Stuart Wright wins 2-0!
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/If-you-are-greedy-join-the-Q.jpg)
+![](https://i.ormos.uk/77/22/77224a27a57d5f4decc99632e8cc1d6b067df54c7d6ed80c54dc859c113ea38f.jpg)
 
 Ever since the bizarrely named Quick 'n' Toast showed the way in terms of complicated mana bases using *Lorwyn* and *Shadowmoor*, we have seen decks that push things further and further in terms of mana. The latest iteration of this is Quentin Martin's 'Q and Toast', which he excitedly showed me while writing out his decklist prior to round one.
 
@@ -498,7 +498,7 @@ If you are looking for a different take on 5 colour control, there is a lot wors
 
  
 
-![Kavu Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)
+![Kavu Predator](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)
 
 While the action is hot in the main event, there has also been a lot of crazy play on the other side of the room in the Grand Melee event. 28 players showed up, and there were a whole host of clever decks, and extra rules about spell distance, and to avoid too much in the way of instant wins, which would not knock everyone out of the game, only your immediate neighbours.
 
@@ -514,7 +514,7 @@ A suitably mad ending to a truly crazy event.
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Just-one-Moore.jpg)
+![](https://i.ormos.uk/5a/9f/5a9f5ae2da786914f989dd2b2a7cac59c998af66ccac7d8e1dcfdd09ea249b01.jpg)
 
 Richard Moore, previous National Champion came into the constructed stage today with 2 extra lives in effect, due to being just X-1. This standard portion has not gone well for him. Paired against Laura Dawes, he crossed his fingers as he rolled the die. The roll went in his favour, and he even had a keeper.
 
@@ -534,7 +534,7 @@ When Laura played an [Epochrasite](https://web.archive.org/web/20080817000000/ht
 
 Richard Moore 0 - 1 Laura Dawes
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Laura-Dawes.jpg)
+![](https://i.ormos.uk/a6/8e/a68e32d8e5bc5818308b6285c7e7f1a1d574f66072bd510431674a06b5d0d76e.jpg)
 
 At this point, Laura wasn't quite sure what Rich's deck was doing. This was some small consolation to Moore, who was a little flustered by not really drawing anything at all in the first game. His Swans combo had barely shown up in Game 1 against the Blink Riders Redux deck run by Dawes.
 
@@ -590,7 +590,7 @@ He followed up with [Body Double](https://web.archive.org/web/20080817000000/htt
 
 Stuart Wright 1 - 0 Richard Moore
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat08/Stuart-takes-a-sideways-glance.jpg)*Stuart takes a sideways glance at his opponent*"It's really easy for me to sideboard in this matchup - I have so many cards that are just terrible against you."
+![](https://i.ormos.uk/2c/00/2c00e80ba7854a12d2947e207b9cbc19c7b05c6710c3bb552195dbbf6f5fd0c6.jpg)*Stuart takes a sideways glance at his opponent*"It's really easy for me to sideboard in this matchup - I have so many cards that are just terrible against you."
 
 "Bloody maindeck [Runed Halo](https://web.archive.org/web/20080817000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runed+Halo)s. Damn you and your overthinking the format Stu!"
 

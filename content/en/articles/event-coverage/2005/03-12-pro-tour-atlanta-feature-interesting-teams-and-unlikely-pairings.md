@@ -44,7 +44,7 @@ archive_source:
   sha256: 7cebc4cabb4a6029bc15f6168545918155ef1114f4dcc4c87a7ccf0447f2df17
 render_recovery: []
 ---
-Since the lead-up to the Team Pro Tour often includes a series of alliances, negotiations, and stunning events worthy of a daytime soap opera, I figured I should give you a rundown of some of the interesting and intriguing teams that you should know for Day 2. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f7_lupidia.jpg)*Les Baltringues de Lupidia, background, and Boat were the only undefeateds after Day 1.*
+Since the lead-up to the Team Pro Tour often includes a series of alliances, negotiations, and stunning events worthy of a daytime soap opera, I figured I should give you a rundown of some of the interesting and intriguing teams that you should know for Day 2. ![](https://i.ormos.uk/24/fa/24fa4cce8f3f7a91f1a059256f7e50bd3b5de3f754e6129250ca4a3a0f17a089.jpg)*Les Baltringues de Lupidia, background, and Boat were the only undefeateds after Day 1.*
 
 Let's start with the lone set of undefeateds left in the tournament, Boat. This group of Portuguese players (or Tugas, for those of you in the know) features two-time Pro Tour Top 8 member Frederico Bastos, Pro Tour Nagoya 9th-place finisher Tiago Chan, and old man of Portuguese **Magic** Rui Mariani. According to coverage reporter and generally cranky fellow Tuga Rui Oliverclothesoff (Oliviera to those not in the know), Bastos and Mariani used to have a different team that hardly ever lost in sanctioned play, but that individual didn't travel, so the gave him the boot and hooked up with Tiago.
 
@@ -54,7 +54,7 @@ While by this point in the weekend, everyone should know who superteam Shonichid
 
 There are also a number of intriguing American teams in Day 2 that you might not be very familiar with. We've already mentioned how three of the four the LCQ teams made Day 2, but two relatively unknown teams from Day 2 of Grand Prix-Chicago are also plugging along. Paul Jordan LOL (formerly Clair Jordan) finished Day 1 at 5-1, putting them in good position for a potential Top 4 slot, provided they do well in the drafts Saturday. The most notable name on the team is probably Paul Jordan, a player that has been passed around more Northeast teams than I can comfortably complete this metaphor on a family site. Jordan is joined by Star City writer and New York state champ Michael Clair, and the youthful Steve Sadin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f7_pj.jpg)*Paul Jordan LOL powered to a 5-1 record Friday*
+![](https://i.ormos.uk/b1/5c/b15c9662dfe13c7a405a172c8b6caee8bf26d981063114c58abdffef49548e77.jpg)*Paul Jordan LOL powered to a 5-1 record Friday*
 
 The other Chicago team I was referring to was "He's Not Our Dad" otherwise known as the team featuring edt and two people who look like they are under 18. The kids joining the dinosaur this weekend are Chris McDaniel (known as Star Wars Kid -- no, not *that* Star Wars Kid -- in most Magic circles), and Ms. Alana Burman, fashion expert and Europhile. They clinched a spot at the draft tables in the last round yesterday with a 1-0-2 victory in the final round.
 

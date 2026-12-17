@@ -44,7 +44,7 @@ archive_source:
   sha256: 79af0bc91d6708b8f812fd1bc55ab9803a5591f7ffdf8902bf8433c8223509dd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fin_1.jpg)
+![](https://i.ormos.uk/92/a8/92a89e316c2af25043fcaea6e325ccb99351a20a3c9b0933b1d247cf4a03b981.jpg)
 
 This is it. One more match to go and after an unexpected day one normality seems to have returned. It's the final and surprise surprise two Affinity decks are battling out. There might have been some pretenders to the throne but the Machines will not be stopped. In even less of a surprise one of them is being piloted by Kai Budde. A relatively lean season on the Pro Tour hasn't stopped the Juggernaut from picking up a title earlier in the year in Madrid and now he is on the verge of another piece of Glass for the trophy cabinet. Standing in his way, like so many poor souls have tried before, is the relatively unknown Tobias Henke, also from Germany.
 
@@ -74,7 +74,7 @@ Henke laid a [Great Furnace](https://web.archive.org/web/20040530000000/https://
 
 Then I foolishly did that blinking thing again and when I looked up Henke had an Arcbound Ravager, Skullclamp and three [Frogmite](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s as well as simultaneously managing to dispatch Budde's [Disciple of the Vault](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) with an [Electrostatic Bolt](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fin_2.jpg)
+![](https://i.ormos.uk/1d/a4/1da43307fc65e4c52faff739d4e6b2e2dd5b68dbd568447aec79b1fbe94f13f3.jpg)
 
 Budde's response was a feeble [Welding Jar](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar). It's not often you see the German Juggernaut on the receiving end of a real kicking but this game was not looking good for him. Henke started feeding his clamped [Frogmite](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s to the Ravager to pump yet more gas out of his library.
 

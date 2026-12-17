@@ -51,7 +51,7 @@ render_recovery:
   - Lista de mazo
   occurrences: 2
 ---
-![](http://archive.wizards.com/global/images/sideboard_gpshi03_draft1p1_picMain_en.jpg)
+![](https://i.ormos.uk/0c/15/0c157b0af33646739ee902f903977ab9e918f7b808cd69515b441d203076da03.jpg)
 
 Much has been made this weekend of the Japanese **Magic** community's tendency toward nicknames. Yesterday when a typo referred to the Japanese Sideboard Editor-in-Chief as "Mike", Kouichirou Maki was immediately dubbed "Mikey K".
 
@@ -76,7 +76,7 @@ Royce took a [Cobalt Golem](https://web.archive.org/web/20031108000000/http://ga
 
 As the draft progressed he picked up a [Skyhunter Cub](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) and ended up with a pair of Den-Guards. He had a rough go of it with [Arrest](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)s, [Soul Nova](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Nova)s, and Cubs going to his table mates to the left and right of him. He did open well with another [Bonesplitter](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) awaiting him in the third pack.
 
-![](http://archive.wizards.com/global/images/sideboard_gpshi03_draft1p1_pic1_en.jpg)
+![](https://i.ormos.uk/fb/ee/fbee58128f09ddc778b8d57e0b3685d113e5647aaba1745be261a0d79b3b727c.jpg)
 
 There were three [Grab the Reins](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) opened at the table but Maki could not get his mitts on any of them with two of them going to his right in Nagayama's deck. He did manage to pick up some modest red with an [Electrostatic Bolt](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) and an [Ogre Leadfoot](https://web.archive.org/web/20031108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot).
 

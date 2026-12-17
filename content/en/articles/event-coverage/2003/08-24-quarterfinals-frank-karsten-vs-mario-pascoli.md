@@ -46,7 +46,7 @@ render_recovery: []
 ---
 As we all know, Onslaught Block Constructed is a format where blue is dead and there are no counterspells. Right?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a858.jpg)
+![](https://i.ormos.uk/9e/0b/9e0b9f35458e9765781df3bd3893ef43df717dea817f6d88cc4af0fd5aefe1e5.jpg)
 
 Maybe all of those blue mages who have been whining about the loss of Counterspell should take note of Mario Pascoli, who has taken his blue-white deck to the quarter-finals of this Grand Prix. There he will face experienced Dutchman Frank Karsten, who is playing red-white control. This matchup should favour Mario, whose deck is designed to be extremely effective against other control decks.
 

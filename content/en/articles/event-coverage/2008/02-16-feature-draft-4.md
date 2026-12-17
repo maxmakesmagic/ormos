@@ -66,7 +66,7 @@ The pack rounded out nicely with a [Sentinels of Glen Elendra](https://web.archi
 
  
 
-![Distant Melody](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Distant+Melody)
+![Distant Melody](https://i.ormos.uk/72/c0/72c01473664d4261c72fb8ea86f6328c6d9b1b0ec13e28740e2d32a5a7ae1ec5.jpg)
 
 As predicted, the third pack started and continued with a lack of white. [Dewdrop Spy](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dewdrop+Spy), [Latchkey Faerie](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Latchkey+Faerie), and [Stream of Unconsciousness](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Unconsciousness) made their way into Guillaume's pile. His fourth pick was interesting to me. I had been wondering all weekend how highly [Distant Melody](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distant+Melody) would be valued. I'd been trying to keep tabs on it and had discovered that most players were picking it near the middle of the pack. Guillaume, on the other hand, highly values the card and has been picking it rather high, fourth in this case. Considering that the three times I've managed to catch him playing it he's drawn an average of five cards, I can understand his love. However, this deck didn't seem to have the same army building capabilities as his earlier decks, and with the lack of white, it seemed unlikely that he would get any [Stonybrook Schoolmaster](https://web.archive.org/web/20080216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonybrook+Schoolmaster)s to help him out.
 

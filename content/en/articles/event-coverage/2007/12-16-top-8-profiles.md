@@ -44,7 +44,7 @@ archive_source:
   sha256: 2b55a94990e58914f04f01da7a23d631a0b97648623c9b2bb0f2a8e94bce2ca6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/joel_calafell_profile.jpg)
+![](https://i.ormos.uk/99/41/99416f97ce33c3b09b31b1beca8d947bcbac19fda7d17ddf48ab6187a9ede234.jpg)
 
 **Name:** Joel Calafell  
 **Age:** 19  
@@ -61,7 +61,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** Made two drafts on MTGO the day before leaving
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/patrizio_golia_profile.jpg)
+![](https://i.ormos.uk/95/32/9532a09a776639184fed0f9710b5813efa9e6a3539690a9edec757c9d8854de2.jpg)
 
 **Name:** Patrizio Golia  
 **Age:** 17  
@@ -78,7 +78,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** Magic Online
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/shuuhei_nakamura_profile.jpg)
+![](https://i.ormos.uk/8a/2b/8a2b3fd83705a5b67c81a0f3206fe901b1e4515d9295aa9ed5e8291f5729bb37.jpg)
 
 **Name:** Shuuhei Nakamura  
 **Age:** 26  
@@ -95,7 +95,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** I was playing all GPs using Lorwyn. I like blue!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/marc_vogt_profile.jpg)
+![](https://i.ormos.uk/ef/29/ef290ded9823c2e5c24c347fb83b5b2147a5384dd1d934bbe96bdfaf3c6c8294.jpg)
 
 **Name:** Marc Vogt  
 **Age:** 20  
@@ -112,7 +112,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** Playing a lot of Etherlords II!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/raul_porojan_profile.jpg)
+![](https://i.ormos.uk/c8/f1/c8f15b5d5312a5f90aab549f8d80092f2b754a632009014e08b4a388d408be09.jpg)
 
 **Name:** Raul Porojan  
 **Age:** 19  
@@ -129,7 +129,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** MTGO
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/robert_van_meedevort_profile.jpg)
+![](https://i.ormos.uk/b3/df/b3df8aae14139ff5e177f4743de06a61b2519d8fcd5410fc55d6991598ce630a.jpg)
 
 **Name:** Robert van Meedevort  
 **Age:** 21  
@@ -146,7 +146,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** I did a lot of drafts to prepare for Worlds.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/jonathan_bergstrom_profile.jpg)
+![](https://i.ormos.uk/a3/b9/a3b90c2285d1c42edbdf2e36d945661216a59997ad79fb5d51d258aa32879d77.jpg)
 
 **Name:** Jonathan Bergström  
 **Age:** 25  
@@ -163,7 +163,7 @@ render_recovery: []
   
 **How did you prepare for the tournament?** Did a FNM draft. I always build Treefolk Sealed decks, because I love them.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstu07/fried_meulders_profile.jpg)
+![](https://i.ormos.uk/4e/41/4e4110117af9f9aa4c89bd650dfb6e33021b1af8a6336cbde52407f8e5fdf6b9.jpg)
 
 **Name:** Fried Meulders  
 **Age:** 22  

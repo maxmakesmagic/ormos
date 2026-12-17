@@ -70,7 +70,7 @@ Oiso made a [Greater Good](https://web.archive.org/web/20060304000000/https://ga
 
 Oiso made another Elephant, and Walls came back with a [Faith's Fetters](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) on the [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). Oiso put his head down to have a good wee think about eating another elephant in response, and this got both players thinking about cake again. Eventually, it is decided that the elephant should get a reprieve, probably because it's generally not as tasty as you know, cake.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm13_oisowalls.jpg)*The combatants battle while waiting for cake*
+![](https://i.ormos.uk/79/d7/79d746d7a8571cd17714361e8cffada6665403738a2cbfc7bea4c4e7e4be70b3.jpg)*The combatants battle while waiting for cake*
 
 Oiso then attacked with the elephant and backed it up with a Kokusho, which didn't seem to make Walls especially happy, but the Wrath of God off the top of his deck soon cheered him up. A [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) revealed a [Reclaim](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclaim), a [Recollect](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect) and a [Goryo's Vengeance](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance), which joined the four [Yosei, the Morning Star](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star)s in the removed from the game pile. Oiso untapped and again activated his Divining Top, slyly sliding the third card down to the top of his deck, and flipping the Top to get a new [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) into play.
 
@@ -124,7 +124,7 @@ At Walls' request, Oiso mulliganed again, this time to five, to give Walls time 
 
 "No food in the playing area, guys" he admonished the players. Oiso looked heartbroken. "You can have it when you're done playing."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm13_walls.jpg)*Many hats stemmed Walls' hunger for birthday cake*
+![](https://i.ormos.uk/73/f8/73f88bfd1bdb0415c5090ecff01b44e50a52cd03cf846417111721d165e2affe.jpg)*Many hats stemmed Walls' hunger for birthday cake*
 
 Game 2 kicked off with Walls once again throwing a [Cranial Extraction](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) at Oiso. Despite Oiso having mana to play it and not doing so, Walls named [Gifts Ungiven](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) and once again his aim was true. While searching for the additional copies, Walls' jaw hit the floor.
 

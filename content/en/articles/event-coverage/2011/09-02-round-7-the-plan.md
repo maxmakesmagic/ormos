@@ -56,7 +56,7 @@ With two rounds left, Owen Turtenwald and David Williams were both assured a spo
 
 What's more, Turtenwald was fighting off some strong pushes in the Player of the Year race from Ben Stark, only 3 points behind, and a trio of players 7 points back, including the red-hot Yuuya Watanabe.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r7_turtenwald_williams.jpg)
+![](https://i.ormos.uk/fc/77/fc7703ef78fea25286f05f19b3769f5393a32b35355bb97a4509d813cf0f356d.jpg)
 
 *Owen Turtenwald and David Williams both have their eye on 6-1.*
 
@@ -80,7 +80,7 @@ Owen won the die roll but, counter to the standard operating procedure in *Magic
 
 Williams led with [Tormented Soul](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul), which Owen dispatched with a [Wring Flesh](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wring+Flesh), but Williams simply replaced the Soul with another and upped the ante with a [Fireslinger](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireslinger) and, one turn later, a pumped-up [Duskhunter Bat](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r7_turtenwald.jpg)
+![](https://i.ormos.uk/f6/d0/f6d010b301c1342249895536ac85c62899a9424310a0d1fa045c2d6c853a962d.jpg)
 
 *Owen Turtenwald might regret choosing to draw first against David Williams's lightning-fast black-red deck.*
 
@@ -106,7 +106,7 @@ Not only was the game progressing quickly, but both players were playing at full
 
 The Bangchuckers attacked and traded with one of the Swarms, and a [Sorin's Thirst](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst) killed the other in response to [Reassembling Skeleton](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton). Owen managed to resolve a bloodthirst-enabled [Duskhunter Bat](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskhunter+Bat) and looked like he might have finally taken the tempo for the first time in the match.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r7_williams.jpg)
+![](https://i.ormos.uk/08/f2/08f27356b72321c17bb3093cc3165033cadcb489969c3be1f6bdf440f2e077e9.jpg)
 
 *David Williams: faster than a [Warpath Ghoul](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warpath+Ghoul), able to leap [Siege Mastodon](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Mastodon)s in a single bound.*
 

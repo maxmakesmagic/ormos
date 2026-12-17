@@ -44,7 +44,7 @@ archive_source:
   sha256: 63da518fa1fcf406f093f28cae0ecfddcf1bed11aac7991b22e2cef9f4547b86
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm7_1.jpg)
+![](https://i.ormos.uk/be/5f/be5fa2733c04b2fd46ed225f5f74c7ec96dc252d649381103063041e585b3a60.jpg)
 
 Bottom Set are again proving they are masters of the Team Limited format, starting Day 2 third in the standings despite having very little practice. Of course, that's easier to do when you have The Great One (Bob Maher), the man they call J.T. Money (Neil Reeves), and Magic's newest celebrity, World Series of Poker runner-up Dave Williams. After finishing sixth last year, they predicted they would either do awful on day 2 or we would see them again on Sunday, just like in 2002.
 
@@ -68,7 +68,7 @@ Seat A: Williams 1 - Krempels 0
 
 [Neurok Prodigy](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Prodigy) for Dave plus a [Tangle Asp](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Asp), [Pentad Prism](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism), and a turn-four [Tangle Golem](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) for Krempels insured "the Champ" (as we now have to call him for the next calendar year) would have a little more action than the last game. [Echoing Ruin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) from Krempels took out a [Wizard Replica](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica), but the poker superstar had an answer in the form of a hefty [Greater Harvester](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester). Krempels attacked his [Tangle Golem](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) into the Harvester, leaving Williams to figure out whether or not Krempels was bluffing a [Predator's Strike](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike). Dave let the Golem through, and Krempels cast [Myr Enforcer](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) to make sure the Harvester would have problems hitting home.
 
-![Greater Harvester](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Harvester)
+![Greater Harvester](https://i.ormos.uk/70/14/7014a63213e4cfed810e361700d2892b6f50844ddcffe9ab7bfb42750471b9ce.jpg)
 
 Williams attacked with the Harvester and Prodigy after doing some math in his head. Before damage was on the stack, he asked "If you have [Predator's Strike](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike), just show me and I'll scoop 'em up." Krempels didn't have the Strike, but he did have the equally effective [Stand Together](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+Together), so it was off to Game 3.
 
@@ -92,7 +92,7 @@ Krempels cast [Tangle Asp](https://web.archive.org/web/20040710000000/https://ga
 
 "You gotta win, Craig!" was Gerard's exhortation, as he finished off Maher 2-0 to even the match.
 
-![Tangle Asp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle+Asp)
+![Tangle Asp](https://i.ormos.uk/25/99/2599c2ebd0c8bccbd1ede04dcbb9ceb6724f835ed5c35330139fabaa4a1731a1.jpg)
 
 [Annul](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul) countered Krempels's [Myr Enforcer](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), and Dave cast [Chittering Rats](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) on his turn, but since Krempels had no cards in hand, it was merely a 2/2. The life totals were 5-4 in favor of Krempels as Dave sent the Rats and [Cackling Imp](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cackling+Imp) into the zone. Krempels traded his [Tel-Jilad Chosen](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) with the Rats, as Williams said, "Gah, I made a mistake there, I should have moved it."
 

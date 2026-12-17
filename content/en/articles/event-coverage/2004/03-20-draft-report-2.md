@@ -44,7 +44,7 @@ archive_source:
   sha256: 16bdd99568760d8cb073639d38b48b79d0e98b2714e144a80558bd5cacfbe55f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/db4_1.jpg)
+![](https://i.ormos.uk/e8/a0/e8a0044c718676b86351fb187a173ce9bd259a0ae3c74a3436effc85427e9a08.jpg)
 
 In Japan, Jin Okamoto is practically Magic royalty. Labeled "The Last Emperor" due to being the last APAC champion, Okamoto has made a career of great finishes on the Pro Tour and Grand Prix circuits, culminating with a finals appearance at Worlds this past summer in Berlin. Coming into this draft, all the emperor needed was one more win to make Top 8 and add another accomplishment to his legacy.
 

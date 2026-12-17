@@ -46,7 +46,7 @@ render_recovery: []
 ---
 At this point, 16-year-old Gadiel Szleifer requires little introduction to most fans of the game. The Pro Tour-Philadelphia winner burst onto the scene as a precocious 14-year-old in New Orleans and has become one of the most successful Americans on the Tour. He somehow managed to post a 5-1 record on draft day despite the fact that he had played almost zero drafts since *Ravnica* came out, and as of 20 minutes before play started Friday, he still hadn't chosen an Extended deck. His default was still Affinity, and another strong performance could see Szleifer once again in Top 8 contention.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm13_asahara.jpg)*Akira Asahara is looking for a big performance on the biggest stage.*
+![](https://i.ormos.uk/07/2b/072b8bd430e0b8274a297ef4205025c945a28d438b7d8b117e4f8e58a4d1fb34.jpg)*Akira Asahara is looking for a big performance on the biggest stage.*
 
 Sitting across from Gadiel is Japanese star Akira Asahara. Asahara has been the hot pick to be the next breakout name from a country of rising stars for some time, but his Pro Tour success never seems to live up to his promise. This weekend could finally be his time, as he's played well for the first two days but still needs to post a good Extended result to have a shot at Sunday play. This match is actually a rematch of what occurred in Los Angeles, where Asahara's Balancing Tings deck prevailed over Szleifer's Goblins -buoyed by the fact that Szleifer had to mulligan six times in two games. Gadiel's hoping for a bit of a different result this time around.
 
@@ -60,7 +60,7 @@ Asahara 1, Szleifer 0
 
 "I did everything right to have him dead next turn, too. It took me like five minutes to do the math and it just didn't matter," noted Szleifer.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm13_asaharaszleifer.jpg)*Despite the fast start, Szleifer couldn't contend with Asahara.*
+![](https://i.ormos.uk/8b/9b/8b9b9cc5a9564569fe019f7117f574145790fff6c23c8f12a62cd9bb4554181c.jpg)*Despite the fast start, Szleifer couldn't contend with Asahara.*
 
 ### Game 2
 

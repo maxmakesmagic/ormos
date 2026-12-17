@@ -44,7 +44,7 @@ archive_source:
   sha256: 07f67c2b63016c35e1c4ad14c963bcf10beba9d966a0668f697bebbb8502f465
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a888.jpg)
+![](https://i.ormos.uk/cc/ee/ccee6f34686b7f0fd3f01f16b50e390fad07d9be9732a7c1b0e38000084383d6.jpg)
 
 Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
 
@@ -54,7 +54,7 @@ Baberowski bashed away with a [Neurok Spy](https://web.archive.org/web/200310260
 
 As fast as Blech could put the cards out Baberowski was sending them to the bin. A second [Spikeshot Goblin](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) fell to an [Irradiate](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) before Blech finally found a fourth land to bring out a [Vulshok Berserker](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) on defensive duties.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a889.jpg)
+![](https://i.ormos.uk/b9/e4/b9e4afe35aac558c3e4f4708ef951d73142d3267fc329284814a02086cd74b90.jpg)
 
 That paused Baberowski as he brought out a [Lodestone Myr](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) and gave it a [Bonesplitter](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) to play with. Blech found another land and brought out a Leadfoot Ogre. Together they brought down the Myr and the 'splitter was passed to the Spy.
 
@@ -68,7 +68,7 @@ The Spy got blasted by "Spikey" and the troublesome Gauntlets were passed to the
 
 "Spikey" shot the Golem and needed a breather to recharge as Blech summoned some Tel-Jihad Chosen. Exiles followed and held the Gauntlets for a while.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a890.jpg)
+![](https://i.ormos.uk/73/bd/73bd143f6db14d8fb7473ca6d89d0b9ecb3cf5049af183e89b5ec59159ea4a5d.jpg)
 
 Baberowski was struggling with some land and not a lot else. Spikey shot his last creature, the Soldier, and Baberowski drew and then conceded as he wasn't coming back into this game.
 

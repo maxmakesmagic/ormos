@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Thomas Kiene and Nick Lynn were two of the players battling in the single elimination rounds of Grand Prix-Portland whose resumes paled in comparison to some of their big name competitors like Paulo Vitor Damo da Rosa, Martin Juza, and David Ochoa. Thomas exhibited excitement at his first Top 8, saying "Can I give a shout out to my friend Jacob Danger, the Park Ranger?" while Nick remained stoic and focused.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/lynnkienetable.jpg)
+![](https://i.ormos.uk/30/66/30661fe170ee8604fa862d8862c66ce7685caca7fba08e13e46d5dc912dcbc3f.jpg)
 
 **Game 1**
 
@@ -54,7 +54,7 @@ Though he lost the die roll, Thomas's deck gave him an aggressive start with [St
 
 The [Black Knight](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) attacked unimpeded and pumped up to deal a colossal 7 damage. That halved Thomas's life total to 7, but he continued building up an army of flying creatures by casting [Assault Griffin](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Griffin). His [Stormfront Pegasus](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) attacked to knock Nick down to 8, but he opted to keep [Scroll Thief](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief), [Cloud Elemental](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental), and the Griffin back for potential blocking.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/qf-nicklynn.jpg)
+![](https://i.ormos.uk/0d/cd/0dcd24e0261ac375e9ad5d92c7891f698fb9a50b2e5ea2a0abb90583fa60aea4.jpg)
 
 After considering his options, Nick attacked with his aura'ed [Black Knight](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and a [Bloodthrone Vampire](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire) he had cast, holding back a [Bog Raiders](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Raiders). Thomas chumped both, putting [Scroll Thief](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) in front of Bloodthrone and [Cloud Elemental](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental) in front of [Black Knight](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and post-combat Lynn cast [Nightwing Shade](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightwing+Shade). The 2/2 black creature was soon chumping [Stormfront Pegasus](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) but when Thomas cast a post-combat [Baneslayer Angel](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel) he had no non-white flyers to block his opponent's [Black Knight](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and took lethal damage from the 2/2 wearing the [Shiv's Embrace](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shiv%27s+Embrace).
 
@@ -66,7 +66,7 @@ Nick Lynn 1, Thomas Kiene 0
 
 [Honor of the Pure](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) pumped Kiene's team considerably while across the table from him Nick was still stuck on just [Goblin Piker](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker). The 2/1 picked up [Shiv's Embrace](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shiv%27s+Embrace) but Nick wasn't afraid to swing. He sent his 4/3 sideways only to find his opponent returning fire with a 5-point attack followed by [Baneslayer Angel](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baneslayer+Angel). Did Nick possibly have any outs for a game that had taken approximately five minutes of time off the clock?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/qf-thomaskiene.jpg)
+![](https://i.ormos.uk/2c/d0/2cd0aa7d99b241e6b56973c0497bf560ebdeaf1d1a90d8062d3fbfbb1ab7e27d.jpg)
 
 He untapped and, with five [Mountain](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, passed giving no hint what he was up to. He waited patiently while Thomas figured out the correct attacks, but when [Stormfront Pegasus](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) and the Baneslayer turned sideways Lynn conceded.
 

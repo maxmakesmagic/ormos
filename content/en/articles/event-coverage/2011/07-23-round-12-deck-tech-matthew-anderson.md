@@ -53,7 +53,7 @@ render_recovery:
 ---
 In the [Mass Polymorph](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph) Deck Tech with Dylan Brown, I mentioned that he had won a Grinder on Friday with a Goblin deck that featured [Pyretic Ritual](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual), which prompted this tweet:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/02_r12_twitter.jpg)
+![](https://i.ormos.uk/47/c8/47c802b05854ecaaf5c90785876f364e6c74be916678b59dd43ef4ed3604573e.jpg)
 
  
 
@@ -61,7 +61,7 @@ So this morning, I found Dylan and asked him. "Haha, it's his deck!" Dylan smile
 
 Matthew Anderson was sitting at 6-1 at the end of day one, and was more than happy to talk about [Pyretic Ritual](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyretic+Ritual). "It's amazing. There's nothing better than turn one [Goblin Guide](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), turn two Ritual, [Goblin Guide](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide), and a kicked [Goblin Bushwhacker](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bushwhacker). You're on 10!" he cackled. I got the feeling more than one player had been defeated in this manner already this weekend, however unlikely that sequence of events seemed. "Turn three [Hero of Oxid Ridge](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Oxid+Ridge) is great too, sending the team past any [Spellskite](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite)s or [Overgrown Battlement](https://web.archive.org/web/20110723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement)s."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/02_r12_anderson.jpg"></div>&#10;&#10;			<div><i>Matt Anderson is looking like a very solid lock for the top 8 going into the last round.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2b/0d/2b0d942776e61fe4d63ed446693ee33ffb42592128acd97df8e42f731dd2d22d.jpg"></div>&#10;&#10;			<div><i>Matt Anderson is looking like a very solid lock for the top 8 going into the last round.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

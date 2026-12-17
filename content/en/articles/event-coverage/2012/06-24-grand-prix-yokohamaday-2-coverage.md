@@ -617,7 +617,7 @@ After the enchantment, Sakito drops a trio of backbreaking permanents, namely [E
 
 Sakamoto Sakito 1 – Sui Xin 0
 
-![Blood Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
+![Blood Moon](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)
 
 *You can't play this game if you only have red mana.*
 
@@ -667,7 +667,7 @@ The list he is running looks slightly different from many of the stocklists avai
 
 It is one thing to have your fist of cards ripped apart with format staples like [Thoughtseize](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) , [Duress](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Inquisition of Kozilek](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) , but to face hand-disruption from a blue deck is another story. [Restoration Angel](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) when used in conjunction with [Vendilion Clique](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) thwarts many opponents of their plans and works beautifully in Sui Xin's deck along his suite of countermagic. Counting [Spellstutter Sprite](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) s, he is running a total of fifteen counterspells, possibly more than any other competitor today.
 
-![Spellstutter Sprite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellstutter+Sprite)![Mental Misstep](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Misstep)
+![Spellstutter Sprite](https://i.ormos.uk/a9/b5/a9b5b4a4d0fe3c629c3b044cb8278bf487a1301f86b9813b4f439b6a2a7cd079.jpg)![Mental Misstep](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Misstep)
 
 "I'm terribly afraid of many of the one mana costed spells in the format. [Spellstutter Sprite](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite) is amazing, its like a [Mental Misstep](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep) with a body", Sui Xin exclaimed excitedly, and it was not hard to see why after some number-crunching on my part.
 
@@ -872,7 +872,7 @@ Yuuya Watanabe has been a steady fixture on the front of [magicthegathering.com]
 
 It wasn't easy looking through an intimidating stack of Japanese decklists, but fortunately I'm Chinese and there are many similarities between both languages.
 
-![Steel Overseer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steel+Overseer)![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Steel Overseer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steel+Overseer)![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 *These Iron Men are possibly more intimidating than Tony Stark.*
 
@@ -880,7 +880,7 @@ Reduced from a field of 1523, only 179 have survived to compete in the second da
 
 Of the 137 who decided to cast spells using [Darksteel Citadel](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel) and [Glimmervoid](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid) yesterday, 25 managed to make Day 2. Attacking with [Memnite](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) , [Signal Pest](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) and [Arcbound Ravager](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) , assisted by [Cranial Plating](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) and [Steel Overseer](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer) seems to be right choice, since nearly 20% of players survived the cut.
 
-![Bloodbraid Elf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Bloodbraid Elf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 *So much value, so little life and time.*
 
@@ -890,7 +890,7 @@ Despite being universally dubbed the "safe choice", Jund showed disappointing nu
 
 *Self-explanatory.*
 
-![Restoration Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)![Kiki-Jiki, Mirror Breaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
+![Restoration Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)![Kiki-Jiki, Mirror Breaker](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 *Ditto.*
 
@@ -962,7 +962,7 @@ Naoki Shimizu 2 – Mamoru Hiramatsu 0
 
 ![Urza's Power Plant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)![Urza's Mine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
 
-![Urza's Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
+![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)
 
 *Most would agree that seven mana on turn three is pretty unfair.*
 
@@ -1078,7 +1078,7 @@ No Grand Prix is complete without visiting artists who fly halfway around the gl
 
 Eric has been illustrating for **Magic**: The Gathering for a while now, and has even produced a couple of piece for the highly hilarious *Unhinged* expansion. [Garruk Relentless](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless) , [Olivia Voldaren](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Olivia+Voldaren) and [Tamiyo, the Moon Sage](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage) have been popular all weekend as are both the Planeswalkers which he had specially commissioned for the [Venser, the Sojourner](https://web.archive.org/web/20120624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Venser%252C%2Bthe%2BSojourner) vs. [Koth of the Hammer](https://web.archive.org/web/20120624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Koth%2Bof%2Bthe%2BHammer) Duel Decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpyok12/Eric%27s%20Work.JPG)
+![](https://i.ormos.uk/0c/53/0c53d35b6d35747b23c01e21c5feb7edc42d9d2b6850020dd279185322ff1967.jpg)
 
 *You can almost feel the exuding magic!* 
 
@@ -1092,6 +1092,6 @@ Peter Mohrbacher is relatively new to illustrating **Magic** cards and his first
 
 His most recent and possibly most awesome piece has found its way into *Avacyn Restored*. I don't believe the photograph I took does the print any justice, but I wanted the world to catch a glimpse of the full-length art for [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20120624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded) . Breathtaking indeed!
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpyok12/Peter%27s%20Work.JPG)
+![](https://i.ormos.uk/e1/44/e1449e8cf549a55c0331a5e828525f5b110f1ae3b4162a859a77db99053872ed.jpg)
 
 *Don't you wish you were here to purchase one?*

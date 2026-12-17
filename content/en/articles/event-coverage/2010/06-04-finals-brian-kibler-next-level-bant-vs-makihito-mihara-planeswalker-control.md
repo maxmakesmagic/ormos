@@ -46,11 +46,11 @@ render_recovery: []
 ---
 The finals of Grand Prix Sendai began with silence in between these two Pro Tour Champions. Makihito Mihara was 2006 World champion, and Brian Kibler was Pro Tour-Austin champion. Brian Kibler decided to play Next Level Bant for this tournament, whereas Makihito Mihara decided on Planeswalker Control.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/around.jpg)
+![](https://i.ormos.uk/90/ed/90eda0e407fbdc20e97c07d23e316215dedf9acb83aa5ca70341a2576ccb5328.jpg)
 
 Mihara won the roll and decided to play the first game of the finals. Kibler mulliganed down to a six-card hand. The first play of the game was a turn one [Birds of Paradise](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) from Kibler, which Mihara followed with a [Wall of Omens](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens). Kibler mirrored Mihara's play with a [Wall of Omens](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) himself. Kibler cast a [Ranger of Eos](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos), putting two [Noble Hierarch](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch)s in his hand. After a pass from Mihara, Kibler attacked in with his [Ranger of Eos](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos). This prompted Mihara to cast a [Mind Spring](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Spring) for three drawing up to a full grip.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/mihara.jpg)
+![](https://i.ormos.uk/75/fc/75fc03a179a128637517222b30220a3f71e7583dbff1e309d179db2b108e1084.jpg)
 
 With Mihara tapped out, Kibler played an [Elspeth, Knight-Errant](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Knight-Errant), giving his [Ranger of Eos](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) flying and putting Mihara down to seven. Kibler's lethal [Ranger of Eos](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) was dealt with by a timely [Path to Exile](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) from Mihara. After combat, Kibler played a [Sphinx of Lost Truths](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Lost+Truths) unkicked, allowing him to cycle three cards, including a [Vengevine](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine).
 
@@ -60,7 +60,7 @@ With two creatures, Kibler was able to bring back a [Vengevine](https://web.arch
 
 Brian Kibler 1 – Makihito Mihara 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/kibler02.jpg)
+![](https://i.ormos.uk/26/f5/26f540f9a563c3e98542238db2031e30bf7873feb0ee3fb33a84c5d889e48758.jpg)
 
 Again Kibler started the game off with a turn-one mana accelerant, and Mihara matched it with a turn-two [Wall of Omens](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens). After no third land from Mihara, Kibler cast a turn-three [Vengevine](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine), which got blocked by the Wall and allowed Mihara to use [Path to Exile](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to find the third land. In attempt to find yet another land, Mihara played a [Jace Beleren](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and drew a card. Unsuccessful in his efforts, he passed the turn back to Kibler, who again attacked Mihara with his [Vengevine](https://web.archive.org/web/20100604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine).
 
@@ -72,4 +72,4 @@ Brian Kibler is your 2010 Grand Prix-Sendai champion!
 
 Brian Kibler 2 – Makihito Mihara 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpsen10/win.jpg)
+![](https://i.ormos.uk/34/f9/34f98d90ba7fe6908494858f126f278bdf5426a9f53d87a66e641f3dc1d50b7a.jpg)

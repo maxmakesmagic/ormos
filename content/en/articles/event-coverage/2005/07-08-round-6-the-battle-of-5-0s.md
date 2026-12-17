@@ -44,7 +44,7 @@ archive_source:
   sha256: 031c6b6b7414796783354802016ea676c1ee0595bc53d3b66d533812e0da557c
 render_recovery: []
 ---
-Richard Hoaen is known in many circles as a Limited master. Ever since Pro Tour-Chicago (January 2003), where he finished in 22nd, he has finished in the top 16 of every single Limited Pro Tour. Add a Top 8 from Yokohama, and he has one of the most impressive Limited resumes of any player today. On top of that, he is currently 5-0 and hasn't lost a single game all day long. With a solid monoblack deck at his fingertips, it seemed like things were unlikely to change ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_hoaenharvey.jpg)*One player would be saddled with his first loss.*
+Richard Hoaen is known in many circles as a Limited master. Ever since Pro Tour-Chicago (January 2003), where he finished in 22nd, he has finished in the top 16 of every single Limited Pro Tour. Add a Top 8 from Yokohama, and he has one of the most impressive Limited resumes of any player today. On top of that, he is currently 5-0 and hasn't lost a single game all day long. With a solid monoblack deck at his fingertips, it seemed like things were unlikely to change ![](https://i.ormos.uk/b2/1a/b21a0ff4e038de262ecbcabe2840f204acc943ca35731445f39723e063d9cb88.jpg)*One player would be saddled with his first loss.*
 
 If there were one man to stop him Friday, though, it would be Eugene Harvey, former U.S. National Champion and one of the top players in the game. He's on a hot streak Friday with decks packed full of rares, from [Undying Flames](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undying+Flames) to [Jugan, the Rising Star](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jugan%2C+the+Rising+Star), to [Umezawa's Jitte](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). He's also at 5-0 but doesn't quite have the perfect record; he's dropped two games thus far.
 
@@ -54,7 +54,7 @@ Good lucks were exchanged and Hoaen proceeded to put his deck on the wrong side 
 
 Hoaen opened with [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raving+Oni-Slave) and Eugene matched with [Ishi-Ishi, Akki Crackshot](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ishi-Ishi%2C+Akki+Crackshot). On his next turn he tapped three. "How lucky, a spell. Oh, \[Kodama's\] Reach. That's not a spell," said Hoaen, happy to still have a clear path. He summoned [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akuta%2C+Born+of+Ash) and piled on the beats.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_hoaen.jpg)*Hoaen loses himself in deep concentration.*
+![](https://i.ormos.uk/7b/ff/7bffe3fc676627b648e2475713bcafcbfef269cca47963012791625c5337c51e.jpg)*Hoaen loses himself in deep concentration.*
 
 Unfortunately for him, [Spiraling Embers](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers) took down the Oni-Slave and an attack then knocked him to 10. At this point the game bogged down a little, with creatures being added and removed on both sides. Eventually Hoaen had a [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kuro%27s+Taken) and Eugene simply had a [Stampeding Serow](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow) with no other men to return. A fresh [Kashi-Tribe Warriors](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Warriors) (not quite the card you expect to see at the 5-0 table) was quickly [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)ed.
 
@@ -84,7 +84,7 @@ Richard Hoaen 1, Eugene Harvey 1
 
 Eugene had first-turn [Commune with Nature](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+Nature) for…well, he missed. He followed it up with a second-turn [Promised Kannushi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promised+Kannushi). The hits continued as Hoaen played third-turn [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector) on his empty board and Eugene took the turn off to [Kodama's Reach](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm6_harvey.jpg)*Eugenius tends to his meticulous graveyard.*
+![](https://i.ormos.uk/a0/cf/a0cf5a82ca6a1ae26035c70d19cb613a739246d9eb218d6f4dced0225fb1206e.jpg)*Eugenius tends to his meticulous graveyard.*
 
 …
 

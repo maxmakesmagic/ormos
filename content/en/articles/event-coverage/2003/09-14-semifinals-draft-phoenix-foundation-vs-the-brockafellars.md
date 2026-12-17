@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a803.jpg)
+![](https://i.ormos.uk/a2/5a/a25a68fd8ccd1fc32a0dcfdcdf72683d5b5fb21e9cefb71224d6db6e89860aa1.jpg)
 
 Not only had Phoenix Foundation only lost one match—*ever*—in Team Rochester coming into today's action but they had never lost an actual played match of the format at the Pro Tour. Their only loss came in the Venice Masters. You may be wondering about the losses that they posted yesterday but both of those were straight up concessions to Zabutan Nemonaut and The Brockerfellars. Both teams were playing in the Top 4 thanks to those wins.
 
@@ -139,7 +139,7 @@ Dirk was not keen on the idea of facing Akroma with his black-red deck. "If he d
 
 Everyone seemed to agree that Marco was facing the best match-up of the three. In addition to a full suite of elf tricks he had a pair of [Covert Operative](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covert+Operative)s and an infinite mana engine with [Wirewood Channeler](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler) and [Pemmin's Aura](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pemmin%27s+Aura). "My deck is insanely fast while his deck seems slow. He does have *an*[Elvish Warrior](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior). The highest casting cost in my deck is five. I have [Wirewood Elf](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf) and [Wirewood Channeler](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler)—"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a804.jpg)
+![](https://i.ormos.uk/61/ad/61ad6908c1319df8c9061fa9ccad644cd5d4d95606bd85b112d9c2c0c0477295.jpg)
 
 Dirk interrupted to point out, "That was their big mistake. Channeler is pretty much a bomb in this format and we were able to take it on the second wheel."
 

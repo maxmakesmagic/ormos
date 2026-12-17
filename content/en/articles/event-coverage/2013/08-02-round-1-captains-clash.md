@@ -96,7 +96,7 @@ Li was quick to flip the script on Kuo, punishing a mulligan and a slow draw wit
 
 A quick check on Mu vs. Huang confirmed the stalemate. Mu was safe behind his regenerator and a [Rootwalla](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla).
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 Turning back to the captains, things had gone from bad to worse for Kuo. He was staring down [Pitchburn Devils](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pitchburn+Devils) and [Shivan Dragon](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon), and all he could do was tap out for [Air Servant](https://web.archive.org/web/20130802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant), short on lands. Another turn and he was packing up his cards.
 

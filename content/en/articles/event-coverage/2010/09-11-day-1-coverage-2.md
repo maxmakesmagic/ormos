@@ -823,7 +823,7 @@ Martin won the die roll and elected to play, both players liking their opening s
 
 "Oh wow," replied Martin.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm1a.jpg)
+![](https://i.ormos.uk/a5/be/a5beb07e90cd5a1c0167e4040c857588bd6c39e6392207c1d4765c01d71d02fa.jpg)
 
 Daniel decided that he wasn't done scrying, and cast an [Augury Owl](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Owl). Martin cast a [Barony Vampire](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) to add to his board, but it was outclassed by a [Vengeful Archon](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Archon).
 
@@ -841,7 +841,7 @@ Daniel Duterte 1, Martin Kearns 0
 
 Martin started out with six cards on the play, while Daniel liked his seven. Martin led off with another two drop creature on turn two, but this time it was the more defensive [Blinding Mage](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) in contrast to the first game's [Silvercoat Lion](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion). But Daniel answered with his own [Blinding Mage](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage), as well as an air assault in [Cloud Elemental](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental) and [Azure Drake](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake). When Martin's [Barony Vampire](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) attacked into Daniel's [Azure Drake](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake), Martin's board was left somewhat barren and Daniel took the opportunity to draw cards by casting [Jace's Ingenuity](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) and [Foresee](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee), digging for ways to slam the game shut.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm1b.jpg)
+![](https://i.ormos.uk/ba/1e/ba1e60acd5ce67cacf6b304cc53f208c46015665f99621b6b70bd96f6a0b1295.jpg)
 
 Daniel found exactly what he needed when he cast [Ajani Goldmane](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane), eliciting a "wow" from Martin.
 
@@ -879,7 +879,7 @@ Hopefully this isn't a complete embarrassment.
 
 It was a clash of the graybeards here in Round 2. Phil Freneau (Top 8 at Pro Tour Tokyo 2000) sat down against Canadian Terry Tsang (Top 8 at Pro Tour New York 1999), their time away from the game having reduced them to just a single bye apiece. With the GP so nearby (Tsang is from Vancouver, and Freneau is local) they couldn't resist coming out for some gaming.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm2c.jpg)
+![](https://i.ormos.uk/69/6c/696cdafafed2522de6bbf6b51c99022a843326715541bdd7fef48c795a667a9e.jpg)
 
  
 
@@ -899,7 +899,7 @@ In a couple attacks they were on to Game 2.
 
 Tsang 1 - Freneau 0
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm2freneau.jpg"></div>&#10;&#10;			<div><i>Phil Freneau</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c1/f2/c1f21fbcd4aa699ce73c5c6eb177114adca69970e1eefd1699e98db42c589567.jpg"></div>&#10;&#10;			<div><i>Phil Freneau</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -949,7 +949,7 @@ With the turn back Cassius worked on digging himself out, attacking with [Banesl
 
 Jeff Cunningham 1, Cassius Weathersby 0
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm3%20-%20jeff%20cunningham.jpg"></div>&#10;&#10;			<div><i>Jeff Cunningham</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3a/54/3a54a022526700eca9d0c4da24a8bcfc3181fe2f2179f4109b8363a87d025cff.jpg"></div>&#10;&#10;			<div><i>Jeff Cunningham</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -969,7 +969,7 @@ The two players slowly worked on racing one another, Cassius using his [Crystal 
 
 Jeff Cunningham 1, Cassius Weathersby 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm3%20-%20weathersby.jpg"></div>&#10;&#10;			<div><i>Cassius Weathersby</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/80/3a/803afc0af0079670aad75af6ea13a4995c29cadf0dad7b95bb3ebe4e3983be38.jpg"></div>&#10;&#10;			<div><i>Cassius Weathersby</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -995,13 +995,13 @@ Cassius Weathersby defeats Jeff Cunningham 2-1.
 
     *by Zaiem Beg*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/garfieldsmiling.jpg)
+![](https://i.ormos.uk/3c/ef/3ceff8a1dc8391f3b29b921008c97a9f2292300609874b22c8bae9bac8874049.jpg)
 
  
 
 Creator of **Magic** Richard Garfield took some time to meet fans of the game, signing cards, shirts, playmats, and more. We caught up with a few people and asked about their experience with meeting him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/ornithopters.jpg)
+![](https://i.ormos.uk/9e/98/9e985ecfedafda524b3c91a7235ae9784ebafa30f99b0d56c55030518ce7e792.jpg)
 
  
 
@@ -1012,7 +1012,7 @@ Creator of **Magic** Richard Garfield took some time to meet fans of the game, s
 **Why did you want to meet him?** He's the creator of the game I love!  
 **What was he like?** I was humbled by his presence, but it's not overwhelming. He doesn't come off as unapproachable and had a pleasantness about him that makes a person comfortable when speaking with him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/codyjacobson.jpg)
+![](https://i.ormos.uk/77/70/77705279af08c87d9d0cdc198c72648e16ba61f5eb0e29381f017fb2b99cda67.jpg)
 
  
 
@@ -1023,7 +1023,7 @@ Creator of **Magic** Richard Garfield took some time to meet fans of the game, s
 **Why did you want to meet him?** He created the game that is such a big part of my life. It's taught me things in life like how to be more forgiving. Everyone makes mistakes in life, as in **Magic**.  
 **What was he like?** He was really nice and he seemed happy.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/threepeople.jpg)
+![](https://i.ormos.uk/06/f7/06f7ddd7a3a49203518d5c8399efee721af3558788d8de2b57e874ea59df751a.jpg)
 
  
 
@@ -1124,7 +1124,7 @@ Post-game I asked each player which card(s) they felt was most powerful from the
 
 How did they feel about the game play? "It's fun enough that I want to try getting him best two out of three," replied Chapin. "There's a variety of ways for players to interact. Both decks are interesting."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/martell%20chapin.jpg)
+![](https://i.ormos.uk/61/de/61de868c551bb7c55a1086f14814c5cc15779c4658dcfc85a50fe4079c630d5d.jpg)
 
  
 
@@ -1140,7 +1140,7 @@ Post-game the players felt their best cards were pretty obvious. "[Contagion](ht
 
 And Chris's best card? "Elspeth! But I liked [Swords to Plowshares](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). I've always been a big fan of that card."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/criletorgerson.jpg)
+![](https://i.ormos.uk/ff/0b/ff0bcb762f8f072dc5e2456ea96b9d7b13f6124a306131a98e5b4cf31f754fdb.jpg)
 
  
 
@@ -1162,7 +1162,7 @@ Paul echoed that sentiment, saying, "I think they're cool. It's an interesting b
 
 Final count? Elspeth swept, though each Tezzeret player acknowledged that was probably a result of their not knowing what was in their decks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/rietzl%20nelson.jpg)
+![](https://i.ormos.uk/1b/a9/1ba99ed7dc7035c5c871f4987a976b31344c2c59dded402ce1bc12ef025f5454.jpg)
 
  
 
@@ -1191,7 +1191,7 @@ Martell led off with [Elite Vanguard](https://web.archive.org/web/20100911000000
 
 Martell played his fourth land and took a moment to consider his options. The one he went with was a good one: [Ajani Goldmane](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane), boosting his team and attacking for a vigilant six. West let it through. He untapped and [Excommunicate](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excommunicate)d the Pegasus. His fliers dinged Ajani down to a single loyalty.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm5_alex%20west.jpg)
+![](https://i.ormos.uk/3e/e6/3ee6289f88c1c12aa93cb77ce43ce8d70337167c3ca1d23168f3664dd802c674.jpg)
 
  
 
@@ -1225,7 +1225,7 @@ Martell had no play on his four land. West hit for one in the air and played a s
 
 West attacked for two, then plunked down land number seven. Naturally, that meant it was [Platinum Angel](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) time. Martel swung back at him with Sentinel and Pegasus. West though for a moment, then put his Angel in front of the Pegasus. Martell showed him [Mighty Leap](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Leap) for the trade.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm5-tommartell.jpg)
+![](https://i.ormos.uk/0d/8b/0d8b150abdf1d85602076de9d3f2124303489d9877236b4f33a126ff3bd1b4e2.jpg)
 
  
 
@@ -1274,7 +1274,7 @@ The re-cast Companion was taken out for good by a block from the Adept, and post
 
 An [Awakener Druid](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakener+Druid) for Aten put him in charge, awakening a [Forest](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and allowing him to crack back for 5 along with his [Sylvan Ranger](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger). [Azure Drake](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) hit for Paulo who was trying to come up with an edge on the battlefield before he lost to his opponent's [Crystal Ball](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball). An [Earth Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Servant) from Aten made that look increasingly less likely, but [Quag Sickness](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) from his Brazilian opponent took out [Awakener Druid](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakener+Druid) and turned off the activated [Forest](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), then a Skeleton block on [Sylvan Ranger](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Ranger) and a [Doom Blade](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) for [Earth Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earth+Servant) cleared Tim's board of creatures entirely.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm6-paulovitor.jpg)
+![](https://i.ormos.uk/6f/54/6f5468d67aa914accba3e881192ca5b65309093d8c138fed730f9be3cf090a38.jpg)
 
  
 
@@ -1296,7 +1296,7 @@ Trying to accelerate his opening draw, Aten cast a [Llanowar Elves](https://web.
 
 Paulo's bomby equipment, [Sword of Vengeance](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance), agreeably hopped from the top of his library to the table and allowed him to begin putting a serious hurt on his opponent after being equipped to Æther Adept. When Tim replied with a Mitotic Ooze, Paulo Vitor switched the equipment to his [Azure Drake](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) and continued attacking. [Chandra's Outrage](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage) answered the Drake, and a [Greater Basilisk](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Basilisk) from Tim left him feeling confident enough to begin attacking with his Ooze.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm6-timaten.jpg)
+![](https://i.ormos.uk/59/23/5923578bc7ee40b627915ea6597fa4cd3946143b93f92609b1af95d6b4187eb0.jpg)
 
  
 
@@ -1316,7 +1316,7 @@ Paulo Vitor Damo da Rosa 2, Tim Aten 0
 
 Grand Prix events are famous for offering tons of things to do for **Magic** players and fans of all stripes. Here in Portland, for example, none other than Richard Garfield (the inventor of **Magic**) was here signing for fans as were a dozen artists, a half dozen dealers, a full stable of the game's biggest pros, a healthy contingent of judges, and even a well-staffed public events table. But for the just-shy-of-a-dozen players who found themselves paired against one Scott Elliott, a special extra was tossed their way. So who exactly is Scott Elliott?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog%20-%20scottelliot.jpg)
+![](https://i.ormos.uk/d1/14/d1149b7caf86bc7a7d43af32b044713d6fe8c8e8254d1e3245de15c0d1afffad.jpg)
 
 The Seattle resident is the Senior Director of Sales for Gen Con, the largest gaming convention in the world. He's also an avid **Magic** player, which he has been enjoying since 1994, and decided to combine his job with his love of **Magic**. How? By putting a bounty on his own head, offering to give away badges for entry into Gen Con 2011 to all players who managed to beat him!
 
@@ -1350,7 +1350,7 @@ Halavais put LSV on the play for the second game, and it looked like it might ba
 
 LSV gamely hit for two more, but with six land in play and three cards in hand he passed the turn. Halavais played his land and passed. Another two from LSV. At end of turn, Halavais cast [Jace's Ingenuity](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity). He untapped and cast [Mind Rot](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot), stealing swamp and [Quag Sickness](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness). LSV played a land and hit him to eight.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm7-halavais.jpg)
+![](https://i.ormos.uk/05/a9/05a978da2f89336940151267ddab640d5d064bd75a7779dd5f7217be85aba360.jpg)
 
  
 
@@ -1366,7 +1366,7 @@ Unfortunately for him, Halavais was rolling. He swung in for more life. The tota
 
 [Air Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant) and [Child of Night](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night) hit for eight. LSV put Halavais back to two but his back was against the wall. Halavais activated his Sentinel and attacked with it, the Servant and the Child. LSV tapped two... [Doom Blade](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade)! Down went the [Air Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant), leaving LSV at one life, suddenly free to swing with his Specter on his turn. The win was within his grasp.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm7-lsv.jpg)
+![](https://i.ormos.uk/ed/a7/eda763cb030f91d597463a2c4c5f981ada11d582399e5c2a1736c704d56ef14d.jpg)
 
  
 
@@ -1423,73 +1423,73 @@ Asked about the format generally, he had this to say:
 
     *by Josh Bennett*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/chucklucacks.jpg)
+![](https://i.ormos.uk/d1/29/d1291f22e5589489889ae8b39683a0af0ca0d8880e2e81975caf6bc0ef13b365.jpg)
 
  
 
 There is an actual Artists' Alley here this weekend. Chuck Lucacks shows off his work.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/coreymacourek.jpg)
+![](https://i.ormos.uk/3e/8f/3e8ffccb7d13693b37c1f44dea97f7cf5058a26243a4e44b8cb428e9329844c4.jpg)
 
  
 
 And that's Corey Macourek!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/franzvohwinkel.jpg)
+![](https://i.ormos.uk/22/b5/22b5306f4d21648c6064171a61ceb68c9b5e3465b9ce308a901338a3dc31b2ef.jpg)
 
  
 
 Franz Vohwinkel poses while Tuk-Tuk the Returned looks on.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/heatherhudson.jpg)
+![](https://i.ormos.uk/59/eb/59eb86cb76bc20358a43177259d41c4a1c8b9a5811f7120b178d58d3a23dca14.jpg)
 
  
 
 Holy Moses it's Heather Hudson! She did Basking Rootwalla, Wall of Blossoms, Hermit Druid, and a hundred and eighty other cards, not all of them green and brutal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/jaimejones.jpg)
+![](https://i.ormos.uk/bc/db/bcdb2fa54bb38dc620fe9e4665179bc320763a1f304872e5ebbfec88bb01cfbc.jpg)
 
  
 
 Jaime Jones, the man behind the incredible Progenitus.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/kekaikotaki.jpg)
+![](https://i.ormos.uk/d7/f3/d7f30a043bf210788e8f1aa09c8e6e85eabefabb90d15cfee0c9c6d4a636e1be.jpg)
 
  
 
 Kekai Kotaki brought Lorthos, the Tidemaker to life.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/mikedringenberg.jpg)
+![](https://i.ormos.uk/2b/a3/2ba3ff37d32c346df9f448691eef3f62c99d1913c9bbb358aee67100e3b0b632.jpg)
 
  
 
 Mike Dringenberg helped haunt Shadowmoor with Painter's Servant.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/marktedin.jpg)
+![](https://i.ormos.uk/ff/36/ff36d116a520f7a08a2d5b6387643b009deeec0465bd1ec451598001b583ff62.jpg)
 
  
 
 Mark Tedin's been bringing the game to life since Alpha, and is not slowing down.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/rkpost.jpg)
+![](https://i.ormos.uk/d8/89/d88925e47887cc287b9822468300fa76c61e5d0e51429b1e5a6efd692fcd97c1.jpg)
 
  
 
 You might think that rk post can't reach into your head and harvest your nightmares, but you'd be wrong.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/peteventers.jpg)
+![](https://i.ormos.uk/83/67/8367ce41deb257c50e5c46ce002e0482d96d1f7dfaac35a41397127bf8a68908.jpg)
 
  
 
 Pete Venters. TWO HUNDRED AND SEVENTY FOUR CARDS.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/robalexander.jpg)
+![](https://i.ormos.uk/32/be/32be1ed17a25fee7fb5dbf1ad6b312fee0af76ae0ddd6afc9ff8f85cd3928d81.jpg)
 
  
 
 Rob Alexander's another veteran. The man behind some of the most forbidding locales in the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/ansonmaddocks.jpg)
+![](https://i.ormos.uk/3e/a1/3ea1db9f32dbf8392d5a6b1f08dce209255a0404812f3f74f640d457e2799ad3.jpg)
 
  
 
@@ -1497,31 +1497,31 @@ Seriously. That's Anson Maddocks. The actual Anson Maddocks, not one of the many
 
 I can't stress this enough: If you love Magic art, and you can come down to Portland, you're going to regret it if you don't come on Sunday.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/chucklucakslandtax.jpg)
+![](https://i.ormos.uk/56/17/56177be28a3c0a106da2a0a9ec70cfa721deca37a624e54bcc8810ebfa17eb77.jpg)
 
  
 
 I think that's a Land Tax, but where's the moustache?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/alteredcards.jpg)
+![](https://i.ormos.uk/7b/be/7bbe8b11d1d0b288675a844e146c7dc57c0a1b74c06b32627547f9d753bb1850.jpg)
 
  
 
 More sweet "artist-enhanced" cards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/garfieldsigning.jpg)
+![](https://i.ormos.uk/fd/04/fd042c5393e8da9d6e96573fac92bb58f9696be1f86ee057a1432838f64d139b.jpg)
 
  
 
 The Father of Magic, his bowtie rakishly askew.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/garfieldshirt.jpg)
+![](https://i.ormos.uk/21/29/2129fb4c2617a7744ec6818ab35a197e73e45c3d7f184e0c25827b50c0ca14ab.jpg)
 
  
 
 Look at the joy on that face.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/ochoawaitsinchair.jpg)
+![](https://i.ormos.uk/30/7d/307dc49c21c526c7d816f04f87d93f78d2f06d5132c46b6d25e65a428332f892.jpg)
 
  
 
@@ -1543,7 +1543,7 @@ Yuuya won the die roll but it was Shuhei who came out of the gates fastest. His 
 
 The [Stormfront Pegasus](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) headed to the red zone for Shuhei, trading for the [Cloud Elemental](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+Elemental) after a timely assist from Nakamura's [Infantry Veteran](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran). Yuuya fired back with an attack via his [Juggernaut](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) before casting a post-combat [Air Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant). Looking for some help from his library, Shuhei sacrificed his [Infantry Veteran](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran) to scry with [Viscera Seer](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer). The play found him an [Assassinate](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate), which he was able to use on his opponent's [Air Servant](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Air+Servant).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm8-nakamura.jpg)
+![](https://i.ormos.uk/14/a1/14a183ef1515140161fcdeecffeb3ff374d1760ed53b994f45a1cd153eca479b.jpg)
 
  
 
@@ -1557,7 +1557,7 @@ Yuuya Watanabe 1, Shuhei Nakamura 0
 
 Shuhei Nakamura attempted to start aggressively in the second game as he had in the first. The problem? His second-turn [Stormfront Pegasus](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) was immediately stopped by an [Ice Cage](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice+Cage) from his opponent. The enchantment didn't last long, however, as a [Blinding Mage](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) from Shuhei allowed him to target his own creature, shattering the Cage made of Ice.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm8-watanabe.jpg)
+![](https://i.ormos.uk/9f/69/9f6956c98d5e383007b72463422333903b231f3370c9ba8592e1c22c032b0a5e.jpg)
 
  
 
@@ -1583,7 +1583,7 @@ Andrew Veen and Gerry Thompson sat down in good position at Grand Prix-Portland 
 
 With the 3/3 back on the battlefield Andrew didn't have a profitable block and was forced to stay home, increasing his team by a [Scroll Thief](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief). His opponent got busy with a planeswalker, [Liliana Vess](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), forcing Andrew to discard a card. That prompted a return-fire attack which saw Veen send his entire team at the opposing planeswalker, including a [Bloodthrone Vampire](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire). Gerry placed his [Gargoyle Sentinel](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel) in front of the Bloodthrone and his Pegasus in front of Æther Adept. Veen thought long and hard before sacrificing all of his creatures save the blocked Adept to keep his Bloodthrone alive.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm9-andrewveen.jpg)
+![](https://i.ormos.uk/a2/03/a2037882627c74c734efd0b423564009bfa2679e4136130243532a76960e0d01.jpg)
 
  
 
@@ -1611,7 +1611,7 @@ The third game spelled mulligans for both players, each sending their opening se
 
 Reaching across the table to ask judge Niko Skartvedt a question, Andrew Veen verified his [Clone](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) wouldn't blow up his own [Phantom Beast](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Beast) if it was set to copy the 4/5. When Niko confirmed it would not, Andrew doubled up on his Phantoms before passing the turn. His opponent had only [Steel Overseer](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer), beginning to fall behind to the two 4/5s. The Beasts crashed in to make the score 18-10 in Veen's favor and post-combat Andrew attempted [Liliana's Specter](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter), which was countered by a second [Mana Leak](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) from Thompson. [Pacifism](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) shut down the [Scroll Thief](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) and Andrew passed the turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm9-gerrythompson.jpg)
+![](https://i.ormos.uk/2c/74/2c741392365e5060f6106eff981237d97dc7a6f806ebc7d7d1b435a39f9a5de8.jpg)
 
  
 

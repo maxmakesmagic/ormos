@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a990.jpg)
+![](https://i.ormos.uk/c9/e5/c9e50a8cc622b0d1074ba6352dd01eded3c575c2f62d124d7dcea180e2dd7b7a.jpg)
 
 Ah, Rochester Draft. Some claim it's the most skill testing Magic format around, while other complain how the political maneuvers around the draft table sometimes make it impossible to get a good deck.
 

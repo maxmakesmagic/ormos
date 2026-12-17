@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Nicolai Herzog vs. Angel Luis Perez Del Pozo
 
-![Angel Luis Perez Del Pozo](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm23_1.jpg)
+![Angel Luis Perez Del Pozo](https://i.ormos.uk/af/25/af259379fa8778649b61a4156dc05ce5a9f48e6ff14a0cc733ff8a45ee54bc64.jpg)
 
 Round twelve saw a pairing between the top two players in the standings--a grizzled veteran in the midst of the Player of the Year Race and an amateur player who acquired his first Pro Points at the start of play on Friday. Largely on the basis of having won Pro Tour Amsterdam Norway's Nicolai Herzog is tied for third place in the player of the year race--or should we say, "was tied"? Since Kai could be seen prowling the sidelines with a press badge around his neck it is safe to say that Nicolai would be putting a little distance between himself and the German. Both Gabriel Nassif and Rickard Osterberg had fallen back in the standings as well so there was a chance he could pass the two players ahead of him with another Top 8 performance this weekend.
 
@@ -88,7 +88,7 @@ He was holding a [Fangren Hunter](https://web.archive.org/web/20040515000000/htt
 
 Angel played a [Panoptic Mirror](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror). Nico attacked with his Exile and Hunter. Angel's [Wizard Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) blocked the Exile and the Spaniard fell to nine. Nico followed with a 5/5 [One Dozen Eyes](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes) token. Angel drew an [Essence Drain](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) but could not wait to imprint it on his Mirror next turn and killed the Exile.
 
-![Nicolai Herzog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm23_2.jpg)
+![Nicolai Herzog](https://i.ormos.uk/e7/8f/e78fb927f03e9bee60825d94039c858656fcfc5c772b9a31d0549e529b462de2.jpg)
 
 Nico attacked with everyone and the Replica jumped in the way of the token--Angel fell to five. The Spanish player untapped and attempted to stabilize at two with a [Death Cloud](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) for three but Nico had [Grab the Reins](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) and threw his 5/5 token at the amateur player.
 

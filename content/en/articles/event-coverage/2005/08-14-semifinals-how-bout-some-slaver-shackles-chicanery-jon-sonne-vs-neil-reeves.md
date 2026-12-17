@@ -45,7 +45,7 @@ archive_source:
   sha256: 8931101c38110eefafe7a13f9dd626cf8882f06caf206909f21292671e501c2d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/sf_sonne.jpg)*Sonne took an early lead thanks to Memnarch.*
+![](https://i.ormos.uk/df/ba/dfba7665d7a41f586421affa02b4942514270acd7e6fc37303b7c7b2de697509.jpg)*Sonne took an early lead thanks to Memnarch.*
 
 Neil Reeves shook his head as he shuffled his Monoblue Control deck for his match with Sonne's Monoblue Tron. Reeves beat Josh Ravitz in the quarters in three straight games despite feeling like the odds were against him.
 
@@ -69,7 +69,7 @@ Jon offered [Mindslaver](https://web.archive.org/web/20050814000000/https://gath
 
 "Haha…you forgot to scry. You suck."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/sf_judgeslip.jpg)*Daniel Wong's notation system.*
+![](https://i.ormos.uk/87/6c/876c4ee03a7a33c174c08c945b6fa641c68fa22a0e9bf095721121ff6b5fa2ef.jpg)*Daniel Wong's notation system.*
 
 He tapped Neil out and played [Memnarch](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) on the next turn which was about all the beatings Neil was prepared to take this time around.
 
@@ -95,7 +95,7 @@ Sonne 1, Reeves 1
 
 Turn four was a natural Urzatron but Neil chose to bust it up with [Boomerang](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang). He had no fourth land of his own and stared forlornly at the ceiling. Jon had no play until Neil's end step when he looked at three cards with [Thirst for Knowledge](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) and discarded [Jushi Apprentice](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) and [Mana Leak](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/sf_reeves.jpg)*Reeves sported a throwback Cal Ripken jersey, honoring the local legend.*
+![](https://i.ormos.uk/91/e2/91e2cba175b0535b1110d4d06c3b695918e27a8220f006f4c7c72ecf9aaa2ce1.jpg)*Reeves sported a throwback Cal Ripken jersey, honoring the local legend.*
 
 "That can't be good for me," assessed Neil.
 
@@ -109,7 +109,7 @@ Sonne dug for cards with [Serum Visions](https://web.archive.org/web/20050814000
 
 Neil shouted back, "Only one of them is active and I've only drawn one card with the other. Why don't you shut up and draw some [Sun Droplet](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)s?" De Rosa shut up and went back to drawing [Sun Droplet](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)s.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 Sonne attempted [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) but the last card in Neil's hand was [Annul](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul). Jon manaburned for one. Neil drew one card on his turn, played a land and passed the turn. Jon had another [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) and Neil looked for help from the top of his deck but had no answer. Jon promptly sacrificed it.
 
@@ -121,7 +121,7 @@ Neil peeled his card and hoped for a ridiculous top deck - he got it. He played 
 
 Jeroen Remie was in awe of the man who was playing his deck, "You can no longer call me the master of the draw step."
 
-![Vedalken Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)
+![Vedalken Shackles](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)
 
 Neil disagreed and claimed that Remie remained the master of the top deck. "Jeroen does not like Vampiric Tutor because it says pay two life and shuffle your library."
 
@@ -137,7 +137,7 @@ Sonne led off with [Serum Visions](https://web.archive.org/web/20050814000000/ht
 
 "No, scry cards are supposed to go to the bottom. That's what scry is for."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/sf_reevessonne2.jpg)*Reeves and Sonne had a big crowd around them.*
+![](https://i.ormos.uk/39/eb/39eb547ee9422bdaaca265e32c264955676d2558089f5fd244d705186c23baab.jpg)*Reeves and Sonne had a big crowd around them.*
 
 Jon did scuffle a bit for lands with four to Neil's six. He found a fifth land but was nowhere near a Tron. Neil made a 3/3 and started to attack. His Shackles was [Mana Leak](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed but Jon fell to 14 from the [Stalking Stones](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones).
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 My last three FNMs - Nottingham, England. Osaka, Japan. And now Sao Paulo, Brazil. Not that these happened on consecutive Fridays - that would be insane - but it's nonetheless an indicator of how lucky I am to be travelling the world watching the game I love.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fnm%20in%20action.jpg)
+![](https://i.ormos.uk/06/3d/063ddaa1f665c1420f883ab95fe573cb21d97c2e2ae104665b6dfd54d3274fa2.jpg)
 
 *FNM in Action*
 
@@ -60,7 +60,7 @@ Wait, it has a what?
 
 Practicing for a few minutes with the deck, I was rather excited by casting [Glistener Elf](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glistener+Elf) on turn one, and then laying a [Forest](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) followed up by [Groundswell](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundswell)-[Groundswell](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundswell)-[Mutagenic Growth](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutagenic+Growth) on turn two. This seemed like an exceptionally fine way to play *Magic*.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/jachelli.jpg)
+![](https://i.ormos.uk/dc/ee/dcee052e7264df0ed2134e353aa5bca26c1adb4f4b0b349c7de6cf924cd8e44a.jpg)
 
 *Thiago Jachelli*
 
@@ -70,7 +70,7 @@ Game two was a bit more interesting when I was able to use [Green Sun's Zenith](
 
 Then I got to play some of the best (most fun) *Magic* I've had the chance to play in a long while. Against Leonardo, playing [Valakut](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut), I won game one pretty easily, despite an early maindeck [Nature's Claim](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim) taking out my [Ichorclaw Myr](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorclaw+Myr) when [Primal Bellow](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Bellow) had made it huge.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/leonardo.jpg)
+![](https://i.ormos.uk/df/ef/dfefa6691e8e85c5d0a3272f5a2c073f525c735c97e5adad184f1540ecd6bdcc.jpg)
 
 *Leonardo Martins*
 

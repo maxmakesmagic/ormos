@@ -55,7 +55,7 @@ Dominant.
 
 That is the only word you can use to describe Phoenix Foundation's devastating run through the Team Rochester Draft format. They were riding a sixteen match winning streak at Pro Tour events coming into this round. As dominant a Pro Tour presence as team leader Kai Budde has been at individual Pro Tours, his performances with his wingmen Dirk Baberowski and recent Grand Prix champion Marco Blume has been nothing short of staggering.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a852.jpg)
+![](https://i.ormos.uk/97/5b/975bd7a91c79dc54d178c9c860d710f278a8227093ac58b9388fb6478e05ee1c.jpg)
 
 When asked in a quick question about what it would take to derail Kai and company, Jon Finkel [answered simply](https://web.archive.org/web/20030913000000/http://archive.wizards.com/default.asp?x=sideboard/ptbos03/questions), "Random variance." Enter the random variance.
 
@@ -143,7 +143,7 @@ When asked about the draft, Marco just shook his head slowly with a look of emba
 
 Everyone agreed that Kai had a favorable matchup, but Kai was quick to downgrade it from "very good" to a mere "good" matchup. Several spectators suggested that (3 x 1) -1 +1 had erred when they counter-drafted an [Aven Warhawk](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Warhawk) form Dirk instead of a [Graveborn Muse](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graveborn+Muse) from Kai, but he disagreed. He believed that the Bird was a better card and that it would have given Dirk a shot in an otherwise hopeless match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a851.jpg)
+![](https://i.ormos.uk/31/5f/315f6c694da148cca894da8f00ad649468d2e520fd6f5d01be03444456597234.jpg)
 
 "Mike Long's deck is retarded!" -- Kai Budde
 

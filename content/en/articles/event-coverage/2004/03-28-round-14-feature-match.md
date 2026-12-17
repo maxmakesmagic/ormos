@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Jordan Berkowitz vs. Aaron Lipczynski
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm16_1.jpg)
+![](https://i.ormos.uk/bc/32/bc32272dc26aa7a3b65a3d968aa899da7e9f4477d2d47488ac58247b5241364c.jpg)
 
 There was quite a bit of interest in this match-up. Both players were sitting on thirty-four points with 11-2-1 records on the weekend. The winner would be a shoe-in for Top 8 and the loser would be knocked back out beneath the Top 16. With six players above them with thirty-six points or better it also meant that one player with a 11-3 record would reach the Top 8 draft table.
 
@@ -82,7 +82,7 @@ Jordan stared at his one-land hand but could not keep it. He went back to the we
 
 "[Essence Drain](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain)?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm16_2.jpg)
+![](https://i.ormos.uk/16/30/1630745b8d2132b54fbf746f0644119458765cca73c0a6fbd2bdc67d016fe51b.jpg)
 
 Jordan shook his head and played [Myr Enforcer](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). "How many cards?" After he drew Aaron answered, "Six now." Jordan rolled his eyes and Aaron attacked with eight points of power. Jordan sat back and thought about blocking the Firstborn. He had no blocks and Jordan fell to eight. Aaron iced the cake with a post attack [Arc-Slogger](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger). Jordan was crestfallen and tried to figure a way out. The best he could muster was a [Nim Shrieker](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker), which fell to the Arc-Slugger's ability. Aaron attacked and a round of quarters was tossed onto his creatures. Jordan mulled his blocks and finally put one guy in front of [Arc-Slogger](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) and another and his Enforcer in the path of the 6/4 Firstborn. The 4/3 Chosen was let through unmolested. Aaron confirmed the blocks and finished Jordan off with a [Fists of the Anvil](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+the+Anvil).
 

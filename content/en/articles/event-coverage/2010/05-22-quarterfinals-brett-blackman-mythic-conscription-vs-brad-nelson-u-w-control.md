@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Seven players had 42 points at the end of Swiss, meaning five of them would come up just short and not play for the title of Grand Prix-Washington D.C. champion. Brad Nelson was not one of those five. Squeaking in as the eighth seed, he faced his *Magic* Online clanmate Brett Blackman (of "Osyp Drives Me to School") in the Quarterfinals.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpwas10/QF_BradNelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/76/98/76985fe099c0f336079ba9bcd4bcb20ce8c83ca70de72942a3a2df2037feb249.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Before the match, the judges asked Brad to re-sleeve his deck. He finally got to the feature match area and discovered that the replacement sleeves he bought marked very easily. After another delay that involved desleeving his sideboard to come up with sixty non-marked cards, he finally drew his opening hand... and promptly mulliganed to six. Brett kept his opening seven.
 
@@ -58,7 +58,7 @@ Brad looked slightly dejected during sideboarding and leading into the second ga
 
 A Celestial Colonnade attack left Brett without anything but lands. Brett's third fetch-land of the game left the slow-moving affair at 20-17 in favor of Brad, but it allowed him to animate Celestial Colonnade, attack for 4, and cast a 5/5 Knight of the Reliquary. Brad responded with a 1-for-1 Day of Judgment, but Celestial Colonnade attacked Brad down to 12, and Brett's own Oblivion Ring took out the one holding his Knight. Brad mounted some defense with Baneslayer Angel, but Brett had Sovereigns of Lost Alara the next turn and Conscripted his Knight. Baneslayer blocked, and Brad bought some more time with Day of Judgment.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gpwas10/QF_BrettBlackman.jpg"></div>&#10;&#10;			<div><i>Brett Blackman</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3e/6a/3e6a00f9071ec84079a4ae7eb5d27443a6eda11c4126fa465562b13adfa80062.jpg"></div>&#10;&#10;			<div><i>Brett Blackman</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Celestial Colonnade ate a Tectonic Edge and a second Baneslayer came down for Brad along with two Wall of Omens. He declined to block an attack from a Colonnade, going to 1 in the process. An attack from Baneslayer brought Brad back up to 6 and Brett down to 12. Colonnade swung back unblocked to put Brad back down to 2. Brad attacked the next turn, but Brett blocked with Birds of Paradise and fetched a Sejiri Steppe with Knight of the Reliquary, negating the life gain. Brett deliberated, then attacked with Knight of the Reliquary and Celestial Colonnade, both of which were blocked. Another Angel attack from Brad evened the life totals at 7. Celestial Colonnade and Knight of the Reliquary continued to bring pressure, putting Brad at 3, then Dauntless Escort provided insurance against a would-be Day of Judgment.
 

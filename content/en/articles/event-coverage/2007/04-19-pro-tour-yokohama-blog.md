@@ -111,7 +111,7 @@ Doing the math, I stopped him and asked for his final record. Rob said, "I ended
 *by Ted Knutson with photos by Craig Gibson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/larabee.jpg)*Scott Larabee shows how he maintains his svelte figure.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/costume.jpg)*Just one of the many reasons why Magic in Japan is awesome.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/kid.jpg)*Renee Roub and baby Jet prove Magic is a family affair.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/face.jpg)*Evil wins again.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/sign.jpg)*Beware the possibilities.* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/megamac.jpg)*Loose Translation: WARNING! Eating this will be hazardous to one's health.* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/food.jpg)*I love… fox.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/boat.jpg)*Yokohama at night is rather brilliant.*  
+![](https://i.ormos.uk/9e/80/9e80a897edf30dc8d5504dbd3428f586f0f422a26c449b99ca57e2e53e5ea596.jpg)*Scott Larabee shows how he maintains his svelte figure.*![](https://i.ormos.uk/a3/77/a377bed0d7731cbb438d30a7d60a61f16e1e607e9ce4737b53abbb6c4350a100.jpg)*Just one of the many reasons why Magic in Japan is awesome.*![](https://i.ormos.uk/c1/11/c111698b4ea7f86e1f7ec01e1efa4b66b1e2ad215bc8d9e35b5c9cacdddcf52d.jpg)*Renee Roub and baby Jet prove Magic is a family affair.*![](https://i.ormos.uk/97/c6/97c66f843f22bb72105c380bdc47ea8d6b441c77df333ca556175a2e769ef8c3.jpg)*Evil wins again.*![](https://i.ormos.uk/71/f5/71f563d8dcf84116d7f01694c9e36c74d84832bee3383cef1f242c154e061dbe.jpg)*Beware the possibilities.* ![](https://i.ormos.uk/27/00/2700177a10961b7934e12c9a6a12b1103dc692d13ea7660deb6ba3f6412e5b79.jpg)*Loose Translation: WARNING! Eating this will be hazardous to one's health.* ![](https://i.ormos.uk/7d/32/7d32aa3eab40cbd50ac9705488467b93f23e831337b59ad4dc5e2eecfc680c55.jpg)*I love… fox.*![](https://i.ormos.uk/61/e1/61e19f24d076194b3bea9389d737ab42ac6f3da0d7d4de16b1f729a40676b9ce.jpg)*Yokohama at night is rather brilliant.*  
 
 ## Saturday, April 21: 1:01 pm - Foreshadowing
 
@@ -125,7 +125,7 @@ Those of us lucky enough to be on the coverage team for Yokohama had unfortunate
 
 Never have *Time Spiral* and *Planar Chaos* been drafted so quickly, or with as little idea as to archetypes. For the likes of BDM, Richard Hagon, Pro Tour photographer Craig Gibson and I, these were packs we were all pretty familiar with, but there was no real way to know how they would fit in with what was to come. The other half of the draft had Wizards staffers Greg Collins (Grand High Poobah of Event Coverage), Kelly Digges (Sub-Grand High Peon of Event Coverage, with the power to edit his job title as necessary), Noah Weil (Development Intern) and the aforementioned D-Low (designer on *Future Sight*). I'm guessing that each of them had *some* idea of what was coming.
 
-![Virulent Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
+![Virulent Sliver](https://i.ormos.uk/90/35/9035eddc32c9ec5e1bb379c24c029f91b65668eb9bb72c1c83ae36a38dc08d23.jpg)
 
 There were a few speculative picks running around. As is his wont, BDM was all about forcing Slivers, in the hope that he'd get there with some fun in Pack 3. As it happens, he lived the dream and won with both Sliver Legion and Virulent Sliver in separate games (and once with both on the board). Meanwhile, I found myself picking [Timecrafting](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timecrafting) pretty high, in the hope that there would be some suspend juice in the final pack that made it worthwhile. I already had a [Stormbind](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) and a [Disintegrate](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) from Pack 1 (BDM took [Vesuvan Shapeshifter](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) over the burn spell), so I was pretty happily red, and I got some sort of a hookup with an Arc Blade that turned out to work like [Stormbind](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) number two when helped out by [Jhoira's Timebug](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jhoira%27s+Timebug), an insect whose power has increased greatly over time. Of course, when my pair of 'Binds faced off against Devin's Lumithread Field, I was a sad monkey, but still, taking a game off the set's designer still feels pretty good.
 
@@ -515,7 +515,7 @@ Name: Luis Scott-Vargas
 *by Noah Weil*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/Blog_Sheldon.jpg)*Head Judge Sheldon Menery listens as a player explains his side.*
+![](https://i.ormos.uk/ac/3c/ac3c134d6da3d24f3f167b29c46a17950e0020a2694a227055c1b0810c37a234.jpg)*Head Judge Sheldon Menery listens as a player explains his side.*
 
 *I caught up with Head Judge Sheldon Menery during a rare lull in the Pro Tour action. He was nice enough to share his experiences as Head Judge of Pro Tour-Yokohama, common rules questions, his favorite Future Sight cards, and more.*
 
@@ -573,7 +573,7 @@ A: Play more Elder Dragon Highlander!
 
 The coverage staff wanted to give respect to robot and baby-killer Frank Karsten, who, despite looking like death warmed over, is actually playing some of his best **Magic** in a year. If Frank feels anything like he looks, he should probably be in bed and doped to the gills on antibiotics and pain killers, but instead he's out there crushing dreams and piloting the Dutch control deck to another possible Top 8 finish. Good luck to you, Frankie-it takes a lot of guts to grind out a day like today.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/Blog_Karsten_Nassif.jpg)*Frank Karsten has literally been playing with a bucket at his feet all day, while Gabriel Nassif sports a decidedly unsympathetic t-shirt.*  
+![](https://i.ormos.uk/45/98/45989d86964a88725278e089470e254af9ef1f9795ed3a2eba3538c3fe8885b5.jpg)*Frank Karsten has literally been playing with a bucket at his feet all day, while Gabriel Nassif sports a decidedly unsympathetic t-shirt.*  
 
 ## Saturday, April 21: 7:15 pm - : What a Workout!
 
@@ -583,13 +583,13 @@ The coverage staff wanted to give respect to robot and baby-killer Frank Karsten
 
 You may think that the life of a coverage editor is all glitz and glamour (at least, I sure hope you do), but in fact I end up spending a lot of time in a back room away from the action.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/Blog_Cage.jpg)*They do let me out occasionally.*
+![](https://i.ormos.uk/a1/3b/a13b19cf49a287598cb78a820221c16cd52888f0ee80ea202f4c55a3fe0c28f9.jpg)*They do let me out occasionally.*
 
 On one of my rare forays out of my editing cage in the coverage area, I chanced upon a rather unusual game in progress on the giant play mat reserved for the Colossal Game later in the day.
 
 It seems that Frenchmen Sebastien Perez and Davy Loeb, noticing that the gigantic feature match mat wasn't in use, decided to square off on the oversized board-with their absurdly normal-sized decks. Of course, the Pro Tour play mats are marked quite specifically with the various zones, so Loeb and Perez put their libraries in the appropriate spaces and their lands about ten feet away, with a long hike to the red zone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/Blog_Game.jpg)
+![](https://i.ormos.uk/1c/bb/1cbb9d3a47bc150b71e6496b02ac551d3980247e2a6bd369baff06f85b20b510.jpg)
 
 They played at high speed, sprinting back and forth from their decks to their lands and shouting out their plays to each other as this peculiar exhibition game unfolded. I couldn't stay to see how things turned out-duty calls almost as loudly as coverage manager Greg Collins does-but I was struck by Perez's rubbery physicality, Loeb's banter with the French players watching from the sidelines (which I couldn't follow but didn't really need to), and most of all by the ability of **Magic** players to find an offbeat way to have fun and cause a scene. As **Magicthegathering.com** site manager Scott Johns often says to me when I ask for input on how far we can push jokes on the site, "We make a game. It's supposed to be fun."
 

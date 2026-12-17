@@ -67,7 +67,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_michaelstanfar.jpg"></div>&#10;&#10;			<div><i>Michael Joseph Stanfar</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/78/a8/78a8484b60a46abbdfbc555fa353e38506cd91711297b11dc444a096445d23de.jpg"></div>&#10;&#10;			<div><i>Michael Joseph Stanfar</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Michael Joseph Stanfar  
 **Age:** 23
@@ -90,7 +90,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_brettblackman.jpg"></div>&#10;&#10;			<div><i>Brett Blackman</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a7/75/a7753456a1f7b01b6309957cf3b5f3075deedbe662637ab73ec877eb97379068.jpg"></div>&#10;&#10;			<div><i>Brett Blackman</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Brett Blackman  
 **Age:** 20
@@ -113,7 +113,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_kyleboggemes.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/73/3f/733f92ec5e86e3b5c828fe7c279419cbf71670cd9a9108b8d450ac5d80dd979b.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Kyle Boggemes  
 **Age:** 20
@@ -136,7 +136,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_bradnelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6b/f1/6bf14cb2f18180420756774fb9fe09202d166b5315cec7c8d56ed2bce5884cfe.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Brad Nelson  
 **Age:** 24
@@ -159,7 +159,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_joshwagoner.jpg"></div>&#10;&#10;			<div><i>Joshua Wagener</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a3/64/a364cbb3b101f732712fb6973dca2d313ba6fe1813d6d129598b0146bae6fe80.jpg"></div>&#10;&#10;			<div><i>Joshua Wagener</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Joshua Wagener  
 **Age:** 25
@@ -182,7 +182,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_carlosromao.jpg"></div>&#10;&#10;			<div><i>Carlos Romao</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3a/28/3a28e9733dc963c1bc792d48cd88f30d913fbe4465b954b99da66e6bfe7dfbbc.jpg"></div>&#10;&#10;			<div><i>Carlos Romao</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Carlos Romao  
 **Age:** 27
@@ -205,7 +205,7 @@ render_recovery: []
 
 * * *
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpwas10/top8_owenturtenwald.jpg"></div>&#10;&#10;			<div><i>Owen “X-Owen” Turtenwald</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f1/d6/f1d69cb00481813e44a5d3b378c40df34299f10897efbcab31b5cdec8f1671cc.jpg"></div>&#10;&#10;			<div><i>Owen “X-Owen” Turtenwald</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Name:** Owen “X-Owen” Turtenwald  
 **Age:** 21

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a819.jpg)
+![](https://i.ormos.uk/a3/00/a30084f6cf934f9133f8eafff6abeee797a2fe41a71745a8ad9c74994cdf9a23.jpg)
 
 Jeroen started off rather quickly with a second turn [Iron Myr](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) and third turn [Goblin Replica](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). The Grey Ogre was good enough to keep Yann's second turn [Slith Predator](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Predator) at bay, but the Frenchman added a Tel-Jihad's Chosen to his forces. Jeroen played a [Fangren Hunter](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter) on his fourth turn and it would be the first creature to actually attack in this game. The Dutchman cast another Myr and a [Frogmite](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and Yann finished off the [Goblin Replica](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica) with an [Irradiate](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) as he had two artifact lands out.
 
@@ -54,7 +54,7 @@ The Frenchman cast a [Woebearer](https://web.archive.org/web/20031026000000/http
 
 Yann's [Woebearer](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebearer) returned his [Mirror Golem](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem) back to his hand and he replayed it. [Spikeshot Goblin](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and [Dross Prowler](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler) made it into play next and Jeroen put an end to the threat of Yann's fear creatures by paying the full 7 mana for a [Myr Enforcer](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). That wouldn't stop the [Mirror Golem](https://web.archive.org/web/20031026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem) though and it dropped Jeroen to 8 life. He didn't have a play on his turn, and Yann's all out attack was enough to finish the Dutchman off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/a820.jpg)Hamon 1 – Remie 0
+![](https://i.ormos.uk/82/c3/82c37b3ee0f7f458724ca37cf6df364130201eca5dd4aa9df81441ad1746595c.jpg)Hamon 1 – Remie 0
 
 ### Game 2
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 6d3fab5ebc98c3bf57dbfb33ffc25ad694d07558a8a6d27a68319966b7392fbb
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/opening_blurb.jpg)
+![](https://i.ormos.uk/dc/ce/dcceb95adfc90faf48f830bfddac182c65d634babbf5d1c63a334b0bcc2bb574.jpg)
 
  
 
@@ -213,7 +213,7 @@ For the final time in 2010, it's full-on MTG action on the Grand Prix circuit, a
 
     *by Tobi Henke*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_juza_sealed.jpg)
+![](https://i.ormos.uk/bb/f5/bbf531573a157e833db46d9171e12eb3ed3447db365ea909a82fcf202cdafd00.jpg)
 
 Current frontrunner in the player of the year race Brad Nelson didn't make the trip to Italy this weekend, and Paulo Vitor Damo da Rosa is missing too. Currently in third place, Tomoharu Saito came all the way from Japan, as did Yuuya Watanabe, two former players of the year, respectively in 2007 and 2009. Both are still technically in contention for the title of player of the year 2010. And Czech super pro Martin Juza (currently in fourth place) still has a shot as well. What better way to start the weekend than by focusing a little on these three. Let's start with Juza.
 
@@ -247,7 +247,7 @@ Having three Byes is about more than resting and putting nine points in the bank
 
 The Mana Girls are in Florence! The brainchild of a couple of local Magic players - Yuka and Silvia - Mana Girls are a new all-girl Magic team who are bringing some fun and glamour to the Grand Prix. The team began life at the Italian National Championships in Rimini earlier this year, when there was only the two founding members but they have been recruiting ever since and are up to five members - one for each Magic color!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/managirls-team.jpg)
+![](https://i.ormos.uk/b0/79/b0790348e7584512f321d10ce77ca8545165b656ba1e4664c2e8dfc8ec824510.jpg)
 
 *The Mana Girls: Silvia, Yuka, Sara, Vittoria and Diana*
 
@@ -257,7 +257,7 @@ It might be tempting to see the Mana Girls in their matching outfits (each with 
 
 "We really want to convince girls that they can come to a tournament, even a big one like a Grand Prix, and they can play and have fun, and that these events are really exciting!", Yuka continued, "We are always looking to add new Mana Girls, and even if they don't play Magic yet we will teach them to play - we are already teaching a few other girls to play. When they're ready we will make them fully fledged Mana Girls".
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/managirls-black.jpg)
+![](https://i.ormos.uk/61/57/6157f89bc2b26353e1604a41d47075d490a4c4f366895359d33c04d60d617a06.jpg)
 
 *Black Mana Girl plays hard...*
 
@@ -267,7 +267,7 @@ It might be tempting to see the Mana Girls in their matching outfits (each with 
 
 "We aren't all playing in the Grand Prix this weekend - there is more Magic to play this weekend than just the Grand Prix and we are trying to get a Mana Girl into every event", Yuka explained, "Sara is playing in the Grand Prix, Vittoria is going to draft and play Two-Headed Giant with her boyfriend, Diana has brought her Legacy deck with her, Silvia has her Birds deck for Type-II, and I'm going to draft then play my Chaos Red deck later."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/managirls-white.jpg)
+![](https://i.ormos.uk/1c/03/1c03ac4ed68d360ec995f8de38d24340a7f19d03c7ac659fc28c29bf14980a51.jpg)
 
 *...White Mana Girl plays nice!*
 
@@ -292,7 +292,7 @@ Can you gues how many players attended a Grand Prix—Milan back in 1999? Well, 
 
 The 2000-2001 season saw two Grand Prix take place in Italy, one in Turin where the American team of Dan Clegg, Brock Parker, and Peter Szigeti triumphed over international powerhouse AlphaBetaUnlimited in the team-limited Sealed and Draft. And there was Grand Prix—Florence 2000. The format being Extended, the powerful combo of Illusions of Grandeur/[Donate](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) paired with [Necropotence](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) allowed Austria's Benedikt Klauser to snatch victory from none other than Bram Snepvangers.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/benedikt%20klauser%20and%20bram%20snepvangers.jpg)
+![](https://i.ormos.uk/15/e2/15e2b615bf333a24b22be0274ab68f2ad5aed405c2f1928657bf431179334fa5.jpg)
 
 *The first Florence champ Benedikt Klauser and a young Bram Snepvangers*
 
@@ -300,7 +300,7 @@ Next up, Pierre Malherbaud won the 2002 Grand Prix in Naples, in a Top 8 that in
 
 Pro Tour—Venice 2003 is famous for two things. It was the first Constructed Pro Tour whose Top 8 decks didn't include a single blue card. *Onslaught* Block Constructed without *Scourge* did that. Secondly (but certainly not least) the finals was between eventual champ Osyp Lebedowicz and Tomi Walamies which made for fun conversation and great entertainment.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/osyp%20lebedowicz.jpg)
+![](https://i.ormos.uk/ba/89/ba89dc74d0e909c7ead737891d5aff3968597264ea45d26c319bb58033038049.jpg)
 
 *Osyp Lebedowicz, Pro Tour-Venice 2003 champion*
 
@@ -314,7 +314,7 @@ GP—Florence 2007 was the first Italian tournament to crack the 1000-player mar
 
 In 2008, the Grand Prix circuit returned to Rimini. Apparently, Rimini is a very good place for Italian players. 17-year old Emanuele Giusti prevented Shuhei Nakamura from taking the trophy out of the country. (He would later become the first Italian player to win two Grand Prix.)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/shuhei%20nakamura.jpg)
+![](https://i.ormos.uk/db/b9/dbb9d5b3ff21085ddf5374520f5be4aee6733dfe22192840f836595ec1c63b66.jpg)
 
 *Runner-up Shuhei Nakamura, champion Emanuele Giusti*
 
@@ -350,7 +350,7 @@ Juza attacked with [Chrome Steed](https://web.archive.org/web/20101126000000/htt
 
 Martin Juza 1, Lorenzo Lerro 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd4_lorenzo%20lerro.jpg)
+![](https://i.ormos.uk/ba/81/ba811e9fd7bdf5dffc47887f9158326893cdc49871afb32df8a45019a886a59b.jpg)
 
 *Lorenzo Lerro is not impressed*
 
@@ -362,7 +362,7 @@ The [Trigon of Rage](https://web.archive.org/web/20101126000000/https://gatherer
 
 Martin Juza 1, Lorenzo Lerro 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd4_martin%20juza.jpg)
+![](https://i.ormos.uk/5b/bf/5bbf96d5e37743f0432891a32e9a1ccb78ed1c13068e694863749e967fe0e5d9.jpg)
 
 *Martin Juza is hard-pressed for an answer*
 
@@ -441,7 +441,7 @@ The current Player of the Year had kept his hopes of retaining his title alive b
 
 Watching the Japanese pro build, it was clear that he wasn't certain of what his best deck would be. The core of his deck was set - as with many Scars of Mirrodin sealed decks it featured a core of artifacts that would go in any color combination - Myrs, [Rust Tick](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Tick)s, [Snapsail Glider](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapsail+Glider)s, [Tumble Magnet](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet), Lifestaffs and Trigons. He also had a couple of powerful white cards that pretty much ensured he would be needing [Plains](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) - a [Sunblast Angel](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) and an [Arrest](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest). But the final five or six cards were proving a problem.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blogwatanabebuild.jpg)
+![](https://i.ormos.uk/13/8a/138a61cac17469deddd8927e1a4b49e86be43082ad6dbe785e89cf1683887a3c.jpg)
 
 *...Watching Watanabe build, it was clear that he wasn't certain...*
 
@@ -470,7 +470,7 @@ Yuuya's pessimistic view of his chances seemed to have been correct, as the Play
 
 As Watanabe took his seat the realisation struck the coverage team that this feature match could represent a historic moment in the 2010 Player of the Year race. Having played to an 0-2 record after his three byes the reigning Player of the Year, Yuuya Watanabe of Japan, faced an early elimination from Grand Prix Florence. Should he lose, this would mark the moment where the Player of the Year crown fell from Watanabe's grasp. Defeat would leave him so far behind the current leader Brad Nelson that nothing short of Watanabe winning the World Championship would mean the Japanese legend retained the title, and even then he would need Nelson to finish outside the Top-200 at Worlds.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm6watanabe.jpg)
+![](https://i.ormos.uk/10/cb/10cbaf37072bcb4543b0c7318658c37152c11c503ae8b0135894820cb2c6cfb3.jpg)
 
 *Yuuya Watanabe*
 
@@ -484,7 +484,7 @@ A [Necropede](https://web.archive.org/web/20101126000000/https://gatherer.wizard
 
 **Watanabe 1 - 1 Chassot**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm6chassot.jpg)
+![](https://i.ormos.uk/61/f6/61f6cd7d8fc92cedc992238439ea0dcb8cd4ad8e0f926308d2366ceab1138c84.jpg)
 
 *Philippe Chassot*
 
@@ -505,7 +505,7 @@ Watanabe staggered on further into Grand Prix Florence. His reign as Player of t
 
     *by Rich Hagon*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/podcastjuza.jpg)
+![](https://i.ormos.uk/8e/0a/8e0aa1171563c9171ef2f082291758d63aed25bb02e211550802e55b8f897d5b.jpg)
 
 *Martin Juza*
 
@@ -596,7 +596,7 @@ Quote of the trip: "Sorry your flight got cancelled, here's some gold".
 
 It's been a weak season for Sebastian Thaler so far, but that's only compared to the German's previous successes: multiple Pro Tour Top 8s, a Rookie of the Year title, a Grand Prix win, you name it. His opponent from Belgium, Mark Dictus, has a fair shair of accomplishments to his name as well, including a Grand Prix Top 8 and making it all the way to level four in the Pro Players Club.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm7dictus.jpg)
+![](https://i.ormos.uk/33/38/33388ab71f9f116b448e6cec30e6335c7bbfb398b4fb783e1395957a56532351.jpg)
 
 *Mark Dictus*
 
@@ -610,7 +610,7 @@ This time around, Thaler's deck didn't equip him with anything as blisteringly f
 
 Dictus had [Slice in Twain](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+in+Twain) for [Contagion Clasp](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Clasp) to prevent possible [Carnifex Demon](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon)/proliferate shenanigans, but what he really needed was a flyer to stop the incoming [Carnifex Demon](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon). Instead he got [Arrest](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest), which would have been fine as well, if it had not been for Thaler's [Neurok Replica](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Replica). The Demon was bounced and returned to the battlefield.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm7thaler.jpg)
+![](https://i.ormos.uk/e5/60/e560cf4d03325a071f13d0fd6c5e1a85f0f0acd3cb3a7e760f13fff953f02f61.jpg)
 
 *Sebstian Thaler*
 
@@ -679,7 +679,7 @@ Jurkovic was now the only player with a creature - his [Soliton](https://web.arc
 
 Jurkovic was now in the business of buying time - [Neurok Replica](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Replica) returned the Carnifex to hand, and [Furnace Celebration](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Celebration) dealt two damage to Pascoli. But that Carnifex would be coming back next turn - could Jurkovic hold it off any longer?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm8jurkovic.jpg)
+![](https://i.ormos.uk/05/38/0538fbf833dfedf532387067e4f85285233354f3713fbc1a402e6506f134a45b.jpg)
 
 *Robert Jurkovic*
 
@@ -699,7 +699,7 @@ Pascoli took to the air with a pair of [Snapsail Glider](https://web.archive.org
 
 But Jurkovic was happy to see the [Grasp of Darkness](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) go past - that left the way open for him to play his [Hoard-Smelter Dragon](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoard-Smelter+Dragon). The Dragon hit play but was immediately [Arrest](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed, and Jurkovic groaned. Still, he had an answer and simply returned his Dragon to hand with the [Neurok Replica](https://web.archive.org/web/20101126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Replica) and replayed it. Take that!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm8pascoli.jpg)
+![](https://i.ormos.uk/91/2b/912bd69fa204130c753f4f0f5f11f57e32361c003546a712e37799e8ae3ba5a2.jpg)
 
 *Mario Pascoli*
 
@@ -743,7 +743,7 @@ It's about day one. It's a round up of what happened. It's very, very quick. And
 
 For the last round, eight undefeated players sat down in the feature match area. Let's take a quick look at the matches and their results.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/88_duncan%20schermer%20vs.%20guiseppe%20reale.jpg)
+![](https://i.ormos.uk/d0/fe/d0fe74c251aa2478befc4af0bf3e2366717679f615eb0c5420664a4aa5688699.jpg)
 
 *Duncan Schermer vs. Guiseppe Reale*
 
@@ -751,7 +751,7 @@ The first match to finish was Italian Guiseppe Reale vs. Duncan Schermer from Sp
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/88_emmanuele%20chieregato%20vs.%20shuhei%20nakamura.jpg)
+![](https://i.ormos.uk/43/98/43984c55785a14cffc9d3e91f367edbdecea01ca35316e28b293218bb794135f.jpg)
 
 *Emmanuele Chieregato vs. Shuhei Nakamura*
 
@@ -759,7 +759,7 @@ Meanwhile, Italy's Emmanuele Chieregato faced off against Shuhei Nakamura. The J
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/88_mario%20pascoli%20vs.%20francesco%20hugony.jpg)
+![](https://i.ormos.uk/70/a1/70a18f3cbe59ee15840c7bf330be8613055be8877b78b823df66498ffb6044a6.jpg)
 
 *\_Mario Pascoli vs. Francesco Hugony*
 
@@ -767,7 +767,7 @@ Over in the blue bracket, the pace was much more ... sedate. Francesco Hugony fo
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/88_guido%20citino%20vs.%20andrew%20buchanan.jpg)
+![](https://i.ormos.uk/72/c6/72c6e57269fa9a19bf71acb9ace5e62a3805a5923ca9313090f4986a95d7f12a.jpg)
 
 *Guido Citino vs. Andrew Buchanan*
 

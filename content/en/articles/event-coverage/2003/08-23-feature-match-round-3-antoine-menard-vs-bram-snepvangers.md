@@ -44,7 +44,7 @@ archive_source:
   sha256: 52610330d45ce5cf020d21bd628ccd7f15942c3dbf0f254a7a5ce2e85cbf5c93
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a968.jpg)
+![](https://i.ormos.uk/43/8e/438e66fec90b95bc45adca9e2b5f999216ba59b3b4d84da74c4a2b679499ef69.jpg)
 
 In the not too distant past, Bram was qualified on Pro Tour points for the Masters Series. Recently though his performances have deteriorated so that he only has 27 points, not enough for three byes today. His opponent is no slouch either, Antoine Menard, while never putting up the big results, is a regular appearance on Pro Tour day twos.
 
@@ -54,7 +54,7 @@ Antoine is playing with Goblins, and Bram with a more control based type of Zomb
 
 Antoine’s start was as slow as any seen from the goblins. His first play was to cycle Gempalm Incinerator on Bram’s Festering Goblin. Snepvangers made a Nantuko Husk, and Menard swung in with a Clickslither. Bram used his fourth turn to make a morph. Antoine cast Siege Gang Commander but didn’t sac any goblins to the Clickslither.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a969.jpg)
+![](https://i.ormos.uk/b7/00/b7001886f3570e00ab861ea2b3c9096036f8287e69eb512cc070182e8293cb0e.jpg)
 
 Bram passed the turn with enough mana up to cycle the Decree of Pain in his hand. Antoine attacked with all his creatures, and Bram used Skinthinner to kill the Clickslither. Menard played a Goblin Warchief and a Skirk Prospector after combat. Bram attacked with his Husk, trading it for the Chief. Then he cast Noxious Ghoul, killing the tokens and Prospectors, but going down to nine fron the Commander.
 
@@ -70,7 +70,7 @@ Antoine used his Skirk Prospector to accelerate out a Goblin Warchief, but Bram 
 
 The Dutchman made a morph and a Withered Wretch in the meantime, but after Menard cast the Commander, Bram didn’t draw a fifth land for his Noxious Ghoul in hand, and had to play a Festering Goblin instead. The next turn left Antoine with Siege Gang and a Goblin token left, and Bram with an empty board. However, Bram drew the fifth land straight away and played Noxious Ghould.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a970.jpg)
+![](https://i.ormos.uk/ac/7c/ac7c3cb7bd04d4fb211b5225c0fde4ddce3ef31dc97ed6f8cd585eaece2d4f27.jpg)
 
 Menard made the ubiquitous Rorix and swung in. Bram didn’t have a Bidding which would have been enough to kill it. He played a pair of Zombies which dealt with Siege-Gang. He had one turn left to draw an answer, and he did of sorts. A cycled decree made Rorix to small to kill him, as Bram’s Rotlung and Withered Wretch died as well, making the mighty Bladewing the size of a Dusk Imp.
 

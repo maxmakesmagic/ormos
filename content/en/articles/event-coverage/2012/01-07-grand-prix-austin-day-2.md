@@ -568,7 +568,7 @@ When I told Nick I was going to write a short little bit about him, he took a tw
 
 Speaking of people who run this tournament, it's safe to say nothing would happen smoothly without these people either.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpaus12/Chris%20Richter%2C%20Riki%20Hayashi%2C%20Steve%20Port%2C%20Jordan%20Barker.JPG)
+![](https://i.ormos.uk/67/91/67918ff5354a50038d3b1c96fe7ce773e987644c30e4e53df1b0773f560918d8.jpg)
 
 *rom Right to Left, Steve Port, Chris Richter, Jordan Barker, Riki Hayashi* 
 

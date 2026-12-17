@@ -44,7 +44,7 @@ archive_source:
   sha256: deb56e899519915288099a8d81c6bb97c650fd8af516605659544a301bec01ba
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round15_Kenji.jpg)*Kenji Tsumura was cool and confident heading into the final round.*
+![](https://i.ormos.uk/82/4b/824b6d8c14198dec8f7d4df7ebad4c917c2f02fb8d2f546bc7628b91f61fefa7.jpg)*Kenji Tsumura was cool and confident heading into the final round.*
 
 The reigning Player of the Year found himself with the wall pressed firmly against his back from his first game on Saturday morning. After narrowly making it into Day Two at the end of six rounds of play yesterday, Kenji picked up the dreaded third loss during the seventh round. Round 8 commenced on Saturday, and he had no losses to give if he wanted to reach the Top 8 for the fourth time in his young career. 
 
@@ -58,7 +58,7 @@ Thomas led off and had no plays for two turns while Kenji suspended [Errant Ephe
 
 Thomas continued to nibble and played [Gemhide Sliver](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver). Kenji felt pretty comfortable hiding behind his [Tolarian Sentinel](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) and taking a paltry one from the pro-blue Ranger until Thomas added [Might Sliver](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+Sliver) to the board. Kenji had one of the finest blue answers *Time Spiral* has to offer against a pro-blue flier and some busty Slivers - [Ixidron](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round15_Gunderson.jpg)*Thomas Gundersen hoped to break through to Sunday.*
+![](https://i.ormos.uk/ff/56/ff56417f1c952baabecf6c6b8755e486d08462adc07734a8aed2aeb269e09cfc.jpg)*Thomas Gundersen hoped to break through to Sunday.*
 
 Thomas swung with all three face-downs. Kenji blocked two with Ix and his face-down Sentinel. Thomas trampled over the face-up guy with [Strength in Numbers](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+in+Numbers) and added [Greenseeker](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker). Kenji's Ephemeron finally arrived and was joined by a Deepwalker, but he had no attacks.
 
@@ -84,7 +84,7 @@ Kenji took a deep meditative breath before looking at his hand. He looked crisp 
 
 He led off with Looter *il*-Kor. Kenji may have looked crisp and calm at the start of the game but as he waited to see Gundersen's turn-two play he betrayed a bit of the nerves he was feeling, leaning from his seat over the table. The Looter got in and found a card - a soon-suspended [Errant Ephemeron](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron). Gundersen flashed out [Scryb Ranger](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) and untapped to play [Mogg War Marshal](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round15_Gunderson_Kenji.jpg)
+![](https://i.ormos.uk/a9/e3/a9e3beb60d348607d8d069a74ddb06b52a8fd8322a4031980723079d4128fdef.jpg)
 
 [Pit Keeper](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper) was up next for Kenji with the Ephemeron looming. Kenji traded his little guy for half of the Mogg. [Bonesplitter Sliver](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter+Sliver) came down for Gundersen, while the Looter kept pecking away. Kenji dumped [Corpulent Corpse](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpulent+Corpse) and Eddy'd the Sliver on top of Gundersen's deck, but the Norwegian player made up for lost turns by powering out the Sliver through a sideboarded [Coal Stoker](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coal+Stoker). Kenji passed the turn with only a 1-point nibble from his shadow dude to show for it.
 

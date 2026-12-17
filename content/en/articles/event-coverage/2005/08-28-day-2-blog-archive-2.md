@@ -74,7 +74,7 @@ render_recovery: []
 
 ## Sunday, August 28: 11:22 am - Round 8 - Kenji Tsumura vs. Frank Karsten
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/db/f1/dbf14c3b24f2bf4a1443e09732438bdf20bc2b3a437f9fffa04fa97c699c17a3.jpg)*Frank Karsten*
 
 One of the top Japanese players facing off against one of the best Dutch players. On American soil. You expect this sort of thing at the Pro Tour, but at a 250 person Grand Prix? In Salt Lake City? Not bloody likely. What's more is that there's a hot Dutch on Dutch mirror match down at table 3, where Rogier Maaten is battling Jelger Wiegersma, but I chose to focus on the action at table 1 for the match where two of the unbeatens (and best players in the world) are battling to keeping their undefeated records alive.
 
@@ -84,7 +84,7 @@ Karsten then spent about 3 minutes figuring out the permutations of his next pla
 
 Tsumura 1 - Karsten 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_tsumura.jpg)*Kenji Tsumura*
+![](https://i.ormos.uk/aa/c0/aac0d61468d644047fd772413829e3080604f40fdf20c34b7306fa03c71c91dc.jpg)*Kenji Tsumura*
 
 Tsumura again had to mulligan in game 2 and this time it was Karsten's turn to quickly ramp up his mana, but unlike Tsumura, Frank just kept playing snakes. Kenji seized the opening at that point to cast [Cranial Extraction](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) naming Kokusho, and while there were none in his hand, Frank lost four of the busty dragons from his deck. Karsten struck back by casting Kagemaro while Tsumura played Meloku, knowing that Karsten was likely to cast his Myojin on the next turn because he saw it when Karsten had to reveal his hand during the Extraction. That's exactly what Frank did, evaporating Tsumura's hand on his next draw step but not before Kenji cast [Gifts Ungiven](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) to thin his deck of land and a Top. Frank cast [Time of Need](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for Ink-Eyes before his attack and Kenji scooped, realizing he would be unable to overcome Karsten's large board advantage with no hand and only Meloku in play.
 
@@ -98,15 +98,15 @@ Tsumura 1 - Karsten 1
 
 ## Sunday, August 28: 12:02 pm - Stalking Artists and Hana Kamis
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/p_rkpost.jpg)*Popular artist rk post and his young fan.*
+![](https://i.ormos.uk/27/ff/27ff11e6024e2e1f5ea42b684d2bd8d6e39a6253db14e1fd180647161c0b28d2.jpg)*Popular artist rk post and his young fan.*
 
 I think rk post is stalking me. First he shows up on practically no notice to a Japanese Grand Prix I was attending in July. Then he was at U.S. Nationals as well, though I generally managed to avoid the goofy looking painter and graphic artist (don't take my word for it - look at the picture) because he was absolutely crushed with fans crowded around the artists booth all weekend. Finally, just when I had thought I escaped him, here he is in Salt Lake City of all places, kicking back, signing cards, selling prints, doing artisty things. It's a good thing the man is so cool, otherwise I'd be a bit creeped out at this point. All bets are off though if he shows up in Mexico next week.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_gadiel.jpg)*Gadiel's Hani Kami signed by Rebecca Guay.*
+![](https://i.ormos.uk/f3/1d/f31dc5ece3a1a8672008d636e21b61ace96904d5f16bba5346663a342aed1eb5.jpg)*Gadiel's Hani Kami signed by Rebecca Guay.*
 
 Speaking of artists, Gadiel Szleifer was playing a feature match earlier this weekend when I noticed that his [Hana Kami](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) had writing on it. I asked him for the story, and he told me that he went to get one signed last weekend at Gen Con (where he finished Top 4 in the Two-Headed Giant event with teammate Chris Mc Daniel) by Rebecca Guay and she actually knew who he was. Her signature includes a small congratulations on winning the Pro Tour, an unexpected and welcome gift for his [Gifts Ungiven](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_gwalls.jpg)*This may or may not be Gabe Wall's hat.*
+![](https://i.ormos.uk/0b/d1/0bd14226d6edd067c3d3b7c8a41bc4d3e96e377bfffbcb2251138df2f44c83d5.jpg)*This may or may not be Gabe Wall's hat.*
 
 Last but not least you get Gabe Walls in a goofy hat. Why a goofy hat? Apparently one of the judges found it and asked whose it was, and when no one piped up Gabe claimed it as his own and decided to wear it for the rest of the day. Speaking of Gabe, he and the other names are gradually starting to push the locals and amateurs out of the Top 16, making this GP look strangely like a Pro Tour at the moment. If this keeps up, there's a chance that we'll have the undisputed best Top 8 of the year, even eclipsing BDM's tremendous one from Taipei.
 
@@ -114,7 +114,7 @@ Last but not least you get Gabe Walls in a goofy hat. Why a goofy hat? Apparentl
 
 ## Sunday, August 28: 12:30 pm - The International Flavor
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_gwalls2.jpg)*Gabe Walls - big everywhere*
+![](https://i.ormos.uk/69/ed/69ed7142dc26c187f735440d9feecaf78d62f6508e5a6cd5f2c4c8867f623964.jpg)*Gabe Walls - big everywhere*
 
 One of my favorite things about the Pro Tour these days is how cosmopolitan many of the players have become. Dinner last night was at a crappy sports bar named Iggy's (though they did have an excellent beer called Polygamist Porter on draft), but it was the company that made the meal. Included at the table were the entire Dutch contingent at the event, most of TBS, Oiso and Tsumura, the mercurial Gabe Walls and myself. Apparently the Japanese left their choice of meal in the hands of Gabe, who proceeded to order them pot roast and a gigantic root beer float. Verdict on the pot roast was that it was pretty bad, while Tsumura seemed pretty amused at the float. He kept poking the lumps of ice cream with a straw, fascinated by the gooey mass. The rest of dinner was normal - Magic players talking about the game, goofing around, telling jokes at each other's expense, etc. The Japanese got screwed by their travel agents and had to cab back into the city to their hotel, but it's really cool how this entire weekend they have simply been treated as one of the gang.
 
@@ -122,7 +122,7 @@ One of my favorite things about the Pro Tour these days is how cosmopolitan many
 
 ## Sunday, August 28: 1:07 pm - Round 11 - Gabe Walls vs. Osyp Lebedowicz
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_osyp.jpg)*Even when he loses, Osyp Lebedowicz keeps his cool.*
+![](https://i.ormos.uk/5d/ed/5ded405f068ac06c2235b2ba1fe72af34e761886bbd801d97073d6e2e95ddb86.jpg)*Even when he loses, Osyp Lebedowicz keeps his cool.*
 
 Both players seemed ecstatic about this matchup, mostly because they were looking for an excuse to goof off and make fun of someone for a round. Then they immediately shifted into loud, obnoxious banter that only these two masters can create. Most of it was even publishable here, but it went so quickly that it was difficult at best to transcribe. It's probably safer that way.
 
@@ -136,7 +136,7 @@ Walls had a very slow start in game 1, keeping a one-lander and a Top and then f
 
 Walls 1 - Lebedowicz 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_gwalls3.jpg)*Gabe Walls says, 'HEE HAW!'*
+![](https://i.ormos.uk/af/a5/afa589aefc591621cf59d0622469d77fe6ad5ce8c0c22278e92ad880aef851ba.jpg)*Gabe Walls says, 'HEE HAW!'*
 
 Game 3 was a quick and brutal case of mana screw for Osyp, and Gabe ran him over with Ink-Eyes.
 
@@ -150,7 +150,7 @@ Not to be outdone, Osyp asked, "Did you know Gabe was hit with a cream pie in th
 
 ## Sunday, August 28: 3:09 pm - Round 13 - Rogier Maaten vs. Rich Hoaen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_maaten.jpg)*Rogier Maaten*
+![](https://i.ormos.uk/cd/02/cd0221da43fe9f30148363585b3b62e877e5bb25b08d496bf51caa270d3ddd17.jpg)*Rogier Maaten*
 
 The permutations for this round are pretty crazy, but these two players have to battle to have a shot at the Top 8. Maaten is a former Dutch National Champ, and is still a member of the Dutch National team for at least two more weeks. Hoaen used to be the best kept Limited secret in the game, but has recently achieved notoriety to go along with his skills. Both of these players are sitting on 27 match points with solid tiebreakers meaning the winner of this is likely to slide into the Top 8 around 8th place.
 
@@ -160,7 +160,7 @@ Maaten 1 - Hoaen 0
 
 "This deck doesn't mulligan well," explained Hoaen, meaning he was basically stuck with a crappy draw because it contained lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_hoaen2.jpg)*Rich Hoaen*
+![](https://i.ormos.uk/59/e9/59e95fcb9b76ee8a751e6c372106c506ca2f0fe4ec65d0779e36ac422d09d8d4.jpg)*Rich Hoaen*
 
 Maaten mulliganned his first hand in game 2, keeping the six cards. Hoaen led of with 8.5 Tails and Honor-Worn Shaku, as Maaten blocked once with a Tribe Elder and then cast Kodama's Reach. Hoaen used the paddle to cast Meloku, but Maaten dispatched that threat quickly, casting and sacrificing Kagemaro to clear the board. It too Maaten two turns to repeat this performance, but he used Soulless Revival spliced onto another Reach to bring back Kagemaro for a repeat performance. Hoaen made sure it wouldn't happen a third time, casting Pithing Needle naming Kagemaro. Another Reach from Maaten, another splice brought Kagemaro back in hand. Hoaen beat down with his air force, adding Umezawa's Jitte as heavy weaponry, but the next turn was a blow out for him. Maaten attacked with Kagemaro, ninjaing in Ink-Eyes to steal Meloku. Shizo from Maaten just made things worse, and two turns later Hoaen was dead and frowning fiercely at a deck that didn't even give him a chance.
 
@@ -172,7 +172,7 @@ Maaten 2 - Hoaen 0
 
 In the last two Grand Prix Kenji Tsumura has lost exactly one match in the swiss, that to amateur Karl Briem here in round 12.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_judges.jpg)*The judges represent their hoods.*
+![](https://i.ormos.uk/27/fc/27fcf46920e12863bab87fef6e80fb058b8eee7d9aaeb35383317bb4e7e58364.jpg)*The judges represent their hoods.*
 
 *   An unnamed member of the 7 Kings may or may not have accidentally confused Meloku and Azami in his hand while he already had Meloku in play. He may have thought he was casting Azami, but allegedly put Meloku into play instead, slapping himself on the forehead and completely throwing the game and the match. Maybe.
 

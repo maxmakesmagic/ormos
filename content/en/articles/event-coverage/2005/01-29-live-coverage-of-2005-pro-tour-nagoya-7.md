@@ -44,7 +44,7 @@ archive_source:
   sha256: e7bf5338caeedae17e9ef0429e7ee024e522c3f0f904d4f3ac2e72a0c0dfdc50
 render_recovery: []
 ---
-Murray "The Mauler" Evans was hoping to make the second Pro Tour Top 8 of his career -- he last appeared on that stage in San Francisco at the end of last season. He started this tournament off on fire with a 6-0 performance playing blue-red decks under the tutelage of Rochester sensei Jeff Cunningham (Cunningham was also responsible for Aeo Paquette drafting Affinity at this same event last year). ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/fm14_1.jpg)*The Mauler eyes another target.*
+Murray "The Mauler" Evans was hoping to make the second Pro Tour Top 8 of his career -- he last appeared on that stage in San Francisco at the end of last season. He started this tournament off on fire with a 6-0 performance playing blue-red decks under the tutelage of Rochester sensei Jeff Cunningham (Cunningham was also responsible for Aeo Paquette drafting Affinity at this same event last year). ![](https://i.ormos.uk/81/09/8109050ed49c7e5271f1df22873d8b271e53dd4df7be957138019f1aa1d26ef1.jpg)*The Mauler eyes another target.*
 
 He failed to heed Jeff's advice in the third draft, and without blue-red he promptly plummeted to 6-3. Always responsive to negative reinforcement, Murray went back to blue-red and has rattled off four straight wins. He needed to win this round in order to be able to draw his way into the Top 8 during the final round.
 
@@ -68,7 +68,7 @@ Murray Evans 1, Julien Goron 0
 
 Murray looked through his sideboard -- paying attention to every card in his colors to make sure it didn't offer him some advantage in the match-up. He even reread [Swirl the Mists](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swirl+the+Mists) before deciding against any changes. He sent back a one-land hand after Julien decided to keep his initial set of seven. He kept the second set.
 
-![Glacial Ray](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
+![Glacial Ray](https://i.ormos.uk/42/e0/42e008163446a9b3377ae8d6d30d328248f6e85f90a93ee57a9c37da6531ec21.jpg)
 
 Goron played [Kabuto Moth](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) and Murray assassinated it at the end of the turn -- plain ol' one for one with the [Glacial Ray](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray). Goron followed up with [Kitsune Healer](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Healer) and Murray came back with [Soratami Mirror-Guard](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard). Julien added [Mothrider Samurai](https://web.archive.org/web/20050129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai).
 

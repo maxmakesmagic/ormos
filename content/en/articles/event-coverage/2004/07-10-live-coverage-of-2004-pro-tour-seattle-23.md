@@ -44,7 +44,7 @@ archive_source:
   sha256: 26420937fae6187ba6ea26b1b450777d89d394fdf3343cfa808cc597211fa0a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr4_1.jpg)
+![](https://i.ormos.uk/35/07/3507532e0339270528143d916b5379d2cb14ef40deb18e294daffffac7a3779d.jpg)
 
 When talking to The American Way before the draft, the first thing they explained was that Jon Sonne was in charge. It seems that during the twenty-plus practice drafts they did at TOGIT in preparation for this event, they figured out that each player had a very different idea as to what the decks should look like, and it was causing problems with both their communication and the quality of their decks. After winning their first four practice drafts, they then went on a twenty-match losing streak (and they said this number was exact), losing to practically everybody and their dog along the way. So coming into the tournament, they had decided to stop fighting about picks and leave it to John to make the tough decisions.
 
@@ -70,7 +70,7 @@ The draft itself went something like this:
  Seat B - Neil Reeves  
  Seat C - Bob Maher
 
-![Blinding Beam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinding+Beam)
+![Blinding Beam](https://i.ormos.uk/64/99/64993b66cee62d3e278ad6404df6144d53781286ad5f3efa7a3f8291242de882.jpg)
 
 Bottom Set kicked off and Reeves opened a [Blinding Beam](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam), while Bob got a [Spikeshot Goblin](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin), Krempels grabbed a [Solemn Simulacrum](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), and Sonne got [Raise the Alarm](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm). As the packs continued, American Way switched the C seat up to take advantage of some strong Red cards that came their way, putting Gerard into R/B with a splash of Blue, with everything else according to plan. Unfortunately for them, Bottom Set was opening a little bit better, as Maher's deck went U/R, Williams built a solid U/B deck, and Reeves ended up with three (yes, three) [Blinding Beam](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam)s at the end of *Mirrodin*.
 
@@ -85,7 +85,7 @@ Bob also felt his deck was very weak and would have a hard time with Gerard's ca
 
 From their perspective, Bob's matchup is almost unwinnable, Neil's is almost unwinnable, and Dave's deck is mediocre. "We're in real trouble."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr4_2.jpg)
+![](https://i.ormos.uk/89/47/89470918d7ddaa1c45eb54405c8b65356487c6e132e033cea2f7508ef5805a54.jpg)
 
 **Analysis from The American Way**  
  Craig Krempels summed things up this way: "Our decks are good, but we don't feel like we slaughtered them here. Like, Jon's deck is good, but three [Blinding Beam](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam)s are still going to be hard to play through. I think Gerard has a good matchup against Bob, and I'm not sure how I'm going to do. Well, that's not true… I'm *obviously* going to win because I'm the great Craig Krempels, but you know, Dave's deck isn't awful."

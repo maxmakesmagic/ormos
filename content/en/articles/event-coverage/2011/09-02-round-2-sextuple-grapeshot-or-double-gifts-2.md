@@ -59,7 +59,7 @@ To almost no one's surprise, Karsten brought his trusty [Gifts Ungiven](https://
 
 "Double Gifts," said Karsten, pointing to [Pyromancer Ascension](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) with a [Gifts Ungiven](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm2_Karsten_Vidugiris.jpg)
+![](https://i.ormos.uk/b4/c3/b4c3c7b78bcfddd8544f6007bc7ea3d983e3934620a5308999600efc4562d316.jpg)
 
 *Gaudenis Vidugiris and Frank Karsten: both great players, both blue-red, but with very different pedigrees.*
 
@@ -77,7 +77,7 @@ All Gaudenis needed was a [Grapeshot](https://web.archive.org/web/20110902000000
 
 Karsten used [Noxious Revival](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Revival) to put [Scalding Tarn](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn) on the top of Vidugiris' deck—yes, it can do that—giving him one blank draw and slowing down the [Swat](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat)h long enough that the [Remand](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) in his hand might matter. Vidugiris simply played a tapped [Steam Vents](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) and passed back.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm2_Karsten.jpg)
+![](https://i.ormos.uk/db/b0/dbb0be51c0bfc3b64724045a086bb276ce8d5dcd62f57bfb92c70bf6721e466e.jpg)
 
 *Sometimes it takes a Hall of Famer to point out what [Noxious Revival](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Revival) can really do.*
 
@@ -99,7 +99,7 @@ Vidugiris played [Shivan Reef](https://web.archive.org/web/20110902000000/http:/
 
 Vidugiris then used three of those to cast [Pyromancer's Swath](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Swath), [Manamorphose](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose), and a [Desperate Ritual](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual), all of which resolved. Finally, as the sixth spell of the turn, he went for the kill with a [Grapeshot](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) for 18, exactly Karsten's life total.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm2_Vidugiris.jpg)
+![](https://i.ormos.uk/7a/03/7a03866b227f549c135b8aa32619f7af45189c4ec7d8a09fb335fdff771d8014.jpg)
 
 *If you listen closely, you can hear the sound of grapeshot.*
 

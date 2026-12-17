@@ -86,7 +86,7 @@ Ken agreed, “Terror is just ridiculous in this format!”
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkc03/a881.jpg)
+![](https://i.ormos.uk/ba/59/ba5985343447d47e20992c52085fc6388a9bc5d8b1312b846f7add7d99619c0e.jpg)
 
 Jon was on the draw but had a Pyrite Spellbomb. Ken made a turn two Myr over a Den Guard. Jon followed with a Myr of his own.
 

@@ -95,7 +95,7 @@ Things did not get much better in the next pack as he was passed a third-pick [T
 
 As he flipped through the first Betrayers pack, Osyp put the cards of note on top. He saw [Torrent of Stone](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone), [Unchecked Growth](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unchecked+Growth), and [Frost Ogre](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre) before he got to the rare ninja lurking in the shadows -- [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni). He was passed [Horobi's Whisper](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) and a late [Okiba-Gang Shinobi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) but had to watch in dismay as good cards in the two colors he would not be playing flowed past him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/hanabi.jpg)*Moss Kami or Hanabi Blast? This decision is even more difficult when you have blurry vision.*
+![](https://i.ormos.uk/f2/92/f2926f145280be1c69bd29a4911e3a81432bd0974971abfa9d26c9f9d7bce5f1.jpg)*Moss Kami or Hanabi Blast? This decision is even more difficult when you have blurry vision.*
 
 After the draft he was chastised by Mark Herberholz who had been watching the draft. "Imagine if you were blue-white? You literally would have had the best blue-white deck ever…Nagao, [Teller of Tales](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales), two Ninja of Deep Hours."
 
@@ -169,7 +169,7 @@ Osyp looked at his final build of 22 cards that splashed red for [Honden of Infi
 
 ## Sunday, April 24: 11:22 am - Round Nine: Osyp Lebedowicz vs. Chris Lepinski
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/herberholz.jpg)*Mark Herberholz is one funny guy. No, really.*
+![](https://i.ormos.uk/d6/d9/d6d939a0a3a166a54624251fab2ecbbde3c1fdbfa7fc10e1c747905f67ea33c2.jpg)*Mark Herberholz is one funny guy. No, really.*
 
 In the interests of making Feature Match coverage more like actual sports reporting, this match had my play-by-play while Limited specialist and one-time Pro Tour Top 8 competitor Mark Herberholz provided color commentary -- maybe even some off-color commentary. Both of these players were 9-0 coming into this match with Billy Postlethwait as the only other player with a pristine record.
 
@@ -197,7 +197,7 @@ Osyp sent in his team and out came Ink-Eyes to take [Soilshaper](https://web.arc
 
 Lepinski played a [Swamp](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp). "Look at all these colors…ain't it pretty?" He put out [Petalmane Baku](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) and [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Deceiver) to staunch the blood flow. [Moss Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami) reappeared for Osyp and made a 3/3 courtesy of [Soilshaper](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soilshaper). That got sent in along with the Decoy with [Serpent Skin](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Skin) and Ink-Eyes. Chris took two from the Decoy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/osyp.jpg)*Osyp Lebedowicz feels the pain.*
+![](https://i.ormos.uk/37/00/37006bb0e764290ce35cd192abb0e84add7aac045fabea2ee6265fd5892116a9.jpg)*Osyp Lebedowicz feels the pain.*
 
 Osyp was devastated on the next turn when he attacked with [Moss Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami), Decoy, and Ink-Eyes. Chris bounced the enchanted Decoy with [Consuming Vortex](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) and spliced [Horobi's Whisper](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) to smoke the 5/5. He untapped to equip [No-Dachi](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No-Dachi) to his [Harsh Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Deceiver) and attack for three. Konda's Hatomoto was his post attack play. Osyp felt the game slipping away from him -- somehow. "You're undefeated, right?"
 
@@ -253,7 +253,7 @@ Genju for Chris and [Petalmane Baku](https://web.archive.org/web/20050424000000/
 
 Osyp [Befoul](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)ed the enchanted [Plains](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) and was surprised that the Genju returned to Chris' hand. Chris replayed the Genju. Osyp's deck yielded [Burr Grafter](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burr+Grafter) but Chris was able to get in for three again. Osyp tapped out for [Kami of the Hunt](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Hunt) and [Honden of Infinite Rage](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage). Chris continued to get in his beats three points at a time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/lepinski.jpg)*Chris Lepinski held on and managed to draw.*
+![](https://i.ormos.uk/cc/0d/cc0d9a839405a2660e891f9c781948a72b2b78395abe593e634cfca0e2c2bc73.jpg)*Chris Lepinski held on and managed to draw.*
 
 The game eventually bogged down into a copy of the first game with both players unable to get through the steadily mounting boards. Eventually it looked like Chris might find a way out with his [Honden of Seeing Winds](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds). Osyp was slowly nibbling down his life total with the Honden and getting his beats through thanks to [Kami of Fire's Roar](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar).
 
@@ -267,7 +267,7 @@ Mark: "And that is it! Osyp drew with his best match-up-- another green deck!"
 
 ## Sunday, April 24: 12:50 pm - Round Eleven Feature Match Action: Osyp Lebedowicz vs. William Postlethwait and Gadiel Szleifer vs. Patrick Sullivan
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/sulli.jpg)*Patrick Sullivan sports an impressive black-white deck.*
+![](https://i.ormos.uk/34/05/34052444968017a7226a1cfeea0002c560dadec2bed3383bc9ddadd150f120b3.jpg)*Patrick Sullivan sports an impressive black-white deck.*
 
 At Pro Tour Atlanta Patrick Sullivan made the decision to keep [Eight-and-a-Half-Tails](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails) in his sideboard of a black-white deck because he had aggressive black cards such as [Wicked Akuba](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) that required double black. After the first draft of the day was over he sheepishly displayed the tools he would be plying for the first three rounds today. Included in his deck were [Distress](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), [Wicked Akuba](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba), and [Eight-and-a-Half-Tails](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails). His deck was actually ludicrous with double [He Who Hungers](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=He+Who+Hungers) and an excellent soulshift chain to exploit them. That was not the end of his rares either as he was also playing [Patron of the Kitsune](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Kitsune).
 
@@ -277,7 +277,7 @@ Gadiel's deck did not come off the blocks as it was drawn up on paper and he sta
 
 By the time he played [Eight-and-a-Half-Tails](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails) and [Patron of the Kitsune](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Kitsune) it was all over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/gadiel2.jpg)*Gadiel Szleifer hungers for victory.*
+![](https://i.ormos.uk/dc/29/dc29e3231e6ce946b56849c0382213c61174a2afbd7edcd2e7096399c798a735.jpg)*Gadiel Szleifer hungers for victory.*
 
 Meanwhile…Osyp squared off with a second green deck in the last round, this one piloted by Jordan Berkowtiz, and unexpectedly won a match. He was 1-0-1 with his deck but he was going up against Billy Postlethwait. Billy was the beneficiary of all the blue-white that Osyp passed in the second pack including Nagao, [Teller of Tales](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales), and Sensei Goldentail. He also had Yosei and the white Myojin in his deck and had easily swept through his two matches. He was the only 10-0 player left in the tournament. Osyp was also undefeated at 9-0-1.
 
@@ -287,7 +287,7 @@ Back over at the other match Gadiel mulliganed to six on the play. He kept those
 
 Back over at the Osyp/Billy match, Osyp played a turn-two [Matsu-Tribe Sniper](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper) and laughed as Billy slumped down in his chair. "Look at his face!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/osyp2.jpg)*Osyp has perfected his seated victory dance.*
+![](https://i.ormos.uk/c9/61/c9613610b1b856cb2a7b8aff97e47397b2ffbbe003e09823e3c67f70eb9dde76.jpg)*Osyp has perfected his seated victory dance.*
 
 Billy gamely offered a [Mothrider Samurai](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai) to give the Sniper target practice. Osyp obliged and swung in with a green Genju on the next turn. With a handful of fliers Billy was never able to get out from under the Sniper's scope and he eventually fell to the Genju with a little help from assorted other creatures.
 
@@ -297,7 +297,7 @@ Despite Osyp's dire predictions about his deck he managed to go 2-0-1 with it an
 
 ## Sunday, April 24: 2:22 pm - Round Twelve : Michael Krumb vs. Richard Hoaen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/krumb.jpg)*Michael Krumb couldn't stop the hurt.*
+![](https://i.ormos.uk/9f/dd/9fddb8dbf43ad77ab37e41b3001d024af0fcaff9e4d4690f95e99d6dac8d3c61.jpg)*Michael Krumb couldn't stop the hurt.*
 
 I wandered over during the draft to see how Hoaen was doing. Matt Vienneau was looking on over his shoulder and assured me, "Richie is doing just fine." Rich was set up in red-black with Billy Postlethwait to his right. Billy loves to draft blue-white and the black-red cards were coming hot and heavy in the first and third packs. By the time the third pack rolled around, Rich was picking up Torrents and Whispers and as long as he had any critter to speak of he would likely be fine.
 
@@ -313,7 +313,7 @@ Krumb tossed some creatures out to hold back the tide -- Diviner and Mirror-Guar
 
 "I would wish you better luck but I would not mean it."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/hoaen.jpg)*Richie Hoaen is doing just fine. Just fine.*
+![](https://i.ormos.uk/9f/84/9f84586ef3956230b4a8926f9004a6ba03ee778903e714b26b2b3deeb25ec8d7.jpg)*Richie Hoaen is doing just fine. Just fine.*
 
 [Devoted Retainer](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Retainer) from Krumb followed by [Kami of Ancient Law](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) led off the game. Richard Hoaen put a [Cruel Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver) out but he was trumped by an [Indomitable Will](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will). Krumb missed land number three. Rich didn't wait for Krumb to untap and used [Horobi's Whisper](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper) to kill the enchanted bear.
 
@@ -323,7 +323,7 @@ Rich would need one more win to assure a Top 8 berth. Krumb now needed two.
 
 ## Sunday, April 24: 2:56 pm - Round Thirteen: Rich Hoaen vs. Sam Gomersall
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/hoaen2.jpg)*Richard Hoaen needed this win to make the Top 8.*
+![](https://i.ormos.uk/87/13/87131962f1f7eb12546826deb10428dadc46d7508105be9db71cca2956da9d0f.jpg)*Richard Hoaen needed this win to make the Top 8.*
 
 Both of these two good friends needed one more win to advance to the Top 8. Sam's [Samurai of the Pale Curtain](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain) was doubly removed from the game with Yamabushi's flame. [Kami of Fire's Roar](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar) appeared for Richie. Sam summoned Nagao. There were no spirits from Rich and he simply played [Skullsnatcher](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher) and [Villainous Ogre](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre) and passed the turn.
 
@@ -345,7 +345,7 @@ Rich kept his hand which featured a side boarded [Ronin Cliffrider](https://web.
 
 Richie knew how badly Sam needed this tournament win while Sam and Mark Herberholz lamented the state of Sam's finances. "If I was playing against anyone else I would be so mad right now."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/gomersall.jpg)*Sam Gomersall needed a win to make Top 8 as well, but would have to try for it next round.*
+![](https://i.ormos.uk/20/71/2071fd9b20a54818d11d625c778c5e3f230fe9ec36d7385256971e073a76e352.jpg)*Sam Gomersall needed a win to make Top 8 as well, but would have to try for it next round.*
 
 Rich came roaring out of the gate in Game 2 and just as it looked like Sam could stabilize there was a Seizan on top for the final two points. The match would come down to Game 3. They both kept their hands and Sam led off with a [Kitsune Diviner](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Diviner) that kept a [Cruel Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver) busy for a while. Sam played Nagao and when Richie tried to [Yamabushi's Flame](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yamabushi%27s+Flame) the legend the damage was [Shining Shoal](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal)ed back at a [Ronin Houndmaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster).
 
@@ -357,7 +357,7 @@ Once Rich had a turn of Seizan under his belt he was able to get his deck rollin
 
 ## unday, April 24: 3:07 pm - Final Round Wrap-Up
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdetr05/berkowitz.jpg)*Jordan Berkowitz looks hard as he lands in the Top 8.*
+![](https://i.ormos.uk/f3/e0/f3e0d9cbf3fbec16d00c8b26bcf674f29d2c51ce75bd6f5d57dc593c4b62b2a8.jpg)*Jordan Berkowitz looks hard as he lands in the Top 8.*
 
 Sam Gomersall got his elusive final win to join an already impressive Top 8 featuring Jeroen Remie, Osyp Lebedowicz, and Rich Hoaen. Mike Krumb also made it in. There seemed to be a chance that Jordan Berkowitz could concede to Gadiel Szleifer and both of them could make it but Jordan was not sure and they could not look at the standings.
 

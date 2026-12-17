@@ -44,7 +44,7 @@ archive_source:
   sha256: 976f99eb692ebad832c6b68276d56b66349e5bed26ac3062f93aa5b95ddcd018
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm17_1.jpg)
+![](https://i.ormos.uk/ad/47/ad479bd8c243e5efa6e92f9eefd83a0c6704346a2b01a38ab961cceedc9fb898.jpg)
 
 Stefan is no stranger to GP success, having won GP Prague last year. Kai of course needs no introduction, the "German [Juggernaut](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut)" looking to add another GP top eight to his long, long resume.
 
@@ -100,7 +100,7 @@ Kai drew a card from his [Serum Tank](https://web.archive.org/web/20040328000000
 
 The life scores stood at Stefan 17, Kai 10. A huge crowd had gathered to watch the match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm17_2.jpg)
+![](https://i.ormos.uk/64/c3/64c35edd1ced52808c590093063b8d4295116bf209da72d6d48b64416bb8a8d3.jpg)
 
 Stefan sent in the [Skyhunter Patrol](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol), and Kai double-blocked. Kai shot Stefan before his [Spire Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) died to the first strike damage, and [Awe Strike](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) saved the Patrol from the Hoverguard. Stefan made a [Neurok Prodigy](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Prodigy) and passed.
 

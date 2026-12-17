@@ -44,7 +44,7 @@ archive_source:
   sha256: 1455b7f0b918582959f19e4d8e021720bbf24d804ce241ecc28d0abec57fbe3f
 render_recovery: []
 ---
-This was the first individual Pro Tour Top 8 for both players. England's Nicolas West was playing a unique blue-white Scepter Control deck of his own design. He has been testing and tweaking the deck for more than three months since he first qualified for this tournament at a local PTQ. He appears to have anticipated the field quite well and has seemed to have all the answers every time I watched him play. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/qf2_1.jpg)*Nicholas West, left, and Ryuichi Arita*
+This was the first individual Pro Tour Top 8 for both players. England's Nicolas West was playing a unique blue-white Scepter Control deck of his own design. He has been testing and tweaking the deck for more than three months since he first qualified for this tournament at a local PTQ. He appears to have anticipated the field quite well and has seemed to have all the answers every time I watched him play. ![](https://i.ormos.uk/72/d6/72d6966619fa8b68aa5e54f4267afc3c61dcad0a538a590aade61c463b1e4afb.jpg)*Nicholas West, left, and Ryuichi Arita*
 
 In the rounds leading up to Sunday's action, West had squared off with every member of the Top 8 except his potential semifinal opponent Shuhei Nakamura, who was playing Red Deck Wins. He lost to Geoffrey Siron, Masashi Oiso, and Pierre Canali in the Swiss and won the other three matches. He felt that he should have won the Siron match and he blamed the other two losses on his lack of preparation for those specific deck types leading to subtle play errors. It was very interesting that two of his three losses coming into Sunday were to decks that were not on his radar during his testing.
 
@@ -107,7 +107,7 @@ Arita had no play and fell to one on the next turn from the Mage beatings. West 
 
 This event marked the first time playing on the Pro Tour for West and when he made Top 8, he was looking forward to a good night's sleep. Since he was new to this level of play he was not aware that everyone in the Top 8 was being provided with all the Sunday deck lists and that he would have the choice between sleeping or preparation.
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 West is the poster child for tournament preparation and decided to get a little less sleep than he originally planned and work on this matchup. One of the things he learned was that he did not need to worry about having two [Counterspell](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s if Arita attempted to [Orim's Chant](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) him to try and get his combo pieces in play. Instead, West discovered he could [Orim's Chant](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) in response to the Japanese player's Chant.
 

@@ -1014,7 +1014,7 @@ It should also be apparent how much better *Scourge* is for you than *Legions*, 
 
 6) Crookclaw Elder\- Obviously this guy is less amazing than the previous five, but I think Crookclaw Elder is one of the most underrated cards in the format. It's true that with a Keeneye Aven and the Elder out, you might rather be attacking for five than drawing a card. But that's okay! What about when this guy comes into play and gets a card right away? Or when coupled with a Mistform Wall, or in a standstill with a high bird count? I think the Elder is comparable to Rush of Knowledge.
 
-<figure class="card-frame"><a><img alt="Master of the Veil" src="http://www.wizards.com/global/images/magic/general/Master_of_the_Veil.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Master of the Veil" src="https://i.ormos.uk/14/88/1488adbbba60eb42a9da0561767e4c2875199ecf641131b248dfe2abe78c3703.jpg"></a></figure>
 
 7) Master of the Veil - This is not just for opposing morphs. The Master can turn over your own Echo Tracer, Skinthinner, Willbender, etc. It's tough to make the cut as a morph these days, because there are SO many good ones, but this guy always makes my u-b decks.
 

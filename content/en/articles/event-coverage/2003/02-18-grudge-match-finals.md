@@ -56,7 +56,7 @@ A few years ago, while I was still the owner of Neutral Ground: NY, Rob Doughert
 
 Each week, players would compete in a Standard tournament for an invitation to a 32-person $2,000 tournament at each store. The winner of each of the 32-person Invitationals would face off in a unique format for an additional $1,000 prize.
 
-![](http://www.wizards.com/sideboard/images/ngonline.jpg)
+![](https://i.ormos.uk/6f/4c/6f4c5639946652a926212c706df80184ee8a2058eef9ecaa0d3ea4b3dc426379.jpg)
 
 Neutral Ground has won the past four iterations of this event with James Bradley defeating Tom Guevin, Zvi Mowshowitz defeating ‘Mouth’ Kambourakis and Eric Ziegler defeating Billy DiJohnson and Paul Reitzl. For the fifth season, Neutral Ground had already advanced David Chung, but as of two weekends ago, there was still no challenger from Your Move Games.
 

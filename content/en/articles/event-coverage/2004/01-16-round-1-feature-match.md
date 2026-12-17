@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm1ja_1.jpg)
+![](https://i.ormos.uk/af/94/af9445e024cec6a829ab81de9db8f3d7c9af913ca101726bc5d8f6d963966d8f.jpg)
 
 Neither of these European competitors needs much in the way of introduction. Nicolai Herzog made the finals of the last Rochester draft Pro Tour, losing only to Kai. He's been playing (and finishing highly) in Pro Tours for longer than I can remember. Eivind Nitter, rock star of the Pro Tour, was once quoted as saying that he was going to use his winnings from Pro Tour Nice to buy a new wardrobe. Today he seemed a little more subdued than his usual self.
 

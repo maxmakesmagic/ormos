@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkc03/a997.jpg)
+![](https://i.ormos.uk/d7/30/d730d33534ead96ed75beb4708d48af7c762aed131791c26c3599b4a0a1add62.jpg)
 
 "I like this set, but not for drafting. It's the same complaint I had for the last set. The people who don't figure out what colors they're in \[when drafting\] don't get punished for it."
 
@@ -63,7 +63,7 @@ Bob next pulled out the colored cards and sorted them, focusing on the red cards
 
 "I'm having problems building \[this deck\], but it's certainly good problems," Bob commented. He fiddled with his Notre Dame hat and rerarranged piles of cards and thought about his options. There's a small pile of good black cards, namely Irradiate, Nim Shrieker, and Slith Bloodletter. Bob subsequently added Ogre Leadfoot and Krark-Clan Grunt to his red cards. He shook his head as he looked at the piles. "I wish I had more ways to abuse my artifacts - basically right now it's Nim Shrieker and Irradiate. I also wish I could find a way to play two colors, because I want to hit a Mountain with the Charbelcher as much as possible, but even still..." he trailed off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkc03/a996.jpg)
+![](https://i.ormos.uk/d8/9a/d89af6b2a50e01bc6646ee3d793b90cb25a7ffab1b4e0299d0801003fb03ae64.jpg)
 
 "I mean, I know I'm playing these," indicating the red pile, "and these," pointing out the Equipment cards, " but the rest is really tough. This is where I don't have much experience with Sealed, since I mostly draft, and I don't know where to go from here."
 

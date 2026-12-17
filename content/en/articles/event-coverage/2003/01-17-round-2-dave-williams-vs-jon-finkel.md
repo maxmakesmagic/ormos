@@ -53,7 +53,7 @@ render_recovery:
 ---
 Read about their draft [here](/en/articles/event-coverage/2003/01-17-draft-1-finkel-williams-and-price).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a951.jpg)
+![](https://i.ormos.uk/91/c7/91c75e53773a051fcb52f4920422957db54304637f96f2aacf1c90c5e5ec3045.jpg)
 
 Dave Williams and Jon Finkel sat next to each other and drafted cooperatively, and it paid off for them in the first round... they both won. But all good things must come to an end, and the old friends had to face one another in round 2.
 
@@ -65,7 +65,7 @@ Williams had the better creatures over the next two turns—[Dive Bomber](https:
 
 Williams put out a [Festering Goblin](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) and Finkel a [Wirewood Elf](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf). The Goblin traded with a face-down [Krosan Colossus](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Colossus), and the removal spells came out to play. [Pinpoint Avalanche](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche) took out the Gustcloak, and [Cruel Revival](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) nailed the other face-down creature ([Charging Slateback](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Slateback)), plus regrew Uncle Fester. Advantage Williams.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a960.jpg)
+![](https://i.ormos.uk/6c/3b/6c3b9cc0794c17ce41316ecd3f3d0ac79ef6160cf58d222b2451ad4f803d2d27.jpg)
 
 Finkel was forced to use two removal spells to get rid of the [Dive Bomber](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) as the first was prevented with [Sunfire Balm](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunfire+Balm). Even so, Williams had a second Bomber at the ready, and that one did the final six damage to Finkel, who couldn't get his second Brackus into play and active quickly enough.
 
@@ -79,7 +79,7 @@ It was all for naught, however, as Finkel had a string of huge Beasts – [Charg
 
 Williams 1 – Finkel 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a959.jpg)
+![](https://i.ormos.uk/7b/02/7b020b6316317f282ce9ab0091e3bf2ed8cc231b317c7ec65cdb6d5ec819105c.jpg)
 
 Williams came out with the curve of [Severed Legion](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion), [Dive Bomber](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber), and [Fallen Cleric](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fallen+Cleric), and the heat was on Finkel. Finkel played a face-down guy on turn three, nothing on turn 4, and a [Pinpoint Avalanche](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche) on the 4/2 on turn 5; he was clearly losing the race.
 

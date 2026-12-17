@@ -50,7 +50,7 @@ Archenemy, on the PC version of **Duels of the Planeswalkers 2012**.
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/654.jpg"></div>&#10;&#10;			<div><i>Behold, the archenemies! Tremble before their might and awesome fedoras!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e0/05/e00505c4bd0a58ffb0dbf3ddc6705de5cde203dc9a6e6636ae7893c24afbd259.jpg"></div>&#10;&#10;			<div><i>Behold, the archenemies! Tremble before their might and awesome fedoras!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -60,7 +60,7 @@ The Community team broke into three-man cells. Luis Scott-Vargas, Bing Luke, and
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/655.jpg"></div>&#10;&#10;			<div><i>The Community team has quite the Mountain to climb!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4a/b0/4ab06179713b709098d96743f8cd1289c169584c58ffa4fe4b17749c7f974ed6.jpg"></div>&#10;&#10;			<div><i>The Community team has quite the Mountain to climb!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -68,7 +68,7 @@ The first player to draw blood was the archenemy Zac Hill. His Mono-Blue deck ch
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/656.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/657.jpg"></div>&#10;			</td>&#10;		</tr><tr><td><i>The resemblance is uncanny. Zac Hill is the dreamiest.</i></td>&#10;			<td><i>This is the face of pure evil.</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ee/70/ee700698b5ffbae5d4b2f35f2e3d356a82468a56856dbef9f852bcf74d838386.jpg"></div>&#10;			</td>&#10;			<td>&#10;			<div><img src="https://i.ormos.uk/b8/96/b896d96ab432c40ab90d7469b65bfdab1e03082aa0ebcc3325c1d5424cff505c.jpg"></div>&#10;			</td>&#10;		</tr><tr><td><i>The resemblance is uncanny. Zac Hill is the dreamiest.</i></td>&#10;			<td><i>This is the face of pure evil.</i></td>&#10;		</tr></tbody></table>
 
  
 
@@ -78,7 +78,7 @@ While the third match was still underway, with the Community's [Lorthos, the Tid
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/659.jpg"></div>&#10;&#10;			<div><i>Despite starting out waaay behind, the Community team still had smiles on their faces. Being a part of this experience will do that.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/bd/a5/bda5852735c554c18b5350e897d3d6d60fda45679e6a62d8108432f15b6b3719.jpg"></div>&#10;&#10;			<div><i>Despite starting out waaay behind, the Community team still had smiles on their faces. Being a part of this experience will do that.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -86,7 +86,7 @@ With one match in the books, the WotC team had pulled to within five points of t
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/660.jpg"></div>&#10;&#10;			<div><i>When Wampires attack!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cf/cd/cfcd45391fdbb1ebd96a9497a537942c1fa03e9b6836526928e9ede372ccc1a4.jpg"></div>&#10;&#10;			<div><i>When Wampires attack!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -94,4 +94,4 @@ Unfortunately, the Community was not destined to win. Sunie, Joe, and Marshall p
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/mtgoccup11/662.jpg"></div>&#10;&#10;			<div><i>Scoreboard, guys. Oh, and Hamtastic Cup, too.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c9/68/c968a924552b1f2611090028a1b6b6e7f966a27d210b80806f9e178d62c7c6ca.jpg"></div>&#10;&#10;			<div><i>Scoreboard, guys. Oh, and Hamtastic Cup, too.</i></div>&#10;			</td>&#10;		</tr></tbody></table>

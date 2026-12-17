@@ -104,7 +104,7 @@ Oh, and there was a rumor that Kai Budde was perhaps going to show up here this 
 
 We're through two rounds here in Charleston already, which is just long enough to see what people are playing, though hardly long enough to figure out what is good just yet. I decided to wander around the room for a bit (that's what we bloggers do, you know) to get a bead on the general shape of the metagame.
 
-![Searing Meditation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Meditation)
+![Searing Meditation](https://i.ormos.uk/69/1c/691cb982fa19c743a466a7d05e2c011dc3183643d2e5b435321fbd316f33f7c7.jpg)
 
 The first deck that really caught my eye was the [Firemane Angel](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel)/[Searing Meditation](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation) deck a number of teams seem to have discovered. Packed to the gills with the best Boros has to offer in terms of efficient lifegain spells, this deck runs [Lightning Helix](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), [Faith's Fetters](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), and the full set of [Firemane Angel](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel)s plus typically some countermagic, [Compulsive Research](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), and the aforementioned [Searing Meditation](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation) to try to destroy beatdown decks. There seem to be a couple of slightly different versions of the deck, and it will be interesting to see which ones move to the top of the standings as the day goes on.
 
@@ -200,7 +200,7 @@ I'm pretty sure they wish he'd stop calling.
 
  
 
-![Moratorium Stone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moratorium+Stone)
+![Moratorium Stone](https://i.ormos.uk/0c/d8/0cd8c09e92c02c8e765425033290abcef4cffb1248caa1d2ef3ed3756c9465a4.jpg)
 
  
 

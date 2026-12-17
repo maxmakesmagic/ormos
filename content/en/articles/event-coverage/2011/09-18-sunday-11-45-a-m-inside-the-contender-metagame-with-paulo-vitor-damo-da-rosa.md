@@ -77,7 +77,7 @@ Also, [Twin](https://web.archive.org/web/20110918000000/https://gatherer.wizards
 
 Still [Twin](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=193474). The metagame has more blue-black than I expected, which isn't great for [Twin](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=193474), but it's still not horrible, so I'd still rather play [Twin](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=193474) than anything else.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/metagame%20pvddr.jpg)
+![](https://i.ormos.uk/c2/af/c2afb5940f11c179f8572029257fbf759cfb3fa4f7a7b90f0081c1135657382f.jpg)
 
 *Paulo Vitor Damo da Rosa*
 

@@ -372,7 +372,7 @@ render_recovery:
   - Duress
   occurrences: 1
 ---
-![](http://www.wizards.com/regionals/images/regionals.gif)It’s that time of year again. With most of the Pro Tour-Yokohama qualifiers behind us, players are turning their eyes to one of the more important tournaments of the year: Nationals. Some people won’t have to worry about qualifying for it, as the rating cutoff is extremely low in some countries. Qualifying for U.S. Nationals might be as hard as qualifying for a Pro Tour, though. It has a rather high rating cutoff and only one set of qualifier tournaments for it: Regionals.
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)It’s that time of year again. With most of the Pro Tour-Yokohama qualifiers behind us, players are turning their eyes to one of the more important tournaments of the year: Nationals. Some people won’t have to worry about qualifying for it, as the rating cutoff is extremely low in some countries. Qualifying for U.S. Nationals might be as hard as qualifying for a Pro Tour, though. It has a rather high rating cutoff and only one set of qualifier tournaments for it: Regionals.
 
 In the Netherlands, Nationals is early in the season this year. April 18-20 is when the best of Holland will battle it out. This also means that we had our Dutch Nationals Qualifiers already. Even though everyone who is qualified for Dutch Nationals in another way couldn’t play, there still are some decent players left to try and earn a slot there. Those tournaments saw a rogue deck perform remarkably well.
 

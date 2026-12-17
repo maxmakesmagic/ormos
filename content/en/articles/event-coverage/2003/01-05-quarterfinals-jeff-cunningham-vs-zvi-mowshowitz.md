@@ -57,7 +57,7 @@ Mowshowitz is playing the deck he is best-known for – Turbo-Land. Over the yea
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a932.jpg)
+![](https://i.ormos.uk/9a/02/9a02d404d04c058a3bd3d533f919d154ff442844918ee319b0f107f1c39dcddb.jpg)
 
 Cunningham was forced to mulligan. Playing with six cards, he opened with a pair of [Basking Rootwalla](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)s. Mowshowitz played [Exploration](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) and dropped a second land into play. On his second turn, Zvi played out another pair of lands and cast an [Oath of Druids](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) with two blue mana untapped. Cunningham played his third land and used two mana to pump one of the [Rootwalla](https://web.archive.org/web/20030105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla)s, bringing Mowshowitz down to fifteen life points.
 

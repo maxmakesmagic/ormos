@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Round 5 and we get to see Belgium's top player of the moment, Geoffrey Siron, playing against Austrian rising star Nikolaus Eigner. Eigner won the die roll and elected to make Siron lead off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm5_1.jpg)*Belgium superstar Geoffrey Siron*
+![](https://i.ormos.uk/c3/66/c366bbf356f78506eb64de402d576723d12d93a1b3e032d23d6a3cf3f5e9d66c.jpg)*Belgium superstar Geoffrey Siron*
 
 Both players came out of the blocks with [Civic Wayfinder](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder)s. Siron followed with a [Mortipede](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede), while Eigner managed a [Shambling Shell](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell). A [Last Gasp](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) allowed Siron to push through four extra damage with the giant undead centipede thingy, but the early lead was immediately negated with a [Ribbons of Night](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+Night) on the [Mortipede](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede).
 
@@ -66,7 +66,7 @@ Game 2 looked like it might have been danger of going long as both players found
 
 The second game looked like it was settling into a re-run of the first as Eigner again found his [Sewerdreg](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewerdreg), a creature Siron couldn't block, while the Belgian had his [Grave-Shell Scarab](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave-Shell+Scarab), a creature Eigner couldn't kill.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm5_2.jpg)*Nikolaus Eigner thirsts for victory*
+![](https://i.ormos.uk/40/a2/40a2765d29ac8d65b7cc046a0b2d4ce8eb3a1ef0abdf116f559c38143a57a90d.jpg)*Nikolaus Eigner thirsts for victory*
 
 The turn Siron made the Scarab again turned out to decide the game, although it was not immediately apparent to me as I watched. Siron had a [Brainspoil](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil) in hand, but wanted to make the optimal play of summoning first the Scarab and then removing the [Sewerdreg](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewerdreg). Unfortunately for him Eigner played [Strands of Undeath](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath), meaning the [Sewerdreg](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sewerdreg) was now immune to [Brainspoil](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil).
 

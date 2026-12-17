@@ -44,7 +44,7 @@ archive_source:
   sha256: b59a0a880f69ef2ce299cb3702741bd826367432c02e656e2d0110329174c350
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/RotY.jpg)*For 19-year old Thaler, the chance to win the title came as a pleasant surprise.*
+![](https://i.ormos.uk/e5/31/e531f172f134742c55866419f3a79da24557ce094132cafecf81a46f5383ee85.jpg)*For 19-year old Thaler, the chance to win the title came as a pleasant surprise.*
 
 When Sebastian Thaler heard that he had clinched the title of Rookie of the Year, the 19 year old German was overjoyed. Winning the Rookie race exceeded the young player's expectations: "My goal was a Top 128 finish here to get to Level 4," Sebastian said. But of course, the Rookie race never left his mind: "I also wanted to crack the Top 24 to maybe draw even with Suzuki and force a playoff."
 

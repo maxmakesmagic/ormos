@@ -44,7 +44,7 @@ archive_source:
   sha256: 1b4e6e34e71f6d984c69f60692710d536a74ec384c7667820ac31400ea076225
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/feat6_1.jpg)
+![](https://i.ormos.uk/97/12/97126864edff9bdedeea107e4b26a5da6c3db26784a224b526beee5722c1c22d.jpg)
 
 Conventional wisdom suggests that to succeed in a Pro Tour event, you need to have the backing of a large team. Usually that team is so big that it tends to be spread out over large regions. Because of the Internet, this usually isn't a problem for large teams to prepare but the Team Rochester format is unique.
 

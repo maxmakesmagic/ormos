@@ -84,7 +84,7 @@ Maher: One of them is in Madison, the other one has moved on with his life. He d
 
 **Sideboard: So it doesn’t matter to him then.**
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/699.jpg)
+![](https://i.ormos.uk/fd/8b/fd8b6d13c20d35801bc2640045d39260a1ecc5bf71481001b52a63214637eed5.jpg)
 
 Maher: Not too much. He had a high enough rating that he could randomly qualify for a Pro Tour here and there and if he wanted to go he could have and now he no longer has that option. But no, it didn’t really affect him much. But Chad still owns and operates the store in Madison. It’s just one of those things where with the six month penalty; I was upset that it came so long after they got the information. I just thought it was unfair because I had made some of my life decisions based on the fact that I was going to be playing **Magic** and become a full-time professional **Magic** player. And then a year after I had gone to the DCI and told them what happened, so that I could make that decision, I felt like that part of it was behind me. Then they suspended me, so I was upset about that. I thought it took far too long, and if they were going to do that it should have happened a long time ago. My life may have gone in a completely different direction. 
 
@@ -96,7 +96,7 @@ Maher: A lot of people have talked to me about the situation, and once they’ve
 
 **Sideboard: Do you have any thoughts on your friends Dave Williams and Ed Fear getting suspended around the same time?** 
 
-![](http://www.wizards.com/sideboard/images/GPMOS01/944.jpg)
+![](https://i.ormos.uk/ec/98/ec98c3441b7093d8f0839bed91e87f1be1eddc0fa5185f72e88fe05441c50f0e.jpg)
 
 Maher: It was an unfortunate coincidence. The things Dave and I got suspended for were very different and both Dave and Ed have always said they were innocent. I don’t have an opinion on it. I know what happened to me and that’s all I can say.
 
@@ -110,7 +110,7 @@ Maher: It did to a point, but I had also made a decision that, when I came back,
 
 **Sideboard: Kai’s been the unstoppable force on the Pro Tour for the past two years and you’re not ahead of him anymore in the Player of the Year race, but if you do get that title for the second time at the end of the season, what would it mean to you?**
 
-![](http://www.wizards.com/sideboard/images/pthou02/595.jpg)
+![](https://i.ormos.uk/f1/42/f142028b653b6254cc55f272debde6f121b4f8bb5b3cb8f74ac45f9e154c1145.jpg)
 
 Maher: It means that there’s room for other people. He has been an unstoppable force, but he’s certainly not flawless. I’ve gone to a lot of tournaments with Kai and I’ve seen him make mistakes, just like anyone else. A lot of Kai’s dominance has come from the fact that less experienced players, when they play him, they realize it’s Kai Budde and they just outthink themselves. People do not play their top games against Kai most of the time because it’s Kai and they’re intimidated.
 

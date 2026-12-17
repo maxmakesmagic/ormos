@@ -415,7 +415,7 @@ Congratulations to all four on a hard night's work. I will follow up in the midd
 
 While Teddy Cardgame was focusing his attentions in the direction of Osyp Lebedowicz and Yann Hamon I was keeping an eye on the other three feature matches to get a look at some early -- very early -- undefeated matchups that were on center stage.
 
-![Cursed Scroll](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)
+![Cursed Scroll](https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg)
 
 **Jelger Wiegersma vs. Shuhei Nakamura**
 

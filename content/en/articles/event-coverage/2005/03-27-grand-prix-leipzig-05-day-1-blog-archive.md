@@ -118,7 +118,7 @@ render_recovery:
 
 Limited Grand Prix in Europe have tended to have monster turnouts. The logistics of handling a tournament of over a thousand players is a difficult task. At the record-breaking GP Paris last year the first day was split into two days to try and make the tournament for manageable. Although the turnout today was not as high as anticipated, probably because it's Easter weekend, it was decided to go with the same plan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/b1.jpg)*The Green Room.*
+![](https://i.ormos.uk/4c/0b/4c0b46e5706a940dcf16dc8c83ac44455db99521db90410356fd755b22d7c20c.jpg)*The Green Room.*
 
 So for day one we have two separate tournaments in two separate halls, with two head judges and two scorekeepers. The halls are designated Green room and Blue room depending on the color of the tablecloths and to avoid confusion player pairings and standings are printed on either blue or green paper. In the Green room Jesper Nielsen wears the red and black shirt while in the Blue room Gijs Hoogendijk has the honours.
 
@@ -138,7 +138,7 @@ Not everyone was so lucky. Olivier Ruel bolstered a green-black curve with the b
 
 ## Saturday, March 26: 1:11 pm - Magic: The Puzzling
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/b2.jpg)*Okay. There's five minutes left on the clock and this is your board position. C'mon, make your play. It can't be that difficult to work out...*  
+![](https://i.ormos.uk/4a/8f/4a8ff920544456f13c75285d501047745336c6f39a81cb51d6590c415b90c6eb.jpg)*Okay. There's five minutes left on the clock and this is your board position. C'mon, make your play. It can't be that difficult to work out...*  
 
 ## Saturday, March 26: 1:36 pm - Ways to beat Jitte #1
 
@@ -150,7 +150,7 @@ Olivier Ruel brought me this gem. A friend of his had Jitte in hand and summoned
 
 It's round four and time for all the big names to come in. Unfortunately, most of them decided to stay at home this weekend. I picked Julien Nuijten as his black-white deck is ridiculous and I fancied seeing a bloodbath. His opponent, Marius Mensch, is a Grand Prix trial winner and also had three byes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm4_1.jpg)*Julien Nuijten.*
+![](https://i.ormos.uk/fa/60/fa6086c54127d96a3b09a590c5f3f5b43d1428166147747fd9386e19183d8943.jpg)*Julien Nuijten.*
 
 Mensch started out aggressively with a [Takenuma Bleeder](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder). Nuijten, recovering from a mulligan, came back with an ogre of his own: [Ogre Marauder](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Marauder). Mensch summoned a Glasskite on turn four only for Nuijten to say "No, no blue." Mensch had played the wrong land and had to pass the turn with no play.
 
@@ -184,7 +184,7 @@ A Blademaster looked like it might slow down Nuijten's attack. A Moonlight Strid
 
 Now it was Mensch's turn to pull back into the game from a meager position of only 6 life as he summoned a [Kami of Lunacy](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Lunacy) and followed it with Villanous Ogre and [Bile Urchin](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Urchin). Nuijten had only a Ashen Zubera, although Nighteyes was active with enough mana to reanimate any dead monster Nuijten wanted. He fetched back the Strider to try and bust Nighteyes through the Blademaster and a seemingly insignificant [Bile Urchin](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bile+Urchin). [Indomitable Will](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will) on the Urchin finally sent Nighteyes to the graveyard. He reanimated a [Shimmering Glasskite](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite) on the way out. Nuijten was hoping this would deal with the flying 4/1. [Hundred-Talon Strike](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Strike) stopped that plan.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm4_2.jpg)*Marius Mensch.*
+![](https://i.ormos.uk/c4/ed/c4ed9deaab955c860669d376f6a69443e512455abcc8aea4da6b23b3feb7ccad.jpg)*Marius Mensch.*
 
 The game was shaping up into a real seesaw as Nuijten came back with Nagao and Opal Eye. The Dutchman dropped to 1 with a hit from the flying Kami and then dropped his opponent to 1 life also with a hit from Nagao. It was getting real tight.
 
@@ -206,7 +206,7 @@ Marius Mensch beats Julien Nuijten 2-1
 
 As most of the big players stayed away this weekend feature matches have been hard to call. Olivier Ruel is a well known French player and only representative from the Ruel family as Antoine is "out partying". In contrast Moritz Muehle is playing in his first Grand Prix and had zero byes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm6_1.jpg)*Olivier Ruel.*
+![](https://i.ormos.uk/5f/3a/5f3a0717b4628d5eb5ff6ec95e4ffb88a35b0c6ce3a8c4b68f41ab6839dfc1b2.jpg)*Olivier Ruel.*
 
 "You mean you have an actual real 4-1 deck", Olivier said.
 
@@ -220,7 +220,7 @@ Muehle 1-0 Ruel
 
 Ruel got a better curve going this game a turn two [Loam Dweller](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Dweller) was followed by [Matsu-Tribe Decoy](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Decoy). Muehle summoned a turn two Split-Tail and then needlessly threw it away to the Decoy when he tapped out for a [Shinka Gatekeeper](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper). A [Befoul](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) on an [Indebted Samurai](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indebted+Samurai) kept the initiative with Ruel.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm6_2.jpg)*Moritz Muehle.*
+![](https://i.ormos.uk/ee/fa/eefa03e9539dbae8a4ae72d241b6aab92ef0d8405f7c495a7313b1a94b02bbb3.jpg)*Moritz Muehle.*
 
 Ruel's deck made his "powerful" rare [Moonring Mirror](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonring+Mirror) and then Springcaller. Muehle's cards were looking far more powerful: Waxman Baku, [Samurai of the Pale Curtain](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain) and then the mighty Konda himself.
 
@@ -246,7 +246,7 @@ Continuing in my quest to maliciously mention bad plays wherever my spies find t
 
 Knowing you're playing against a player with zero byes at a limited Grand Prix can be a double-edged sword for any pro player. On the one hand you know your opponent is likely to be inexperienced, but on the other you know their deck must be pretty special. Former Dutch national champion and finalist at last months Grand Prix Rogier Maaten found himself in exactly this situation when he faced off against Falko Sacher with a bona-fida none-of-this-byes rubbish 6-0 deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm7_1.jpg)*Falko Sacher.*
+![](https://i.ormos.uk/45/63/45636d9b2ba26616277460d18000e340a4c6279950d393321ecf5d0eb6a1d3a8.jpg)*Falko Sacher.*
 
 The action didn't get going until turn 3 when Maaten summoned a [Pain Kami](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Kami). Sacher matched with a [Gnarled Mass](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) and both spirits headed to the graveyard the following attack phase.
 
@@ -272,7 +272,7 @@ Maaten's plan was simple, bury his opponent between an avalanche of fatties. [Fr
 
 Sacher came out reasonably well with a [Lifespinner](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespinner) and [Kami of Fire's Roar](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar) going to the graveyard at the cost of one [Humble Budoka](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Budoka) and a bruising 12 points of damage. Sacher struck back for nine to leave Maaten at 5, leaving only a Moth on defence but leaving all his mana open.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm7_2.jpg)*Rogier Maaten.*
+![](https://i.ormos.uk/60/6b/606bbcc6a35b9abdea04f4307ed2ce5b955c3cfbaddca863e6192104c396ac9d.jpg)*Rogier Maaten.*
 
 Sacher was on 8 life. It did not look favourable for the Dutch champion and got even worse when [Toils of Night and Day](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toils+of+Night+and+Day) meant he couldn't even attack this turn. Maaten killed the Mirror-Guard with a Yamibusha's Storm but still had the difficult task of holding off 7 points of damage. [Torrent of Stone](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone) on the [Gnarled Mass](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) dropped that to a less than lethal 4 points.
 
@@ -346,7 +346,7 @@ Christian 1 Raphael 0
 
 This time it's Christian turn on the mulligan, while he is asked to start the game. His 6 are better and we start off. The Cruel Deciever is a frequent visitor on turn 2. River Kajin, the turtle, is the excellent answer as Christian's guys are too scared. Christian is forced into defensive after playing his [Honden of Cleansing Fire](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Cleansing+Fire). A [Wear Away](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away) takes this one down. Next in Christian's Arsanal is a [Patron of the Kitsune](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Kitsune), which also is good at giving away life. While trying to force hin Patron through with some removal, Christian sees his guy fall against Raphael's bunch of men. Raphael said later he was not really happy with his pile, consisting of some stupid men. This was showed by the board: the [Orochi Eggwatcher](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher) was the most impacting guy he had laying around.
 
-![Teller of Tales](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teller+of+Tales)
+![Teller of Tales](https://i.ormos.uk/33/76/3376db8852fe60ea92fc3439dde70b2bab734172e2613f6e45b6eb1807ebcb37.jpg)
 
 Christian has the infinite arsenal which now comes in the form of a [Nezumi Shortfang](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang). A [Nezumi Cutthroat](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat) later Raphael finds himself again in a nasty situation with all these guys. Now he has a real problem as he his still missing his mountain, which refuse to show up. He can use his red to abuse is [Uyo, Silent Prophet](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uyo%2C+Silent+Prophet) a bit to get the numbers down on Christian's side. After a [Mystic Restraints](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints) on the [Nezumi Cutthroat](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat) Chris goes all in, forcing Raphael into some difficult blocks. He is down on 10 and still missing red mana to finally use the Uyo.
 
@@ -362,7 +362,7 @@ Christian 2 Raphael 0
 
 Originally I wasn't going to cover a match this round but this all-Dutch clash seemed too juicy to miss. Julien Nuijten finished second at this years Dutch Nationals and had to console himself with winning the World Championships instead. Rogier Maaten is a former Dutch national champion. Maaten has a solid black deck while Nuijten has a scary black-white deck with Nagao, Graverobber and Kokusho.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm9_1.jpg)*Rogier Maaten.*
+![](https://i.ormos.uk/d8/eb/d8eb2a5479e4e9d702ed6a19fb520430ed0e89f4b53b826c8a96e7103f95403b.jpg)*Rogier Maaten.*
 
 I should also apologize to all our German viewers out there. I will find German players to feature tomorrow I promise.
 
@@ -390,7 +390,7 @@ Nuijten 1-1 Maaten
 
 Nuijten zipped out of the blocks with Konda's Hashimoto and the ubiquitous [Takenuma Bleeder](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder). He skipped a fourth turn play as Maaten hit the brakes with a [Pain Kami](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Kami) and a Houndmaster left on defence. Nuijten summoned a less than impressive [Silent-Chant Zubera](https://web.archive.org/web/20050327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent-Chant+Zubera) and left his guys at home.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpleip05/fm9_2.jpg)*Julien Nuijten.*
+![](https://i.ormos.uk/90/e3/90e3910604e8bfcf3bc9fd18752806e913e3c8951aae881c6b507e2df0218594.jpg)*Julien Nuijten.*
 
 Now Maaten could think about the initiative, even though his deck seemed to think it was a mono-red at the moment. This is often a bad for a limited deck. It is all very well to hero worship your idols but a bad plan to emulate them unless you have access to Jackal Pups, Grim Lavamancers and Fireblasts.
 

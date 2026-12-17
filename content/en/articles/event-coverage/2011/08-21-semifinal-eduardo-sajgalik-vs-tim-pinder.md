@@ -52,7 +52,7 @@ The curse of the mulligan struck early, with Pinder holding at six, but Sajgalik
 
 "So, let's see" said Sajgalik. "I basically mulliganed to eight..." as he cast [Squadron Hawk](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), and reloaded.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/sf%20tim%20pinder.jpg"></div>&#10;&#10;			<div><em>Tim Pinder</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c6/e9/c6e959bd8db56d62e052f89fb69e3f6486490b361f0e073721c312749542b2f1.jpg"></div>&#10;&#10;			<div><em>Tim Pinder</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Bloodghast](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast) attacked for the first damage of the match, Sajgalik adding a second [Squadron Hawk](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk). Pinder added [Vampire Lacerator](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Lacerator), but Sajgalik had [Into the Roil](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) ready with kicker during the next attack.
 
@@ -66,7 +66,7 @@ Although Pinder had [Dismember](https://web.archive.org/web/20110821000000/https
 
 Tim Pinder 0 - 1 Eduardo Sajgalik
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/sf%20sajgalik.jpg"></div>&#10;&#10;			<div><em>Eduardo Sajgalik contemplates his sideboard plan</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/86/37/863749935fbde4a4e35acfa4570a2397d8739f739530eac4ff0117d795c7d680.jpg"></div>&#10;&#10;			<div><em>Eduardo Sajgalik contemplates his sideboard plan</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -92,7 +92,7 @@ Sajgalik had [Timely Reinforcements](https://web.archive.org/web/20110821000000/
 
 [Consecrated Sphinx](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) lasted almost no time before meeting [Doom Blade](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), but even at 12 life Sajgalik was in total control. He activated [Celestial Colonnade](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade), piled in for eight damage, with Pinder now close to elimination. [Terramorphic Expanse](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terramorphic+Expanse) ensured Pinder would have no red mana, although [Blackcleave Cliffs](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackcleave+Cliffs) would eventually change that. If, that was, eventually would get to come around.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/sf%20pinder%20sajgalik.jpg"></div>&#10;&#10;			<div><em>Who makes the final?</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3d/5f/3d5f7e7c19a390c9d525ab8d985c630b788b2d3f15928903872ee65350e435b3.jpg"></div>&#10;&#10;			<div><em>Who makes the final?</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Sajgalik activated [Celestial Colonnade](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Colonnade) and dropped Pinder to just five, with six flying damage available for the following turn. [Doom Blade](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) killed the Colonnade, but Pinder was still at three life. Could he escape, with Sajgalik at 12? [Vampire Hexmage](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage), [Bloodghast](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast), and [Kalastria Highborn](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalastria+Highborn) were in play. [Bloodghast](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast) and [Vampire Hexmage](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) were in hand.
 

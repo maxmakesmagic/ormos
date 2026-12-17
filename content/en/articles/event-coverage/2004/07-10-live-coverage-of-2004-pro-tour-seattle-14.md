@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Von Dutch
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/vondutch.jpg)
+![](https://i.ormos.uk/16/e1/16e1fed4ff87056458f8946083d7ee50cc832998aae8a283afbe47f2d286ee1e.jpg)
 
 Trucker hats and aviator sunglasses aside, Dutch thoroughbreds Von Dutch muscled their way into a top-slot finish on Saturday, managing to duck both Japanese teams in the Top 4. Comprised of seasoned Dutch Magic pros Jeroen Remie, Jelger Wiegersma, and Kamiel Cornelissen, Von Dutch has a staggering money finish record that is comparable perhaps only to team [www.shop-fireball.com](http://www.shop-fireball.com/).
 
@@ -131,7 +131,7 @@ A team of Japanese powerhouses, [www.shop-fireball.com](http://www.shop-fireball
 
 ### S.A.I.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/sai.jpg)
+![](https://i.ormos.uk/3a/4f/3a4fda5a63cf9cf4b12bb8760f3f530ef7397d09d4ce224a4d5224d6d2a33fb8.jpg)
 
 While not as well-known as the other Japanese team in the Top 4, S.A.I. may be as deadly. As the only team to remain undefeated Friday night, S.A.I. continued to pummel opponents on Saturday to nab the third top slot. Consisting of Ichirou Shimura, Masami Ibamoto, and Ryuuichi Arita, S.A.I. has effectively doubled Japan's chances of claiming victory in the Emerald City.
 
@@ -177,7 +177,7 @@ While not as well-known as the other Japanese team in the Top 4, S.A.I. may be a
 
 ### Pocket Rockets
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/pocketrockets.jpg)
+![](https://i.ormos.uk/66/0c/660ced14e0177e4cb99b1f0c5de939b44b5ba13bf6fafb273f746f0db3c93957.jpg)
 
 Ontario based Pocket Rockets came out of absolutely nowhere to snatch the coveted 4th top slot from a slew of Magic celebrity players all desperate for that extra point. Canadian rookies Paul Russell, Matthew Wood and Joe Derro out-muscled the competition despite playing their first Pro Tour ever, and are no doubt excited about their impressive debut.
 

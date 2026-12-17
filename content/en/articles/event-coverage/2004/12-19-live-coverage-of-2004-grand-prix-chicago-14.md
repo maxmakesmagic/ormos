@@ -70,7 +70,7 @@ The overall complexity of Team Rochester lends itself to rewarding the teams who
 
 ## Sunday, December 19: 3:05 pm - Draft 2 Recap - RIW Redux vs. :B
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b13.jpg)*The men of RIW Redux*
+![](https://i.ormos.uk/9b/54/9b5433b9df8038f112da0f63a644130083cda42833f0459f5df74e99f52ed857.jpg)*The men of RIW Redux*
 
 **RIW Redux**  
  Seat A: Michael Jacob  
@@ -108,7 +108,7 @@ It was also about this point in the draft where Pelcak and Jesuale started wonde
 
 ### Pack 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b14.jpg)*3 Dragons + 2 Nagao for your opponents = Despair*
+![](https://i.ormos.uk/5d/50/5d500396b0242384329456d6a55332591020cd0f300064ae525f1de1cb74f1f9.jpg)*3 Dragons + 2 Nagao for your opponents = Despair*
 
 Jacob put his head in his hands when Gadiel opened a second Kokusho. Pelcak slammed it into his pile after Gadiel grabbed [Strength of Cedars](https://web.archive.org/web/20041219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Cedars) while on the other end of the table Jesuale got a Cutthroat and [Distress](https://web.archive.org/web/20041219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) to try and help out against all the dragons.
 
@@ -124,11 +124,11 @@ When talking to RIW after the match, they felt that in spite of being horrible o
 
 ## Sunday, December 19: 3:19 pm - Look Ma, It's the Judges
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b15.jpg)*We told them to smile. Honest.*
+![](https://i.ormos.uk/a6/e3/a6e3709aed7e505babd8e897c4546f1a18ce161044a649ee5e3d21d495317c65.jpg)*We told them to smile. Honest.*
 
 So our first two days in Chicago were surprisingly nice, with highs in the 30s and 40s and nothing but sunshine and holiday cheer in the air. Then December in Chicago arrived on Sunday and the high now looks like it will be a balmy 15 degrees, with a wind chill hovering around zero. Weather.com reports that there's an 80% chance of snow tomorrow morning, scheduled to arrive about an hour before my plane leaves O'Hare. As much as I love Chicago, there are some very good reasons why I don't really want to live here any more. I call them December, January, February, and March.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b16.jpg)*My Precioussssssssss*
+![](https://i.ormos.uk/3c/36/3c3638a9cb92e12563031796326df8185b309433cf92c72c908431de8c9a6cb5.jpg)*My Precioussssssssss*
 
 In other news, we've got some bling-bling to show you now, and Dave Williams and his 44 carat Rolex aren't even *at* this event. No, in place of that sort of flashy display of wealth, I present you with some of the new judge foils, featured for the first time ever in the new card face. Judges and fans alike can now rejoice at the prospect of earning or buying beautiful foil Phyrexian Negators, Time Warps, Hermit Druids, and Portal art Armageddon.
 
@@ -144,7 +144,7 @@ As we mentioned earlier in the coverage, :B has already posted two strong finish
 
 Aten and Pelcak had this to say about their draft strategy: "We sort of had a strategy at the beginning of the day, though we had done no practice drafts. Starting out, we knew that we were going to give Pelcak the nuts in the C Seat. His favorite archetype is B/R and it has no really bad matchups, so that's what we let him play. It didn't hurt that we kept opening dragons to stick in his deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b17.jpg)*The Max Fischer Players, far*
+![](https://i.ormos.uk/0a/0b/0a0b52e4bc46458db5cb38b4ea79430ac1bb0e612382dcbd76a517b87f328fbf.jpg)*The Max Fischer Players, far*
 
 In the B seat, we originally had Gadiel playing U/G, but we found out yesterday that those colors don't work well together in this format. Thus he's now played U/W in every draft and it seems a lot stronger. Since neither of the wing seats are in either of those colors, he usually ends up with a really strong deck. Then we just give Tim a Green/Black or Green/Red deck and hope he mises.
 
@@ -168,7 +168,7 @@ Special thanks to Josh Ravitz, Tim Aten, and John Pelcak for their insight.
 
 Where do you go to mope and complain after you scrub out of the GP? Why, you could walk outside, but then your nards would freeze off. Believe me, that's not fun for anybody. No, the smart player stays inside and plays in one of the many side events going on all weekend here at Grand Prix: Chicago.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b19.jpg)*A sea of young ones*
+![](https://i.ormos.uk/f4/be/f4be7e4ccae1af1d57480cb2999f412c08b1f0d2eedc4047eee6bea801fe7666.jpg)*A sea of young ones*
 
 Yesterday, 16 players competed in the $1000 5-proxy (Vintage) tournament held by Moy Events. The most common decks were an Oath of Druids/[Forbidden Orchard](https://web.archive.org/web/20041219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard) concoction and Mindslaver Control. $500 winner Aaron Jarvis hopefully won't have to proxy anything at his next event.
 
@@ -178,7 +178,7 @@ Aww. They're so cute when they destroy.
 
 For those teams that failed to make Day 2, there's also a 37-team Pro Tour: Atlanta qualifier. The inside scoop? It's pretty much just like the GP, except the team names are slightly less provocative and the $cash money$ slightly less... there.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b18.jpg)*Thomas Gianni's spread of arty goodness*
+![](https://i.ormos.uk/f2/44/f2440daf0c206181133274fc13a02e1c824071432a9d2fa3e5ef7c79231bdf58.jpg)*Thomas Gianni's spread of arty goodness*
 
 A terrible player? Check out some of our artists, why don't you. Yesterday, John Matson (Furnace of Rath, [Shizo, Death's Storehouse](https://web.archive.org/web/20041219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shizo%2C+Death%27s+Storehouse)) and Thomas Gianni (Abeyance, Sphere of Purity) were here signing cards and chatting with fans, and there's still time to see Jeff Laubenstein (Recurring Nightmare, Scragnoth) before he can't stand us any longer.
 
@@ -192,7 +192,7 @@ There are certain players who have a knack for formats and types of events. Some
 
 After starting the tournament 9-0, RIW Redux has dropped their last two matches, leaving them one win short of making the Top 4 for the last five hours. If they win this match, they will finally achieve what their 9-0 start portented, but if they lose, they might not even get a Pro Tour invite for Atlanta.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchic04/b20.jpg)*Chambers, Parker, and the Kid*
+![](https://i.ormos.uk/28/05/28050f1855a11104a4b30ef01f362a33e4a231064cfa656fe591d4f74559bf61.jpg)*Chambers, Parker, and the Kid*
 
 The draft itself was a wipeout for RIW, as they got outopened and outdrafted. RIW didn't position themselves to pick up a red drafter, meaning Charlie Gindy's deck contained all the good red cards. Chambers deck also looks extremely solid and difficult for Michael Jacob's U/W deck to deal with. RIW do have one deck containing three Sosukes in the B seat, but the matchups in general look quite poor for them.
 

@@ -52,77 +52,77 @@ archive_source:
   sha256: 476dc5668e2ea2af4f0a98d7f798f278c796f986d7f670d1a822c42f5b4c6fd1
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111811_9689.jpg)
+![](https://i.ormos.uk/7d/37/7d37831c8e1385ed47f7e20ba1d12a71912512e18d5e84c5ccdc101ae9d06369.jpg)
 
 *Hall of Famer Randy Buehler, Tournament Manager Scott Larabee and "MTGMom" Megan Holland.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111811_9692.jpg)
+![](https://i.ormos.uk/3e/f0/3ef097c2e5bff9aa33127257e7c84b4512b5b3938046ade29bf6d0473bdacf30.jpg)
 
 *Video Draft Tech shoot with Conley Woods and Brian David-Marshall.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_9864.jpg)
+![](https://i.ormos.uk/44/83/44830a4ae6fc9d90406405f75707e590b4528df5ccea98e19d81f0015e5fcd90.jpg)
 
 *PTQ product is prepped and ready.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_0087.jpg)
+![](https://i.ormos.uk/e9/6c/e96c3494be257bd96633793ed842d0bc63d096e700572ac86b620df9c09f8d0f.jpg)
 
 *Do you have questions? Level 4 Judge Jason Lemahieu has the answers.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_0111.jpg)
+![](https://i.ormos.uk/0b/71/0b71aacc3cf2538837f6d2828cd3ee8f083b1d45363dce5885ab48f5127f1e89.jpg)
 
 *Paul Rietzl gives his Modern deck list a "good luck" kiss.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_0176.jpg)
+![](https://i.ormos.uk/77/84/7784ee97b907af13a618a30ed234efb7b91d789880dd38fbdd38e086d6944df6.jpg)
 
 *Hall of Famers Jon Finkel, Bob Maher and Steve O'Mahoney-Schwartz.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_0205.jpg)
+![](https://i.ormos.uk/23/28/2328f3621eb3cb6e23cada4e4ee72b60075932385cf53c569297580902c13e67.jpg)
 
 *This one came with its own caption.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_0281.jpg)
+![](https://i.ormos.uk/ed/74/ed748c58641a759619857310c384ed84a112f2584e8344446066264613590a4c.jpg)
 
 *These three players are excited to play with [Tarmogoyf](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) in the Modern rounds.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_9843.jpg)
+![](https://i.ormos.uk/61/73/61738ae8b4c54ae79bb8e373db7625a09e6e155a49f3ddcfc68e870e8fab436c.jpg)
 
 *Richard Hagon hosts Who Wants to Win a Thousand Rares?* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/111911_9866.jpg)
+![](https://i.ormos.uk/7b/86/7b86cf665b78fa5b82387da905bb7110d6fe40254fdfe73ca9b5331fdbf69f18.jpg)
 
 *Coverage Reportor Tim Willoughby shows us how to properly accessorize.* 
 
   
   
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/panorama4.jpg)
+![](https://i.ormos.uk/63/22/63223f665cecd9a51b3922c2ce50c9caac851c442ecc6bf0f501c541dbbc66bd.jpg)
 
 *A beautiful view from the tournament site of the Golden Gate Bridge.* 
 

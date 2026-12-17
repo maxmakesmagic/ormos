@@ -70,7 +70,7 @@ Technical difficulties meant that the Top 8 quarterfinals couldn't be included i
 
 [.](https://www.youtube.com/watch?v=EH-E21L5T-g)
 
-[![](https://media.magic.wizards.com/image_legacy_migration//vi/Ye27zYKkxZ0/0.jpg)](#) [![](https://media.magic.wizards.com/image_legacy_migration//vi/-ZjWv0X_-8E/0.jpg)](#) [![](https://media.magic.wizards.com/image_legacy_migration//vi/Rix9ElVz82A/0.jpg)](#) [![](https://media.magic.wizards.com/image_legacy_migration//vi/EH-E21L5T-g/0.jpg)](#)
+[![](https://i.ormos.uk/b0/32/b032a512d79f92d3d111a1caaf3344705f9eda555679fb8907973e4b2f86c607.jpg)](#) [![](https://i.ormos.uk/93/da/93da6666f73e7a8f3d4ee7e1cc19b14b355ec597cd3fb3caf3ebe3dbaffa53b4.jpg)](#) [![](https://i.ormos.uk/f4/a8/f4a82e63ae250f559c75382b93490274d42b077253d3c19d1b403baa1469b734.jpg)](#) [![](https://i.ormos.uk/55/69/556961b40623050d516c72e99a4402f57b556f1041ff0043da0fe90982aa8cd5.jpg)](#)
 
 ### Quarterfinal Recap: Nassif vs. van Heeswijk
 

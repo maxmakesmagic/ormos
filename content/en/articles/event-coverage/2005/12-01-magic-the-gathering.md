@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/bhead2.jpg)
+![](https://i.ormos.uk/af/43/af43e129f9f02bbca3f2270855c1521fdb3332071a63cc699c81678dd2c29f18.jpg)
 
 Not in Yokohama for the Magic World Championships?
 
@@ -77,7 +77,7 @@ Fear not! Our illustrious team of snoops, sleuths, peepers and finks are on hand
 
 *by Ted Knutson*
 
-![Woebringer Demon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woebringer+Demon)
+![Woebringer Demon](https://i.ormos.uk/0e/50/0e507a315596d476ee299ae5cc1ef7da3a54742164d4cf0d0ac558e158d0a377.jpg)
 
 *   Bram Snepvangers has three of the same rares in his pile. This would often be considered good, but since the rare is [Woebringer Demon](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebringer+Demon), you can't really be sure just how many of them will see play.
 *   The Ruel brothers both have ridiculous decks this draft. Olivier was lucky enough to be the only Selesnya Guild drafter at his table, while brother Antoine's best cards seem to come in twos. He has two [Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail), two [Flame-Kin Zealot](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Kin+Zealot), two [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer), two [Lightning Helix](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), and a host of other strong cards. It's basically a Boros drafter's wet dream.
@@ -130,7 +130,7 @@ In round 8, New Zealand's own blisterguy received his first feature match at a P
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_alex.jpg)*Alex likes to his options open!*
+![](https://i.ormos.uk/8e/f2/8ef2360ddd1b0f4621d32b0ce65ab3022e77858fddb4acf29491b2393dad39f3.jpg)*Alex likes to his options open!*
 
 Some of the readers popped up in the forums wondering about the circumstances surrounding Alex Shvartsman's last-place standing. I wish that we could report something cool like Shvartsman was really a Russian Mafia hit man sent here to annihilate Olivier Ruel and guarantee the first Japanese Player of the Year, but the answer to this story is tragically normal.
 
@@ -223,15 +223,15 @@ After a second look, the deck isn't as bad as I first believed. There's a pretty
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_sombrero.jpg)*The spirit of Satoshi 'Hatman' Nakamura lives on here in Yokohama*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_bald.jpg)*De Rosa trades 'Sicilian Business Tips' with Misters Pink and Orange.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_galvinbdm.jpg)*Chris Galvin and Brian David-Marshall are still laughing at Jon Finkel's podcast interview.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_olivierruel.jpg)*His gas tank nearly on empty, Olivier Ruel brought extra bears for support.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_bigosyp.jpg)*A giant Osyp Lebedowicz face looms over the swanky feature match area.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_comerstorm.jpg)*Alan Comer actually gave Darwin brain damage trying to figure out his win condition.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_draftstack.jpg)*Drafto?*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_finkel_sling.jpg)*This pint-sized gunslinger discovers that Jon Finkel has a chocolate-coated exterior with a soft, gooey center.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_menery.jpg)*It takes a pretty good photographer to make Sheldon look tall.*  
+![](https://i.ormos.uk/02/a2/02a2c34c597482fc5771a8caa104a9109f560fc8dac4c968f7dfcb8212368d5b.jpg)*The spirit of Satoshi 'Hatman' Nakamura lives on here in Yokohama*  
+![](https://i.ormos.uk/b0/41/b0414361ed7f53f0de8eca01eeb9e4567cbd8bbefcdf6001d1075833febc10f9.jpg)*De Rosa trades 'Sicilian Business Tips' with Misters Pink and Orange.*  
+![](https://i.ormos.uk/fa/e4/fae4512f6f266ac36c2051eff8728431437fdab0f0e98ac2aa18138664582be7.jpg)*Chris Galvin and Brian David-Marshall are still laughing at Jon Finkel's podcast interview.*  
+![](https://i.ormos.uk/d4/8a/d48a6769ecf8293dece13aca71454cd1206345aec18acbd5262a82d74a7b302d.jpg)*His gas tank nearly on empty, Olivier Ruel brought extra bears for support.*  
+![](https://i.ormos.uk/cd/18/cd182500299e3c710e0d949b519cbf9f837626d1dbadad68b7799e79924d1a07.jpg)*A giant Osyp Lebedowicz face looms over the swanky feature match area.*  
+![](https://i.ormos.uk/89/73/89738e441ec94709b3139ca5d7f9d3f4ac45811494f538e72bae81bd6cc415c9.jpg)*Alan Comer actually gave Darwin brain damage trying to figure out his win condition.*  
+![](https://i.ormos.uk/6b/4b/6b4b5149ac9e33eb5f232b6b3d365227aaaf9a99753ba26037fffbcd3ac31302.jpg)*Drafto?*  
+![](https://i.ormos.uk/42/1a/421a2e194e673bf51f2b2de026df1bed408106404ad65638f6b033c09f6c181e.jpg)*This pint-sized gunslinger discovers that Jon Finkel has a chocolate-coated exterior with a soft, gooey center.*  
+![](https://i.ormos.uk/21/6b/216b048587a94c815ec4d51314dcef52b4acfbef1b3d6c6372e6f3a3085a8b22.jpg)*It takes a pretty good photographer to make Sheldon look tall.*  
   
 
 ## Thursday, December 1: 6:29 pm - News and Notes plus Catching Up With the Candidates
@@ -239,7 +239,7 @@ After a second look, the deck isn't as bad as I first believed. There's a pretty
 *by Ted Knutson*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b2_ruel.jpg)*Even at 0-5 for the day, you can't knock the enthusiasm out of Olivier Ruel.*
+![](https://i.ormos.uk/30/1c/301c66e65f57d0810675280f08b5d52b1964bc6c9784d07bc0528cb7c2efd0f2.jpg)*Even at 0-5 for the day, you can't knock the enthusiasm out of Olivier Ruel.*
 
 *   Going into Round 11, Kenji Tsumura was in 27th place in the standings, Masashi Oiso was in 68th, and Olivier Ruel was way down in 188th. Tsumura lost his match, Oiso pulled out a win, and Ruel ran his record to a staggering 0-5 on draft day, cursing his luck the entire time. Ruel has hardly managed to lose a match in Extended recently, but he's going to need a huge run in order to keep the hope of a French player earning Player of the Year for the second year in a row.
 
@@ -266,7 +266,7 @@ After a second look, the deck isn't as bad as I first believed. There's a pretty
 
 Friday is Extended Day and it's the last day of swiss here at Worlds, setting up the Sunday Top 8 and possibly deciding the Player of the Year race. Discussion among players this weekend has been interesting because I'm pretty firmly of the opinion that CAL is the strongest deck in the Extended field right now. The uncounterable draw engine plus hand disruption plus [Solitary Confinement](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement) gives it strong game against every single deck in the field, and yet there doesn't seem to be a lot of respect for it in the hall this weekend.
 
-![Solitary Confinement](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solitary+Confinement)
+![Solitary Confinement](https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg)
 
 After CAL, however, the metagame is once again wide open. The Japanese seem to prefer Dredgatog and Scepter Chant, the Americans generally seem to like aggression (though Neil Reeves is a control player through and through), there are some Euros who appreciate the power of CAL, and as for the rest of the world, who knows? Plenty of players have been talking about running Boros, Black-green, and Affinity simply because those decks are easier to build, and not everyone has put a lot of thought into what deck they are going to play on Day Three.
 

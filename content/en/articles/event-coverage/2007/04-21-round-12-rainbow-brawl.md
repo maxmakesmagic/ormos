@@ -44,7 +44,7 @@ archive_source:
   sha256: accb99cc3c9f879b43941d54e54862a4309cae5d131af2c7352722b53186e9b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/r12_banner.jpg)
+![](https://i.ormos.uk/8e/1d/8e1d65032c16d11888ce7208e765876b5b862bbece573b77b59f7e690f071e70.jpg)
 
 Round 12 saw Portugal native Paulo Carvalho matched against the American Mark Herberholz. Both entered the round with a high standing. At this stage of the tournament, it was generally accepted that three more wins would be enough to enter the Top 8. Doable, and these players have certainly had a positive record on the weekend. Still, with only five rounds remaining there weren't too many more opportunities to acquire the requisite number. While both would remain in Top 8 contention with a win or a loss, a victory here would take a lot of pressure off for the remaining rounds.
 

@@ -72,7 +72,7 @@ Jin 0, Kenji 1
 
 ### Game 2
 
-![Simic Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)
+![Simic Sky Swallower](https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg)
 
 By the time the [Simic Sky Swallower](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) had taken off the final points, match C had finished with Tsuyoshi as the winner. Katsuhiro got all his colors together this game, playing a [Dark Confidant](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) and [Plaxcaster Frogling](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxcaster+Frogling). Tsuyoshi cast a [Lyzolda, the Blood Witch](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lyzolda%2C+the+Blood+Witch), traded it with the Frogling, and shot Katsuhiro for two, indicating he had no fear of Katsuhiro's [Dark Confidant](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). The reasoning behind that became evident, when Tsuyoshi cast his two [Char](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char)s, followed by a [Giant Solifuge](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge). Those cards combined with the life loss from Bob gave the game and match to Tsuyoshi
 

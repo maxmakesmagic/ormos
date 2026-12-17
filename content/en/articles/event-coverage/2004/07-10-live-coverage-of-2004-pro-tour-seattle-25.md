@@ -44,7 +44,7 @@ archive_source:
   sha256: 69b2517d42e58e7c1299c672bc1fd76679a5fae9e1c5df5e543bab464563e2ab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm9_1.jpg)
+![](https://i.ormos.uk/6f/3d/6f3d380625642325924aa4e8d6289aec40d8cbc3b74f5c3ca7c036b82ae86437.jpg)
 
 For this match, I chose to sit in on the Gary Wise/Jin Okamoto showdown. Partly it was because Gary's a funny guy who tends to talk a lot during matches, and it doesn't hurt that he and I used to play together. Plus there's the whole record he's going for today (first player to land four Sunday appearances in Team Limited). Mostly, however, it was because they were at the end of the table, and that's where my chair was. Inertia rules.
 
@@ -88,7 +88,7 @@ At this point Cuneo put away Game 1 of his match, mostly on the back of the [Aur
 
 Back at Gary's match, Jin was clearly on offense, having followed up his Squire and Stinger with a Quadropod, followed by a very menacing [Vulshok Morningstar](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Morningstar). Wise had only summoned a (defensive) Berserker. Gary untapped at 9 life, didn't have a fifth land, and had to say go again. At the same time, word came from Cuneo that he had just lost Game 2 of his match just a few minutes after their first game had ended, putting them at 1-1. When Wise asked "Quick game?" Cuneo responded: "I stalled at two \[lands\]."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/fm9_2.jpg)
+![](https://i.ormos.uk/a3/f4/a3f48dbbeaf6b4d861e6789362d36e4d97b888cd633d199f7bd390cd72a6449c.jpg)
 
 Though Wise was on the ropes, it wasn't over yet. He had [Unforge](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unforge) for the Morningstar (which was equipped to Quadropod, so he didn't even get to kill a creature), but he was so far behind that things looked very bad. Starved for mana and behind on tempo, Wise was forced to play out a [Dawn's Reflection](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection) on his newly drawn fifth land, but had nothing else for his turn. He still wasn't quite out yet. After he got knocked down to four life, he cast [Barbed Lightning](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning) on the Stoker, untapped, and pointed a [Beacon of Destruction](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Destruction) at the Quadropod. It was a valiant effort, but with [Arcbound Stinger](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger), [Krark-Clan Shaman](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Shaman) and [Viridian Longbow](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) on the other side of the table he was just too far behind on life and tempo to get the chance to use all the cards remaining in his hand.
 

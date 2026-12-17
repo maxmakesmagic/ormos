@@ -59,7 +59,7 @@ De Rosa paused for a long time, considering the options his deck gave him. "I'm 
 
 Goodman started off quite well with his opening hand, playing [Pithing Needle](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) naming [Sensei's Divining Top](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) on turn one and [Nezumi Shortfang](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) on turn two. De Rosa's first play in the game was to imprint a [Condescend](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) on [Chrome Mox](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) in order to cast [Solemn Simulacrum](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) on turn three.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_goodman.jpg)*Game 1 went to the Rats.*
+![](https://i.ormos.uk/70/8e/708e6837259bd5ca9805425e334155d68bd55697b886b9be39fce01a6e270662.jpg)*Game 1 went to the Rats.*
 
 The annoying little rodent (Shortfang, not Goodman) went to work on De Rosa's hand, but not before he cast [Umezawa's Jitte](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). De Rosa put a [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) down on the board on the next turn, but Goodman had an answer for the legendary artifact in [Viridian Shaman](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), and things began to look very bad for the Italian Stallion.
 
@@ -75,7 +75,7 @@ Goodman 1, De Rosa 0
 
 Goodman mulliganned and then expressed severe skepticism when De Rosa admitted he too should have mulliganned. The six-card hand was deemed an improvement over the one-lander he threw back.
 
-![Memnarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnarch)
+![Memnarch](https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg)
 
 De Rosa cast a first turn Top, followed by [Mana Leak](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) on Goodman's [Distress](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress). At that point, Goodman ran out of gas while De Rosa built his board position and started stacking up counters. On turn 6, De Rosa used his Top during his upkeep, briefly put the cards back on his deck, and then picked them up again to rearrange them. Goodman pointed this out to the judge, wondering if it was okay, while De Rosa said that it wasn't a big deal and he'd spend the extra mana this turn if necessary while retorting the line of the tournament thus far:
 
@@ -101,7 +101,7 @@ Goodman 1, De Rosa 1
 
 De Rosa drew his opening set of cards for this game and complained, "During the tournament, I always had the Tron in my opening hand and I never had to think. Now… man, this deck is bad without the Tron."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_derosa.jpg)*De Rosa's sideboarding kept Goodman off guard.*
+![](https://i.ormos.uk/16/5c/165c7a99f01df48733a1b1969e7fbe0631030d3e82db61e0534cc12896c868da.jpg)*De Rosa's sideboarding kept Goodman off guard.*
 
 De Rosa kept his hand anyway and Goodman had the good start again with [Pithing Needle](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) on the Top and a second-turn [Distress](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress), stealing [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver).
 
@@ -135,7 +135,7 @@ De Rosa cast a [Mindslaver](https://web.archive.org/web/20050814000000/https://g
 
 Goodman did not draw it - at least not until the turn after De Rosa activated his [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver).
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 Antonino made Goodman attack with Shorty into the [Solemn Simulacrum](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), tap all of his lands, and take one from his [City of Brass](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass). De Rosa then passed the turn back to himself and attacked with [Solemn Simulacrum](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), dropping Goodman to 1 before casting a second [Mindslaver](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), once again without enough mana to activate it.
 

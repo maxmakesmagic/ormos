@@ -59,7 +59,7 @@ It's been six weeks since Pro Tour *Theros*. Since then, the Standard format has
 
 Pro Tour *Theros* gave us our first taste of high level Standard play with *Theros*. Most of the format's established archetypes were revealed as various professional teams brought different weapons to the table. When the dust settled on Sunday, there was one deck that had solidly established itself as a frontrunner in the new Standard format. Mono-Blue Devotion not only won Pro Tour *Theros* in the hands of Jérémy Dezani, but it also took second and third place. It was clear to everyone paying attention that this was the deck to beat in the coming weeks.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/alb1.jpg)
+![](https://i.ormos.uk/da/9c/da9ccbf5c26faa91e761f41abd02c287c06bbbe8f1bb6948443710b292e6f4a2.jpg)
 
 <section class="archive-deck" data-deck id="jrmy_dezanis_mono-blue_devotion">
 <h2>Jérémy Dezani's Mono-Blue Devotion</h2>
@@ -128,7 +128,7 @@ Pro Tour *Theros* gave us our first taste of high level Standard play with *Ther
 
 Just one week after Pro Tour *Theros* had crowned a new format boogieman, over one-thousand players descended upon Louisville, Kentucky to compete in the next major Standard event with *Theros*. Mono-Blue Devotion was the most feared deck on Friday night, but once the tournament got underway there were some new big dogs in Standard. Mono-Blue Devotion's weakness to [Supreme Verdict](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) was apparent as Esper Control decks climbed their way to the top of the standings and the Mono-Black Devotion deck put up a dominating performance as the eventual winner in the hands of Brian Braun-Duin, and the most represented deck in the Top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/alb2.jpg)
+![](https://i.ormos.uk/15/4d/154da7f5642440a544cabedaffc45947ad959dd530d8867fc32debb0979c642c.jpg)
 
 <section class="archive-deck" data-deck id="brian_braun-duins_mono-black_devotion">
 <h2>Brian Braun-Duin's Mono-Black Devotion</h2>
@@ -279,7 +279,7 @@ Just one week after Pro Tour *Theros* had crowned a new format boogieman, over o
 
 Grand Prix Santiago came next and the format's diversity was being fully realized. Mono-Blue Devotion had, once again, established itself as a major force in the format. Once the dust settled, an unfamiliar entity, Luis Navas's Rakdos Aggro, was victorious. This aggressive strategy was well-positioned against decks like Esper Control and Mono-Black Devotion that had tuned their deck to be strong against midrange aggression.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/alb3.jpg)
+![](https://i.ormos.uk/4e/a7/4ea77ef9ddbe5276e690569b36a497cb387661d0c040f6b565bfe02d6c9cfa35.jpg)
 
 <section class="archive-deck" data-deck id="luis_navass_rakdos_aggro">
 <h2>Luis Navas's Rakdos Aggro</h2>
@@ -1067,7 +1067,7 @@ One of the other benefits of going to a Grand Prix is some of the sweet swag you
 
 However, for Grand Prix Albuquerque, a little something extra was thrown in for players who showed up to compete in the main event this weekend.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/artist_tokens.jpg)
+![](https://i.ormos.uk/7d/40/7d40b9bbd07c0d7f1ad02844341a1f59521c262ee24d743775b4e6df87377937.jpg)
 
 *Players who are competing in the main event at Grand Prix Albuquerque also received six cards highlighting some of the major *Magic* artists in attendance.* 
 
@@ -1077,31 +1077,31 @@ These cards, which can be a fun placeholder for token creatures or simply a fun 
 
 The following artists all made the trek out to Albuquerque to meet with fans, but all have been immortalized in their very own cards exclusive to this event as well. You can see them all with their cards below!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/daarken.jpg)
+![](https://i.ormos.uk/6b/2c/6b2c7c9beea40d67ba4af2e3ab3ba4e842ad0043940fcfa3e022373fb26f8a8b.jpg)
 
 *Daarken*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/mike_hayes.jpg)
+![](https://i.ormos.uk/bf/fc/bffc4718027f567b8cfe3d442b297444be7e32d01ca0a1966816e6649b6d9b4b.jpg)
 
 *Michael C. Hayes* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/steve_argyle.jpg)
+![](https://i.ormos.uk/6e/a2/6ea24df2db2eea87987ca37ac82dad8b152b715ca8029fb61f7fe2f19e1f7127.jpg)
 
 *Steve Argyle*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/franz.jpg)
+![](https://i.ormos.uk/d6/3d/d63dccf25d8ac1ce5aea733dd4fe2d9939bbb6d281ccad341fbd3a6003613f23.jpg)
 
 *Franz Vohwinkel*
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/rob_alexander.jpg)
+![](https://i.ormos.uk/99/b5/99b53dd5c7aa3931415f65fea1d6e924f76fbdbbcb3a609a405ddc410e2a4ddf.jpg)
 
 *Rob Alexander*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/rk_post.jpg)
+![](https://i.ormos.uk/86/f0/86f0773f04a56ec3d5704de195dc342fe8450805128c8627a7f813ca65ca7124.jpg)
 
 *RK Post*
 
@@ -1121,21 +1121,21 @@ The artist line-up at Grand Prix Albuquerque boasts a wide variety of incredible
 
 What is the most powerful thing you can do on turn three in Standard right now?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/calcano_qh.jpg)
+![](https://i.ormos.uk/e4/74/e474baa315ce33a6aa41326f6c947983ab209fa7544a742cf4ffd2cda8501041.jpg)
 
 Christian Calcano: *[Chandra's Phoenix](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix)*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/ochoa_qh2.jpg)
+![](https://i.ormos.uk/da/2d/da2d73f10f9eafd0f2ff1ac948f9b4cfa5acc85d7e0d88474ef9dc74769a06fe.jpg)
 
 *David Ochoa: [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) and some Emissaries, [Garruk, Caller of Beasts](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts), and well...* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/kibler_qh.jpg)
+![](https://i.ormos.uk/ee/b2/eeb21565f649c822160610f5c91cfd41a7156b404405a39f632fe2e93a800e93.jpg)
 
 Brian Kibler: *I think you can just kill someone, can't you? If you have enough Burning-Tree Emissaries and Nykthos, then you can just kill them. You could go turn one [Rakdos Cackler](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler), turn two [Burning-Tree Emissary](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Emissary) times three, then turn three you can play Nykthos, two [Fanatic of Mogis](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fanatic+of+Mogis), and kill them.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/gonzalez_qh.jpg)
+![](https://i.ormos.uk/18/30/18309b386e0e55fae42e32981e52166b61064fa5db2b19c94c7965aa595729ac.jpg)
 
 Albuquerque local Roberto Gonzales: *If I can choose what I want to be doing on turn three, I want to be casting [Nightveil Specter](https://web.archive.org/web/20131123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter).* 
 
@@ -1161,17 +1161,17 @@ Most people learn how to play *Magic* from a friend, sibling, or classmate. It s
 
 There are many parent/child duos in attendance here at Grand Prix Albuquerque. We have the opportunity to sit down with a few of them and learn about *Magic* as a family affair.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/maxmartin.jpg)
+![](https://i.ormos.uk/f1/e3/f1e3eda699f2987f6783e87cef77de7c951cf5f0501bd57491ea02c845ae3753.jpg)
 
 *Max Martin* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/marcusmartin.jpg)
+![](https://i.ormos.uk/bd/21/bd216fb108eeba46ecf079771e547d5d93bfbe586ee08ba52fd2a8d32c5e9ce1.jpg)
 
 *Marcus Martin* 
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/chazimartin.jpg)
+![](https://i.ormos.uk/e0/bf/e0bf79bf988c0d1891a54a935e0ebe22f8600f9b7cb3cc8d7abaaa0e3c4eb1b8.jpg)
 
 *Chazi Martin* 
 
@@ -1181,11 +1181,11 @@ Marcus Martin brought his two sons, Chazi (10) and Max, (11) to their first Gran
 
 Frank Wilken was first introduced to *Magic* way back around the release of *Legends*. He stopped playing for many years, but the game found its way back into his life. A few years ago, Wilken brought his son, Lucas (12), to a local comic store and was surprised when he happened upon a *Magic* tournament. He dug up an old box of cards from his garage and taught Lucas how to play. Shortly thereafter, Frank won a local Legacy tournament with a thrown together Mono-Black deck. Frank decided to head over to his local store on the morning of the *Innistrad* Prerelease. Fortunately, Frank arrived late and was unable to play in the event. The store owner told him that they would be running a Two-Headed Giant tournament later that day. Frank drove home, picked up Lucas, got back to the shop, and registered Lucas for his first sanctioned *Magic* event. Most people don't win their first *Magic* tournament, but Frank and Lucas went undefeated that day and Lucas won his very first *Magic* event ever. Since then, the two have been hooked. They play at home occasionally, and frequent Friday Night *Magic* at The Realm in Santa Fe. Since being taught by his dad, Lucas has taught his cousin how to play *Magic*. Both Frank and Lucas won Grand Prix Trials for this event, an impressive feat for anyone, but especially awesome for a player Lucas's age, armed with Mono-Black Devotion (Lucas) and Kibler Golgari (Frank), this father son duo is definitely worth keeping your eye on as this event progresses.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/frank%20wilken.jpg)
+![](https://i.ormos.uk/08/9a/089a21d855c6e02dec0c2e1f423f363e500d608fd338a0a3dab2294539c102c9.jpg)
 
 *Frank Wilken* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/lucaswilken.jpg)
+![](https://i.ormos.uk/77/08/77084552be2cf949f979a96775daa707529d99cac49015a44d954cf034749a69.jpg)
 
 *Lucas Wilken* 
 
@@ -1208,7 +1208,7 @@ We're sure to see many more parent/child duos at events in the coming years. *Ma
 
 Six rounds have come and gone here at Grand Prix Albuquerque. Let's take a look at what decks have been doing well. Here's a look at what archetypes we're seeing on the top tables:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/rd_7_pie_chart.jpg)
+![](https://i.ormos.uk/36/01/36016631873b187f0f8a3fc611bb9d80fdeae78c19f77db07704991944530dc3.jpg)
 
  
 
@@ -1235,7 +1235,7 @@ While this may be the first Grand Prix to descend upon Albuquerque, it was not t
 
 One of those players is Roberto Gonzales, who has been living in Albuquerque for most of his life. The Albuquerque local has been playing the game since Beta, and *Magic* has been a part of his life since then.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/gonzalez_gpabq.jpg)
+![](https://i.ormos.uk/aa/5d/aa5da1a7b6c8b7b060cec4dbeccb2cca533fa08ccfaa4449ce1c20650ea1ea74.jpg)
 
   
 *Roberto Gonzales* 
@@ -1260,7 +1260,7 @@ And over the years, while the desire to win is certainly there, the Pro Tours an
 
 Some other Albuquerque locals have since moved on from the early days of the region's *Magic* scene, but the call of a Grand Prix taking place in an old stomping ground was just too much for some players to pass up on. The Grand Prix at his old home brought former local Victor Bitter back to his old home for a weekend of fun.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpabq13/victor_gpabq.jpg)
+![](https://i.ormos.uk/7a/74/7a74eda2b61b83cdf44ad6c744edf54f972dab0002cd620f1c8d18be60a2c373.jpg)
 
   
 *Victor Bitter* 

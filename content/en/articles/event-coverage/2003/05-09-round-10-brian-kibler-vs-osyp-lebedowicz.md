@@ -44,7 +44,7 @@ archive_source:
   sha256: 3ba42623f04e26eac335b80fcd1528cfabb6259e33958ec55b005aaf97f84748
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a834.jpg)
+![](https://i.ormos.uk/32/b9/32b99b26c469eb0598b72467c8d757b5700fd045731ecd30553873f6dbb6244f.jpg)
 
 Lebedowicz started asking Kibler to take off his headphones while shuffling, and Kibler refused, noting that he couldn't hear what Osyp was saying. Lebedowicz kept joking around, telling Darwin next to him that he beat Kibler in New Orleans even when he mulliganed to five. Even reporter Brian David-Marshall got in on the act, as everyone started telling stories about Kibler when he (apparently) couldn't hear what they were saying.
 
@@ -58,7 +58,7 @@ Kibler- "I needed you to play [Tempting Wurm](https://web.archive.org/web/200305
 
 Lebedowicz- "I have no idea what you're talking about right now."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a835.jpg)
+![](https://i.ormos.uk/c2/9c/c29cdc5febde4a5803918f1c3dbd71696359de0bc82d4efac50bf71ae109e47c.jpg)
 
 Lebedowicz- "We were at a bar in New Orleans, and a girl signaled to Kibler. He says, 'Yes I am Brian Kibler', and she just wanted to walk by."
 
@@ -76,7 +76,7 @@ The board was now just about even, but Kibler had [Wingbeat Warrior](https://web
 
 This made the game slow to a crawl, with nothing happening but Kibler's life total increasing by five a turn, and Lebedowicz's life total increasing by three a turn thanks to [Wellwisher](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Kibler played a [Vile Deacon](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Deacon), and it got through as a 7/7 monster. On its next attack, it was chump blocked by [Symbiotic Beast](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Beast). The Deacon was chump blocked by a tiny creature every turn, as both players kept gaining more life. At this point Lebedowicz conceded, since he had less cards in his library.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a836.jpg)Kibler- 1 Lebedowicz- 1
+![](https://i.ormos.uk/4f/2f/4f2f7303a5691f0550373a222151cd4b20e6ee8c71d7fa08ac498e87941bd283.jpg)Kibler- 1 Lebedowicz- 1
 
 ### Game 3
 

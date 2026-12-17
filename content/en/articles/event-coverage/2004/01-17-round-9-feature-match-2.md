@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm18_1.jpg)
+![](https://i.ormos.uk/39/21/39215eaaa580a7c05113b97c301e53e7912519c0a0888d18de370e9872eaf196.jpg)
 
 Everyone knows that "Eugenius" has been one of the top US players for several years now. What people don't know, however, is that his intelligence is matched only by his willingness to party. Unfortunately, he does well at Magic events so consistently that he's always going to sleep early, preparing for the next day of crushing all who oppose him. As former National champion, he would never let his country down.
 
@@ -83,7 +83,7 @@ It was now Eugene's turn to keep his hand. Mello, on the other hand, rented a mo
 
 Back in Amsterdam, Mello was now at five cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm18_2.jpg)
+![](https://i.ormos.uk/e7/0e/e70e7e6e2a2a9990b2b0c5b0bab969598cd233831d4878e420b3b345efb95a86.jpg)
 
 Eugene opened again with [Forest](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and [Pyrite Spellbomb](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb). Mello matched with [Island](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall). Eugene's turn two [Slith Predator](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Predator) had nowhere to go. Mello chuckled and played out a Talisman, then on his next turn, paused and surveyed the board. "Quite good for a double mulligan," he said as he tapped all but [Seat of the Synod](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod) and placed down a [Crystal Shard](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard). Eugene could only play a [Swamp](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and say go. Mello added [Nim Lasher](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Lasher), but lost his [Crystal Shard](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) to a [Shatter](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter).
 
@@ -117,7 +117,7 @@ Mello played a sixth land, laid down a [Vulshok Battlegear](https://web.archive.
 
 He moved one of the Longbows onto the [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) and cast [Consume Spirit](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) on the [Silver Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) for one. Eugene moved [Mask of Memory](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) onto [Copper Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and the team of two Hunters charged in alongside. The 3/6 Wall had to block a Hunter and Mello fell to five. Eugene had the option of using his Spellbomb to finish off the Wall, but instead he chose to summon a [Pewter Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem). The Wall finished off the wounded Hunter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm18_3.jpg)
+![](https://i.ormos.uk/a4/33/a433b28a27a20c9f6446e6ddfd2dd9df9572920963f277d9625a34f2f6755be7.jpg)
 
 Mello emptied his hand of a Talisman and a Lumengrid Auger. Eugene pondered how to most efficiently end this game. He chose to kill the Auger with his Spellbomb, and then attack with the team after equipping the Mask onto [Pewter Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem). [Steel Wall](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) stepped in front and shot the Myr before damage, leaving Mello at one. Time to topdeck. Mello drew and could do nothing.
 

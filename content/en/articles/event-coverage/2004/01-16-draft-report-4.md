@@ -93,7 +93,7 @@ At the end of the first round of packs, the color distribution looked something 
 
 Marc took [Crystal Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard) out of his second pack and Pabon was happy to receive a [Clockwork Dragon](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Dragon). Herzog received a gift in the form of eighth pick [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) along with a perfect counterpart of [Great Furnace](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace). Haim, on the other hand, seemed to be in trouble, as he was consistently getting nothing out of his late picks.
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 Pabon took [Domineer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) over [Quicksilver Elemental](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental), leaving Zadjner to scoop up [Deconstruct](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct) in front of a frustrated Brucker. Haim finally got a reprieve in the form of the sixth pick [Quicksilver Elemental](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental), while Herzog only got an off-color artifact land. Le Campion started showing thoughts towards Green with [Turn to Dust](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Dust) and [Tel-Jilad Exile](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile).
 
@@ -120,7 +120,7 @@ Interestingly, not a single [Spikeshot Goblin](https://web.archive.org/web/20040
  7 Jose Pabon - W/U/r  
  8 Marc Le Campion - R/U
 
-![Irradiate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irradiate)
+![Irradiate](https://i.ormos.uk/5a/7a/5a7a745dcd523bda6d1d8accdd6ad66711eefe54ff2f402903a3ef07c136201b.jpg)
 
 Herzog quickly remedied that by busting one open in his third pack. He also opened a gift for Haim in the form of [Viridian Shaman](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman). Osamu seems happy to receive [Granite Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard) and Zadjner picked up an [Elf Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elf+Replica) while staring pointedly at Haim and his three [Domineer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer)s.
 
@@ -147,7 +147,7 @@ The final booster saw Marc selecting [Thirst for Knowledge](https://web.archive.
  7 Jose Pabon - W/U/r  
  8 Marc Le Campion - R/U
 
-![Pentavus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pentavus)
+![Pentavus](https://i.ormos.uk/31/04/310478549e80a53abd33757febbb78ad31f7f4c60f3cef09a3da34b522ef4128.jpg)
 
 "A bad day for affinity," said Nicolai at the close of the draft. No [Myr Enforcer](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer)s, few [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s, no Shriekers, and few Spellbombs meant that the potential for that strategy was definitely hurting. Still, double [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and double Spikeshot with solid support should pave the way to at least a 2-1 record.
 

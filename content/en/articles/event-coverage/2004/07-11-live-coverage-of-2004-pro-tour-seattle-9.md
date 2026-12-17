@@ -44,7 +44,7 @@ archive_source:
   sha256: be03eeb0c7e01a8835dbca88635ebb0aba0578b1317eac8be3073dec39452b53
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/sf1_1.jpg)
+![](https://i.ormos.uk/86/ef/86efabc8901dc10067f2962e58eeae6ad65671d54564ea0f01589339a01eb7f5.jpg)
 
 This matchup between long-time pros and a Canadian Cinderella story almost didn't happen. If Chris Pikula of The Max Fischer Players had made the correct play with [Inflame](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inflame) on the last round on Saturday, his team would probably have knocked Pocket Rockets out of contention. But that didn't happen, and now Matt Wood, a 25-year-old amateur from Toronto, is sitting across from Kamiel Cornelissen, a 23-year-old Dutchie who is now participating in his fourth Pro Tour Sunday.
 
@@ -62,7 +62,7 @@ A 4/4 [Skyreach Manta](https://web.archive.org/web/20040711000000/https://gather
 
 [Looming Hoverguard](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard) put the Scimitar back on top of Wood's library, and this time the Dutchman got in there to smack Wood for 6. The Idol attacked again, this time without help from the Scimitar, and traded with Kamiel's fresh Hoverguard. Wood then cast the Scimitar again and passed the turn. Kamiel attacked with the Wolf and the Manta, and bounced the Scimitar back to Wood's hand after he turned it into a creature, dropping the Canadian to 6, and then played [Tel-Jilad Outrider](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Outrider). Wood drew his card, thought for a while, and frowned, scooping his cards up and starting to shuffle for game 2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/sf1_2.jpg)
+![](https://i.ormos.uk/3c/1d/3c1da23453f551670f3a4173a3e15535717cbd7e933f701d31adc8fb8be99710.jpg)
 
 About the time Wood was frowning, Jelger Wiegersma took his game 1 over Joe Derro as well, giving Von Dutch a one game lead in all three matches.
 
@@ -92,7 +92,7 @@ Cornelissen 1 - Wood 1
 
 Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/sf1_3.jpg)
+![](https://i.ormos.uk/c9/dc/c9dc570bd1801b96e811cb714d0ba0f0ce8c4872d997cb015a8d109f18331e60.jpg)
 
 An opening hand of [Pentad Prism](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism), [Crystal Shard](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Shard), [Sylvok Explorer](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer), [Yotian Soldier](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier), [Ouphe Vandals](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ouphe+Vandals), and two [Forest](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s greeted Kamiel this time, while Wood thought long and hard about his hand before choosing to mulligan. The second six were clearly better, and they were off. Kamiel stalled at two land early, but [Sylvok Explorer](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer) helped remedy that a bit, and a turn 3 [Ouphe Vandals](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ouphe+Vandals) hit for two, only to be followed up by a very hefty turn 3 [Tangle Golem](https://web.archive.org/web/20040711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem), eliciting a "wow" and a roll of the eyes from Wood.
 

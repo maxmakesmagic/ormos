@@ -55,7 +55,7 @@ To learn more about the MOCS finalists check out [their profiles](https://web.ar
 
 At the end of the Standard portion of Worlds, there were six undefeated players: Andrew "[Gainsay](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)" Cuneo, David "Goobafish" Caplan, Kyle Stoll, Conley Woods, Jun'ya "SEVERUS" Iyanaga, and Craig Wescoe. Of these six undefeated players, fully half of them (Cuneo, Caplan, and Iyanaga) are also competing in the *Magic Online* Championship, once again demonstrating that mastery of online *Magic* can (and often does) translate into very real success at the game's biggest stage.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs1.jpg)
+![](https://i.ormos.uk/d5/5d/d55dd8c63e6d64dab12f12f65ecdd37f5911b107c6fc3d12ad818e7f9900bf03.jpg)
 
 *The **Magic Online** Championship competitors hard at work.*
 
@@ -85,7 +85,7 @@ David Caplan defeated Florian Pils to move to 3-0 in the MOCS, and 9-0 on the da
 
 Brandon Burton battled his way back to 2-1 with Mono-Red, and Jörg Unfried continued his clumsy-draw-fueled slide as he fell to 0-3.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs2.jpg)
+![](https://i.ormos.uk/e2/85/e2856920f5279a3dd4862d0282498384acbd023674568bb123f0eddbf201fb4d.jpg)
 
 *Brandon Burton, Ricky Sidher, and Jun'ya Iyanaga, masters of digital *Magic**
 

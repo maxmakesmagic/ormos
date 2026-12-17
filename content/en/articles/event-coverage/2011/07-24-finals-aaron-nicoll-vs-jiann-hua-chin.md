@@ -72,7 +72,7 @@ Chin mulliganed for the third time in game three, and this time Nicoll joined hi
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/finals_chin.jpg"></div>&#10;&#10;			<div><i>Jiann Hua Chin looks for an opening, and finds it.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cc/ab/ccabf67d561f8fc6ccc8a49b83fd89d2fad1e187664b7f8f7db2625291383260.jpg"></div>&#10;&#10;			<div><i>Jiann Hua Chin looks for an opening, and finds it.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -88,7 +88,7 @@ Both players began cautiously in the deciding game – Chin's first play a [Spel
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/finals_nicoll.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll is quietly confident he might have this one. I'm lying about the 'quiet' part.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/64/f7/64f74ff4404f73eb29684d436a2b8050e4af5573d5fbd313b1e30f08720ac1fe.jpg"></div>&#10;&#10;			<div><i>Aaron Nicoll is quietly confident he might have this one. I'm lying about the 'quiet' part.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -98,4 +98,4 @@ Chin found another Plains, but an [Oxidda Scrapmelter](https://web.archive.org/w
 
 **Aaron Nicoll defeats Jiann Hua Chin 3-2 to become the 2011 National Champion!**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/ausnats_team.jpg"></div>&#10;&#10;			<div><i>Australia Nationals Team</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/39/85/3985d2e02e3a978afa04c024cf75438d0fa6ccf6bdbd69ce31c7831ada6a8b80.jpg"></div>&#10;&#10;			<div><i>Australia Nationals Team</i></div>&#10;			</td>&#10;		</tr></tbody></table>

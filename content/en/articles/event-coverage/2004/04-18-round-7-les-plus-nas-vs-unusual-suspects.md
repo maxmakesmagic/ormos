@@ -44,7 +44,7 @@ archive_source:
   sha256: 030cb0f224ca0fbeb2ea538889aeffdea29ad7ac8441b0c900ba256edf374cee
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fm6_1.jpg)
+![](https://i.ormos.uk/bb/b0/bbb08035405f58bdaec22a34aad3802f9c7237afa7a207669337e3850bec7f76.jpg)
 
 We sat down with Gab and Reinhard to hand out the first real loss for either of the teams: both haven't had a major point drop so far with Les Plus Nas on 6-0 and Unusual Suspects on 5-0-1.
 
@@ -81,7 +81,7 @@ Reinhard's 4th turn play gave him a Hoverguard Overseer, but Gabriel was not imp
 
 Battlemage was kept small or tapped by Reinhard's Mystic and so the German was able to attack for 6 with his 3/3's; Mystic and Condor. Gab tried to block and kill the Mystic, but Reinhard had [Razor Barrier](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Barrier) to save his tapper. An impressive [Razor Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) got equipped with a [Leonin Bola](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) and Reinhard thought he was in a good shape, only to be disappointed when Gabriel's next play was [Pristine Angel](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/fm6_2.jpg)
+![](https://i.ormos.uk/f2/96/f296849b7ef8881fc02242613b110200c25bf0c3a0ebe1ed9d70328e123db560.jpg)
 
 Reinhard thought long about alpha striking with his team and putting Gabriel to 2 with the help of Roar of the Ka and with Longbow still in play on the [Razor Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem). Eventually he did, but Gabriel had Altars Light for the Longbow and stabilized the board on 1 life. That seemed not too good, but he still had [Leonin Battlemage](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Battlemage) and [Pristine Angel](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) in play and those guys untapped each time he played a spell…
 

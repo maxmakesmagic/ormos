@@ -44,7 +44,7 @@ archive_source:
   sha256: 96d1f40bd12dcfb713c5be4c13d6033bb89531cb4ca035f8a1f58250b270faaa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a959.jpg)
+![](https://i.ormos.uk/f1/c2/f1c22919328e1cdfe34c2daa5d04db1d2b35e2eaa380c172b4072e2b9bc82e28.jpg)
 
 Bookish and earnest, Nobuaki Shikata was quite a contrast to the worldly and relaxed Satoshi "Hatman" Nakamura. Nakamura is one of Japan's graybeards, a player who's been pro from the very beginning. Recently he's been too busy designing games to play them, but he's been known to show up at Grand Prix when they're convenient. Shikata is new blood, but he's already got himself a pair of GP Top 8's.
 

@@ -546,7 +546,7 @@ Sadly, Finkel dismantled him with a consistent Blue-Green deck. Using [Tricks of
 
 My favorite match, and favorite deck was Conley Wood's up against Craig Wescoe's. I'd asked Conley if he was planning of drafting anything wacky. Of course he said, "No. It'll probably just be Blue-Black Control or something." But when I saw him drafting his fifth-pick [Nicol Bolas, Planeswalker](https://web.archive.org/web/20120826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker), I knew I should've been watching him from the start. This deck was a little more than just Blue-Black Control. Woods ended the draft with an oddly shaped [Grixis](https://web.archive.org/web/20120826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis) Control deck that left a couple great white cards in the sideboard.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpbos12/R11%20Conley%20%26%20Wescoe.JPG)
+![](https://i.ormos.uk/08/2e/082e34dc499498fb4c2799a713291f2e179a6e0a63436e3dee7157b3725fd40c.jpg)
 
 *Conley Woods and Craig Wescoe* 
 

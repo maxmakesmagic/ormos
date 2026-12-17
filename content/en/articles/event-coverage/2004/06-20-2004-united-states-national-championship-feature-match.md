@@ -44,7 +44,7 @@ archive_source:
   sha256: c57cf53eaa43405e59530798ea5d7ee8f11d796d019d7e80a60bfa2830273a44
 render_recovery: []
 ---
-![Dave Humphreys](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/qf1_1.jpg)
+![Dave Humphreys](https://i.ormos.uk/86/6c/866c7d82c5c72f9104c9741b51f2f3d41607da90a4ab5e8e0bc3bb6e76c69851.jpg)
 
 Dave Humpherys has added yet another accomplishment to his Magic career, but unfortunately it's likely to end here and now. His Goblin deck is a massive underdog to put up a fight against Ben Zoz's blue-white control, particularly in a five game series with sideboarding. Between Silver Knights, [Pristine Angel](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)s, Exalted Angels, [Worship](https://web.archive.org/web/20040620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) and board clearing effects, the matchup is a nightmare for a red deck.
 
@@ -62,7 +62,7 @@ This time, both players started with full seven card hands. Humpherys played a P
 
 Humpherys- 0 Zoz- 2
 
-![Ben Zoz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/qf1_2.jpg)
+![Ben Zoz](https://i.ormos.uk/30/3c/303c3f7b049db24be02dab27d266540486c3626fc0068e99fd254ea08890cf7b.jpg)
 
 ### Game 3
 

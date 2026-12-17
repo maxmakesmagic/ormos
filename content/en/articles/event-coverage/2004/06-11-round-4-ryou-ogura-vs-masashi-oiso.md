@@ -44,7 +44,7 @@ archive_source:
   sha256: 2ea0cc9264c6bcd5676726075cdcbce218434f9bb341d9370b93ea4c93509554
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm5_1.jpg)
+![](https://i.ormos.uk/11/2f/112f166f46cabfe4bc8de88f57c176dcfc6fdab408d220647d3c34cf19cc4285.jpg)
 
 Masashi Oiso is on a tear, and is showing no signs of slowing down. He made the Top 8 in Extended and Limited Pro Tours this season, and that multi-format skill should suit him well this weekend. Thus far, he's gone a perfect 3-0 in the day's Standard rounds, and is looking to follow up strong in the Limited rounds to set up a run at the Top 8 tomorrow. His opponent this round is Ryou Ogura, who qualified for Nationals by winning the Toukai Regional tournament.
 
@@ -62,7 +62,7 @@ Ogura- 1 Oiso- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm5_2.jpg)
+![](https://i.ormos.uk/b5/14/b514de91952fac3040756315b6c24b0068e5650045b94444d7a645c55e62d2dd.jpg)
 
 Ogura had Thought Courier on turn three, and Oiso played [Chittering Rats](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats). The Courier was activated, Ogura untapped, and played [Vedalken Archmage](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Archmage). Oiso got rid of the Courier with Lose Hope, and the Archmage with Barbed Lighting. Ogura's [Frogmite](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) traded with the Rats, and Oiso played [Goblin War Wagon](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon). Ogura played another Courier, while Oiso attacked with the Wagon and played Cackling Imp. Ogura activated the Courier and ended his turn, taking five damage on Oiso's attack. Oiso played Blasting Station, and Ogura cast Grab the Reigns on Oiso's next attack. In response, Oiso activated Blasting Station to save his Imp. He then played [Goblin Replica](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica), and ended his turn. Magma Jet killed the Imp, but Oiso kept coming, bringing the Wagon back with a Scavenger. Ogura had no answers left, and the game and match were over.
 

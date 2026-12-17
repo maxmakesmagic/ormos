@@ -98,7 +98,7 @@ Among the most popular decks were Astral Slide, Beast Bidding and goblins. All o
 
 Despite a metagame that actively persecuted Astral Slide decks, Osyp Lebedowicz navigated this archetype into the finals, managing some very impressive upsets on the way. The final match was easy by comparison, as he faced his best possible matchup – a goblin deck. 
 
-![](http://www.wizards.com/sideboard/images/ptven03/805.jpg)
+![](https://i.ormos.uk/d6/b1/d6b1a33527ec6c33cc7f3f50531ece28c32cd58f2899d0ebcb56949fdb44eb9b.jpg)
 
 Osyp Lebedowicz made a name for himself at Pro Tour-Osaka, where he placed seventh. A year later, Osyp once again proved his mastery of the Block format with this victory. Osyp is a member of TOGIT-CMU – a conglomerate that has become a major force on the Pro Tour over the last year and a half. The Only Game in Town is a store in Somerville, NJ that has been home to a number of pro players including Eugene Harvey and Gerard Fabiano. TOGIT's co-owner Patrick Sullivan also won a 230-man overnight PTQ held at Pro Tour-Venice.
 
@@ -106,7 +106,7 @@ The other man in the finals was Finland's Tomi “Jelly” Walamies. Well known 
 
 In third place was Jordan Berkowitz, a virtual unknown from United States. He managed to keep at the top of the standings throughout most of the tournament with a very sturdy beasts build. He was ranked number one after Day 1 and easily made his way into the Top 8, but eventually fell to Walamies. In contrast to Berkowitz, the other Top 4 finisher is a true veteran. William “Baby Huey” Jensen added another impressive tournament finish to an already long list. Like Budde and a number of other high profile pros, Jensen played a green-white control deck with huge monsters.
 
-![](http://www.wizards.com/sideboard/images/ptven03/808.jpg)
+![](https://i.ormos.uk/dd/3c/dd3cbedb2e495e5f16a6f63d0bd5b2673cd07207470909ccebdc42639ea8676b.jpg)
 
 Darwin Kastle was the only Your Move Games representative in Top 8 this time, but we had a very solid showing nonetheless, with a total of four players in Top 32. Kastle played The Claw – a red-green deck featuring eleven dragons and capable of summoning an 11/11 monster on turn 4, with a perfect draw. Woe is the tale of teammate Rob Dougherty who played the same deck but ran into SEVEN goblin decks during the seven rounds of Day 1. Even with that being The Claw's worst matchup, Dougherty still managed an impressive-under-the-circumstances 4-3 record, but it was not enough for him to make Day 2. Another teammate, Justin Gary, became the fifteenth **Magic** player to break the $100,000 lifetime winnings mark, thanks to his Top 16 finish.
 
@@ -118,7 +118,7 @@ Notably absent from this tournament was Dave Price. Despite being qualified, he 
 
 ### Venice Team Masters
 
-![](http://www.wizards.com/sideboard/images/ptven03/348.jpg)
+![](https://i.ormos.uk/6c/f9/6cf9ac46f287c236105f55ca6120143bc716ff6d5ae09818c96f102705654f77.jpg)
 
 It is time to brag a little bit. Illuminati – Justin Gary, Zvi Mowshowitz and I – have been within one match win away from the Team Masters our entire career. At Pro Tour-New York, we lost in the Top 4 to Les Plus Class, missing a Masters invite. We were in on rating, but right before Masters, there was a mad rush with all the highly rated teams grabbing a few extra points. We played in a few small tournaments too, but the tournaments did not get processed/reported on time and we had to sit that one out, frustrated. For this current Masters, we played in Grand Prix-New Jersey, where the winning team would qualify, and made finals, but lost to The Jokas. With the Masters program being eliminated as of next year, this was our last chance.
 

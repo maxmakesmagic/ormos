@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm1)
 
   
 [Patrick Chapin  
@@ -66,7 +66,7 @@ Shuhei Nakamura
 Jeremy Neeman  
 (Solar Flare)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
 
   
 [Rich Hoaen  
@@ -91,7 +91,7 @@ Nakamura started strongly with a [Memnite](https://web.archive.org/web/201111170
 
 Neeman was facing the makings of an army. He managed to keep things at a reasonable level with an [Oblivion Ring](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) to isolate the [Vault Skirge](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge), but Nakamura still had two attackers to get through. When he enhanced them significantly with a [Tempered Steel](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel), Neeman looked like he was in trouble. Nakamura dropped him to 10.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm2%20nakamura.jpg)
+![](https://i.ormos.uk/d9/2b/d92b8f6c96f2d409149553406c6e6a5a8e148a772c487664e66c6abe2c58b55d.jpg)
 
 *Shuhei Nakamura's usually all laughs, but when he needs to be, the Hall of Famer can get very serious.* 
 
@@ -105,7 +105,7 @@ Nakamura 0, Neeman 1
 
 Both players opted for better draws in the second game, Nakamura doing so with a giggle and a sigh, to which Neeman smiled back and nodded his agreement. When things began this game, they did so considerably more slowly and deliberately than in the previous game. Nakamura began with a first-turn [Signal Pest](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest), followed by a second-turn [Glint Hawk Idol](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol). A second [Signal Pest](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) animated the statue, and they attacked for three. [Day of Judgment](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) wiped away the two Pests before their patented "double battle cry action" could get started. Nakamura simply animated and attacked on the following turn. Things appeared to get one-sided shortly after that, when [Gideon Jura](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) showed up to bolster Neeman. Nakamura kept things reasonable with a [Vault Skirge](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) and a [Shrine of Loyal Legions](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Loyal+Legions), but the planeswalker was going to provide a serious roadblock in his pursuit of Neeman. Some [Timely Reinforcements](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) provided yet another barrier, and things started to look even grimmer for the recently-inducted, and very respectable-looking, Nakamura. He chipped away at [Gideon](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon) and added a [Signal Pest](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) to his team, hoping for a chance to push through.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm2%20neeman.jpg)
+![](https://i.ormos.uk/04/fc/04fcde936ac399305a2ceaebf2ca2e9a02c42e274994ab282b5ac57ea6b8a6df.jpg)
 
 *Jeremy Neeman whittles away at Nakamura's robots with his Solar Flare deck.*
 

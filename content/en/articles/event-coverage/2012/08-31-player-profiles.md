@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Shouta Yasooka
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/14_yasooka.jpg)
+![](https://i.ormos.uk/ec/cc/eccc5a6b4dedb4c1a872b7da7910e225b766f9b28ef746500029b96747976931.jpg)
 
 **Country**: Japan  
 **Invitation Source**: Top Pro Points, At-Large  
@@ -99,7 +99,7 @@ Yasooka is known for his creative deck-building, and is specifically famous for 
 
 ### Yuuya Watanabe
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/10_watanabe.jpg)
+![](https://i.ormos.uk/6d/fb/6dfb9479fbf66c7dc642638664c42eeafb8d6df3d8c75ff19f1d8caeaadba032.jpg)
 
 **Country**: Japan  
 **Invitation Source**: Top Pro Points, Japan  
@@ -168,7 +168,7 @@ The adoration and respect for Watanabe from the Japanese community is obvious, a
 
 #### Paulo Vitor Damo da Rosa
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/08_darosa.jpg)
+![](https://i.ormos.uk/c4/44/c4441c31f2fcf89358e6aa2a33639549f7a35bb6dc6e7b831e0b6d3a96079e11.jpg)
 
 **Country**: Brazil  
 **Invitation Source**: Top Pro Points, Latin America  
@@ -236,7 +236,7 @@ Paulo Vitor Damo da Rosa is part of Team ChannelFireball, and shows no signs of 
 
 ### Jon Finkel
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/12_finkel.jpg)
+![](https://i.ormos.uk/85/33/853316b76f5245248eb597441692788d40cf5ef308ffb3b4db0df2d5bdbcd185.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: Top Pro Points, At-Large  
@@ -327,7 +327,7 @@ And that isn't likely to change anytime soon.
 
 ### Reid Duke
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/03_reidduke.jpg)
+![](https://i.ormos.uk/ce/93/ce93ce616555d6ef3b9134731087045b078841ed5eca10bbcb50533b1fbe36ee.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: 2011 **Magic Online** Champion  
@@ -364,7 +364,7 @@ Reid now has three Grand Prix Top 8s and a **Magic Online** Championship win und
 
 ### Samuele Estratti
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/04_samueleestratti.jpg)
+![](https://i.ormos.uk/41/60/4160df8e990994fa13d504c8276d7886d8bfb8bd4d0292c36460cc0a52021d89.jpg)
 
 **Country**: Italy  
 **Invitation Source**: Winner, Pro Tour Philadelphia  
@@ -401,7 +401,7 @@ It wasn't, however, Estratti's first dog and pony show. Estratti has represented
 
 ### Alexander Hayne
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/06_hayne.jpg)
+![](https://i.ormos.uk/46/f2/46f2d9c0725aaaaf16426c3f8a8ec4655e1605901bdef1ae7addc170de9823c9.jpg)
 
 **Country**: Canada  
 **Invitation Source**: Winner, Pro Tour *Avacyn Restored*  
@@ -439,7 +439,7 @@ Hayne came equipped with a White-Blue Miracles deck at Pro Tour *Avacyn Restored
 
 ### Jun'ya Iyanaga
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/02_junyaiyanaga.jpg)
+![](https://i.ormos.uk/90/1e/901e1442b91cfa602aebd9a4b0d92577f7a056ba15952ee5d981828ea00562cf.jpg)
 
 **Country**: Japan  
 **Invitation Source**: Winner, 2011 World Championship  
@@ -478,7 +478,7 @@ And, just like at the World Championships in 2011, Iyanaga is ready to make the 
 
 ### Martin Juza
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/09_juza.jpg)
+![](https://i.ormos.uk/32/be/32beaf4042f5c29b82dd3a5c5fbaf8c95bbab588e36eb2a5c204eb8852292271.jpg)
 
 **Country**: Czech Republic  
 **Invitation Source**: Top Pro Points, Europe  
@@ -537,7 +537,7 @@ Juza has cemented his reputation in the game with his tireless travel and except
 
 ### Brian Kibler
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/05_briankibler.jpg)
+![](https://i.ormos.uk/6f/eb/6febd90c29f96b6ed12cd988a1ec641da4fe7da17d9488ee4947aabe96b6d25d.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: Winner, Pro Tour *Dark Ascension*  
@@ -597,7 +597,7 @@ Kibler is also a prolific writer and video streamer, sharing his outsized person
 
 ### Tzu-Ching Kuo
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/11_kuo.jpg)
+![](https://i.ormos.uk/03/af/03afdfc30afbfe1c5dc52d400b4d241fc73c8034005bc79e85f47ef37660b10b.jpg)
 
 **Country**: Chinese Taipei  
 **Invitation Source**: Top Pro Points, Asia Pacific  
@@ -643,7 +643,7 @@ The World *Magic* Cup gave Kuo a chance to finally get recognition for the incre
 
 ### Shuhei Nakamura
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/16_nakamura.jpg)
+![](https://i.ormos.uk/1b/1f/1b1f5ed0e9d2210f9a4f57ecccdb78c9b714903bfe1607db8001ef61d1892fc4.jpg)
 
 **Country**: Japan  
 **Invitation Source**: Top Pro Points, At-Large  
@@ -712,7 +712,7 @@ The one hole remaining in Nakamura's otherwise rarified resume—which includes 
 
 ### David Ochoa
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/15_ochoa.jpg)
+![](https://i.ormos.uk/54/d0/54d0f24e8bb0c60f3cdf70f5c078c80c93397af423225c5592b1be1333de47af.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: Top Pro Points, At-Large  
@@ -745,7 +745,7 @@ So watch out, Evil.
 
 ### Luis Scott-Vargas
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/13_lsv.jpg)
+![](https://i.ormos.uk/95/a6/95a60ee938ec4efad01f2edbbecd21f4c9a25c41e0500360f1d154e9bd973566.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: Top Pro Points, At-Large  
@@ -808,7 +808,7 @@ As a member of Team ChannelFireball, Luis Scott-Vargas is one of the juggernaut 
 
 ### Owen Turtenwald
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/01_owenturtenwald.jpg)
+![](https://i.ormos.uk/a1/8b/a18ba511fba8bef9ba88140aca7dd29761ff6d902b7d00783b58645b33cfb08a.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: 2011 Player of the Year  
@@ -856,7 +856,7 @@ Turtenwald's meteoric rise wasn't the first exposure that the *Magic* playing co
 
 ### Josh Utter-Leyton
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/07_utterleyton.jpg)
+![](https://i.ormos.uk/1d/2c/1d2cb0dc44d9b503dbead2c55dbe8422522cc6a62113d35bded22a8d6da9b165.jpg)
 
 **Country**: United States of America  
 **Invitation Source**: Top Pro Points, North America  

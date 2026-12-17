@@ -53,7 +53,7 @@ render_recovery:
 ---
 This is it. Eighteen rounds. Three formats. Weeks of preparation. Everything crystallized into this one match. Best of five games, winner take all.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a454.jpg)
+![](https://i.ormos.uk/e9/a2/e9a262a5afa9a4e7564d2c752f1526966d1f9eb47c7892d610719871fa57a08d.jpg)
 
 It'll be a doozy, too. The dreaded Wake mirror. A war of attrition of card-drawing and mana. Both these two know their way around it. Daniel Zink bested Jeroen Remie in the quarters, and Okamoto got the better of Nieminen in the semis. It's been a tough haul. Never mind that these two players have been working their hardest mental game all weekend, and have spent the day under the hot stage lights, they've got to dig deep and come up with the concentration to pull out just one more win.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 272ac4c5a515707798ade5fae6c1a1cedd93ee6cf3547aff9f16c25870bfaa6e
 render_recovery: []
 ---
-Neither of the two American players in this quarterfinal match felt they had an overwhelming advantage. Mark Herberholz played about 30 practice games on Saturday night and felt that at best he had a 55/45 advantage. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_osypherberholz.jpg)*Two of America's finest battled in the quarterfinals*
+Neither of the two American players in this quarterfinal match felt they had an overwhelming advantage. Mark Herberholz played about 30 practice games on Saturday night and felt that at best he had a 55/45 advantage. ![](https://i.ormos.uk/bf/18/bf18c3f86b38cf4aa1451272c07980649e8db8205ff7867eb5e04a4729ba0277.jpg)*Two of America's finest battled in the quarterfinals*
 
 "I think this matchup is really draw dependant," explained Herberholz. "So it basically is just based on luck but on the upside I am a pretty lucky guy."
 
@@ -87,7 +87,7 @@ OUT: 1 [Compulsive Research](https://web.archive.org/web/20060305000000/https://
 
 "That was a pretty absurd mulligan," admitted Herberholz as he also swapped five cards:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_osyp.jpg)*All of the humor drained out of Osyp's face after falling behind*
+![](https://i.ormos.uk/17/89/1789c0028b08183e00cb7e52b37d99defbdb07103766bda31182a97bd84f44b6.jpg)*All of the humor drained out of Osyp's face after falling behind*
 
 IN: 1 [Flames of the Blood Hand](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand)  
  2 Tin-Street Hooligan  

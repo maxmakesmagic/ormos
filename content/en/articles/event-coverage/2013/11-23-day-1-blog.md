@@ -128,7 +128,7 @@ Easy or no, *Theros* brings some interesting wrinkles to building in the Team Li
 
 "I am pretty sure that another thing that you really need to keep an eye on is the number and strength of your cards with only a single colored mana in the cost. These cards are going to drive what you're able to build," he told me. "This is especially true for the red cards. You usually want to stay away from the red cards if you can, but it's hard to divide things up well in Team Limited without using them. If they are strong, like many [Lightning Strike](https://web.archive.org/web/20131123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Strike)s, you have a much better chance than the other pools might have. Oh, yeah, you've also got to make sure that each of your decks has things to do on turn two. We learned a bunch about that yesterday. We built a few decks that looked amazing, but they lacked two drops. They got crushed over and over again."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_nakasyu.jpg)
+![](https://i.ormos.uk/5d/5f/5d5f59a9b6918e0e72614aa5962e8b682cdceb0c4db8ed276dc14cfbcf9fa39e.jpg)
 
   
 *Shuhei Nakamura, Martin Juza, and Yuuya Watanabe* 
@@ -198,7 +198,7 @@ That was eight years ago. Just because times have changed and teams have changed
 
 Shuhei Nakamura/ Yuuya Watanabe/ Martin Juza:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/team_nakasyu.jpg)
+![](https://i.ormos.uk/5d/5f/5d5f59a9b6918e0e72614aa5962e8b682cdceb0c4db8ed276dc14cfbcf9fa39e.jpg)
 
  
 

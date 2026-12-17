@@ -44,7 +44,7 @@ archive_source:
   sha256: 36eb7ffe2edeaa2ebc13490c0f4dd3f572e972babe0371451dae1f247d28830f
 render_recovery: []
 ---
-One of the best parts about competing on Sunday is that the day's rounds didn't begin until 11, which means the players here had the best shot yet at sleep coming into this morning, if they wanted it. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_bracht.jpg)*Max Bracht's first Pro Tour Top 8 started against a Level 6 mage*
+One of the best parts about competing on Sunday is that the day's rounds didn't begin until 11, which means the players here had the best shot yet at sleep coming into this morning, if they wanted it. ![](https://i.ormos.uk/6c/19/6c19e48e4f83054a15e08dbece5ac0f77a72d81fc03eb4d79f437b7c8e596a8b.jpg)*Max Bracht's first Pro Tour Top 8 started against a Level 6 mage*
 
 Well, okay, that's actually not a big deal for the players. I *suppose* competing for loads of cash and the chance at a champion's title *may* be on their mind more than how much bonus sleep they got.
 
@@ -56,7 +56,7 @@ There we go. Scott 1, Intro 0. (Though the fact that most of us were at a bar on
 
 Which brings us to the matchup about to unfold before me and thousands of webcast watchers around the world. This one pits Olivier Ruel's aggressive Orzhov deck ("aggrorzhov" anyone? Anyone?) against Maximilian Bracht's [Heartbeat of Spring](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) combo deck.
 
-![Heartbeat of Spring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartbeat+of+Spring)
+![Heartbeat of Spring](https://i.ormos.uk/dc/7e/dc7e31f644fa5aaa9355bef448e870783e0f64f69898ed381752f2c22d7d49c7.jpg)
 
 From this point on it's single-elim, so it's win or go draft with the audience from here on out. These players have actually faced each other once already in this event: Bracht swept Olivier 2-0, though Olivier points out that he had to mulligan to five in one game, and six in the other.
 
@@ -68,7 +68,7 @@ As the players shuffled up and checked for mulligans we chatted a bit about the 
 
 For the first game it would be Olivier on the play, but it was Bracht with the first non-land card on the table: [Sensei's Divining Top](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). Olivier had his own card advantage engine for turn two, playing out Bob Maher's Magic Invitational card, [Dark Confidant](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant), followed by a second copy of Bob after taking three from Bob 1 when it revealed Teysa. Bracht chuckled: "Maybe I don't have to do anything for the win!"
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 Bracht continued developing his mana a land and a [Sakura-Tribe Elder](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder). Olivier revealed Paladin *en*-Vec and [Castigate](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate), taking five and swinging with both. He joked with his opponent, "If you take them both and attack me back with the elder to try and race me I will definitely respect you." It was a joke, but Bracht went for a closely related strategy, blocking a Bob and sacking his Elder for a new land *before* damage was on the stack, keeping both Bob's in play, clearly committing himself to the plan of going straight for the French player's life total. Bracht got his fourth land, dropped to 16, and was hit by [Castigate](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate), revealing a healthy hand of [Island](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Recollect](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect), [Early Harvest](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest), [Invoke the Firemind](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invoke+the+Firemind), [Drift of Phantasms](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms). [Early Harvest](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) left the game, the Top continued to spin, and for his own turn Bracht went with land 5, [Recollect](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect) and replay the Elder.
 
@@ -114,7 +114,7 @@ Olivier 1, Bracht 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_ruel.jpg)*You're not surprising anyone, Olivier*
+![](https://i.ormos.uk/27/dc/27dc1eaa7c2bd4fa847fa0960c93aec5078d3e75e3823419690bc650e9fcbb1c.jpg)*You're not surprising anyone, Olivier*
 
 This one started with Top for Bracht too.
 
@@ -140,7 +140,7 @@ For this one Bracht deliberately spread out his opening 7 in a smiley face.
 
 For Game 4, it was Rusalka against just an [Island](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), no Top this time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_brachtruel.jpg)*Olivier had to win the next two to advance*
+![](https://i.ormos.uk/ed/e7/ede7aaf4f721fb57bdf880d2d6cec00aa84c20c9d5465172b4105f01941b9f20.jpg)*Olivier had to win the next two to advance*
 
 "Oh!"
 
@@ -172,7 +172,7 @@ Things looked scary when Heartbeat came out and Drift transmuted for Reach, with
 
 The German player agonized terribly on this one, and it was clear as day he'd been all set if he'd just had the chance. With a Top in play, he had the option to move things around a bit to keep a card, if he needed it. Bracht took the longest turn of the match trying to figure out the best move for this decision. He ended up Topping, sending Reach and Heartbeat to the yard, but then [Castigate](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) came in too, a wrecking ball that stole the [Early Harvest](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest), Bracht's last card, as the German player's shoulders slumped about three inches. Now he was down to just whatever lay under his Top on the top of his deck. Almost an afterthought, with his final two mana, Olivier's Shinobi picked up the Jitte.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/qf_brachtruelend.jpg)*And more than two hours after they started, Ruel advanced to the semis*
+![](https://i.ormos.uk/0d/dd/0ddd742dc14e68bb62997fabbea4adf27b239a589e9db3bf93008c70d806281f.jpg)*And more than two hours after they started, Ruel advanced to the semis*
 
 Draw, play Top, go. In comes the Shinobi, joined by a Ghost Council, putting the life at 13-17 in favor of Olivier.
 

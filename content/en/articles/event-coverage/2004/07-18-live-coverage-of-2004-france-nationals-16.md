@@ -48,7 +48,7 @@ Both of these competitors are playing Red, but their decks qre very different. N
 
 ### Game 1
 
-![Stone Rain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Rain)
+![Stone Rain](https://i.ormos.uk/2c/c7/2cc760f259a60b408d21b0cf9ba2ad8d65bb9b79468f0609d2222ea7cfc57d57.jpg)
 
 Peset had to send back a land-light opening hand, but kept his six-card hand. He opened with a [Bloodstained Mire](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire) and a [Polluted Delta](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta), neatly avoiding Nassif's land destruction. His third turn gave him a [Goblin Warchief](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief). Gabriel had a Bolt in hand but decided not to cast it as he also had [Pyroclasm](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) and wanted to gain some further advantage. He [Stone Rain](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain)ed one of Peset's [Mountain](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. Alexandre played a second Warchief and knocked Gab to 14 before they both fell to the [Pyroclasm](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm).
 

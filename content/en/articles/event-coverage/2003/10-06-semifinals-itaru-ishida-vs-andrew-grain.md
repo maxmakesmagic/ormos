@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Itaru Ishida The only non-Australian member of the top 8, having snuck in by the most slender of margins on resistance, has progressed to the final 4 and now plays Melbourne's Andrew Grain. Ishida has drafted a removal-heavy red/black, and must face Grain's red/white monstrosity.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/935.jpg)
+![](https://i.ormos.uk/89/4c/894c6236542442eb7012407d98614b7d4fa625e6fa1f166b5989b88c4b5353c5.jpg)
 
 ### Game One
 
@@ -66,7 +66,7 @@ Both players start out with second turn Myrs, the new standard on limited play (
 
 Ishida took the offensive to Grain with a [Hematite Golem](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem), putting grain down to 13 within the next 2 turns, with Grain unwilling to block with his unequipped [Skyhunter Cub](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) or his [Auriok Steelshaper](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Steelshaper). Trying to compound the pressure for Grain, Ishida cast a [Goblin Replica](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica), which was picked off by a [Pyrite Spellbomb](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) the following turn before the mana was open for it's use.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/911.jpg)
+![](https://i.ormos.uk/55/d2/55d22fa0c448831ed4b2735f34bc93a6ba2068339d1b44e00a1d27f1c621277f.jpg)
 
 The cub scored 2 for Grain, but fell to a [Terror](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) when an attempt to equip it with a [Leonin Scimitar](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) (searched for by a [Taj-Nar Swordsmith](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taj-Nar+Swordsmith)). All was not lost as the defenses held with a [Banshee's Blade](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade) and an [Ogre Leadfoot](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot) coming into to hold the fort. A nominal offense could not be offered however as Ishida's [Krark Clan Grunt](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark+Clan+Grunt) was there to threaten to take down any attacker with first strike.
 

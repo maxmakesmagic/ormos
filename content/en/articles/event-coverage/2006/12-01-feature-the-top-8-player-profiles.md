@@ -44,7 +44,7 @@ archive_source:
   sha256: db0cf1ba548a5fd8f0397a8c3dc1ef0d5288cea087bc7b291b99b20cd5c76226
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8banner.jpg)
+![](https://i.ormos.uk/91/ee/91ee9c979d35416c6cf9eb14949e99e35acdfcc5aa7ef83d85b81d4d7b378149.jpg)
 
 Only something as huge as the Magic World Championships could handle a Top 8 with this many storylines. Friday's six rounds of Extended brought the individual Swiss to a close, giving us a Top 8 full of champions.
 
@@ -54,7 +54,7 @@ From there the story shifts to the man who has been at the top of the standings 
 
 Also angling for that award is Portugal's Tiago Chan, making his second Top 8 this season thanks to the Standard format. Joining him from Portugal is National Team member Paulo Carvalho, playing in his first Pro Tour event. Rounding out the Top 8 is another first-timer, Nick Lovett - who also happens to be a member of the Welsh National Team.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_mori.jpg)
+![](https://i.ormos.uk/1f/da/1fdad27ceb636d0398f8cd3bf7db85b7a28b75dd5a4dcceadbbf57eccf916dde.jpg)
 
 ### Katsuhiro Mori
 
@@ -114,7 +114,7 @@ Also angling for that award is Portugal's Tiago Chan, making his second Top 8 th
 Vs. Other National Team Members: 5-1-2  
  Vs. Top 8 Members: 0-1-2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_mihara.jpg)
+![](https://i.ormos.uk/e4/a4/e4a43318e696ea5104f868c0f793bd8b6d6aeb132e03fe88948efe8e2dca60a1.jpg)
 
 ### Makihito Mihara
 
@@ -178,7 +178,7 @@ Vs. Other National Team Members: 5-1-2
 
 Vs. Top 8 Members: 1-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_nassif.jpg)
+![](https://i.ormos.uk/c3/8e/c38eb264455eb6554f23af912074d26597d661b7d372b61e38cb8cee81be735a.jpg)
 
 ### Gabriel Nassif
 
@@ -242,7 +242,7 @@ I played a lot of drafts on **Magic** *Online*. Mark Herberholz, Rich Hoaen, and
 
 Vs. Top 8 Members: 0-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_lovett.jpg)
+![](https://i.ormos.uk/88/2d/882d5c62a72a5424409418846c9533f9c49a4b440193e5198225a35f5df3ff76.jpg)
 
 ### Nick Lovett
 
@@ -308,7 +308,7 @@ Vs. Top 8 Members: 0-0
 Vs. Other National Team Members: 5-2-1  
  Vs. Top 8 Members: 0-1-2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_chan.jpg)
+![](https://i.ormos.uk/cb/fd/cbfd7ea347cea46c92e0cc1a47e7413c133f57a3580bfb6793b29653db4efd04.jpg)
 
 ### Tiago Chan
 
@@ -372,7 +372,7 @@ Vs. Other National Team Members: 5-2-1
 
 Vs. Top 8 Members: 4-0-2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_carvalho.jpg)
+![](https://i.ormos.uk/b7/f2/b7f246fa24d6cdff8ba5a4001dcf0492e1ffcf6863d541b1e0fc7fc07e88bc42.jpg)
 
 ### Paulo Carvalho
 
@@ -435,7 +435,7 @@ Vs. Top 8 Members: 4-0-2
 Vs. Other National Team Members: 7-2  
  Vs. Top 8 Members: 0-1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_paulovitor.jpg)
+![](https://i.ormos.uk/78/25/782585b3d7f471bdc9d08881a33e790b92c8ffebcb8c8ce2311768f07f8cbff4.jpg)
 
 ### Paulo Vitor Damo da Rosa
 
@@ -499,7 +499,7 @@ Vs. Other National Team Members: 7-2
 Vs. Other National Team Members: 6-0-1  
  Vs. Top 8 Members: 2-2-2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/top8_ogura.jpg)
+![](https://i.ormos.uk/52/71/527137b8220e7b529bb931434557396f08bd01c149b6a02e184717bdb26e3902.jpg)
 
 ### Ryo Ogura
 

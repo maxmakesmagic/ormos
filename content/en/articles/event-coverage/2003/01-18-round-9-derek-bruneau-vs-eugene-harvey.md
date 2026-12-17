@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a804.jpg)Read about Eugene's draft [here](/en/articles/event-coverage/2003/01-18-draft-3-eugene-harvey).
+![](https://i.ormos.uk/f6/e2/f6e224d5033b020c5cdd7f2586598c7201916866d1503f291274caea416b333d.jpg)Read about Eugene's draft [here](/en/articles/event-coverage/2003/01-18-draft-3-eugene-harvey).
 
 Going in to Round 9, only two players were 8-0: US Champion Eugene Harvey, and first-time PT'er Derek Bruneau. Harvey needs no introduction. Bruneua, 30, lives in Boston but rarely gets a chance to play with any of the city's other PT regulars. Instead he does a ton of drafting on Magic Online, and the skills he's honed in the digital world have translated into instant success professionally.
 
@@ -63,7 +63,7 @@ Bruneau mullinganed twice to start the match but added that he couldn't complain
 
 Bruneau's five-card hand gave him three lands, but nothing to play on the first few turns. Harvey, ever lucky, played forest-swamp-plains on the first three turns and dropped a [Wirewood Savage](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). Bruneau went to the air with a pair of [Screeching Buzzard](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard)s, while Harvey put out a [Birchlore Rangers](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers) and a facedown creature.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a810.jpg)
+![](https://i.ormos.uk/5a/8f/5a8f8f890fafbfa4a789c11c03cace68ca7d6514f34f04119b7d270acc6ec545.jpg)
 
 The key moment in the game came when Harvey sent the face-down 2/2 in, and then used the Rangers' ability to morph it into its true form: [Silent Specter](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter). A savaging ensued, especially when [Tribal Unity](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity) allowed the Specter to survive being double blocked by two Buzzards.
 
@@ -79,7 +79,7 @@ Harvey 1 – Bruneau 1
 
 Harvey breathed a sigh of relief when it was evident Bruneau had no turn-2 play. With no [Sparksmith](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) in sight, he played out a [Wirewood Savage](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage). Bruneau [Swat](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat)ted it, but Eugene had a replacement one, plus [Improvised Armor](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Improvised+Armor) to suit it up.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a805.jpg)
+![](https://i.ormos.uk/20/06/20064fc5ef3c7b09f72823706806815d7e1aa301bca15114fbbfb9bee9ef6862.jpg)
 
 Bruneau deployed his standard air force of two [Screeching Buzzard](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Buzzard)s (he had 3 in his deck), and the race was on. But Harvey had his own little racer, [Mobilization](https://web.archive.org/web/20030118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mobilization) with six land in play.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 1a0bd8f56762bebbddd56afa9e4c621fe42f300b8cdcfe1437743fe5dbcf66bd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/dr3.jpg)
+![](https://i.ormos.uk/50/8f/508f673c4a7a888a169a619d29988c2f2cdfa20cb7c4723cdca9d7718957bf53.jpg)
 
 Osyp has had most of his success in Constructed Pro Tours- in fact, both times he played on Sunday (one time he won it all), the format was block constructed. Today, he's on his way to proving that he can get it done in draft too, as he swept his first pod for a perfect 3-0 record. His second table was filled with other undefeated players, including Yann Hamon and Mario Pascoli.
 

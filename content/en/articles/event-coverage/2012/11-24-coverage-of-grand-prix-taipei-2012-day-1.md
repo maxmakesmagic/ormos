@@ -989,9 +989,9 @@ The year was 1998. A "measly" 194 players participated in the first Grand Prix e
 
 <table><tbody><tr><td>Grand Prix Taipei 1998 Top 8</td>&#10;		</tr><tr><td>1) Kenichi Fujita</td>&#10;		</tr><tr><td>2) Iwao Takemasa</td>&#10;		</tr><tr><td>3) Tobey Tamber</td>&#10;		</tr><tr><td>4) Itaru Ishida</td>&#10;		</tr><tr><td>5) Teddy Ng</td>&#10;		</tr><tr><td>6) Kai Cheong Tang</td>&#10;		</tr><tr><td>7) Alex Shvartsman</td>&#10;		</tr><tr><td>8) Miller Tsai</td>&#10;		</tr></tbody></table>
 
-![Illusions of Grandeur](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusions+of+Grandeur)
+![Illusions of Grandeur](https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg)
 
-![Donate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)
+![Donate](https://i.ormos.uk/12/64/12646ac80c4d0b102703a1287247c6abbf3e5cf15512759d8cad05f9f767aa2f.jpg)
 
 One year later, Itaru Ishida, Alex Shvartsman and Tobey Tamber (the first Taiwanese player to win a Grand Prix) broke into the Top 8 once again, reasserting the world of their dominance in the region. It would also mark the start of Kuo Tzu Ching's glorious career, as he broke into his first Grand Prix Top 8, trying to keep the trophy on local soil, along with fellow countrymen Jim Jen and Lucifar Sun. In the end, it was Tadayoshi Komiya who emerged victorious with his Necro- [Donate](https://web.archive.org/web/20121124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) combo deck, one of the most powerful and iconic masterpieces in the world of Extended Constructed.
 

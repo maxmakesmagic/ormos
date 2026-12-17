@@ -261,7 +261,7 @@ Additionally, there's one nifty trick involving [Fireball](https://web.archive.o
 
  
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
 ![Illusionary Servant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illusionary+Servant)
 

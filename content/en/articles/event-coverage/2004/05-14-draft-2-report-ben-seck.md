@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Ben Seck](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/dr4_1.jpg)
+![Ben Seck](https://i.ormos.uk/bc/2d/bc2d5a6a444f237ffef5630487a08838ee9a3fab4efcdbfc0d38458cefefaa36.jpg)
 
 Australian Ben Seck, his continent's best player, made the Top 8 of last year's booster draft PT. The year since was not particularly kind to him, and he had to qualify for this event via a PTQ. He spent the previous two days at E3 hanging out with the participants in the Magic Invitational discussing strategy and seems quite well prepared for another run at the top.
 

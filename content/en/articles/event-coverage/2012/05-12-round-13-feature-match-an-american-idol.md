@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
 
   
 [Shahar Shenhar  
@@ -66,7 +66,7 @@ Jon Finkel
 Naoki Shimizu  
 (Wolves and Angels)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
 
   
 [Josh Cho  
@@ -83,7 +83,7 @@ There's just something about him that is refreshing. First, he's a good player. 
 
 He was absolutely giddy as he approached the table for his Feature Match. The first to arrive at the table, he smiled and told me, "I am happy! I get to play against Jon Finkel!" This is not a statement you hear very often. Or, like ever. I laughed a little and asked him why? "Because I have only ever seen him in magazines! Now I get to play him, and right over there is Kai, too," he said, indicating the Feature Match next door between Kai Budde and Tomek Pedrakowski. He was all smiles as Finkel approached the table, eager to introduce himself and shake Finkel's hand. Finkel smiled and the two of them sat down and began to chat about how the draft had gone for them.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r13_finkel_vs_shimizu.jpg)
+![](https://i.ormos.uk/cd/21/cd211a73cf824eef2e1723a9ed71d3b6f0106ebb26f51d5365a8dd8c8a1cdf0e.jpg)
 
 *Naoki Shimizu is one of the few players in this tournament hall that is excited to play against Jon Finkel.* 
 
@@ -95,7 +95,7 @@ Shimizu was forced to mulligan his opening hand, relying on his six card follow-
 
 Shimizu is thoughtful by nature, though, and not one to get rattled easily. He calmly stuck his Pilgrim in front of the rampaging clergyman and used a [Restoration Angel](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) to keep it alive. He dropped to 9 from Saint Traft's Angel. After untapping, Shimizu made a [Wolfir Silverheart](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), forming a Wolfir/Angel tag team. This slowed Finkel down a bit. Dungeon Geists made things a bit more interesting, locking down the [Restoration Angel](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel), but it still didn't allow Finkel through. In fact, it didn't have a lasting impact at all as Shimizu used a [Brimstone Volley](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) to finish it off after attacking Finkel for 8 with his Silverheart. Life totals stood 12-9 in favor of Finkel, but the Hall of Famer didn't have much other than his giant Geist on the board. He attacked with it on the next turn, but Shimizu simply threw his Pilgrim in the way.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r13_finkel.jpg)
+![](https://i.ormos.uk/fd/f9/fdf98aedb2396566054db79669679534df140d0f1c0d588f8c39181efeda6437.jpg)
 
 *Finkel's Geists can really put someone under pressure, as Shimizu is learning.* 
 
@@ -107,7 +107,7 @@ Jon Finkel 1, Naoki Shimizu 0
 
 Both players kept their opening draws for the second game of the match. Shimizu's deck provided him no first-turn play, while Finkel had the traditional Avacyn Pilgrim. Shimizu wasn't without some acceleration of his own, though, and a [Scorned Villager](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorned+Villager) came down on the second turn, quickly transforming as Shimizu skipped his next turn. Unfortunately for him, Finkel's draw unfolded much as his previous one had. [Geist of Saint Traft](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) came down on Finkel's second turn, and it got suited up for a [Spectral Flight](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Flight) on the turn after. Shimizu quickly found himself at 12 and facing down a quick death.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r13_shimizu.jpg)
+![](https://i.ormos.uk/18/18/18180744ae652b9e16b5cff0caa1763bb50e1b2d5ab2fe903c8f451f9249eaf5.jpg)
 
 *Shimizu attempts to fight back against Finkel's speedy start.* 
 

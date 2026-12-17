@@ -62,7 +62,7 @@ At this point the judge came over and asked the two to write their names down on
 
 Osyp shook his head. "There could be less. We might kick Ravitz off."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm1_1.jpg)*The roommates battled in Round One.*
+![](https://i.ormos.uk/6e/59/6e59730addc61a48a8536972ac86b0d9285e7d0bb922bc96cdb7ae3d7370eea8.jpg)*The roommates battled in Round One.*
 
 ### Game 1
 
@@ -72,7 +72,7 @@ Eugene opened with [Child of Thorns](https://web.archive.org/web/20050708000000/
 
 "You've got to be \[fricking\] kidding me you slow-rolling piece of \[…cardboard\]," muttered Osyp.
 
-![Shinen of Life's Roar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinen+of+Life%27s+Roar)
+![Shinen of Life's Roar](https://i.ormos.uk/1d/3a/1d3a7aa3bf48976067ef742fb22f1662b095c2ed6529984688bdd7189d09c8f3.jpg)
 
 Eugene, obviously used to his antics, shrugged and reiterated, "Go."
 
@@ -89,7 +89,7 @@ Eugene Harvey 1, Oscar Lebowitz of "7" Kings 0
 
 Osyp sided in two [Rending Vines](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Vines) for the Jitte and a [Traproot Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traproot+Kami) for the green mirror.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm1_2.jpg)*Eugene puts on his best 'putting up with Osyp' face.*
+![](https://i.ormos.uk/17/2d/172d0cc1cdce21d47362581181cc1ff1b2a17bc21acb913aec73d14d34a45513.jpg)*Eugene puts on his best 'putting up with Osyp' face.*
 
 "Exactly how I wanted to start my Pro Tour…playing against a friend, and he has a Jitte. Well, at least I've got a split."
 

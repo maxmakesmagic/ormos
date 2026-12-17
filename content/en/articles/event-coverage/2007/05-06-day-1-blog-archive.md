@@ -89,7 +89,7 @@ render_recovery: []
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/crowd.jpg)*Rich Hoean's camoflage proves ineffectual*
+![](https://i.ormos.uk/7d/d0/7dd0323664cccb3bcec60ffa5582278926d3786d75e61d7a4d7b562c7205855e.jpg)*Rich Hoean's camoflage proves ineffectual*
 
 When I first get to the venue of an event, there are a few things I'm looking to check out. The first thing I want to know is where the caffeinated beverages can be found, but right as soon as that kicks in, I'm on a crazy Pro hunt. You can't have a game without players, and there are always plenty of great players at every Grand Prix.
 
@@ -97,14 +97,14 @@ Some can be tricky to spot. Your Kenji Tsumura's of this world are a little too 
 
 Limited powerhouse Rich Hoaen rocked up to Grand Prix Stockholm with a new shocking blue haircut which quickly spawned the 'Where's Waldo'-esque game of 'Where's Richie?'. Suffice to say that after the difficult decisions of deckbuilding with *Future Sight* in the mix, this game is quite a lot easier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/hoen.jpg)*Rich was feeling a little blue about his deck.*  
+![](https://i.ormos.uk/26/d1/26d1e0e4067353b123ee3d16b60d430464f731016b9acff41743c1ff0cc412e5.jpg)*Rich was feeling a little blue about his deck.*  
 
 ## Saturday, May 5: 10:33 a.m. - Picture This
 
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/artist.jpg)
+![](https://i.ormos.uk/43/5b/435bcce6efe5bbe7f9ddaa7ab6ebe1632f5d7fad5f627bd91996f1f110289f21.jpg)
 
 There can be a fair amount of down-time at Grand Prix's between rounds, particularly in limited events where you have some matches quickly being decided by one player's mana issues. Fortunately there is plenty to do at most venues, and for those who came prepared, there is the opportunity to get their cards signed by the artist.
 
@@ -119,7 +119,7 @@ Alan Pollock has been signing cards all morning, from Snapbacks and Sudden Spoil
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r1flaaten.jpg)*Christian Flaaten*
+![](https://i.ormos.uk/7b/a9/7ba92acbad810768503f2f0801f37ff71254f5b1f3cf7da673b7f4813c7fd8e4.jpg)*Christian Flaaten*
 
 While round 4 is where we see the big swathe of Pros coming off their 3 bye morning break, there are a few who have snuck in a round early. Christian Flaaten, the bridesmaid from both Worlds last year and Yokohama two weeks ago is just one such player.
 
@@ -153,7 +153,7 @@ Christian Flaaten 1 - 0 Daniel Kramer
 
 After a mammoth Game 1, there was quite a bit of pressure on Kramer to fight back quickly in the second. He had an early [Amrou Scout](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout), a [Fatal Attraction](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Attraction) to kill a [Looter il-Kor](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor), and an [Uktabi Drake](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake) early, smashing into the red zone at every opportunity. There was even a [Mana Tithe](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Tithe) to stop Flaaten's [Serrated Arrows](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r1kramer.jpg)*Daniel Kramer*
+![](https://i.ormos.uk/69/81/69816266155605d2f92fb70dcc51ff5694a7d611e560d9340d8e1617b05f1368.jpg)*Daniel Kramer*
 
 In no time Christian was on 10 life. He had to hold back a morph who had been trying to race, as all of a sudden he really needed to block. Even this though was trumped by [Stonecloaker](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonecloaker) protecting [Amrou Scout](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout). Flaaten killed the 3/2 Gargoyle with [Shaper Parasite](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaper+Parasite), and played a [Magus of the Disk](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk). [Uktabi Drake](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Drake) was the only creature for Kramer, but it didn't have too much work to do.
 
@@ -172,7 +172,7 @@ Christian Flaaten wins 2 -1!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r4siron.jpg)*Geoffrey Siron*
+![](https://i.ormos.uk/e1/ba/e1ba03be0da5cbaea3be4b23294d7513ab4a2af7d8ea983a4da8a2adcc3d3fa0.jpg)*Geoffrey Siron*
 
 When the byes all finish up at Grand Prix's all of a sudden there is a rush of Pros at the top of the standings. As such, finding a good feature match is not too tough.
 
@@ -208,7 +208,7 @@ Siron played a morph and [Corpulent Corpse](https://web.archive.org/web/20070506
 
 Olle Rade 1 - 1 Geoffrey Siron
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r4rade.jpg)*Olle Rade*
+![](https://i.ormos.uk/b6/b2/b6b23cd58581d5e12a49977c32cbab4349ab69e3b10b19f6fd7c2208177a1aa6.jpg)*Olle Rade*
 
 Olle let off with a morph on turn three, which was hit by [Orcish Cannonade](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Cannonade) before it could hit the red zone. Unfortunately for Siron, that morph was [Gathan Raiders](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders), who survived to smash into the red zone for three the following turn. The fact that the Cannonade was cast off [Grove of the Burnwillows](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) only served to compound the gap in life totals. [Tolarian Sentinel](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) joined the party for Olle, who after being the control in game 1 was looking to win as the beatdown for the decider. Geoffrey flashed out [Sulfur Elemental](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental) to block [Gathan Raiders](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gathan+Raiders), only for them to be returned by [Whitemane Lion](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whitemane+Lion) with damage on the stack, and replayed by and unrelenting Olle.
 
@@ -225,7 +225,7 @@ Olle Rade 2 - 1 Geoffrey Siron
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r4Cornellison.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/23/28/23283c8549d6eb77e375246cf73c9ae56eb2a5349ef9725e39df61e49bfa0be7.jpg)*Kamiel Cornelissen*
 
 Raphael Levy lived in Gothenburg in Sweded for some time, but it was not until moving back to Toulouse that he found himself having his best year in **Magic** ever. Taking a step up after making the Hall of Fame is some achievement, but with back to back GP wins, and a top 8 showing in Yokohama, Levy leads the Player of the Year race, and sits undefeated thus far here in Sweden on the weekend.
 
@@ -254,7 +254,7 @@ It looked a little late though when Kamiel unmorphed [Coral Trickster](https://w
 
 In his upkeep, Raph's [Fatal Attraction](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Attraction) killed off Baru, but the damage was done. He played a [Venser's Sliver](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%27s+Sliver), and passed, very much on the defensive. For now the ground was stalled, with the only deciding factor being the 10 point life buffer that Cornelissen held over his opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r4levy.jpg)*Raphael Levy*
+![](https://i.ormos.uk/46/a6/46a6cc6cab0d11a56e543c4161899da211561404525cf333b9dc47587fe8b343.jpg)*Raphael Levy*
 
 When Raph attacked with [Chronosavant](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant), Kamiel thought a little and chose not to block. His buffer was halved. Levy then used [Conflagrate](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) to kill off [Herd Gnarr](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Herd+Gnarr) and the [Coral Trickster](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster). The following turn, Kamiel had an [Uthden Troll](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uthden+Troll) with which to block, but it could only regenerate once, so the flashed back [Conflagrate](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) was enough to take it out of the game.
 
@@ -271,7 +271,7 @@ Kamiel Cornelissen wins 2-0!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r6Maaten.jpg)*Rogier Maaten*
+![](https://i.ormos.uk/3e/d0/3ed0298242a9f7d814f6ac3d55e7d722f978f94a3783834e4268368384ff6ecf.jpg)*Rogier Maaten*
 
 Round 6 saw an interesting feature match, with Richard Hoaen, trying to blend in with the tablecloth in the feature match area thanks to all the blue he's sporting (making a mockery of our 'Where's Richie' game), playing against Rogier Maaten, whose deck is one of the most interesting around today.
 
@@ -289,7 +289,7 @@ Digging for answers, Maaten unmorphed [Fathom Seer](https://web.archive.org/web/
 
 It was then time for Rich to make and reveal some morphs. He had a [Fathom Seer](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer) of his own, and a scary looking [Maelstrom Djinn](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Djinn), who threatened to be a double Lava Axe unless Rogier could find one of only a few feasible removal spells to deal with it. The big flyer would be tough to kill with damage, and horrible to bounce.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r6Hoaen.jpg)*Richard Hoaen*
+![](https://i.ormos.uk/73/4e/734e69cdff7da3d4f050c414955a5c130aeb67f153acea3a6a9f05f993e4927d.jpg)*Richard Hoaen*
 
 Rogier used a [Deepcavern Imp](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepcavern+Imp) for a hasty 2 damage, but let it die to echo the following turn. He was now in bad shape, as Rich had a [Momentary Blink](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) to keep his big flyer with Vanishing alive indefinitely by blinking it before it could vanish. [Urborg Syphon-Mage](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Syphon-Mage) just kept Maaten's head above water for a turn, and finally he was forced to play [Damnation](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), sat at just 2 life.
 
@@ -311,7 +311,7 @@ Richard Hoaen wins 2- 0!
 
 ### What is the best common in Future Sight?
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/QQ_ruel.jpg"></td>&#10;				<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/QQ_tsumura.jpg"></td>&#10;				<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/QQ_warmenhoven.jpg"></td>&#10;			</tr><tr><td><b>Olivier Ruel :</b></td>&#10;				<td><b>Kenji Tsumura :</b></td>&#10;				<td><b>Ruud Warmenhoven :</b></td>&#10;			</tr><tr><td>Either <a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a> or <a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltrator+il-Kor">Infiltrator il-Kor</a></td>&#10;				<td><a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a>! Green is the best!</td>&#10;				<td><a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a></td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/d6/5fd68eb8fbccf81e0ec495fa9eb34e6311dc5f5722076f30133eb402c1c05373.jpg"></td>&#10;				<td><img src="https://i.ormos.uk/ba/3a/ba3a3f70323b090453b09284fab9184aca20f5827889a42c79cda74ee6534a05.jpg"></td>&#10;				<td><img src="https://i.ormos.uk/da/00/da008586e3875b9dac33b6753d3637d083eb718c94071cc41db778f7e61ae6ae.jpg"></td>&#10;			</tr><tr><td><b>Olivier Ruel :</b></td>&#10;				<td><b>Kenji Tsumura :</b></td>&#10;				<td><b>Ruud Warmenhoven :</b></td>&#10;			</tr><tr><td>Either <a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a> or <a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infiltrator+il-Kor">Infiltrator il-Kor</a></td>&#10;				<td><a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a>! Green is the best!</td>&#10;				<td><a href="https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm">Sprout Swarm</a></td>&#10;			</tr></tbody></table>
 
 ## Saturday, May 5: 6:16 p.m. - Round 8: Shuuhei Nakamura vs. Olle Rade
 
@@ -321,7 +321,7 @@ Richard Hoaen wins 2- 0!
 
 Olle won the roll and chose to keep his opening grip. For Shuuhei though, it was a double mulligan before he found what he was looking for.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r8radde.jpg)*Olle Rade*
+![](https://i.ormos.uk/a9/92/a9929b77e85b57b479d680764d77b6b3acbebaa3af399b3fc76fcdc411242515.jpg)*Olle Rade*
 
 Considering how many cards he was missing to begin, Shuuhei had a good start for lands, playing out 3 on his first three turns, and a [Weatherseed Totem](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weatherseed+Totem). He had access to red, blue and green mana - it was just a question of what he could do with it. While Olle was playing a [Tolarian Sentinel](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) and a morph, for a small amount of beats, Shuuhei had a [Careful Consideration](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration).
 
@@ -339,7 +339,7 @@ Shuuhei's calm professional manner was unchanging, even as Olle used [Dream Stal
 
 Shuuhei Nakamura 0 - 1 Olle Rade
 
-![Careful Consideration](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
+![Careful Consideration](https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg)
 
 For game 2, Shuuhei kept his grip, and led with [Nessian Courser](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser), which swiftly died to Ghostflame. Next up [Spiketail Drakeling](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling) came down, but rather than trading with Aven Augur, it was a [Might of Old Krosa](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) that went to the bin for Shuuhei. He played a morph, and attacked the next turn into a [Spiketail Drakeling](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling) from Rade. This time Nakamura had an [Evolution Charm](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Charm) to get his flyer back
 
@@ -353,7 +353,7 @@ Shuuhei Nakamura 1 - 1 Olle Rade
 
 For the decider, Olle had the first creature on board, with a [Flowstone Channeler](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler), but Shuuhei had a threatening [Riftwing Cloudskate](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) waiting to come in, and a [Llanowar Empath](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Empath), revealing [Unblinking Bleb](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unblinking+Bleb) to follow. Olle played an [Aven Augur](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Augur), and [Tolarian Sentinel](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel) which was soon bounced by [Riftwing Cloudskate](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/r8nakamura.jpg)*Shuuhei Nakamura*
+![](https://i.ormos.uk/f2/b3/f2b36e0093e4d3358dbe538aecf523a8380394691ca7c7255286fd4fa4f43da1.jpg)*Shuuhei Nakamura*
 
 It came back, but by the time it got there, it was also facing a [Crookclaw Transmuter](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crookclaw+Transmuter). Shuuhei sent with his entire team, and had [Might of Old Krosa](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Old+Krosa) to force [Tolarian Sentinel](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Sentinel)'s demise. Olle had a [Momentary Blink](https://web.archive.org/web/20070506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink), but chose to use it to save his Aven Augur rather than the Sentinel. The Blink was flashed back by Rade the following turn to save the 2/2 flyer again. Shuuhei simply shrugged and played more monsters.
 
@@ -373,13 +373,13 @@ Shuuhei Nakamura wins 2-1!
 
 Ding ding!
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/nuij.jpg"></td>&#10;				<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/nuij2.jpg"></td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3d/a3/3da304755cc153d43f2eab87da1c6be29ba85b7353d8ea4b59128182a78fdba3.jpg"></td>&#10;				<td><img src="https://i.ormos.uk/7d/20/7d205889bc0f0c5d2b4ca651f069032b7271c5d9851fba5fbdb5ab34bf2535f6.jpg"></td>&#10;			</tr></tbody></table>
 
 Julien Nujiten is officially the king of the play-fight, but coming into the final round of the day, there are were still a good few pros fighting for their place in day 2. The final round of day 1 of a GP can be a pretty tense time. Going into the round there were quite a few big names on X-2, who, by virtue of their 3 byes, are in good shape to fight for day 2 if they win, but will be relaxing on Sunday (and likely having more fun tonight) if they lose.
 
 Johan Sadeghpour had not had to travel as far as many, as he has family local to Stockholm, but he was still pretty disappointed not to get there in the final round. A mulligan to four in Game 1 sealed his fate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/teeth.jpg)*Quentin Martin is in by the skin of his teeth*
+![](https://i.ormos.uk/9b/e4/9be4226931fade3bc25549246d0310bc61f48ec1d44e10eec9766432f7d5318b.jpg)*Quentin Martin is in by the skin of his teeth*
 
 Quentin Martin was another battler, though for him the result was a little happier. While there were some concerning moments in his match, after the dust settled he had the 2-0 he needed to allow him to sneak in at exactly 64th place.
 
@@ -389,4 +389,4 @@ With his seven-creature-special, Rogier Maaten got in after a scary couple of lo
 
 Finally we have Richard Hoaen. Surreal as it looks, the picture says it all. Grumpy Rich he is not.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsto07/hoaen.jpg)
+![](https://i.ormos.uk/86/22/86225c98afd5231d0b6afd20046eed0da11bf7f2b184ef9636b2942f8f3dbd3c.jpg)

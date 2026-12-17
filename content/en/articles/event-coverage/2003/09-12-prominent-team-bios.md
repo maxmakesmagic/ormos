@@ -48,7 +48,7 @@ This weekend's event kicks off the ninth season in Pro Tour history. In the last
 
 **Phoenix Foundation (Marco Blume, Kai Budde, Dirk Baberowski)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a953.jpg)*Phoenix Foundation faced 2020 in Round 1*Throughout the Pro Tour's existence, you'd be hard pressed to find a better example of dominance than Phoenix Foundation's stranglehold on this format. They've won the Team Pro Tour twice in a row and won a Masters in the format as well. What was even more shocking is that the Germans accomplished all this without losing a match in Draft. Kai, Marco, and Dirk took on the best the world had to offer and went 17-0. This record was finally broken in Venice, when Phoenix Foundation lost to Panzer Hunters. Sure, one loss may not be too significant, but it proves that the seemingly invincible team can be beaten. The question is, can it happen multiple times during the Swiss, and if not, can it happen on Sunday? 
+![](https://i.ormos.uk/15/31/15310e402c484e231244faba470cf92025abc2516a002d509b4e73bbd8661039.jpg)*Phoenix Foundation faced 2020 in Round 1*Throughout the Pro Tour's existence, you'd be hard pressed to find a better example of dominance than Phoenix Foundation's stranglehold on this format. They've won the Team Pro Tour twice in a row and won a Masters in the format as well. What was even more shocking is that the Germans accomplished all this without losing a match in Draft. Kai, Marco, and Dirk took on the best the world had to offer and went 17-0. This record was finally broken in Venice, when Phoenix Foundation lost to Panzer Hunters. Sure, one loss may not be too significant, but it proves that the seemingly invincible team can be beaten. The question is, can it happen multiple times during the Swiss, and if not, can it happen on Sunday? 
 
 **2020 (Steven Wolfman, David Rood, Elijah Pollock)**
 
@@ -64,7 +64,7 @@ Ah, potential. It's a word that's supposed to be a compliment, but it's of littl
 
 **Anam Go is Best Player (Itaru Ishida, Tsuyoshi Fujita, Masahiko Morita)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a986.jpg)
+![](https://i.ormos.uk/d7/8f/d78f0c13fcd1315a912b90ea7b3f43123cf99eafaa4dca3c91f65c1b478dfe64.jpg)
 
 PS2 gave Japan its first Masters Championship back at Venice, but for this event the squad won't be around. Katsuhiro Mori and Masashiro Kuroda recently retired from competitive Magic, leaving Morita as the lone Master remaining. Luckily, he's picked up two of Japan's best in Itaru Ishida and Tsuyoshi Fujita. Last year's season was a huge breakthrough for Japanese Magic, and this team may very well make a statement just as this season starts up. 
 
@@ -86,7 +86,7 @@ What can be said about these three that hasn't been said before? They've been on
 
 **Illuminati (Justin Gary, Zvi Mowshowitz, Alex Shvartsman)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a925.jpg)*Illuminati vs. Team Your Move Games*Once upon a time, Illuminati was considered a "mercenary team", as long-time teammates Zvi and Alex picked up Justin as a third based on his past success in individual competition. Fast forward a few years later with great finishes in Pro Tours and Grand Prix events, and Illuminati is considered by many to be the second best team in the world based on accomplishments. The "mercenary" aspect of Illuminati is no longer relevant, as the team led to Zvi and Alex joining Your Move Games. Now Illuminati is a true team in every sense of the word, testing together for individual and team events. You won't find this kind of team camaraderie on many other squads this weekend, and it's a big part of Illuminati's formula for success.
+![](https://i.ormos.uk/dd/46/dd46a7f41be944b2c739cced50d8665364e227471e22560f2ba02bda93463fd6.jpg)*Illuminati vs. Team Your Move Games*Once upon a time, Illuminati was considered a "mercenary team", as long-time teammates Zvi and Alex picked up Justin as a third based on his past success in individual competition. Fast forward a few years later with great finishes in Pro Tours and Grand Prix events, and Illuminati is considered by many to be the second best team in the world based on accomplishments. The "mercenary" aspect of Illuminati is no longer relevant, as the team led to Zvi and Alex joining Your Move Games. Now Illuminati is a true team in every sense of the word, testing together for individual and team events. You won't find this kind of team camaraderie on many other squads this weekend, and it's a big part of Illuminati's formula for success.
 
 **Your Move Games (Robert Dougherty, Darwin Kastle, Dave Humpherys)**
 

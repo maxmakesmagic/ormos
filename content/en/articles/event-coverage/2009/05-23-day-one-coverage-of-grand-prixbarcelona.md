@@ -561,7 +561,7 @@ This guy is not really tech as such, but he is on his own a big call in terms of
 
  
 
-![Stonehewer Giant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonehewer+Giant)
+![Stonehewer Giant](https://i.ormos.uk/00/5f/005f3f6980d02538fa8b9e1fea533dff7cb263900e9e78c5afc1d480c6cb9d5f.jpg)
 
 At least one pro is merrily fetching out [Behemoth Sledge](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Behemoth+Sledge) and [Loxodon Warhammer](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) with this guy, who never really shined when he first hit the scene. Untapping with this fellow in play tends to mean some huge life point swings, and when he double teams with [Chameleon Colossus](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus), he can end games in a hurry.
 
@@ -573,7 +573,7 @@ A powerful card from *Lorwyn* block, [Primal Command](https://web.archive.org/we
 
  
 
-![Redeem the Lost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Redeem+the+Lost)
+![Redeem the Lost](https://i.ormos.uk/1e/87/1e8710491d44f544902cc3e72e4122d3087185f7bfaca5976381813e82febd8f.jpg)
 
 Now this one hit me from right field. A sideboard card that I had to look up, [Redeem the Lost](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Redeem+the+Lost) saw a small amount of block play, but is now back, as a great way of protecting threats on the board for the Green White deck that many have dubbed ‘Small Child' due to its propensity to play lots of big dumb monsters. The best creature to protect in that deck is likely [Gaddock Teeg](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), who really doesn't fit the moniker of either big or dumb. The little Lorwyn Legend does a good job of punking many of the best cards in the format, and [Redeem the Lost](https://web.archive.org/web/20090523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Redeem+the+Lost) can thwart more than one plan to off him, given a lucky clash or two.
 

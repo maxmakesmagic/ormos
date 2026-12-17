@@ -44,7 +44,7 @@ archive_source:
   sha256: c923f77cba28bd0f26b9e11504a17d8df5278ae74c5db8b6e15957cf81b98998
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ky03/969.jpg)
+![](https://i.ormos.uk/7f/81/7f8134ea16d519aa36d2d6d3a848497e27b2f7abacdaa23cf36a8cf136713985.jpg)
 
 Kyle Eden, is an engineering student at the University of Kentucky, and is originally from Missouri. He has some small success in Magic tournaments around the way, but has always been thought of as a limited player. His most recent top eight was at the Scourge Prerelease, and he is looking to add a constructed top eight to his credit. Ryan Nunn representing Western Kentucky, had qualified for two Pro Tours in the past, Rome and New Orleans. 
 
@@ -54,7 +54,7 @@ Ryan casts his first real threat of the match, Wild Mongrel, and passed the turn
 
 Speaking of that Wild Mongrel, it remained the only threat on Nunn’s side of the board. He ripped land after land for three or four turns. He drew an Elephant Guide and windmill slammed the card onto his Mongrel. Kyle wisely blocked the five powered beater. Astral Slide finally hit play for Eden, and a cycled Tranquil Thicket removed the guide from the Mongrel. If Ryan was going to win, his deck was going to need to start cooperating with him soon. There was a moment of hope for Nunn when his Mongrel hit for another two, but after adding nothing else to board he was giving Eden all the time in the world to find answers. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ky03/970.jpg)
+![](https://i.ormos.uk/6c/d1/6cd1578abdd85668a85d95ccf47cd2b15b6d94397f030df78a1b0c3571737872.jpg)
 
 Wrath of God destroyed Ryan’s Wild Mongrel and the lone Bird of Paradise that was in play. That was all the action that Eden had. Both players were going nuts trying to find threats. Whenever Ryan did not draw a land off the top of his deck, he was drawing Birds or Elves. Kyle, on the other hand just kept drawing cycling cards. Eden Finally cast a face down creature, after what felt like three hundred turns, and knowing it was Angel, Ryan begged his deck for an answer. It coughed up a Wild Mongrel. Kyle let Ryan breathe a bit easier as he slide out his face down angel during the end step of Ryan‘s turn. Just a little wording mistake. It was implied that Kyle used the Slide during Ryan’s second Main Phase, but it was worded in a manner that made it stay out until the end of his own turn. 
 
@@ -81,7 +81,7 @@ Both players kept their hands for the second game. Nunn had the first play again
 
 Showing me his hand, Ryan Nunn, stated “I played the Crippler, (Static Orb) and nothing else happened.” At the time his hand was two mana creatures and a land. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ky03/971.jpg)
+![](https://i.ormos.uk/f4/9b/f49b4a2503fac46931f623523ec3397cb5bb7b0c1585085302984dc02c94a7aa.jpg)
 
 Wrath of God was nothing more then a white bog down when Kyle cast it. Two birds of Paradise went to the bin to save the Brushhopper. Llanowar Elf joined Ryan’s team, and Kyle was franticly looking for answers to Orb. Ryan still brought nothing new to the table. When the combat phase came, and cycled Krosan Tusker temporarily took out the frog like beatstick. Wrath of God showed two lands from Ryan Nunn, as he saved the hopper but lost two elves. Ryan Nunn kept ripping lands like a PT champ, and could not bring anymore pressure to the board with the Anurid. Kyle fell to five for a sac land, but a cycled Renewed Faith brought him up to seven and rid the board of the never ending brushhopper. 
 

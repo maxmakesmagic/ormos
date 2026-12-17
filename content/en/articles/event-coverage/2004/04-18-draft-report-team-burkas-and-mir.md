@@ -44,7 +44,7 @@ archive_source:
   sha256: 5686e7d2e9e42af14f1207b4a5a00580c7cdc83303971c5c13ee1ff9675b93b7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr3_1.jpg)
+![](https://i.ormos.uk/24/ea/24ea3e38cabb765601ab6309c0adf3b4edd80ee71527b203f326c6fbb20cc6aa.jpg)
 
 These two are among the most experienced teams at the tournament. Recent PT Amsterdam winner Nicolai Herzog has teamed with fellow PT Amsterdam Top 8er Anton Jonsson and Pro Tour mainstay Tuomo Nieminen. On the other side of the table is PT New Orleans Top 8 player Hans Joachim Hoeh, world champion Daniel Zink and Daniel Mueller.
 
@@ -86,7 +86,7 @@ Zink opened another [Quicksilver Behemoth](https://web.archive.org/web/200404180
 
 Mueller's final booster gave him an [Echoing Ruin](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin). Nicolai took [Greater Harvester](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester), which looks pretty good in his almost mono-black deck. Anton hated an [Essence Drain](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain), and Tuomo took an [Oxidize](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize). Hoeh continued with his arcbound plan, getting a slith and a bruiser. Zink got a good black wheel with [Dross Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem) and [Grimclaw Bats](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grimclaw+Bats).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/dr3_2.jpg)
+![](https://i.ormos.uk/97/b9/97b9b85d949f7f3d21b70f715a4337e837a5c94f4c4d36aec05b442acf096408.jpg)
 
 The final booster was powerful as well, with Nico opening and taking [Chittering Rats](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats). Anton chose [Leonin Bola](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) over [Hoverguard Observer](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoverguard+Observer), and Tuomo took [Barbed Lightning](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning). Hoeh got the clunky team of [Tangle Spider](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Spider) and [Roaring Slagwurm](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roaring+Slagwurm), while Zink got the Observer and an [Oxidda Golem](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem). Mueller took a [Talon of Pain](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talon+of+Pain) and [Krark-Clan Stoker](https://web.archive.org/web/20040418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Stoker). 
 

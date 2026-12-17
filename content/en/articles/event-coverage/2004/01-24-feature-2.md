@@ -87,7 +87,7 @@ All eyes were on the first day of competition, as we got the first glimpse of th
 **Mind's Desire -3**  
  Katsuhiro Mori, Masahi Ooiso
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 **Yokosuka Nether-Go -2**  
  Tomohiro Yokosuka

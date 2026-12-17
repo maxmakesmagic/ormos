@@ -108,7 +108,7 @@ That got a little more complicated when it became obvious that the right decks c
 
 But hey, it still isn't too bad. At least there would be a lot less people than Strasbourg.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol07/cj1.jpg)
+![](https://i.ormos.uk/5d/89/5d89b80ecfcd5576a57460c2059f813f50deee16e39c328ffb76afe618e4a6b6.jpg)
 
 At least that's what I thought….
 
@@ -128,7 +128,7 @@ A first turn [Duress](https://web.archive.org/web/20070520000000/https://gathere
 
 We both set up our hands with [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) s and sac lands and I make the first aggressive move with a [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) . This surprised Bernat as he thought I was also running [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) .
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 He let the Mage resolve (and I ban [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) ) and then we have a fight over [Echoing Truth](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) at end of turn which I win.
 
@@ -178,7 +178,7 @@ Hmm, okay so we may have a problem. Let's go to plan B.
 
 Er, do I have a plan B?
 
-![Seismic Assault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)
+![Seismic Assault](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)
 
 I did sort of. Make [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) ( [Life from the Loam](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) ) and hope to get lucky.
 
@@ -194,7 +194,7 @@ Sometimes you just gotta do what you gotta do. Now I'm going to have to take a s
 
 Although there may not be many turns in most Legacy games, they tend to drag out because there are so many decisions involved with each turn. Yep, it's brief catchup time and I might actually get the blog to BDM at some point.
 
-![Karmic Guide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karmic+Guide)
+![Karmic Guide](https://i.ormos.uk/4c/40/4c40ffbc78456cb8d3fbba1e68777750416126bb4afd232b32d9d9e8fb9ba21e.jpg)
 
 Round 6 I was against [Brand](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brand) on something I think. Unfortunately the judge ran off with the paper with my life total and his name, so sorry if I remembered it wrong.
 
@@ -220,7 +220,7 @@ Two rounds left and I need to win both. I'm not too happy with the deck either.
 
 Yeah, the switcheroo worked! Caffrey was playing the multiple tutor version of [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) -Hulk, which is scarily fast, but runs out of puff quickly against disruption.
 
-![Elvish Spirit Guide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Spirit+Guide)
+![Elvish Spirit Guide](https://i.ormos.uk/1d/89/1d89de8aeea5d5931226412aac0e4a01ce87d3fb4e44d176681f99b43380c951.jpg)
 
 I had a couple of nervous turns where a top-decked [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) would have killed me, but then Bob made amends for the last round by revealing [Stifle](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) , [Stifle](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle) , [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) .
 
@@ -262,7 +262,7 @@ Back home I imagine Dan Paskins is nodding his head and thinking I told you so. 
 
 I had a bit of hope as Fulop mulled to five and I stabilised against War Chief and Lackey with Serra Avenger. I dropped a Mage on Swords to Ploughshares, but a Vialed out [Goblin King](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) allowed Fulop to get some damage in with the War Chief. I had a Jitte in hand and felt I needed the Avenger more than I needed his War Chief dead.
 
-![Mogg Fanatic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
+![Mogg Fanatic](https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg)
 
 I couldn't find the 4th land to drop Jitte and equip. I was probably a little greedy as I had three land in play and cast first [Serum Visions](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) and then [Brainstorm](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) . You'd have thought I'd have found a land in the top 6 cards, but sadly not.
 
@@ -318,7 +318,7 @@ Justin Perdue was running fish and despite me being a fairly bad fish deck Game 
 
 We both made errors in naming cards with [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) . As neither player really knew the matchup there was a [Meddling Mage](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) running around with [Flash](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) written on it on both sides of the board.
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 I made a mistake in not naming a [Force of Will](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) which I knew was in hand in favour of Swords to Ploughshares which I knew Perdue had while I'm not running them. He had a second blue card in hand and was able to [Force of Will](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) [Dark Confidant](https://web.archive.org/web/20070520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) .
 

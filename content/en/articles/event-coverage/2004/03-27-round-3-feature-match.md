@@ -44,7 +44,7 @@ archive_source:
   sha256: af8e3778349cc10ce34a61e779c7bbde417771831543a451c16488e3ab5d8552
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm1_1.jpg)
+![](https://i.ormos.uk/b7/38/b7388838eaf1829fd05a9829c35cf01296ec967d4a98cacaadcc936e0e87e30c.jpg)
 
 This match pits the current Irish national champion, Meaney, against the former English National Champion, Ben Ronaldson. Meaney is running blue-black-red while Ronaldson has a green-black-red deck with the always useful Glissa.
 
@@ -86,7 +86,7 @@ The first couple of turns happened uneventfully until turn three when Meaney sum
 
 [Altar's Light](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Light) on Ronaldson's [Arcbound Bruiser](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Bruiser) left the way through for another battering. Ronaldson traded the [Tanglewalker](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tanglewalker) for a [Frogmite](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and rallied a little when an [Essence Drain](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) took out the [Juggernaut](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm1_2.jpg)
+![](https://i.ormos.uk/45/14/4514cdadafc4e934c5e167b86182307dff1afa3c9ab9cea266a903f4c48307d2.jpg)
 
 War Wagon untapped and was joined by a Tel-Jihad Exile. Meaney seemed to have all the answers. Another artifact, [Copper Myr](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr), entered play to tap the Wagon and a [Terror](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) cleared out the Exile for another blitz.
 

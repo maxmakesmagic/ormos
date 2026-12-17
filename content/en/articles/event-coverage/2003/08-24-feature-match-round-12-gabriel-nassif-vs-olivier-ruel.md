@@ -44,7 +44,7 @@ archive_source:
   sha256: c21799a97f653648de7207dbffddd3e05ea00b8bf56f954a5fc21fb136a46238
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a902.jpg)
+![](https://i.ormos.uk/8e/84/8e8478fa0c9e0e3b8eebab3902b71b862272fdf42dbd26c4987c36995e460ea4.jpg)
 
 Round 12 sees these two French in a good position to progress to the Top 8. Both were playing WR control so we were all in for a long match.
 
@@ -54,7 +54,7 @@ Nassif morphed an Exalted Angel that was unmorphed in Ruel’s end step. Ruel Sl
 
 Unfazed, Ruel made an Angel of his own. The two Angels started swinging at each other and a very complicated race began with Gabriel always being one hit in the lead.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a904.jpg)
+![](https://i.ormos.uk/d2/b5/d2b5de59ca54fd80ac70b98c0ccd9721e223a2bc64bcf97661f9d22faf03c4d7.jpg)
 
 Ruel upped the ante by adding a Lightning Rift to the board but Nassif’s end of turn Decree of Justice for five soldiers was a lot more threatening. Gabriel’s team swung in, leaving the life totals 24-7 in his favour.
 
@@ -74,7 +74,7 @@ Olivier drew a Plains and slammed it onto the board, two to go.
 
 Olivier Wiped the Rift Clean but only after it had felled him to eight. Nassif flopped out an Eternal Dragon.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a903.jpg)
+![](https://i.ormos.uk/6c/e4/6ce439e6a2dccd2c3616c285599ed363902762bb1f0afd2013eb5fb44030cbeb.jpg)
 
 Olivier drew a second Plains, and tapped some of his growing mana to make an Astral Slide and a Morph. He was just a single Red source short of his much-needed Decree. The Slide and the morphed Angel would almost certainly give him the game if he managed to draw a Mountain.
 

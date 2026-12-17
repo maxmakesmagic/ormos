@@ -48,7 +48,7 @@ After I tried to qualify for the main event by playing the Last Chance Qualifier
 
 In my younger years I wrote some chess and bridge reports for the local papers, but I never did any Magic coverage before. Just when everybody was seated for the first draft, I finally got my press card and ran to the table where I could cover Julien Nuijten. I found him pretty easily because he we was wearing an orange Dutch soccer shirt. I sat down behind him and started up the laptop I borrowed from Van Ruth, which made some happy Windows-noises. Van Ruth used his computer the last few days to wake me with loud music, so I knew I introduced myself to the tables around me very well. Sitting left to Nuijten was the well-known North American pro Richard Hoaen. I didn't see another famous player at the table.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/nuijten_draft.jpg)*The former World Champ was easy to spot in the event hall.*
+![](https://i.ormos.uk/0b/07/0b074c5e61922649ca1b241128be34d5775012281e3c474e9d29942f946c1f80.jpg)*The former World Champ was easy to spot in the event hall.*
 
 For the last few years I have played Magic with Nuijten in the famous 2 Klaveren in Amsterdam on Mondays, so I know him very well. Everybody knows this young former World Champion is a very good player, but I especially honor his fresh ideas in draft. And now when *Dissension* just came out and this is the first big event with the new set legal and everybody is still looking for ideas for this extremely difficult set, I was interested in how he would walk through the first draft of this day.
 

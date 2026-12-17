@@ -49,7 +49,7 @@ We posed a series of questions to some of the top Pros here in Atlanta about how
 **Team: Von Dutch**  
 **Name: Jeroen Remie**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_remie.jpg)*Jeroen Remie*
+![](https://i.ormos.uk/28/58/285800743052c55d28009b4d58cd38f7786775562ddc45b2c683c96814fb2599.jpg)*Jeroen Remie*
 
 **Who is calling your team's draft? Why?**
 
@@ -78,7 +78,7 @@ No, we were very well prepared.
 **Team: Dave's The Boss**  
 **Name: Paul Rietzl**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_rietzl.jpg)*Paul Rietzl*
+![](https://i.ormos.uk/95/d4/95d4962a0fb10bec33c346bc428cecb9229e2fd54132f4f5b3ba683219724285.jpg)*Paul Rietzl*
 
 **Who is calling your team's draft? Why?**
 
@@ -132,7 +132,7 @@ Not applicable. We didn't even have another team to draft against us.
 **Team: Sherman's March**  
 **Name: Craig Krempels**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_krempels.jpg)*Craig Krempels*
+![](https://i.ormos.uk/55/8b/558bb9ad9f536f811c88d9b148d101e4311a7b4bab127b759fbc28c46195e290.jpg)*Craig Krempels*
 
 **Who is calling your team's draft? Why?**
 
@@ -155,7 +155,7 @@ Hey! I don't write **Magic** strategy articles for a reason!
 **Team: Free Yayo**  
 **Name: Zach Parker**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_parker.jpg)*Zach Parker*
+![](https://i.ormos.uk/79/87/7987cd551a463fcae7c2b97144a89b450380dca24653e0eb7df0a061b60a61fe.jpg)*Zach Parker*
 
 **Who is calling your team's draft? Why?**
 
@@ -192,7 +192,7 @@ White: Waxmane, [Kami of False Hope](https://web.archive.org/web/20050312000000/
 **Team: Big Tyming w/A.Derosa**  
 **Name: Antonino DeRosa**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_derosa.jpg)*Antonino DeRosa*
+![](https://i.ormos.uk/df/69/df69fa2987103514f80171b6a56e61e8874220b9b3948729dea3edee6f43462d.jpg)*Antonino DeRosa*
 
 **Who is calling your team's draft? Why?**
 
@@ -217,7 +217,7 @@ Not a specific card . . . it is all about matchups, synergy, and mana curve.
 **Team: NFC**  
 **Name: Osyp Lebedowicz**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_osyp.jpg)*Osyp Lebedowicz*
+![](https://i.ormos.uk/61/aa/61aafe284b4dda66b9073c95a55de98dc84a01f55bf96e9b7722cdff21a74ead.jpg)*Osyp Lebedowicz*
 
 **Who is calling your team's draft? Why?**
 
@@ -246,7 +246,7 @@ Nothing really. We tested enough to know what's good and bad by now.
 **Team: Boat**  
 **Name: Tiago Chan**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_chan.jpg)*Tiago Chan*
+![](https://i.ormos.uk/55/79/557937ca9fcc4b158ec1e687d900e3b33be0464ccb9e3dc2d9da22b318307e79.jpg)*Tiago Chan*
 
 **Who is calling your team's draft? Why?**
 
@@ -273,7 +273,7 @@ Yes, with either the conventional plan of red-black, blue-white, and green-X or 
 **Team: Squads, Packs, Souls**  
 **Name: Joseph Crosby**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/team_crosby.jpg)*Joseph Crosby*
+![](https://i.ormos.uk/8a/5a/8a5a36df9433eef81cdd05df24142665ed5707883ff588bd73e88aec23a9f6ad.jpg)*Joseph Crosby*
 
 **Who is calling your team's draft? Why?**
 

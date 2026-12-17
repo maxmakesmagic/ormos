@@ -44,7 +44,7 @@ archive_source:
   sha256: 366ba06b813b1017b82e30e7ac5a00a7ec72eb3d2db55c0468d65c4c20b07593
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/venue-shot.jpg)
+![](https://i.ormos.uk/bf/f6/bff65da2f327557c845db9d74d2c3a1c2142429dddd466fa9ad2ff126837dbf0.jpg)
 
 Day one of Grand Prix Copenhagen is at an end!
 
@@ -136,7 +136,7 @@ If you want to be a spectator for the final day of Grand Prix Copenhagen, you ha
 
 *by Tim Willoughby*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/gether.jpg) Some formats are faster than others. Tempest block, between shadow and a variety of aggressive threats, was very quick. With Saga in the mix, games got down to a very few turns, but potentially longer games as people took time to go off in any manner of obnoxious ways.
+![](https://i.ormos.uk/1b/82/1b8295d093d5a792ae477f9047116d2b70d4d6aca580a7a6099cfde4c9435055.jpg) Some formats are faster than others. Tempest block, between shadow and a variety of aggressive threats, was very quick. With Saga in the mix, games got down to a very few turns, but potentially longer games as people took time to go off in any manner of obnoxious ways.
 
 Talking about the format with our head judge Adam Cetnerowski, he was enthusiastic about the format from a timekeeping perspective. With the red deck in the format stopping people from being too ponderous in their control options, we had results running in within 10 minutes of kickoff, and coming in swiftly all round.
 
@@ -164,7 +164,7 @@ Finding the royalty to rise above the common herd is going to be tough here at t
 
 "Both... better safe than sorry!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Kenny-Oberg.jpg)
+![](https://i.ormos.uk/8c/e2/8ce235302cfa7d762ab71f16580898e33886b6d2b5ff921b5c97998837deca7f.jpg)
 
 Kenny Oberg was pretty happy about his position. While the Swede has not yet achieved a GP top 8 (he missed out on tie-breaks in Stuttgart), he sat down to the feature match area confident in himself and his deck.
 
@@ -190,7 +190,7 @@ Rasmus flashed a [Cryptic Command](https://web.archive.org/web/20080824000000/ht
 
 Rasmus Sibast 1 – 1 Kenny Oberg
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Big-Oots-gets-ready-to-play.jpg)
+![](https://i.ormos.uk/f7/b1/f7b14bc3ac0b129e8f2986d281f0f1c28b0b2a588505ac00d5c0065c57aadcfb.jpg)
 
 For the third game, each player had a suspended [Ancestral Vision](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) s. The difference though, was that Rasmus had a second, while Kenny was busy putting counters on a [Dreadship Reef](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreadship+Reef) . Sibast tried to evoke a [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) , only to see Rune Snag from his opponent.
 
@@ -230,7 +230,7 @@ Having seen the final results like [Ballynock Cohort](https://web.archive.org/we
 
 The latest thing that I will be bringing out at future events is my newly done up laptop, with a Jesper Ejsing original on it. Stage one got done today, and stage two will likely be finished tomorrow. Tune in then to see the finished work, along with some words from the other artist here this weekend, Jim Nelson.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Glamer-Spinners.jpg)  
+![](https://i.ormos.uk/be/fb/befb7a58b13d9301b99d4b21e537e6e061dff5826fa86d8a48b05a6a0e274c1f.jpg)  
 
 ## Podcast: Big Byes
 
@@ -256,7 +256,7 @@ Saito-san dropped [Magus of the Moon](https://web.archive.org/web/20080824000000
 
 Olivier Ruel 0 - 1 Tomoharu Saito
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/three-beats-two.jpg)
+![](https://i.ormos.uk/da/7c/da7cea94e579a817a2ab36c76d374f4ab4198ceb6fc4162a8520c8a844f6473e.jpg)
 
 Both players appearently had a sideboard plan for this particular matchup as they sideboarded quite a bit, briskly preparing for game 2.
 
@@ -351,7 +351,7 @@ Red Deck Wins 120
 
 Round 7 saw two of the 3 Japanese players in the tournament playing each other on the top table. Neither requires much introduction, save to say that each is playing a deck that has served them well in recent events. Shuhei is very much the Elf Master, while Saito is quickly making a name for himself as the latest in a long string of great Red Deck Wins players.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Nakamura-master-of-elves.jpg)*Nakamura - Master of Elves*Shuhei had a mulligan but led off with a [Llanowar Elves](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) off [Pendelhaven](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) regardless. Saito killed off the mana elf with a [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) , and had a [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) to follow up with. While Shuhei played out [Wren's Run Vanquisher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher) , it was out-sized by [Ashenmoor Gouger](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) from Saito.
+![](https://i.ormos.uk/56/ff/56ffa0b41502abced46329320275842208cbf9ff090cd59860a04f5fa19b726b.jpg)*Nakamura - Master of Elves*Shuhei had a mulligan but led off with a [Llanowar Elves](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) off [Pendelhaven](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) regardless. Saito killed off the mana elf with a [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) , and had a [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) to follow up with. While Shuhei played out [Wren's Run Vanquisher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher) , it was out-sized by [Ashenmoor Gouger](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) from Saito.
 
 It was clear that this matchup was going to end up a race, and in a race, Shuhei looked happy to have drawn his [Kitchen Finks](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) , which gave him both a threat and a little more life to play with. A [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) , followed by [Incinerate](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) on [Wren's Run Vanquisher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Vanquisher) from Saito seemed a helpful start, but Nakamura's draw was chock full of threats. [Chameleon Colossus](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) came next. This prompted a [Flame Javelin](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) from Saito.
 
@@ -367,7 +367,7 @@ Just as suddenly though, Game 1 was all over. A [Demigod of Revenge](https://web
 
 Tomoharu Saito 1 - 0 Shuhei Nakamura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Saito-the-burninator.jpg)*Saito - The Burninator*Nakamura had his [Llanowar Elves](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) start, but again couldn't capitalise on it as much as might have been his want, with a quick [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) coming from Saito. A pair of [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) came from the Player of the Year, while the current leader in the race for this year (Nakamura) had a [Tarmogoyf](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) as a 2/3 to fight back with. It was killed by [Flame Javelin](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) , but soon replaced with a second.
+![](https://i.ormos.uk/ef/8f/ef8fe9f7da119804ab409a02eadf67802c2509cf7ebccf18488e2a6a89c899db.jpg)*Saito - The Burninator*Nakamura had his [Llanowar Elves](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) start, but again couldn't capitalise on it as much as might have been his want, with a quick [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) coming from Saito. A pair of [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) came from the Player of the Year, while the current leader in the race for this year (Nakamura) had a [Tarmogoyf](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) as a 2/3 to fight back with. It was killed by [Flame Javelin](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) , but soon replaced with a second.
 
 Saito went aggro with his two [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) , and killed off the second [Tarmogoyf](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) with [Incinerate](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) while he still could. Nakamura was stuck on 3 land, and looked in danger of getting 'Red Decked Out'. His fourth was a [Treetop Village](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) , but this seemed painfully slow, as Saito played a [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) , who soon levelled up. [Murderous Redcap](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) to the dome followed, putting Nakamura to 10.
 
@@ -390,12 +390,12 @@ Tomoharu Saito wins 2 - 0!
 **Shuhei Nakamura**  
  Kyoto!!! Just 30 minutes from my house! Now you get to see what I'm like when I have slept!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Saito-plays-it-cool.jpg)
+![](https://i.ormos.uk/fd/a9/fda915e5c4f848352f1c356eb1ad9e764fbd7c20d55bddd63f69b3cf059fcbdf.jpg)
 
 **Tomoharu Saito**  
  Honolulu again! Segoy! I hope no storms though this time. Maldives next?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Frank-is-level-hunting.jpg)
+![](https://i.ormos.uk/3d/72/3d7232ada5df88a8c4425ee39644538ca0c0d417c614aa3496ce43b2faf39930.jpg)
 
 **Frank Karsten**  
  Honolulu?!? I need to make sure I lock up level 5!
@@ -418,7 +418,7 @@ When I'm 65? Well, no, we won't, because for Sunday play only the Top 64 will be
 
 Raphael Levy and his Red Deck Wins was facing off against Gabriel Nassif, who sported a white/blue [Reveillark](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) deck, tweaked to become something of a Nassif special, including such elements as [Archon of Justice](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archon+of+Justice) in the sideboard, and a great deal more than the typical amount of counterspells and bounce. Nassif is rather pleased with this deck for the format. When Nassif is happy with his deck, everyone has to worry.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Raph-is-ready.jpg)*Raph is ready*The first game started off with pure action, as Levy tried [Ashenmoor Gouger](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) twice with both being hit by [Rune Snag](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) . Nassif spent his first couple of turns suspending Ancestal Vision and playing [Prismatic Lens](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) together with a [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) , who stood aginst Levy's 1/1 [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) .
+![](https://i.ormos.uk/2a/1a/2a1a807a79ce25d7365c182f258519b4d15b13fdc2ff0440d8210de76c4710e4.jpg)*Raph is ready*The first game started off with pure action, as Levy tried [Ashenmoor Gouger](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashenmoor+Gouger) twice with both being hit by [Rune Snag](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag) . Nassif spent his first couple of turns suspending Ancestal Vision and playing [Prismatic Lens](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) together with a [Mulldrifter](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter) , who stood aginst Levy's 1/1 [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) .
 
 Nassif hard cast a [Riftwing Cloudskate](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) which bounced Levy's [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) . Levy did not approve of Nassif bouncing his creatures, and [Incinerate](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) d the Cloudskate at the end of his opponents turn. Levy followed up with [Demigod of Revenge](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) , who came along and took a healthy chunk of his opponents life total.
 
@@ -428,7 +428,7 @@ Raph deeply pondered his next move and replayed the [Figure of Destiny](https://
 
 Levy decided to try to match Nassif's high broken flying creature-count with a second [Demigod of Revenge](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) , who got accepted by Nassif. At first, Levy hesitated to attack, but after a while in the think tank he decieded to do so, and he barged into the red zone with two [Demigod of Revenge](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) and a 1/1 [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) . Nassif played [Boomerang](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) on one of the enormous fliers and blocked the Kithkin with his [Reveillark](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) . When the dust had cleared, Nassif was down on 10 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Nassif-is-steady.jpg)*Nassif is steady*Nassif attacked Levy down to 8 and gained two life for himself with a [Aven Riftwatcher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher) . Levy tried a [Demigod of Revenge](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) again, but when Nassif [Cryptic Command](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) ed it, Levy scooped up the cards.
+![](https://i.ormos.uk/09/29/09299900b5bdc84d56992d2b7a6748f9b5bc66c6f3e1741220dbd81782c53adb.jpg)*Nassif is steady*Nassif attacked Levy down to 8 and gained two life for himself with a [Aven Riftwatcher](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher) . Levy tried a [Demigod of Revenge](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demigod+of+Revenge) again, but when Nassif [Cryptic Command](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) ed it, Levy scooped up the cards.
 
 Gabriel Nassif 1 - Raphael Levy 0
 
@@ -456,7 +456,7 @@ Attacks from Stan's [Mutavault](https://web.archive.org/web/20080824000000/https
 
 Stan van der Velden 0 - 1 Tomoharu Saito
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Stan-V-can-he-win-it-all.jpg)*Stan V - Can he win it all?*On the play in game 2, Stan had a little smirk as he surveyed his opener. He kept it, and after a little thought led with a [Thoughtseize](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) . [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) , [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) and [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) were his options, and Stan seemed happy to take the Kithkin that had done him wrong in Game 1.
+![](https://i.ormos.uk/9e/6f/9e6f89589e7b113c8b7e6caccb005a37515dc6483587679054e67894442c0060.jpg)*Stan V - Can he win it all?*On the play in game 2, Stan had a little smirk as he surveyed his opener. He kept it, and after a little thought led with a [Thoughtseize](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) . [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) , [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) and [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) were his options, and Stan seemed happy to take the Kithkin that had done him wrong in Game 1.
 
 The Magus came down from Saito on his turn, but wasn't long for the game, as a [Smallpox](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) came from Stan. He lost a land, and discarded a Raven's Crim, while Saito was left entirely without permanents, and forced to discard a [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred)
 
@@ -474,7 +474,7 @@ Attacks from Stan took Saito to 8, while he himself was on 13. 8 soon became 4, 
 
 Stan van der Velden 1 - 1 Tomoharu Saito
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop08/Saito-can-read-your-mind.jpg)*Saito can read your mind*On the play, Saito was a quick keeper, and played [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) with a small smile. The battle was on. He made it a 2/2 on turn two, and attacked, playing a [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) , who if nothing else would prove insurance against [Smallpox](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) for his other beater. Stan's first play of the game was [Augur of Skulls](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Skulls) , which declined to block [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) given the opportunity.
+![](https://i.ormos.uk/9b/13/9b130caf736738e4ae3ecdf3ad4a799df99a8805cf94f6be5a83dbe16789b6c1.jpg)*Saito can read your mind*On the play, Saito was a quick keeper, and played [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) with a small smile. The battle was on. He made it a 2/2 on turn two, and attacked, playing a [Magus of the Scroll](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) , who if nothing else would prove insurance against [Smallpox](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) for his other beater. Stan's first play of the game was [Augur of Skulls](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Skulls) , which declined to block [Figure of Destiny](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) given the opportunity.
 
 After a little thought, Saito played [Magus of the Moon](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon) , looking to get threats on the board. This left him with 3 cards; an amount deemed unworthy of an Augur activation from Stan. What it was worthy of was a [Stupor](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor) . It hit [Skred](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) at random, and then Saito chose to ditch an [Incinerate](https://web.archive.org/web/20080824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) .
 

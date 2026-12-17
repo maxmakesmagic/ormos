@@ -48,7 +48,7 @@ We here at Sideboard Online like to keep you, the reader, as close to the action
 
 **Wake – 79**
 
-![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)
 
 Edging out Blue-Green for the number one spot is the cheatingest deck around, [Mirari's Wake](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake). It's commonly said about it that when you're playing it, it's like you're playing a different format than your opponent. Championed by both the Dutch and German brain trusts, Wake was not the well-kept secret they thought it was. As the players set out to their first round it looked like everyone and his qualified brother was sacrificing [Krosan Verge](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge). Nowadays the [Exalted Angel](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel)s are in the board, and [Decree of Justice](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) has moved up to center stage. Also, [Mana Leak](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) is a better fit for the deck than [Counterspell](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) because of its wonky mana base. Expect to see more mirrors in the Top 8.
 
@@ -94,7 +94,7 @@ Championed by Brian Kibler and doctored from Nassif's hyper-Decree deck, this de
 
 **White-Green Control – 5**
 
-![Nantuko Monastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Monastery)
+![Nantuko Monastery](https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg)
 
 A bit of an enigma, these decks aim to stay alive as long as possible, then clear the board and win with [Nantuko Monastery](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Monastery). Some of them only have forests for Verge and Monastery, but others draw on the power of [Krosan Tusker](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) and assorted other spells.
 

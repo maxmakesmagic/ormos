@@ -899,7 +899,7 @@ And yet, the whole reason Polimine is playing the deck is because of a certain 6
 
 "I started playing in Zedikar/[Scar](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar)s and I really liked Wurmcoil engine. When I found out there was a Legacy deck, I built it and thought it was really cool," Polimine said.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wurmcoil Engine" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wurmcoil+Engine"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sundering Titan" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sundering+Titan"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Wurmcoil Engine" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wurmcoil+Engine"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Sundering Titan" src="https://i.ormos.uk/96/4f/964feed616df46d370510f91f9334becfed5e458792ea1a5767a615552ff52ac.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 For me, I started playing in *Alliances*, and [Balduvian Horde](https://web.archive.org/web/20131117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Horde) will always hold a special place in my heart. Everyone has their own version of the first card that captured their imagination.
 

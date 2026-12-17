@@ -48,7 +48,7 @@ Pro Tour-Atlanta is a Team Limited Pro Tour, you all know that by now. While Day
 
 Over the course of Friday's six rounds of Swiss competition, players received three Sealed Decks: two starter decks of Champions of Kamigawa and four Betrayers of Kamigawa booster packs, refreshing them with new card pools them every two rounds; this helps to ensure that teams with really good card pools don't have too much of an unfair advantage -- and that teams with terrible ones aren't saddled with them overlong. The story of Day One is the story of the two words comprising the format's name: "team" and "sealed" (deck, that is).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f6_field.jpg)*Day One opened to 119 teams ready to open Sealed Decks.*
+![](https://i.ormos.uk/2a/ce/2ace2dde03df6f86bf53f6a874e5694c0a534b0a2d55ab892f2e96fb8caf023e.jpg)*Day One opened to 119 teams ready to open Sealed Decks.*
 
 The last time the Pro Tour took place in Atlanta was way back at Pro Tour IV in 1996. That Pro Tour was *Mirage* sealed deck, and, outside of Team Limited events like this one, it was the last time the Pro Tour had sealed deck as its format. *That* Pro Tour-Atlanta saw Chris Pikula in the first of his many old-school Top 8 finishes.
 
@@ -96,7 +96,7 @@ Once you separate out cards to build decks, there is the added question of which
 
 Bob, with a tiny black-blue deck, was mauled by Bram Snepvangers' blue-red burn deck, but thought that he would have won if he had played teammate Dave Williams's green-red fatties.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/f6_fm2c.jpg)*Bob Maher, left, returned to the Pro Tour for the camaraderie of Team play.*
+![](https://i.ormos.uk/52/bf/52bf3503386eaedc5bd1dae4b1c9606a97a6d22f081792f3d5de11199f8c44fb.jpg)*Bob Maher, left, returned to the Pro Tour for the camaraderie of Team play.*
 
 "The amount of advantage you can generate by trying to set up good matchups is small, and is generally outweighed by the variance," continued Maher. "Though we won a lot in Boston, if we had played the team to our right or left, we might have had bad matchups. This strategy only works if you are playing against teams who have practiced, who know which decks they are playing in which seats during the Rochester Draft, and only if *you* have practiced, so you know that information."
 

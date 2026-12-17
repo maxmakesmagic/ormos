@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Jeff Garza sat down complaining about how he had to play against another [Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) deck. He felt that [Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) was his worst matchup. Little did he know that Nick West wasn't playing Desire at all but instead was running Scepter Control. This was both players' first Pro Tour and they both were now playing for Top 8. West said he had already beat six Reanimator decks on the weekend -- two of the Cephalid Breakfast variety and four traditional Reanimator decks. Apparently, Isochron Control was the right choice for this metagame.
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 Garza, of Norfolk, Mass., was hoping to get to 36 points so that he would have a chance at Top 8, while West already had 36. West would have loved a draw but Garza had no interest. Garza felt that he had done so well that he had to give himself a chance for Top 8.
 
@@ -70,7 +70,7 @@ West locked up the game on the following turn with an [Isochron Scepter](https:/
 
 Garza began Game 2 with a [Careful Study](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study). He discarded a [Vampiric Tutor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) and a [Verdant Force](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force). On the second Garza was hoping to [Reanimate](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) but he hadn't found a land with either his [Careful Study](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) or his draw phase. He missed multiple land drops as West put down a [Meddling Mage](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage). Garza found a black source but [Meddling Mage](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) had named [Reanimate](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate). West [Force Spike](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)d an [Exhume](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) that Garza tried to play on two lands.
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 A [Cabal Therapy](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) attempt was stopped by [Counterspell](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). West had permission for anything and everything Garza had tried throughout the whole match.
 

@@ -77,7 +77,7 @@ render_recovery:
 
     *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/komuro.jpg)*Komuro drafts some bovine war crys.*
+![](https://i.ormos.uk/1b/5f/1b5f5e5366786269c8614f4160f22b49b8ae850620b255aaa9184c73ec30e7a4.jpg)*Komuro drafts some bovine war crys.*
 
 Shu Komuro is a Limited Pro Tour winner. He had a very strong year last year, earning level 5 status in the Pro Tour Players' Club, but this season he's struggled a bit. However, after Day 1 here in Phoenix, Shu finds himself at the top table, drafting against both excellent pros and relatively unknowns. Here's Komuro's pod:
 
@@ -149,13 +149,13 @@ He continued along the same path for the rest of the draft, picking cows, Hulks,
 
 ## Sunday, Sept 3: 1:39 p.m. - Round 10 - Sean Inoue vs. Carlos Romao
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r10_romao.jpg)*Carlos Romao is back!*
+## ![](https://i.ormos.uk/28/56/28563cd71ba400fdac03744102902ead8c3db2ad205e5246cdd01717285f84dc.jpg)*Carlos Romao is back!*
 
 It's been a while since the world has seen Carlos Romao on a regular basis, and particularly lurking around the top tables in a tournament. When asked what he's been up to, Carlos said he's still a student in Brazil, but is now back in the game. Like many players, he tried to retire from Magic but found he just couldn't do it. Now he's one of two undefeated players left in the tournament, and he already has a free flight and invitation to Kobe (courtesy of winning the last PTQ in Brazil), so any prize winnings here are just gravy.
 
 Romao won the die roll but then had to mulligan. Inoue kept his opening 7 and they were off. Romao's [Krovikan Mist](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist) died to an immediate [Skred](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred), but the man they call Jabba rebuilt with [Frost Raptor](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor), while Inoue merely summoned forth a [Krovikan Scoundrel](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Scoundrel) to his side. Romao cast another [Krovikan Mist](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist), but it died to a [Feast of Flesh](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Flesh), while the Raptor went down to a second copy. Inoue had plenty of removal to keep Romao's flying machine off balance, and then a pair of 10/1 [Lightning Serpent](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Serpent)s on consecutive turns finished him off.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r10_inoue.jpg)*Sean Inoue remains undefeated!*
+![](https://i.ormos.uk/b0/a0/b0a0068e602ce14340ec5d277dfd74065a010bb72797ab9366b71db8ea4a75b1.jpg)*Sean Inoue remains undefeated!*
 
 Inoue 1 - Romao 0
 
@@ -167,7 +167,7 @@ Inoue 2 - Romao 0
 
 ## Sunday, Sept 3: 3:49 p.m. - Round 11 - Gabe Walls vs. Andre Coimbra
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r11_walls.jpg)*Gabe Walls*
+![](https://i.ormos.uk/44/95/449540d1da10445b82db43a8d96269e9b66c36a23a2468c67491983f55abae6c.jpg)*Gabe Walls*
 
 After the first draft of the day, I told Gabe Walls to be ready for a feature match, because I wanted to showcase someone who was playing the [Martyr of Ashes](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes)-[Icefall](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefall) archetype. His pairing against Worlds 2005 member Andre Coimbra was exactly what I was looking for, though to be fair, this was the last match before draft number two, so I couldn't exactly wait much longer if I wanted to feature Magic's mad jester and his draft land destruction deck.
 
@@ -175,7 +175,7 @@ Walls mulliganned his opening hand, while Coimbra kicked off the action with [So
 
 Walls 1 - Coimbra 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r11_coimbra.jpg)*Andre Coimbra*
+![](https://i.ormos.uk/2c/58/2c587540095f7c4076ea4d09f5b9e7ddd59b29fc975946c3508e56bec560434f.jpg)*Andre Coimbra*
 
 Coimbra cast a turn 2 [Boreal Centaur](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur), while Walls got stuck on two lands. [Surging Flame](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame) killed the Druid, but a major lack of lands and fat beats made game 2 a quick one. This was in spite of the fact that Coimbra forgot to pay the upkeep on his Hulk the first turn it was in play. Mana screw plus [Void Maw](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void+Maw) cures most play mistakes.
 
@@ -197,7 +197,7 @@ Coimbra 2 - Walls 1
 *[Martyr of Ashes](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes)-[Icefall](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefall)*  
  A nearly mono-red deck, this archetype does just what it sounds like - clear the board with [Martyr of Ashes](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes), and use that trigger to bring back [Icefall](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icefall) and land screw your opponent into oblivion. This deck is occasionally inconsistent, but it utterly mashes most black decks or a [Surging Sentinels](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Sentinels) archetypes.
 
-![Ronom Hulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronom+Hulk)
+![Ronom Hulk](https://i.ormos.uk/09/0d/090d00726685eba3e5d12a47513e225118ff3d463ece84f2e8d131842dd10a1e.jpg)
 
 *[Kjeldoran War Cry](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+War+Cry)*  
  This archetype is designed to abuse the overwhelming number of cheap white weenies and white pump spells. It's somewhat risky if you don't end up with a stack of War Crys in your piles because then you just have a bunch of undersized men, but if you get a good version of the deck, it's nearly unbeatable. While most decks that I have seen in the weeks leading up to Phoenix were white with a small splash, the Japanese have been drafting a green-white version of this deck that tries to find synergy with weenies and aurochs (moo!), plus the occasional [Ronom Hulk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Hulk). Something about pumping up creatures with trample warms the cockles of my heart.
@@ -214,7 +214,7 @@ That doesn't begin to cover all of the *Coldsnap* archetypes, but it does give a
 
 ## Sunday, Sept 3: 3:49 p.m. - Round 12 - Alex Sittner vs. Paulo Vitor Da Rosa
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r12_sittner.jpg)*Alex is a nice guy - just don't call him John*
+![](https://i.ormos.uk/d4/17/d417db55df21d6158eaa17759638dcf8baace9b353f693f63220843abd42566e.jpg)*Alex is a nice guy - just don't call him John*
 
 This feature match showcases two of the best young Magic talents on the planet. Paulo Vitor Da Rosa has had a monster year, putting up a string of impressive Pro Tour performances that just missed a mythical Top 8 before finally landing one with his Brazilian teammates at Pro Tour-Charleston. His opponent is Alex Sittner (though the standings show him as John), a Utah University student who nearly made the Top 4 as well in Charleston, and then followed that with a Top 8 at U.S. Nationals. Sittner is yet another young, exciting American Magic player who has a substantial heaping of skill to complement the fact that he's actually a nice guy.
 
@@ -224,7 +224,7 @@ Da Rosa finally found a fourth land and stole Sittner's Owl Keeper, giving him a
 
 Sittner 1 - Da Rosa 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r12_paulo.jpg)*Hello! I am Paulo!*
+![](https://i.ormos.uk/39/1d/391d199c27979264e5cef3993744182e4b16e1919d23ac12267f07ff9a6c86d3.jpg)*Hello! I am Paulo!*
 
 Da Rosa had much better start to game 1, with Taskmage and Ironfoot early, though Sittner did ripple a Sentinel into a twin, so he was doing alright. Balduvian Frostwalker for Da Rosa gave him a way to turn snow lands into beatsticks, but Sittner was non-plussed, choosing to cast [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) on both Ironfoot and Da Rosa's Taskmage, leaving the Frostwalker unfettered. Sittner was clearly only interested in smashing face and advancing his ability to do so.
 
@@ -236,7 +236,7 @@ Sittner 2 - Da Rosa 0
 
 ## Sunday, Sept 3: 6:20 p.m. - Round 14 - Takuya Osawa vs. John Pelcak
 
-## ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r14_osawa.jpg)*Takuya Osawa*
+## ![](https://i.ormos.uk/1d/7c/1d7c636ffca41aac6a8ccd7325ecfaee71ce27f0ee7a6df4fb70e4311f6d6f2c.jpg)*Takuya Osawa*
 
 Pelcak mulliganned his first hand, but kept a second six, casting [Into the North](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+North) for [Scrying Sheets](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets) on turn 2. Osawa started the beatdown plan early, casting [Boreal Druid](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) into [Kjeldoran Outrider](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider), and then [Surging Might](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Might) on the soldier, but Pelcak stopped that nonsense with [Arctic Nishoba](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arctic+Nishoba). [Gelid Shackles](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) on the Nishoba plus [Surging Might](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Might) on his Druid completely changed the momentum of the game, dropping Pelcak to 8 on the attack. [Zombie Musher](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher) provided a regenerating blocker for the blond Minnesotan, and Osawa was forced to hold back for a turn, choosing to cast Juniper Order Druid instead. [Boreal Griffin](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Griffin) a turn later gave Osawa an evasive attacker, but Pelcak's Nishoba had gone to the graveyard by that point, moving him back to 14 life, and then 18 when he cast [Soul Spike](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Spike) on the flier. The board was now mostly reset.
 
@@ -246,7 +246,7 @@ Pelcak 1 - Osawa 0
 
 Osawa again had a fast start in game 2, but this time it was backed up with [Adarkar Valkyrie](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Valkyrie). Pelcak had Sek'Juar Deathkeeper on his side, but the Valkyrie certainly seemed like trump in that situation. It's possible that Pelcak could have dealt with the snow angel by itself, but when Osawa added [Aurochs Herd](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs+Herd) and [Karplusan Strider](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider) to the party, it was all over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r14_pelcak.jpg)*John Pelcak*
+![](https://i.ormos.uk/ad/e1/ade1f201bbb77b29c568433114793d80df647fb949483c6322a9f1cca2cb0c8c.jpg)*John Pelcak*
 
 Pelcak 1 - Osawa 1
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 96fc3141bce2ebf88ea0fd610c1c6219fc3709045600bfaf51e537d5948e0ec9
 render_recovery: []
 ---
-![Feature Match: Cuneo vs. Okamoto](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/889.jpg)
+![Feature Match: Cuneo vs. Okamoto](https://i.ormos.uk/cd/5b/cd5bbf63952d77229375f0fa420c1e06a339f66bb54a8d513c6e23ca3169d60b.jpg)
 
 By now, everyone knows the story with Jin Okamoto. After years of barely missing Pro Tour Top 8's (often on tiebreakers) he finally broke through and made it to the finals at Worlds. Even before then, "The Last Emperor" was one of the most respected players in Japan, and now he's going on an incredible run with an 8-2 record. His opponent, Andrew Cuneo, seems to fade in and out of the Pro Tour spotlight. He made the Top 4 of Team Pro Tours back-to-back years with Car Acrobatic Team, and also won the Magic Online Worlds Qualifier, where the grand prize was an invitation with travel expenses paid. He placed in the money at Worlds, yet apparently isn't quite eager to devote more energy to the game.
 
@@ -54,7 +54,7 @@ Cuneo- "No. This is my big qualifier for Amsterdam."
 
 ### Game 1
 
-![Andrew Cuneo shocks the crowd by playing Magic](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/893.jpg)
+![Andrew Cuneo shocks the crowd by playing Magic](https://i.ormos.uk/10/0a/100a60c5f186b249f16ea2177a4b42613747edb36d75b3d018f46863d73ff13a.jpg)
 
 Okamoto mulliganed down to six. Cuneo played a first turn [Hermit Druid](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) with the help of [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), and Okamoto summoned [Skirk Prospector](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector). The Hermit was activated on turn two to dump the library into the graveyard, and [Exhume](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume) resulted in a turn two kill. Okamoto laughed with a tone of comical disbelief, as he looked through Cuneo's deck before conceding.
 
@@ -72,4 +72,4 @@ It seemed this match might be decided by draws- in the first game, Cuneo got a G
 
 Okamoto 1 - Cuneo 2
 
-![Giggly Jin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/890.jpg)
+![Giggly Jin](https://i.ormos.uk/dd/ce/ddcea29c0095754eecf192caa39d2ae39073ce98999f5633df5e19d3c7954a20.jpg)

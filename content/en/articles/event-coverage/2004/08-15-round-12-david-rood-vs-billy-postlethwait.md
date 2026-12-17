@@ -44,7 +44,7 @@ archive_source:
   sha256: 2c52d0166294b634219e480d61209a9db3fb076c419bd0b025b33636a024e9b5
 render_recovery: []
 ---
-![Billy Postlethwait](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/fm12_1.jpg)
+![Billy Postlethwait](https://i.ormos.uk/67/26/67269bb7b144ec388a176dda23e61eb5060a326e7edc7ac6526af05eee1d92d5.jpg)
 
 This matchup of National Team alternates (David Rood is Canadian, while Postlethwait is American) featured two of the bigger deck stories this weekend. Postlethwait was playing Vial Affinity, the most popular deck in the environment and one that still manages to post strong finishes in spite of all the hate directed at it by other decks. Rood was playing a Gabriel Nassif-designed [Tooth and Nail](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck that splashes red only for [Electrostatic Bolt](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)s. Thus far, it has served the Frenchies running it very well.
 
@@ -58,7 +58,7 @@ Jeroen Remie came up after game 2 and informed Rood that his deck was awful. "Fi
 
 "Okay David, if you say so. Jeff Garza certainly didn't do very well with it when he played me," was Remie's retort.
 
-![David Rood](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/fm12_2.jpg)
+![David Rood](https://i.ormos.uk/34/2e/342ec2e491d2ca94634b9ee1cd005d4b2f453cafc1c48db64e9320e6fc68285c.jpg)
 
 Five removal spells in the first four turns for Rood (including three [Oxidize](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize)s) cleared Postlethwait's board, and earned some mutters from BillyP. [Tel-Jilad Justice](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Justice) on turn 5 did it again. [Eternal Witness](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) plus another Justice killed a [Chromatic Sphere](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) and a [Glimmervoid](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid), and Postlethwait died with no permanents on the board, lamenting Rood's amazing draw.
 

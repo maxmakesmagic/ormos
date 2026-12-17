@@ -101,7 +101,7 @@ render_recovery: []
 ## BLOG
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b28.jpg)*Pod 1 had few established Pro Players*
+![](https://i.ormos.uk/7f/c5/7fc531ca0c51971d493cbe30ca167f5b0cedfc26fed6acf2b2507cc345355ee3.jpg)*Pod 1 had few established Pro Players*
 
 The pod looked rather easy for former World Champion Julien Nuijten. It was pod one, but most of the players were unknown to him. Many of them were amateurs who had good sealed decks yesterday and whose draft skills might not be as good as their pack-opening-skills.
 
@@ -133,7 +133,7 @@ Andersen 0 - Thijsen 1
 
 The Dutchman comments after the game, "I've never drafted this before, it just looked like fun to draft." The Magemark deck could be the new twist on the "Drakes" drafting archetype Raphael Levy made popular at GP Hasselt three weeks ago; with a pack of Ravnica gone, the Guildpact enchantments step up to the plate if everything comes together. Where a single Magemark may not turn the game around, multiple Magemarks are the perfect addition for an enchantment-heavy deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b30.jpg)*Having taken a quick defeat, Andersen stills looks comfortable.*
+![](https://i.ormos.uk/41/b5/41b55ffcd5320e8940019e701a05f51b6fb3c64679be16b103016f355093179c.jpg)*Having taken a quick defeat, Andersen stills looks comfortable.*
 
 Andersen takes two mulligans and starts on the play with a [Wild Cantor](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor), a card that players seem to value very differently. Thijsen answers with [Transluminant](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transluminant), and again, has an early enchantment to enhance it, this time a Fencer's Magemark. With the help of Wild cantor, Andersen summons [Stinkweed Imp](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) without a permanent black mana source. Thijsen is off like a flash again, with [Bramble Elemental](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) and double Beastmaster's Magemark on Bramby and a token, dealing exactly 12 unopposed damage on turn six to kill Andersen.
 
@@ -146,7 +146,7 @@ After the match, Thijsen recounts how he drafted this deck, first-picking [Galva
 
 ## Sunday, February 19: 11:01 a.m. - Deck registration can be Difficult
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b31.jpg)*Hendrik Delakowitz, left, and Nikolaus Mölders have plenty of time to discuss their one-game match.*
+![](https://i.ormos.uk/20/4b/204b627180d3ec0895fc816305d823f97eb62533ee95c54e99fc6e929108075f.jpg)*Hendrik Delakowitz, left, and Nikolaus Mölders have plenty of time to discuss their one-game match.*
 
 The round 11 match between Hendrik Delakowitz and Nikolaus Mölder (both Germany) played out in only one single game. The players were deckchecked, and both received a game loss for deck registration errors.
 
@@ -158,7 +158,7 @@ All in all, of the 128 players on day two, 11 had a decklist registration error 
 
 ## Sunday, February 19: 11:48 a.m. - Round 11: Peer Kröger vs. Olivier Ruel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b32.jpg)*Olivier Ruel attacks!*
+![](https://i.ormos.uk/64/14/6414e96a9f4293cf1b5c2ad2905b53dd127a06d202aab976e355c9e64f64d0b6.jpg)*Olivier Ruel attacks!*
 
 Olivier needs no introduction at this point, as most of the people reading this probably voted for him at the Road Warrior invitational election. Peer is an old-school German player, who had his first PT top 8 in 1996, way before Olivier played his first Pro Tour. He has pretty much retired from Magic, but still shows up for the high-level events in Germany, like Nationals, the annual Grand Prix, and Worlds two years ago. That doesn't mean he plays bad though; actually, he made top 8 at the Worlds in Berlin. Still, his last draft was over a year ago, and he went 1-5, so he may be a little rusty. He could feel that in the draft, where he often didn't know what the right pick was, but he ended up with a decent Dimir deck that splashed for a little red. Olivier had a blue-white-red deck that looked unbeatable with the right draw, but could easily lose if he drew from the wrong side of the deck.
 
@@ -206,7 +206,7 @@ The second game was the same - Lührs had a fast start and browsed through his d
 
 ## Sunday, February 19: 1:43 p.m. - Round 12: Kenji Tsumura vs. Raphael Levy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b34.jpg)*Kenji Tsumura*
+![](https://i.ormos.uk/89/f0/89f04c483ad7f94136a8c7c6d72e04e6f24362b6da9c772dbf46585c196a3560.jpg)*Kenji Tsumura*
 
 Kenji starts with a [Boros Swiftblade](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade) and a [Boros Guildmage](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage), indicating to take the aggressive role in this matchup. Levy comes out not as fast with [Train of Thought](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Train+of+Thought) and a [Compulsive Research](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) he has to think about for a while, not sure what to discard. Kenji is known for his blisteringly fast, almost mistake-free game, and is the only Japanese player of three to advance to day two here at GP Dortmund.  
 [Shrieking Grotesque](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque) joins the fray for Kenji, but there is no black mana behind it. [Compulsive Research](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) for Levy puts a [Glint-Eye Nephilim](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Eye+Nephilim) into the graveyard, revealing himself to have a four-colored deck. [Steamcore Weird](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamcore+Weird) comes into play for him, but no red mana makes the Weird just average and it cannot stop the *Onslaught*. A Bloodthirsted [Bloodscale Prowler](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodscale+Prowler) seals the deal, and Levy scoops.
@@ -217,7 +217,7 @@ As he lost the first game within 10 minutes, Levy choses to play this time. Both
 
 Tsumura has just spoken his first word in this match, "yes", as Levy adjusted the life totals. Levy is slowly gaining: [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) stop the Prowler, and the [Drake Familiar](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Familiar) applies beats in the aur. Levy then adds a [Glint-Eye Nephilim](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Eye+Nephilim) to his board, gaining curious looks from the spectators and Kenji has to actually read the card, and read it again after Levy slaps [Flight of Fancy](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy) on it.
 
-![Cloudstone Curio](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone+Curio)
+![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 
 [Seed Spark](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seed+Spark) takes out the Flight and Kenji uses a Morita pro player card to represent the token creature. [Shrieking Grotesque](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque) and [Sell-Sword Brute](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sell-Sword+Brute) come in on Kenji's side, [Ribbons of Night](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+Night) takes out the Grotesque and Tsumura goes to 14. Levy is certainly playing an interesting deck, as [Cloudstone Curio](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio) makes Kenji read another card and the audience smile. Of course, with the many auras with comes-into-play effects Levy has, the Curio makes perfect sense - but even head-judge Riccardo Tessitori has to read the [Cloudstone Curio](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudstone+Curio), as it is a rare that is not exactly often showing up in draft decks.
 
@@ -235,7 +235,7 @@ An attack with the Chronarch is casually shrugged off by Kenji, who is looking r
 
 He takes everything to the red zone and having ostensibly counted his mana, Levy seriously considers the question: trick or no? The two cards in Kenji's hand might hold anything. The Japanese pro looks at the Frenchman expectantly, and Levy finally decides to block with the Chronarch, going to 8. Kenji has no combat trick, but another [Revenant Patriarch](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revenant+Patriarch) prevents Levy's counterstrike, and the Frenchmen looks annoyed. His flying [Glint-Eye Nephilim](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Eye+Nephilim) can't get offensive now and [Golgari Brownscale](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Brownscale) joins the defensive ranks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b35.jpg)*Raphael Levy*
+![](https://i.ormos.uk/b4/5b/b45b0e658229576ffd94dc57528c7a6c061093d25e205c3407a8c2b4218dacae.jpg)*Raphael Levy*
 
 Kenji has 13 power in creatures on the table and quickly serves with everything. The Nephilim jumps in front of the [Boros Guildmage](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) and the Brownscale takes on a Patriarch. Kenji is determined not to let the pressure down and adds [Boros Swiftblade](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade) to his board. Levy serves with the [Glint-Eye Nephilim](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint-Eye+Nephilim) and gains a little more gorund back to ten life with a copy enchantment on on [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters), negating the Swiftblade along the way. Frequent Brownscale dredgin and Levy's many draw spells have left him with only five cards in his library, but as the time is called for this match now, he will not die from decking. Kenji knows that Levy cannot have much left, as he takes up the Frenchman's graveyard and quickly assesses what Levy might still have.
 
@@ -249,7 +249,7 @@ After the match, Levy reflects about his play and notes that early in the game, 
 
 ## Sunday, February 19: 2:22 p.m. - Draft 2 Report - Table 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b39.jpg)*Drafto!*
+![](https://i.ormos.uk/67/a7/67a745c3061e5b13e0a095db05ba4de42564618853fa7fc241e39ec135eb3e73.jpg)*Drafto!*
 
 In the first draft, pod number one didn't look too scary. This time, it really appeared to be a tough one. Julien Nuijten, Jan Doise, and Olivier Ruel were just a few of the great players at this table. Olivier won his last pod, and had a 10-1-1 record. It seemed likely that he would have to go 2-1 to make the top 8.
 
@@ -257,7 +257,7 @@ He started with a rather weak booster. A [Disembowel](https://web.archive.org/we
 
 So after the first round of boosters, Olivier was heavily into black, but hadn't decided on the other colors yet. Goron to his left was white-green, and would be passing to Olivier.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b38.jpg)*Olivier Ruel ponders the meaning of life*
+![](https://i.ormos.uk/c0/a1/c0a1f73ea770103cd4522c953d360afd0589edfae3287419c29c14f71e8ba899.jpg)*Olivier Ruel ponders the meaning of life*
 
 He had to choose between [Vedalken Dismisser](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Dismisser) and [Brainspoil](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil) in the first pack, and stayed in color. The next two picks were a bit surprising: He got passed [Faith's Fetters](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and [Tolsimir Wolfblood](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolsimir+Wolfblood), which he couldn't be unhappy about. [Golgari Rotwurm](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm), [Gaze of the Gorgon](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+the+Gorgon) and a couple of [Vigor Mortis](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor+Mortis) also would make it into his deck.
 
@@ -295,7 +295,7 @@ But also the newly founded Wizards office Germany takes this chance to shine in 
 
 ## Sunday, February 19: 4:33 p.m. - Round 14: Michael Diezel vs. Mathias Wigge
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b40.jpg)*Mathias Wigge*
+![](https://i.ormos.uk/7b/58/7b5822a3a469b396c4b5e7a4c14e53560f3b407bc96acd53a672cf424195600e.jpg)*Mathias Wigge*
 
 The winner of this match would be able to draw into the Top 8, so the stakes were high. But the tension at this table wasn't, as both players chattered relaxed about past matches they've played.
 
@@ -309,7 +309,7 @@ Michael Diezel 0 - Mathias Wigge 1
 
 Michael started the second game with a [Torpid Moloch](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torpid+Moloch), while Mathias improved his Mana by casting [Farseek](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) again, followed by an [Absolver Thrull](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolver+Thrull) on the next turn. Michael summoned a [Stinkweed Imp](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and a [Vedalken Entrancer](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer) on his side of the table, while Mathias put the mighty [Strands of Undeath](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath) on his Thrull - "the two worst cards in my deck", as he said. Michael was obviously of a different opinion, as he had to discard two good cards. Even though he still managed to add another Entrancer to his side of the table, while Mathias cast an [Elvish Skysweeper](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Skysweeper) and a huge [Ghor-Clan Savage](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage) after successfully attacking with the Thrull. Mathias at first didn't apply much pressure while getting milled. He simply kept on attacking with the Thrull. Finally he played [Scatter the Seeds](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) and used one of the token to shoot down the Imp thanks to the [Elvish Skysweeper](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Skysweeper). That opened a way for the Savage, who got eaten by the Moloch and a [Fiery Conclusion](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion), while Mathias killed one of the Entrancers (who had blocked a token) with a [Last Gasp](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b41.jpg)*Michael Diezel*
+![](https://i.ormos.uk/43/d2/43d2b924a805b2876098b44da6f40f5e2dded92e744766faf67b6001721ca19d.jpg)*Michael Diezel*
 
 On the next turn he could [Disembowel](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel) the other Entrancer, which cleared Michaels Board but for a [Thoughtpicker Witch](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch). On Michael's turn he attacked with the witch, which enabled a bloodthirsty [Bloodscale Prowler](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodscale+Prowler). Mathias answered with a [Mausoleum Turnkey](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Turnkey), which provoked big laughter, because even if Michael had milled Mathias for many cards, the worst creature he could find in his graveyard to give him back was a [Dimir House Guard](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard).
 
@@ -321,7 +321,7 @@ Michael Diezel 0 - Mathias Wigge 2
 
 ## Sunday, February 19: 4:50 p.m. - Round 15: William Cavaglieri vs. Fried Meulders
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b42.jpg)*Fried Meulders*
+![](https://i.ormos.uk/c3/e8/c3e8074a65ef7f1a2d00a1fa825a579a193c09f7bc28053562d9e1fbd7ad69ca.jpg)*Fried Meulders*
 
 William Cavaglieri from Italy had a few pro points from many years back, but didn't play for quite some time. Then he became a playtester at Nintendo in Germany, and apparently the people there play a lot of Magic in their free time, since they got him to start again. He had 34 points going into the last round, and a win would put him into his first top 8.
 
@@ -372,7 +372,7 @@ Jan Doise 0 - Julien Goron 2
 
 ## Sunday, February 19: 5:43 p.m. - Thoughts on Guildpact
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b44.jpg)*Masashi Oiso*
+![](https://i.ormos.uk/b3/fe/b3fe37f6894e1d6adcb207554cfe4d928eeae3194f51fa81a8199a89691b343a.jpg)*Masashi Oiso*
 
 Before the final round, we have asked a couple of pros about their opinion on Guildpact in Limited- Here are their answers:
 
@@ -392,7 +392,7 @@ Nuijten: "Every guild has two or three very good commons, that's impossible to s
 
 Karsten: "There is no best common. There are, like, ten candidates, it totally depends on the deck."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdort06/b45.jpg)*Raphael Levy*
+![](https://i.ormos.uk/2e/cb/2ecbe8d0d1af6db9928020842d16f50a11a7944002e445135b38cb7a2c8338b4.jpg)*Raphael Levy*
 
 Levy: "In terms of power, maybe the Bat ([Blind Hunter](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Hunter)) or [Steamcore Weird](https://web.archive.org/web/20060219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamcore+Weird)."
 

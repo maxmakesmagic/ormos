@@ -44,7 +44,7 @@ archive_source:
   sha256: e736eb091062c865ea62e4eb159079755b67c9b3f2685c2f063ac22e846dfbbd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm10_1.jpg)
+![](https://i.ormos.uk/cf/c7/cfc744cdae1b333bc8acb07f9df5ab6ab3e9d1ce6325fc71920d1af851d21005.jpg)
 
 When people talk about the best French players in the Pro Tour right now, they invariably mention younger players like Gabriel Nassif. But there is a whole legion of older players who, despite not getting as large a spotlight as the young bloods, have been a constant force in the European circuit and the Pro Tour as well.
 
@@ -72,7 +72,7 @@ Frederic 1-0 Yann.
 
 With half the round's time gone, they shuffled in a hurry. Yann played second turn Myr, third turn Vulshok Beserker, fourth turn [Hematite Golem](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem). Courtois didn't seem too worried. He even took a few seconds to pose for the picture.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm10_2.jpg)
+![](https://i.ormos.uk/ca/46/ca46d0722d95e30831ae57945d1dd4c8af65b9cc3d127846fd5f23dfd3df8955.jpg)
 
 He used Predator's Strike to ice the Beserker and set his Viridian Longbow to work. Still, Hamon was in no mood to slow down. Every single turn he sent his crew in and dropped an extra creature.
 

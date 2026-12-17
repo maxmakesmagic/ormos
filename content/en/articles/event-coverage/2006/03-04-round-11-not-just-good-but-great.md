@@ -48,7 +48,7 @@ This match pits grizzled Pro Tour veteran Jelger Wiegersma against relative newc
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm11_jelger.jpg)*Wiegersma had to stay one step ahead of Goron*
+![](https://i.ormos.uk/92/43/924389d6249f8b9ed6efb4068cdccba38167385a4b09b44e1a30d7d443050c59.jpg)*Wiegersma had to stay one step ahead of Goron*
 
 Goron began this one with a double mulligan, then had his hand stripped by two [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate)s. The first revealed Congregation, Hierarch, [Goryo's Vengeance](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance), and Shizo. Congregation was removed from the game, followed by Vengeance next turn off the back of a new signet and [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) No. 2. Goron looked to be out of gas as Jelger began running a City-Tree, but a [Loxodon Hierarch](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) followed by [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) looked like he might be able to get something rolling.
 
@@ -56,7 +56,7 @@ The Good was hit by [Faith's Fetters](https://web.archive.org/web/20060304000000
 
 With just a wrath in hand, Jelger was looking much more uncomfortable. A [Sensei's Divining Top](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) joined the French player's side and all Jelger could draw was a useless second copy of Wrath. From here Goron's deck did what that deck does given the chance, playing huge creatures, gaining life, manipulating the deck, and drawing fists of cards off of [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good).
 
-![Greater Good](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
+![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 Jelger did what he could, but at this point his turns looked more like a good draft deck while Goron's turns had the card drawing muscle of a Type 1 deck. Various copies of Yosei and Kokusho showed up, Goron's hand continued to swell, and Jelger's turns began to consist of skipping badly needed untap steps. As the game wound down Julien showed his opponent two more copies of Yosei in hand and that was more than enough for Jelger to throw in the towel and head for his sideboard.
 
@@ -70,7 +70,7 @@ A [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizard
 
 [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) came out and Jelger opted for [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) rather than a [Mortify](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) on the [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good). [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) hit Yosei, leaving [Cranial Extraction](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) and [Bottled Cloister](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister) in his opponent's hand. At five mana, Goron simply said go rather than cast any of his spells. In response to the rat on Jelger's turn however, Goron roared into the lead with a [Goryo's Vengeance](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) on Kokusho, setting up a 10-point swing in life and a new set of cards for his hand off of [Greater Good](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm11_goron.jpg)*Goron's steady hand paved the way to victory*
+![](https://i.ormos.uk/c1/c6/c1c66ee0a4da6630fab4f96b03627d0928234ae948afa9d876cbc25c8b18f101.jpg)*Goron's steady hand paved the way to victory*
 
 Jelger gave an audible sigh seeing the card, knowing it had come off the top since he'd just used [Castigate](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate) to make sure the coast was clear. It's a scenario anyone who has ever played discard knows well; that painful moment where you've discarded your opponent down to something manageable but then they pull away with help from their deck at that crucial moment.
 

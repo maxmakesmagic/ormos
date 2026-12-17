@@ -44,7 +44,7 @@ archive_source:
   sha256: b6eafcbf57c2dbe3fd2c03882f81d9b8828a3f2f6d156e570c6ea9ffd5449b82
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm10)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm10)
 
   
 [Jon Finkel  
@@ -57,7 +57,7 @@ vs.
 David Ochoa  
 (Draft)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
 
   
 [Shahar Shenhar  
@@ -70,7 +70,7 @@ ChannelFireball's soft-spoken David Ochoa presents a figure like a physicist mul
 
 His opponent this round is Michael Hetrick, who won his chance to compete this weekend in the guise of his alter-ego, \_ShipItHolla, *Magic Online* superstar. Hetrick is on Team Panik, whose Block Constructed deck has been making waves.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r11_hetrick_vs_ochoa.jpg)
+![](https://i.ormos.uk/3e/96/3e96892d558fbaa24509b65ada5a7c490945901ca4f846344aa21b63e0c10b9c.jpg)
 
 *While David Ochoa is hoping to add a Pro Tour Top 8 to his resume, Magic Online gamer Michael Hetrick (AKA \_ShipItHolla) doesn't intend to make the ChannelFireball member's goal easy to achieve.* 
 
@@ -82,7 +82,7 @@ Ochoa won the die roll and had to mulligan for his efforts. Hetrick stayed on se
 
 Hetrick drew his card and thought for a moment before attacking with his Creeper. Ochoa gave an object lesson in the art of the snap-blocking. As soon as Hetrick's hand was off the Creeper, Ochoa announced "block" without moving an inch. It happened so fast that Hetrick needed to confirm it was happening. With a shrug he put the Creeper in the bin, and then played a [Swamp](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and [Barter in Blood](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r11_hetrick.jpg)
+![](https://i.ormos.uk/9a/ef/9aef7e9e16efc22fb319531f1d4945c2ca29179e023b80c7f576ddfed23581e9.jpg)
 
 *Hetrick's deck has plenty of removal to keep his opponent's forces at bay.* 
 
@@ -108,7 +108,7 @@ Finally Hetrick's deck saw fit to serve him up a fourth land, and Hetrick tapped
 
 Hetrick played [Evernight Shade](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evernight+Shade) with a frown, leaving two mana open. Ochoa thought for a moment on his turn before tapping down the Shade and swinging with [Archangel](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+240205). Hetrick blocked, then went for [Peel from Reality](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) on his Shade and the [Archangel](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+240205). Ochoa pulled Restoration Angel out of his hand and briefly flashed it by saying, "I'll respond by..." and then after realizing that he couldn't flicker his [Archangel](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+240205), "doing nothing," with a sheepish smile on his face. Hetrick laughed and nodded.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r11_ochoa.jpg)
+![](https://i.ormos.uk/3a/bf/3abfa3c20487ad4c9c499265f751e512250ca9d6d737804d6c599083400a5657.jpg)
 
 *My [Archangel](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+240205) is an Angel? Well, this is awkward.* 
 

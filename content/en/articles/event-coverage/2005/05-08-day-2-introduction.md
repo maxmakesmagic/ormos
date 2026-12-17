@@ -44,7 +44,7 @@ archive_source:
   sha256: b344f8ee788a38b85d0ee9048d1eeb81991b80d0563cd0bb1c2ff2dd8feb92ad
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/d2_end.jpg)
+![](https://i.ormos.uk/e2/7b/e27b6c99ed058b3f52389bc3185d1fe9789e7bdc40426444b5611c05e89ee465.jpg)
 
 What a great weekend. We've seen the skins game payout in full effect, the buzz about the Pro Tour Players Club and Hall of Fame coursing around the event hall, 10-mana spells flying everywhere, and a complete Pro Tour virgin who led the standings until right at the end. Oh, and have we mentioned that there's still one day left? 
 

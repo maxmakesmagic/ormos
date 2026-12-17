@@ -44,7 +44,7 @@ archive_source:
   sha256: 6ab2bb54216060f65e7a1b411c9d7ebe1a3d2aeec5b655c8daa829effda5e2f0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bhead1.jpg)
+![](https://i.ormos.uk/1c/37/1c375d53de7bd16a5fa54f8aa32cc9d523949754095ec8c2a4c73c2e5b57e3db.jpg)
 
 ## BLOG ARCHIVE
 
@@ -70,7 +70,7 @@ Got a story suggestion? [Discuss 2005 Pro Tour London](https://web.archive.org/w
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bpizza.jpg)*Passing the BDM pizza test!*
+![](https://i.ormos.uk/40/a2/40a28c8ec14ba7ee81a97fd07d2200c221b3d91ff43f2a50450121bbaa56fb5e.jpg)*Passing the BDM pizza test!*
 
 It is a long running joke among the coverage veterans to suggest getting pizza for dinner when in a new country for the first time. Back in the day that was often the only choice if you wanted to dine on the company, since the powers that were did not have very sophisticated taste in food. For my first dinner in Japan I was offered a choice of pizza, McDonalds, or the Hard Rock Café.
 
@@ -88,7 +88,7 @@ Now, I am something of a pizza snob. I grew up in Brooklyn and have some pretty 
 
 While we ate the surprisingly high-quality pizza we discussed Day One and looked for the emerging storylines. Both Ted and I brought up Nicolai Herzog and Tomi Walamies making it through to Day Two. Randy dismissed those as variants on a well-worn story of formerly great players returning successfully to the tournament scene.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_walamies.jpg)*Tomi Walamies' last PT Top 8 was Venice 2003.*
+![](https://i.ormos.uk/1e/da/1edace068582e0c600ec61de06302a540ecebda036cac9bf248aab76e8c87d07.jpg)*Tomi Walamies' last PT Top 8 was Venice 2003.*
 
 I'm sorry Randy. I don't think you fully appreciate what Tomi had to do to get to Day Two. He lost his first two rounds and then won his next three only to run up against [Umezawa's Jitte](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) in the final round. That is also the start of the story of Jeroen Remie getting eliminated in the sixth round but Tomi's ends on a happier note.
 
@@ -126,7 +126,7 @@ Perhaps Tomi should place an over/under wager with his fellow comedians as to ho
 
 After about a dozen events scattered about the globe for the past two weeks, the PTQ season for Pro Tour-Los Angeles hit its full stride this weekend. There are over a dozen in North America alone. The format is *Kamigawa* Block Constructed, which means you will likely visiting the Tournament Center quite a bit over the next few weeks as the decklists start flooding [the Top 8 page](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/la05ptq/welcome).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bsidee.jpg)*The PTQ drew a large crowd.*
+![](https://i.ormos.uk/9d/72/9d72ade559127ce9a6908e9dd3b92bdedd5bb342d177070fea8163f6b937acbe.jpg)*The PTQ drew a large crowd.*
 
 In the meanwhile, I thought I should wander around the 170-person PTQ that was taking place Saturday here in the side events area and see what some of the big names who have fallen on hard times were playing. The big deck that almost everyone seemed to be playing was the Monoblack Aggro deck that recently won an Arkansas PTQ in the hands of Brett Reason (featured in [Swimming with Sharks](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf49) this week). Flores dubbed the deck Black Hand and that seems to be the name that is going to stick.
 
@@ -146,7 +146,7 @@ I will try to bring you the Top 8 decklists depending on which event reaches its
 
 While writing the event preview for London, I was struck by the absence of Your Move Games while discussing North American players. There was time when YMG would go toe to toe with powerhouse teams like Tongo Nation, CMU, and TOGIT. The three stalwarts of the team -- Rob Dougherty, Darinw Kastle, and Dave Humpherys, have all receded from the limelight and await the final results of the Hall of Fame ballot.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bcedwards.jpg)*Edwards is following in some large footsteps.*
+![](https://i.ormos.uk/e5/b0/e5b0ef26f733b1682324b80b836736bebf2a2cb747787e47f0d852bde61cea26.jpg)*Edwards is following in some large footsteps.*
 
 Craig Edwards is a stand-out player for one of those other card games. His success has led him to focus more energy on playing **Magic** competitively. It also helps that the Kansas City native moved to the Boston area two years ago and hooked up with the YMG crowd. Craig was proudly wearing the red dragon (or poorly drawn pigeon, as the Neutral Ground crowd liked to call it) this weekend and doing it proud.
 
@@ -164,7 +164,7 @@ He went 3-0 with the deck…Rob would be so proud.
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bjapan.jpg)*The Japanese are tight knit when it comes to the Pro Tour.*
+![](https://i.ormos.uk/f4/5a/f45a58ede2232a7041c72a363efc9cdad665ff82a6ca16e987afeb4610fe03be.jpg)*The Japanese are tight knit when it comes to the Pro Tour.*
 
 "Somehow that story hasn't worn thin for me," mused Randy Buehler last night as we talked about the continued dominance of Japanese players on the Pro Tour. Of the 35 players who attended this event 45.7 percent -- known in some circles as 16 -- of them reached Day Two. Hidden in the shadow of their tremendous Day Two penetration is the fact that this the highest Japanese attended Pro Tour outside of the APAC region.
 
@@ -188,7 +188,7 @@ Going into the final draft, Kaji and Oiso were on top of the world with a combin
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bsele.jpg)*Yves Sele's country sparked a debate in the coverage room.*
+![](https://i.ormos.uk/29/55/2955ea8193c3cca42f2cfb15a855d15243d374ad22539decc8aedd795b38f7cd.jpg)*Yves Sele's country sparked a debate in the coverage room.*
 
 Jon Becker was like a dog chewing on a bone all day Friday. He could not figure out the origins of the country code next to Top 8 hopeful Yves Sele's name near the top of the standings. CHE stands for Switzerland but that has not been the assumption that Sele's opponents normally make, "Not so much this weekend but usually at Grand Prix players think I am Czech. I think it would be better if the country code was SUI or something like that."
 
@@ -224,7 +224,7 @@ Rich's fourth draft ended with a pair of losses and a surging tide of pessimism 
 
 **Magic: The Gathering** illustrator Jim Murray is going to need to find himself a catchy one-word name like Snapper, Bassface, or something if he wants to fit in with his fellow VIPs, Chippy and Puddnhead, this weekend. The three artists have been signing cards and selling artwork all weekend.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/bchippy.jpg)*Chippy was one of three artists signing at Pro Tour-London.*
+![](https://i.ormos.uk/a2/90/a290d159afbdf79061e9b55fc147a88d629657e4d89c07353bf6a11775ccf10c.jpg)*Chippy was one of three artists signing at Pro Tour-London.*
 
 Chippy (who does introduce himself as Brian) has been complimented on his work all weekend but has found a pattern to the cards with art that people really like such as [Footsteps of the Goryo](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo).
 
@@ -250,7 +250,7 @@ Have you ever wondered how your card evaluations stack up against Richie Hoaen, 
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_glasses.jpg)*Steven 'Glasses' Cohen in action at the PTQ.*
+![](https://i.ormos.uk/78/08/7808db946c845c81cfabe32451a606a273f10b3f3dbd69d2d407f027cafe4877.jpg)*Steven 'Glasses' Cohen in action at the PTQ.*
 
 Steven "Glasses" Cohen is a New York player who played in his first individual Pro Tour this weekend. Predictably, he was playing in the PTQ Saturday morning. His deck of choice? A creatureless burn deck that has good matchups against almost everything in the field except for White Weenie.
 
@@ -272,7 +272,7 @@ Glasses flipped his Top and played his eighth land and tossed Hidetsegu's Second
 
 There was a buzz in the air when it became apparent that the player sitting at Table 1 of the PTQ during Round 6 was running an [Enduring Ideal](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) deck. Nmandi Ogbechi used the abundant mana acceleration in *Kamigawa* Block Constructed to ramp up to an early [Enduring Ideal](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal). The Epic spell would then churn out Honden after Honden, [Genju of the Realm](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Realm)s, Night of Soul's Betrayal, or [Meishin, the Mind Cage](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/b_ptq.jpg)*The crowd gathered to see what everyone thought was new tech.*
+![](https://i.ormos.uk/28/68/2868dabb65041a0265113891810799e3c9bebda3aefd36909146e3d2ac439e41.jpg)*The crowd gathered to see what everyone thought was new tech.*
 
 Eric "EDT" Taylor was among the throng of rapt onlookers as Nmandi took on White Weenie for what looked to be a Top 8 berth in the PTQ. The crowd was all elbows as people jockeyed for position to see the new deck change the metagame.
 

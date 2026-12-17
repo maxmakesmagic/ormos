@@ -44,7 +44,7 @@ archive_source:
   sha256: 385165a28684a140aed2f4969ce6213afcff55c7606ade61133e20662d8468ca
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a909.jpg)
+![](https://i.ormos.uk/29/b0/29b0938b4fd7d7c190907c2c3cbe3aad8920687fb93ba243a32901966a50b676.jpg)
 
 Round 11 and both of these players are still in contention for the Top 8, the loser can still win out but the winner is looking to have a much easier ride. De Rosa confessed that he had no idea what he was doing in this matchup, the RW mirror.
 
@@ -60,7 +60,7 @@ He never needed it. A top-decked Lightning Rift and a cycled Dragon saw Antonio 
 
 Gomersall 1 – De Rosa 0
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a911.jpg)
+![](https://i.ormos.uk/4a/35/4a35ad811ffbc8ba0e67d0ec6a47446258c66af03850a8fb30698563c227cd66.jpg)
 
 After sideboarding Decree of Anihilation and Astral Slide become the key cards of the match up. The latter enabling a player to remove one of his creatures from the game, setting the board up for a cast or cycled Decree which leaves the Slided out creature in play all by itself.
 
@@ -88,7 +88,7 @@ Six minutes minutes were left on the clock, so this game was only going to be fi
 
 Gomersall muliganned going first but his hand of six was full of some powerful stuff – two Knights, an Angel and three land. De Rosa also had a Knight and the first two traded.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a910.jpg)
+![](https://i.ormos.uk/74/c1/74c1bcb7babeb244735161e7c7be1ab0e0876a48164193a839a6d8edf1c58bf4.jpg)
 
 Sam flopped his other two creatures onto the board, the Angel morphed. Antonio ripped a Mountain to cast a Starstorm for two that blew the Angel up. Gomersall’s stuff was not running out either, a Slide from threatened to protect the Knight from anything the Italian might be able to do. 
 

@@ -62,7 +62,7 @@ The players shuffled their decks and then presented them to each other for furth
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/QF1_Krempels_Scott-Vargas.jpg)*2006 U.S. National Team member Luis Scott-Vargas faces former U.S. National Champion Craig Krempels, while fellow former U.S. National Champion Antonino De Rosa plays out his match in the background.*
+![](https://i.ormos.uk/e0/19/e01957ad43445207a37de14685a8fa4d5bab27d62127711ec26c534d1c89dbbc.jpg)*2006 U.S. National Team member Luis Scott-Vargas faces former U.S. National Champion Craig Krempels, while fellow former U.S. National Champion Antonino De Rosa plays out his match in the background.*
 
 Luis started the game off with a [Calciform Pools](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciform+Pools), which met an "It doesn't even produce colored mana!" from Craig. "You've already messed up." Craig then gave a little cheer when Luis missed his third turn land drop. He was quieted a bit when Luis managed to get the next two lands in a row. "Man, two in a row! I wanted the easy one!"
 
@@ -88,7 +88,7 @@ Luis went deep into the tank on his next turn before coming out with a morph tha
 
 Craig Krempels 1, Luis Scott-Vargas 1
 
-![River of Tears](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=River+of+Tears)
+![River of Tears](https://i.ormos.uk/60/1b/601bb4618615200e34f11dd7d4c2112dba620949d6b836bf07ab0445a9cea386.jpg)
 
 "Did you have another Pact in your hand at the end of the game?" Luis wondered.
 
@@ -114,7 +114,7 @@ Both players were happy with their hands for this fourth game of the match. When
 
 Craig continued to develop his mana with a Signet and some more lands, while Luis stumbled around on two lands for a couple more turns. His deck did finally cough up a land, though, and it was the perfect on in a [Calciform Pools](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciform+Pools). Now he could play lands without actually playing lands. Craig was way ahead, though, and he keep the pressure on by suspending an [Aeon Chronicler](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) for one and sending it back to Luis. Luis started to build up his own board with a morph, but he was still stuck on only three lands.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/QF1_Krempels.jpg)*Krempels takes careful notes while resolving Castigate.*
+![](https://i.ormos.uk/6c/bd/6cbd54f90d4996affc8caf05cb6081f996a4cef061c6b73c3fb6c341e0f7b8a1.jpg)*Krempels takes careful notes while resolving Castigate.*
 
 When Craig [Castigate](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate)d Luis on his next turn, he saw a hand that had gotten an additional [Remand](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) and a [Rune Snag](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag), but not much in the way of business. It also still contained two Shapeshifters, meaning that the morph in play was either a third, or something else. Krempels took the Venser, since it would buy Luis some extra time here in a few turns if it hit play. Craig was so far ahead in mana sources that the Snags wouldn't hurt him too much, especially since he knew to play around them. Craig kept beating with his Chronicler and dropped Luis to 10.
 
@@ -152,7 +152,7 @@ Fortunately, he had it, and was able to slip out of the lock for the time being.
 
 On his turn, Craig put his head into his hands and thought for a really long time. "Am I just dead, Fob? You can tell me. I think I'm just dead."
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
 Craig managed to resolve a [Damnation](https://web.archive.org/web/20070729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation), but Arcanis slipped back to Luis's hand. After a brief vacation, Mr. The Omnipotent came back for a bit more action.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ef10d22df90d4047cdcd786c4018b3e082cab6261ad737e7a69fd64306f84c4a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R17_Arita_Nassif.jpg)*Gabriel Nassif and Ryuuchi Arita play hardball.*
+![](https://i.ormos.uk/ce/e4/cee493f2711f42776e8c3399d1044729ce3ec50c86eefe2a5663a79f034f8367.jpg)*Gabriel Nassif and Ryuuchi Arita play hardball.*
 
 For Round 17 the feature match area was graced with a pair of competitors with 10 Pro Tour Top 8s between them. With 6 to his opponent's 4, Gabriel was out in front, but there was a nod to Japanese **Magic** prowess in his deck choice. Nassif is playing AngelTop control, a deck piloted by Masashiro Kuroda at the Japanese 'Finals Competition' in the Extended portion on his way to victory.
 
@@ -59,7 +59,7 @@ Nassif's good start continued as he had a solid keeper while Arita was forced to
 
 Gabriel meanwhile had a [Trinket Mage](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) to find an [Ancient Den](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den), keeping his mana well fixed. The mage (of the trinket variety) was taken down with speed by Arita, who finally found a second land and a [Lightning Helix](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), but there was nothing that could stop [Meddling Mage](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) from swinging with a freshly equipped [Umezawa's Jitte](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte).
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Arita effectively cleared the board with a [Sudden Shock](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) to kill [Meddling Mage](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage), which was soon followed by a removed counter to kill the lion. Nassif simply untapped and played another [Trinket Mage](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage), finding a [Sensei's Divining Top](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), which he played.
 
@@ -74,7 +74,7 @@ For Game 2 it was Nassif's turn to take a mulligan to six, on the draw against A
 
 With damage from dual lands coming into play untapped, Nassif was down to 12 before playing a spell, the [Fire](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire) half of [Fire](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) to kill Isamaru. He followed this up with an Ancient Furnace and [Pyrite Spellbomb](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb). Ryuuchi's pace was not to be slowed, though. He played [Disenchant](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) on the new land, forcing Nassif's hand on using the spellbomb. Lavamancer got one shot in on the way to the graveyard and was then replaced by a new Isamaru. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R17_Arita.jpg)*Arita does the math.*
+![](https://i.ormos.uk/01/11/01115879b8f4d9efc6ca95d21d06e3070fbdf82c9a4a05c1f371efb0623e6ec9.jpg)*Arita does the math.*
 
 Everything was going to the face from Arita, as he threw out a [Firebolt](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) and continued to attack. Isamaru was dealt with thanks to another [Pyrite Spellbomb](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb), but on just 7 with an imminent flashback [Firebolt](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt), Nassif was on a clock, and he knew it. An [Ice](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) drew Nassif a card, and when the [Firebolt](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) was flashed back, the Frenchman had a [Divert](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divert) to try to get back in the race. 
 
@@ -102,7 +102,7 @@ Top spinning began, and Nassif put down another threat - this time a morph.
 
 Arita's response was a lot of thought, followed by a confident slam of Fledging Dragon onto the board. Knowing what was on top of his deck, Nassif didn't fight the dragon. With Arita having exactly threshold, the undercosted [Shivan Dragon](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) looked pretty threatening front and centre of Ryuuchi's board. Suddenly Nassif didn't fancy attacking. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/R17_Nassif.jpg)*Gabriel Nassif is looking for his seventh Pro Tour Top 8.*
+![](https://i.ormos.uk/92/94/929450e90fd85d8a8ebb8ebbee7b42ad7408091d6022a5688a2191604363b611.jpg)*Gabriel Nassif is looking for his seventh Pro Tour Top 8.*
 
 Instead he passed his turn without play and looked on as a [Molten Rain](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) attacked one of his white sources. This forced the [Exalted Angel](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) (as the morph always seemed likely to be) to flip. The dragon swung through unimpeded, and Arita played a [Firebolt](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt) at Nassif's head with a single card left in hand. Nassif, on just 7 after the big swing, was forced to use his [Sensei's Divining Top](https://web.archive.org/web/20061201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) to counter the Bolt just in case. He then tried to race with an Angel swing before replaying the Top. 
 

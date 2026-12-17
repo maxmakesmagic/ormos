@@ -44,7 +44,7 @@ archive_source:
   sha256: 94c6317f80d947bfec142806b4e9cb55b56eba80f8896fa84ec53fcf30294d9e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm7_1.jpg)
+![](https://i.ormos.uk/e0/a1/e0a17ce89b38c27ac9899e13305516335c930cc0997061f9b168775aaf10cfc1.jpg)
 
 Round 7 brings in a clash of the old and new. Manuel Bevand has been around for a while and enjoyed a bit of a renaissance at Worlds, where he cut through the field all the way to the semi-finals. Reinhard Blech is German player with a Grand Prix title to his name, but only had two byes here today. Bevand has the Cog deck from Worlds while Blech is running Affinity.
 
@@ -58,7 +58,7 @@ Bevand was desperate for a second plains, but his deck was refusing to cooperate
 
 Bevand started to chump with random cogs off the top of his library. A [Sunbeam Spellbomb](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbeam+Spellbomb) clawed back some life and an AEther Spellbomb sent the Rigger back to Blech's hand. He then found a [Trinket Mage](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage). That found a [Pyrite Spellbomb](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) to take down Blech's AEther Vial before it could bring back the Rigger.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm7_2.jpg)
+![](https://i.ormos.uk/de/ca/decab5e6cc415d5a045339839f7f88ae215476036cedb7a15ad97145710dc710.jpg)
 
 Bevand still couldn't quite stabilize as a Worker, Nexus and [Cranial Plating](https://web.archive.org/web/20040911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) kept chipping at his life total. The Frenchman died within a couple of turns, still unable to find a second plains. 
 

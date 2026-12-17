@@ -55,7 +55,7 @@ The match began with a plethora of mulligans, with Stark going to six and Centau
 
 However, recovering from a mulligan to four for a mana-hungry control deck is difficult, and for Centauri, it proved to be insurmountable when he had no [Supreme Verdict](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict) when Stark flooded the battlefield after his attacks on the third and fourth turn.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_stark.jpg)
+![](https://i.ormos.uk/b2/58/b25826e76cfd1c2e7ace5f89c7017ac8075351f67831cf39234b77f002268f45.jpg)
 
   
 *No. 1 Ranked Player Ben Stark* 
@@ -64,7 +64,7 @@ In the second game, Stark led with [Dryad Militant](https://web.archive.org/web/
 
 Wary of a Spear of Heliod (which Stark had waiting in hand), Centauri passed the turn with four open rather than playing Jace, only to see [Xathrid Necromancer](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xathrid+Necromancer) resolve from Stark on the next turn. “That was pretty good there,” Centauri said, taking 3 from Stark's creatures after [Celestial Flare](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare) bought Centauri some life. The sacrificed Soldier of the Pantheon, which was sacrificed to [Celestial Flare](https://web.archive.org/web/20131208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Flare), was replaced with a zombie token, and Stark passed back. Centauri again passed with five open, and was helpless to Stark's Spear of Heliod on the next turn.
 
-![](http://staging.wizards.com/mtg/images/daily/events/gpdfw13/qf_centauri.jpg)
+![](https://i.ormos.uk/03/dd/03dd5dde97d24fdde5f6ea43e1a2caec7ceaa8ecf14ce1f6828b4ffabd47abed.jpg)
 
   
 *Eric Centauri* 

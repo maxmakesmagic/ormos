@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Jelger Wiegersma v. Luigi Sbrozzi
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob04/qf1_2.jpg)
+![](https://i.ormos.uk/e0/de/e0dec87f947e8d9e7c5977516f15db280ffcbcf38fcf7af073da2495f3768d3a.jpg)
 
 Both players were rubbing their eyes from the bright camera lights as they shuffled up for their quarterfinal match. Neither had gotten much sleep. There was too much on the line not to burn the candle at both ends. This is Jelger Wiegersma's second Pro Tour Top 8, the last coming at New Orleans two years ago. Luigi Sbrozzi was in the hot seat for the first time. Wiegersma is playing the tournament's defining deck: Affinity. Sbrozzi is playing a variant of the Big Red control deck, but the lack of [Furnace Dragon](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)s in his sideboard made this matchup less than stellar.
 
@@ -103,7 +103,7 @@ Sbrozzi gave the high-sign to fellow Italian quarterfinalist Rafaelle Lo Moro, w
 
 "I think he's going to win the Pro Tour." - Jelger Wiegersma
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob04/qf1_1.jpg)
+![](https://i.ormos.uk/a9/24/a924602d4603eeab0077f9c9e2cb1cd2530e6ef05628944cb081a3f8540b13ea.jpg)
 
 Wiegersma started with [Aether Vial](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial) and [Myr Retriever](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever), which Sbrozzi cut down with [Fireball](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) before there was anything for it to rescue. The Vial put an [Arcbound Worker](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) into play at end of turn, and then Wiegersma untapped and and played a second Vial and big [Myr Enforcer](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). Sbrozzi played [Pyrite Spellbomb](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) and waited for the Enforcer to hit the Red Zone before he [Shatter](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed it. Wiegersma's Vial gave him an instant-speed Ravager to eat the 4/4. He played a replacement.
 
@@ -139,7 +139,7 @@ Neither player touched their sideboards for Game 4. Wiegersma started with [Arcb
 
 He tried a [Frogmite](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and lost it to [Electrostatic Bolt](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt). Sbrozzi brought out the mighty [Arc-Slogger](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger). Wiegersma showed him the third Vault and Sbrozzi sighed, knowing that he wasn't able to keep him off [Terror](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) mana. Sure enough, the Slogger went to the bin. Sbrozzi had a replacement. Wiegersma flew over for a damage and chumped with his Ravager, giving the counter to his [Ornithopter](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter). He even had a pair of [Myr Retriever](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever)s to keep the Slogger at home. Sbrozzi [Shatter](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed the 'Thopter before it could get him too low.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob04/qf1_3.jpg)
+![](https://i.ormos.uk/a7/4c/a74c8182d6edd341b0d2f93b16b745a2d8cbc496e5d685ff160203f52ab21448.jpg)
 
 They stared at each other. Wiegersma made an Enforcer, and that got [Shatter](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed too. Unfortunately, when he showed Sbrozzi [Genesis Chamber](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber), he was allowed to keep it. He started building up his 1/1's, but his swarm plan was cut short when he ripped another [Terror](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror). He put the Slogger on Ice and hit for seven. Sbrozzi was holding useless redundant Damping Matrices. He drew another dud and then extended the hand.
 

@@ -56,4 +56,4 @@ Unfortunately, as Allan's health continued to decline over the last few years, h
 
 While Magic in Australia will miss the Mighty Allan Sharpe, it will forever be better because of him.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/aunat11/02_R8_Sharpe.jpg"></div>&#10;&#10;			<div><i>Long-time friends Paul Van Der Werk, Lindsay Heming, Scott Hunstad, Scott Smith, and Jim Bandas hold aloft Allan's favorite card; Mogg Fanatic.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ea/1c/ea1c5aa6283832b1642c92f3c702ad800c1567da8d5b39cbafed692f3721fe44.jpg"></div>&#10;&#10;			<div><i>Long-time friends Paul Van Der Werk, Lindsay Heming, Scott Hunstad, Scott Smith, and Jim Bandas hold aloft Allan's favorite card; Mogg Fanatic.</i></div>&#10;			</td>&#10;		</tr></tbody></table>

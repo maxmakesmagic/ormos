@@ -44,7 +44,7 @@ archive_source:
   sha256: 9b03954160726951a4eeb8133dfe5bac371e012aa343f525deffcc55038271d2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/qf2_1.jpg)
+![](https://i.ormos.uk/ab/9b/ab9be8d03374f64ffe386fd25e410bb5ae9947ff25be54605026b7fcc4a9e5fc.jpg)
 
 The new guy versus the habitual quarterfinals loser. The mysterious, often talked-about Canada with its forestland mystique versus the beatiful Sweden. Which will prevail?
 
@@ -79,7 +79,7 @@ Anton: The [Vulshok Berserker](https://web.archive.org/web/20040118000000/https:
 
 Aeo went first and kept while Anton mulliganed. No Myr for Aeo, and Anton had an off-color one. Still without a red mana Aeo put out [Elf Replica](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elf+Replica). Anton just played [Alpha Myr](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Myr) and passed. The two-power guys traded, and Aeo cast [Serum Tank](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) and added a counter with [Great Furnace](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace). Anton Cast [Frogmite](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) for one and chose not to attack with Myr, leaving blue and two open. That helped him to [Override](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Override) a [Barter in Blood](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood). The guys hit and Anton passed. Awfully slow beats versus [Serum Tank](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank). Aeo dropped Shambler leaving two open. Anton kept on hitting and played yet another off-color Myr. Paquette drew from Tank during main step and cast [Hematite Golem](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/qf2_2.jpg)
+![](https://i.ormos.uk/9d/c2/9dc237bdfe23e8bd87e162b529f0a0cf87006fa5fcf3d4790b396019dc9dedfd.jpg)
 
 Anton drew his fifth land and played [Platinum Angel](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel). Grab the Reigns immediately dealt with that and [Frogmite](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). Anton drew his second [Mountain](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and dropped an immensely large [Megatog](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) having five artifacts out. At this point both players were at thirteen life. Aeo thought for a long time. Then he hit with Shambler and Hematite. Anton blocked Hematite with [Megatog](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) and Shambler with Myr. Hematite became 9/4, and the Swede sacrificed Myr and land. Topdecked Thirst of Knowledge provided the missing lethal artifact.
 

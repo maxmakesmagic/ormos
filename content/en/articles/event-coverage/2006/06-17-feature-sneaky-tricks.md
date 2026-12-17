@@ -64,7 +64,7 @@ A similar play in a different match involved the same timing issue on a [Ghostwa
 
 *You have plains, plains, forest, forest, [Wild Cantor](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor) in play. Can you cast the [Conclave Equenaut](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut) in your hand? Why or why not? Think about it, and we'll get to the answer below.*
 
-![Gleancrawler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleancrawler)
+![Gleancrawler](https://i.ormos.uk/49/c4/49c46e1b28920d8bfeb268068592bcb782e560e50286bb7a62f5d1f3397b1e56.jpg)
 
  
 

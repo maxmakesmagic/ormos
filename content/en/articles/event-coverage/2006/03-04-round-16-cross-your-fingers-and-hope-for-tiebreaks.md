@@ -44,7 +44,7 @@ archive_source:
   sha256: 4ff0e5ac5f8c80bb74afaba01eec58754226c5319f96c0c842f52df59a7423be
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm16_moreno.jpg)*Moreno was on the verge of a second Top 8 in as many Pro Tours*
+![](https://i.ormos.uk/45/3c/453c12a04792840ecbf38d811ffe97fa008a8157efefb64e65370892ba8ab36d.jpg)*Moreno was on the verge of a second Top 8 in as many Pro Tours*
 
 Billy Moreno has certainly proven this weekend that his finals appearance in Los Angeles was not a fluke. Craig Jones finally overcame his own curse and entered the Top 8 two rounds ago courtesy of Moreno technology, and Billy has given himself a chance of making the Top 8 as well if he can overcome one final opponent.
 
@@ -58,7 +58,7 @@ Moreno continued the *Onslaught* with [Watchwolf](https://web.archive.org/web/20
 
 Moreno 1 - Goodman 0
 
-![Pillory of the Sleepless](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillory+of+the+Sleepless)
+![Pillory of the Sleepless](https://i.ormos.uk/23/51/235162930be3f05838b8d12fb31af262fb57c7da86f36277880347d02bbc07a6.jpg)
 
 ### Game 2
 

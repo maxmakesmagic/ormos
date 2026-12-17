@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
 
   
 [Elie Pichon  
@@ -64,7 +64,7 @@ Sam Black
 Shuhei Nakamura  
 (White-Green Humans)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
 
   
 [Melissa DeTora  
@@ -79,7 +79,7 @@ While Black is a legend in Japan, his opponent this round is a legend period. No
 
 Before the match, Black showed me a quick peek at his deck, revealing a [Geist of Saint Traft](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), [Invisible Stalker](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker), and [Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart). "You see the plan?" Black asked with a grin? I chuckled a little bit as he added, "You should be happy! The games aren't going to last too long!" Nakamura sat, shuffled , and fired off a quick mulligan as play got underway.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r3_black.jpg)
+![](https://i.ormos.uk/19/26/1926d20933fc0f1e94a864fcbc15a314c6632846bb35935de229d80b64a39e96.jpg)
 
 *"Do you see the plan?" Black asked, as he shows off a Geists of Saint Traft and a [Wolfir Silverheart](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart).*
 
@@ -97,7 +97,7 @@ Sam Black 1, Shuhei Nakamura 1
 
 Neither player made what was becoming an auspicious mulligan in this final game of the match. Once again, Nakamura started lightning quick. [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) followed by [Thalia, Guardian of Thraben](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) and [Mayor of Avabruck](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayor+of+Avabruck). Black once again built things up with an [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) of his own. For his efforts, he made a [Dungeon Geists](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) to slow down a mana-light Nakamura, keeping his Pilgrim under lock and key. Thalia continued to beat, however, and Black dropped to 14. A [Champion of the Parish](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish) Followed, and things looked like they were more or less even.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r3_nakamura.jpg)
+![](https://i.ormos.uk/5e/96/5e96e23fffafe8921b2e7fafd48a1c3c0ce60ca42d2066e8ee9b7a840304f829.jpg)
 
 *Hall of Famer Shuhei Nakamura is never an opponent you want to take lightly, no matter how light-hearted he is outside of a match.*
 

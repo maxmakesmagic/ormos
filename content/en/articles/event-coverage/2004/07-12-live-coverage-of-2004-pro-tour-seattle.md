@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-![Culling Scales](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Culling+Scales)
+![Culling Scales](https://i.ormos.uk/8e/06/8e06106d71d57217ce0ebc8b505790f630e25347d10690c8204a976960faed21.jpg)
 
 Japan has dominated Seattle. S.A.I. went 2-1-2 during the Saturday’s draft portion, and that included holding a strong lead over Pocket Rockets in round 11 before accepting a draw. S.A.I. features Ichirou Shimura, Masami Ibamoto and Ryuuichi Arita, and all three are newcomers to the Top 4. That’s in stark comparison to Japanese veterans [www.shop-fireball.com2](http://www.shop-fireball.com2/), who have more than 70 combined Pro Tour appearances. Jin Okamoto was a finalist at Worlds 2003 and has been APAC Champion. Tsuyoshi Ikeda made the Japanese National team in 2000. Itaru Ishida has made 12 Grand Prix Top Eights. The trio went 3-0-2 on Saturday to nail down the second seed in Sunday’s action.
 
@@ -77,7 +77,7 @@ A perfect example of this was when S.A.I. opened [Loxodon Mystic](https://web.ar
 
 Throughout the draft, the teamwork continued to be impressive. In an artifact-heavy environment, being able to properly divide up the draft picks becomes an important task. Whenever S.A.I. opened a pack, they quickly tried to figure out everything possible about the cards. Ibamoto knew that [Juggernaut](https://web.archive.org/web/20040712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) must attack, which is why he took it second. Shimura protected the [Leonin Bola](https://web.archive.org/web/20040712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) that was opened. He wanted to make sure that his teammate didn’t take the piece of equipment away from him. Then they had to decide what Arita would take. To accomplish this, they started pointing at almost every card on the table to figure out the implications of each of the different possible picks.
 
-![Pristine Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pristine+Angel)
+![Pristine Angel](https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg)
 
 When Ibamoto opened a pack, S.A.I. didn’t need to plan nearly as much. [Pristine Angel](https://web.archive.org/web/20040712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel) sat in the rare slot so Shimura got an uber-bomb for his deck. Sometimes the best strategy is to open awesome rares. S.A.I. exchanged a high five when they saw [Vedalken Shackles](https://web.archive.org/web/20040712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) come out of Fifth Dawn but were quickly down to business to figure out what Ibamoto would take.
 

@@ -74,7 +74,7 @@ This time, the pro player seminar was given by Pro Tour San Diego champion Simon
 
 Simon then went over the history of the Standard format, and how we got from Pro Tour *Theros* to the metagame that we face today. He also explained how a Day 2 metagame is different from a Top 8 metagame. "Mono Black was the most played deck in the Day 2 of Grand Prix Santiago, but that didn't convert into Top 8s. There were many red aggressive decks in Day 2, which made it troublesome for the Black decks. Similarly, Azorius-based control was the most played deck in the Day 2 of Grand Prix Albuquerque, but that didn't convert into Top 8s either."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/simon.jpg)
+![](https://i.ormos.uk/e2/ee/e2ee2be58727bfaa61e718ff9dcc4d4896d6c5389ad4d2cf09736d94968794ee.jpg)
 
   
 *Simon Görtzen gives his seminar on the Standard metagame.* 
@@ -102,7 +102,7 @@ After Simon's seminar came to a conclusion, the inimitable Richard Hagon took ov
 
 In various rounds, Rich had some a ton of interesting trivia questions. Do you know in which sets [Sowing Salt](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sowing+Salt) or [Defense Grid](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid) is printed? Who are in the Top 20 Austrian lifetime Planeswalker Point ranking? What are the Top 5 cards of the previous four GPs as written on the official event coverage? Is there a 4/10 creature in *Magic*? How about a 9/5?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/rich.jpg)
+![](https://i.ormos.uk/05/f1/05f194b7738ccf50679fac6054ec45080d3360b3907cd5d3b88afe893c4813c4.jpg)
 
   
 *Rich Hagon stumps the audience with British jokes.* 
@@ -1188,7 +1188,7 @@ Preparing for White Weenie might have been wise, as many players had been lookin
 
 [Shrivel](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrivel) was not the only card for Mono Black Devotion that players were looking for. "A lot of players asked for Hero's Downfall and Underworld Connection, and we even sold out of [Pack Rat](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat)," Jens Arndt from [MTGZap.com](http://mtgzap.com/) mentioned. After Owen Turtenwald's win in Grand Prix Albuquerque last weekend, that may not come as a surprise, as [Pack Rat](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat) is one of the best cards in the Black Devotion mirror match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/dealer.jpg)
+![](https://i.ormos.uk/c0/30/c03057987e812e69dbb3cbb2e3d8727f35d51c05719285d4ab6639880eeed685.jpg)
 
  
 
@@ -1211,7 +1211,7 @@ Mackl had been on the radar of the European GP coverage team for quite a while, 
 
 So how does it feel to be Valentin Mackl at the moment? "Awesome!" said Mackl. "These past couple of events have been an absolute blast. I'm at 22 pro points, qualified for the next two Pro Tours thanks to my Silver level, and now I'm looking to make it to Gold."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/blog_mackl.jpg)
+![](https://i.ormos.uk/e6/bb/e6bbd0e06f244872a09dab0288be614edb7ec516b76bfb0271ecd95c9d27c149.jpg)
 
   
 *Valentin Mackl*
@@ -1287,7 +1287,7 @@ Turn 1: [Cloudfin Raptor](https://web.archive.org/web/20131130000000/https://gat
 
 Lybaert, in the meantime, merely had a bunch of small creatures and a [Domestication](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domestication), but lacked an answer to the opposing Thassa. Two turns later, he packed up his cards, unable to block any of Mackl's attackers.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/r4_mackl.jpg)
+![](https://i.ormos.uk/da/7e/da7e3d1205c2b07f7716022e29e8c8dd371275bad4574925bcdb9631bb1248d8.jpg)
 
   
 *Mackl comes out of the gates quickly in game 1.* 
@@ -1302,7 +1302,7 @@ Lybaert, in the meantime, merely had a bunch of small creatures and a [Domestica
 
 This time, Lybaert had the aggro draw. He started off with [Cloudfin Raptor](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor) on turn 1 and [Tidebinder Mage](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidebinder+Mage) on turn 2. He had [Thassa, God of the Sea](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) on his third turn, but hovered it over the table, expecting a [Gainsay](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay). But Mackl didn't have countermagic, and Lybaert let out a battle cry of joy. When Lybaert had [Domestication](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domestication) for Mackl's [Nightveil Specter](https://web.archive.org/web/20131130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) on the next turn, it was over.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/r4_lybaert.jpg)
+![](https://i.ormos.uk/0e/c0/0ec05bad0bbd67f3f3aa1a2c89707a4d7a4c86f1ec93aaf668e50b9b09b0829c.jpg)
 
   
 *Lybaert enjoys his aggro draw in game 2.* 
@@ -1327,7 +1327,7 @@ The third game was a more interesting one. Lybaert started with a [Cloudfin Rapt
 
 So Lybaert waited, and Mackl patiently did the same. It was beautiful to see, like two sword masters dancing around each other, each of them waiting for the other one to make the first move.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/r4_fm.jpg)
+![](https://i.ormos.uk/7e/5e/7e5e404a21718fe0a5ad3cc6fb21a34340313e67186df454e24d39d5c43dfc27.jpg)
 
   
 *Mackl, holding several Gainsay, is content to just pass the turn.* 
@@ -1382,7 +1382,7 @@ On one side of the table sat Frederico Bastos, an old-time pro from Portugal who
 
 Both players were undefeated so far, running mono-colored devotion decks. Sajgalik brought the blue cards, Bastos was on black. As evidenced by the Top 8 of Grand Prix Albuquerque, this match-up can go either way, although it really didn't here ...
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/fm5_bastos.jpg)
+![](https://i.ormos.uk/4e/92/4e9286e3f47c2f0d409d437d67695e0aece723897046970e7a97d5ee88bfb66a.jpg)
 
   
 *Frederico Bastos* 

@@ -66,7 +66,7 @@ Deurloo didn't open a powerful rare but the pack had a number of solid picks for
 
 Snepvenger's pack gave his team another [Leonin Bola](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola). Pikula picked up [Fangren Firstborn](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Firstborn). Ravitz took a [Barbed Lightning](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning). Pikula opened [Fireball](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and snapped it right into his pile of cards.
 
-![Pristine Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pristine+Angel)
+![Pristine Angel](https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg)
 
 Ravitz's pack left The Max Fischer Players with some difficult decisions. Ravitz ended up taking the powerful [Arcbound Crusher](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher), leaving Frayman his third [Echoing Decay](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Decay) of the draft. The blue reappeared in Warmenhoven's strategy as he picked up a late [Spire Golem](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem). Later Frayman would regret letting the [Spire Golem](https://web.archive.org/web/20040710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) go through his grasp.
 

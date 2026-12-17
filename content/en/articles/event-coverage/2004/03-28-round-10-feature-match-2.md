@@ -44,7 +44,7 @@ archive_source:
   sha256: b6f2ea0634d34ff3d39bb644f5418dfa41b0ed8764df99e09d34ca8a5d268521
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/dr1_2.jpg)
+![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg)
 
 After having drafted next to each other Eugene and Mike now had to play each other for the first round on Sunday. Mike enlisted the aid of onlookers to get his deck sleeved in time, and then won the die roll, choosing to go first. Both players kept their opening hands.
 
@@ -78,7 +78,7 @@ Eugene dropped a [Scale of Chiss-Goria](https://web.archive.org/web/200403280000
 
 Mike drew a card with the [Aether Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Spellbomb), then played another [Mountain](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and [Detonate](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate)d the Stinger. His fliers took Eugene down to fourteen, while the Enforcer picked up the Stinger's counter. Eugene's counterattack hit Mike for five, and he played a land and a [Welding Jar](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar). Mike swung back with the [Spire Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) and then played an [Arcbound Fiend](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Fiend), which Eugene picked up and read to make sure he remembered it correctly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/dr1_1.jpg)
+![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg)
 
 Eugene still had no plays other than land, and had to watch as the Fiend stole the counter from the Enforcer. The fliers took Eugene to nine, and Mike continued to build up with a [Pyrite Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) and a [Wizard Replica](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica). Eugene's play of [Steel Wall](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) didn't help any, and when Mike finally found an [Island](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to play his [Looming Hoverguard](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard), Eugene conceded.
 

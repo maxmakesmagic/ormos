@@ -55,7 +55,7 @@ Though the name "Zabuton Nemonaut" may not mean much to you, don't fret. That is
 
 To start off, Wise took the white cards, Harvey the green cards, and Turian the black cards. With only the murmur of dozens of other teams as a backdrop, each player got down to the risky business of forming first impressions and making preliminary cuts.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a988.jpg)
+![](https://i.ormos.uk/5f/71/5f716c3748501148a743074eae0d9372777bb22c13c66db39bd62581ceed4716.jpg)
 
 "We have no Stingers," Gary noted immediately, before handing the white to Turian to see what he could do with it in combination with the black. Eugene noted that they had a [Slate of Ancestry](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slate+of+Ancestry), a powerful card for a Cleric deck likely to have many creatures alive into the midgame. Unfortunately, the cards were such that no Cleric deck was possible.
 
@@ -103,7 +103,7 @@ With Gary's deck occupying the place of honor on his lap, all three players exam
 
  
 
-![Erratic Explosion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erratic+Explosion)
+![Erratic Explosion](https://i.ormos.uk/4d/ff/4dfff9314fbfa7e17d94548528b6be59587f3745b6250a2df1254e888e219075.jpg)
 
 "I really think so," replied Eugene without a trace of doubt. Mike nodded, though he did offer a caveat after looking at Gary's red cards, which included [Erratic Explosion](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) and [Scattershot](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scattershot).
 

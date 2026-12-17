@@ -533,7 +533,7 @@ Matches 9-2 Games 12-8
 
 ### Round 12 – Helmut Summersberger
 
-<figure class="card-frame"><a><img alt="Chromeshell Crab" src="http://www.wizards.com/global/images/magic/general/Chromeshell_Crab.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Chromeshell Crab" src="https://i.ormos.uk/6e/ba/6eba849c066feaafd426bb4e3ac9b33f8e8224d6620b34fc2a2f78b8f510703a.jpg"></a></figure>
 
 I knew coming into this round that Helmut is playing monowhite control, and sat down quite happily to accept my bye. Game one involves some jockeying back and forth for advantage, but ultimately my blue cards carry the day. Game two shows just how much of an advantage u-w has in the matchups, as Helmut plays a Silver Knight and a morph, and then cycles Eternal Dragon before playing Pacifism on the morph I play on turn three. I take some damage for a few turns and then flip my Pacified Chromeshell Crab to take his Exalted Angel. Seems like a good trade to me. Helmut plays out his hand, including a Whipcorder with Dragon Scales and a White Knight. I play Vengeance, Stifle Helmut's attempt to return Eternal Dragon and play a Dragon of my own. I kindly allow Helmut to return his Dragon on his next turn and on mine drop Decree of Silence, with another Decree and Chromeshell Crab waiting in my hand. Helmut wisely scoops up his cards.
 

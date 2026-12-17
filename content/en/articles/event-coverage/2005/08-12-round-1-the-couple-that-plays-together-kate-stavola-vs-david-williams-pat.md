@@ -45,7 +45,7 @@ archive_source:
   sha256: 58547478e009063e8df6693f18ec9a6c03662281869569c09593a689778a2a12
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm1_stavola.jpg)*Kate Stavola, left, plays in the feature match pit next to husband Pat Sullivan.*
+![](https://i.ormos.uk/ca/ad/caadaed0e56dd2a65baa57c695da3600f452b8461b2053d56f4485d957909889.jpg)*Kate Stavola, left, plays in the feature match pit next to husband Pat Sullivan.*
 
 Kate Stavola stomped into the feature match area to play side-by-side with her husband Pat Sullivan. If there is one thing Kate seems to hate more than feature matches where the focus is on her gender, it is having both her and Pat in the feature match area at the same time.
 
@@ -61,7 +61,7 @@ There was also some history at work on that side of the table. Harvey used to be
 
 Kate's opponent also has a little history of his own. Dave Williams is most famously known in **Magic** circles as one of Courtney's Men - a team featuring Dave, Neil Reeves, and Bob Maher - but he is known all around the world for his second-place finish in the 2004 World Series of Poker. Dave has played in just about every **Magic** tournament he has found himself qualified for since his WSOP experience. He was pleasantly surprised by his Level 2 status and brought an interesting little 60-card concoction with him this weekend.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm1_sullivan.jpg)*Pat Sullivan couldn't answer an early Mindslaver*
+![](https://i.ormos.uk/30/bd/30bdb707e2c97c22db11e8c0458b45b9c693ff9d2af37cde81f45e0f8100733e.jpg)*Pat Sullivan couldn't answer an early Mindslaver*
 
 ### Game 1
 
@@ -81,7 +81,7 @@ Patrick noticed the judge and came over to point at the [Mindslaver](https://web
 
 One [Mindslaver](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) later, Game 1 was all over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm1_stavola2.jpg)*Kate Stavola focuses her chi for the right card.*
+![](https://i.ormos.uk/5c/b9/5cb910177833b5c85bf57593372ba3cf2dd9da0689ed50251d4d64706075bdb9.jpg)*Kate Stavola focuses her chi for the right card.*
 
 Meanwhile…
 
@@ -97,7 +97,7 @@ Kate was happy to have hit anything, "I have never actually taken a creature wit
 
 Williams' next game showed what happens when Rats gets paired with slower decks. Kate tore Dave's hand apart with a pair of Shortfangs, [Chittering Rats](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), and [Ravenous Rats](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats). By the time Dave had the mana to do any of the things his deck could do, it was too late.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm1_williams.jpg)*Williams was stung by Ink-Eyes.*
+![](https://i.ormos.uk/81/b2/81b2c17ad4b5b5dd7e965e1ff74cf343ba6924b7d915b6f4a615763aae3ee32c.jpg)*Williams was stung by Ink-Eyes.*
 
 In Game 2 of the TOGIT match, Patrick played around a [Condescend](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) for one by playing [Chrome Mox](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) on turn two before attempting his [Slith Firewalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker). Eugene made him tap a mana anyway to look for help from his deck but none was coming. Patrick had a second Slith to follow up and the game was over shortly thereafter.
 

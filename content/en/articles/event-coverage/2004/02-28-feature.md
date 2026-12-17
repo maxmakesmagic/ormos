@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## The Steaks Are High
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob04/kbogre.jpg)
+![](https://i.ormos.uk/07/6f/076f644a6a5d05973d9fa09ee0013391ee4716f09ac3dbac4fd424c3d8e631cc.jpg)
 
 If you fly halfway across the world to play in a Pro Tour only to not do as well as you hoped, what do you do to occupy yourself until your flight home? Sure, you can see the sights of the city, but if you still want to play Magic, there's always the intrigue of side events. Pro Tour players can't play in the Pro Tour Qualifiers that are often the most popular tournaments, but on occasion there is an open event with a big prize. This time around, Pro Tour Kobe has such a tournament. And the prize is beef.
 

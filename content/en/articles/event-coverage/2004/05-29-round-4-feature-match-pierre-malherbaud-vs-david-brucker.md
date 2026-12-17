@@ -44,7 +44,7 @@ archive_source:
   sha256: 5693c05e78ae9d6bf6460bf7fe9ad266ebc8c293a8d282670d72fca0c2f95de8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm3_1.jpg)
+![](https://i.ormos.uk/d9/c1/d9c1c4c3a699a3e0803c80aa2b73c62e1e5478341ec081662185f96031a15b89.jpg)
 
 The first match of the day for these experienced players. David is former European champion and usually posts good records on the GP circuit. Pierre on the other hand is no stranger to success either. He was runner up last year at Euro's and he won a GP. Let's see who woke up the best after their 6 hours waiting time.
 
@@ -60,7 +60,7 @@ David keeps his opener but Pierre is more optimistic: "it's perfect" is his answ
 
 [Sparksmith](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) hits play on turn 2 again and comes in for a point after a [Frogmite](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) got bolted. Like game 1 still not a lot of action from David's side, the only thing he can manage is a 4-mana Myr enforcer. On the meanwhile Pierre's perfect hand turns out to be pretty perfect indeed: [Goblin Warchief](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief) and [Goblin Sharpshooter](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter), which teames up with the [Sparksmith](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and takes down the Enforcer. David won't give up without a fight though and plays 2 [Pyroclasm](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)'s, the first one to take out the team of Smith, Warchief and Shooter. The second one finishes off the fresh [Siege-Gang Commander](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), friends and another Sharpshooter.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm3_2.jpg)
+![](https://i.ormos.uk/a6/b9/a6b92f4b5a0d9e38b5036357826cfeece7b6c1bc0888ee6c77bcae5bb41d4b03.jpg)
 
 Life totals are 15-5 at the moment in Pierre's favor and things still look grim for David as Pierre plays yet another Siege-gang commander. David is forced to despatch the 5-mana Goblin with a [Shrapnel Blast](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) but the 3 Goblins and a [Goblin Sledder](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder) are able to deal enough damage to make David scoop up his cards.
 

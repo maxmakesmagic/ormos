@@ -68,7 +68,7 @@ UG Tron. I wasn't losing with it online and didn't like anything else. Also beca
 
 I prepared by myself on Magic Online.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvan08/T8_Bonnefoy.jpg)
+![](https://i.ormos.uk/09/8d/098db69d75d9355c0e8b4cbf4402f66345fffd16365756f90a4bdb39d9e23517.jpg)
 
 **Name: Marc Bonnefoy**  
 **Age: 22**  

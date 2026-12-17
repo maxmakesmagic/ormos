@@ -247,7 +247,7 @@ Despite the fact that he costs ![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e
 
 So with the best commons in both *Onslaught* and *Legions*, red should be the odds-on favorite for best color, right? Unfortunately, it’s not quite that simple. While red has the depth and power in *Onslaught*, it really drops off after the Marauder in *Legions*. And when I say drops off, I mean literally falls off a cliff.
 
-<figure class="card-frame"><a><img alt="Crested Craghorn" src="http://www.wizards.com/global/images/magic/general/Crested_Craghorn.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Crested Craghorn" src="https://i.ormos.uk/bd/75/bd755fb25aafbd40efe2d24761f9ef74bf986b26f3e5cb3d05005fea240de618.jpg"></a></figure>
 
 The next card in the lineup is the Crested Craghorn. Not that this pseudo-removal spell is a great card or anything, but there is absolutely nothing else! The fact that it will always be a surprise is really the only thing it has going for it, as when someone passes the turn with ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) up, you can pretty much assure a Pinpoint Avalanche. This is nothing in comparison to the fact that Pinpoint can’t be killed by a lonely Sparksmith, cycled Solar Blast or a Lavamancer’s Skill. The last annoyance is its inability to kill creatures with tap effects like Timberwatch Elf, unless you can catch them before they go online. The card is still fine by all means, but nothing like the quality of the red commons in *Onslaught*.
 
@@ -255,7 +255,7 @@ The last dude worth noting before we get into the effect these cards will have o
 
 After those, we run out of cards that have any outstanding characteristics worth talking about, so I think it is beneficial to discuss the impact of the *Legions* pack on the archetypes containing red.
 
-<figure class="card-frame"><a><img alt="Skirk Outrider" src="http://www.wizards.com/global/images/magic/general/Skirk_Outrider.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Skirk Outrider" src="https://i.ormos.uk/72/03/72039444063cfd9117fa2f0266735dbbda3f7b423b5c7d91213baf8ac99421d0.jpg"></a></figure>
 
 The deck that received the most benefit from the red commons is certainly red-green. Since the Marauder is a welcome addition to any red deck or also a welcome splash, it seems like a moot point to mention him in specific regarding any archetype, although there is the notable mention of Backslide in blue-red. However, red-green does gain a number of tools to add to its already impressive arsenal. Skirk Outrider is clearly the main reason for this, due to the overwhelming number of beasts present in the two colors. *Legions* only increases this number and makes the card that much more efficient. Also important is the Crested Craghorn, as it finds its best home here with the company of Wirewood Savage, Vitality Charm, and Snarling Undorak to watch its back. Finally, we have the more mediocre cards that can have an impact on the late game for the red-green mage. Cards like Bloodstoke Howler can be extremely good in a deck full of beasts if given the time to work properly. The same goes for Macetail Hystrodon and Shaleskin Plower, both of which are very mediocre, but find a comfy home here.
 

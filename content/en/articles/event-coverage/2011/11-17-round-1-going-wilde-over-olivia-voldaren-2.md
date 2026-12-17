@@ -59,7 +59,7 @@ Patrick Chapin
 Brad Nelson  
 (Tempered Steel)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm2)
 
   
 [Shuhei Nakamura  
@@ -70,7 +70,7 @@ Brad Nelson
 
 Even with hundreds of the world's best players lining the hall in San Francisco, it's hard to imagine a better first-round pairing than American pro Patrick "The Innovator" Chapin and the reigning player of the year Brad Nelson squaring off in Standard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm1%20chapin_vs_nelson.jpg)
+![](https://i.ormos.uk/d7/61/d761f13748d0db3d3da245d85bfc4c952b58afd7c1c177f1467fbcd526a1ccad.jpg)
 
 *Patrick Chapin and Brad Nelson: two American pro players square off in the first round.*
 
@@ -103,7 +103,7 @@ Two more pings took care of the [Glint Hawk](https://web.archive.org/web/2011111
 
 Chapin 1, Nelson 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm1%20brad%20nelson.jpg)
+![](https://i.ormos.uk/e6/ec/e6ec1c5956b50ba5c12ec094a4cc94fdcb713ff955e15621d100676a93112886.jpg)
 
 *Brad Nelson's artifacts are struggling to stay in play.*
 
@@ -129,7 +129,7 @@ Nelson's [Inkmoth Nexus](https://web.archive.org/web/20111117000000/http://gathe
 
 **Chapin 2, Nelson 0**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/fm1%20patrick%20chapin.jpg)
+![](https://i.ormos.uk/49/b2/49b26a3c055ce5b8dd93bb543cbc9d5c123d93a2b215ee991c31ba7b3a4ebebb.jpg)
 
 *Patrick Chapin's unique [Grixis](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grixis) Control deck secures him a Round 1 win.*
 

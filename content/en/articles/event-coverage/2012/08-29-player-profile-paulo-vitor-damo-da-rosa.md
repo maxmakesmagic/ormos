@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
   
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/08_darosa.jpg)**Country**: Brazil 
+![](https://i.ormos.uk/c4/44/c4441c31f2fcf89358e6aa2a33639549f7a35bb6dc6e7b831e0b6d3a96079e11.jpg)**Country**: Brazil 
 
 **Invitation Source**: Top Pro Points, Latin America   
 **Lifetime Pro Points**: 362

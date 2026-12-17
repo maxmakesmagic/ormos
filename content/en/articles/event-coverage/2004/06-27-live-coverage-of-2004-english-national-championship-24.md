@@ -52,7 +52,7 @@ Willis won the die roll and shot off with a [Disciple of the Vault](https://web.
 
 Easton started fetching out the Urzatron (with real Antiquities Urza's lands) with two [Sylvan Scrying](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Scrying). With two bits on the table and the third in hand he was setting up for a monster of a turn.
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 Of course this was only if he survived. A [Cranial Plating](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) boosted an Enforcer to ridiculous levels and after the attack Easton was hanging on with a fragile 3 life. His turn 4 was indeed the expected maonster as an entwined [Tooth and Nail](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) fetched two [Platinum Angel](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)s out of his deck 'to calm things down.'
 

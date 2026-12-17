@@ -48,7 +48,7 @@ I had a chance to talk to a few players about the post-Scourge Onslaught Block C
 
 The always-outspoken Adrian Sullivan put it this way: First there were the mono-white decks, and they looked great, especially because Silver Knight meant Goblins couldn’t beat them. Then the goblin decks discovered Siege-Gang Commander, and suddenly mono-white wouldn’t win anymore. It defines the format in that it lets Goblins beat decks that are designed to beat it.
 
-![Siege-Gang Commander](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)
+![Siege-Gang Commander](https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg)
 
 “The Great Potato” Mike Turian echoed Sullivan’s remarks, but much more simply, and with a goofy grin on his face. “Goblins is ridiculously good,” he says. He’s surprised that so few goblin decks are running the Sharpshooter, and fully expects the successful (and smart) among them to be playing with the Gatling Gunner. And not just because he is playing it.
 

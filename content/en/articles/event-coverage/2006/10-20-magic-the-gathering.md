@@ -75,7 +75,7 @@ Looking for the articles from Friday? Check out our [Day 1 Archive](https://web.
 
 A few notes on today to set the stage for the run to Sunday:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Day2Blog1_Saito.jpg)
+![](https://i.ormos.uk/b7/9c/b79cb55d8307cf4984a6200edb97b5bf574e336f325f4ecbd257e4e6743a0f5c.jpg)
 
  
 
@@ -651,7 +651,7 @@ While the temptation to break these down is strong, instead I'll simply unveil t
 
 I have to admit, I have never seen a current Level 6 in a PTQ, and honestly, I didn't expect to ever see such a thing, but Masashi Oiso is over in side events playing in an Extended PTQ. As is Gabriel Nassif. And Rasmus Sibast. And even classic antique Nicholas Labarre. Osyp Lebedowicz actually won a PTQ for Geneva a couple of weeks ago. Why the sudden onslaught of pros? Well, it all comes down to how the new points system works out and the timing of the qualifiers.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog_Oiso_Nassif.jpg)
+![](https://i.ormos.uk/32/ed/32ed3a1376449dcc90f3846acc5b8fc081097e9a1efdb02119905c90bb59f69b.jpg)
 
 You see, none of these players are Level 3 yet for 2007, at least partly because there are still two Pro Tours left to go on the record this season (the ongoing one and Worlds). Players with 18 points who are basically guaranteed Level 3 status in the Players' Club next year but have not actually achieved it can still play in PTQs for next season's Pro Tours. That, plus the fact that both *Time Spiral* Limited and Extended are considered quite fun by certain players, means you are getting a temporary influx of players who have not seen the competitive side of a PTQ for years. Truth be told, Nassif and Oiso have so much love for Extended that they might have tried to sneak into the event anyway, damn the consequences. Then again, many other pros did not expect the Extended Qualifier here this weekend, and consequently didn't play because they couldn't find a deck. Such will not be the case for tomorrow's Qualifier, which could feature one of the most absurdly strong PTQ fields ever.
 
@@ -663,17 +663,17 @@ Those of you concerned about seeing too many pros at your local PTQs need not wo
 
 *by Ted Knutson and Craig Gibson*
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/1_Craig.jpg"></td>&#10;			<td>&#10;			<p>Craig was displeased with opening this particular &quot;purple&quot; in his Sealed deck.</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a1/57/a1579577952458d7bc70f8016b9779114d036fd1c70849164b6f4b8c0f90d71b.jpg"></td>&#10;			<td>&#10;			<p>Craig was displeased with opening this particular &quot;purple&quot; in his Sealed deck.</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td>&#10;			<p>Antoine Ruel is playing in Day 2, but in between rounds he stays busy by giving French lessons.</p>&#10;			</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/2_Ruel.jpg"></td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p>Antoine Ruel is playing in Day 2, but in between rounds he stays busy by giving French lessons.</p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/9f/3e/9f3efa420a052777d074351858ba87ed6041433371c908ee4e91e94a44c9e14c.jpg"></td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/3_Costumes.jpg"></td>&#10;			<td>&#10;			<p>Japanese love to dress for success.</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/19/3b/193b3dfa2c6c802496150d77b0baee92e7a23ccb10f7f531a6c605d16d6fd4a2.jpg"></td>&#10;			<td>&#10;			<p>Japanese love to dress for success.</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td>&#10;			<p>Seshiro Okubo's incredible body of work continues to grow. You can't tell it, but this picture is actually in 3-D.</p>&#10;			</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/4_Okubo.jpg"></td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p>Seshiro Okubo's incredible body of work continues to grow. You can't tell it, but this picture is actually in 3-D.</p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/a0/93/a09386b9266317acc31480565481cd7868164263e5fb3637f789fb94c20f895b.jpg"></td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/5_Baseball.jpg"></td>&#10;			<td>&#10;			<p>One guess what country these came from…</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/a0/1e/a01e7b9b0356b3b15bc878e032daa68dc62c468689996565435d4612f8d0b529.jpg"></td>&#10;			<td>&#10;			<p>One guess what country these came from…</p>&#10;			</td>&#10;		</tr><tr><td colspan="2"> </td>&#10;		</tr></tbody></table>
 
-<table><tbody><tr><td>&#10;			<p>Ruud Waarmenhoven, ladies and gentlemen.</p>&#10;			</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/6_Waarmenhoven.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p>Ruud Waarmenhoven, ladies and gentlemen.</p>&#10;			</td>&#10;			<td><img alt="" src="https://i.ormos.uk/0a/52/0a52bfef0b2b9b161ec9cb804eaf7e10bbaad37ba0deeaa4f8f2e77261c321e4.jpg"></td>&#10;		</tr></tbody></table>
 
   
 
@@ -681,7 +681,7 @@ Those of you concerned about seeing too many pros at your local PTQs need not wo
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog5_Shaheen.jpg)
+![](https://i.ormos.uk/22/af/22af8852528c7f2abb8f5ad5fce5d3a3988e7f396ff9bacaf0b9e51fdb48e4ff.jpg)
 
 Some deckbuilders always seem to end up with a deck on our web pages for every Qualifier season. U.S. National Team member Luis Scott-Vargas is one such deckbuilder, but because California Champs are six hours from his house, he's not working on Standard right now. One player who is, however, is the ubiquitous Shaheen Sooriani.
 
@@ -769,7 +769,7 @@ Shaheen is well-known in the East Coast of the U.S. for designing blue-white con
 
 Checking out the feature match area for Round 13, I realized that though I had heard the name frequently mentioned, I had never met Brian Hegstad before. I've been doing this for a few years now, so that makes Brian one of BDM's purple pros or "purps" and puts him on Randy's Timeshifted list. Curious as to where he's been all these years, I engaged him in conversation just after he knocked Heezy out of Top 8 contention.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog6_Hegstad.jpg)
+![](https://i.ormos.uk/93/6b/936b983b9fc6cd3e8e618c5627de61f3386fdfb68d99ddba2ae267ef797c324c.jpg)
 
 When I asked where he's been, he responded with, "Playing poker." The baby-faced 23-year-old lives in Portland, Oregon and said he hadn't really playtested for a format in years. In fact, he could not remember the last Pro Tour he actually attended. He plays some **Magic** these days, but doesn't do much on **Magic** Online. He said he only ended up PTQing four months ago because a friend of his was going to spend a year in Tokyo at school, and Brian thought playing **Magic** might be a cheap way to earn a flight and come visit for a while. That plan was a success, but when pressed further on why he was doing so well here in Kobe, Hegstad said he didn't do a whole lot of work on the format but went 5-0 at the *Time Spiral* Prerelease, and won a box that he pored over for a week or two to try and learn the cards. It seems like his "minimum preparation" strategy worked out well, as he's in contention for a coveted Sunday chair at the draft table with only two rounds left.
 
@@ -783,7 +783,7 @@ One more win and a draw will deliver him into the waiting arms of a glorious Pro
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Blog_PTQ.jpg)
+![](https://i.ormos.uk/aa/ae/aaaee1493ce116d5086e55915469c7f66a5ad3e878c4af4af9c1ac3b02be0f84.jpg)
 
 <section class="archive-deck" data-deck id="tsuyoshi_fujita">
 <h2>Tsuyoshi Fujita</h2>

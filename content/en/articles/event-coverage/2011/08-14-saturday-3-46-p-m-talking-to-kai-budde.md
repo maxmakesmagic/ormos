@@ -58,7 +58,7 @@ No, I will not be going to Philadelphia, but that's mostly because of my job. Th
 
 Also, I had tested a lot of Extended for PT Amsterdam. And if I spend the time and money to fly to the USA for a Pro Tour, I want to have a solid chance. I am not going to a Pro Tour for an 0-3 drop result. For the Germans, the Modern change is not that bad, because they had Nationals to test for and only now start working on Extended. For the Americans, this change is harder. They had their Nationals and did nothing else but test Extended. I saw LSV and Nassif testing Extended constantly on *Magic* Online. For them the switch to testing Modern now is tough.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/iv_kai_budde.JPG"></div>&#10;&#10;			<div><i>Kai Budde drew crowds all day.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/88/39/8839e2070f107bf985bf40611965df912d2a5de22cf3977914e4a4d8117908f5.jpg"></div>&#10;&#10;			<div><i>Kai Budde drew crowds all day.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   

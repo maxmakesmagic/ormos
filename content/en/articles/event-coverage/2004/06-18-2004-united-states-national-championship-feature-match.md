@@ -44,7 +44,7 @@ archive_source:
   sha256: 8e3905e6183ee085b82b3eaa5e06ddccd9f82a6c237b80841884e26c5066171a
 render_recovery: []
 ---
-![Osyp Lebedowicz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm4_1.jpg)
+![Osyp Lebedowicz](https://i.ormos.uk/a7/41/a741bf567d681822cc9e01b17bcc10a1c6442f9a4f805c599707ae4e2fb1758e.jpg)
 
 Osyp: "My deck is SO bad. I'm almost embarrassed to bring it to the table. This match, however, should be very interesting."
 
@@ -74,7 +74,7 @@ Mike: "I'm trying to keep my game losses to once per match here… makes it a li
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm4_3.jpg)
+![](https://i.ormos.uk/e4/4c/e44c36d4ff05f4948dc4dde1a6035ed117f7c2cc25e6f0096e8ad2d8c9b60790.jpg)
 
 Osyp started off with a [Leaden Myr](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr), and Mike had to ask a judge for a ruling about [Stasis Cocoon](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Cocoon) before Cocooning the Myr. Osyp simply shrugged and followed up with a turn 3 [Razor Golem](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem).
 
@@ -94,7 +94,7 @@ Osyp used his hand to count the damage he could do when Mike quipped, "What's th
 
 Osyp attacked again, tapping down the [Razor Golem](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem) with a Mystic. The [Skyhunter Skirmisher](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Skirmisher) got a [Stand Firm](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stand+Firm) and traded with a [Tangle Golem](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem)... Except Mike Long didn't place the Skirmisher in the graveyard. Osyp passed the turn, play was stopped during Mike's turn, and a judge was called over by Randy Buehler. Long then received a Procedural Error - Major, which resulted in a warning. The Skirmisher was then placed in Long's graveyard and play continued.
 
-![Mike Long](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm4_2.jpg)
+![Mike Long](https://i.ormos.uk/b2/dc/b2dc18572fd6d8f8b3f8f14d652a61c2ec4855fd2d7a440407dc1b417ae1cbaa.jpg)
 
 Long took six from a [Razor Golem](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Golem), [Retaliate](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retaliate)d, and Osyp merely regenerated the Golem and placed his [Pteron Ghost](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) in the graveyard, dropping Mike to one. The next attack sealed the deal, as all Mike could do was play a second [Loxodon Mystic](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic) and pass the turn.
 

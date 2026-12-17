@@ -73,7 +73,7 @@ On the play, Stark had the first action, with [Seachrome Coast](https://web.arch
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r4_stark_watanabe.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe and Ben Stark settle in for a nice long war of attrition.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c1/b6/c1b6d9723ea5c33e7aa098be397937cb1f1c33f3d5c6b417c28846104e9fc85d.jpg"></div>&#10;&#10;			<div><i>Yuuya Watanabe and Ben Stark settle in for a nice long war of attrition.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -101,7 +101,7 @@ The second game saw an early [Squadron Hawk](https://web.archive.org/web/2011021
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r4_watanabe.jpg"></div>&#10;&#10;			<div><i>Where Yuuya is enigmatic ...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/22/6b/226b2188c6f618efd6719b10d08dbbc61ed1db6ff52e53517a2428f716e7b4d8.jpg"></div>&#10;&#10;			<div><i>Where Yuuya is enigmatic ...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -119,7 +119,7 @@ Watanabe swung in with [Creeping Tar Pit](https://web.archive.org/web/2011021000
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r4_stark.jpg"></div>&#10;&#10;			<div><i>... Ben is expressive. The contrast ... is Stark. (YEEAAHHHHHH)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3b/fd/3bfdb3ceb2ea8845073e6e56cf62359d6642ba015c6566a53fd1a1a5e86ff68c.jpg"></div>&#10;&#10;			<div><i>... Ben is expressive. The contrast ... is Stark. (YEEAAHHHHHH)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 623e9321d5adfb78cf7045c4c9c72d1c31a9a32484315e97815c22bad1ab1766
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round1_Canali_Levy.jpg)*Pierre Canali and Raphael Levy have met countless times…*
+![](https://i.ormos.uk/34/1b/341bea4a9b217604a244ac94c655fc44eda61eb230d2fca9bbf1dba1aa6edd18.jpg)*Pierre Canali and Raphael Levy have met countless times…*
 
 These guys have met countless times before on the European GP circuit and belong to the most consistent crowd among the Pro Tour regulars. His consistency has carried Raphael to his 49th consecutive Pro Tour, an achievement honored by his introduction into the **Magic** Pro Tour Hall of Fame this very morning. It's their home country (even though Raphael is living in Sweden), they are two friends up on the very top of the **Magic** summit, and they are about to kick off the 2006 World Championships in Paris!
 
@@ -56,7 +56,7 @@ Kai Budde, who was facing Nicolai Herzog next to this match, pointed to the two 
 
 [Wall of Roots](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) from Raphael indicated a game that would not be likely over in the first few turns, especially with Pierre showing [Island](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Adarkar Wastes](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes). The Wall accelerated Raphael into an early [Loxodon Hierarch](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch), while Pierre was digging with [Think Twice](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice). A second Hierarch, looking to seal the deal early, was met by Pierre's [Rune Snag](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round1_Levy.jpg)*Levy brings the heat*
+![](https://i.ormos.uk/19/fd/19fdd13c2e0d18368f4904eb8bfbb2b4d8c69a97a002bd9c45c5eaf54d9d4d7c.jpg)*Levy brings the heat*
 
 [Desert](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert) and pass the turn did not do much for Pierre, who was down to 12 by now and needed some kind of answer to the Hierarch and the newly-cast Teysa from Raphael. The salsa instructor was in deep thought, weighing his options, and decided to [Repeal](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal) the Teysa. Stuck on four lands - three lands and a [Desert](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert), really - Canali lost his usual smile. He could [Rewind](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind) the Teysa, but the Hierarch had slipped under his counter wall early on and promised to get the job done.
 
@@ -74,7 +74,7 @@ The lights over the feature match area grew hot, and the crowd pushed in right b
 
 Both players kept their initial hands. On the draw, Raphael hesitantly brought in [Godless Shrine](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) untapped and cast [Soul Warden](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden). He followed with his Hall of Fame colleague Bob Maher, Jr., a.k.a. [Dark Confidant](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). Pierre had [Last Gasp](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) for the Human Wizard and two(!) [Desert](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert)s, effectively shutting off Raphael's offense.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Round1_Canali.jpg)*Canali and the peanut gallery*
+![](https://i.ormos.uk/eb/fb/ebfbe039cfc43ef29ec50741193f4d362aefee0de07ed402fbc01a59d578d9ad.jpg)*Canali and the peanut gallery*
 
 Meanwhile, Kai and Nico were sideboarding for their Game 3. "What about boarding [Persecute](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute)?" Nico joked. Instead of answering, Kai pointed to Raphael: "He does! And he probably does, too," indicating Pierre. Sure enough, a turn later Raphael tapped four mana and [Persecute](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute)d Pierre. "That's why I hate playing next to Kai," said the French Hall of Famer, and Nico Herzog added: "Yeah, he can read you even from over there!"
 

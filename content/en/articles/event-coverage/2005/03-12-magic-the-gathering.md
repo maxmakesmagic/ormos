@@ -44,7 +44,7 @@ archive_source:
   sha256: d08f64a9077758c820d27091c532d029af797b4e46397d677f19199c91cdc03c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/d1bhead.jpg)
+![](https://i.ormos.uk/c0/05/c0058c249f19f74e1ff227354639ab963144c5d9ec41a326fcc81f818b849511.jpg)
 
 Popular Magic columnist and former Arnold-movie villain Josh Bennett is roaming the halls of Pro Tour Atlanta to bring you all the entertaining stories and tidbits straight from the tournament floor.
 
@@ -79,7 +79,7 @@ Together they're a sickening mix of talent. Not lightly does Remie throw out 'Th
 
 Spreading out the cards in front of them, the shocking highlight was their pool's black. Double [Eradicate](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eradicate), triple [Horobi's Whisper](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper), double [Hideous Laughter](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), and all of that with more removal to spare and a solid line of dudes. The division of labor was easy to figure out. Big green men love their [Infest](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest). Red took up the rest with plenty of Arcane to reuse those whispers. Blue and White naturally fell to The [Ice](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)berg, who built quickly and silently.
 
-![Horobi's Whisper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%27s+Whisper)
+![Horobi's Whisper](https://i.ormos.uk/cc/d6/ccd60a3a3312871d636175ed22b7f10662bc1bd12c949552954a64cf49d45495.jpg)
 
 "These are 2-0 decks. I'll be disappointed if we don't," said Remie.
 
@@ -99,7 +99,7 @@ Remie immediately elaborated.
 
 Winning a Last Chance Qualifier requires not only a little luck and a lot of skill, but also some measure of grit. You really need to dig deep for that last match when you're running on empty and playing for all the marbles. Qualifying for the Pro Tour loses some of its luster when it's only two hours away and you've already been up for 20. Thirty teams signed up for either dream-crushing, last-minute practice, or an honest attempt to qualify. They were shorn to four, who are reaping the bleary-eyed rewards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_freeyayo.jpg)*A long LCQ night Thursday led to some lounging on Friday.*
+![](https://i.ormos.uk/32/18/32188a330d299d572305769ba0f3b95bd4d79f2545610dc77fec2d986d80c135.jpg)*A long LCQ night Thursday led to some lounging on Friday.*
 
 First up are Adam Racht, Tim Bonneville and Zach "Baby-Faced Assassin" Parker ("Free Yayo"). The Assassin's lifestyle of fast cars and faster women is the only thing keeping him from winding up face-down on his mountains this morning. The tiredness showed during deck construction, when his teammates had to point out that he should cut [Akki Raider](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Raider) before [Orochi Ranger](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Ranger), particularly when his deck was already sporting [Sosuke's Summons](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%27s+Summons).
 
@@ -135,7 +135,7 @@ Facing an uphill battle at 1-1 were Itaru Ishida, Tsuyoshi Ikeda, and Jin Okamot
 
 Those Holl-ish goons are still going strong, escaping a tenuous Round 3 to remain undefeated. Playing against 152 Snow Ninjas, Kamiel Cornelissen made short work of Jeffrey Blyden, whose blue-black deck decided to mulligan and forget about removal while Cornelissen curved out with efficient white and blue monsters.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_kamiel.jpg)*Kamiel and Von Dutch are undefeated through three rounds.*
+![](https://i.ormos.uk/6d/eb/6debf33b30eadc6bdc6198e6f22696f80b5dadcb3d4cfa047e6acf6701d7df9b.jpg)*Kamiel and Von Dutch are undefeated through three rounds.*
 
 Things weren't so rosy on the Remie side of things, however. Tim Galbiati had developed an unnerving habit of playing [Nagao, Bound by Honor](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor) the turn after [Kitsune Blademaster](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster). Remie stole the second game with [Dance of Shadows](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dance+of+Shadows), but his good start in the third game petered out when he drew SIX land in a row. The only thing that kept it close was a [Sideswipe](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sideswipe) on [Hundred-Talon Strike](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Strike). Galbiati's [Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) and [Frostwielder](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) helped Blademaster get the job done in the end.
 
@@ -164,7 +164,7 @@ He casually put [Hideous Laughter](https://web.archive.org/web/20050312000000/ht
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_forsythe.jpg)*Forsythe travels the world, stomping out Affinity everywhere.*
+![](https://i.ormos.uk/37/e3/37e344f2b7486796ba13cab3ccdfd2787883deedad66c3c7e6e59f509b1cbe77.jpg)*Forsythe travels the world, stomping out Affinity everywhere.*
 
 Oh that wiley Aaron Forsythe. What *won't* he do?!
 
@@ -190,11 +190,11 @@ From Round 3 -- Adam Chambers becomes the first player to cast [Body of Jukai](h
 
 The following needs have been filled:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_hipster.jpg)*More Hipsters in Fine Duds.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_lcq.jpg)*More LCQ Masters.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_team.jpg)*More Team Spirit.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_efro.jpg)*More Efro.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_joachim.jpg)*More Hans Joachim Hoh.*
+![](https://i.ormos.uk/46/26/4626f3faf20bed83c6920218dc9c3bce211c3da4cf5a45a6e0099288f1ea144e.jpg)*More Hipsters in Fine Duds.*  
+![](https://i.ormos.uk/a2/0d/a20d545368b0992d51d15c3ad0da3f49000d2abf440e7bba0a8e62bb2a397f01.jpg)*More LCQ Masters.*  
+![](https://i.ormos.uk/7f/03/7f03d8c37e3faf347db375c150ab8cf26fe4b5cc9b6adac8bbfa3f7569266f41.jpg)*More Team Spirit.*  
+![](https://i.ormos.uk/72/d6/72d6b916dc248964945822fa2b15fdd9e282020e6ff63b2a885aa32741f1d41b.jpg)*More Efro.*  
+![](https://i.ormos.uk/61/cb/61cbb22bdd5c02656da7b931305e28276b474660d466d378a824e5a1d662316b.jpg)*More Hans Joachim Hoh.*
 
 Carry on.
 
@@ -206,7 +206,7 @@ Carry on.
 
 The cut to Day 2 is downright cruel. The 4-2 mark is going to leave some good teams on the sidelines for Saturday's drafting. Heading into the final sealed build, some outstanding teams were facing elimination, needing to win out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_williams.jpg)*Dave Williams and Top Set sat at 2-2 after four rounds.*
+![](https://i.ormos.uk/1a/83/1a8361df0fb1bcf1b0e6b09dcb5720c68074560b6b2260eb317996d05a8ac6e3.jpg)*Dave Williams and Top Set sat at 2-2 after four rounds.*
 
 Everyone was pleased to see Top Set (Bob Maher, Dave Williams, Neil Reeves) in attendance this weekend. Rising poker star Williams hasn't lost his love of gaming just because he's hit the big time. Maher's been busy with work and home life (his lovely wife Courtney is currently pregnant with twins. Quips Williams, "Yeah, one's his and one's mine.") and Reeves, well, he gets by. They showed up looking for some good times, but now are in "danger" of having to play Day 2.
 
@@ -230,7 +230,7 @@ Okamoto described his team's chances in one word: "Tough."
 
 Former Northeast superstars Illuminati are also in a tough way. Despite good decks and good play they've stumbled into elimination land. They don't feel like they could have done anything significantly different, they just got a loss at the wrong time. At least they have an [Umezawa's Jitte](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). That's good for a match win.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_mfischer.jpg)*The Max Fischer Players, right, faced elimination against GWalls Soaking Wet.*
+![](https://i.ormos.uk/45/81/4581ae9f9783266fc9119630e0a83e89e930887f24b5849afd88b4c4288437f7.jpg)*The Max Fischer Players, right, faced elimination against GWalls Soaking Wet.*
 
 Things are dire for The Max Fischer Players (Igor Frayman, Chris Pikula, Josh Ravitz). After dropping a Round One feature match to Sol Malka's "Rock Paper Scissors" they suffered the ignominy of a third-round bye. To stay in contention they eliminated "GWalls Soaking Wet" (Eugene Harvey, Patrick Sullivan, Adam Horvath). Not even the chance at a return to Day 2 glory with a pair of wins can lift their spirits. Ravitz's glower has increased tenfold, and Pikula has started improvising showtunes rather than concentrate on his build. Hopefully they get it together by the time Round 5 starts.
 
@@ -272,13 +272,13 @@ I guess of all the TOGIT teams playing this weekend, one of them had to get knuc
 
 In case you need a chuckle, here are some of my favourite photos from this crazy, mixed-up world of gaming. Pro Tours, there's nothing like 'em.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/903.jpg)*A Lesson in Photograph Composition.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/944.jpg)*The BBE.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/984.jpg)*Ffej suffers the consequences of playing blue-green.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/933.jpg)*Plasticman.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/893.jpg)*The Long-Forgotten Creecher.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTNY01/988.jpg)*Your Parents Weren't Kidding About Strangers*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/948.jpg)*A Real Human Being*  
+![](https://i.ormos.uk/e5/7b/e57b279f87144663bb54ae45e5e932b0eb418c584eb105e62392d91dcdc57d0c.jpg)*A Lesson in Photograph Composition.*  
+![](https://i.ormos.uk/a2/19/a2198f2509f9ec75c42d88f3cec1a83a68ce2790578fac617e6a40a61d098e06.jpg)*The BBE.*  
+![](https://i.ormos.uk/ec/59/ec596d1e1b2fd416be3db96ca795fd217cc27c4a55aabaf5aa1520dedaedbc2d.jpg)*Ffej suffers the consequences of playing blue-green.*  
+![](https://i.ormos.uk/44/04/440454d0cbe91cc1fc78d932d513287d2e3b2ff54da0cf43aeeedd56de6d48c4.jpg)*Plasticman.*  
+![](https://i.ormos.uk/5b/49/5b49fb93d1a12b99e5fdf5828bb89e13f3a8fca24f40787c2e8b2a8a9dcc4aea.jpg)*The Long-Forgotten Creecher.*  
+![](https://i.ormos.uk/40/fc/40fc459acba3cb1cb55bd1d395098c39e1c906fa62eacb4be1e35eb623393c61.jpg)*Your Parents Weren't Kidding About Strangers*  
+![](https://i.ormos.uk/3c/99/3c9951d3b5e5d5fb3c1f29da7db369576d512d789e653a78f686c4513e078989.jpg)*A Real Human Being*  
   
 
 ## Friday, March 11: 9:23 pm - Day 1 Catching Up
@@ -287,7 +287,7 @@ In case you need a chuckle, here are some of my favourite photos from this crazy
 
 Three of the four Last Chance Qualifieds made the most of their opportunity Friday. Free Yayo snuck in at 4-2, while We Add and Squads, Packs, Souls... put up commanding 5-1s. Hopefully they'll have to good sense to keep tonight's carousing to a minimum. Or maybe they need that zen-like detachment that can only come from sleep deprivation. Here's hoping for hallucinations!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_shermans.jpg)*Sherman's March (l-r, Sonne, Stavola, Krempels) carried the U.S. torch into Day 2.*
+![](https://i.ormos.uk/29/7a/297af941666dac0d25c7cb61c108be8e613dfb813e3a965be81b46d1f82979b0.jpg)*Sherman's March (l-r, Sonne, Stavola, Krempels) carried the U.S. torch into Day 2.*
 
 Reigning champs Von Dutch got a harsh lesson in the realities of Team Sealed, taking two losses from their final pool. Time for them to turn on the jets and outdraft their opponents. They join Japanese powerhouse Shonichide Pon facing an uphill battle. Japanese newcomers One Spin managed 5-1, and would love a chance to show up their mentors.
 

@@ -48,7 +48,7 @@ It has been a little over a month since Pro Tour *Theros*. Two Japanese players 
 
 There they faced off against relative unknowns Takayuki Kadono, Toshinori Shigehara, and Hiroki Furukawa. Toshinori is well known in Japan for qualifying for Worlds via **Magic Online** in both 2004 and 2008. They ended day one with a loss and a draw and had to go undefeated on Sunday to make their way into the top 4.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_teammihara_teamshigehara.jpg)
+![](https://i.ormos.uk/5b/05/5b05bcebc1212b99dfd88d3bcd035e95690b6deaf65799cece30fea039ddb227.jpg)
 
   
 *Mihara/Yamamoto/Bandou vs. Kadono/Shigehara/Furukawa*
@@ -59,14 +59,14 @@ Yamamoto got off to a quick start with [Leafcrown Dryad](https://web.archive.org
 
 Yamamoto rebuilt by playing [Vulpine Goliath](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulpine+Goliath), [Nessian Asp](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp) and [Chosen by Heliod](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chosen+by+Heliod). A second [Divine Verdict](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict) came down to deal with the 6/5 while Kadono traded with the Asp.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_mihara_opp_yamamoto_opp.jpg)
+![](https://i.ormos.uk/6a/73/6a73be68f32fec100f057a7497b4e493b981554a88026bf9d97d730645ab4896.jpg)
 
   
  Yamamoto had a trick of his own—[Divine Verdict](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divine+Verdict)—which he used to get rid of [Ember Swallower](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Swallower). He followed that up with Agent of Horizon. With both players sitting at 5 life, Yamamoto made the Agent unblockable, cast [Feral Invocation](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation), and attacked for the win/
 
 ### Yamamoto 1 – 0 Kadono
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_yamamoto.jpg)
+![](https://i.ormos.uk/39/f0/39f0b04e7b421a443af02f3cd52787907ec38870ffa91cd1236d1a5cdb437e69.jpg)
 
   
 *Kentaro Yamamoto* 
@@ -90,7 +90,7 @@ Shigehara was holding a [Fade into Antiquity](https://web.archive.org/web/201311
 
 In the second game, Shigehara got stuck on lands while Bandou amounted a quick army of [Blood-Toll Harpy](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy), [Vaporkin](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporkin), and [Omenspeaker](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omenspeaker). After discarding for a couple turns, Shigehara attempted to claw his way back into the game with a [Nessian Courser](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser). Bandou destroyed Shigehara's only chance with a [Sip of Hemlock](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sip+of+Hemlock) and sent their match to a third game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_bando.jpg)
+![](https://i.ormos.uk/6e/3a/6e3ac6eb1d4818e1ea003917cc600ecca0d815efac738b1065cdcdc1f458dc03.jpg)
 
   
 *Jun'ichiro Bandou* 
@@ -101,7 +101,7 @@ For the third game, things looked hopeful for Bandou as he cast a third turn Ash
 
 Shigehara 2-1 Bandou
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_shigehara.jpg)
+![](https://i.ormos.uk/29/e4/29e45374b65b875d5ff38a30b60d7589305b7d81edea3dda68bffd5f75d7ea2b.jpg)
 
   
 *Toshinori Shigehara* 
@@ -117,7 +117,7 @@ Game one started with Mihara using Pharika's Curse to two-for-one Furukawa's ear
 
 After a couple turns of draw-go, Mihara was a little behind and needed to get something going. He found exactly what he needed in [Abhorrent Overlord](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abhorrent+Overlord). Though his devotion to black was only three, he followed it up with an [Underworld Cerberus](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Cerberus) and, finally, a [Sealock Monster](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealock+Monster). A few attack steps later, Mihara was up a game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_mihara.jpg)
+![](https://i.ormos.uk/9f/19/9f195ef62ae8f1151b9065f4cb1367629085871ad42cefad35a3174d49fc53e5.jpg)
 
   
 *Makahito Mihara* 

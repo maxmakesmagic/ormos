@@ -44,7 +44,7 @@ archive_source:
   sha256: 90608dcf3fc917a3d489fca48b50bbd773b621edd9407723657139ea20a585d2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi04/feat2.jpg)
+![](https://i.ormos.uk/ef/05/ef058f64cc15ee494ee0fe1827e9d2b64b74da81b72a2763e06b6c98c6d2b974.jpg)
 
 The first format of this year's Magic Invitational is a variant on sealed deck. Each player will get 75 cards plus as much basic land as he needs with which to construct a 40-card deck. The twist is which cards each player has access to.
 

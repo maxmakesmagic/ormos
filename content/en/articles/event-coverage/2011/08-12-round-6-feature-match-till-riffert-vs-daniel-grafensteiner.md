@@ -58,7 +58,7 @@ However, Riffert was far ahead in cards. His [Merfolk Looter](https://web.archiv
 
 Till Riffert 1 – 0 Daniel Gräfensteiner
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm6_daniel_graefensteiner.JPG"></div>&#10;&#10;			<div><i>Daniel Gräfensteiner</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/70/89/70897d9552f38a88a7fe2579a95213675b281470bee30c9458660eaf11085faa.jpg"></div>&#10;&#10;			<div><i>Daniel Gräfensteiner</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Two
 
@@ -72,7 +72,7 @@ Gräfensteiner had apparently run out of patience, and dropped down a [Flameblas
 
 Till Riffert 1 – 1 Daniel Gräfensteiner
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm6_till_riffert.JPG"></div>&#10;&#10;			<div><i>Till Riffert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ae/bb/aebbf4c69c2d9f3e665b7d11697839e1a6494462fcd8ebc53f47774355710264.jpg"></div>&#10;&#10;			<div><i>Till Riffert</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 

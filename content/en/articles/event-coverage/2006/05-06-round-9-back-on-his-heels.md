@@ -48,7 +48,7 @@ Ultimate Pro Tour success may have eluded these two for now, but Antonino De Ros
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm9_mueller.jpg)*Mueller shows off for the camera.*
+![](https://i.ormos.uk/a6/41/a641b8b0cbecba4a778199cd682b763c2581c36a74e208704db32d5c3a898a17.jpg)*Mueller shows off for the camera.*
 
 Antonino won the die roll and chose to play first. Andre had to mulligan, while De Rosa was happy with his opening grip. Andre was pretty happy with his mulligan when it let him play an [Azorius Chancery](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Chancery) without having to discard on the draw.
 
@@ -68,7 +68,7 @@ Andre made a brief play at psyching Antonino out, but ultimately scooped it up w
 
 For Game 2, Andre chose to play, shuffling vigorously all the way. This didn't seem to work for him though, as he was forced to mulligan his opening 6. Antonino kept, but it looked that his draw might have been a little shaky, as he played a [Forest](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and then had to discard. Andre had a [Dimir Signet](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet) and a [Magewright's Stone](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm9_derosa.jpg)*De Rosa rectified a tough mana issue in Game 2.*
+![](https://i.ormos.uk/2b/0e/2b0ed31056c18ca830253661a5098666ad3708af28a61c6bd8e0adaf8e5d9ae6.jpg)*De Rosa rectified a tough mana issue in Game 2.*
 
 Like a master, Antonino pulled out of his turn's mana issues in winning style, playing a second land and [Farseek](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) for a [Plains](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), and two signets on consecutive turns. Andre meanwhile was going for a milling plan with a [Vedalken Entrancer](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer) to go along with his Stone.
 

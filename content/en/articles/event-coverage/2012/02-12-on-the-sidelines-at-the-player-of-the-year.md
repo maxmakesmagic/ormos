@@ -48,7 +48,7 @@ When Guillaume Matignon won the World Championships in Chiba, it set up for a ve
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_screen.jpg"></div>&#10;&#10;			<div><i>For all the marbles.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/af/a6/afa63cc8aad3ad7784504bb9e989590d81f7c52dd1e429e16b0e301011dc0074.jpg"></div>&#10;&#10;			<div><i>For all the marbles.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -56,7 +56,7 @@ Each player had their own team to cheer them on. With Matignon it was very much 
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_teamguillaume.jpg"></div>&#10;&#10;			<div><i>Team Guillaume</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/26/1a/261acc1b02cb99e5f28eea1c7b0824f95677e39c17f2622cc5485f183da1ef8e.jpg"></div>&#10;&#10;			<div><i>Team Guillaume</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -64,7 +64,7 @@ Team Brad started with family, and blurred into friends from the tour. Front and
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_teambrad.jpg"></div>&#10;&#10;			<div><i>Team Brad</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/25/5b/255b44d1ffbf351b448ce259f244df491193c28b2ef1c6f64b3c54ad0533f161.jpg"></div>&#10;&#10;			<div><i>Team Brad</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ Talking with E-Fro during the twelve-pack Super Sealed, he made it clear how muc
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_cast.jpg"></div>&#10;&#10;			<div><i>Richard Hagon and Brian David-Marshall provide some rowdy commentary to a rollicking match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/27/45/27452bc8a07aadde3b439a00f31f7960ccae0ff20c81868ea0e5415ce96a0f7f.jpg"></div>&#10;&#10;			<div><i>Richard Hagon and Brian David-Marshall provide some rowdy commentary to a rollicking match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -82,7 +82,7 @@ Guillaume, facing down a brutal Super Sealed deck from Brad, did manage to snatc
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_edgeofseat.jpg"></div>&#10;&#10;			<div><i>Corey Baumeister paid for the whole seat, but he only needed the edge. (Also, the seat was free.)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b4/6b/b46b01fc9b3fc668090caa8be24b3e4bc04dec4bf3fd6fb7baeddcfd5b0f646c.jpg"></div>&#10;&#10;			<div><i>Corey Baumeister paid for the whole seat, but he only needed the edge. (Also, the seat was free.)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -90,7 +90,7 @@ A weight taken off his shoulders, Brad lifted the Player of the Year trophy with
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_winner.jpg)
+![](https://i.ormos.uk/e1/66/e1669374af14503efe1959f20b0fd8b998746ea3642edc012af18d2117aaa731.jpg)
 
  
 
@@ -100,4 +100,4 @@ If this were a movie, Brad would be walking into the sunset. As it was, he walke
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/side_trophy.jpg)
+![](https://i.ormos.uk/78/25/7825b1b426a66fb87153661bd49fa49681f088a0b53423aadebcb5f97971f505.jpg)

@@ -48,7 +48,7 @@ Today is apparently the Sideboard Japan Staff's day off, as both Koichirou Maki 
 
 ### Game 1
 
-![Lightning Rift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Rift)
+![Lightning Rift](https://i.ormos.uk/d9/8d/d98d84ff7379799ae65ef49f8bbad3bfcd5993146dff4c0b3c69f535d9014add.jpg)
 
 Hirabayashi won the die roll, which was good news against Taniguchi's goblins. Unfortunately, he had no play before a turn-three [Lightning Rift](https://web.archive.org/web/20030821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), thanks to a slow [Forgotten Cave](https://web.archive.org/web/20030821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Cave), and so Taniguchi was free to bash with Sledder and Piledriver. Before the Rift could come online, Taniguchi added a second Piledriver and a [Skirk Prospector](https://web.archive.org/web/20030821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector). Things were looking dire for Hirabayashi.
 

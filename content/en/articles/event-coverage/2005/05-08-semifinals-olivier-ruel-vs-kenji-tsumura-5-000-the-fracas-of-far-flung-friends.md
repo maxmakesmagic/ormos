@@ -52,7 +52,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf2_ruel.jpg)*A hat makes a man.*
+![](https://i.ormos.uk/a1/ad/a1adac37ab82491200e1c11cfa0773089dd1ba6e9ffc8ddd6a9200a4ab14414f.jpg)*A hat makes a man.*
 
 Kenji Tsumura and Olivier Ruel have been jockeying for control of the silly pink hat all weekend long. If Jeroen Remie is an honorary American, Ruel has to be an honorary Japanese. He got to know Kenji while he was on his Asian jaunt that took him from Grand Prix to Prerelease to Pro Tour-Nagoya earlier this year. 
 
@@ -66,7 +66,7 @@ Tsumura acceded to Olivier and they prepared to play. Apparently Olivier did not
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf2_1.jpg)*Olivier didn't have a good reason to look so relaxed.*
+![](https://i.ormos.uk/e3/19/e3195f611f4ae59991472e0ffa5d7b5cbb65492a18cc7d28e6550364a8cef160.jpg)*Olivier didn't have a good reason to look so relaxed.*
 
 If anyone has any doubts about the power of [Sensei's Divining Top](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) in this format, you only need to watch Olivier pleading with his deck to deliver him one in his opening set of seven. He seemed inclined to draw but he flashed his Top and decided to play it out, "I have the Top, I have the lands…keep."
 
@@ -104,7 +104,7 @@ Olivier looked at the top of his deck and then shuffled for some new ones with [
 
 Kenji finished off his graveyard and the freshly flipped Nighteyes took Olivier down to 2. Olivier topped into [Myojin of Cleansing Fire](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire). 
 
-![Ink-Eyes, Servant of Oni](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)
 
 Kenji could not get around the monster and passed the turn. Oli attacked and Kenji activated his Nighteyes. Oli responded by removing the counter from his Myojin in response. Kenji put his rat in the graveyard and then put his [Sakura-Tribe Elder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) into play. Olivier had made a timing miscue by not letting the Elder come into play before using the ability. By doing it in response, the ability was still on the stack and Nighteyes was buried. The Elder then came into play and chumped the Myojin. Olivier scrunched up his face and used [Time of Need](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) for Meloku.
 
@@ -120,7 +120,7 @@ Olivier mulliganed into [Sensei's Divining Top](https://web.archive.org/web/2005
 
 When Kenji announced [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), Oli thanked him for the shuffle. Kenji took all four [Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)s from the deck and drew up a to-do list of cards to extract in the future - a future that was likely only a [Gifts Ungiven](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) away. 
 
-![Final Judgment](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Judgment)
+![Final Judgment](https://i.ormos.uk/2d/5c/2d5c1dbe7f8ad0f2af2d9e22584bf8f0d0d2744269eae6ff310dce2c123c13fa.jpg)
 
 Oli had a whole new set of cards to work with and topped into [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and played Meloku. Kenji went for Gifts end-of-turn and offered the package with [Myojin of Night's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Night%27s+Reach) standing in for an Extraction that was already in the bin. Oli tried to look for the least optimal route to send Kenji down - there was no way to split it so that Kenji could not begin recurring cards. Oli let him have [Stir the Grave](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stir+the+Grave) and [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami). 
 
@@ -132,7 +132,7 @@ He tried to do the brain surgery but Oli was ready with [Hisoka's Defiance](http
 
 [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) splicing [Soulless Revival](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival) returned [Myojin of Night's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Night%27s+Reach) and Kenji played it. He made Olivier discard his hand after drawing, but as long as Oli had a Top he would still have a card. "I have one chance."
 
-![Sway of the Stars](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sway+of+the+Stars)
+![Sway of the Stars](https://i.ormos.uk/83/38/8338adc92317811aa23b3ce1a895361c82991f036e79af29b5588efc1c670ea2.jpg)
 
 Olivier had been prepared to have his tournament come to an end, but he had one fresh card to look at. He was as surprised as anyone when he was counting up his mana and announced "I have one green floating." [Sway of the Stars](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sway+of+the+Stars) was the mystery card. 
 
@@ -142,7 +142,7 @@ Olivier went straight to five and played Meloku. Kenji made a [Sakura-Tribe Elde
 
 Ruel went all in on his Meloku during the end of Kenji's turn and he was [Time Stop](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop)ped during his upkeep. Kenji untapped and activated his top. The third card down was [Final Judgment](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment). He flipped the Top and made Oli utter what I can only assume were French swear words. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/sf2_tsumura.jpg)*Tsumura made relatively quick work of his friend.*
+![](https://i.ormos.uk/8e/96/8e96688b69de5aec2f07fd1bdd83b54e905593beba0cdabb9105c0150e24cdc6.jpg)*Tsumura made relatively quick work of his friend.*
 
 Olivier had gone down to one land with his Meloku tokens and he tried to rebuild before [Nezumi Graverobber](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber) and [Hana Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) could beat down for those final four points of damage. His [Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) left him one mana shy of being able to cast either Yosei or [Final Judgment](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), and he was suddenly knocked out in three convoluted games. 
 

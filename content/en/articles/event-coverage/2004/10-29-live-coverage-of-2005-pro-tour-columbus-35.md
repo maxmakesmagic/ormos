@@ -58,7 +58,7 @@ Through time, *Homo PTgamerus* has changed with his (and occasionally her) surro
 
 In the beginning, Garfield said "let them game," and they did. He created his game Magic for his people, and one of them, Peter Adkison, was chosen to bring it to the masses. They thought dual lands and Juzam Djinns were throw-away rares, that Necropotence was the worst card in Ice Age, that Icy Manipulator read "1: tap target land, artifact or creature" and had no concept of the sequence in which the game was supposed to be played.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/feat2_1.jpg)*Rob Daugherty is one of the few Generation One players still active*
+![](https://i.ormos.uk/c2/ca/c2ca60a9939f8537b5adf8c4232aa8655e1b716dc98b8858ae2f447402a9f236.jpg)*Rob Daugherty is one of the few Generation One players still active*
 
 It was back then that Skaff Elias came up with the concept of the Pro Tour -- a gathering of Magic's best and brightest, coming from around the globe to decide whom amongst them reigned supreme. It started in New York, moved on to Los Angeles, and then finished that first season here, in Columbus.
 
@@ -70,7 +70,7 @@ There's a lot of history in that paragraph.
 
 For our younger readers, a world without Magic must seem alien, but for these guys, Magic was just the new fad, another good way to pass time with the boys. They took this new game and dissected, just as they had done with every game before it. 
 
-![Library of Alexandria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Library+of+Alexandria)
+![Library of Alexandria](https://i.ormos.uk/01/62/0162de25f51aa433d48779350b6a58f6c2c4863d34e442cd4608d6659966e2a1.jpg)
 
 These were the guys who innovated the use of the Internet as a means of exchanging information. Newsgroup posts were the medium of choice. Constant posts from Preston Poulter, Scott Johns and Brian Weissman educated the masses: They taught the world about card advantage and mana efficiency. Weissman told the world "Play Library of Alexandria and Chaos Orb and Mind Twist. They trade for multiple cards, and that means your opponents will have nothing to trade for your other cards."
 
@@ -86,7 +86,7 @@ Most of Gen One has long since faded away. Hovi and Pikula show up at the occasi
 
 As word of Gen One's escapades spread with a little help from the Wizards of the Coast PR machine and the advent of the PTQ circuit, a new breed of Pro Tour player was born. Unlike the natural gamblers seeking one more adrenaline rush on which the PT was founded, this new breed of player was the student of this particular game. They saw Gen One and wanted to be where they were: getting paid to do what they loved.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/feat2_2.jpg)*Tsuyoshi Fujita*
+![](https://i.ormos.uk/11/88/11889b230315ad0d06b609b930fe7e74a2bcbb3ed72baa7a6bf03dc837c62f25.jpg)*Tsuyoshi Fujita*
 
 It can be argued that generation two was born to father Frank Kusimoto, owner and administrator of the Magic Dojo -- a now defunct website (most of whose archived writings can be found at [www.waybackmachine.com](http://www.waybackmachine.com/)) that took works from the best and brightest of the newsgroups and brought them to one well-organized piece of web space that allowed gamers to collate their thoughts on the game and learn from the best. Most of the writers were Gen One guys whose tournament reports contained valuable nuggets that taught the masses. 
 
@@ -106,7 +106,7 @@ Across the ocean, there was a changing of the guard. Kai Budde emerged as the Wo
 
 The beginning of Gen Three can be traced to three events in 2001 -- the ascendancy of Gabriel Nassif (as seen in his second place finish at PT NY), the rise of the Japanese Pro (as evidenced by Tsuyoshi Fujita's second place finish at PT Tokyo), and the birth of Magic Online.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/feat2_3.jpg)*Gabriel Nassif*
+![](https://i.ormos.uk/36/da/36da3a8013fb2a488d8eee5787319f4ac7ec390a4f050c77ff544ee6bb5f584c.jpg)*Gabriel Nassif*
 
 Nassif, who today is being hailed by many as the best in the world, was a new breed of player. Utilizing the advantages Magic Online offered, he became the world's most consistent Constructed player. Magic Online not only afforded him the opportunity to play more than ever before, but also gave him a huge opportunity to keep an eye on the competition, most of who were sloppy when it came to protecting deck tech while online. 
 

@@ -137,7 +137,7 @@ Paulo was first to the battlefield with a [Child of Night](https://web.archive.o
 
 Luckily for Matt, the two players stalemated. Neither was able to cast additional creatures for a few turns, and Damo da Rosa didn't have a removal spell for the [Blinding Mage](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage). That meant the 1/2 was able to contain the Child which had picked up the Sword, and Nass had bought himself some time to catch up to the equipment. [Elite Vanguard](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) for the Californian gave him a second creature to help out the [Blinding Mage](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage), but no sooner had he cast it than his Brazilian counterpart found an [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm10-paulo.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b3/5c/b35ca653895f6d609cc5968511b6d410f25f6075b7e2962a5db836b951e02f6b.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Though Matt was able to answer [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) with a copy of his own, a [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) from his opponent put an end to his [Blinding Mage](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Mage) and put him into a bad spot. When Paulo Vitor cast a [Frost Titan](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan), forcing one of Matt's lands to stay tapped, the game moved from bad to much, much worse. Not only did Nass have to somehow deal with the [Sword of Vengeance](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance), but now he had a 6/6 breathing down his neck too!
 
@@ -153,7 +153,7 @@ Paulo Vitor Damo da Rosa 1, Matt Nass 0
 
 A [Scroll Thief](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) on Matt's third turn was ended quickly by [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade), but Nass continued trying to go aggro by casting [Howling Banshee](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Banshee). He knew if he gave his opponent too much time, he would lose to Damo da Rosa's bombs, so the more aggressive he could be the better. [Black Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) soon joined his team, but Paulo cast [Sword of Vengeance](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance). When the Brazilian superstar tried [Stone Golem](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Golem), Matt made some calculations, then allowed the 4/4 to resolve. A turn later he stole it with [Mind Control](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm10-nass.jpg"></div>&#10;&#10;			<div><i>Matt Nass</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ed/62/ed625063c78de902877b37874e003fd95903abb2687ba2e9635d4cd21eefe0aa.jpg"></div>&#10;&#10;			<div><i>Matt Nass</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 That cleared the way for his opponent to cast [Frost Titan](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan), and Matt's aggressive posturing came to an end. When Damo da Rosa attempted to cast [Call to Mind](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+to+Mind) to return his [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) to his hand, Nass pulled the trigger on [Cancel](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) to counter the sorcery. Feeling safe to attack, Paulo equipped his [Frost Titan](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Titan) with [Sword of Vengeance](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance) and moved to the red zone, locking down the stolen [Stone Golem](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Golem); Matt took the damage and fell to 9.
 
@@ -396,7 +396,7 @@ I asked him about about if he had been hoping for something to come back from hi
 
 I asked him about a [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb) I thought he took fairly early (though over another marginal card), and he said "Between [Liliana's Specter](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter) and [Gravedigger](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), you can get a lot of value out of [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb). Specter, trade, [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb), and suddenly they're down two cards. Of course, I never got any Specters."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
+[![](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)](https://web.archive.org/web/20100911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
 On the subject of the [Pyroclasm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) he passed pick 2: "I like [Pyroclasm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) a lot, but not in red-black. It's great as a splash in blue decks and green decks. In decks like this, it's not their 2 drops that you're having problems with, it's their four drops."
 
@@ -434,7 +434,7 @@ A [Stormtide Leviathan](https://web.archive.org/web/20100911000000/https://gathe
 
 [Garruk's Packleader](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) was killed by [Quag Sickness](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) from Paul, but it was quickly replaced by [Spined Wurm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Wurm) out of Sam Black. Turning to card advantage to keep him in the game, Paul cast [Jace's Ingenuity](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) and drew three cards. A turn later he used [Mind Rot](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) to clear his opponent's hand, then cast [Sword of Vengeance](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance). It was a powerful series of plays, but Paul only had two [Black Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight)s for creatures and they were soon locked out from attacking as his opponent reached eight mana and was able to cast [Stormtide Leviathan](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm11-samblack.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b6/22/b6228531c803eb78e137200ed56fffc692acff2058813290f3e809014cf02177.jpg"></div>&#10;&#10;			<div><i>Sam Black</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 An [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) joined Sam Black's team, but Paul found a [Corrupt](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt) to use on his opponent's [Leviathan](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan) and managed to finish off the creature that was holding his forces back, cushioning his life total in the process. That put Paul back in the driver's seat and he began attacking with a [Black Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) wielding [Sword of Vengeance](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance). [Scroll Thief](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) off the top for Rietzl gave him another threat with which to wield the Sword and Sam Black was forced to keep his creatures back on defense, including the [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) which had been nibbling at his opponent's life total.
 
@@ -456,7 +456,7 @@ It was all down to the final game, and both players came out aggressively. Paul 
 
 Fortunately for the Midwesterner, however, his opponent Paul had only a second [Black Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and little else for action. That meant a [Cudgel Troll](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll) with a single green mana up for Sam held the fort nicely. Still void of blue mana, however, Sam could only watch as his opponent cast [Jace's Ingenuity](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Ingenuity) for three new cards. [Nether Horror](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Horror) joined Rietzl's team, and Black traded in [Juggernaut](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) for [Garruk's Packleader](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) via a [Fauna Shaman](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fauna+Shaman) activation.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm11-paul%20rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2d/55/2d55f7b7cba60facc21a476f91286447da63d5918187a6869d9ae1dea70e7256.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 The 4/4 Packleader didn't last long, however, as Paul cast [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) to blow it up. But he didn't have an answer for the [Cudgel Troll](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll) and was forced to sit back on double [Black Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and his [Nether Horror](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Horror). A [Barony Vampire](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barony+Vampire) gave him an additional attacker, but it wasn't enough to get through and his opponent made matters even worse by using a [Clone](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) to give himself a second copy of [Cudgel Troll](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll).
 
@@ -486,7 +486,7 @@ Japanese globetrotter and Level 8 mage Shuuhei Nakamura regrets playing in the G
 
 His opponent, the red-hot Brad Nelson (also level 8, and leading the Player of the Year race) isn't concerned with luck. He's worried about the actual composition of his black-white deck. After a thin and tricky draft he cobbled together a deck that was short on sweet cards with a focus on beatdown. He won his first match with it, but was not optimistic he'd be able to secure another.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm12-shuhei.jpg"></div>&#10;&#10;			<div><i>Shuuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e8/bc/e8bc3fbefb1022cedd83ffec7a843796e04d0b59a21102e4b7ef07df18512b31.jpg"></div>&#10;&#10;			<div><i>Shuuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Nakamura won the die roll and answered Nelson's start of [Infantry Veteran](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran) and [Ajani's Pridemate](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%27s+Pridemate) with [White Knight](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) and [Steel Overseer](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer). Nelson, however, was stuck on just two plains. They traded hits, 2 from the Knight for three from the pumped Pridemate while Nakamura worked his [Steel Overseer](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer).
 
@@ -500,7 +500,7 @@ Nelson's hand was slower for game two. His first play was a [Wild Griffin](https
 
 Nakamura was ready with [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) to keep the [Banshee](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee) at bay. Nelson drew two with [Sign in Blood](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sign+in+Blood) and Nakamura forced his [Banshee](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee) into a useless attack. Nelson added [Child of Night](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night). Nakamura played his [Serra Angel](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), a ready target for Nelson's [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade). He also played out a Pridemate.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm12-bradnelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2d/9a/2d9aeabf6efe028b73493f70ff00bb88c11a7ae39ab8ccd4a9e12410a74505a0.jpg"></div>&#10;&#10;			<div><i>Brad Nelson</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Still, Nelson's team couldn't get past the Drake. Nakamura added an [Assault Griffin](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Griffin) to his team and politely informed the Pridemate that he would be attacking. Nelson sent his team. The Drake took care of the Pridemate and the Griffin traded for the [Banshee](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee). Left with a lone [Child of Night](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Night), Nelson had nothing more to add.
 
@@ -526,7 +526,7 @@ The very talkative Tom Martell squared off against the politely quiet Kyle Bogge
 
 Martell led off with a [Llanowar Elves](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), but his opponent had a first-turn spell too: [Duress](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress). The discard effect nabbed [Unsummon](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) from Tom's hand and he cast [Garruk's Companion](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) on his second turn. Martell's Elf allowed him to cast a third-turn [Foresee](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foresee), and after considering his options carefully he opted to keep two on the top and put two on the bottom. When he moved to attack with his Companion, however, the 3/2 was done in by a [Doom Blade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doom+Blade) from Kyle.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm13-tommartell.jpg"></div>&#10;&#10;			<div><i>Tom Martell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ee/60/ee60a13f797d884a03a935bd9b9218ea9f2771248e494da53534dd15c35962aa.jpg"></div>&#10;&#10;			<div><i>Tom Martell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Soon the competitors started throwing haymakers with a [Garruk's Packleader](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Packleader) for Tom answered by [Nether Horror](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Horror) from Boggemes. But Martell took a lead on cards as his 4/4 allowed him to cantrip each time he added a chunky member to his team. First up was [Greater Basilisk](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Basilisk), which his opponent answered by way of [Rotting Legion](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Legion), then Tom had a host of weenies with [Alluring Siren](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alluring+Siren), a second [Llanowar Elves](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and [Runeclaw Bear](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear) hitting the battlefield.
 
@@ -546,7 +546,7 @@ Despite being the green mage, Tom Martell found himself losing the fatty race to
 
 "This one," Kyle replied, pointing at the facedown card in his hand while giving no indication as to its identity.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm13-kyleboggemes.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fe/28/fe2896546dc8f406df70dbaf9d6261b9ba30e365d6a9f3106d42cc0446e6d147.jpg"></div>&#10;&#10;			<div><i>Kyle Boggemes</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Spined Wurm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spined+Wurm) joined Tom's team, finally giving him a fatty, but no sooner than he had cast the thing did it die to a [Quag Sickness](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) for -6/-6. Kyle was soon up on card advantage, getting full benefits from his [Gravedigger](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), and as Tom failed to play creature turn after turn he found himself increasingly behind on the table. After a chump block with [Brindle Boar](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brindle+Boar) bought him one additional turn, he still failed to find any help and the players were on to the third game.
 
@@ -570,49 +570,49 @@ With the match on the line, the two players prepared for their third game but in
 
     *by Bill Stark*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-luisscottvargas.jpg)
+![](https://i.ormos.uk/8a/45/8a4545a9b3df38ebe966c401f033c76e5602b5f7c649a3a0034f34d67c150fdf.jpg)
 
  
 
 Luis Scott-Vargas: [Infantry Veteran](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran). People don't realize is the third best white card.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-tomoharusaitou.jpg)
+![](https://i.ormos.uk/c7/76/c7762a54d14039c5c19aa14a90ef8dfa2b5dfdb55bd2ed55027bd39b1f873805.jpg)
 
  
 
 Tomoharu Saitou: [Goblin Balloon Brigade](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade). It's better than [Goblin Piker](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker)! And it's really good with two [Goblin Chieftain](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain)s! \*shows two [Goblin Chieftain](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chieftain)s in his deck\*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-martinjuza.jpg)
+![](https://i.ormos.uk/b8/e4/b8e415cc1de439bc59616cd65a1848ee172c43f74c2e3ed1d4d291b57291c8c4.jpg)
 
  
 
 Martin Juza: [Giant Growth](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth). In general I think it's really undervalued.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-cedricphillips.jpg)
+![](https://i.ormos.uk/99/b0/99b05a341153399961e75de061454f0422a9825bed6cfe5adf2a0e623bd51ce7.jpg)
 
  
 
 Cedric Phillips: [Plummet](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plummet). It should be in the green maindeck every time.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-gerrythompson.jpg)
+![](https://i.ormos.uk/15/c0/15c0d36ae22419452a81d6c2632b7c765f8e40d3886a4cffc5cfc868d9652c6d.jpg)
 
  
 
 Gerry Thompson: [Elixir of Immortality](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality). I have a million card draw and removal and six creatures. I can kill them with Elixir.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-ericfroehlich.jpg)
+![](https://i.ormos.uk/59/93/5993d60f638160a6353a63c79adc7a1ed57de4f164d158efae2c37e501896c8a.jpg)
 
  
 
 Eric Froehlich: [Infantry Veteran](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infantry+Veteran) is phenomenally good. So are [Silvercoat Lion](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvercoat+Lion) and [Inspired Charge](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspired+Charge).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-michaeljacob.jpg)
+![](https://i.ormos.uk/7a/4b/7a4b71c259ff90e3474e568b0136584b04ceb1851ecd33c13d3e4adba2793e6a.jpg)
 
  
 
 Michael Jacob: [Elixir of Immortality](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elixir+of+Immortality). I think if you have four card draw you should play it. It's really good.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/blog-conleywoods.jpg)
+![](https://i.ormos.uk/5e/94/5e94e8958d3036afa2bbd8f2ac823e21e0aca6d3d894f7fe1242670664db1bd0.jpg)
 
  
 
@@ -634,7 +634,7 @@ On the draw, Patrick Chapin was still the more aggressive of the two players as 
 
 Despite having four mana, the Japanese pro Saitou had to draw and pass for the turn. It was up to his opponent to control the flow of the game, but control it he did by casting a [Rotting Legion](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotting+Legion). Tomoharu tried for a [Cyclops Gladiator](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclops+Gladiator) but had it promptly destroyed with [Quag Sickness](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quag+Sickness) from his opponent, whose deck appeared to be monoblack. [Manic Vandal](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manic+Vandal)s for Tomoharu looked to hold down the fort, and if he had had it earlier in the game would have allowed him to blow up his opponent's [Gargoyle Sentinel](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gargoyle+Sentinel) for free.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm14-tomoharusaitou.jpg"></div>&#10;&#10;			<div><i>Tomoharu Saitou</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/93/42/934238fd5570f6c4e69789db506d6c614e2751e15ddf5c5df0c495635cfed8e9.jpg"></div>&#10;&#10;			<div><i>Tomoharu Saitou</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -650,7 +650,7 @@ Casting spells like a true red mage, Saitou curved out much better for the encor
 
 The Balloon Brigade inflated its toad (read the flavor text!) and got in for 1 unblockable point, but stuck on three mana Saitou had to pass with no other action. He was forced to eat a 1-point attack back via his opponent's [Bloodthrone Vampire](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodthrone+Vampire), then had to discard two cards to a [Mind Rot](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Rot) from Chapin's hand. A turn later he took 7 from an attack out of the Bloodthrone as Chapin sacrificed his [Reassembling Skeleton](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton) three times.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm14-patchapin.jpg"></div>&#10;&#10;			<div><i>Pat Chapin</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2d/6e/2d6e6e1f2971ea8afbf6c82516aea4e3cd70ed24dd209efe54108ec11ca2068b.jpg"></div>&#10;&#10;			<div><i>Pat Chapin</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -738,7 +738,7 @@ Paulo Vitor cast [Viscera Seer](https://web.archive.org/web/20100911000000/https
 
 [Reassembling Skeleton](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton) hit for Damo da Rosa, completing his combo with [Viscera Seer](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viscera+Seer), and when Greg used a second [Excommunicate](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excommunicate) targeting the 1/1 Seer Paulo responded by sacrificing his Skeleton once, then putting the Seer on top of his library. [Siege Mastodon](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Mastodon) hit for Greg while his opponent spent most of his mana working his Seer/Skeleton scry engine. [Liliana's Specter](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter) for Paulo's blue-black deck threatened to trade for his opponent's [Wild Griffin](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Griffin), and a second [Deathmark](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark) out of the Brazilian pro dealt with the freshly cast [Siege Mastodon](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Mastodon).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm16-greghatch.jpg"></div>&#10;&#10;			<div><i>Greg Hatch</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8b/6e/8b6e76043a6cc0813e4a2bb9d234686a6dfadf50284ce78648401199fabb1a3d.jpg"></div>&#10;&#10;			<div><i>Greg Hatch</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -762,7 +762,7 @@ Though he had to take a mulligan, Greg Hatch came out guns blazing with an [Infa
 
 [Pacifism](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) nullified Paulo's [Scroll Thief](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) as he recast it while Greg got to four mana in time for [Assault Griffin](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Griffin). The 3/2 was kept on defense, however, as [Azure Drake](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Drake) made an appearance for Damo da Rosa. Before long, Paulo was sending with his 2/4 and his 1/1 Skeleton and Greg took a risk by blocking. His 3/2 Griffin stepped in front of the Skeleton but was finished off with [Stabbing Pain](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stabbing+Pain). Paulo then used [Unsummon](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) on his [Scroll Thief](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief) to free it from [Pacifism](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism), recasting it in the same turn.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/fm16-paulovitor.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/df/ae/dfae19b2a24a494deb19a65821b317658829161c494ef27b6b31dc8ef7895deb.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

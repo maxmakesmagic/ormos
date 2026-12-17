@@ -44,7 +44,7 @@ archive_source:
   sha256: 46979e55750b72d1113665174bbeeb57a1217133bbc424ab489d77b86883f5d7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm9_1.jpg)
+![](https://i.ormos.uk/d4/3a/d43ac043b048a5ae84126901df31a1103c4b933b2dc6a23cdecf71d30a9008c6.jpg)
 
 Neither of these players requires much in the way of introduction. Osyp is equally renowned for his prowess as a player and his online antics. Whether it is his humorous Magic advise column on the TOGIT site or prank posting the editor of Star City with a pseudonymous post criticizing himself those antics combined with his gregarious personality have made him one the most popular players on the Tour. Oh yeah—he won a Pro Tour last year to boot!
 
@@ -54,7 +54,7 @@ Osyp had just finished a rough table with uncooperative drafters and was not exc
 
 ### Game 1
 
-![Clockwork Condor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clockwork+Condor)
+![Clockwork Condor](https://i.ormos.uk/5a/80/5a80fc9b6f51406b9582f96f36f2e2a951f5d3f0752126855bc2a16f4721cb96.jpg)
 
 Osyp stuck with a four-land hand while Yann pitched his back when there were none in his opening seven. He kept the next six and played a first turn [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb).
 
@@ -74,7 +74,7 @@ Yann inquired about the contents of Osyp's hand a the end of the game, "Lands?"
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm9_2.jpg)
+![](https://i.ormos.uk/b9/fa/b9fa09661d9b592b19c209335615138956f6b7e020e63312d608d22ebcd7510b.jpg)
 
 Both players had turn two Myr and they traded in combat on turn three. Osyp had a [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and Yann played the sturdy [Cathodion](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion). Both players were swimming in land this game and Osyp's next play was a [Goblin Dirigible](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dirigible) that was proptly [Deconstruct](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)ed—Yann burned for three. Osyp fell to thirteen on the attack.
 
@@ -98,7 +98,7 @@ Osyp had to pass the turn and took two from the Archers on his opponent's attack
 
 Yann sent all ten eyes and his Archers into combat when Osyp tapped the largest pair of eyes. Osyp fell to seven but took out eight eyes with blocking and shooting and pumping and stuff. Yann entwined another Journey but did not look happy.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm9_3.jpg)
+![](https://i.ormos.uk/67/ff/67ff79bf7e4027833b8601483844d634ec820353af1f9a88f62b56a2cf63c579.jpg)
 
 Osyp played a second Spikeshot—looking quite pleased—and attacked his foe to fourteen. Yann played a Longbow and attempted to get it on his remaining 1/1 but it was shot in response. He then attempted to get it on the 5/5 and it was tapped. Yann sent in the Archers and Osyp was again wary of [Predator's Strike](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike). He blocked with his inactive Spikeshot and it got rolled over when Yann indeed had the Strike.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: d9519789ee92107ae3f915910196f1b1dc6047755045304c4956240e1a7da0e9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm15ja_1.jpg)
+![](https://i.ormos.uk/48/a3/48a329aefac6853d19bd01ec7173ee76ec35bc19e35215bf38b13cf332c75f47.jpg)
 
 The common consensus going into today's draft was that Anton Jonsson was the favorite to walk away with the championship trophy. This is his third Pro Tour Top 8, and he's considered one of Europe's top players. Combine this talent with the practice of countless Magic Online drafts, and you've got a formula for success. If Jonsson was the favorite before the boosters were opened, he's definitely the player expected to win it all after the decks were drafted. His deck contains three bombs in [Pentavus](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus), [Platinum Angel](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel) and [Megatog](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog), and has plenty of power in between.
 
@@ -64,7 +64,7 @@ Jonsson opened with AEther Spellbomb, while Fujita accelerated with [Silver Myr]
 
 Jonsson- 1 Fujita- 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm15ja_2.jpg)
+![](https://i.ormos.uk/9f/a7/9fa7e3125243af38bb2841c8dfa0c6d48b5c36584b26d6a1326578bf2cd64231.jpg)
 
 ### Game 3
 
@@ -82,7 +82,7 @@ Jonsson- 2 Fujita- 2
 
 ### Game 5
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm15ja_3.jpg)
+![](https://i.ormos.uk/93/e7/93e7e5dcf2492f15e1c31ab7dc02d5126805f3f88625bc45cf2b69ca8de5572b.jpg)
 
 Both players had turn two Myrs. Fujita played another on turn three, and missed his third land drop. He certainly wasn't lacking options, however, as he played a Retriever, [Frogmite](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and [Somber Hoverguard](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) all in the same turn. [Mask of Memory](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) would have made the game fairly difficult to win, but Jonsson had [Annul](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annul). Fujita kept the fast affinity creatures coming, playing [Myr Enforcer](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). Jonsson was trying to keep up, playing [Frogmite](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and [Neurok Spy](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy). Both along with a Myr ganged up on the Enforcer, and a Scale made the combat situation a Spy for Enforcer trade. [Relic Bane](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Bane) went on the Scale, and Jonsson went to ten life on upkeep. He played a [Copper Myr](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and ended his turn, holding [Megatog](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog) and [Pentavus](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus). With no red mana available he couldn't play the 'Tog, and it would be at least two turns before he could play a [Pentavus](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus) and get it going. Fujita's fast draw didn't provide much room to catch up, and soon he was off to the finals yet again.
 

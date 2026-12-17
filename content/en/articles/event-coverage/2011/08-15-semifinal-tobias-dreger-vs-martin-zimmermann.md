@@ -52,7 +52,7 @@ As in his quarterfinal match, Dreger burned through cards like only the Ascensio
 
 Tobias Dreger 1 – 0 Martin Zimmermann
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com//mtg/images/daily/events/gernat11/sf_tobias_dreger.JPG"></div>&#10;&#10;			<div><i>Tobias Dreger</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a8/43/a84300468be5259eda7c6d494d03e613af7cc386b33a6b5006215076550cbb48.jpg"></div>&#10;&#10;			<div><i>Tobias Dreger</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Both players went to their sideboards and changed their decks. Tobias Dreger simply took out 4 [Into the Roil](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) and added 3 [Mental Misstep](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep) and 1 [Consecrated Sphinx](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx) from his sideboard.
 
@@ -82,7 +82,7 @@ The two players essentially replayed their first couple of turns without much di
 
 Zimmermann's main problem was that his deck had no way to deal with [Pyromancer Ascension](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) on the battlefield other than one [Karn Liberated](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) and one [Into the Roil](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil). Though Zimmermann played [Liliana Vess](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) to help him find a solution, his biggest hope were his counterspells. But even those would never be enough to stop all copies.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/sf_martin_zimmermann.JPG"></div>&#10;&#10;			<div><i>'...When he put a third Pyromancer Ascension on the battlefield and pumped it up to two counters, Zimmermann slumped...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cc/83/cc834608ea3d04d2bbe1dd339f160810b8f904d640c00573d0f606ef98dcb5c2.jpg"></div>&#10;&#10;			<div><i>'...When he put a third Pyromancer Ascension on the battlefield and pumped it up to two counters, Zimmermann slumped...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 A case in point was the [Red Sun's Zenith](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Sun%27s+Zenith) that Dreger played to kill [Liliana Vess](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess). Zimmermann tried [Flashfreeze](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) to counter at least one copy, to keep [Liliana](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana) alive. But Dreger not only had a copy of Zenith, but also [Mana Leak](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) to stop the [Flashfreeze](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) entirely. And of course, Dreger simply drew more cards. When he put a third [Pyromancer Ascension](https://web.archive.org/web/20110815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) on the battlefield and pumped it up to two counters, Zimmermann slumped.
 
@@ -102,7 +102,7 @@ Zimmermann was unfazed. Small wonder, as he tapped all his lands to put [Grave T
 
 Tobias Dreger 2 – 1 Martin Zimmermann
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/sf_ascension.JPG"></div>&#10;&#10;			<div><i>Tobias Dreger's double ascensions overwhelm Zimmerman's U/B control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1c/00/1c008fe4c39a1b018cdac2ac5d8c911e9813a0fbca89dad6d602534c5fbb67f1.jpg"></div>&#10;&#10;			<div><i>Tobias Dreger's double ascensions overwhelm Zimmerman's U/B control.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Four
 

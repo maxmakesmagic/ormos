@@ -58,7 +58,7 @@ Neither Antonino nor Mario ended up playing the deck. Gerard Fabiano got his han
 
 The lack of card drawing present in the deck is one of the big changes from Thicke's version. Thicke ran three [Concentrate](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate)s while the Team TOGIT build uses [Future Sight](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Future+Sight). Also, the Team TOGIT version runs Thirst of Knowledge. The Thirst of Knowledge is an interesting choice considering that the deck only has the [Darksteel Ingot](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot)s to discard for a good Thirst. Luckily, there are plenty of cards that are for specific matchups that can easily be discarded when they are unnecessary.
 
-![Obliterate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
+![Obliterate](https://i.ormos.uk/0b/49/0b499b325dccd8df4e07a2cd16c4f2e914e02ecc6df2087f9ebd06097bbc7727.jpg)
 
 The control matchup can be difficult for the blue-red control deck to handle since the other control decks have cards such as [Eternal Dragon](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon) to gain a mana advantage. Also, the blue-red deck needs to have [Echoing Truth](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) and [Pyroclasm](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) to deal with [Decree of Justice](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice). [Obliterate](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) is the best answer versus control.
 
@@ -71,7 +71,7 @@ Gary Wise, also playing blue-red control responded with a big grin, "I'm happy w
 
 Dirk Baberowski wanted to play Elves but no one on the team brought any cards for him, so he ended up with the blue-red deck. Marco Blume said that Kai convinced him to play the deck but now he feels ashamed playing it. He said the deck doesn't look like a constructed deck at all.
 
-![Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+![Shock](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)
 
 The round 3 feature match between Gary Wise and Bill Stead pointed out something of a problem for the deck. How do you win the mirror match? With only the [Darksteel Ingot](https://web.archive.org/web/20040901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Ingot)s to deal damage in the main deck, someone is bound to get decked. It looked as if Game 1 would be a quick one because Stead started out mana short but without any fast win conditions the game between the two dragged on.
 

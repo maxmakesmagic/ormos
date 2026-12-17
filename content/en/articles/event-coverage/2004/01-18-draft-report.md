@@ -52,7 +52,7 @@ There were two [Crystal Shard](https://web.archive.org/web/20040118000000/https:
 
 ### Nicolai Herzog
 
-![Molder Slug](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molder+Slug)
+![Molder Slug](https://i.ormos.uk/d9/dd/d9dd6df4fea3a8be77d185500632ad955f8d270c6def0d090f0b79cc06f72e11.jpg)
 
 Nicolai was pleased with his draft and was cautiously optimistic. "I think it is pretty good and that I will win-at least in the quarter-finals. It is funny I was thinking that I would open [Molder Slug](https://web.archive.org/web/20040118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug) and when I actually did it felt very surreal."
 
@@ -88,7 +88,7 @@ Kamiel was dissatisfied with his color choice for the draft and claimed to be un
 
 ### Farid Meraghni
 
-![Solemn Simulacrum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
+![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
 Farid did not have much to offer regarding his deck. When asked about the quality of his deck he merely replied, "It is okay."
 
@@ -110,7 +110,7 @@ Aeo ended up leaving one of his first picks-a [Consume Spirit](https://web.archi
 
 ### Mike Turian
 
-![Plated Slagwurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plated+Slagwurm)
+![Plated Slagwurm](https://i.ormos.uk/8a/28/8a280ff7c44171ddb5ffabd2c52d88ba2ac3f77f8ed05a58a2cf0b03151812f3.jpg)
 
 Mike did not want to keep hearing talk about his eminent retirement from Magic. That retirement will be enforced by DCI rule when he moves in with fiancée Rachel later this year. Rachel is becoming a programmer for Magic Online and as her immediate family he will not be able to compete in sanctioned events any longer. "I have a couple of more events left before then."
 

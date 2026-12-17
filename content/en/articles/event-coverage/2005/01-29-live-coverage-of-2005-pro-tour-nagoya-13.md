@@ -44,7 +44,7 @@ archive_source:
   sha256: dd47c1a2a846850fe6e2bf9c4e15887ae58206ea1d33f91d44e0af4ab571df55
 render_recovery: []
 ---
-Greek player Vasilis was playing in his third Pro Tour, although his previous best record was something along the lines of 2-3. He -- and Jeroen -- were 9-2 to this point. Although Jeroen's reputation precedes him (he has three Pro Tour Top 8s with a big check to show for one of them), he and Vasilis knew each other from the European tournament scene. Vasilis finished in the Top 8 of Grand Prix Brussels with Julian Nuijten, Kai Budde, and winner Tobias Henke. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/fm12.jpg)*Vasilis Fatouros is the sole Greek player at PT Nagoya.*
+Greek player Vasilis was playing in his third Pro Tour, although his previous best record was something along the lines of 2-3. He -- and Jeroen -- were 9-2 to this point. Although Jeroen's reputation precedes him (he has three Pro Tour Top 8s with a big check to show for one of them), he and Vasilis knew each other from the European tournament scene. Vasilis finished in the Top 8 of Grand Prix Brussels with Julian Nuijten, Kai Budde, and winner Tobias Henke. ![](https://i.ormos.uk/e0/60/e060b4001623350a88b357ad2fe6592de5b24b31563c2c784846300cbcb62013.jpg)*Vasilis Fatouros is the sole Greek player at PT Nagoya.*
 
 As these two players sat down to determine the winner of their draft table, they compared opponents from the draft. "I don't know," strained Remie. "I played two guys I never heard of."
 

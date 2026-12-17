@@ -67,7 +67,7 @@ Novekoff wasn't done yet. Another [Time of Need](https://web.archive.org/web/200
 
 Novekoff 1, Szleifer 0
 
-![Nezumi Graverobber](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
+![Nezumi Graverobber](https://i.ormos.uk/5c/cf/5ccfee0b1a2b70b8b013de8f0cb3172559a23be00364299a629d3e3b523e0e79.jpg)
 
 **Sideboarding:**
 

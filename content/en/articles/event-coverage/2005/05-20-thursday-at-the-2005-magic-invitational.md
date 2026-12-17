@@ -144,7 +144,7 @@ Affinity did not have a dominating three rounds despite being the most-played de
  Romao  
  A. Ruel**
 
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 ### 6-6
 
@@ -154,7 +154,7 @@ Affinity did not have a dominating three rounds despite being the most-played de
 
 ### 3-9
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 ### 2-10
 

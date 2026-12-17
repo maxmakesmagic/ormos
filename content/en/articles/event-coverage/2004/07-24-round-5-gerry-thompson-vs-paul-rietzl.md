@@ -44,7 +44,7 @@ archive_source:
   sha256: 32f4b1fdb7853d8480be59d19d5be691a59246d8c63c570fb5aa309f7ed088df
 render_recovery: []
 ---
-![Paul Rietzl](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm2_1.jpg)
+![Paul Rietzl](https://i.ormos.uk/30/e1/30e134f34019f7d238b359867c3f869e33d93916aef3fe41b4f43ee3c0ff14c0.jpg)
 
 In a match of up-and-comers, we have Paul "Don't [Call](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call) Me Little Darwin" Rietzl" versus Gerry "GerryT" Thompson. Both have posted excellent results this year and are expected to play a role in the future of American Magic. Rietzl has joined the legion of pros touting Affinity as the best deck in the format while Thompson is playing unadulterated hate for Paul's deck in the G/R deck some have touted "The Freshmaker." Unfortunately for GerryT, he ran out of hate this match before Rietzl ran out of threats.
 
@@ -62,7 +62,7 @@ Game 1 started out furiously fast for Rieztl, with two [Arcbound Worker](https:/
 
 The reason for Gerry's confidence quickly became clear, as he showed an opening hand of two [Oxidize](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize), [Magma Jet](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet), [Viridian Shaman](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman), and some land. By turn 3, Rietzl had no permanents on the board, while Gerry had a Shaman and three lands. Rietzle got back in the game with back-to-back [Darksteel Citadel](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel)s, giving him some lands that couldn't be destroyed, and started chanting a mantra of "Noslugnoslugnoslugnoslug" every time Gerry drew a card. Thompson just smiled and cast a turn 5 [Arc-Slogger](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) instead, prompting an outcry from Rieztl. "Dammit! I should have been saying 'No SLOG, No SLOG." 
 
-![Gerry Thompson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fm2_2.jpg)
+![Gerry Thompson](https://i.ormos.uk/85/62/8562dda82457f3cfc68d7b29527a074b94c7e52152eeda584029ff6ede2e51a6.jpg)
 
 Paul drew his card, arched his eyebrows and said, "Ooo, I can win. I definitely can win this game." "This turn?" wondered Gerry. "Bah, [Terror](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) your [Arc-Slogger](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)." The game stalled as both players drew land after land, and Rietzl complained "My *life* for a [Skullclamp](https://web.archive.org/web/20040724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)!" The banned artifact was nowhere to be seen, but Paul managed to start drawing threats, while Gerry continued to draw lands and removal. Eventually the Affinity deck simply overran the G/R deck, as Thompson lost his one major threat and could no longer hold Rietzl's slowly amassing army at bay.
 

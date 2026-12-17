@@ -44,7 +44,7 @@ archive_source:
   sha256: 9eb1ac704fa38013a1ef37ed170c634f631e27b3cd7b5b96aab9e0fe71380a09
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a926.jpg)
+![](https://i.ormos.uk/87/eb/87eb521c0b42cd9d605e83f975dceef7303482f28186b5e12d72d6fa07b0e663.jpg)
 
 Steve Wolfman and Ben Page were in pretty good shape to make Top 8. Wolfman was in slightly better shape, as his record was 7-1-1 while Ben was at 7-2 but both players were still in contention after this round regardless of the outcome of this match. Wolfman wanted to win his one so he could draw his way to the day 3 alongside his 2020 teammate Elijah Pollack. Elijah was already able to draw and was along the rail cheering on the Wolf. Their third teammate, David Rood was also on the rail but he had already been eliminated from contention. When asked to explain his performance Rood offered, "They wanted me to play Constructed."
 
@@ -64,7 +64,7 @@ Wolfman obliged.
 
 He used the [Cunning Wish](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to find a [Funeral Pyre](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Pyre) and another [Cunning Wish](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish). He then used the [Funeral Pyre](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Pyre) to remove the [Early Harvest](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) from the game and retrieved it and a [Cunning Wish](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish). He then got another [Cunning Wish](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and a SECOND [Funeral Pyre](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Pyre). He used the second one to remove the first [Funeral Pyre](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Pyre) and the [Early Harvest](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest). Each time he went through this cycle he gained mana. He could make infinite 1/1 spirit tokens and generate infinite mana. Eventually he would be able to recur an [Opportunity](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) similarly and deck his opponent.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a931.jpg)
+![](https://i.ormos.uk/0b/5b/0b5b98946fe8546a4c22d22ba6350f45686588012dc17616a4d32d10ac99850e.jpg)
 
 Ben nodded admiringly and they prepared for the next game. "I drew too many lands that game—sure a bunch cycled but..."
 
@@ -80,7 +80,7 @@ Ben opened up with a turn two [Lightning Rift](https://web.archive.org/web/20030
 
 Land number four was still eluding Ben but Wolfman was developing nicely and played a [Compulsion](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion). Ben fourth land came in the form of [Wooded Foothills](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills) and he used his own [Ray of Revelation](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation) at the end of Wolfman's next turn to kill the Ray, "Here's a free card for you!" Wolfman sacrificed the enchantment and took his card.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a932.jpg)
+![](https://i.ormos.uk/fb/96/fb96a55c1e20b7880a988f9f17ff5a3460e3fd81ed32e8846c2e5ce88150de57.jpg)
 
 When Ben attempted a morph the Wolf flashed back his Ray in response to deal with the Slide. He untapped and once again "edicted" the face down Angel with a [Wrath](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath). Ben's [Lightning Rift](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) was countered although he did get a [Boil](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boil) to resolve when the Wolf activated a [Krosan Verge](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Verge), "I was expecting that..." Wolfman was still in fine shape and he played a [Mirari](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). A few turns later he was able to start going off.
 

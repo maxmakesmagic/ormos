@@ -479,7 +479,7 @@ Frenchman Jérémy Dezani crashed onto the scene last year with a victory at Gra
 
 9-0 was also the overnight score of the somewhat less known Italian player Marcello Calvetto, although he had made three Grand Prix Top 8s between 2008 and 2011. Calvetto, like Dezani, chose Mono-Blue Devotion, so the battle here was going to be a mirror match. Would proven mono-blue expert Dezani take the victory, or would Calvetto beat the champ at his own game?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/fm10_calvetto.jpg)
+![](https://i.ormos.uk/46/31/4631b298d390e0cd6601daff7ca3ba969367eaf8c7878c3522f31a66525f9bde.jpg)
 
   
 *Marcello Calvetto* 
@@ -500,7 +500,7 @@ Calvetto quickly boosted out three 2/3 fliers in the form of one [Cloudfin Rapto
 
 Dezani had his own [Domestication](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domestication) to steal one [Nightveil Specter](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) and his own [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx). Next turn, Calvetto went for the blowout by overloading [Cyclonic Rift](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift). Dezani had the [Dispel](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel) to stop it, then overloaded his own [Cyclonic Rift](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cyclonic+Rift)—a sudden turn of events. Calvetto picked up his nonland permanents and, on second thoughts, picked up his lands too. With just ten minutes left on the clock, the players were off to the deciding game, considerably speeding up their pace to finish the match in time.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/fm10_dezani.jpg)
+![](https://i.ormos.uk/2c/34/2c3424494fb97cab7b0b24ad680883bedc22b1dd6cddf0841e209305cea8579f.jpg)
 
   
 *(13) Jérémy Dezani* 
@@ -526,15 +526,15 @@ After the game, Dezani revealed the four [Frostburn Weird](https://web.archive.o
 
     *by Tobi Henke*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_juza.jpg)
+![](https://i.ormos.uk/f3/a3/f3a3124bb6fc74ba07fbb563abe266476a6e28d9c224a105e52614dfe405bc58.jpg)
 
 ***Martin Jůza**: Mono-Blue or Mono-Black. One of those for sure. Let's say a Nightveil Specter deck.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_mackl.jpg)
+![](https://i.ormos.uk/04/7f/047f09207d6d359d5308f7954c28d28c0fa16e4e08ab263a183e92907cfd41e5.jpg)
 
 ***Valentin Mackl**: Mono-Black. And at least one Mono-Blue, because I'm playing it.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_goertzen.jpg)
+![](https://i.ormos.uk/d0/04/d004155fe6d63bc8887ad8f2767484aa2fbd8ef58d697b4f83d81bc2e4e3c8f4.jpg)
 
 ***Simon Görtzen**: Mono-Black.* 
 
@@ -560,15 +560,15 @@ Mono-colored decks (usually based on the devotion mechanic, and possibly with a 
 
     *by Tobi Henke*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_juza.jpg)
+![](https://i.ormos.uk/f3/a3/f3a3124bb6fc74ba07fbb563abe266476a6e28d9c224a105e52614dfe405bc58.jpg)
 
 ***Martin Jůza**: Lots and lots of removal. And Pack Rat which Mono-Blue sometimes can't race.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_mackl.jpg)
+![](https://i.ormos.uk/04/7f/047f09207d6d359d5308f7954c28d28c0fa16e4e08ab263a183e92907cfd41e5.jpg)
 
 ***Valentin Mackl**: Beat them? Join them! And I have a good sideboard for the mirror: four Gainsays, three Domestications, two Rapid Hybridizations.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_goertzen.jpg)
+![](https://i.ormos.uk/d0/04/d004155fe6d63bc8887ad8f2767484aa2fbd8ef58d697b4f83d81bc2e4e3c8f4.jpg)
 
 ***Simon Görtzen**: Controlling the board with removal works fine unless they draw too many cheap creatures.* 
 
@@ -582,7 +582,7 @@ Mono-colored decks (usually based on the devotion mechanic, and possibly with a 
 
 The match-up here was one we've seen before, as both players brought Mono-Blue Devotion. There's just no way to avoid the mirror match this weekend, it appears, at least not at the top tables.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/fm13_staciwa.jpg)
+![](https://i.ormos.uk/a5/45/a545ece8757d424ccfbca222c97062f1c049fe51c62cadd930c9fa3cb6734702.jpg)
 
   
 *Marcin Staciwa* 
@@ -601,7 +601,7 @@ To add insult to injury, Staciwa overloaded [Cyclonic Rift](https://web.archive.
 
 This was a quick affair. Jurkovic started with [Cloudfin Raptor](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudfin+Raptor), [Thassa, God of the Sea](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea), and Domesticate on the [Nightveil Specter](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) that had been Staciwa's first play of the game. Staciwa's [Master of Waves](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) with his one lonely Elemental token wasn't nearly enough to stem the tide. Jurkovic added his own [Nightveil Specter](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter) to the stolen one, attacked with everything, including Thassa and [Mutavault](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), and soon Staciwa shuffled up his cards for game three.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/fm13_jurkovic.jpg)
+![](https://i.ormos.uk/35/65/356528aab5197243ff2cadcf8e85024009652d07a4bc5f2a497e6edd9a9161e7.jpg)
 
   
 *Robert Jurkovic* 
@@ -633,15 +633,15 @@ All of these trades had severely depleted the players' resources and soon both w
 
     *by Tobi Henke*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_juza.jpg)
+![](https://i.ormos.uk/f3/a3/f3a3124bb6fc74ba07fbb563abe266476a6e28d9c224a105e52614dfe405bc58.jpg)
 
 ***Martin Jůza**: Draw better I guess. Also people often sideboard incorrectly. For example they leave in the expensive [Desecration Demon](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon) when it just trades for a one mana spell \[[Dark Betrayal](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Betrayal)\] anyway. But in the end it's pretty much all about [Thoughtseize](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) followed by [Underworld Connections](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections). Whoever can stick Connections usually wins.* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_mackl.jpg)
+![](https://i.ormos.uk/04/7f/047f09207d6d359d5308f7954c28d28c0fa16e4e08ab263a183e92907cfd41e5.jpg)
 
 ***Valentin Mackl**: Hoping I win the die roll. The match-up is slightly negative. Board out everything that dies to [Pharika's Cure](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) and bring in [Rapid Hybridization](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rapid+Hybridization) for [Pack Rat](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat).* 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpvie13/qq_goertzen.jpg)
+![](https://i.ormos.uk/d0/04/d004155fe6d63bc8887ad8f2767484aa2fbd8ef58d697b4f83d81bc2e4e3c8f4.jpg)
 
 ***Simon Görtzen**: [Sin Collector](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sin+Collector), [Blood Baron of Vizkopa](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa), [Wear & Tear](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+%26+Tear) to destroy [Underworld Connections](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Connections) ...* 
 

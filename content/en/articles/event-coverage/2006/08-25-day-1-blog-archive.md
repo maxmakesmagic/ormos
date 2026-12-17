@@ -89,7 +89,7 @@ render_recovery:
 
 ## Friday, Aug 25: 11:13 a.m. - Round 1: Masashi Oiso vs. Akira Asahara
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/R1_Oiso.jpg)*Masashi Oiso*
+![](https://i.ormos.uk/65/91/659195d9482ab67e44e7c3c5c1a31bed55c493428cb1b15579c65318e8f92b8c.jpg)*Masashi Oiso*
 
 Oboro for Oiso followed by [Shivan Reef](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Reef) and [Eye of Nowhere](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) for the next two turns. Asahara did manage to land a [Sensei's Divining Top](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) on turn one but he was discarding by the second slow [Boomerang](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang). He pitched [Snow-Covered Plains](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Plains).
 
@@ -105,7 +105,7 @@ Asahara was well in control now as he topped into a new [Scrying Sheets](https:/
 
 ### Game 2
 
-![Magnivore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magnivore)
+![Magnivore](https://i.ormos.uk/ad/31/ad31e12fe3d5329221256a25eaad8d3eacee39e2c38fb63e61bc8cba46a5a34c.jpg)
 
 I did not get to see how Asahara sided exactly but while he was shuffling I did catch a glimpse of a spicy little number that I hoped would see some action in the remaining game(s).
 
@@ -119,7 +119,7 @@ Oiso reolved [Tidings](https://web.archive.org/web/20060825000000/https://gather
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/R1_Asahara.jpg)*Akira Asahara*
+![](https://i.ormos.uk/83/98/8398766a67a7a3763061cccdc9e66f5019d36b38c58d6c7ef067b693a3ca7000.jpg)*Akira Asahara*
 
 [Boreal Shelf](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Shelf) for Asahara was followed by a [Pithing Needle](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) with a slip of paper that simply read 'Top'. [Stone Rain](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) took out [Scrying Sheets](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrying+Sheets) and a second one took down the Shelf but not before Ashara revealed an ominous [Commandeer](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer) on top of his deck. [Magnivore](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) revealed a second [Commandeer](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer) - without the Top the Counterbalnce was pretty random. [Faith's Fetters](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) held the [Magnivore](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) at bay. Oiso attampet to [Eye of Nowhere](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere) the [Magnivore](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) and - despite holding two [Commandeer](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer) - Akira offered no resistance. The recast Magniovre was [Condemn](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn)ed the following turn.
 
@@ -139,7 +139,7 @@ Iron Man Ken-ichi Fujita was playing the deck, as was everyone's favorite Masash
 
 Fujita was in the feature match pit for round two against Naoki Shimizu. You may not recognize Naoki's name but you are definitely familiar with his work. The young player was part of the original offline development team for Solar Flare. In fact he was the player who added the reanimation suite to the deck back when it was just a plain ol' black-white-blue control deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/R2_Fujita.jpg)*Osamu Fujita*
+![](https://i.ormos.uk/80/97/8097ab549ad6484e1bb6edebf849ccd8a2be6026eab1fb4bad7c9aa91a413c7a.jpg)*Osamu Fujita*
 
 While The Real Japanimator (and that's what people here were calling it) seemed like a pretty solid deck it seemed like it was disadvantaged in this match up. In Game 1, all of Osamu's hard work was undone by a single [Wrath of God](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) and he did not have one of his own to deal with the end results of all of Naoki's card advantage. In middle game, Osamu displayed the fearsome might of [Drowned Rusalka](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Rusalka) when he sent [Mindslicer](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) binward with an advantaged board. In the final game, Osamu could not navigate a gauntlet of four consectutive [Remand](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s on his reanimation spells while Naoki set up a backbreaking [Zombify](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify) to take out [Dimir Aqueduct](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct) with Angel of Dispair while Fujita's mana was already challenged.
 
@@ -941,7 +941,7 @@ Solar Flare - 2 The New Japanimator - 1
 
 ## Friday, Aug 25: 1:09 p.m. - Round 3: The Debut of Yaso Control?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/R3_Yasooka.jpg)*Shouta Yasooka*
+![](https://i.ormos.uk/1e/95/1e9511bb26aecaa466f6364b4b53721a361d94c4360030096d7c4b64370727c5.jpg)*Shouta Yasooka*
 
 There was no way I could win my wager with Mike Flores. We had been joking about the likelihood of Shouta Yasooka playing [Sensei's Divining Top](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and [Counterbalance](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) by turn two of round one of this weekend's tournament. Shouta is the frontrunner in this season's Player of the Year race and recently won Pro Tour Charleston as a member of Kajiharu80. He is also the most renowned control player in all of Japan. [Island](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) lovers anticipate his control creations - known as YasoControl decks - each season and he did not disappoint this weekend - other than me and MichaelJ. He was playing [Counterbalance](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) but only in the sideboard - specifically for the Heartbeat matchup.
 
@@ -975,7 +975,7 @@ Kick-ass angel with a jagged sword as drawn by Scott Fischer: "Drawn by the spir
 
 ## Friday, Aug 25: 3:35 p.m. - Drafting with Kenji Tsumura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/draft_tsumura.jpg)
+![](https://i.ormos.uk/13/48/13481b0533c5ba43193cefccfe8d2f08e1d46a90d53fe2fd4d77ebcd59ad271b.jpg)
 
 Reigning Player of the Year Kenji Tsumura has been gearing up for the home stretch of the 2006 season. The shortened Pro Tour season has left him chasing after points on the Grand Prix path. With 16 of his current 27 Pro Points coming on the back of his two GP wins and one 3rd place finish you can bet that he will be chasing after more points wherever he can get them. A return to the Japanese National team would be an excellent opportunity for the Hiroshima resident to make up some additional ground in his attempt to go back to back in PoY titles (not to mention hitting Level 5 or Level 6 again).
 
@@ -987,7 +987,7 @@ He went 2-1 during the Standard portion with Heartbeat and was looking for a sol
 
 It looked like the answer was Simic as Kenji wrestled between Crime//Punishment, [Aquastrand Spider](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider), and [Assault Zeppelid](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Zeppelid). He took the fattie flier despite the lure of the grafty two-drop. [Minister of Impediments](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minister+of+Impediments) was a no-doubter for his second pick but he took the maximum amount of time to decide between Pantaga Viper and [Aquastrand Spider](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider) and reluctantly he took the flier and friends. He finally was able to pick a Spider with his fourth pick but he had to pass [Simic Growth Chamber](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) to do it. The picks petered out and as the draft wound down it was pretty clear from his body language that he was not happy with how the draft turned out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat06/draft_tsumura2.jpg)
+![](https://i.ormos.uk/75/d1/75d171e67498046ce93bfec8e5ff9102b71237f6d83c5ad8550b695d2b0a871a.jpg)
 
 "I wanted Gruul," he explained later that he was looking for [Streetbreaker Wurm](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm), [Ghor-Clan Savage](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage), and [Scab-Clan Mauler](https://web.archive.org/web/20060825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)s and was perfectly willing to have first picked any of them had he seen one.
 

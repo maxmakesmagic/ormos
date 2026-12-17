@@ -44,7 +44,7 @@ archive_source:
   sha256: 7eb1e3cdb988a3283d9abced03663a6fb8e7e2a443300bcc3f3267a08a4342a1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a769.jpg)
+![](https://i.ormos.uk/d7/16/d716ffda04a8545d23177f52d227c4d72d17a35ef13c3498257b253ac0afe5b8.jpg)
 
 Greg Swan made the trip here from lower Pennsylvania, near Philly. He's been playing for eight years, more than half his life. He qualified through a JSS Challenge that "No one attended," he said. "There were about 23 players or so."
 
@@ -60,7 +60,7 @@ Russell threw a [Withered Wretch](https://web.archive.org/web/20030628000000/htt
 
 Well, he moved those two there. On his following turn he cast a [Withered Wretch](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch), and you guessed it, a [Nantuko Shade](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade). The [Wrath of God](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) bought him a turn though. Now with [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and the Wake on the table it looked like he could claw his way back into this game. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a774.jpg)
+![](https://i.ormos.uk/15/88/1588a2e783b2db0b4542c9410a0c84a61006467382819f85b275eb5795026ec0.jpg)
 
 Russell agonized over the attack phase. "I'll declare an attack," he finally decided. Pushing the Wretch and the Shade into the Red Zone he was relieved to find that his opponent didn't have any way of preventing the damage. Pumping the shade all the way to 6/5 and adding the damage from the Wretch he brought Greg down to two life. Moments later Greg mana burned for one, oh that silly Wake math, and went down to one life.
 
@@ -106,7 +106,7 @@ Both players were more subdued shuffling up for Game 3. The need to win has made
 
 With only three lands Russell looked unhappy. Greg had six lands on the table, as well as [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), the Wake and [Exalted Angel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). Russell did manage to Edict the [Exalted Angel](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) off the table, using his second Edict on that same Angel, before he made the questionable decision to cast [Braids](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids). With only four permanents on the table compared to the nine from Greg people wondered why he would take the risk of [Braids](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a770.jpg)
+![](https://i.ormos.uk/13/ba/13bab63ffa8ca5d147208fcc1041f745ed15501a401c4672767e45646a7ff838.jpg)
 
 It didn't matter, as Greg countered it, using [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) through [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) to go and get [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and [Circular Logic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). He apparently saw something that the rest of the people here did not. Russell tried a [Rotlung Reanimator](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), it got countered. He tried a [Cabal Therapy](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy), it got lapsed. He tried the same [Cabal Therapy](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) a second time, and Greg used [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and [Mirari](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) to go get [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) and [Circular Logic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). The Therapy got hit with [Circular Logic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). The complete and total Wake lock was on, Greg appeared to be completely in control.
 

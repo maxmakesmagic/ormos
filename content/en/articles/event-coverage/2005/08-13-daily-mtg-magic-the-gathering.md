@@ -44,7 +44,7 @@ archive_source:
   sha256: 7f0803e3de877d695d87b5a40c28e864e5a274a3d2887c841d71a4dce355a781
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/bloghead.jpg)
+![](https://i.ormos.uk/fa/83/fa8340880fa98d498f338b824670c891e48fa9c053f3641088349ffc6526bdae.jpg)
 
 **BLOG ARCHIVE** - Friday | [Saturday](https://web.archive.org/web/20050813000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-08-12)
 
@@ -72,13 +72,13 @@ I walked up to Gadiel Szleifer first thing this morning, asking what deck he end
 
 Compare Gadiel's hat this year with his thugged-out-yet-shockingly-adorable picture from the wayback machine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_gadiely.jpg)![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_gadiel.jpg)
+![](https://i.ormos.uk/a8/7c/a87c7101ab30861eddfd0cedb1c0da31701f6a654b4577f8c13681a4cff5abf0.jpg)![](https://i.ormos.uk/8d/68/8d689ac83971b8a174d8b5a050f1b4db6ebeecf18162924a290d12a5dd3771d8.jpg)
 
 Speaking of respect, every premiere event these days seems to bring old-timers crawling out of the woodwork, including some superstars of the poker world. David Williams and Neil Reeves are in attendance this weekend, as are Brock Parker, Ben Stark, and Jordan Berkowitz - all of whom have been awesome **Magic** players at some point in their careers, but who now make a good chunk of their living playing 52-card decks as well.
 
 Apparently even when you make millions of dollars, a love for the game of **Magic** remains a strong part of you, dragging players out of retirement and across the globe to get the game on. Brian David-Marshall was talking to Berkowitz about how much Jordan loves the game, even if he's not as deeply involved with it as he once was. Their eyes scanned the room looking for players in similar situations until Brian said, "Hey, even [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) is here."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_hammer.jpg)*Shawn 'Hammer' Regnier was back in action this weekend.*
+![](https://i.ormos.uk/7e/5b/7e5be29136a35a52597c2ffa050428a84773f45ea79902ee2761782319ab4aed.jpg)*Shawn 'Hammer' Regnier was back in action this weekend.*
 
 "[Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer)?" Jordan asked.
 
@@ -94,7 +94,7 @@ Of course, BDM was referring to Shawn "[Hammer](https://web.archive.org/web/2005
 
 In feature match action this round, Gerard Fabiano (Mono-Blue Tron) was matched up against Mark Herberholz (White Weenie), and the two players decided to "entertain" the crowd by rapping all the way through Game 1. I actually had to leave the Feature Match area for a while at that point because the unending sonic assault of awful rhymes was too much for my poor ears to withstand. The rapping stopped in Game 2, as Herberholz buckled down and rallied to even the match at one game a piece with flying beaters and two resolved [Glorious Anthem](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem)s. Sadly, all of that was for naught as three [Sun Droplet](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet)s combined with a slow draw from Mark spelled doom for the Michigander.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm2_gerard.jpg)*Gerard amuses himself with his rapping skills.*
+![](https://i.ormos.uk/a3/57/a357708155e8716a6faf310c333e963e2dccffb28835ad2f1c1e50bb84ddf416.jpg)*Gerard amuses himself with his rapping skills.*
 
 On the other side of the feature match area, Neil Reeves (Mono-Blue Control) squared off against Joe Crosby ([Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)). Neil won Game 1 in spite of a resolved Tooth from Crosby, courtesy of what Mike Flores noted was a minor misplay from Joe. Crosby was then completely manascrewed in Game 2 and no amount of digging with [Sensei's Divining Top](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) would help, giving Reeves a 2-0 win.
 
@@ -102,7 +102,7 @@ Perhaps the best match of the round, however, was occurring in the loser's brack
 
 "What the hell is this deck?" Brock asked.
 
-![Enduring Ideal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Ideal)
+![Enduring Ideal](https://i.ormos.uk/c9/43/c943eaab66c88be220436aff3ecab87e7b4bde97ec806e163dea1f7a5077351d.jpg)
 
 Parker cast an [Oblivion Stone](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone) on his turn, but Williams stole it during his next upkeep with [Confiscate](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confiscate) and it was smooth sailing from there to a Game 1 win. The next game went all Parker's way, as an early Tooth for [Sundering Titan](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan) crushed Dave's lands, sending it to a rubber game. Parker had a turn-three Iwamori off of a Mox, but Williams was able to cast a very quick [Bringer of the Black Dawn](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Black+Dawn), which then sought out [Enduring Ideal](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) again.
 
@@ -116,7 +116,7 @@ Apparently Dave's deck is a homebrew based off of a Mike Long/Japanese *Kamigawa
 
 Patrick Sullivan is on a bit of a roll lately. At Pro Tour-London, he made his first individual Day 2 at a Pro Tour after years of plugging away. He's received rave reviews for his writing recently, he has a solid job, and he's happily married to Kate Stavola. Here at U.S. Nationals, he kept on rolling right through the first three rounds, posting a 3-0 record in the first half of Constructed here at the event. Those three wins eclipsed his entire number of wins from Constructed last year where he posted a 2-5 record to go along with his 6-1 in Limited.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/d_sullivan.jpg)*Pat Sullivan hopes to repeat his 6-1 Limited record from last year's Nats.*
+![](https://i.ormos.uk/85/d8/85d8c8d974cebeda8757e5998f0a890d56adf191f7ac0b9a0d833039d4300fbe.jpg)*Pat Sullivan hopes to repeat his 6-1 Limited record from last year's Nats.*
 
 BDM and I were theorizing about Patrick's winning record when BDM suddenly declared that this clearly doesn't count for anything, since Patrick is playing Red Deck Wins, a deck that he routinely tears up Extended PTQs with and one that has made a very similar transition back to Standard in the last year. I also pointed out that U.S. Nationals is a bit like a very large and slightly higher-quality PTQ, where Patrick regularly posts Top 8 appearances (one might almost say PSulli has inherited the mantel of "King of the Qualifiers" from Dave Price these days, though he abhors any comparisons between him and Price).
 
@@ -128,7 +128,7 @@ If Mr. Sullivan is able to come close to replicating his sterling results from l
 
 The feature matches for this round put two New England Pro Tour Hall of Fame nominees on display, both of whom own game stores and have been around since the early days of the Pro Tour. Shawn "[Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer)" Regnier won the second Pro Tour way back in 1996. He's just wrapping up a long stint as owner [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer)'s Comics and admittedly regrets how he might have to find a real job now, but can be seen attending North Eastern Grand Prix whenever his schedule allows. On the other side of the divider sits Rob Dougherty, a man who was within a whisper of being voted into the Hall on the full ballot and who still stands a decent chance of being voted in via the player's ballot.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm5_dougherty.jpg)*Rob Dougherty finished sixth in the Hall of Fame balloting.*
+![](https://i.ormos.uk/fa/bc/fabc617559bedd17e65f0ae91ae76d5ca7acf7d24bfafa64bc07c1f2dae082c1.jpg)*Rob Dougherty finished sixth in the Hall of Fame balloting.*
 
 [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer)'s red-green deck was pitted against Mike Thompson's blue-black deck, and throughout the course of the match it became obvious that [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) was slightly embarrassed by some of the cards in his stack (like [Kashi-Tribe Warriors](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Warriors)). Thompson's beatdown rolled right over [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) in Game 1, but the arm-wrestler struck back in Game 2, helped in part by 12 life loss from Oni-Slaves bouncing into and out of play. While shuffling up for Game 3, Shawn explained that he was sandwiched between two other red-green decks, making his draft deck about as bad as it could possibly get. Thompson proved the point by crushing [Hammer](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer) in Game 3 in spite of being stuck on three lands for a number of turns.
 
@@ -138,7 +138,7 @@ Dougherty's games were tight ones, as he and Shaun Mack battled fiercely over bo
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_crabs.jpg)*Buehler and Larabee devoured a table full of crab.*
+![](https://i.ormos.uk/26/11/2611d95cf0225236af7d7fc6a86050192a5c37436b38635ad877dcc3e059c25d.jpg)*Buehler and Larabee devoured a table full of crab.*
 
 One of the things Maryland is known for is crab. Great crab. Lip-smacking, bib-wearing, get-messy-and-crack-open-a huge-plate-of-Chesapeake Bay blue crabs and eat until you are sick crab. That's exactly what a group of us did Thursday night, with Randy Buehler coming out on top in the crab-devouring battle.
 
@@ -160,7 +160,7 @@ Now, I had already seen Krumb's deck at this point and knew the story was false,
 
 The only undefeated player at the end of Day 1 was Italian-American Antonino De Rosa, who currently sits one point ahead of a host of other good players in the standings. Right behind him is CMU player Michael Patnik, Grand Prix-Detroit winner Alex Lieberman, fan favorite Neil "JT Money" Reeves, Pro Tour-Atlanta runner-up Baby Chamby, Gerard Fabiano, defending champ Craig Krempels, and long-time Pro Mike Thompson.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_derosa.jpg)*Antonino De Rosa relaxes during his Friday dominance.*
+![](https://i.ormos.uk/fe/93/fe93a4063424a56de748fa707cce3d47721a8c34e3a3c752925624038be234db.jpg)*Antonino De Rosa relaxes during his Friday dominance.*
 
 This means that table 1 Saturday will look like this:
 

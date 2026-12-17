@@ -90,7 +90,7 @@ In the big debate over who you would least like to have to sit down against as y
 
 Now imagine having Kai *on your side*. Unless your name is Dirk Baberowski or Marco Blume - his teammates on Phoenix Foundation, the team that stormed 2 team Pro Tours and a Masters competition - it is pretty unlikely that you've had the chance to play alongside the single biggest money winner in **Magic**. That changes this weekend.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B_Kai.jpg)*See where Pierre Canali's sitting? That could be you.*
+![](https://i.ormos.uk/59/bb/59bbb9c1293e9827a8b3e8662e32b3ef0fcc9468411c44658dcc6504bb822c49.jpg)*See where Pierre Canali's sitting? That could be you.*
 
 While no longer playing in the main event, Kai will join various R&D members who have been gunslinging all weekend. Every player that shows up to play at the gunslinging tables has received a ticket. Tonight there will be a draw, and the winners will get to play in the Two-Headed Giant competition with a Pro on their side.
 
@@ -106,13 +106,13 @@ Between Kai, Geoffrey Siron, and Raphael Levy, there are 13 Pro Tour Top 8s, and
 
 While coming back from my pharmacy excursion I noticed a pair of Japanese tourists posing for pictures in front of the enormous [Serra Angel](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) statue that disrupted the flow of the Urologists convention the other day. Now that she has been let out of her box, Serra has been drawing admirers and flashbulbs all day.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B_Serra.jpg)
+![](https://i.ormos.uk/be/1f/be1f13955a544eba2ec093336e7f101f4469e2ea674586ae4a3e2ba11f7a7072.jpg)
 
 Pro Tour photographer extraordinaire Craig Gibson has been taking pictures of all the National teams posing with their countries' flags today in front of the three-dimensional version of the famous Greg Staples illustration. As such, there are three bins with all the national flags along the wall near the statue.
 
 Vice-President of Organized Play Chris Galvin laughed as he watched the Japanese pair snap shots of each other. They appeared to be tourists taking in the sights and sounds of the Louvre taken with the striking statue. "Perhaps they thought it was from the museum?" I asked Chris.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B_Flags.jpg)
+![](https://i.ormos.uk/98/69/986998b234ba178daa2a5fd3345cb416a8875e3b02d6b8288a8ec761fe470a67.jpg)
 
 "I don't know," he replied, "but it has been happening all day long. Even more interesting is that when Craig is not taking team pictures, tourists are spontaneously coming over to the bins and picking out their National flag and posing for a picture in front of the Serra. We just had a Macedonian family do that with their flag."
 
@@ -126,7 +126,7 @@ Vice-President of Organized Play Chris Galvin laughed as he watched the Japanese
 
 Gabriel Nassif is one of the brightest Constructed deck designers of all time. There was a stretch during the 2003 and 2004 seasons when Nassif was positively on fire for Constructed **Magic** like few players have ever been. Starting with his 5th place finish at Pro Tour - Venice 2003 and through to his 7th place finish at the 2004 World Championships. Nassif's worst finish in an event that was at least two-thirds Constructed was Pro Tour - Houston, where he came in 54th. The only other finish during that span that was not played out on Sunday was Worlds 2003 when he finished 9th.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Nassif_apt.jpg)*Nassif in his decktesting thinktank/Paris apartment, where all the Magic happens*
+![](https://i.ormos.uk/5d/4a/5d4acc5b920884678198d79726f4dd92e91a14a6f3a4423645dbc2fc0a317d39.jpg)*Nassif in his decktesting thinktank/Paris apartment, where all the Magic happens*
 
 While Gab has certainly not been a slouch in the intervening years - he did win a Pro Tour last season after all - he has not been glowing on everybody's radar like he did when he was locked in on Constructed during those two years. When we visited Gab's apartment on Tuesday I was excited to hear from Heezy that Nassif had not only been bringing his considerable focus to the Standard format for the two weeks previous to the event but that he had also been forcing his visitors to avoid all distractions as well.
 
@@ -167,7 +167,7 @@ Nearby France had it even worse. Playing against the Belgians, their national ri
 
 The English have approached the language issue with a shrug. Everyone seems to speak some English at Worlds, so they are simply chatting about all sorts, putting up a screen of banter which is largely unrelated to the cards they are picking. The last signals seen from them were 'raise the roof' sign and a 'roflcopter hand spin' when a pack worked really well for them. The intense Rochester format has been made a little more fun by their antics, as all of a sudden there is very little tongue biting going on from the editor of StarCityGames.com and his crew.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/B_English.jpg)  
+![](https://i.ormos.uk/04/67/0467fa351576abc6952a94d3f6b54929f00be190d2770067e903ee7c99e78627.jpg)  
 
 ## Saturday, December 2: 6:50 pm - Level Up and (Keep) See(ing) The World!
 
@@ -179,7 +179,7 @@ With the main event over but for the Top 8 and the team competition playing out 
 
 Before the third round of the team competition could begin, Organized Play Manager Scott Larabee made an announcement that was of particular interest to Bernardo Da Costa Cabral and Carlos Romão, who were playing on their respective National Teams. There would be a change to the threshold needed to hit Level 3, but all the other thresholds would remain the same.
 
-[![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/protourlogo.jpg)](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour)
+[![](https://i.ormos.uk/9a/e2/9ae2bc47d460a08ca02648f74a6e3b14c825df8a44cb6a5650411853c8483b97.jpg)](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour)
 
 "At [Pro Tour - Charleston](https://web.archive.org/web/20061129000000/https://magic.wizards.com/en/events/coverage/kajiharu80-puts-char-charleston) we began to get the feeling that we were not going to get as many people at the various levels due to the unexpectedly large number of competitors at that event," explained Larabee once the round started. "We sent a notice out to all the players that we were aware of the problem and sent out a letter to tell them we would look at it after Worlds. In part we addressed it in the planning for 2007. We took a look at the Pro Points and decided there weren't enough being generated. Part of the 2007 adjustment was to add more points to the top of Grand Prix - you can now get 8 points for a win as opposed to 6 - and we extended the points down from 32nd to 64th. We wanted to put more points in the system. With Pro Tours we did the same thing by adding more points to the bottom. Points don't cut off at 128 anymore; instead, they go down to 200."
 
@@ -210,7 +210,7 @@ Bernardo may have made Level 3 anyway as member of the Belgian National team, bu
 *by Brian David-Marshall*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/GS_Mucha.jpg)*11-year-old Eddie Mucha of Ireland, Grand Prize Winner.*
+![](https://i.ormos.uk/28/88/2888880829b9b45de0720d583f420ccff1be10c7cadb65ecde482ba41d3ae0aa.jpg)*11-year-old Eddie Mucha of Ireland, Grand Prize Winner.*
 
 11-year old Eddie Mucha of Talwey, Ireland was not even born when **Magic** cards first went on sale. It is possible he was not even been born when the Pro Tour first sprang to life one wintry weekend in New York City in 1996. Eddie was three years old when Kai made his Pro Tour debut in Mainz (Kai finished in the money, obv) and has only been playing **Magic** for the past two years since his dad got him into the game.
 
@@ -220,7 +220,7 @@ Eddie brought a variety of decks to the gunslinger tables and squared off - with
 
 "That doesn't matter much when we're playing Standard," laughed Eddie when he was made aware of Stern's resume.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/GS_Forsythe.jpg)*Aaron Forsythe was one of many notable names out gunslinging.*
+![](https://i.ormos.uk/61/e7/61e791434045d363eb53805ec976a6d8a27c56b31dfbfd43edc99e1ccf4672bf.jpg)*Aaron Forsythe was one of many notable names out gunslinging.*
 
 He was well familiar with the career of his teammate for the tournament: "Who doesn't know who Kai is?"
 
@@ -240,10 +240,10 @@ Here in Paris, where things have just wrapped up with the big team event, there 
 
 Three lucky winners have Pros on their sides thanks to the Gunslinging competition. Jonathan Levy got paired with Raphael for '2 Headed Levy', Marie Nicolle joined Geoffrey Siron on 'Blogablag', and Irishman Eddie Mucha seemed particularly happy to be paired up with Kai Budde, in 'XXL.'
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/2HG_Levy.jpg)*2 Headed Levy*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/2HG_Kai.jpg)*XXL*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/2HG_Blogablag.jpg)*Blogablag*
+![](https://i.ormos.uk/05/50/0550ca5b376d3472d74062a3908e07123f0019391356812d1e547cff5eb111ae.jpg)*2 Headed Levy*![](https://i.ormos.uk/f3/2f/f32f9ccdb1a1a6be3dca65338dbaf8b9363745096e0e35a35524777dc973eb09.jpg)*XXL*![](https://i.ormos.uk/48/04/4804c69162354f96e4eec5bf98e3d2cdb502f84feef0693130c4c636350d0f3c.jpg)*Blogablag*
 
 In addition to these Pros though there were a few more who were up for the action. Antoine Ruel, Piere Canali, Olle Rade, Frank Karsten and Antonino De Rosa also joined the fray in various different teams. With the full open communication, most were happy to play with friends, making the most of the ability to play with whoever they like playing with and have a good time. One power team of interest though was 'Flyt' (which is apparently Norwegian for 'everything going smoothly), which included the Norwegians Christian Flaaten, who just missed out on top eight this weekend, and Øyvind Andersen, a member of the Norwegian national team that dropped out of the team event, who was eager to win something back.
 
 Flaaten is currently in the top 50 in the world at 2 Headed Giant and seemed really excited about the scale of the event at Worlds. When I asked him the single card he most hoped to open in the event, he responded ' [Squall Line](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line) … or anything with Storm'. After burning people out lots in Extended with 4 colour Boros yesterday, he was clearly enthused at the idea of killing two heads as if they were one, or simply playing [Empty the Warrens](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens) with a little help from his teammate to overwhelm everyone in short order.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/2HG_Group.jpg)
+![](https://i.ormos.uk/55/c2/55c2761a9441f17d8c2335e5458fbfa9b3bb0c631483f0dfe2102ba82fb05fcf.jpg)

@@ -48,7 +48,7 @@ The 2005 Magic Player of the Year weighs little more than 100 pounds, but he can
 
 We sat down with Kenji, the very first Japanese player to win the coveted award, and asked him a few questions about his year and his success.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/poy_kenji.jpg)*Kenji Tsumura, the 2005 Player of the Year.*
+![](https://i.ormos.uk/3f/a7/3fa776b8b1b0a1fe2fc945a07f979f1eaaa1ae67ecb12f5e5c3a410683121814.jpg)*Kenji Tsumura, the 2005 Player of the Year.*
 
 **Q:** How do you feel right now?  
 **POY:** I feel so ecstatic.
@@ -68,7 +68,7 @@ We sat down with Kenji, the very first Japanese player to win the coveted award,
 **Q:** That can't be true - your play dazzles almost everyone who watches you, and even Mori hasn't had the same success as you have with his decks.  
 **POY:** No, no, it was *all* because of the decks. Before, Mori was thought of as a genius player, but he has only recently come to prominence as a genius deck designer as well and I am very happy to play his decks and help others realize just how good he is.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/poy_kenjioli.jpg)*Tsumura and Ruel dueled down to the final point on the final day of swiss.*
+![](https://i.ormos.uk/7b/57/7b57fc1de4d04bd53593aef455d52b9030fd78569cfa064192e9f20184b32054.jpg)*Tsumura and Ruel dueled down to the final point on the final day of swiss.*
 
 **Q:** Tell me your thoughts about Japan's success on the Pro Tour…  
 **POY:** I think it is excellent for Japan. Every Pro Tour someone got to the Top 8, and it's very good for the whole Japanese **Magic** community. When I talk to Tsuyoshi Fujita, one of the things we have discussed was how to spread out experience to the rest of the Japanese **Magic** players that are not as good right now. We are very interested in making the bottom of the skill pyramid here wider and helping the next generation of Japanese players.

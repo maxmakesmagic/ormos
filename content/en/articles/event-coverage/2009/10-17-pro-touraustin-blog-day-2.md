@@ -772,7 +772,7 @@ Leading up to the event, public opinion of this deck was split. Some thought it 
 
 Scapeshift + [Valakut, the Molten Pinnacle](https://web.archive.org/web/20091017000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle)
 
-![Scapeshift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![Scapeshift](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 ![Valakut, the Molten Pinnacle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valakut%2C+the+Molten+Pinnacle)
 

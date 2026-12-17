@@ -52,7 +52,7 @@ At 7-1 he is now facing Japanese superstar Masashi Oiso, who has a Top 8 in Colu
 
 They presented their decks and the judges swooped in for a deck check. During the wait, photographer Craig Gibson attempted to entice Eugene into posing for some photos, but he would have none of it. "Give me like two hours, I need to wake up."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm9_harvey.jpg)*Eugene is not ready for his close-up.*
+![](https://i.ormos.uk/ff/24/ff247f8c042958ac766c170ffecd2183c0e886ae1aa1318434b8e49bfb63c718.jpg)*Eugene is not ready for his close-up.*
 
 Fourteen minutes later, the game was under way. Well, was until Eugene needed to mulligan. A couple more minutes of shuffling later, I blinked, and Oiso already had a tapped [Ninja of the Deep Hours](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) that had hit off of an [Akki Avalanchers](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Avalanchers). Eugene just had turn-three [Kodama's Reach](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), not the best play when facing down Ophidian Ninja. Oiso just hit, drew a card, and added [Soratami Rainshaper](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Rainshaper).
 
@@ -66,7 +66,7 @@ Masashi Oiso 1, Eugene Harvey 0
 
 Between games, Eugene took out [Roar of Jukai](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+Jukai) and [Stampeding Serow](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow), and brought in [Mending Hands](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mending+Hands) and [Rending Vines](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rending+Vines). Oiso made no changes, confident in his maindeck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm9_oiso_harvey.jpg)*Masashi's Onslaught could not be stopped.*
+![](https://i.ormos.uk/03/50/0350a5cdb9ede0f7a6052623b245ea73fc7d53e65d9d8456d7f3bd5256e964d1.jpg)*Masashi's Onslaught could not be stopped.*
 
 ### Game 2
 

@@ -54,7 +54,7 @@ In came the team again, [Spellskite](https://web.archive.org/web/20110918000000/
 
 Sousa cast [Jace Beleren](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren). Camargo attacked the Planeswalker, [Into the Roil](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) returning it to Sousa's hand, who now had reached six mana, enough for [Wurmcoil Engine](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine). That made Camargo halt his attacks. Wurmcoil had no such qualms. Sousa wasn't done, either. Another powerhouse came along right behind it, in the shape of [Grave Titan](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/final%20marcus%20camargo.jpg)
+![](https://i.ormos.uk/45/c8/45c81a195ca482c1cb2d5c2315f3996c278d64d7755d86b64a61dabe56799510.jpg)
 
 *Marcus Camargo* 
 
@@ -82,7 +82,7 @@ Camargo 1 - 1 Sousa
 
 Sousa, looking to avoid a repeat of game two, opened with [Inquisition of Kozilek](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), taking [Spellskite](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite), and [Disfigure](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disfigure) killing [Birds of Paradise](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Camargo had [Sylvok Replica](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica), which attacked for one. [Birthing Pod](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)? Not this time, as Sousa had [Flashfreeze](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze). He didn't have an answer for [Venser, the Sojourner](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner), however. Venser ticked upwards to seven loyalty, although Camargo wasn't doing anything useful with it, simply bouncing [Sylvok Replica](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Replica) each turn. Venser went right down to one loyalty, going ultimate.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/final%20igor%20sousa.jpg)
+![](https://i.ormos.uk/b6/35/b635ddf114e202a5a8d30e4469ceff3bfbc63c318cf078a2ee0de931b4e02d42.jpg)
 
 *Igor Sousa* 
 
@@ -114,7 +114,7 @@ Camargo drew, which yet again meant Sousa drew two. [Birthing Pod](https://web.a
 
 Camargo 2 - 2 Sousa
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/the%20final.jpg)
+![](https://i.ormos.uk/b9/00/b9009e2f791f97a8f7cf78fadbafb7028b921d6862a0dbab6f1a720051b33fd5.jpg)
 
 ### Game Five
 
@@ -138,6 +138,6 @@ For one last time, he passed the turn. For one last time, Camargo attacked. For 
 
 **Marcus Camargo 3 - 2 Igor Sousa**
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/champ_618.jpg)
+![](https://i.ormos.uk/5a/60/5a6023f258ba2d4196e425d4c8bd326e930072858d32c45d89ed2c446b66b435.jpg)
 
 *Congratulations to Marcus Camargo, Brazil National Champion 2011!* 

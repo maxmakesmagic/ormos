@@ -83,9 +83,9 @@ Cox 1, Watanabe 0
 
 While Watanabe was quick to accept his opening hand, Cox seemed less sure. Eventually settling on keeping it, he was the first on the board, despite playing second. His [Deathrite Shaman](https://web.archive.org/web/20130216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) was a great way to combat the [Snapcaster Mage](https://web.archive.org/web/20130216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s lurking in Watanabe's deck, as well as a great way to speed up his own clock. Watanabe whiffed on an [Augur of Bolas](https://web.archive.org/web/20130216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augur+of+Bolas) on his second turn, sadly losing out on a card. Cox spent his turns trying to accelerate, using a pair of [Farseek](https://web.archive.org/web/20130216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek)s to get more lands, though his missing land drops simply kept him on par. A [Duress](https://web.archive.org/web/20130216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) revealed the following hand:
 
-![Hallowed Fountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
+![Hallowed Fountain](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)
 
-![Hallowed Fountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
+![Hallowed Fountain](https://i.ormos.uk/7a/ee/7aeedb5cd24f40beae9a36a07a006f9bbb907b0b342d123bc48c6378ba69821b.jpg)
 
 ![Snapcaster Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
 

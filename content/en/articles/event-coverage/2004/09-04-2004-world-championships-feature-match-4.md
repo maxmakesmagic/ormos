@@ -71,7 +71,7 @@ After *Mirrodin*, Japan was way up on card quality.
 
 In the first pack of *Darksteel*, Japan made their first mistake. Fujita took an [Essence Drain](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain) for his red-black deck over an [Echoing Ruin](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin), leaving the Ruin for Nakamura. Nakamura had no red cards to this point but a couple potent black ones (the Betrayals), and the Ruin would have put him into color number four. Had they swapped picks, both cards would have been played, but the Ruin ended up in the sideboard.
 
-![Echoing Ruin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echoing+Ruin)
+![Echoing Ruin](https://i.ormos.uk/53/6f/536f21f00887be4b4a3e8cd2318b3839ded010643fddce26412c3b6939964d4b.jpg)
 
 Fujita claimed that he knew Remie's white-red deck would have lots of 3/3's he'd need to kill, citing [Loxodon Mystic](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic) specifically, and that he had no equipment to worry about yet, so he wanted the creature-removal spell. He also said he anticipated Nakamura having no trouble playing [Echoing Ruin](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin), but that turned out to not be the case.
 

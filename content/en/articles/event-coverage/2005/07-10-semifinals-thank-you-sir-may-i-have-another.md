@@ -44,7 +44,7 @@ archive_source:
   sha256: d473161456cd1aa7f104586f865f9eff83750dc966c77bf5e365233445e9fa25
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/sf_siron_sadeghpour.jpg)*Sadeghpour was facing an uphill battle against Siron.*
+![](https://i.ormos.uk/31/4c/314c2721028981e3851b3e914064206ad334d4f6c8465c25c51d62275b24f199.jpg)*Sadeghpour was facing an uphill battle against Siron.*
 
 Geoffrey Siron, as I've mentioned before, has a ridiculous deck in this Top 8 and already blew through his quarterfinals match in under 15 minutes. His opponent, Johan Sadeghpour, has a slightly shaky white-black deck that took down David Larsson in a tight four-game match.
 
@@ -100,7 +100,7 @@ Johan drew [Okiba-Gang Shinobi](https://web.archive.org/web/20050710000000/https
 
 [Okiba-Gang Shinobi](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) ninja'd off of the [Lantern Kami](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami), emptying Siron's hand of [Mountain](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and [Captive Flame](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Flame). He immediately topdecked [Honden of Infinite Rage](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage). How lucky.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/sf_siron2.jpg)*Geoffrey Siron never took his foot off the gas.*
+![](https://i.ormos.uk/39/54/39547a89907b328232ebf02210d5eecbfe6a83faf568fdcafcc95314110e968a.jpg)*Geoffrey Siron never took his foot off the gas.*
 
 Johan now needed to win quickly. His Diviner tapped a [Kami of Fire's Roar](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar), and he tapped the other two blockers with his [Waxmane Baku](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) and sent the team. [Frostling](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) sacrificed to off the [Lantern Kami](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami) and Siron took 8, falling to 1. He then lapsed into thought, and meanwhile Siron worked on some math. It must have turned out badly, because he knocked his deck. Johan then put [Heart of Light](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heart+of+Light) on his [Kitsune Diviner](https://web.archive.org/web/20050710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Diviner), protecting it from the Red Honden.
 

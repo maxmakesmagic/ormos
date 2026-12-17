@@ -349,7 +349,7 @@ render_recovery:
 *by Noah Weil*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Vienneau2.jpg)*Matt Vienneau ponders his deck*
+![](https://i.ormos.uk/6b/33/6b332e06c2a1ee8a8942abac3274956c7aaf6708ddb61e25cfcf41be03383404.jpg)*Matt Vienneau ponders his deck*
 
 After nine rounds of swiss, these two found themselves at table #1 for the first draft entering day two of Grand Prix New Jersey. Both hailing from Canada, these friends have worked together repeatedly in anticipation of this event. This time, not only do these two find themselves at the same table, but in this case are sitting right next to each other. Will their practice pay off?
 
@@ -359,7 +359,7 @@ Matt, on Rich's right, opened [Sudden Spoiling](https://web.archive.org/web/2006
 
 **Pack 2**
 
-![Dragon Whelp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Whelp)
+![Dragon Whelp](https://i.ormos.uk/03/03/03033782cc1659c0c8753b4e9708607081620332ddf53137d4ea4fbc8f7b8018.jpg)
 
 For the second booster, passing towards Matt Vienneau, Rich Hoaen opened a very juicy assortment. Among other things, it contained [Rift Bolt](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt), [Magus of the Disk](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Disk), [Griffin Guide](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide), [Snapback](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapback), [Riftwing Cloudskate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), and [Dragon Whelp](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp). Rich could have been tempted to a White splash if there wasn't such a high concentration of R/U cards. As it was, the [Dragon Whelp](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Whelp) edged out the [Riftwing Cloudskate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) for first pick status. His next picks severely dropped in quality, so much so that Rich was literally shaking his head as he was forced to grab a [Goblin Skycutter](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Skycutter), [Assassinate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassinate), and [Calciform Pools](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calciform+Pools) as his next three. A later Solkanar and [Brine Elemental](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) piqued his interest, but all in all, the second pack was fairly terribly for Hoaen.
 
@@ -369,7 +369,7 @@ Vienneau, on the other hand, was raking in the quality. After happily taking a s
 
 The final pack was very reasonable for both of the Canadian pros. Vienneau started off with the excellent [Duskrider Peregrine](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duskrider+Peregrine), and got a nice reach spell in his second pick with [Squall Line](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line). A third pick [Soltari Priest](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Priest) gave him extra evasion. With a welcome 6th pick [Amrou Scout](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) and a third [Thrill of the Hunt](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill+of+the+Hunt), Vienneau's deck ended up a highly efficient G/W machine. Interestingly, he almost bent over backward to stay out of his neighbors' colors' way. Partially it was due to Vienneau's high prevalence of pickables, and certainly part of it was due to Matt trying to help out his friend and countrymen. Either way, it gave Rich's deck a boost it sorely needed.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Hoaen1.jpg)*Another day at the office for Rich Hoaen*
+![](https://i.ormos.uk/16/e2/16e29ee07a7e7b857c3a69e7bef57f8cae5e4f1e1676f899845d8e38f4d6330b.jpg)*Another day at the office for Rich Hoaen*
 
 Rich was happy to see a [Riftwing Cloudskate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) for his first pick, although he did give a chuckle over the [Dragonstorm](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm). After all, Rich already had two dragons to find. Looter *il*-Kor over [Wipe Away](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wipe+Away) was his next pick. The third saw a *very* close decision between [Fire Whip](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Whip) and [Rift Bolt](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt), but remembering [Empty the Warrens](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens), Rich went with the suspend card. The rest of the boosters went fairly well for Rich, as he added [Grapeshot](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot), [Conflagrate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate), [Think Twice](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), [Crookclaw Transmuter](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crookclaw+Transmuter), and a great gift in a 9th pick [Coal Stoker](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coal+Stoker). While his deck still wasn't tier 1, the cards this round helped solidify Rich's deck into a very reasonable concoction.
 
@@ -382,13 +382,13 @@ In the end, these table 1 players did an excellent job of reading signals and st
 *by Noah Weil*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Da%20Rosa1.jpg)*The always smiling Antonino 'Ant' Da Rosa*
+![](https://i.ormos.uk/3d/79/3d797a905a69fbb651046078ba8cf24ddcd35742f091f8df88ce03c18c29b439.jpg)*The always smiling Antonino 'Ant' Da Rosa*
 
 These jovial players were having a nice tournament so far, both entering the round at 9-1. These two clearly liked and respected each other, but as always, at the sound of the bell they were focused on the duel. Being this close to top 8 territory made this match even more important. Every player wanted a record allowing them to draw into the top 8. Winning here would bring the option that much closer.
 
 Game 1: Both players had solid early game plays in the first game. Gerry's R/G/U deck led with a [Chromatic Star](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Star) and sacrificed it at the end of the second turn for an [Ashcoat Bear](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcoat+Bear). The Bear avoided attacking into or blocking Antonino's [Pit Keeper](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper), which also came down early and started swinging. The reason for saving that bear became evident as Gerry flashed a [Strength in Numbers](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+in+Numbers), but used it to kill Ant's [Skulking Knight](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Knight). Deciding to up the stakes, Antonino summoned [Jaya Ballard, Task Mage](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jaya+Ballard%2C+Task+Mage) to start incinerating Gerry's army. Gerry Thompson's next creature, a [Phantom Wurm](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Wurm), put a kink in that plan. The second [Phantom Wurm](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Wurm) made Ant's situation even more precarious. Facing the two Wurms put Da Rosa's back against the wall, but he rallied with a Kjeldon Halberdier. The Halberdier, Jaya, and [Pit Keeper](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper) stayed back for a turn, along with six full mana. What crazy Jaya combination did Antonino have in store for the Minnesotan?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Wurms.jpg)*Invincible Craw Wurms are tough to handle*
+![](https://i.ormos.uk/0a/4f/0a4f65dffbc48a86b2422bbc4d978559564fbc2749c36bd5b61eb27e20de71d3.jpg)*Invincible Craw Wurms are tough to handle*
 
 Who knows, Gerry drew and cast [Sudden Shock](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock) on Jaya Ballard. Split second, aka protection from bluffers, completely derailed Da Rosa's scheme. A rapidly morphed and un-morphed [Coral Trickster](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster) took out a remaining blocker and Antonino gave up the first game.
 
@@ -411,7 +411,7 @@ The Italian-American learned quickly enough as his Kjeldon Halberdier died a dra
 Da Rosa: "The Rager sneaked up on you. Rawrr!"  
  Thompson: "So tricksy Ant"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Thompson1.jpg)*Gerry Thompson amused with the match*
+![](https://i.ormos.uk/2f/34/2f34ffaf9e405bfc9435cd35f25ac1388e27f5e3335dbbf73c2aeef066f40ec8.jpg)*Gerry Thompson amused with the match*
 
 …and Viscered Deepwalker traded with one of the slivers. Gerry was nearly out of gas at this point, but a topdecked [Brine Elemental](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) stopped the remaining sliver from dealing more. The Elemental in turn was stopped by a topdecked Halberdier, until Gerry showed a [Sudden Shock](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock). The [Brine Elemental](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental)'s attack brought Antonino down to a mere two life. Ant's return hit brought Gerry to four, where his third Kjeldon Halberdier again attempted to stave off Briney.
 
@@ -429,7 +429,7 @@ Thompson: 2
 *by Noah Weil*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Guillaume1.jpg)*France's Guillaume Wafo-Tapa*
+![](https://i.ormos.uk/83/ca/83ca1964373404edc0e94e0af62d5380804ed790623fcf93257a239f49a77634.jpg)*France's Guillaume Wafo-Tapa*
 
 Shouta Yasooka came to this Grand Prix as the Player of the Year points leader. At this point, the final draft of the swiss, Shouta has entered at 13th place in the tournament. That ranking puts him within spitting distance of the top 8, and gives Yasooka a strong chance to add distance with his current PotY standing. If Shouta can work alongside his neighbor, Guillaume Wafo-Tapa, then they both have an excellent opportunity to add PT points and a GP top 8 to their résumés. Does anyone hear a train?
 
@@ -447,7 +447,7 @@ Shouta started off in some varied directions, as his first three picks were Loot
 
 Shouta had passed the Sedge for some White cards, but after seeing the depth of black coming back decided to dip his toe as well. A pair of [Feebleness](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feebleness) made his deck, along with a late [Dread Return](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return). At the end of the second pack, all I could say about each players decks is that Shouta was playing "not red" and Guillaume was playing "not blue".
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Yasooka1.jpg)*Player of the Year frontrunner Shouta Yasooka*
+![](https://i.ormos.uk/dd/95/dd95129f4111c8fff2f1455cc199fe48e99a4deb4b0a0c89f7f1216b11516651.jpg)*Player of the Year frontrunner Shouta Yasooka*
 
 **Pack 3**
 
@@ -463,7 +463,7 @@ The third pack saw one of the most unusual sequence of picks I've ever witnessed
 
 I caught up with head judge John Carter near the end of the day. He shared his thoughts on the event, and some tips on becoming a better judge.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Carter.jpg)*Level 4 head judge John Carter next to judge Ingrid Lind-Jahn*
+![](https://i.ormos.uk/ee/ef/eeef6e086a6077baccd19056af4638fb5fb82a7663d2ad35b9ea92d5c7d3adec.jpg)*Level 4 head judge John Carter next to judge Ingrid Lind-Jahn*
 
 **How do you feel the Grand Prix went this weekend?**
 
@@ -485,7 +485,7 @@ On day two, wo players didn't show up for the draft. One did show up but it was 
 
 **What was an interesting rules question you heard this weekend involving *Time Spiral*?**
 
-![Strangling Soot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangling+Soot)
+![Strangling Soot](https://i.ormos.uk/da/95/da95dd59b94f6c4827bd85da0994eca773e98d37d4336a1884aa24cd07b42ebd.jpg)
 
 [Merieke Ri Berit](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merieke+Ri+Berit) was being hit by a [Strangling Soot](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot). In response, the Ri Berit guy stole his opponent's [Mogg War Marshal](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)l, thinking he would get a token. It doesn't work that way. As soon as the legend died the control effect ended, which was after the triggered ability that killed the War Marshall. So when the Mogg did go the graveyard, it was its owner that put a token into play.
 
@@ -505,7 +505,7 @@ If you want to level up, you must study. Start working with judges new to you, a
 
 *by Noah Weil*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/McKenna.jpg)*Tim McKenna*
+![](https://i.ormos.uk/1e/1c/1e1c3378036ad966142208f8750f6a9733c6279d1742666288ab72de1029425c.jpg)*Tim McKenna*
 
 After two days of grueling competition, it came down to this final round of the swiss. While both of these players were guaranteed money, only the winner got to move on to play for the championship. The tension was thick as these two players were cordial but subdued as they focused on the task at hand.
 
@@ -526,7 +526,7 @@ The Firewake looked a little more imposing as a 3/1 as it and [Bonesplitter Sliv
 
 Bonesplitter made everything look better for a bit, but it took a [Wipe Away](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wipe+Away), saving McKenna 6 points. A [Vampiric Sliver](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Sliver) immediately attacked, prompting a little pump of the fist from McKenna. Aten was in a racing mood and replayed Bonesplitter to hit back for 7 points. Put off by Aten's blatant disregard for his own life total, McKenna held off attacking the next turn with his 5/3 Vampiric. The Looter continued its dance though, stinging Aten down by points and improving McKenna's hand. The Bonesplitter got hit by [Tendrils of Corruption](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) while the Vampiric took a [Rift Bolt](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt). Aten made his big move after McKenna cast Trespasser *il*-Vec. A [Conflagrate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) spread to kill both of McKenna's one-toughness creatures, and suddenly Aten was back in it. Each turn took a bit of time to deduce as each player was running out of threats. A [Nantuko Shaman](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shaman) from Aten gave some back, but his turns were tough to juggle mana in play and cards in hand for the flashback [Conflagrate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj06/Aten%20Slivers.jpg)*Tim Aten's slivers ran wild over Tim McKenna*
+![](https://i.ormos.uk/a7/06/a706f66996e035fc92be99f3a554c814bebe1833f92a76b206b2621f90c3640f.jpg)*Tim Aten's slivers ran wild over Tim McKenna*
 
 With a [Fledgling Mawcor](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Mawcor) in play and no cards in hand, McKenna flashed back a previously discarded [Think Twice](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice), drew his card for the turn and studied the board. McKenna cast [Psychotic Episode](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychotic+Episode) to release Aten's in hand [Yavimaya Dryad](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Dryad), then ran his Mawcor ran into Aten's [Spinneret Sliver](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinneret+Sliver). That dead Mawcor gave McKenna four creatures, enough to activate [Pit Keeper](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper). A nice double draw. Aten lost some card advantage by flashing back the [Conflagrate](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflagrate) and killing everything. Still, McKenna was low in life at this point. His [Phyrexian Totem](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem) was being held off by [Spitting Slug](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Slug), but Aten couldn't punch through that Totem to deal the last points to McKenna. McKenna drew and cast [Phthisis](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phthisis) off the top to bring Aten down to 2 life, but Aten showed his own talents with a topdecked [Thrill of the Hunt](https://web.archive.org/web/20061112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill+of+the+Hunt), randomly dealing four points and coming back for the game win.
 

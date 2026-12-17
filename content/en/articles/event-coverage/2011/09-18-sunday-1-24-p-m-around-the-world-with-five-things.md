@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Last year I got a most unexpected and lovely gift here at Brazil Nationals. Here's Andre Pijamar holding up the five...Things that his mother had sewn for me, five lovingly-crafted little mana symbols.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/but_i_dont_1.jpg)
+![](https://i.ormos.uk/0e/99/0e99ceb1f719138a0a79605432487136d331d7d7ba7f205ba2c636bbbe32c3ed.jpg)
 
 *Andre Pijamar*
 
@@ -54,7 +54,7 @@ I was touched, but didn't really know what to do with them. You couldn't eat the
 
 Then a brainwave hit, and a thoroughly boring piece of real estate became an official Thing Shelf:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/but_i_dont_3.jpg)
+![](https://i.ormos.uk/ed/b9/edb93f8efd9f7dfeece6b150e7b15767fed51ce0d14f0b415cac132e0e6ff7e7.jpg)
 
 Ever since, my trusty Things have been travelling with me. Here's what they've seen since leaving Brazil last year:
 

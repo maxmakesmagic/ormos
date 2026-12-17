@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
 
   
 [Melissa DeTora  
@@ -64,7 +64,7 @@ Pat Cox
 Jeremy Neeman  
 (Blue-Red-Green Control)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm6)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm6)
 
   
 [Brad Nelson  
@@ -75,7 +75,7 @@ Australia's Jeremy Neeman is perhaps best known as Luis Scott-Vargas's professio
 
 This round he face off against Pat Cox, who was a relative unknown until his Top 8 at Pro Tour Nagoya last year. For pros in the know, this came as no surprise. Cox has quietly built a reputation as a master in the making. This weekend he's playing a reanimator deck designed by Pro Tour Champion David Sharfman, ingeniously named "Raisin' 'Brand".
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r5_cox_vs_neeman.jpg)
+![](https://i.ormos.uk/a1/9e/a19e79504ab4bc4a596f890a6b87f11ec77663bdff0c83f92aca889be37b18cc.jpg)
 
 *While Pat Cox is piloting a deck with a sweet name, Jeremy Neeman is hoping to lock up his invitation to the Players Championship.*
 
@@ -91,7 +91,7 @@ Cox tapped four. "Is [Unburial Rites](https://web.archive.org/web/20120511000000
 
 Neeman frowned. "It's going to resolve."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r5_cox.jpg)
+![](https://i.ormos.uk/6a/2d/6a2d632432d98281bb778119c4795b19d6f3811e47b81dbdff4c5678cb9f545c.jpg)
 
 *I heard turn four [Gisela](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisela)s are nice.*
 
@@ -107,7 +107,7 @@ Cox took one mulligan, keeping his six. Neeman led with [Evolving Wilds](https:/
 
 What he really needed was [Rolling Temblor](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Temblor), but it was nowhere to be found. He hit for three in the air and added [Dungeon Geists](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dungeon+Geists) to his team, locking down Cox's [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r5_neeman.jpg)
+![](https://i.ormos.uk/4b/d7/4bd7b887108fef1898102507fbfdfb4411f53c67cc0ba278ffe4a499775c16f6.jpg)
 
 *Neeman attempts to battle his way through multiple Huntmasters.*
 

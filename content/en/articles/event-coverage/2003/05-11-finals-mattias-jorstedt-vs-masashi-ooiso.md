@@ -44,7 +44,7 @@ archive_source:
   sha256: 4d08366881af369a55bab2301273d66f398c58b4af56c938e37c579952a221a4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a687.jpg)
+![](https://i.ormos.uk/3d/1c/3d1ca804a873b2038bd8d06b837b277bc3dab2087a3cfc828a26e596c6f0ab78.jpg)
 
 We've seen this before. At Pro Tour – Tokyo 2001, Tsuyoshi Fujita was the first-ever Japanese player to crack the Top 8, and he smashed his way to the finals. Now the rookie Masashi Ooiso sits at the final table, hoping to avenge Fujita's loss. It's like an impossible dream come true for Ooiso, who already had the lead in the Rookie of the Year Race going into the Top 8, now he stands a good chance of winning the event and putting a lock on that title. He already dispatched countryman Tsuyoshi Ikeda in the semis. Opposite him is Sweden's Mattias Jorstedt, who's on an indomitable hot streak. This is his third Pro Tour Top 8 in just four events, and now that he's shrugged off his quarterfinal jinx he's ready to take home the gold.
 
@@ -66,7 +66,7 @@ Jorstedt 1 – Ooiso 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a682.jpg)
+![](https://i.ormos.uk/37/c1/37c1ff028f40009355a0d1cd8921d0d716e3b47df65923177a17b4df6ad82379.jpg)
 
 Jorstedt was happy to get rid of the dead weight from his deck. [Thoughtbound Primoc](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbound+Primoc) and [Anurid Murkdiver](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Murkdiver) hit the bench in favor of [Shaleskin Plower](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower) and [Goblin Grappler](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Grappler). Ooiso kicked off the second game with [Goblin Sledder](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder), but that was undone when Jorstedt dropped a second-turn [Sparksmith](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). Ooiso hit for one and played a morph.
 
@@ -82,7 +82,7 @@ Jorstedt 2 – Ooiso 0
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a683.jpg)
+![](https://i.ormos.uk/36/96/36962a8233305f060acb514a6bfeaefd98041d3e2ca85c404009e543ba1c99ec.jpg)
 
 It was the same early game as Ooiso led with [Goblin Sledder](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder) only to be bested by Jorstedt's [Sparksmith](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith). In between he made a [Riptide Biologist](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist). Faced again with the mighty 'Smith, Ooiso played another goblin, a [Flamewave Invoker](https://web.archive.org/web/20030511000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewave+Invoker). The 'Smith forced the Sledder off the table, and Jorstedt made a morph. 
 

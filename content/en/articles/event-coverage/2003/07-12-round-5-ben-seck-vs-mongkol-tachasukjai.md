@@ -59,7 +59,7 @@ Ben's opponent is the number one rated player in Thailand, Mongkol Tachasukjai. 
 
 Ben led off with a [Birds of Paradise](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and Mongkol showed himself to be Blue-Green when he cast [Careful Study](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) and put a Rootwalla into play. Ben drew a murmur form the crowd with a [Verduran Enchantress](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verduran+Enchantress). 
 
-![Solitary Confinement](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solitary+Confinement)
+![Solitary Confinement](https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg)
 
 Mongkol attacked for one unchecked and played a [Wild Mongrel](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Ben had another Enchantress and drew two cards off of [Wild Growth](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Growth). "How many cards?" asked Mongkol. Ben had four and the local hero discarded [Wonder](https://web.archive.org/web/20030712000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) and attacked for six, dropping Ben to nine.
 

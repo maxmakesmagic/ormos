@@ -52,7 +52,7 @@ Emidio opened with [Swamp](https://web.archive.org/web/20110916000000/https://ga
 
 Emidio, known as one of those proverbial 'Good Players' in the local community, slowed the pace. He attacked with his 3/3 token from [Cemetery Reaper](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Reaper), then cast [Bloodrage Vampire](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodrage+Vampire) with Bloodthirst as a 4/2.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm5%20jonathan%20melamed.jpg)
+![](https://i.ormos.uk/53/48/53488d4f6d7b0dd86fa10eb08a881ab753db88d8395a987c49aeb3f0b7290a4c.jpg)
 
 *Jonathan Melamed*
 
@@ -68,7 +68,7 @@ Rare met Rare when Emidio had [Cemetery Reaper](https://web.archive.org/web/2011
 
 [Stampeding Rhino](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino) helped Melamed's position further, before Emidio cast [Drifting Shade](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade). Now we were into attrition mode. Melamed had two cards, Emidio just one. When [Stampeding Rhino](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino) attacked, Emidio blocked with [Bloodrage Vampire](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodrage+Vampire), allowing Melamed to shoot it with [Arbalest Elite](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbalest+Elite). [Pacifism](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) for the [Drifting Shade](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade), and [Griffin Rider](https://web.archive.org/web/20110916000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Rider), currently just a 1/1, completed the turn for Melamed.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm5%20samuel%20emidio.jpg)
+![](https://i.ormos.uk/25/96/2596519113e9edfc3ef7750bc50ed0522d5bf367dd79a59a438941afbd1c442e.jpg)
 
 *Samuel Emidio*
 

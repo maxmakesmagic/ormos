@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Jan-Moritz Merkel, having made the Top 8 of his very first Pro Tour, squares off against Japan's own Tomoharu Saito. Merkel's draft had wandered around a bit after his first-pick [Call of the Herd](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd), but he settled into a strong green-blue deck on the back of some great late picks - [Mystic Snake](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake), [Fathom Seer](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer), and his second [Errant Ephemeron](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/qf_saitomerkel.jpg)*Speak no evil, hear no evil.*
+![](https://i.ormos.uk/e3/1c/e31cf5b8b6d3e629db42ee35ca4ee0cf2e1a7ad3642b68ce0fb76fac517e7e56.jpg)*Speak no evil, hear no evil.*
 
 Saito, meanwhile, went for the consistency of mono-black with [Tendrils of Corruption](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Corruption) and [Bad Moon](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bad+Moon), but he had to include some apparent filler like [Magus of the Mirror](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Mirror) and [Drudge Reavers](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Reavers) to do it.
 
@@ -86,7 +86,7 @@ Merkel 1 - Saito 0
 
 Saito slapped himself and sideboarded, while Merkel grew visibly more confident. Saito shuffled with his peculiar fluid side-shuffle, reviewed his sideboard once more, and kept shuffling, grimacing as if in pain. "Play," he said.
 
-![Crookclaw Transmuter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crookclaw+Transmuter)
+![Crookclaw Transmuter](https://i.ormos.uk/98/97/989758501ef3159127d894025b5641aa6023cb48d82536c7650f0cff62e72407.jpg)
 
 Both players kept, and Saito suspended [Corpulent Corpse](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpulent+Corpse). Merkel spent a while on his second turn then played a [Coral Trickster](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster) face-up. Saito answered with dropped [Phyrexian Totem](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem). Merkel dropped Saito to 18 and played a morph. Saito just played a [Swamp](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) and passed, suggesting trouble ahead for one player or the other. Merkel attacked in, not bothering to move his creatures up. Saito played [Drudge Reavers](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Reavers), moving his opponent's creatures into the red zone himself.
 
@@ -104,7 +104,7 @@ Saito activated the Totem and attacked with it, the Magus, the Syphon-Mage, and 
 
 Merkel 1 - Saito 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/qf_saito.jpg)*Saito was looking for back-to-back PT wins.*
+![](https://i.ormos.uk/29/1a/291a1a7ffddbf441b8b675b6cf2b68e1667d634e530878ec8a4b0329e3346a13.jpg)*Saito was looking for back-to-back PT wins.*
 
 ### Game 3
 
@@ -166,7 +166,7 @@ Saito kept seven on the play, but Merkel shook his head. "Mully-gan," he said un
 
 A judge informed Saito that both of the other Japanese players had lost, and Saito slapped his face and exclaimed in Japanese. The judge translated for me: "No, no, I am the last! I must win!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/qf_merkel.jpg)*Was the pressure getting to Jan-Moritz?*
+![](https://i.ormos.uk/02/4d/024ddd7800e0c8f7a686b7e7328780a2195576bd67ad40cae35da2638eac4450.jpg)*Was the pressure getting to Jan-Moritz?*
 
 If the pace of play had been fast before, now it was frenetic. Merkel suspended an [Errant Ephemeron](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron) and Saito laid a [Trespasser il-Vec](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespasser+il-Vec) before I could catch up. Merkel answered with [Prodigal Sorcerer](https://web.archive.org/web/20061022000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) - seems okay.
 

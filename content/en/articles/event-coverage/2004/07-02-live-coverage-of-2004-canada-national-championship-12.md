@@ -44,7 +44,7 @@ archive_source:
   sha256: 1cc125ef40d816d82fa34f163dda2f97716e459df94c12ec27270d236d73fc54
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm1_1.jpg)
+![](https://i.ormos.uk/4b/b3/4bb38c0e5b2a42e3edeb4ad6dc7850f2594cade925ad1a9a5c9724028f9192b6.jpg)
 
 Louie Boileau was playing [Tooth and Nail](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). The Montreal player made a name for himself with Top 8 appearances in Grand Prix Detroit and Montreal as well as a Top 16 finish at Pro Tour Nice. Murray "The Mauler" Evans burst onto the Canadian Magic scene when he finished second at 2001 Nationals. He appeared on the Pro Tour six times before a Top 64 at Amsterdam, which was followed by a disappointing San Diego. Murray was splaying Affinity and both players were 2-0.
 
@@ -80,7 +80,7 @@ Louie - 1 Murray - 1
 
 Louie was happy with his openers for the rubber game but Murray took his chances with six fresh cards and was content with them. Louie's sideboarded [Pyroclasm](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) went one-for-one with turn two Ravager. Murray came back with Worker, Disciple, and [Frogmite](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). Louie just played his second Tower to accompany his Power Plant. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm1_2.jpg)
+![](https://i.ormos.uk/1d/7f/1d7fc84401005ff8f6db9aa32b01f52e39301e2ad5cea257a846db0027e2669a.jpg)
 
 Murray got Louie to fifteen on his next attack but a [Tel-Jilad Justice](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Justice) took out the [Frogmite](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) EOT and with an [Urza's Mine](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine) on turn five--he had also Baubled into two green over the early turns--he was able to entwine a [Darksteel Colossus](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) and [Triskelion](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) into play. Murray did not even bother to untap.
 

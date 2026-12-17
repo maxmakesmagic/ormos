@@ -48,7 +48,7 @@ render_recovery: []
 
 Coming off his 8th-place finish at last year's U.S. Nationals and 15th-place finish at the 2005 World Championships, Josh Ravitz had his choice to qualify on rating or by his Pro Club level. Tim Aten's team :B won Grand Prix-Chicago in 2004, and is here on the same gravy train combo as Ravitz.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm5_ravitz.jpg)*Is that a smile on Josh Ravitz's face?*
+![](https://i.ormos.uk/77/92/7792d972e6d0243752138b9fb1e5f4d170543fc4d9ed5f082b5b099449a40385.jpg)*Is that a smile on Josh Ravitz's face?*
 
 Aten drafted a base-green deck that touched red, blue and black and featured [Bottled Cloister](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister) and a host of *Guildpact* monsters. Ravitz sat down wielding a removal-heavy black-red-blue concoction that tops out at [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind). They both came off Round 4 victories looking to extend their win streaks.
 
@@ -66,7 +66,7 @@ Ravitz put the pedal down with [Niv-Mizzet, the Firemind](https://web.archive.or
 
 Ravitz kept the pressure on while Aten drew nothing fancy out of that bottle. Ravitz's Fangtail kept the combat favorable for his creatures, and he kept up the assault with [Helium Squirter](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helium+Squirter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm5_ravitzaten.jpg)*Ravitz and Aten traded a few barbs throughout the match.*
+![](https://i.ormos.uk/b6/c2/b6c22d53402e7cf0425276c86caf5cd920db8d30a5c9aa8a3752d8971292229f.jpg)*Ravitz and Aten traded a few barbs throughout the match.*
 
 One embarrassing 2/3 [Ghor-Clan Savage](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage) later, Aten packed it up. He shook his head but took his disappointing Cloister draws with good humor.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm8)
 
   
 [Shuhei Nakamura  
@@ -65,7 +65,7 @@ Alexander Hayne
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
 
   
 [Jon Finkel  
@@ -80,7 +80,7 @@ However, neither player was having much success so far today. Both players had c
 
 But since then, things had only gotten worse. Playing White-Blue decks, both Hayne and Finkel were 0-2 so far today, slipping back to the middle of the pack and leaving little room for error. Whoever won this round would likely still need to go on a tear to make Top 4.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r9_finkel_v_hayne.jpg)  
+![](https://i.ormos.uk/b9/3a/b93a6cc780eb16b58fc23ae81a1e17028cb07f92e4a9e69a9e73a347236817a5.jpg)  
 *Both Jon Finkel and Alexander Hayne were looking to salvage their* *Magic* 2013 *Booster Draft records in the tournament's final Limited round.*
 
 "Whoever wins this should go 3-0 in Modern," Hayne offered as the players shuffled up.
@@ -95,7 +95,7 @@ However, the Hatchling looked far more impressive when Finkel played a [Scroll T
 
 Meanwhile, Finkel had added a [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Protector), but still had nary a soldier or knight to be seen.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r9_finkel.jpg)  
+![](https://i.ormos.uk/14/b3/14b39172cac9269818e1d1ec56d48f21c0fdeb635aee61104b1570d25f6811dd.jpg)  
 *Finkel sits back with some very peaceful falcons.*
 
 "Those are some peaceful Falcons," Hayne said, playing a less-than-peaceful [Serra Angel](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel), which nonetheless could have some difficulty getting past a pair of 2/1s. He added a [Healer of the Pride](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Healer+of+the+Pride) while Finkel passed the turn.

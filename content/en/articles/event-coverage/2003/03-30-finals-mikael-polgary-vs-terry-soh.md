@@ -60,7 +60,7 @@ Polgary 1, Soh 0.
 
 ### Game 2
 
-![Celestial Gatekeeper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Gatekeeper)
+![Celestial Gatekeeper](https://i.ormos.uk/0c/9a/0c9a93ceb18cab3373662d1bb885857fde4e13aa77aa6fa6895d0e3f51622140.jpg)
 
 A second turn Wirewood elf meant that Polgary could drop his first Undorak face up on turn 3, much to the chagrin of a colour screwed Soh. With Soh's first 5 land being [Plains](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) his early creature base was made entirely of 2/2 colorless creatures with out creature type. A 4th turn [Stonewood Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker) by Polgary left enough mana untapped to [Shock](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) the 5th turn [Celestial Gatekeeper](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Gatekeeper) of Soh, meaning that the only other spell Soh could cast in an all-black hand was a [Pearlspear Courier](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearlspear+Courier).
 

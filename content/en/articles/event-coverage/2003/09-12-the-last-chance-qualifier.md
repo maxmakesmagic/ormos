@@ -44,7 +44,7 @@ archive_source:
   sha256: 0b5c413d76bfe9a794a83ef270d353ba91a44a326f723d8e4be164d38ee8a4e2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a977.jpg)
+![](https://i.ormos.uk/9e/5e/9e5e851290c8d1c7c5daa54b72ed3192ac84716ab2aeccd1049dffb4c8adfd17.jpg)
 
 Winning a Last-Chance Qualifier is always a mixed blessing. Sure, you get your shot at Pro Tour glory, but you have to do so on little-to-no sleep, hardly a recipe for success. At the Team Pro Tour, it's even harder, with teams of pros running interference for their friends, or teams like "The Mixed Bag" (Zajdner, Wagener, and Myrvig), getting some much-needed Team Sealed practice. This year, 37 teams were in the running.
 
@@ -54,7 +54,7 @@ Canadian National Champion Josh Rider had originally planned to spend the months
 
 He wound up in Boston with no team, hoping to pick up some stragglers. Paul Sottosanti was on-hand, but with an hour until the qualifier, they still hadn't found a third. Their white knight was Filiberto Piernoli, a player from Italy whose team bailed on him. They rounded up all their friends to block for them, and threw the dice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a976.jpg)
+![](https://i.ormos.uk/1c/aa/1caa5fe14603ae3c412d56b733844ac95037f155cc3a6783cc0230704a350b5e.jpg)
 
 They took an early loss, but managed to hang on until the Top 4. There, they beat Stone Cold Supercuts, composed of Baby-Faced Assassin Zach Parker and pals.
 

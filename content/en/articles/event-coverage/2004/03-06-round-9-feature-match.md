@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/dr1_3.jpg)
+![](https://i.ormos.uk/ce/8e/ce8e64f4ce90b431895229b014dd6fa9d89de0e7a019d4ea1f341ae8fc8d13bc.jpg)
 
 The modest Jens Thoren could not figure out why his match had been selected for coverage out of all the possible matches at their illustrious table, "I am guessing I got to him or we wouldn't have been featured."
 
@@ -83,7 +83,7 @@ Yesterday, Jens gave his opponent the opportunity to play first after a game los
 
 Osamu had a second Scimitar and swung for four damage with his Grunt. Jens attacked back with his equipped Grunt on his turn but had not other play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphk04/r8fm1_1.jpg)
+![](https://i.ormos.uk/54/b0/54b0acfe2000445e086c1716af5e5adea23f738363151663cae683de1314dc75.jpg)
 
 Osamu moved a Scimitar onto his Elder and both of his creatures attacked for five points of damage. Jens swung back and played an [Ogre Leadfoot](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot) to hold the ground. The Japanese player entwined a [Barbed Lightning](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning) and killed it. He swung in for another five points and Jens quickly found himself at one.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/crowd1.jpg)
+![](https://i.ormos.uk/76/76/7676df9033d9f4bcbd9d7f1744c9019f4d4889562d08bdb2a529bdd28c1ed99b.jpg)
 
 For those players coming to Baltimore without the virtue of a Nationals invitation, Thursday represents their last bastion of hope-the grinders. Single elimination matches decided by life total, the grinders are among the hardest tournaments to come out of unscathed. They are scheduled every two hours from morning until evening. The formats alternate between Standard and Sealed Deck allowing players to pick their poison. This also means that players have two rounds to get any losing out of their system if they want to play in the next grinder. Only 20 players survive the grinders and win their spots in Nationals, and hundreds more are left looking in, preparing their decks for the next grinder. However, for those who managed to rise to the top, they truly demonstrate that they deserve the place they have earned.
 

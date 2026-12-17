@@ -44,7 +44,7 @@ archive_source:
   sha256: 4ed8659d8e3d9823db4307ec32f3ca86b2a3b26adf0a76351db9de815147fd56
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8anderson.jpg)
+![](https://i.ormos.uk/b4/e1/b4e101a302f80cf3ab9655b106cae17b4790166073fb20b3a91d74237ec3a367.jpg)
 
 ### Marc Anderson
 
@@ -75,7 +75,7 @@ render_recovery: []
  Zombie Goliath
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8be.jpg)
+![](https://i.ormos.uk/27/2c/272cb3063ff43a08c8ebffd151e8c1c791fa131402c6fc0992a9c54257b56f46.jpg)
 
 ### Ronald Be
 
@@ -104,7 +104,7 @@ render_recovery: []
  I don't remember, so I suppose they were all good.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8davoudi.jpg)
+![](https://i.ormos.uk/9e/27/9e27d0bbc36a1fca2b11bd3b624b13010fdd6c90e6ebf98a8cd380c05415f146.jpg)
 
 ### Mani Davoudi
 
@@ -134,7 +134,7 @@ render_recovery: []
  Lightning Elemental?
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8lanthier.jpg)
+![](https://i.ormos.uk/a6/24/a6240ddeb77203617cb7d1c4fc55c003e55dfa3a534fe62db46ec8106aaa28ec.jpg)
 
 ### Dan Lanthier
 
@@ -164,7 +164,7 @@ render_recovery: []
  Goblin Bangchuckers, but I did have two Goblin Chieftains.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8long.jpg)
+![](https://i.ormos.uk/af/b8/afb8b8d1062cc29007feeca00c0e3eaf8756f704e4147b214096d66fdee0d645.jpg)
 
 ### Noah Long
 
@@ -194,7 +194,7 @@ render_recovery: []
  Probably Blood Seeker
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8mackinnon.jpg)
+![](https://i.ormos.uk/a5/35/a535e60a832e0d5adae19d776eb0d997323d6d213e64ed4e8ba408648cdb3468.jpg)
 
 ### Paul MacKinnon
 
@@ -224,7 +224,7 @@ render_recovery: []
  Roc Egg
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8rosslatour.jpg)
+![](https://i.ormos.uk/1f/62/1f6258aa3f12481738049f3cdee85a5e9a31e93dc5798efd85e9f8f207fae489.jpg)
 
 ### Jeremie Ross-Latour
 
@@ -256,7 +256,7 @@ render_recovery: []
  Lightning Elemental.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/t8zafra.jpg)
+![](https://i.ormos.uk/45/3c/453c7d51c5063075a2dd40a91490198d78f5dd31f738783f5e0a2d0b4765f9e1.jpg)
 
 ### Marcel Angelo Zafra
 

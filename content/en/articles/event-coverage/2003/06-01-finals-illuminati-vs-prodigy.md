@@ -86,7 +86,7 @@ Jamie cast a [Brontotherium](https://web.archive.org/web/20030601000000/https://
 
 Jamie, on the other hand, has been keeping up with his land drops exceptionally well. When he cast [Dragon Shadow](https://web.archive.org/web/20030601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow) on his [Brontotherium](https://web.archive.org/web/20030601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium), Justin said, "[Dragon Shadow](https://web.archive.org/web/20030601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Shadow), eh?" and seemed rather unhappy at this turn of events. Jamie turned the [Brontotherium](https://web.archive.org/web/20030601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brontotherium) sideways to take Justin down to 12 – two more turns and Justin is toast.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a932.jpg)
+![](https://i.ormos.uk/79/38/7938e724a5bad4aafa9041066fa4258d88e73c196e5d17efc2596eff372ed83d.jpg)
 
 Jamie played a [Nantuko Husk](https://web.archive.org/web/20030601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) to add to his army, and Justin had no choice but to attack him back with the Harrier. Justin played his fourth land and said, "This game's all about luck! All about luck!"
 

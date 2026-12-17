@@ -44,7 +44,7 @@ archive_source:
   sha256: 9c0db449287c9cc633cd6e452f3c36194a5d55f8a4f120e2f536a7234273f5ce
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R1_Levy_Szleifer.jpg)*Raphael Levy's lifetime record against Gadiel Szleifer is 0-5 headed into this mirror match.*
+![](https://i.ormos.uk/32/be/32bef7e619ae0ee933507f255d2342f9671552e4a1b9c7721c3f097b76bb18f3.jpg)*Raphael Levy's lifetime record against Gadiel Szleifer is 0-5 headed into this mirror match.*
 
 Pro Tour hall of famer Raphael Levy has been on something of a Constructed run this season already. With two Extended Grand Prix in consecutive weeks, he has crept right up in the player of the year rankings, after a finish in Geneva that saw him going 2-1 in every draft he played. However, it was with a slight grimace that he sat down opposite Pro Tour-Philadelphia winner Gadiel Szleifer in round 1 of Pro Tour-Yokohama. He is lifetime 0-5 against Gadiel, including a few matches in early rounds and a rather confusing match between the Frenchman and the American in Swedish Nationals. 
 
@@ -60,7 +60,7 @@ As Levy played his own [Wildfire Emissary](https://web.archive.org/web/200704190
 
 Each player's deck was clearly set up to take down the big White Weenie presence expected here in Yokohama, and while the [Wildfire Emissary](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire+Emissary) plan was good for Nick Lovett at Worlds, and looks to be equally powerful now, it was never really the key pivot for this matchup.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R1_Levy.jpg)*Levy takes the first game.*
+![](https://i.ormos.uk/c2/e5/c2e5c1b4879f6aba4525396fd24922b3c259f1c6f3d304eb93a9248fc329b709.jpg)*Levy takes the first game.*
 
 On his turn, Szleifer simply used [Disintegrate](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) on Levy's timeshifted 2/4 and passed, leaving his own Emissary back to block. Levy played a [Magus of the Scroll](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll) and passed. In classic red deck mirrors, the Cursed Scroll fight would ultimately end up to be one of the most important ones, and it seemed likely that this trend would continue after a fashion. Gadiel played one of his own, leaving one card left in his hand to Levy's two. Raph got rid of one of these at the end of turn by playing another [Sulfur Elemental](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental).
 
@@ -72,7 +72,7 @@ Levy 1, Szleifer 0
 
 Each player took their time on sideboarding, with Raph admitting that he had no clue how best to sideboard for the mirror. Gadiel suggested that [Orgg](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg) was pretty good in this matchup, but it was clear that neither had expected it to come up much, and they didn't have too much of a plan. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R1_Szleifer.jpg)*Gadiel weighs his options.*
+![](https://i.ormos.uk/fc/34/fc34738a52ffd245cbdd4cdae0e6d10230a9826eda8534dfc9533bb901e4ef0c.jpg)*Gadiel weighs his options.*
 
 The first play of the match was a [Keldon Marauders](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keldon+Marauders) from Levy, who was on the draw in the second game. It got to attack unimpeded, and was briefly joined by [Blood Knight](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight), though the Knight died to [Fiery Temper](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper) in short order. The Marauders soon vanished too, but Raph had a [Wildfire Emissary](https://web.archive.org/web/20070419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire+Emissary), and was piling the pressure on, while Gadiel had missed a land drop and was slow rolling things a little. 
 

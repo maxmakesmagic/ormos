@@ -44,7 +44,7 @@ archive_source:
   sha256: 78912884f616d78078c6a0fbef6bac834f140274d861090595179505e61a2a02
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a938.jpg)
+![](https://i.ormos.uk/7b/6e/7b6ea657f18462f4c1813fa301a02146dc71a10ec17a770528383d237448685b.jpg)
 
 Trey Van Cleave, fresh off his top 8 at Grand Prix New Orleans is trying to make it consecutive top 8s here. He won Grand Prix Philadelphia 2000 and was doing very well on the pro tour before taking a forced yearlong hiatus from the game. He is back, though, and has an aggressive red/green deck, complete with [Ravenous Baloth](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Baloth) and plenty of other big green men.
 
@@ -54,7 +54,7 @@ As the players shuffled, Zvi requested that a table judge be present. Before pre
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a941.jpg)
+![](https://i.ormos.uk/f2/78/f27869f5690626975a4f30002873a40bb1ce0643cd148d47f945ce1dc3887b98.jpg)
 
 Zvi won the die roll and chose to play first. He led with a turn two [Riptide Biologist](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist) against Trey’s turn one [Birchlore Rangers](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers). Zvi was able to follow the Biologist with a turn three [Sparksmith](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), but lacked a third land. 
 
@@ -70,7 +70,7 @@ Zvi – 1, Trey – 0
 
 Trey was a little miffed at the power of Zvi’s red cards, as he was feeding him for two of the three packs. Somehow, Zvi had better red than Trey despite that.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/a942.jpg)
+![](https://i.ormos.uk/85/e7/85e7917ec584e64b8704873d3647b5957059082168fcabaa58b528636aaa9857.jpg)
 
 Trey chose to play game two, and again led off with a [Birchlore Rangers](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers). He followed that with a [Wellwisher](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). Zvi simply cycled [Solar Blast](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) to finish the [Wellwisher](https://web.archive.org/web/20030223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) before it got out of hand. 
 

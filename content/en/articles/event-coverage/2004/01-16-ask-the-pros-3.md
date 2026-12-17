@@ -44,7 +44,7 @@ archive_source:
   sha256: d47464f45cf01907f4cf597e13d4a3a8c3d39ffaf6ddfc5a66757c5e66e04176
 render_recovery: []
 ---
-![Seat of the Synod](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
+![Seat of the Synod](https://i.ormos.uk/b0/db/b0dbe43ca67f1429e4c83e769832f1b1c3c681c89fd289e07c7e61f37f50685c.jpg)
 
 One of the first rules that any new player hears about limited formats is that you should always play seventeen lands. It's human nature to want to fit as many spells as possible into your deck. There's nothing exciting about lands; they're like the offensive line in the NFL. Without them, the running back would never gain any yardage and the quarterback would always be sacked; yet no one gives them any credit. Basic lands are the workhorses of Magic: necessary, but unwanted.
 

@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Game One
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a953.jpg)
+![](https://i.ormos.uk/18/e6/18e66ae149e4f24f223e4e75b6afe70f849780771ffdf707268f48b9ecc742e8.jpg)
 
 David and Gerard both sit down at 5-0 and looking good for day two. David won the randomization thingy and decided to play.
 
@@ -73,7 +73,7 @@ David Rood 1 – Gerard Fabiano 0
 
 ### Game Two
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a951.jpg)
+![](https://i.ormos.uk/ac/c0/acc04d3b3be301588d1a1ed009e0c32a2c88983b77d84f215b68f4db55b07559.jpg)
 
 “It doesn’t look like your deck is all that good,” Gerard commented as the players shuffled up for game two.
 
@@ -93,7 +93,7 @@ David Rood 1 – Gerard Fabiano 1
 
 Both players decided to keep their opening hands and David led with a Leonin Scimitar. Gerard didn’t allow it to live even a moment as he turned it to dust before it could become a problem.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkc03/a952.jpg)
+![](https://i.ormos.uk/7f/71/7f71c9ff5ba54b0b8f8eb997b41541fcdc16bf47f94fb0bb8b2e5a9dfe8c4212.jpg)
 
 David didn’t seem too disappointed by the loss of the Scimitar, he simly replaced it with Frogmite and Needlebug. David added his own creatures to the table as well, Goblin War Wagon and Copperhoof Vorrac.
 

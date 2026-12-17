@@ -44,7 +44,7 @@ archive_source:
   sha256: 1c6c0fefc03b1218e170002e1eb10b8e5a7c49fffcf896a7d2dd20ec6a006032
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/sf1.jpg)
+![](https://i.ormos.uk/eb/23/eb233737b9dd0b0e7cec5f77eeeb5406f9fa6a000aa1d1e5b384604ecab11db8.jpg)
 
 As this bracket of the top 8 had four Germans, it was given that one would reach the finals. Reinhard and Stefan are battling for that slot right now. Reinhard won GP Genova a few months ago but Stefan has his first top 8 here. He is also living in Munich and winning a GP in his hometown has to be an additional motivation.
 

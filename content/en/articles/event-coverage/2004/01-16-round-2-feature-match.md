@@ -44,7 +44,7 @@ archive_source:
   sha256: 88ec0105825e54c787903d4cfc272b100fa465eeff02a87f34d572af12c629a0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm3_1.jpg)
+![](https://i.ormos.uk/4c/80/4c80b646ccb9e0a89f3f357851aa1d5e1105d4e550717a0c6e6acb681c40d267.jpg)
 
 Mike Turian is a Pro Tour veteran with plenty of high finishes on his resume. He's done well in both Limited and Constructed, but he's especially not someone you want to play against when the format asks for forty card decks. This round he's against CMU/TOGIT teammate Antonio De Rosa, who has solid Pro Tour finishes in the past and has done extremely well on the Grand Prix circuit, but is still looking for his first Pro Tour Top 8.
 
@@ -59,7 +59,7 @@ Just the Wagon attacked, and was handled with [Altar's Light](https://web.archiv
 
 "Mike Turian is thinking, that's never a good sign. Mike, just follow my theory- when you don't know what to do, just attack with everybody."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm3_2.jpg)
+![](https://i.ormos.uk/99/65/9965fef0fed0e2a59f6c4529c6a1c20672befd6a3866e4cfd6f54814d8c89f07.jpg)
 
 Turian attacked with his fliers, not tapping the Wizard and letting it block one. This telegraphed that Mike wanted all five mana open on De Rosa's turn, showing that he probably had a trick up his sleeve. Indeed, he played another [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam), and used the Transfixer to tap the Replica. This cleared the way for another four damage, and Turian summoned [Skyhunter Cub](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub). This would prove to be too little too late, as De Rosa finally had access to all his creatures. He put them in the Red Zone, which pushed through plenty of damage to take the first game.
 
@@ -73,7 +73,7 @@ De Rosa- 1 Turian- 1
 
 Game 3-
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm3_3.jpg)
+![](https://i.ormos.uk/05/f0/05f0b0f798bd6b3e543f9bcd6fef939ba02ff162127aad35d2c8e544b3dd7152.jpg)
 
 De Rosa opened with [Chromatic Sphere](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), and Turian with a Transfixer. [Raise the Alarm](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) and [Vulshok Battlegear](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Battlegear) provided a considerable amount of threats by turn three, while De Rosa had a Grunt and a [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). The Battlegear made a Soldier token 4/4, and it got through for damage while the Transfixer kept [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) back. [Hematite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem) gave De Rosa a little more to work with, but things became far worse as Turian [Arrest](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed the Golem to clear the way for an attack, and played a Den-Guard. De Rosa was trying to keep up by attacking with the Grunt and playing [Somber Hoverguard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard), but it seemed to be an exercise in futility- this was before [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam), which changed things from unlikely to hopeless. [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) ensured the win.
 

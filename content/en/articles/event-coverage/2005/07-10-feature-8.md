@@ -44,7 +44,7 @@ archive_source:
   sha256: e473142a5d5fd1fe1156e4c728bce7793f87a846ccc65e132182705599286ef7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_oiso.jpg)*大礒 正嗣* 
+![](https://i.ormos.uk/40/04/40046f6668254b93c2e61c866c2c057a29db1c5d3e134fb91da769f80ba41d31.jpg)*大礒 正嗣* 
 
 **大礒 正嗣**
 
@@ -62,7 +62,7 @@ Masashi Oiso drew three times to land on top of the standings with 36 points and
 **このイベントのための練習は？ 練習相手は？** Magic Onlineで３日ほど。  
 **トップ８での見通しは？** ちょっとだけ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_siron.jpg)*ジェフリー・シロン（Geoffrey Siron）* 
+![](https://i.ormos.uk/26/b3/26b3bed0089934472904be83ef6a0850866be19d0aecf141c86813d0c18c33df.jpg)*ジェフリー・シロン（Geoffrey Siron）* 
 
 **ジェフリー・シロン（Geoffrey Siron）**
 
@@ -99,7 +99,7 @@ Joining Oiso and Siron at the 36-point plateau was a familiar face returning to 
 **トップ８での見通しは？** アンティがいないんなら人気者になるんだろうけどなぁ。  
 **ロンドンでの木曜に悲しい出来事がありましたが、それに関して地元の友人や家族に伝えたいメッセージはありますか？** ボクは元気だ。もう公共交通は使わないよ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_zidek.jpg)*アルノスト・ジデック（Arnost Zidek）* 
+![](https://i.ormos.uk/b3/87/b3871501a78d323d7817700c9dbc9e1a16089af742294e97e6f5e4a008f609a7.jpg)*アルノスト・ジデック（Arnost Zidek）* 
 
 **アルノスト・ジデック（Arnost Zidek）**
 
@@ -119,7 +119,7 @@ Arnost Zidek was the last undefeated player standing at the end of the 10th roun
 **このイベントのための練習は？ 練習相手は？** Magic Onlineのベータ版で１日５回。  
 **トップ８での見通しは？** ドラフトの具合によるね。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_larsson.jpg)*デヴィッド・ラルソン（David Larsson）* 
+![](https://i.ormos.uk/e3/2e/e32e048ea3188d612781bb7f2b16dfdc99e1c87e28fa2f2f0935ee1eeaa09903.jpg)*デヴィッド・ラルソン（David Larsson）* 
 
 **デヴィッド・ラルソン（David Larsson）**
 
@@ -138,7 +138,7 @@ David Larsson was playing in his first Pro Tour after earning his way here via a
 **トップ８での見通しは？** まあ確かに格下なんでしょうけど、びっくりさせてみせますよ。  
 **ロンドンでの木曜に悲しい出来事がありましたが、それに関して地元の友人や家族に伝えたいメッセージはありますか？** もう色々話をしていて、PTを棄権したらどうかとも何回も言われましたね。０勝２敗スタートしたときは、親に電話して飛行機のチケットをお願いしてましたよ。みんな大好きです。月曜に会いましょう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_fujita.jpg)*藤田 剛史* 
+![](https://i.ormos.uk/88/b6/88b63045d7b8dd864b04ac155e8b3539ffea2cc4fbb9b8fdad8e98f39c64a1e2.jpg)*藤田 剛史* 
 
 **藤田 剛史**
 
@@ -156,7 +156,7 @@ Resident Genius Tsuyoshi Fujita was the first Japanese player ever to stride acr
 **このイベントのための練習は？ 練習相手は？** Magic Onlineでちょっとと、友達の藤田修や森田雅彦とのドラフト。  
 **トップ８での見通しは？** もう全然。リミテッドのプロツアーで２日目残るの２回目やし、１回目はメルカディアン・マスクスの時なんやもん。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_sadeghpour.jpg)*ヨハン・サデプァー（Johan Sadeghpour）* 
+![](https://i.ormos.uk/15/d9/15d9de9eaeba89974b8a77b17bc276db28eebdfc847acef5cbde68b222472193.jpg)*ヨハン・サデプァー（Johan Sadeghpour）* 
 
 **ヨハン・サデプァー（Johan Sadeghpour）**
 
@@ -174,7 +174,7 @@ Anton Jonsson missed his usual Limited Pro Tour Day Three appointment this time 
 **このイベントのための練習は？ 練習相手は？** 練習はずっとMagic Onlineで。ウーメオで私とアントン・ヤンスン（Anton Jonnson）の他には誰もまじめにやってる人がいなくて。  
 **トップ８での見通しは？** 多分勝てるよ。大礒とやらなけりゃね。彼は強すぎだよ:(
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/t8_malin.jpg)*アンティ・マリン（Antti Malin）* 
+![](https://i.ormos.uk/4a/5a/4a5a9f2babcf0b1e1c9239820139b6912d69e2d468e9d8ee788cdbc295456de4.jpg)*アンティ・マリン（Antti Malin）* 
 
 **アンティ・マリン（Antti Malin）**
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat04/fm11_1.jpg)
+![](https://i.ormos.uk/49/d7/49d7243884fe13702cf80ac6549f3a59dbd34643e08ed379cbe180c1aee652ca.jpg)
 
 Leading the field at 9-1 after defeating Alexandre Peset last round, Damien needs only a draw to make sure of top eight. Steven was two points back at 8-1-1, needing a win in either of his last two rounds. Damien is playing Big Red, and Steven is playing Affinity
 
@@ -75,7 +75,7 @@ Steven Gouin 1 - Damien Reaubourg 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat04/fm11_2.jpg)
+![](https://i.ormos.uk/44/e5/44e55b217960d0160a9f828e4125197f90b46093076e899dee59390cf8e5e588.jpg)
 
 Steven had to mulligan an opening hand with five lands,a Worker and a [Mana Leak](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). His second hand was just as bad and he sent that back too. He eventually kept a hand with one [Great Furnace](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace) as it's only mana source. He drew a second on his third turn. Damien [Magma Jet](https://web.archive.org/web/20040718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)ted it and Bolted a second.
 

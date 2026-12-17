@@ -44,7 +44,7 @@ archive_source:
   sha256: 296933db250cabadcde7d0b83a30589cfe813370640b17a66998c2115dfdffc3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/bhead_d1.jpg)
+![](https://i.ormos.uk/76/78/76787af090d9235c52692143c10d3488c305893d37126bc9e5a3f00285f33c9e.jpg)
 
 Not in Yokohama for the Magic World Championships?
 
@@ -86,7 +86,7 @@ As for the blog in particular, you can expect the normal fun and entertaining st
 
 *by Ted Knutson*
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 I've had an article in the works for three weeks now discussing what we learned about Standard from the States results and my thoughts about the format in general, but travel and work have interfered in the completion of that particular project, so I'll give you the synopsis here.
 
@@ -94,7 +94,7 @@ As it exists coming into this tournament, Standard is a fantastic format with a 
 
 With the amount of mana-fixing that currently exists in the format, players have the potential to experiment and build almost anything. There's a good chance that that's exactly what you will see some of the best deckbuilders in the world bring to the table today. Just because you haven't seen any new decks recently in Standard does not mean they don't exist. At this point, new archetypes are like dinosaur bones in the cliffs, just waiting for some unlikely archeologist to trip over them and make them public knowledge. The Japanese have a white-green [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) deck that looks spicy, Flores has developed a new Gifts [Wildfire](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) deck for the New York/New Jersey crowd, and there's a red-white aggro deck out there that had players scrounging for [Orcish Artillery](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Artillery) and [Threaten](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten)s at the dealer tables. I'm relatively certain that this is just the tip of the iceberg.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_gum.jpg)*Should the BB worry me?*
+![](https://i.ormos.uk/53/61/536124f51cdc71d299038d011d8fe840db6111fd8ea4a52c32532b95a0099eb4.jpg)*Should the BB worry me?*
 
 What this means at the Friday [Night](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night) Magic level is that rogue deckbuilders should be ecstatic. Keep searching for stuff to break. Look for new synergies out there that haven't been tapped, figure out how to build your mana base, and more than anything else, have fun. We're in a new golden age of Standard now and if you guys follow the guidelines listed above, you'll be doing exactly what the pros are doing here at the World Championships.
 
@@ -122,7 +122,7 @@ Apparently, they were able to get on the cell phone network and call friends, ca
 
 If you were to look back at the coverage from Pro Tour-Houston 2002, you would find some guy named Brian David-Marshall lucky enough to write about a [feature match in round one](https://web.archive.org/web/20051130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/pthou02) between two guys you may have heard of.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_finkel.jpg)*Jon Finkel never has to worry about qualifying again.*
+![](https://i.ormos.uk/30/f9/30f9962007f2086a955bea5464ab84d22962b9ed1c3b038e3bab3c1ef9156e57.jpg)*Jon Finkel never has to worry about qualifying again.*
 
 Kai: "Did you play in the Gateway?"  
  Jon: "No... I had to sit on my rating for Chicago."
@@ -168,11 +168,11 @@ We also hit the Forbidden City (which I had already been to briefly, but it coul
 
 The following were our reward for the extra day of sightseeing:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/gw_bottom.jpg)*Beautiful and simple. Climbing this should be easy.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/gw_start.jpg)*Huh… the closer you get, the steeper it actually appears. We're nowhere near halfway.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/gw_park.jpg)*It seems we have lost the parking lot somewhere.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/gw_summit.jpg)*Oh. My.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fc_steps.jpg)*The Forbidden City supposedly contains 9990 rooms. Most of them are quite beautiful.*  
+![](https://i.ormos.uk/9d/c1/9dc1c346dedb0e7aa41206226614f8f1c31e65ec6d26b09b57a652465663ae25.jpg)*Beautiful and simple. Climbing this should be easy.*  
+![](https://i.ormos.uk/b6/41/b6411526a12ff1e0846919bb0e20e305cd65375286b1aa3b7de5690c8415df53.jpg)*Huh… the closer you get, the steeper it actually appears. We're nowhere near halfway.*  
+![](https://i.ormos.uk/44/95/4495f79f590fa397b64af5c03817efb960262099854352da4ed7b3f0aa9e481a.jpg)*It seems we have lost the parking lot somewhere.*  
+![](https://i.ormos.uk/b2/03/b203cb231735370bcc599611ec98ec38709fc54939f5b2e5ac9da83b16853690.jpg)*Oh. My.*  
+![](https://i.ormos.uk/ef/8b/ef8b6850f2658b9bd6e214a01c59bf61edb0e7bcd601402e26f89e42ad2934b1.jpg)*The Forbidden City supposedly contains 9990 rooms. Most of them are quite beautiful.*  
 ![](https://i.ormos.uk/1c/3b/1c3ba228ce94d30f06add99d736f6ab56cf82802b497f176a0a9ac0eaed96aa6.jpg)*There is no way to adequately convey to you just how large this courtyard really is.*  
   
 
@@ -184,7 +184,7 @@ The following were our reward for the extra day of sightseeing:
 
 *   We have a short injury report to issue from this weekend. Loveable curmudgeon and video reporter Jon Becker broke his ankle while heli-snowboarding last week in the Himalayas, so we had to put him on IR for the rest of the season. After round 4, Geoffrey Siron came up to Head Judge Sheldon Menery and informed him that he was too sick to play, but requested that he not be dropped from the event so that he could draft tomorrow if he felt better. Siron's record at the time was 2-2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/b_yellowhat.jpg)*Last year's Player of the Year was in his finest yellow.*
+![](https://i.ormos.uk/cf/6b/cf6b21a61f79b936993208f2f3352e5a266d9b6564609131d883245f47809b64.jpg)*Last year's Player of the Year was in his finest yellow.*
 
 *   The Japanese white-green deck is clearly one of the breakout decks of the tournament and this round's feature match has 5-0's Ichiro Shimura and Katsuhiro Mori facing off against each other.
 

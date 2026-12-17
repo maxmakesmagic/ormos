@@ -85,7 +85,7 @@ Szigeti 1 - Long 0
 
 Game 2 was much more of a farce. Long double-mulliganed, then stared at a hand of [Island](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), Rootwalla, [Moment's Peace](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace), [Roar](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar) and [Circular Logic](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic). In the end, he went to four. It had a little more game. [Mongrel](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel), [Logic](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic), forest and island.
 
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
 Szigeti got to play with seven cards. At first, it looked like Long would have the better of him. Szigeti opened with Rootwalla, and had no turn-two play so bashed for damage. Long dropped a [Mongrel](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel), and then another, while Szigeti did nothing but sit back on his defender. Long swung, and pitched island and [Aquamoeba](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) to be rid of it.
 

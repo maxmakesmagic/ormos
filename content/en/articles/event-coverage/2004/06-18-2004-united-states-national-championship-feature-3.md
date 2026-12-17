@@ -44,7 +44,7 @@ archive_source:
   sha256: c02d87d9a0244e62a21e3ef4b35ab4dcb779d5c37034425970558dc375fac925
 render_recovery: []
 ---
-![Osyp Lebedowicz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/dr1.jpg)
+![Osyp Lebedowicz](https://i.ormos.uk/77/f1/77f1c409f47c24c9e6ab2cf1b953731260a10c6e504f074c7a4e993069800dbe.jpg)
 
 The always charismatic Osyp is a former Pro Tour Champion, and usually attracts a considerable amount of attention whether in the feature match area or through his "interesting" articles. The strength of his finishes have faded recently, although he did come in second recently at Grand Prix D.C. with teammates Adam Horvath and Patrick Sullivan. He started off the day on track to make an impact once more in individual competition, emerging from the Standard rounds with a 2-1 record. A good draft here would make all the difference for tomorrow.
 
@@ -112,7 +112,7 @@ Osyp took Sylviok Explorer over [Cranial Plating](https://web.archive.org/web/20
 
 **TW:** [Echoing Courage](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage) over [Tel-Jilad Wolf](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Wolf)…I'm guessing it's a trick and you figured you'd get plenty of creatures anyway.
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 **Osyp:** Yeah, and I don't like the Wolves that much. Between those two I usually take Courage.
 

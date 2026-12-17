@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Anton Jonsson vs. Osyp Lebedowicz
 
-![Anton Jonsson](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm9_1.jpg)
+![Anton Jonsson](https://i.ormos.uk/13/a9/13a97bf3b50f7c79b9f8544944b1c2348424823cfcf16da678cdc62be1e7e99f.jpg)
 
 The conversation at the table shifted to the Invitational right away. Specifically, Osyp was telling stories about the press training the players had to go through, and how rigid Kai Budde was through most if it.
 
@@ -90,7 +90,7 @@ Jonsson- 1 Lebedowicz- 1
 
 Once again, Lebedowicz had a turn two [Leonin Skyhunter](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter).
 
-![Osyp Lebedowicz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm9_2.jpg)
+![Osyp Lebedowicz](https://i.ormos.uk/2f/bd/2fbd857c7d6a99a615e41fb67c3237a26b2256c981450831681f3b1afa1a776a.jpg)
 
 Jonsson- "You are so lucky!"  
  Lebedowicz- "Why are you so mean?"

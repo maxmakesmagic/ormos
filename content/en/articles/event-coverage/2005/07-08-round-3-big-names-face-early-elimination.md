@@ -44,7 +44,7 @@ archive_source:
   sha256: b07decd1c08c047084480ef2b49999cc66ea7265feb2eaa47a18d810d81a45fd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm3_jonsson_arita.jpg)*Jonsson and*
+![](https://i.ormos.uk/75/bc/75bc9f5f15901986bd68c2a74bec8c669c41acda63ab508119b3d88ec1d81604.jpg)*Jonsson and*
 
 Arita were off to slow starts.Day One had been pretty rough on the Class of Nagoya through the first two rounds of the tournament. Of the seven players from the Top 8 of that event here in London, only one of them was not facing virtual elimination in the final round of the first draft pod.
 
@@ -56,7 +56,7 @@ Ryuichi struggled with his mana throughout this game while Anton mounted an army
 
 The Spear hit [Thief of Hope](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) but also revealed [Oboro Envoy](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oboro+Envoy), which hit play a turn later. A third land let Arita get in for six with the Genju and Anton played out his hand with [Ghost-Lit Warder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Warder) and [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmask+Nezumi).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm3_arita.jpg)*Arita faced land problems in Game 1.*
+![](https://i.ormos.uk/80/8f/808f8299ae1f9ddb48bddcb4b5d9d40aaa224376941b55c6df3e050bbebc64d7.jpg)*Arita faced land problems in Game 1.*
 
 Arita not only needed more land, he needed the right land; a second [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) to be precise. He was holding [Hideous Laughter](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) from his opening draw and it promised to wipe out all of Anton's squad except the Envoy.
 
@@ -86,7 +86,7 @@ Arita fanned through his cards and it looked like he was going to have to ship b
 
 Anton's [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Deceiver) kept the Underling at bay until Arita got it full strength. Though once that happened, Anton foiled his hard work with [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints). Anton was not doing much of anything either and passed the turn to a frustrated Arita, who pounded on the table when he missed another land drop.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm3_jonsson.jpg)*Was victory in the cards for Anton?*
+![](https://i.ormos.uk/ea/21/ea21ebcee1fe818ea1bcbc31f66ae68ff0cb0a15e729488b90cc2cbedb72ea43.jpg)*Was victory in the cards for Anton?*
 
 [Blademane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blademane+Baku) was countered by Anton's [Hisoka's Defiance](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance). The next one was not. [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmask+Nezumi) came down for Anton.
 

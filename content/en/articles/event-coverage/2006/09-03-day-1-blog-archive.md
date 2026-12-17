@@ -112,7 +112,7 @@ American players seemed to be pretty split on the number, with strong Americans 
 
 Jelger Wiegersma is one of the world's top pros, a metronome of consistency and excellence. Though he hasn't had a Pro Tour Top 8 in two years, he's consistently in the Top 32 almost every time he plays. He's also one of the opponents most players least want to face, whether that's in digital form on Magic Online or live and in color. I sat down with him today to see what gifts *Ravnica* Sealed would bring him after he flew across the Atlantic to battle here in Phoenix.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/jelger_deckbuilding.jpg)*Wiegersma attempts to make lemonade.*
+![](https://i.ormos.uk/38/fe/38feb8ac76a36e19b2662f45e040f86803e81b813d95c566720638aa17fd886a.jpg)*Wiegersma attempts to make lemonade.*
 
 Few builds in this sealed format can be considered easy. While many decks feature strong cards, they are often in disparate colors, and building your deck with mana consistency and raw power in mind has never been more difficult. It's true that players will occasionally get an easy, powerful 3 color build, it doesn't happen nearly as often as it did in pure *Ravnica* or *Ravnica*-*Guildpact*. Occasionally, however, even the best players get a card pool that completely stumps them.
 
@@ -198,7 +198,7 @@ Laying his lands out, he ended up with 15 lands, 3 bouncelands, and 4 Signets pl
 
 The feature match area currently hosts Masashi Oiso, Gadiel Szleifer, Ben Rubin, and Rich Hoaen. I asked the guy with the most Pro Tour Top 8s in the area (Oiso, who has one more than Rubin's 4) which match I should cover, and he pointed to the Rubin v. Hoaen match, so that's what you get.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/round4_rubin.jpg)*Future Hall of Fame member Ben Rubin.*
+![](https://i.ormos.uk/9c/f7/9cf78d945b7518f39a0f553c63bdd7d3dd4620c6cf248c814b0013ffd45dd416.jpg)*Future Hall of Fame member Ben Rubin.*
 
 Both Hoaen and Rubin came into this match with a full set of byes, and also came to the event with in the same caravan as part of the Southern California contingent of pros. How ironic that they should square off at the start of the day as well.
 
@@ -210,7 +210,7 @@ Rubin cast a second turn [Dimir Infiltrator](https://web.archive.org/web/2006090
 
 Rubin 1 - Hoaen 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/round4_hoaen.jpg)*The intense Rich Hoaen.*
+![](https://i.ormos.uk/f0/38/f0382c9ce00efa0a87339e8f177b46930e3f76c10e3de6b868b6d1feadb1b7b1.jpg)*The intense Rich Hoaen.*
 
 Hoaen had the first action of game 2, and quickly ran Rubin over with [Roofstalker Wight](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roofstalker+Wight), [Giant Solifuge](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge), and [Seal of Fire](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) to remove any blockers and a [Char](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) to finish things off. Rubin's slow draw was as much a cause of that loss as Hoaen's fast one.
 
@@ -224,7 +224,7 @@ Hoaen 2 - Rubin 1
 
 ## Saturday, Sept 2: 6:13 p.m. - Round 5 - Antonino De Rosa vs. Jelger Wiegersma
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r5_wiegersma.jpg)*Jelger has seen better days… and better decks.*
+![](https://i.ormos.uk/d2/58/d258eaeefdf0dcce8f7857904e9c034ec0fb39a0cf29c86a019d43b001c72774.jpg)*Jelger has seen better days… and better decks.*
 
 "Out of all the foreigners, he is the one I didn't want to play," said Antonino De Rosa, sitting down across from opponent Jelger Wiegersma. "Why him?" asked feature match seatmate Julien Nuijten. Ant replied with, "Because he's the only foreigner I like."
 
@@ -244,7 +244,7 @@ While sideboarding, Mark Herberholz walked over boasting about his mana screwed 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r5_derosa.jpg)*De Rosa is always smiling when he's winning.*
+![](https://i.ormos.uk/50/81/5081344f912972488c00eb3da3de959b6a4f52e88cafe9fbbb01421b071b6f37.jpg)*De Rosa is always smiling when he's winning.*
 
 Jelger started the beats early with a turn 1 [Scorched Rusalka](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorched+Rusalka) and turn 2 [Elvish Skysweeper](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Skysweeper), but Ant had the perfect answer in [Courier Hawk](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk). Jelger thought for a minute before sending in both 1/1's. Jelger lost his Skysweeper and cast a [Scab-Clan Mauler](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler). Ant had the [Last Gasp](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) for the Mauler and attacked for 1 with the Hawk. Jelger, stuck on three mana, passed the turn without a play. A [Moroii](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) came out for Ant and all Jelger could do was pass again. [Pride of the Clouds](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pride+of+the+Clouds) on turn 5 for Ant forced Jelger to concede in frustration.
 
@@ -266,7 +266,7 @@ In round 6, Chris "Star Wars Kid" McDaniel was sitting at 7 life to his opponent
 
 Rumors of Masashi Oiso's retirement have been greatly exaggerated. His schoolwork has forced him to focus less on Magic over the last year, but I had a chance to chat with him today and he assured me that he plans to continue playing as long as he is able.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/sullivan_kidding.jpg)*He wasn't joking.*
+![](https://i.ormos.uk/c7/90/c79070e1a5c70eae372d15cef85b5f8fc18b0ed5bdfc6b7cb6c2377d72451150.jpg)*He wasn't joking.*
 
 Jelger Wiegersma (he of the miserable sealed deck pool) dropped into the "drinking" bracket somewhere after round 6.
 
@@ -274,7 +274,7 @@ Two weeks ago at a PTQ, Patrick Sullivan lost to an opponent who cast turn 3 [Bu
 
 ## Saturday, Sept 2: 9:22 p.m. - Round 6 - Gadiel Szleifer vs. Geoffrey Siron
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r6_siron.jpg)*Geoffrey Siron has devil-eyes!*
+![](https://i.ormos.uk/76/8f/768f1cea3c1e477b18363faf5273d162880218f4ca24766df6c5f19a95bd6b76.jpg)*Geoffrey Siron has devil-eyes!*
 
 Siron played first and led out with a turn 2 [Selesnya Signet](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Signet); Gadiel followed with a [Simic Guildmage](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage). A [Shambling Shell](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) and [Voyager Staff](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyager+Staff) came out for Siron. Gadiel was stuck on two mana and passed the turn. An attack from [Shambling Shell](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) and [Mausoleum Turnkey](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Turnkey) while Gadiel was still stuck at two land. Next turn Siron attacked with Turnkey and Shell and Gadiel blocked Turnkey and cast [Peel from Reality](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peel+from+Reality) with damage on the stack. [Shambling Shell](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) sacrificed to save the Turnkey and Siron passed the turn. The judge interjected at this time because Gadiel had accidently put his Guildmage in the graveyard. He received a warning. Gadiel re-cast [Simic Guildmage](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Guildmage) and passed. Siron then cast a Supply//Demand for 5 Saprolings.
 
@@ -292,7 +292,7 @@ Both were silent in preparation for the upcoming game. I believe the judge has s
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r6_szleifer.jpg)*Gadiel Szleifer shuffles em up.*
+![](https://i.ormos.uk/ba/d9/bad93e51eb0513521dd2fb1434c390a5d89d3923877eb7d751b5b901949ac4d4.jpg)*Gadiel Szleifer shuffles em up.*
 
 Both players kept their hands and Siron started the action with a saucy turn 2 [Golgari Thug](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Thug). Game 1 MVP [Shambling Shell](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell) came down for Siron on his next turn and Gadiel used Wayfinder to fetch a [Forest](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). Siron missed his 4th land drop and passed the turn. [Patagia Viper](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) came down for Gadiel and Siron used his 2 creatures to Convoke out a [Scatter the Seeds](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds). A topdecked [Civic Wayfinder](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder) provided Siron with a second [Swamp](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) to go along with his 2 [Forest](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s and passed the turn. Gadiel cast Minister of the Impediments and Convoked out a [Siege Wurm](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm). Siron used [Keening Banshee](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee) to take out the Minister and passed the turn. Gadiel played his 6th land and slammed a [Pollenbright Wings](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollenbright+Wings) on his [Siege Wurm](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm) and attacked for 5 in the air. Siron merely shrugged and used his [Pillory of the Sleepless](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) on the flying Wurm. The board was cluttered with tokens and dinky creatures everywhere. Gadiel's [Faith's Fetters](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) jumped onto [Keening Banshee](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee), clearing the air for [Patagia Viper](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper). He then attacked with his seven Saprolings, Wayfinder, and [Patagia Viper](https://web.archive.org/web/20060903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper). Siron blocked a token with Shell, and 3 Saprolings traded. Siron's Wayfinder took out Gadiel's with the help of Shambles, but fell to 10 in the process.
 
@@ -304,7 +304,7 @@ Szleifer wins 2-1
 
 ## Saturday, Sept 2: 9:30 p.m. - Round 7 - Chris McDaniel vs. John Fiorillo
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r7_fiorillo.jpg)*John Fiorillo is all smiles.*
+![](https://i.ormos.uk/04/0a/040ad170cb6040a493cef1974ca37b131b511b26ad031b338316d116634fa5ac.jpg)*John Fiorillo is all smiles.*
 
 "Is your deck good?" asked Chris McDaniel, as Fiorillo entered the feature match area. "This is Limited - not sure I can beat you in this format. I beat your brother though," McDaniel preened. "Yeah, I know," said Fiorillo. The former New Jersey native was clearly out for revenge. Okay, perhaps not really, but Fiorillo is such a nice guy, you sometimes need to generate fictitious conflict for him just to give John an edge. Being composed entirely of jelly and goofiness, Star Wars Kid has no edges whatsoever.
 
@@ -312,7 +312,7 @@ McDaniel cast turn 2 [Farseek](https://web.archive.org/web/20060903000000/https:
 
 Fiorillo 1 - McDaniel 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpphx06/r7_mcdaniel.jpg)*Chris McDaniel shuffles with his eyes closed, just to be extra-fair.*
+![](https://i.ormos.uk/53/43/53438a779eb61370df79768357b40deb59630aa6510cc22ffada078fc6ba7094.jpg)*Chris McDaniel shuffles with his eyes closed, just to be extra-fair.*
 
 "Sideboarding in some spicy ones," Chris noted. "Is that just because you misbuilt your deck?" I asked. "Oh no, I kept it misbuilt!" retorted Chris. "I just misbuilt it a little more."
 

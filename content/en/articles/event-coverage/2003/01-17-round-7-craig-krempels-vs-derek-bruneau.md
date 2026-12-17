@@ -44,7 +44,7 @@ archive_source:
   sha256: 285cc96015b2965d86be8152ee1c207e3fe22f86a32e903a1011bc7d46013a0b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a868.jpg)
+![](https://i.ormos.uk/4c/21/4c218c5f6d0461c7258c36cfff77d9c7384e3a2a5ced8faca25564c5c151c86c.jpg)
 
 Thanks in part to a ninth place finish at Pro Tour - Boston and a Top 8 at Grand Prix Philly, Craig Krempels came to Chicago as the leader in the Rookie of the Year race. He is a part of the New Jersey based TOGIT wave that has been progressively gaining more momentum on the Pro Tour and Grand Prix circuit, but today has seen the group dominate. Krempels is undefeated, along with fellow TOGIT members Osyp Lebedwicz and Eugene Harvey. This is Derek Bruneau's first Pro Tour, and with a 6-0 start he's obviously doing very well. A win here will let the Boston native go to sleep tonight with the confidence that must come with not losing a match your first day on the Pro Tour.
 
@@ -58,7 +58,7 @@ Krempels- 1 Bruneau- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a870.jpg)
+![](https://i.ormos.uk/7b/4c/7b4c08ccd446ec8ba2c5ff2706b8f67110d84b2f4d44cf699d019478ece46c2d.jpg)
 
 This time, Krempels started off with a mulligan. He had a second turn [Wirewood Elf](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf), and Bruneau summoned [Gustcloak Harrier](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier). It died to [Shock](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), and Krempels made an [Elvish Warrior](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior). Bruneau came back with [Gustcloak Sentinel](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Sentinel). It attacked the following turn and was blocked by the Elf. Bruneau was not willing to call Krempels' bluff, and untapped and removed the 3/3 from combat. Bruneau built up his side a bit with [Daru Healer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer) and [Gravel Slinger](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger). Krempels played [Wirewood Savage](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage), and a second [Gravel Slinger](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger) locked up the board a little more. Quite a few land found their way to Krempels' hand, as he waited to draw a significant threat; hopefully a Beast so he could draw a card. [Aven Brigadier](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier) made Bruneau's board dominating, and [Severed Legion](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion) provided more pressure. From this point, it was only a matter of time before Bruneau won.
 
@@ -66,7 +66,7 @@ Krempels- 1 Bruneau- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a869.jpg)
+![](https://i.ormos.uk/3c/c5/3cc55337b64194ba43faaf3166965bc4fc460fbdfca9e23ffcc74bb4487dba17.jpg)
 
 For the second time this match, Krempels started a game with six cards. His opening didn't suffer much as he brought out a second turn [Elvish Warrior](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior), while Bruneau played [Catapult Squad](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad). Krempels attacked for two, played a third land, and had no morph creature; Bruneau did. [Symbiotic Elf](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf) gave Krempels more to work with. At this point the board was at a stalemate, and Krempels played a morph creature while Bruneau brought out the Sentinel. Krempels sent his morph creature into the Red Zone, and Bruneau blocked with his. [Catapult Squad](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catapult+Squad) took a shot at the 2/2 before damage, but Krempels paid five to flip it over, revealing [Charging Slateback](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Slateback). It traded with Bruneau's blocking morph creature, which turned out to be [Gravel Slinger](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravel+Slinger). The Sentinel was now able to get through for three points of damage, and Krempels got some size on the table with [Barkhide Mauler](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkhide+Mauler). 
 

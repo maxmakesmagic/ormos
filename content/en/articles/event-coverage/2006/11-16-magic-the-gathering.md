@@ -93,7 +93,7 @@ Raph looked back to his first time playing at a large event. Fittingly it was at
 
 "I qualified through a PTQ not so far from Toulouse, my hometown. Back then, winning a PTQ, becoming a Pro Tour player really meant something! I had absolutely no clue of what was ahead. I was only 15 and did not really have anyone to playtest with for that event," reminisced Raph. "I was told so often that everyone was so much better on the Pro Tour, that I believed it. I did pretty poorly there, but mostly due to my lack of preparation. I knew I could and would eventually take those guys! I qualified for Worlds the same year through my Nationals, where I did much better there than in Paris. I won what would be the last PTQ I would ever play in to qualify for Pro Tour-Mainz the following season."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a783.jpg)
+![](https://i.ormos.uk/19/f3/19f34c4377bee652fa2d09ef62119896b45982052d54e6d19d2978bf73dbe4e4.jpg)
 
 Raphael has remained a constant fixture on the Pro Tour ever since Paris, with his streak of events attended hitting 49 at the 2006 World Championships. He was second among all Hall of Fame-eligible players in lifetime Pro Points and has managed a very impressive median finish when you take into account 10 years of solid play. The only thing missing from Lévy's resume are Top 8 finishes – he is also the first player to be enshrined with fewer than four Top 8s on the Pro Tour. That's something that worried Lévy as he waited to see how he fared in the balloting.
 

@@ -61,7 +61,7 @@ render_recovery: []
  Past tourneys and I built it with the help of friends  
 **What do you think of your chances on Sunday?** Good. Hope for good draws.
 
-![Bill Stead](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/stead8.jpg)
+![Bill Stead](https://i.ormos.uk/ac/ec/acecf5e155d52fb5885e308fb5b92b11297112f1811406ed21e9e940fd01db38.jpg)
 
 ### Bill Stead
 
@@ -79,7 +79,7 @@ render_recovery: []
  Here. Don't know. A Goblin/Affinity field  
 **What do you think of your chances on Sunday?** I will win the first round, and then my chances are solid.
 
-![David Humpherys](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/humpherys8.jpg)
+![David Humpherys](https://i.ormos.uk/83/fc/83fc386af3f8d528627c38cfa10d0c4a81d0430cbd79ee12633f69a0fdd65e58.jpg)
 
 ### David Humpherys
 
@@ -115,7 +115,7 @@ render_recovery: []
 **Where did you get your deck? / Who built it? / What did you base your design on?** Based on Mike Flores's deck, modified by me.  
 **What do you think of your chances on Sunday?** This time I'm going to finish the job. I like my quarterfinals matchup and then we'll just have to see.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/melnikow8.jpg)
+![](https://i.ormos.uk/00/7c/007c1087546dbcf379c4e1d2a11150d57527e5f80cb55a4d51fa50f9cff6782d.jpg)
 
 ### Alex Melnikow
 
@@ -133,7 +133,7 @@ render_recovery: []
  We threw it together in the room the night before.  
 **What do you think of your chances on Sunday?** I don't have a great matchup, but my chances are good.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/zoz8.jpg)
+![](https://i.ormos.uk/82/9f/829f3a5fd7e84a82a552931e9714342e1ed29c30337fa66646371083650b07a5.jpg)
 
 ### Ben Zoz
 
@@ -150,7 +150,7 @@ render_recovery: []
 **Where did you get your deck? / Who built it? / What did you base your design on?** Other DCI tournaments  
 **What do you think of your chances on Sunday?** Great.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/krempels8.jpg)
+![](https://i.ormos.uk/2d/45/2d458691aa56562b26cfa3c6210e8ff996ec2289e4ff625b3900d4002e227324.jpg)
 
 ### Craig Krempels
 

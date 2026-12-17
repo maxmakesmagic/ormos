@@ -53,7 +53,7 @@ render_recovery:
 ---
 Quarterfinals are here and England has someone in the top 8 of a European Championships for the first time since Milan in 2001. That time John Ormerod fell to the eventual winner Eivind Nitter. This year the English hope is young up-and-coming player Stuart Wright. Standing in his way is another Norwegian, the highly experienced Nicolai Herzog. Herzog is a former Champion from back in 1999 and also made the finals of Pro Tour Chicago last year, falling to Kai Budde in the final.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a900.jpg)
+![](https://i.ormos.uk/74/5e/745e09e812054f4ee2c702672f312b433da34940095e28d991a95e444d0b180e.jpg)
 
 The Englishman's task will be a difficult one as the creatures in Herzog's blue-green deck are much bigger and just as fast. Wright's best hope will be to hide behind [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) after boarding and try and pick his opponent off with burn. Herzog will be counteracting this by bringing in ravenous Baloth to buy him time to clear the artifacts off the board with a big [Upheaval](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval).
 
@@ -93,7 +93,7 @@ Now Herzog was on the back foot. He chumped the Centaur and then cast a second [
 
  
 
-![Upheaval](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Upheaval)
+![Upheaval](https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg)
 
 Afterwards Herzog admitted he shouldn't have cast the first [Upheaval](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval), that he'd mentally expected Wright to throw the Centaur in the way so that the [Upheaval](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) would kill the tokens.
 
@@ -133,7 +133,7 @@ Herzog needed a land. He found one, summoned an [Aquamoeba](https://web.archive.
 
 Wright recovered from the setback with a [Call of the Herd](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd), but it started to look bad as Herzog drew his 4th land and brought a 6/6 Wurm token into play. Wright was stuck on 3 land again and brought the [Mongrel](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) back into play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a963.jpg)
+![](https://i.ormos.uk/44/cd/44cd6bcb6030d5ad2edce6714e5f9a282621ea9b5b0bf8d0a060ddc8ba3d9fd3.jpg)
 
 Herzog cast [Quiet Speculation](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) and loaded up the graveyard with two more [Roar of the Wurm](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm)s and cast a second [Aquamoeba](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba). An [Ensnaring Bridge](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) neutralized the Wurm's but Wright as again stuck with a glut of cards in hand. A pitched [Wonder](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) sent both [Aquamoeba](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba)'s flying over the top but it was the last attack they made as Wright sent an Eruption to Herzog's head and pitched his remaining cards to the mongrel to hold even the 1 power [Aquamoeba](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba)'s away.
 

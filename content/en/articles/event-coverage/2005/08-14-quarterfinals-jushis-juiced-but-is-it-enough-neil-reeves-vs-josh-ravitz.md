@@ -44,7 +44,7 @@ archive_source:
   sha256: e4918275f7ce11d3c63c2ea58b5c58cd9803c5aa8dc6d3999e1919c52deb92b6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_reevesravitz.jpg)*Ravitz, center, and Reeves faced off with an invite to Worlds on the line.*
+![](https://i.ormos.uk/22/81/2281d6f526673a9da5c307a9ac660119fdde2f1cee08b3c383b9d6986b515d43.jpg)*Ravitz, center, and Reeves faced off with an invite to Worlds on the line.*
 
 *"I'm like 70-30 preflop. After sideboarding I am like a 60-40 dog. It's like he has two undercards and flops a pair." -- Neil Reeves*
 
@@ -64,7 +64,7 @@ Like Neil, Josh was playing the type of deck he has always been most comfortable
 
 Neil's first play was a [Jushi Apprentice](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice) which was promptly [Magma Jet](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)ted, which came as no surprise to Neil.
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 "Every time…they never don't have it," clucked Neil. "Last night during 50 playtest games we must have had turn-two Jushi 40 times and he never lived once."
 
@@ -82,7 +82,7 @@ Neil [Condescend](https://web.archive.org/web/20050814000000/https://gatherer.wi
 
 Josh mulliganed his opening hand but kept the next set of six, which included a first-turn Divining Top. Neil seemed fine with his hand and made the oh-so-surprising play of "[Island](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), go."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_ravitz3.jpg)*Very few smiles crossed Ravitz's face on Sunday.*
+![](https://i.ormos.uk/d2/13/d2139e5d1e5c2ac34a03446998c96d546b73dd4db95c0d33fc07596c4ebe2f1c.jpg)*Very few smiles crossed Ravitz's face on Sunday.*
 
 Josh's turn-two play was [Wayfarer's Bauble](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) while Neil had the [Jushi Apprentice](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice), which could only mean one thing. Josh shrugged and announced, "Upkeep," as he [Magma Jet](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)ted the Jushi. Neil slumped and tossed the card out of the Feature Match pit to Jeroen Remie.
 
@@ -108,7 +108,7 @@ There were nothing but lands and [Wayfarer's Bauble](https://web.archive.org/web
 
 Josh led off with Bauble and Neil had [Jushi Apprentice](https://web.archive.org/web/20050814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice). He picked up the card and gestured with it toward his graveyard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/qf_reeves.jpg)*Reeves interacted with the crowd for much of the match.*
+![](https://i.ormos.uk/1d/cb/1dcb33d819f0ca7874b69073d4020c10782b2f4cb30d9457320f824e7be91145.jpg)*Reeves interacted with the crowd for much of the match.*
 
 Josh nodded gravely, "Yeah it's gone."
 

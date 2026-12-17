@@ -123,7 +123,7 @@ Osyp – 2 Huey – 2
 
 A loud round of applause from the European contingent announced to both players that Tomi had defeated Jordan and both players frowned for their friend Jordan. "So much for an American finals."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptven03/a781.jpg)
+![](https://i.ormos.uk/1f/3d/1f3d683483f28ecb138073e7b9410e996433a8690f629206e9a3d44ceb22e0a8.jpg)
 
 Huey mulliganed his opening hand for the third time this match. He came out of it in good shape though and was attacking the fourth turn with [Exalted Angel](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). Osyp had the [Astral Slide](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) and was able to keep the damage to a minimum. Huey ramped up with [Explosive Vegetation](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) after his Angel was slid out of the game. Osyp did not have a fifth land and he played a [Lightning Rift](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). When Osyp used the enchantments to remove the Angel and shoot Huey, an [Akroma's Vengeance](https://web.archive.org/web/20030323000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) disked them away for his Angel's safe return. Osyp just played another copy of each on his next turn prompting an, "All right then," from a visibly annoyed Huey.
 

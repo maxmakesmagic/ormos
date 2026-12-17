@@ -44,7 +44,7 @@ archive_source:
   sha256: 20eb8acf74ee943c5bb79f63496ca73f518cf4b662236975d0bb6bb11c8f0eed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a987.jpg)
+![](https://i.ormos.uk/d3/88/d3886faa60c796e7e03764f587e11a52545644d3dd602cf22d90ce5e6463985a.jpg)
 
 Though not well-known two weeks ago, Akihiro Kashima is enjoying a whirlwind of fame. At Venice he became just the second Japanese player to crack the Top 8 of a Pro Tour, playing a home-brewed green-white-black Vegetation deck. It earned him immediate recognition. He's not as confident about his Limited game, but hopes that success will breed success this weekend. Standing in his way this round is newcomer Yuusuke Nakamura, who came to this event with only one bye. He defeated his second-round opponent handily, and is excited about his chances.
 
@@ -60,7 +60,7 @@ Nakamura 1 – Kashima 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkyo03/a986.jpg)
+![](https://i.ormos.uk/1b/ae/1baeffbd1d993abf6861290597904fb67e5fa60ef60c5c1d45d431139eea8d51.jpg)
 
 Kashima's draw for Game 2 was a welcome change. While Nakamura laid lands he was getting busy with [Sparksmith](https://web.archive.org/web/20030328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) and [Leery Fogbeast](https://web.archive.org/web/20030328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leery+Fogbeast). A cycled [Solar Blast](https://web.archive.org/web/20030328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast) took down the 'Smith, but that was no worry to Kashima who held no other goblins. He bashed for four and added a morph. Nakamura showed him one of his own, and rather than [Shock](https://web.archive.org/web/20030328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)ing it and coming through for six, Nakamura sent his morph in for the trade, and then added [Ridgetop Raptor](https://web.archive.org/web/20030328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridgetop+Raptor).
 

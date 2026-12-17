@@ -44,7 +44,7 @@ archive_source:
   sha256: dace677118eeee521b6e9cc6b4f2994b802cc10e357724152e00aa6cdec8bafe
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/930.jpg)
+![](https://i.ormos.uk/59/66/596690a6e6d1e380db24e47d8a675e9b6863c6517f72ebd3347d0fb3b3aa115b.jpg)
 
 [Entomb](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) or no, Rob Dougherty can't be pried away from Reanimator in Extended. You can't fault him for it, seeing as how the deck has brought plenty of success, including a finalist appearance at last year's Extended Pro Tour in Houston. In lieu of the banned [Entomb](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb), Dougherty is playing [Putrid Imp](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp). Laughable, yes, but it allows for second turn Akromas. Williams is playing the [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) Goblin deck, that has plenty of pure aggression and an ability to "go off" as well. 
 
@@ -57,7 +57,7 @@ Williams- "What in the...?!?!"
 
 Williams played [Mox Diamond](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond) and a [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), then a [Goblin Piledriver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver). Dougherty discarded Akroma to the Imp and [Reanimate](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)d it, then attacked with the Angel and the Imp for seven damage. Williams couldn't find the [Food Chain](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) he needed to go off, and conceded.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/929.jpg)Williams- 0 Dougherty- 1
+![](https://i.ormos.uk/f7/e1/f7e11da3ecb948a5e8bb7804e6e2f1906f2c1e2bb862d24c40734bf14f0b0520.jpg)Williams- 0 Dougherty- 1
 
 ### Game 2
 
@@ -69,7 +69,7 @@ Williams- 1 Dougherty- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/931.jpg)
+![](https://i.ormos.uk/41/a9/41a9882c69ccfc1509e25ee56d7040c12b1e33a859d96799136c87a22066342d.jpg)
 
 Dougherty had a first turn [Tarnished Citadel](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarnished+Citadel), and Williams played [Mogg Fanatic](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic), then a Piledriver on turn two. [Vampiric Tutor](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) on end step was followed by [Engineered Plague](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) on Goblins, and Williams played a Ringleader, which got him a Prospector and a Recruiter. Despite the Plague, the two Goblins still dealt three damage when they attacked. [Cabal Therapy](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) took the Recruiter out of Williams' hand, leaving the Prospector, [Mogg Fanatic](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and a Warchief.
 

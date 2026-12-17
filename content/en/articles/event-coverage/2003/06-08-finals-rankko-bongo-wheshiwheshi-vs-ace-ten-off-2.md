@@ -66,7 +66,7 @@ Wilfried cycles a Tusker to get his sixth land. Kamiel keeps looking at the Fars
 
 I would like to take a moment to congratulate both teams for their finals appearance.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpams03/a862.jpg)
+![](https://i.ormos.uk/c0/08/c008f90100dc69ab637b82e4e7431258ca80562e76ffad2b9b3221ade8125944.jpg)
 
 Wilfried has a morph, and he attacks with the Murlodont. Through! Gourna is replayed as Wilfried's land number nine hits the table...he really needs spells soon. Jesse's older brother beat Ranque to ten and passes, three cards in hand. Gourna and Murlodont are sent into the red zone. Kamiel seems hesitant to lose his 2/6 Sliver wall to some burn. No he doesn't. Wall blocks Murlo, morph takes Gourna. After damage is on the stack, a dying [Chromeshell Crab](https://web.archive.org/web/20030608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromeshell+Crab) brings the Gourna over.
 

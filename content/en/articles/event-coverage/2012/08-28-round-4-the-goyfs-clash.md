@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3) 
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3) 
 
   
 [Alexander Hayne  
@@ -73,7 +73,7 @@ render_recovery:
 **David Ochoa**  
 **(Zoo)**** 
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5) 
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5) 
 
   
 [Jon Finkel  
@@ -86,7 +86,7 @@ render_recovery:
 
 Friends and long time teammates Shuuhei Nakamura and David Ochoa decided to prepare with different groups for the Players Championship. Ochoa tested alongside Luis Scott-Vargas, Josh Utter-Leyton, and Paulo Vitor Damo da Rosa, while Nakamura collaborated with fellow globetrotters Martin Juza and Yuuya Watanabe.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/fm4.jpg)
+![](https://i.ormos.uk/f8/96/f896e695d0e2e86f4a4a8887f691cd7004cade6d241095c58475ed4cbb35df0a.jpg)
 
 *Friends and teammates. And despite being rivals in this event, they certainly weren't bitter about it.* 
 
@@ -98,7 +98,7 @@ Ochoa won the roll and got off to a fast start with Steppe Lynx and Qasali Pride
 
 After picking apart Ochoa's hand, Nakamura decided that it was time to take over the board. First Nakamura played a Tarmogoyf, which stopped any attacks from happening, and then he followed it up with a Jund Charm that left Ochoa without a single creature.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r4_nakamura.jpg)
+![](https://i.ormos.uk/d0/a7/d0a7218b29c5a415d8ac87f7d9c540e94f9d1d4e81fd9b78061133ffdada1c70.jpg)
 
 *Shuuhei Nakamura clears the path with his powerful Jund deck.* 
 
@@ -130,7 +130,7 @@ Ochoa then hoped to get himself into the lead with a Tarmogoyf backed up by a ha
 
 But when Ochoa's draw step yielded him an Elspeth, Knight-Errant, suddenly it was Nakamura who found himself back-pedaling.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r4_ochoa.jpg)
+![](https://i.ormos.uk/de/1e/de1eda37ef90c943743bbc818e693985687391918d515a25ae3b48512e818f49.jpg)
 
 *David Ochoa's Zoo deck packs plenty of fire power, and when staring down multiple sweepers, it can also pack a little planeswalker power as well.* 
 

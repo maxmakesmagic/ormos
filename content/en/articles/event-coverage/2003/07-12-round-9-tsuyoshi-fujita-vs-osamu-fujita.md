@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Patriarch's Bidding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Bidding)
+![Patriarch's Bidding](https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg)
 
 Both of these Japanese players have run through this tournament like a pair of buzz saws with identical Goblin decks that touch black for [Patriarch's Bidding](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) and [Smother](https://web.archive.org/web/20030712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) in the board—the deck was designed by Tsuyoshi. They are the only two undefeated players after eight rounds of play and now must face one another. Osamu is coming off a string finish at Japanese Nationals and is a member of the renowned Japanese team, Panzer Hunters.
 

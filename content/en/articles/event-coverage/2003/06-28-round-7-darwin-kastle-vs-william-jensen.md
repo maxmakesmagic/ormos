@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a846.jpg)
+![](https://i.ormos.uk/bd/d3/bdd34bd2db4c613dd7d91a9b7506536986402254715743b58c5ac98b22c06c7c.jpg)
 
 Darwin Kastle wouldn't deny that limited isn't his strong suit. With Top 8's this season in both Extended and Block Constructed, it's clear that he's more at home with sixty card decks than forty. The smaller stacks are no trouble for William "Huey" Jensen, who Top 8'd Chicago's Rochester Draft Pro Tour. Of course, his Top 4 at Venice was none too shabby either. Strangely, both these two giants are sitting at 3-3, needing to win out to have a shot at the Top 8.
 
@@ -77,7 +77,7 @@ Jensen started the second game with [Shepherd of Rot](https://web.archive.org/we
 
 Jensen dashed his hopes with a fourth land and [Undead Warchief](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Warchief). The [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner) and Legion smashed in. Kastle traded his Buzzard for the Legion, but with the Shepherd activation Kastle was down to just five. He played his fifth land and sent it back to Jensen. He played a Brawler and bashed in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a845.jpg)
+![](https://i.ormos.uk/d6/bf/d6bf99344540ade52f8713993bb01c6ba16189b9193e69263add0f3935d27903.jpg)
 
 Kastle had [Caller of the Claw](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw) at instant speed, and put it in front of the [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner), then Timberwatch on the Warchief. It pumped itself, but it didn't matter, as Jensen had [Vitality Charm](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitality+Charm) to trample over the [Call](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call)er. Kastle had [Wirewood Pride](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride) to make it close, but the Shepherd plus one trample was enough.
 
@@ -99,7 +99,7 @@ Jensen tried to put up his defenses. He played a Brawler showing Polluter, and a
 
 "Yeah, pretty much the only way around [Caller of the Claw](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw) was the block you made." – Darwin Kastle. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a847.jpg)
+![](https://i.ormos.uk/67/2e/672e7277e7435fa80202216af3f7ac5556c7a1f76d8ba16e68bd81975c316258.jpg)
 
 Jensen played another land and his Polluter. Kastle answered with [Bladewing's Thrall](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladewing%27s+Thrall). Jensen made no play. Kastle found his eighth land for his Invoker and played it slow, assassinating Jensen's team. Jensen played still more land. When Kastle finally dropped [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner) and unmorphed it, leaving Jensen with no board, he was willing to commit to an attack. Jensen dropped a hand of all land on the table. He'd drawn only four spells that game.
 

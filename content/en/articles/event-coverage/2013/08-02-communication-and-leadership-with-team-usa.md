@@ -60,7 +60,7 @@ From the stacked teams to the less-experienced ones, communication and leadershi
 
 This year's Team United States has opted for the latter of the strategies, and it has proven quite effective thus far. Captained by Player of the Year Josh Utter-Leyton, the United States has opted to have Utter-Leyton put on his coaching hat for the Unified Standard rounds of the first day.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/utterleytonteam.jpg)  
+![](https://i.ormos.uk/ec/cd/eccd3dad33cd2b0f1be346993934ecfa44b8a4a236be32ee2662b68051dedeff.jpg)  
 *Normally, you'd expect 2012-2013 Player of the Year Josh Utter-Leyton to play when he can in a team event. However, he and his team found his best use for the team was to be a coach.* 
 
 "We just felt that I was best used where I was able to interact with the largest number of matches and impact the largest number of games," Utter-Leyton said.
@@ -85,7 +85,7 @@ There's also the question of how much can be gleaned simply based on the fact th
 
 At first, I thought he was just joking (Utter-Leyton has a wicked deadpan. Probably David Ochoa's influence). When Cecchetti, Spanier, and Gulevich began seriously contributing to the conversation, I realized that it was an honest statement. That's right, some of the conversation that goes on between the coach and the players in a particular game might all just be part of an elaborate ruse. Communication can be used as a weapon as well as it can be a weakness.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/wmc13/unitedstates.jpg)  
+![](https://i.ormos.uk/21/c2/21c2f186578294434a96769a8a1a96d01385ec102d033b6d7fd2d5f8b2f86c92.jpg)  
 *The United States team did a lot of legwork leading up to the event, but they didn't neglect other details such as creating ruses either.* 
 
 Even with solid communication, though, without trust and leadership, there is little point to allowing communication at all. The coach can't be everywhere at once, and to rely on them for absolutely every decision can destroy a team. It can be incredibly hard to insert oneself into matches on the fly, and the previous actions in a turn can seriously impact a player's read on a given situation or decision.

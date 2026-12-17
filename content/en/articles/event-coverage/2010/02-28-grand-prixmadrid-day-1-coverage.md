@@ -241,7 +241,7 @@ The first one is a real classic. Nevertheless, it is one of the more absurd corn
 
 ![Magus of the Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Moon)
 
-![Humility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humility)
+![Humility](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)
 
 For all the interaction between such continuous effects we need to look at **Magic**‘s layer system (#613.1. of the Comprehensive Rules, in case you care). In layer four "type-changing effects are applied" and in layer six "ability-adding and ability-removing effects are applied". So [Magus of the Moon](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon) turns all nonbasic lands to [Mountain](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) s and [Humility](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humility) makes him lose the ability to do so but leaves the lands in their current state: that is, as [Mountain](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) s. Admittedly this seems weird and somewhat counter-intuitive, but I'm being told there really is an inherent logic and, furthermore, that all hell would break loose if the rules were different. Still, everyone can agree that calling Princess Layer complicated is serious understatement.
 
@@ -255,9 +255,9 @@ The next star of our little tour is [Circle of Protection: Red](https://web.arch
 
 More difficult is the following (admittedly) hypothetical scenario: A player controls [Meddling Mage](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) , set to " [Cabal Therapy](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) ". He also got a [Cabal Therapy](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) in his graveyard and wants to cast it by sacrificing [Meddling Mage](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) . Now, does that work?
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 Nope. Casting a spell is not finished before all the costs are paid, but even starting the casting process is forbidden by [Meddling Mage](https://web.archive.org/web/20100228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) .
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Twiddle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twiddle)
+![Twiddle](https://i.ormos.uk/1e/40/1e40941196626f24990ad01455fdb94a1b8cd43979f95eeeeff86c44d2974a9f.jpg)
 
 It's no secret that every time a new Extended format rolls around, everyone looks to the Japanese to come up with something spectacular. Somehow they always come up with crazy decks, and not only are they crazy, they're actually highly competitive against the metagame.
 
@@ -136,7 +136,7 @@ How does it work? Essentially it wants to get a [Gilded Lotus](https://web.archi
 
 Between the number of cheap spells and the scarcity of lands, [Mind's Desire](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) is a perfect fit for the deck. It can either be used to find the game-winning [Tendrils of Agony](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) or simply to add a bunch more spells to the Storm count by playing them all for free. It's not uncommon for this deck to cast ten to fifteen spells on turn two, especially if it manages to [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) for a Lotus.
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 And yes, the deck can even win on turn one. [City of Traitors](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors), [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) (imprinting a blue card), [Tinker](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) away the [Chrome Mox](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) for [Gilded Lotus](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus). Tap the [Gilded Lotus](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), untap it with a [Twiddle](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) effect, tap it again, cast [Diminishing Returns](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diminishing+Returns) to refill. Continue milking the [Gilded Lotus](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) with untap effects and refilling with cheap card drawing until you can play a [Tendrils of Agony](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) with nine or more previous spells cast that turn.
 

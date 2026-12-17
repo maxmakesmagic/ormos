@@ -238,7 +238,7 @@ What Indianapolis lacks in beach (having neatly sidestepped the whole coast issu
 
 The steak dinner last night was a new pinnacle in this writer’s not insubstantial cow-eating experience. This photo was taken shortly before a veritable feeding frenzy.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/blog_beef.jpg)*It's what's for dinner.*
+![](https://i.ormos.uk/da/c0/dac0d4c06777f9d3aaec61ab5af0ca9807a6684eb641c687f63e5c8baf7e6498.jpg)*It's what's for dinner.*
 
 My next big cow town is the Summer GP in Kobe. I love my job.
 
@@ -272,7 +272,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
 *by Tim Willoughby*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/Jelger-Wiegersma.JPG)*Jelger Wiegersma***Which North American wins the Grand Prix this weekend?**
+![](https://i.ormos.uk/e3/8a/e38a651859b87c94d5aa9a060d5c850be11b95563c61eb52eab22ef0157ad755.jpg)*Jelger Wiegersma***Which North American wins the Grand Prix this weekend?**
 
 *Zac Hill* - Zac Hill, I like my chances.
 
@@ -280,7 +280,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
 *Jacob van Lunen* - Steve Sadin.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/Zac-Hill.JPG)*Zac Hill***If not a North American, which foreigner wins?** 
+![](https://i.ormos.uk/9a/5a/9a5a7f8f0d4be63871091db9c6a299d32798765a7e0e09a99ba31bce317bef18.jpg)*Zac Hill***If not a North American, which foreigner wins?** 
 
 *Zac Hill* - Paulo Vitor Damo da Rosa.
 
@@ -288,7 +288,7 @@ But I remembered, and because of that long-forgotten moment in his Magic life, M
 
 *Jacob van Lunen* - Antonino de Rosa. He's kind of foreign, right?
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/Jacob-van-Lunen.JPG)*Jacob Van Lunen***What's the correct number of lands for this Sealed format?**
+![](https://i.ormos.uk/88/7c/887c9eabdb61b06796236c3a13bc8f476d81e3951fd3e69c30c69c3defd4ddb8.jpg)*Jacob Van Lunen***What's the correct number of lands for this Sealed format?**
 
 *Zac Hill* - definitely 18.
 
@@ -316,7 +316,7 @@ With the prospect of finishing their Sealed examination sometime round about mid
 
 *by Tim Willoughby*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r4_parke.jpg)*Jamie Parke*Jamie Parke was pretty fortunate to make it into the colossal GP Indianapolis. Just minutes before the player list was put up, he was still in a queue, and things looked dicey as there was an upper limit on tournament packs available for the event itself. A frantic looking Adrian Sullivan was zipping around trying to score some extras to ensure his buddy's slot.
+![](https://i.ormos.uk/0c/7c/0c7ca3e6a0e9646c4d59fdb578c055ea26d636341b724f251c038e00d3cffe8a.jpg)*Jamie Parke*Jamie Parke was pretty fortunate to make it into the colossal GP Indianapolis. Just minutes before the player list was put up, he was still in a queue, and things looked dicey as there was an upper limit on tournament packs available for the event itself. A frantic looking Adrian Sullivan was zipping around trying to score some extras to ensure his buddy's slot.
 
 As it turns out, there were just enough packs for everyone that wanted to play, and Jamie made it. It may be that his good luck was at an end though, as his very first round of the tournament, after his byes had ticked down, was against Shuuhei Nakamura, the Japanese powerhouse currently leading the Player of the Year race.
 
@@ -344,7 +344,7 @@ Shuuhei drew his card and surveyed the board carefully. He scooped up his cards,
 
 Jamie Parke 1 - 0 Shuuhei Nakamura
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r4_nakamura.jpg)*Shuuhei Nakamura*Each player carefully went through sideboarding, finding a few cards that made the cut for game 2. Given that each of these players had byes in which to look at and test their deck, there is every possibility that this sideboarding wouldn't be so much match specific as simply the product of additional experience as to the 'right build'.
+![](https://i.ormos.uk/91/12/911234d9848b9213ad9e57bf6590d4fa54062db9c595297f6e6b63df011d22f3.jpg)*Shuuhei Nakamura*Each player carefully went through sideboarding, finding a few cards that made the cut for game 2. Given that each of these players had byes in which to look at and test their deck, there is every possibility that this sideboarding wouldn't be so much match specific as simply the product of additional experience as to the 'right build'.
 
 Shuuhei chose to draw again for the second game, and appeared calm as he watched Parke ruminate over his hand for Game 2. Both players kept, and play play itself began in earnest.
 
@@ -402,7 +402,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 *by Tim Willoughby*
 
-**What common do you most want to open in multiples?** ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/qq_herberholz.jpg)*Mark Herberholz*
+**What common do you most want to open in multiples?** ![](https://i.ormos.uk/97/33/973301713343ab1ba6afa55765cf0d2d754c687276090d945490ee1a674ba49e.jpg)*Mark Herberholz*
 
 *Mark Herberholz* - Burn Trail.
 
@@ -410,7 +410,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 *Chris Lachmann* - Silbind Faerie. (We got this answer a lot!)
 
-**What rare do you most want to see?** ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/qq_scheel.jpg)*Brandon Scheel*
+**What rare do you most want to see?** ![](https://i.ormos.uk/77/8c/778c9268d0ab02c76ca8538ccce64ad6285f0e994a41a607c6c741e6be6f9705.jpg)*Brandon Scheel*
 
 *Mark Herberholz* - Twilight Shepherd.
 
@@ -420,7 +420,7 @@ Patrick Chapin 0 - 2 Mitch Tamblyn.
 
 *Chris Lachmann* - Oona, Queen of the Fae. (We got this answer a lot too!)
 
-**What impact will fewer Magic cards in a set (from Shards of Alara onwards) have on Draft?** ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/qq_lachmann.jpg)*Chris Lachmann*
+**What impact will fewer Magic cards in a set (from Shards of Alara onwards) have on Draft?** ![](https://i.ormos.uk/c5/70/c5707f05e94a7d163d0f6f0fcc013393ea7cd95b7b8b72a5efd5d8e8ba41df4b.jpg)*Chris Lachmann*
 
 *Mark Herberholz* - Not much difference. There will probably be fewer unplayables.
 
@@ -438,7 +438,7 @@ Zac won the die roll and elected to draw. Jelger sighed and shook his head.
 
 Now, I knew that Jelger was all about the European Football Championships, in which his team were previously riding high. Zac had to make a lucky guess when the two Europeans started talking, that we were referring to football (never soccer), rather than thinking, for example, that Wiegersma himself was in trouble.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r6_jelger.jpg)*Would Jelger fair better than his nation's football team?*With a deck chock full of removal, Jelger actually promised to be in great position for this GP. His deck is practically a Rogier Maaten special, with small amounts of creatures, but very powerful spells. Zac's is rather trying to do the same, but with a slightly less spectacular card pool.
+![](https://i.ormos.uk/5a/be/5abec0d707646d11ea07811db07f25e8e2e98141c8a521228cb306ef0baf1e3c.jpg)*Would Jelger fair better than his nation's football team?*With a deck chock full of removal, Jelger actually promised to be in great position for this GP. His deck is practically a Rogier Maaten special, with small amounts of creatures, but very powerful spells. Zac's is rather trying to do the same, but with a slightly less spectacular card pool.
 
 The first game started pretty awkwardly, as each player played land go for the opening four turns. Both red/black, Jelger's first creature was Gravegill Duo, while Zac had a [Cinderhaze Wretch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cinderhaze+Wretch) . This was quickly dispatched by a [Murderous Redcap](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) , Zac had a [Puncture Bolt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt) to deal with Jelger's Goblin, but continued to take lumps from Gravegill Duo, who remained unworthy of any removal spells.
 
@@ -464,7 +464,7 @@ Jelger Wiegersma 1 - 1 Zac Hill
 
 As the players shuffled up for game 3, Zac reiterated his love for [Loamdragger Giant](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loamdragger+Giant) , the monster that is just too big for many sealed decks to handle. There was also a little speculation as to how many [Incremental Blight](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) s there would be to come in the following rounds for winners. With 1121 players, each opening 15 uncommons, and the correlation between having [Incremental Blight](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Blight) and winning, how many times would they be facing the powerful sorcery for on the top tables?
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r6_zachill.jpg)*Zac Hill, going down in defeat.*Hill had a mulligan on the play for Game 3, while Jelger was safe on seven. [Elsewhere Flask](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) from Zac negated his mulligan, but didn't mean that he had a third land drop, so he had to sit back and watch as Jelger built up neatly, and started beating down with a [Boggart Arsonists](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) and a [Murderous Redcap](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) who went for the dome. [Puncture Bolt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt) killed the redcap, but Zac was still at 14 before he hit his third land (a third [Swamp](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) ). [Power of Fire](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire) plus [Scar](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) did for Zac's first creature (a [Faerie Macabre](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Macabre) ), and Zac continued to be beaten up by those [Boggart Arsonists](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) .
+![](https://i.ormos.uk/d6/12/d6126f1292ac6e76058f6c606f053f274732adabe0403697f532a559e5c28883.jpg)*Zac Hill, going down in defeat.*Hill had a mulligan on the play for Game 3, while Jelger was safe on seven. [Elsewhere Flask](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsewhere+Flask) from Zac negated his mulligan, but didn't mean that he had a third land drop, so he had to sit back and watch as Jelger built up neatly, and started beating down with a [Boggart Arsonists](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) and a [Murderous Redcap](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Redcap) who went for the dome. [Puncture Bolt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt) killed the redcap, but Zac was still at 14 before he hit his third land (a third [Swamp](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) ). [Power of Fire](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+of+Fire) plus [Scar](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) did for Zac's first creature (a [Faerie Macabre](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Macabre) ), and Zac continued to be beaten up by those [Boggart Arsonists](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boggart+Arsonists) .
 
 A [Burn Trail](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burn+Trail) from Jelger killed off Zac's [Sootwalkers](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootwalkers) and it more or less seemed to be over. but for a [Cultbrand Cinder](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultbrand+Cinder) which finally dealt with the troublesome Arsonists. Zac had a [Midnight Banshee](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee) but was in terrible shape, as Jelger's board was nothing but black creatures, and Zac was dangerously low on life.
 
@@ -486,7 +486,7 @@ So there's your challenge. 75 cards to sift into the perfect mix, and if you wan
 
 *by Rich Hagon*
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/gerry_thompson.jpg)*Gerry Thompson*At the time of writing, Gerry Thompson lives in Indianapolis. On Monday he's moving house. To Iowa. To live with Brandon Scheel. As they said, 'Oh, the irony.' Both players come into the round on 5-1, so although neither would be eliminated with a defeat, a win would see the victor well on the way to Day Two.
+![](https://i.ormos.uk/57/87/57877545ad3deba39955c48535bc9e6524cad11d5b820cd2e8399b1812865b46.jpg)*Gerry Thompson*At the time of writing, Gerry Thompson lives in Indianapolis. On Monday he's moving house. To Iowa. To live with Brandon Scheel. As they said, 'Oh, the irony.' Both players come into the round on 5-1, so although neither would be eliminated with a defeat, a win would see the victor well on the way to Day Two.
 
 On the draw, Scheel made the first creature, a persistant safehold Elite and followed it with [Silkbind Faerie](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkbind+Faerie) opposite Thompson's [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) and accelerated Gravegill Axeshark. Scheel used combat trick [Scar](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) to avoid the Axeshark persist ability, and attacked with his tricksy 1/3 flyer. When Thompson tried to cheekily score a bonus two damage with his [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) , Scheel blocked with [Silkbind Faerie](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkbind+Faerie) . Not only did Thompson not have a trick that would kill the Faerie, but Scheel had a second [Scar](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) to kill the [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) . Definitely not the greatest trick the devil ever pulled. [Gloomlance](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomlance) finally got rid of the troublesome tapper/untapper.
 
@@ -494,7 +494,7 @@ This was a game of real attrition, with a full fourteen cards occupying the grav
 
 Thompson 1 - 0 Scheel.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/brandon_scheel.jpg)*Brandon Scheel*Scheel engaged in some hefty sideboarding before the must-win second duel, and Thompson helped him out pregame with a mulligan to six. [Spiteflame Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch) for Thompson faced [Safehold Elite](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) early, and he settled for acceleration via [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) before casting [Gnarled Effigy](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Effigy) . Order of Nectars came for Scheel, and went just as quickly, trading with the [Spiteflame Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch) . Aethertow bounced [Gloomwidow](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomwidow) , but Thompson just used [Manamorphose](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) to get it off the top of his deck and back into play.
+![](https://i.ormos.uk/6f/35/6f356ed74a494e42779b6971e03b47014397f552def7ec9e690946b980b3a7f2.jpg)*Brandon Scheel*Scheel engaged in some hefty sideboarding before the must-win second duel, and Thompson helped him out pregame with a mulligan to six. [Spiteflame Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch) for Thompson faced [Safehold Elite](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Safehold+Elite) early, and he settled for acceleration via [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) before casting [Gnarled Effigy](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Effigy) . Order of Nectars came for Scheel, and went just as quickly, trading with the [Spiteflame Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteflame+Witch) . Aethertow bounced [Gloomwidow](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomwidow) , but Thompson just used [Manamorphose](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) to get it off the top of his deck and back into play.
 
 The two friends were playing at a frantic pace, with Thompson edging ahead 13 to 12. [Curse of Chains](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Chains) slowed the [Gloomwidow](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomwidow) and [Scar](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar) made [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) a lowly 1/1. With nine mana in play Scheel continued to pass, and pass, and pass again, now at just 6 life. Finally a third black mana presented itself, and he was able to cast the mighty [Midnight Banshee](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee) .
 
@@ -511,7 +511,7 @@ Unoffically: Gerry Thompson 2 - 0 Brandon Scheel.
 
 "How about we settle this with pie?"
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r8_walls.jpg)*Gabe Walls, local hero*Gabe Walls, the local hero, has picked up only a single loss thus far in the tournament, and rocked up ready to play for round 8 against Sam Stoddard looking pretty pleased with himself.
+![](https://i.ormos.uk/57/58/57580da959884c4344cb4b6c5eba9cdb0390f47b4411cca73d2c4cb7833de303.jpg)*Gabe Walls, local hero*Gabe Walls, the local hero, has picked up only a single loss thus far in the tournament, and rocked up ready to play for round 8 against Sam Stoddard looking pretty pleased with himself.
 
 He had a mulligan to start, but still had the first action of the game, on the draw with a Juevenile [Gloomwidow](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomwidow) . This was met by a [Hungry Spriggan](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Spriggan) from Stoddard. The green goblin doesn't have a great matchup against wither, but Stoddard still seemed happy with his lot.
 
@@ -521,7 +521,7 @@ He had a mulligan to start, but still had the first action of the game, on the d
 
 Sam was drawing pretty thin. While still on 17 to Gabe's 12, his board was just [Hungry Spriggan](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Spriggan) to an impressive team from Walls. [Presence of Gond](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+Gond) plus [Seedcradle Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedcradle+Witch) from Sam looked promising, but Gabe was far from out of the game, even in the face of a [Hungry Spriggan](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Spriggan) who could get formidably large, while powering out tokens. Gabe attacked Sam down to 5 and passed, with plenty of mana up.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r8_stoddard.jpg)*Sam Stoddard*Sam attacked with his Spriggan, and thanks to a [Barkshell Blessing](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkshell+Blessing) looked to have just enough damage to finish Gabe off, in spite of substantial blocks on a substantial Spriggan. Gabe had one card in hand. It was a [Barkshell Blessing](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkshell+Blessing) of his own, which was enough to keep him alive and allow a lethal swingback
+![](https://i.ormos.uk/0b/4b/0b4b03d71cdbe057f165be36853171782f2a41774e402d308096ebb52901b156.jpg)*Sam Stoddard*Sam attacked with his Spriggan, and thanks to a [Barkshell Blessing](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkshell+Blessing) looked to have just enough damage to finish Gabe off, in spite of substantial blocks on a substantial Spriggan. Gabe had one card in hand. It was a [Barkshell Blessing](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barkshell+Blessing) of his own, which was enough to keep him alive and allow a lethal swingback
 
 "That was quite the game... even with you being horrendously flooded. This does not bode well for future endeavours."
 
@@ -1263,7 +1263,7 @@ So, I had the option of waiting for the undefeated day 1 players, or starting a 
 
 Following his final appearance at Grand Prix: Birmingham Remi Fortier of France finds himself at seven wins and one loss facing an Australian who was making a name in Pro Magic when the young Pro Tour champ was, ooh, about 6 years old. The winner will be in a strong position going into Day Two, while the loser must look to tiebreaks to make it through.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpind08/r9_seck.jpg)*The Ben Seck*Seck won the die roll and chose to draw. While Fortier developed early with [Tattermunge Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Witch) and a [Trip Noose](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trip+Noose) , Seck opened with [Mistmeadow Skulk](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Skulk) and [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) , then the fairly tasty [Spectral Procession](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) featuring Kenji Tsumura tokens generously donated by an eager spectator.
+![](https://i.ormos.uk/35/3b/353bae298c32b544d20dce35a7622fc4540c4a43cf8910371e3e9316f4985661.jpg)*The Ben Seck*Seck won the die roll and chose to draw. While Fortier developed early with [Tattermunge Witch](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattermunge+Witch) and a [Trip Noose](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trip+Noose) , Seck opened with [Mistmeadow Skulk](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Skulk) and [Scuttlemutt](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttlemutt) , then the fairly tasty [Spectral Procession](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) featuring Kenji Tsumura tokens generously donated by an eager spectator.
 
 Scuzzback Maruaders joined the French squad, and Seck shored up his board position with [Leech Bonder](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leech+Bonder) whilst attacking through the air. Remi came right back, dropping Seck to 12 before adding [Lurebound Scarecrow](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurebound+Scarecrow) . [Leech Bonder](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leech+Bonder) shenanigans swung the game towards the Australian, before another flyer in the form of pumpable [Rune-Cervin Rider](https://web.archive.org/web/20080621000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune-Cervin+Rider) prompted the scoop from Fortier.
 

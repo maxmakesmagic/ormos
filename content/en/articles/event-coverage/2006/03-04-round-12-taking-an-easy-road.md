@@ -44,7 +44,7 @@ archive_source:
   sha256: e2d1526193bbe651e17e449000935174f903c3fbac8317df133d30d7aa793663
 render_recovery: []
 ---
-I've been flaky in this position before," lamented Craig Jones. The Brit was atop the standings again, just as he was at PT-Los Angeles several months ago. Jones collapsed in that event, however, and failed to make the Top 8 despite his 8-0 start. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm12_antoine.jpg)*The mean look won't help you against the Zoo, Antoine*
+I've been flaky in this position before," lamented Craig Jones. The Brit was atop the standings again, just as he was at PT-Los Angeles several months ago. Jones collapsed in that event, however, and failed to make the Top 8 despite his 8-0 start. ![](https://i.ormos.uk/ee/58/ee5897e754b71e0f0387bc537afb40b6c2a1b14933b6a3da6ab3e8d87de3c2a8.jpg)*The mean look won't help you against the Zoo, Antoine*
 
 He shouldn't have trouble improving his record in this matchup, as his opponent, Antoine Ruel, is running the Owling Mine deck, which most pundits claim is an auto-win for Jones's Zoo deck.
 
@@ -60,7 +60,7 @@ Ruel, predicting his own doom, offered an intentional draw to Jones. Jones simpl
 
 The beatings commenced in short order are Jones began with Isamaru and [Kami of Ancient Law](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law). Ruel had [Pyroclasm](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) at the ready and swept away the initial rush, silently thankful that [Kird Ape](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) was nowhere to be seen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm12_jones.jpg)*Victory was within reach for Jones*
+![](https://i.ormos.uk/a3/a6/a3a63cd0842ba5647b4d0a31a370e85e45ecba101a00f6e93b7f1c84d12512ef.jpg)*Victory was within reach for Jones*
 
 Jones came back with a [Burning-Tree Shaman](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Shaman) which was sent home with an [Eye of Nowhere](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Nowhere), but the subsequent second Eye was countered by Jones's maindeck [Bathe in Light](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light) (Radiance in Constructed! Yowza!). A second Hound added to Ruel's misery, and his laughable [Ebony Owl Netsuke](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) could do nothing to stop the beats.
 
@@ -75,7 +75,7 @@ Jones had several Tin-Street Hooligans at the ready in his board. Ruel, meanwhil
 Jones came out with his normal early creature rush. Ruel did his best to buy time - a [Remand](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) here, a [Gigadrowse](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) there, [Exhaustion](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhaustion) you, [Twincast](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast) a Helix onto a [Kird Ape](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) -  
  but at the end of the day, there was no reasonable way for Ruel to get his [Howling Mine](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)/[Sudden Impact](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) nonsense to work against a deck full of cheap threats, burn, and artifact destruction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm12_aruel.jpg)*The end was quick for Antoine*
+![](https://i.ormos.uk/d3/fe/d3fefa0faaf3449fc3f07c06679cf236984e5e6d8470ba30bce0da780c08d266.jpg)*The end was quick for Antoine*
 
 Final Result
 

@@ -55,7 +55,7 @@ There probably isn't a man on the planet who knows the Boros legion better than 
 
 He's also the perfect person to teach us how to draft the Boros Guild.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/rietzl_draft.jpg)  
+![](https://i.ormos.uk/9e/52/9e520e0f7c64e707ced73477678707cf89e88f36adc3501c74f253c78ff948f4.jpg)  
 *Paul Rietzl: loyal soldier for the Boros Legion.* 
 
 Rietzl's allegiance to the legion is so strong that he's more than willing to force the archetype. In fact, he started off his first draft of the weekend in a fashion that is sure to raise more than a few eyebrows: picking [Mugging](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mugging) over [Domri Rade](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) pack 1, pick 1.

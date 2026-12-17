@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b9f9ba6de0b56456af8f141f9b112eadf37a2a92c5e33418cdb5686fa16c283
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a936.jpg)
+![](https://i.ormos.uk/3d/5d/3d5d76d80238f50da19275065a17ca881b9df703477ff715e0d66c00b2ab65a3.jpg)
 
 Sean Vandover is flying high in his first GP Day 2. A casual player since the days of Revised, he’s only stepped up to tournament Magic this past year. He hails from Germantown, Maryland, and his only loss so far comes at the hands of Bob Maher, currently undefeated. He is playing Goblins, because it has draws that can beat even the decks designed to crush it. Now he faces the acerbic Josh Ravitz, playing Slide. 
 
@@ -64,7 +64,7 @@ Vandover battled back with Goblin Goon and a Piledriver. Ravitz swung overhead, 
 
 Ravitz 1 – Vandover 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a935.jpg)
+![](https://i.ormos.uk/e5/8a/e58affc33d721cc8e075e466561fa05d665b7f2597f8c3ee75b360a31325bbe4.jpg)
 
 Vandover had to mulligan again in the second game. He kicked things off with a Prospector and a Goblin Sledder. Ravitz cycled a Gempalm Incinerator to get rid of the Prospector, and then since Vandover had missed his third land drop, tried a turn-three morph. He tapped his deck, but no help was forthcoming.
 

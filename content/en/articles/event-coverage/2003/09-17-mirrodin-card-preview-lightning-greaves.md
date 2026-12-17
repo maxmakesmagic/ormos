@@ -170,7 +170,7 @@ Certainly, for this set, Lightning Greaves doesn't quite match up to Platinum An
 
 First of all, Lightning Greaves is here to teach us about costs, and how they apply to the new mechanic of equipment. It took me a moment, but when I realized that equipment is the artifact analogue to creature enchantments, I figured out that this card has a lot more in common with some of the best local enchantments of the past than with some more obvious comparisons, like Power Matrix.
 
-![](http://www.wizards.com/sideboard/images/Mir_Greaves.jpg)
+![](https://i.ormos.uk/a7/5c/a75ca50f26988dc3f34a3a89e62059ca01640aeb30dc7bc8665bc879e4430551.jpg)
 
 Now you can make the argument that Rancor would have been a popular card as a +2/+0 enhancement for ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif), but I can't believe that it would have made the same kind of Constructed impact across Urza’s Block and Standard Stompy decks, and even Grand Prix titlist Three-Deuce decks in Extended if it didn't have the ability to return from the graveyard. Certainly, I don't think that Gary Wise would have declared it "as big a mistake in Limited as Time Spiral is in Constructed" without that second line of rules text. 
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Ben Seck has two types of Grand Prix's… The ones he wins and the ones that end in tragedy in the final round of Day #1. Today, In the final match of Day 1 he plays Brisbane's Chris Kwan. Chris and Ben are part of elite club with very exclusive membership - both player's have 6-0 the draft portion of the Australian Nationals to follow it with 0-4 on day #2.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/968.jpg)
+![](https://i.ormos.uk/eb/ae/ebae5efc53339473f15417850e12d2f5407e7ca97eb6456fe844bca5d3b76009.jpg)
 
 ### Game One
 
@@ -58,7 +58,7 @@ Holding 1 Myr back this time Seck came in for another 2, before summoning a [Pew
 
 Kwan 1 - Seck 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/967.jpg)
+![](https://i.ormos.uk/1f/f3/1ff302340fe30698fa19f39a06d2de0224ec5fa1029b72674a3852ad8a7270e9.jpg)
 
 ### Game Two
 

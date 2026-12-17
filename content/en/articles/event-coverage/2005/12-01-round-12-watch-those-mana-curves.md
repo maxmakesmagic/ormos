@@ -44,7 +44,7 @@ archive_source:
   sha256: d0f0bce735b2925dc750f806a7c114097b684eac0766de643a4724d6a4414ae7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm12_reevesnakamura.jpg)*A throwback jersey merits a throwback color scheme.*
+![](https://i.ormos.uk/99/3d/993d0b94067681f679ebe1624bfd0eec42d5fcdca51ca96b8d8fe73219901232.jpg)*A throwback jersey merits a throwback color scheme.*
 
 The highly anticipated U.S. Team has had quite a ride so far at this year's World Championships. They started off with an embarrassing 0-3 first round, but then went on to post a phenomenal 12-3 to finish out Thursday. Neil Reeves has been leading the charge with 5-0 performance in draft going into the final round of a day that has seen the U.S. go from fourth place to a commanding first (with breathing space).
 
@@ -60,7 +60,7 @@ Reeves 1, Nakamura 0
 
 Nakamura spent a very long time agonizing over whether to keep his opener for this one. Reeves baited him repeatedly, trying to put him on different hands, eventually deciding he must have two [Swamp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s and no [Forest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm12_reeves.jpg)*Reeves couldn't settle on an answer for Guardian of Vitu-Ghazi.*
+![](https://i.ormos.uk/eb/ab/ebabd1d730d72b80edd07a073db89cfab3dfd7e23c746116ec478986f9a85152.jpg)*Reeves couldn't settle on an answer for Guardian of Vitu-Ghazi.*
 
 Reeves had Trumpeter on turn two again, followed by [Veteran Armorer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer), but Nakamura had a [Vinelasher Kudzu](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu) followed by a [Nullmage Shepherd](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd) by turn four. On his own fourth turn, it was Neil's turn to ruminate, deciding to go with [Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) on the Nullmage plus a swing for four.
 
@@ -72,7 +72,7 @@ With a hand of [Flame-Kin Zealot](https://web.archive.org/web/20051201000000/htt
 
 And then Savra joined the party too. Next turn, [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede), the Guardian, and Savra came over, combat tricks fired on both sides of the table, and when the smoke cleared it was [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede), Guardian, and a 7/7 Vinelasher against a lonely (and probably nervous) Trumpeter. One more attack and it was the American's turn to scoop up his cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm12_nakamura.jpg)*Nakamura had more than enough gas in Game 3.*
+![](https://i.ormos.uk/a1/ad/a1ad1cac250fcf1040299a304916a3122aec9f0d2e1655dbfefff3821ac4280c.jpg)*Nakamura had more than enough gas in Game 3.*
 
 Neil shook his head ruefully. "I could have put him on 3 life that time. Being dead is the suck."
 

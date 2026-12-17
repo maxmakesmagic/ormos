@@ -44,7 +44,7 @@ archive_source:
   sha256: 79f34749d15be754412bd7de7e3391744ddbf4741fafdef54a0e4e94ab3e00f3
 render_recovery: []
 ---
-![Alex Shvartsman](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm9_1.jpg)
+![Alex Shvartsman](https://i.ormos.uk/c8/97/c897c12336c472a0995f220c29f23929603479cbaa450741ac515c889964c607.jpg)
 
 Shvartsman should be the only undefeated player, but he got a match loss for improper deck registration. He was quick to point out with a laugh that it's happened to him about twice per season throughout the years. Apparently, it's not something that will keep him up tonight, as everyone at his pod is envious of the deck he ended up with. It contains two [Trinket Mage](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)s with [Leonin Bola](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) and [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), in addition to plenty of efficient fliers and [Blinding Beam](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam).
 
@@ -72,7 +72,7 @@ Bill Stead (in another feature match)-"Thanks for the [Sword of Light and Shadow
  Shvartsman- "Sorry, I had to take a [Skullclamp](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)." (plays it)  
  Walls- "I knew that was coming as soon as he said that!"
 
-![Gabe Walls](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm9_2.jpg)
+![Gabe Walls](https://i.ormos.uk/39/85/39859593e5b413b0d4b01500728e84cdfaf286b434bab7f89a7a72db8af5f48f.jpg)
 
 It went on a [Leonin Den-Guard](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Den-Guard), but Walls had the right answer in [Engineered Explosives](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives). The Boar still got through for five, but Alex counterattacked for four before playing [Silver Myr](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) and a Windwalker. Walls played a Headdress, and the Myr blocked the Boar. Shvartsman played a [Looming Hoverguard](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard), and Walls responded by sacrificing the Headdress, the only artifact on the table. Shvartsman's flying team attacked for five, giving him a lethal attack on the following turn. Walls drew and conceded, and Shvartsman showed the [Blinding Beam](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) in his hand that would have been pure overkill.
 

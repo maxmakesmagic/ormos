@@ -302,7 +302,7 @@ However, the soft-spoken duo still needed to find a third.
 
 Enter the newest member of the Team ChannelFireball testing team: the boisterous Patrick Chapin.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpsj12/GP-SJ-Ochoa%2C-Utter-Leyton-Chapin.jpg)
+![](https://i.ormos.uk/07/4a/074a623453dcef7e31d98411c5f412abb0dddafa0067faa6dc6cc32cf10bb6e3.jpg)
 
 *David Ochoa, Josh Utter-Leyton, and Patrick Chapin (left to right) put their heads together.* 
 

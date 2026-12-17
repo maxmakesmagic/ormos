@@ -63,7 +63,7 @@ Gabe played out a [Llanowar Wastes](https://web.archive.org/web/20031214000000/h
 
 Gabe played a [Llanowar Elves](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) off of another [Llanowar Wastes](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes). At the end of Gabe's turn Mike cast his [Mystical Tutor](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor), fetching up a buried alive. Mike accidentally put the [Mystical Tutor](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor) on top of his library, and the [Buried Alive](https://web.archive.org/web/20031214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive) in his graveyard.
 
-![Troll Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
+![Troll Ascetic](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)
 
 \*Judge goes to fix the situation\*  
  "No, let it go… it'll be funny" - Gabe Walls  

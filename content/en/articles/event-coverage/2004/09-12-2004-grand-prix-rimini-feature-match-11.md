@@ -44,7 +44,7 @@ archive_source:
   sha256: ad757b50223c94066480ba6706facead1f7af9a2f5a677f44295b05d4fc081f6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprim04/fm12_1.jpg)
+![](https://i.ormos.uk/1c/20/1c20eb280a686b66e069c63e6635d84eaf195749df3b1fd3cb198589bd9c2860.jpg)
 
 With the *Mirrodin* block looking pretty much played out it's refreshing to see a different deck kicking around. Rather than play any of the usual suspects Austrian amateur Andreas Jagereder brought a novel blue-red [March of the Machines](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines) deck with him to the tournament. It's doing rather well for him as he played the last round on the top table for the honour of finishing day one with a perfect record. That didn't happen but he's still keeping pace with the leaders. His opponent, the Italian Andrea Paselli, has the much more conventional Affinity deck.
 

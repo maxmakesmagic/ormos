@@ -48,7 +48,7 @@ Having turned 2-2 into 4-2 by the end of the first draft, the perennial Player o
 
 He opened with [Throne of Empires](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Empires), the kind of card that makes casual players everywhere think 'get all three, get all three' and players like PV think 'I can get a 1/1 every turn with this'. [Gorehorn Minotaurs](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gorehorn+Minotaurs) was next, followed by [Æther Adept](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Adept) and [Belltower Sphinx](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx). In truth there's not much more to report from the first booster, which finished with a distinct feeling that all had not gone well. All the cards that had rounded out the pack were likely useless to Paulo, barring a radical switch ([Vastwood Gorger](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vastwood+Gorger) into green, or [Drifting Shade](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drifting+Shade) wanting a huge push to black).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/one%20pack%20down,%20two%20to%20go.jpg)
+![](https://i.ormos.uk/81/7f/817f3ea8eeb317c98fa7aea82f85f05a23ff2594ce3cb8569a7dd120f20b8f6e.jpg)
 
 *One pack down, two to go*
 
@@ -56,7 +56,7 @@ He opened with [Throne of Empires](https://web.archive.org/web/20110917000000/ht
 
 Now we're at pick ten, and you're really not expecting much. [Act of Treason](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) in an aggro deck? That'll do nicely. Now we're at pick eleven, and you're really not expecting much. [Act of Treason](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) in an aggro deck? That'll do nicely too.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/on%20the%20left,%20incinerate.%20on%20the%20right,%20gideon%20jura.jpg)
+![](https://i.ormos.uk/ca/0d/ca0d5c463c9c146373dd9cbf0f1be987a087ec4d0b146d52df8a0498fd17cdff.jpg)
 
 *On the left, Incinerate. On the right, Gideon Jura!*
 

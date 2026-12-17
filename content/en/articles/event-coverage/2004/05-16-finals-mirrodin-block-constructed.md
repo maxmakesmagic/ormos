@@ -72,4 +72,4 @@ Mattias 2 - Bob 0
 
 Mattias takes format #2, making the Online Extended the deciding format for the Invitational.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi04/fin2.jpg)
+![](https://i.ormos.uk/a4/93/a493304da7fe84c67b1dc4437fdc53ad784e20b2790c0dd53ffdf0932573cb9a.jpg)

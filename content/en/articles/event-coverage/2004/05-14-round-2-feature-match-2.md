@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Eric Froehlich vs. Peter Szigeti
 
-![Eric Froehlich](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm6_1.jpg)
+![Eric Froehlich](https://i.ormos.uk/21/da/21da7c52c21adbf530e1a75711a0541c1c56242e58b2aed9bb444a933848c0d5.jpg)
 
 Eric Froehlich, or EFro as he's often called, at one point seemed to be making a run at being one of the top American players. He was playing all the time and was well on his way to becoming a consistent player on the Tour. At some point though he stopped taking the game as seriously, and his results began to reflect that. Recently he made top 4 at Grand Prix: DC as part of Re-Elect Gore, which seems to have rekindled his desire to do well.
 
@@ -116,7 +116,7 @@ EFro shook his head and looked up at the fresh nametag Peter had been occasional
 
 **Eric Froehlich 1 - Peter Szigeti 1**
 
-![Broodstar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodstar)
+![Broodstar](https://i.ormos.uk/74/ef/74ef812a904617e6a2637132a551a067fe71f8da933f5e68ff457cced85ca312.jpg)
 
 PTR drew up a hand with no lands and flashed it to Eric, then sent it back. He kept the six and led with [Steel Wall](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) and [Copper Myr](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr). Eric answered with a turn three [Chittering Rats](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) for the third time in a row. Peter summoned a third turn [Cobalt Golem](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem), followed by [Arcbound Worker](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) and [Neurok Spy](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy), all the while singing songs about his [Broodstar](https://web.archive.org/web/20040514000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar)s.
 

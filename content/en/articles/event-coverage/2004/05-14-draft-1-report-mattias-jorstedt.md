@@ -44,7 +44,7 @@ archive_source:
   sha256: 5cbffcf23e99a361877a5e18141648c472183ca43cb0325ec23553d93f24c2ab
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/dr1_1.jpg)
+![](https://i.ormos.uk/d6/03/d603ec64f14d10d322950d27b3f60cbedf2f2d9898a3c1eb1c699fff8685d0d8.jpg)
 
 Even though Kai Budde won Player of the Year last season, a strong argument can be made that Mattias Jorstedt's consistency rivaled the German [Juggernaut](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut)'s usual dominance. With an astounding *three* Pro Tour Top 8 finishes in a season, and a Pro Tour victory in one of them, Jorstedt proved that he is among the elite. He doesn't seem to be slowing down at all, as he played his way to the finals of the Invitational a few days ago, which will be concluded this weekend. Needless to say, he'd like to be on stage twice this weekend- for the chance to make his own card, and to add even more acclaim to his already impressive Pro Tour resume.
 

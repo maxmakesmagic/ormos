@@ -44,7 +44,7 @@ archive_source:
   sha256: cdc27315611db5f624bd87eebdaba84273121b7daf077a4cd44f2760dcae1ad3
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r12fm1_1.jpg)
+![](https://i.ormos.uk/06/04/0604598b69ea55975577b35403c90fa203c73f9429c07a36b9cfee8dc2b8a1a4.jpg)
 
 These two players are still very much in the race. Dirk Hein is a veteran German player with some good results including a Top 8 in the Grand Prix Munich a few months ago. Emilio Campos Lopez is trying hard to defend his country in this Spanish Grand Prix.
 
@@ -74,7 +74,7 @@ Emilio: "Oh, come on! Three?"
 
 But the German seemed unable to muster another creature. He dropped yet another piece of equipment and sent [Slith Bloodletter](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Bloodletter) in. Emilio used [Awe Strike](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) to stop it once but he needed a more permanent answer. Hein played [Thirst for Knowledge](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge).
 
-![Leonin Bola](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Bola)
+![Leonin Bola](https://i.ormos.uk/a5/18/a518031596e42f6710c6035a0ab540b8fd991b0a77a86141f7b1d5f7bd77b96a.jpg)
 
 Emilio: "Jesus! More card drawing?"  
  Dirk: "Well, I have a fourth [Thoughtcast](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) in the sideboard."
@@ -113,7 +113,7 @@ Campos pressed on with [Raise the Alarm](https://web.archive.org/web/20040222000
 
 The Spanish screamed for his fourth land to unleash his [Vulshok Berserker](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) but got no help from his deck and was forced to discard [Pentavus](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus). Hein's Bloodletter grew at a scary pace but the Spanish finally found his fourth land.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r12fm1_2.jpg)
+![](https://i.ormos.uk/fd/c4/fdc4d705495226868d24a48aab62e883c8079b0636ca5d672f138ef2dcff8173.jpg)
 
 Out came the Berserker and the race was on. Hein played [Mirror Golem](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem) imprinting [Pentavus](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus) and Emilio answered with Goblin Charblecher. The German sent his crew in and dropped [Myr Enforcer](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). Campos was down to one blocker and Charbelcher, facing three huge creatures.
 

@@ -78,7 +78,7 @@ render_recovery: []
 
 **What is your favorite movie?** The one with action in it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_herberholz.jpg)*Mark Herberholz* 
+![](https://i.ormos.uk/aa/d8/aad8c8315630d995ea7314ebee15e30aec68eec0f73f58013b53edc674032792.jpg)*Mark Herberholz* 
 
 **Mark Herberholz**
 
@@ -114,7 +114,7 @@ render_recovery: []
 
 **What is your favorite movie?** Robin Hood: Prince of Thieves
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_mueller.jpg)*Andre Mueller* 
+![](https://i.ormos.uk/ac/a0/aca0780102c572932890ba623eac6a6d0b3ae91128f8c772fb3e6c304f270520.jpg)*Andre Mueller* 
 
 **Andre Mueller**
 
@@ -150,7 +150,7 @@ PT New Orleans - 20th
 
 **What is your favorite movie?** Memento
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_novekoff.jpg)*Jeff Novekoff* 
+![](https://i.ormos.uk/58/89/5889dc946a0d7e635a62141964240c908a10443f7ad1f7379f63691ccb1dd477.jpg)*Jeff Novekoff* 
 
 **Jeff Novekoff**
 
@@ -182,7 +182,7 @@ PT New Orleans - 20th
 
 **What do you think of the Pro Tour Players Club? What Level are you?** Level 2. I like the club but don't let it run out of food.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_ruel.jpg)*Olivier Ruel* 
+![](https://i.ormos.uk/dc/16/dc16dfaaf416911b5952f9ce1f68c4fd5ea77e8966a21fbd0b0e002966396288.jpg)*Olivier Ruel* 
 
 **Olivier Ruel**
 
@@ -218,7 +218,7 @@ PT New Orleans - 20th
 
 **What is your favorite movie?** It's a toss-up between Battlefield Earth, Rocky 4, and every Steven Seagal movie.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_szleifer.jpg)*Gadiel Szleifer* 
+![](https://i.ormos.uk/8a/b7/8ab7d50e6ae23b0b48c24224e39ad52da054849fc209c084e0bb95375b2d692c.jpg)*Gadiel Szleifer* 
 
 **Gadiel Szleifer**
 
@@ -252,7 +252,7 @@ None.
 
 **What is your favorite movie?** Shrug, a few.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_tsumura.jpg)*Kenji Tsumura* 
+![](https://i.ormos.uk/14/12/1412d7a3d593df2ac18f15e03c69ade9980e36dfd97f3d2b779498942f6c8f4c.jpg)*Kenji Tsumura* 
 
 **Kenji Tsumura**
 
@@ -286,7 +286,7 @@ None.
 
 **What is your favorite movie?** Miyazaki anime movies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_wolfman.jpg)*Steven Wolfman* 
+![](https://i.ormos.uk/0b/e5/0be5c0f9ccda5afcd0e4d23ccc818d3b53b3adcb5e0ecbd972c0546307c7d744.jpg)*Steven Wolfman* 
 
 **Steven Wolfman**
 

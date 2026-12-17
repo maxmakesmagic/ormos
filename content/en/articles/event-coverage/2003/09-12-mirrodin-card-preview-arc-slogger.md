@@ -174,7 +174,7 @@ This new beast represents a similar marriage of unlike cards to the one that yie
 
 Yet in Arc-Slogger, a cost parallel to Erhnam Djinn for a body of the same size is exactly what R&D has duct taped onto Seal of Fire in order to create this new card... but that's not all! Erhnam Djinn had a drawback to justify its size and cost. Arc-Slogger did not inherit this. Nor is this card's ability simply that of Seal of Fire. If all Arc-Slogger had going for it was a single use Shock \- an ability like that of Icatian Javelineers - I think that it would be an automatic first pick in draft that also justified the kind of broad use in *Mirrodin* Block decks that other five mana red fatties (like Avarix, Menacing Ogre, and Tephraderm) have earned in *Onslaught* Block Constructed.
 
-![](http://www.wizards.com/sideboard/images/Mir_Slog.jpg)
+![](https://i.ormos.uk/47/fa/47fa94a33b2300bc6363cf684ed2cf996da1c0b2bb5471dfba34969cec86d293.jpg)
 
 But the fact of the matter is that Arc-Slogger doesn't only have one two point direct damage spell built-in; it has as many Shocks or Seals as you are willing to pay for. While ten cards off the top of your deck might seem like a painful cost, it really isn't asking that much. How many cards do you typically have in your library at the end of a game win? Twenty? Thirty or more? Unless you are playing a High Tide or Mind's Desire combination deck, you probably have quite a few. Arc-Slogger can take out a couple of opposing creatures or give your opponent a poke in the eye with no loss of card economy; all it asks in return is that you win the game with fewer cards left in your deck.
 

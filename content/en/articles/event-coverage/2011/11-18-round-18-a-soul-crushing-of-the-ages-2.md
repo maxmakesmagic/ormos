@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
 
   
 [David Caplan  
@@ -94,7 +94,7 @@ And while it goes without saying, I'ma say it anyway: a single loss away from a 
 
 Utter-Leyton won the die roll, but mulliganed to five on the play. His turn-one [Steppe Lynx](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) gained very little traction as he missed his third land drop, while Bohny summoned [Sakura-Tribe Elder](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), into [Garruk Wildspeaker](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker), into [Death Cloud](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Cloud) for Utter-Leyton's everything (okay, he got to keep 2 cards in hand), followed by [Liliana of the Veil](https://web.archive.org/web/20111118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r18_bohny.jpg)
+![](https://i.ormos.uk/89/d8/89d8084321bedbe54e56c8bf33e73c7aaf93c85e7a95c3c0289da367c2f4a17e.jpg)
 
 *No, Utter-Leyton did not last long after that.* 
 

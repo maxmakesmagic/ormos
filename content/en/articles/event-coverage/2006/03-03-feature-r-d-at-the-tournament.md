@@ -48,7 +48,7 @@ Magic R&D often sends a couple of its members to each Pro Tour for various reaso
 
 But we've turned out in higher numbers this weekend - (1) because the event is in Hawaii, and (2) because we anticipated this Standard environment being a diverse and interesting one and we wanted to see if we were right. As developer Matt Place put it, "It's nice going to a tournament and knowing there's not some huge mistake \[of ours\]… they're not about to unleash something like Jitte on the world."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/feature_rd.jpg)*R&D was out in force at Honolulu. Left to right, Mike Turian, Randy Buehler, Brian Schneider, Matt Place, Aaron Forsythe*
+![](https://i.ormos.uk/2d/ea/2deaa6c850fe16c438955d4ba4a98d88337ea7988a7d81e898f486f87626d32c.jpg)*R&D was out in force at Honolulu. Left to right, Mike Turian, Randy Buehler, Brian Schneider, Matt Place, Aaron Forsythe*
 
 Matt is here this weekend, as is fellow developer Mike Turian and Magic lead developer Brian Schneider. I asked Brian how he thought we as a department had done at predicting how this metagame would look when we were finishing up Guildpact a year ago.
 
@@ -60,7 +60,7 @@ Turian was lamenting that the format looked slow as he walked around at the end 
 
 Here's a quick rundown of R&D's year-old predictions for this event's major archetypes:
 
-![Debtors' Knell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debtors%27+Knell)
+![Debtors' Knell](https://i.ormos.uk/db/c0/dbc0d9e3768570c0f3e75e3744650386bcd3581e196682e281c0699d6ea72a57.jpg)
 
 **Black-white control and black-white-green control.** We had this as the best control deck in our format, mostly due to some combination of Wrath of God, Debtors' Knell, and [Loxodon Hierarch](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch). The Knell was the one card in *Guildpact* that Schneider was hesitant to print. "Even at seven mana this thing seems ridiculously good," I recall him saying. But he let it go and it has turned out to be a wonderful endgame card.
 
@@ -68,7 +68,7 @@ Another seven-mana Orzhov card that is making waves here is [Angel of Despair](h
 
 **Black-white Aggro/Discard.** We had several versions of this deck, although we never seriously considered [Shrieking Grotesque](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque), choosing to run [Hypnotic Specter](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter) over it every time. Some decks here have the Gargoyle instead of the Specter and some have both. We fooled around with [Cry of Contrition](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cry+of+Contrition) and [Ravenous Rats](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), but found that versions with better beatdown creatures - like [Hand of Cruelty](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) and even [Orzhov Guildmage](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildmage) - could beat a wider variety of decks. It'll be interesting to see if the discard-heavy versions actually turn out to be better. Ghost Council was a card that we knew would be a house; in fact, we had to up his activation from 0 to 1 to give other decks a fighting chance to kill it.
 
-![Giant Solifuge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)
+![Giant Solifuge](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)
 
 **R-G Beatdown and R-G-W Zoo.** I consider these decks the low-hanging fruit of the format. We built them, you built them, everyone can figure out how to curve out with undercosted fatties and burn. The good news for deckbuilders is that finding the exact right mix of stuff is very difficult. White spells or no? [Dryad Sophisticate](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Sophisticate) or [Scab-Clan Mauler](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)? [Giant Solifuge](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) or [Rumbling Slum](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum)? [Moldervine Cloak](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) or Jitte? Our best versions at the end of development were three colors with Jittes, but that could change in a heartbeat after this weekend.
 

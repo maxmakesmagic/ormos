@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![He really doesn't have any Islands. Or DOES he?!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r7fm1_1.jpg)
+![He really doesn't have any Islands. Or DOES he?!](https://i.ormos.uk/34/87/3487d7e61ea76fe32546fac61d590bbef9c9af9011dd622fe80f417cc743877c.jpg)
 
 Nate Heiss and his teammate Jon Sonne were both sitting on a single loss. Another loss would drop the recipient perilously close to elimination. Nate was not the picture of optimism as he asked, "Do you want help with Feature matches tomorrow?"
 
@@ -83,7 +83,7 @@ Nate fell to three on the next attack from Jon's team and [Essence Drain](https:
 
 Sonne - 1 Heiss - 0
 
-![Liar's Pendulum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liar%27s+Pendulum)
+![Liar's Pendulum](https://i.ormos.uk/2f/0a/2f0ad4d0b91f4b042816669a9b5e01b80f9e5b2b28e1091db7a8d04833ed6e57.jpg)
 
 ### Game 2
 
@@ -124,7 +124,7 @@ Jon killed the Ram with an entwined [Barbed Lightning](https://web.archive.org/w
 
 Nate sent the Golem into battle to eat a Myr on the next turn. Nate equipped his Engineer with a [Leonin Bola](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola). Nate had no response and allowed the Myr to attack for one. Nate fell to five. Jon [Domineer](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer)ed the [Hematite Golem](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem), "I was thinking about that card."
 
-![He knows what lurks in the hearts of men.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r7fm1_2.jpg)
+![He knows what lurks in the hearts of men.](https://i.ormos.uk/70/78/70784b7c92f99b59d112b57b21b0a8e443c857190a2fc1c12c78395c1ccd8b1f.jpg)
 
 Nate dug for cards with [Thirst for Knowledge](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) and discarded a Stinger. He [Arrest](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed the stolen Golem and this time when Jon announced attackers he tapped the [Silver Myr](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). Jon played his own [Hematite Golem](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem) during the second main phase and Nate put it on top of the library with a [Looming Hoverguard](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard). 
 

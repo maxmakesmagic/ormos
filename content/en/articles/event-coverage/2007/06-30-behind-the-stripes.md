@@ -83,7 +83,7 @@ Looking for the [most recent stories](https://web.archive.org/web/20070630000000
 
 All judges are morning people, myself especially, so the late night was no problem. Everyone was nice and chipper for the judge meeting this morning.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/JudgeSleep.jpg)*CONSTANT… VIGILANCE!*
+![](https://i.ormos.uk/ba/14/ba14f6ea249b624daecbd29fba06c1376f8930d519f6269f4be68338fe5592dd.jpg)*CONSTANT… VIGILANCE!*
 
 There's lots to do at large events, so Pro Tour and Grand Prix judge crews are broken up into teams by task. Each head judge breaks down the tasks differently, but the basic structure is always the same: one or more teams for checking decks and decklists, a team for handling paper (posting pairings, result slips, etc), and a team which handles the other tournament logistics. This weekend, we actually have three deck check teams plus slips, paper, logistics, and feature matches. After the general briefing from Toby, everyone split off for task-specific details from their team leads.
 
@@ -119,7 +119,7 @@ There are other worthwhile motivations, though, which players sometimes misunder
 
 It's perhaps the most common misconception about the program that judges do it for the product we receive in thanks. Very few people judge *just* for the material compensation. That said, though, at the end of the weekend it's nice to be appreciated, and the judge foils are a gorgeous and fun way for Wizards to show it. On that note, I present the newest judge foil to be released, that subtle masterpiece of brokenness. Click here to see it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/foil.jpg)
+![](https://i.ormos.uk/69/b4/69b483793df73df4ae13f9fbac0633fe46b57fbb43aa652586556454757a627b.jpg)
 
 ### Saturday, June 30: 10:03 p.m. - Cultural Exchange
 
@@ -129,7 +129,7 @@ Over the years, some of the PT regulars have developed an informal cultural exch
 
 This was all well and good, and seemed like a fair exchange, except that Johanna forgot to mention that her idea of a lollipop from Finland was not so much a lollipop as it was an elaborate work of candy art, lovingly crafted for visitors to the Helsinki Zoo. And while it would be folly to deny the chocolaty goodness at the center of a Tootsie Pop, the discrepancy is still rather striking.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/Lollipop.jpg)
+![](https://i.ormos.uk/57/75/5775b92cdedb88bb357f468c4335c58c7fae00604f52f21b221330bad6cc9c67.jpg)
 
 While I'd certainly not make any cultural comparisons based on my own flawed confectionary judgment, it does seem that a better showing on our part might be in order next time. Still, it's hard not to feel like we came out ahead in the bargain. Score!
 
@@ -139,48 +139,48 @@ Judging takes all types, both here and back home. Curious, I asked about prefere
 
 Question: What's your favorite kind of event to judge, and why?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/IngridLind-Jahn.jpg)
+![](https://i.ormos.uk/9b/e1/9be1cf90ebf9269d438bcef4f0b959a6b55c41105292348b0b1f8b67977dfa7f.jpg)
 
 Ingrid Lind-Jahn  
  L3, United States  
  Answer: Big, hectic Prereleases  
  Reason: "Large and busy, but with smiling, happy players."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/HectorFuentes.jpg)
+![](https://i.ormos.uk/43/28/4328ed378738c604776502b9ff8bdeb4e7be3050a0cf95e0b3f1f2fc23fbb6ef.jpg)
 
 L3, Mexico  
  Answer: Anything that isn't Rochester Draft  
  Reason: "Zzzzzzzz…"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/DianeColley.jpg)
+![](https://i.ormos.uk/53/bd/53bdd1cada9aab25454458613fd48c8297543e1a6c016c312f8d0c3d8f830b38.jpg)
 
 Diane Colley  
  L2, United States  
  Answer: PTQs  
  Reason: "PTQs provide the most challenging opportunity for me to take leadership roles."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/NickFang.jpg)
+![](https://i.ormos.uk/ea/6e/ea6ed8b32f5102b1e494273efe7dfba46d25c98a718279b5317eebd014de1107.jpg)
 
 Nick Fang  
  L3, United States  
  Answer: Large Limited events  
  Reason: "I love extreme logistical challenges."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/KarenDegi.jpg)
+![](https://i.ormos.uk/e3/e4/e3e46ae5a9457e0421a83e72c882eabe86e05f0c79a4bf5cf6053b0450651ab1.jpg)
 
 Karen Degi  
  L1, United States  
  Answer: Store-level Release events  
  Reason: "The excitement of Prereleases, but small enough to manage and be sociable."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/DavidVogin.jpg)
+![](https://i.ormos.uk/72/23/72234e385531036ec451cbdc68a67d0caeeef334356f3cd614c4e9e1f1b5f0e8.jpg)
 
 David Vogin  
  L4, France  
  Answer: Grand Prix  
  Reason: "Wide range of players, from scrubs to pros, makes for a variety of challenges and lots of rules questions."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsdg07/PaulDickinson.jpg)
+![](https://i.ormos.uk/b4/59/b45927c496c66f85e35bd72717cd31e75799f4238153881171cb26cf549d13ec.jpg)
 
 Paul Dickinson  
  L3, Canada  

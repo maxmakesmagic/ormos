@@ -44,7 +44,7 @@ archive_source:
   sha256: 4110ba4fbed10dc7d7f786da6fbecce65c1d15f3b88e3a1096e1029ecac94e36
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a890.jpg)
+![](https://i.ormos.uk/29/69/296948aadc568e46916e70b8995ccf9bfea3f05004fc53b4d82742f044ec38c8.jpg)
 
 These players are in a position where they will make top 8 if they win their remaining two matches. The match-up is one of the defining ones in the format, Josh Rider is playing red-white control, and Dave Ball is playing mono-white control. It’s very difficult for the mono-white deck to beat the Astral Slide/Decree of Annihilation combo in game one.
 
@@ -52,7 +52,7 @@ These players are in a position where they will make top 8 if they win their rem
 
 Both players keep their initial hands. Josh made a second turn Lightning Rift, and as David is short on lands he is forced to cycle repeatedly and take damage from it. He had all four Exalted Angels in his hand, but couldn’t find even a fifth land. All he played was a Dawn Elemental and put Dragon Scales on it.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a891.jpg)
+![](https://i.ormos.uk/1e/d0/1ed025f43af47505267ad897b30bcda1c7b679eb25ab2162eaa16160a3d6220b.jpg)
 
 Josh played cautiously depite having a second Lightning Rift in hand as he didn’t want to get them destroyed by Akroma’s Vengeance. When Dave made a Silver Knight to go with the Elemental, it was Josh who had to cast Akroma’s Vengeance, with enough mana left over to drop an Astral Slide.
 
@@ -66,7 +66,7 @@ Josh Rider 1 – David Ball 0
 
 Unfortunately the English player had to take a triple mulligan. At least he had Silver Knights on both turns two and three. Josh made a Lightning Rift but it didn’t do anything as he had to cast Akroma’s Vengeance.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplon03/a892.jpg)
+![](https://i.ormos.uk/7a/c3/7ac3b09764eeafb9fd6bbb1506bd14a029cb3154ce2a8c848f7897195337453b.jpg)
 
 Dave made a Dawn Elemental and Rider held it off with an Exalted Angel, then cast Astral Slide. With a Slide in play Josh was able to start attacking with the Angel. Ball cast Wing Shards leaving Rider with only two mana untapped after saving the Angel, and his Vengance cleared the board.
 

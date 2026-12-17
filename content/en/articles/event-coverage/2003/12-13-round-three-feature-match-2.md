@@ -87,7 +87,7 @@ He Tinkered away one of his Moxes for [Gilded Lotus](https://web.archive.org/web
 
 Shick shuffled back his long ago Brainstorm cards with his Strand and played his fourth of the game and repeated the shuffling process with a Polluted Delta. He then Vindicated the Lotus and played a Seal of Cleansing. Shick looked coldly at his opponent and clearly felt in control of the game.
 
-![Tinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
+![Tinker](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)
 
 EDT paid no heed to the Seal and Tinkered his un-imprinted Mox away for another Lotus. Shick untapped and cast Deep Analysis and flashed it back to draw four new cards. He found Duress and promptly cast it. EDT cast Meditate in response and showed Shick two Diminishing Returns, Cunning Wish and Mind's Desire along with two lands. Shick had no other play and went right to his next turn and played another Deep Analysis. He sacrificed a Flooded Strand but could find no Islands or Plains left in his deck. He flashed back the Deep Analysis-he was at six from his fetchlands, painlands and flashbacks. He smoked the Lotus and sent back the turn.
 

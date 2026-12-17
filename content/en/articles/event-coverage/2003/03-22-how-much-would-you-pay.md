@@ -48,7 +48,7 @@ One of the things that makes Block Constructed so interesting is that every bloc
 
 In Block, those barriers are removed, and whole new vistas are opened. The key is to learn what rules govern the block, and take full advantage of them. In *Onslaught* Block, it's the complete lack of disruption. No reasonably priced countermagic, no Duress, no Stone Rain. If you have a plan, you'll be allowed to execute it. As a result, cards that cost more than you'd expect are seeing play, just because they perform necessary functions. Cost is much less of an issue. Here are some of the effects that players are willing to pay top dollar for.
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
 **Akroma's Vengeance**
 
@@ -80,7 +80,7 @@ Force Spike? Fresh out. Force Void on the other hand, that you can have in abund
 
 **Skirk Fire Marshal**
 
-![Skirk Fire Marshal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Fire+Marshal)
+![Skirk Fire Marshal](https://i.ormos.uk/fd/09/fd09f88f29bb7a8105b1f071053413f2ede054906c930d1326426367944d0fb3.jpg)
 
 Protection from Red? Oh, interested in the Goblin mirror-match, are you? Strange as may sound, the Swedes have all placed their stock in the five-mana ogre. With [Goblin Burrows](https://web.archive.org/web/20030322000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Burrows) he's an almost-unanswerable four or even six damage a turn. He can also play a mean defensive game. Activating his ability is not on the agenda.
 

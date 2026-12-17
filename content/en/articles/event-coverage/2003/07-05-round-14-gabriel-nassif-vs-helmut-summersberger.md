@@ -44,7 +44,7 @@ archive_source:
   sha256: bf1ae815a965ab32a64cbd55a2bac54906d059cbea34179fdd6148d94af63bb5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a876.jpg)
+![](https://i.ormos.uk/e2/b2/e2b2658709ffc55b2d44504d5ba18f584ec1130de6aaa985a81f9c99a463d477.jpg)
 
 This is the big round. Winner makes the Top 8, loser settles for the Top 16 and a bit of cash. The whole weekend boils down to the next two – or three – games for these two players.
 
@@ -76,7 +76,7 @@ Gabriel 1-0 Helmut.
 
 Helmut send his first hand back, and wasn't too happy about keeping the second one. Nassif was very tempted to keep his first hand as well. He only had one land but he had [Circle of Protection: Red](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red). He decided to mulligan and after peeking at the top of deck seemed quite pleased with his choice. His second hand wasn't bad either.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a878.jpg)
+![](https://i.ormos.uk/1b/24/1b24058c1212d13d999b080fe26fd64572479ae30623f6c6e789d5b8c77db3ea.jpg)
 
 [Llanowar Elves](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) entered the game and on the next turn gained an [Elephant Guide](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Guide). It attacked once alone and Summersberger played [Call of the Herd](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) to help them out. Meanwhile Nassif was playing lands, with the help of [Eternal Dragon](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon).
 
@@ -97,7 +97,7 @@ Helmut: "Perfect!"
 
 In came the turn one Elves, turn two Lavamancer. Nassif played [Circle of Protection: Red](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) after hesitating a bit. Four mana gave Helmut [Phantom Centaur](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur). [Chastise](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) took care of that on the next swing, leaving Gabriel at twenty-two.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a877.jpg)
+![](https://i.ormos.uk/f7/a0/f7a0fbe3956ebf7036c8d6ef786d3a571412249115e2eca672e7fb13a2221c64.jpg)
 
 Helmut played another Elves and attacked with it a couple of times. Nassif took his own sweet time and eventually fired [Duress](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) seeing only land and [Violent Eruption](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption). For once [Duress](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) was glad to meet Eruption: the [COP: Red](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=COP%3A+Red) too care of it.
 

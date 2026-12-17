@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Affinity is everywhere! Before Friday, the predictions poured in -- Affinity will be 60 percent, or 65 percent, no, make that 70 percent of the field. But as the day dawned and decklists were checked, a mere (myr?) 42 percent of the field played Affinity. Apparently that means 58 percent are running anti-Affinity or anti-anti-Affinity decks.
 
-![Rude Awakening](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rude+Awakening)
+![Rude Awakening](https://i.ormos.uk/06/40/064030e9dd249c7ee3535d47c50c02072ab4642267e82cb09ddf6c83477d5aa6.jpg)
 
 [Tooth and Nail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) splashing [Electrostatic Bolt](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt), green-red and Big Red filled out the next 35 percent of the field, with [Tooth and Nail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) wanting to get matchups versus any of the non-Affinity decks in the field because it struggles so much in every first game against Affinity.
 

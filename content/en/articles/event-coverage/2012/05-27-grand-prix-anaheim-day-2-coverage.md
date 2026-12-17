@@ -828,7 +828,7 @@ With no action from Kibler, Calcano was once more on the rise. Kibler managed to
 
 "Boom!" Kibler windmill slammed an [Avacyn's Pilgrim](https://web.archive.org/web/20120527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) onto the empty table, eliciting a laugh from the crowd. "Can you deal with that guy? I don't think you can deal with that guy."
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%2011%2C%20Brian%20Kibler.jpg)
+![](https://i.ormos.uk/86/87/86870f46560c6c6349eb65b2bde1ac7956ddbcf08b7d2f4eb634cd6368f29015.jpg)
 
 *Brian Kibler falls to Calcano*
 
@@ -1164,7 +1164,7 @@ Hristis 1, Koessel 0
 
 Both players kept, and Koessel led off with a Champion of the parish, while Hristis dug through a few cards with a [Faithless Looting](https://web.archive.org/web/20120527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting). Unfortunately there was no turn two play from Koessel.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%2013%2C%20Michael%20Hristis.jpg)
+![](https://i.ormos.uk/1b/1d/1b1dd3926699d0395982ed680c3b60880d45930f14aa825453f33a4368c3db7f.jpg)
 
 *Michael Hristis* 
 
@@ -1182,7 +1182,7 @@ Koessel played a second Paladin, followed by a [Fiend Hunter](https://web.archiv
 
 Koessel sent the team in and the board became a lot smaller for Hristis as he went to 14 life. But not for long, it seemed: Hristis had a [Blasphemous Act](https://web.archive.org/web/20120527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) for all of Koessel's pressure.
 
-![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpana12/Round%2013%2C%20Noah%20Koessel.jpg)
+![](https://i.ormos.uk/21/45/214552ea1a2b28bea66e28563f8f410f86b8f94de52a954bbfa7a18aef4ac707.jpg)
 
 *Noah Koessel* 
 

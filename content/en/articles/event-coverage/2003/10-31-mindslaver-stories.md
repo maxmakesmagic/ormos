@@ -44,7 +44,7 @@ archive_source:
   sha256: 2fd6f47369f2200118b8455fcde65b43c2a39788b8f8abc2dde3b28de5927240
 render_recovery: []
 ---
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 One of the more fun cards to come out of *Mirrodin* is the [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver), since not only does it let you do something that's never been done in **Magic** before, it also creates some hilarious stories. After every round you'll find players clumped together in groups, sharing some of the plays that they've forced their poor opponents to make. Below are some of the highlights that have made their way to me.
 
@@ -62,7 +62,7 @@ Osyp Lebedowicz [Mindslaver](https://web.archive.org/web/20031031000000/https://
 
 **Time To Give Up**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/989.jpg)
+![](https://i.ormos.uk/70/21/702176763f1efbf8b6d6dc94d6f2d472fb7bab628218c36c70cc1357dedbeeed.jpg)
 
 Adam Horvath used [Mindslaver](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) on an opponent who was playing White/Blue control. His opponent then pitched a [Plains](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) to [Abolish](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abolish) his own [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), cast [Opt](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt), chose not to take [Cunning Wish](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish), got [Brainstorm](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) instead, and cast it. The good cards left in the hand were put on top of the library, then a [Flooded Strand](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand) was played and sacrificed, shuffling them away. Adam failed to find a land, and when he used the last mana available to cast [Enlightened Tutor](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) intending to put a useless [Chrome Mox](https://web.archive.org/web/20031031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) or the like on top, his opponent gave up and scooped.
 

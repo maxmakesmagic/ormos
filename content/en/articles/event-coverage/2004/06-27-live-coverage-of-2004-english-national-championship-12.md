@@ -48,7 +48,7 @@ This matchup heavily favors the U/R [Obliterate](https://web.archive.org/web/200
 
 ### Game 1
 
-![Darksteel Gargoyle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Gargoyle)
+![Darksteel Gargoyle](https://i.ormos.uk/d0/2f/d02fa1d7969a5f2ec3c4b3e9c12b110f7aba10d12847aff8e8a87895eae3c3f8.jpg)
 
 Neil mulligans down to 6 and the game starts slowly with each spell by Neil getting countered by a string of [Condescend](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)s and Mana leaks. Chester tries to finish Neil off before get can get to eight Mana with a two point cycled Decree of Justice and an Eternal Dragon. Chester attacks for 5 but has no more spells and continues to play out land, not preparing for [Obliterate](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate). The last turn before Neil died he played a [Darksteel Gargoyle](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Gargoyle). Both players played nothing for a few turns and then Neil drew a 8th land and [Obliterate](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate)d. Chester drew plenty of land afterwards but still died in 6 turns to the 3/3
 

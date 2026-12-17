@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Manuel Bucher vs. Sebastien Roux
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/sf1_1.jpg)
+![](https://i.ormos.uk/b1/be/b1be2bbe34425b7ebbf0a8a9fcb8bf1f6a1ffe3173ab7ca05d8c87b78c85a4d9.jpg)
 
 The lone Swiss keeping the dream alive. He doesn't have a lot of public right now but that doesn't stop him from feeling happy about this matchup. Before the Top 8, Sebastien said he wasn't afraid of any of the decks... except Bucher's. Bucher said he would rather play with Roux than Roux's quarterfinals' opponent, Timo Groth. So things are not looking good for the French.
 
@@ -93,7 +93,7 @@ He settled on Troll Astetic. Another [Reap and Sow](https://web.archive.org/web/
 Manuel: "I think you will hate this card after this game."  
  Sebastien: "This is worst than a circus."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpzur04/sf1_2.jpg)
+![](https://i.ormos.uk/62/94/6294cd0c0c4883752fd3a45aeef925b8036484e6d708162afb6d5a0b693558ed.jpg)
 
 The French dropped [Eternal Witness](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) returning a [Forest](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). Again Bucher gave him no room to work with: he dropped and used [Mindslaver](https://web.archive.org/web/20040627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). When the dust cleared Roux had lost his whole team and missed another land drop.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 92985c46d6e9fe5b51330dd8c1f3876d566907f56eed6d8b4a55fa3ba32acd8e
 render_recovery: []
 ---
-Night and day. North and South. The dispositions of these two players could not be more different. American champion Antonino De Rosa came into the draft knowing the road Takuma Morofuji would walk down. Without exception, every Japanese draft put Morofuji into the omnipresent Boros aggro archetype. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/tf_derosamorofuji.jpg)*The two national champions sat with the team championship in the balance.*
+Night and day. North and South. The dispositions of these two players could not be more different. American champion Antonino De Rosa came into the draft knowing the road Takuma Morofuji would walk down. Without exception, every Japanese draft put Morofuji into the omnipresent Boros aggro archetype. ![](https://i.ormos.uk/c3/1d/c31d3326719cff8553a8660649e3399320aff7329dca0f792ff8ecca1e676f29.jpg)*The two national champions sat with the team championship in the balance.*
 
 With that in mind, De Rosa came to the table anticipating taking higher-toughness creatures. But the red cards just didn't come, and the Japanese monopolized pack after pack of solid picks. The consensus among the observers strongly favored Morofuji. Antonino was up against the wall. He didn't like his chances, but he knew his skill and Morofuji's inexperience could add up to bring home the bacon.
 
@@ -58,7 +58,7 @@ De Rosa 1, Morofuji 0
 
 While waiting for a camera to focus on the game, Takuma and Antonino tried to get to know each other. Morofuji confessed he didn't know a lot about the U.S., but he enjoyed American films. The two rocked in their seat, eager to start the next game. De Rosa kept jumping up to peek at the other tables. After 10 tedious minutes, play resumed as the broadcast spotlight came down on the national champions.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/tf_derosa.jpg)*It's no surprise, Antonino - Morofuji can play.*
+![](https://i.ormos.uk/d9/ca/d9cace5dc64d6b0e2fb5eeda92e981751ba48e80db97c9b06d7c60f3c588a40e.jpg)*It's no surprise, Antonino - Morofuji can play.*
 
 ### Game 2
 
@@ -82,7 +82,7 @@ Morofuji beamed with confidence. The results of this turn would determine the ma
 
 At that point, Morofuji made a critical error, tapping his [Viashino Fangtail](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail)s to ping De Rosa down to two instead of clearing away Antonino's [Sparkmage Apprentice](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice). De Rosa knew [Rally the Righteous](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Righteous) wasn't far behind. As a result, the [Sparkmage Apprentice](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice) was able to block one of the Rallied Fangtails. The [Sandsower](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsower) and [Sparkmage Apprentice](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice) died to the attacking Fangtails. Had Morofuji tapped both Fangtails to kill the 1/2 [Sparkmage Apprentice](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice), he would have been able to deal the necessary eight damage that turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/tf_japan.jpg)*Congratulations Japan, the 2005 World Team Champions!*
+![](https://i.ormos.uk/82/1d/821deb2e98ef3bf6e20c3a6e527dcd793616e5c64e0896e7de58b1d197eab607.jpg)*Congratulations Japan, the 2005 World Team Champions!*
 
 However, the subtlety was soon irrelevant. Antonino had a turn to find an answer, but it wasn't there on the top of his deck. Antonino offered the hand shake and the championship.
 

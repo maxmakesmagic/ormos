@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr1_1.jpg)
+![](https://i.ormos.uk/b9/0b/b90b21c5b3810f6a2201e1cff15d10236eead66f1b6e9ff3d84251f44a8761cf.jpg)
 
 When I sat down with Phoenix Foundation, the first thing I noticed was how excited Marco Blume was. While Kai Budde and Dirk Baberowski sat calmly on the other side of the table, Marco seemed like a kid in a candy store as he waited to open the Sealed Decks.
 
@@ -81,7 +81,7 @@ Phoenix Foundation were efficient, to say the least. They had almost finished th
 
 Even though Blume had taken the green white deck originally he now swapped it for Budde's red black deck. They felt that the A seat, Budde, would be more likely to play against black players than Blume in the B seat. Therefore, Phoenix Foundation would rather have the deck with two [Terror](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)s playing against a B seat player.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/dr1_2.jpg)
+![](https://i.ormos.uk/32/be/32bedf4c6691aa9cba50755a48218ba67456477f12025ed2d79e2ed3ff44ff3e.jpg)
 
 With the decks now being settled on Budde playing G/W, Blume with R/B, and Baberowski with Blue Affinity. the last thing the team worried about was how to balance their mana. Blume's deck looked like it would want to have double red on turn two for [Slith Firewalker](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker), and then lots of black mana for cards such as [Consume Spirit](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) and [Barter in Blood](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood). Baberowski had to manage five artifact lands, four colors of spells and [Spire Golem](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem). He ended up playing seven [Island](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, one [Forest](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and two [Swamp](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s to go along with his artifact lands. He could only cast the [Shrapnel Blast](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) with [Iron Myr](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) or [Pentad Prism](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism). Of course, had Budde not double-checked Baberowski's registration list, Baberowski wouldn't have been playing with any artifact lands at all. Good teamwork isn't just about playing well.
 

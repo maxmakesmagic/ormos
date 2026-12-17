@@ -55,7 +55,7 @@ Melbourne's Wilfy Horig was the last undefeated player at the end of day one. Fo
 
 "I've done infinite M12 drafts," the 16 year old stated with a shrug. "I never really did very many M11 drafts – just Nationals last year, and that was it. I didn't really like the format all that much, so I didn't draft it on Magic: Online at all."
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/02_r9_horig.jpg"></div>&#10;&#10;			<div><i>Wilfy Horig is out in front this weekend.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/19/02/1902f01ac87e2776f92c60de64d329f7ab4b6558cc05dcc97c422bd399e9c6b4.jpg"></div>&#10;&#10;			<div><i>Wilfy Horig is out in front this weekend.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 I asked if the format felt very different to M11, despite his lack of experience with last year's set. "This Is way faster, definitely. Like, Zendikar fast. I also don't like Green in M12. Their best 2-drop is a 3/2, so it just trades with everyone else's 2-drops, and the rest of their cards are 5 mana 4/4's. The other colors have real cards. I don't think I've even played a Forest in this format yet, and I'm happy about that."
 

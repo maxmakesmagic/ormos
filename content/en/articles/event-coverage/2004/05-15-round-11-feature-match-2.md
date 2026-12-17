@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## Ben Rubin vs. Antonino De Rosa
 
-![Ben Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm22_1.jpg)
+![Ben Rubin](https://i.ormos.uk/f3/e0/f3e050983722aa046e3f0b2ddb8b6c104f38380e81174397538539735788aa6d.jpg)
 
 Believe it or not, an American has not made the finals of an individual Limited Pro Tour since Alan Comer did it in Barcelona during the 2000-2001 season. American Magic seems to be losing ground to Europe and Japan with every passing event, but Ben Rubin and Antonino De Rosa are two players still holding up the banner. They're both in position to play tomorrow, but a win here is going to be very important.
 
@@ -86,7 +86,7 @@ Rubin had a first turn Acolyte, and when it attacked De Rosa cast [Raise the Ala
 
 De Rosa played a second [Hematite Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem), and it became apparent that if Ben was going to win, it was probably going to have to be off his [Wizard Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) and the Gauntlets. [Awe Strike](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike) set back the Replica clock to buy De Rosa some time, and he played [Mindslaver](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver). Rubin sent the Replica and Wagon with the Gauntlets in for an attack.
 
-![Antonino De Rosa](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm22_2.jpg)
+![Antonino De Rosa](https://i.ormos.uk/48/bd/48bdc63719fb7ef36b9169be284cf6738bb49f252cf08a54f56bed3f5cd65077.jpg)
 
 De Rosa- "If you had [Predator's Strike](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike), I think you would have attacked with everything."
 

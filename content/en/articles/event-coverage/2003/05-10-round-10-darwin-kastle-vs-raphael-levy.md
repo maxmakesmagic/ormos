@@ -44,7 +44,7 @@ archive_source:
   sha256: e73bc95bc36fb569acaebc2189469a2ec39696772127569ae4e4d67e16ec0acc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a831.jpg)
+![](https://i.ormos.uk/09/45/094581fde24baf938316dcc3b0dce0a2ec72ef42f4e9e65c1cc0e5c9ff36a607.jpg)
 
 Both players face a very slim chance for Day 3 at 5-3-1 but for the most part these two PT circuit mainstays are playing for pride, PT Points and a reasonable shot at some cash to offset exorbitant travel costs. A loss should knock the loser out of range of a 4-digit money finish. Darwin Kastle is playing a B/W cleric deck with a few zombies and soldiers thrown in for good measure. The highlights of his deck are three [Vile Deacon](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Deacon)s. Raphael Levy's deck is all about the [Lightning Rift](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift). His deck cannot possibly lose if he gets an early Rift but he has trouble without it.
 
@@ -56,7 +56,7 @@ Kastle drew the land he wanted last turn and played the [Daunting Defender](http
 
 Levy was clearly disappointed with his deck when he had to make the anti-classic play of "[Avarax](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarax)...go." Kastle was undeterred; he played a [Daru Healer](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Healer) face-up and sent his deacon in to drop Levy to 6. Levy was searching for answers and cycled twice during his main phase but had nothing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a833.jpg)
+![](https://i.ormos.uk/32/7c/327cc8f1488953e7828348cd5208a4ced1276979d995a5327755dc81c614adfd.jpg)
 
 Kastle played a morph but Levy flipped up a [Voidmage Apprentice](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Apprentice) to counter the [Wingbeat Warrior](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingbeat+Warrior) from sneaking into play. The Deacon and the Defender swung in and the Apprentice took one for the team and Levy was cling by his fingernails at 3 life. He played a morph and a [Flamewave Invoker](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewave+Invoker) and sullenly passed back the turn.
 
@@ -80,7 +80,7 @@ It should be noted that although it probably didn't matter, Kastle neglected to 
 
 Kastle – 1 Levy – 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a832.jpg)
+![](https://i.ormos.uk/24/49/2449deec8b781d790c398544ec0008e91388e7bc65b4527fbd7734ef6d423a9f.jpg)
 
 Once again the Frenchman asked a judge to watch Kastle for stalling as the YMGer dallied with the idea of bringing in an [Astral Slide](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) and 5 or 6 cyclers. Kastle decided to keep his deck as was and the rubber game was on.
 

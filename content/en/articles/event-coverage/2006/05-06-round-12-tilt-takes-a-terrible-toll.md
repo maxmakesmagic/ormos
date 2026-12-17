@@ -44,7 +44,7 @@ archive_source:
   sha256: 412fbe193e25ed0e51ee9bb5d203973526f4d41e5065709e6d883a84a1f3261f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/crosby.jpg)*Joseph Crosby was still shaking off a mistake from Round 12*
+![](https://i.ormos.uk/fd/10/fd102233d53e6bbb499c5e63426dd60f19b525129aaafba84e5a5e5ebcefbe07.jpg)*Joseph Crosby was still shaking off a mistake from Round 12*
 
 As we finish up the last round of this second-to-last draft, Rasmus Sibast is back on top at 11-1. Joseph Crosby, at 10-1-1, is coming off a disappointing draw with Olivier Ruel where he feels he simply through the win away on a blunder. Had he played it right, he felt he would have won the match rather than drawing, something that's clearly still bothering him as he comes into the round. Sibast, on the other hand, just put another win away after registering his first loss in Round 10. With just three more rounds after this one, a win here would put him in a dominating position for Top 8.
 
@@ -63,7 +63,7 @@ Sibrast untapped, looking a bit surprised. "You're at 8 right?" Crosby saw his m
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/sibast.jpg)*Nothing wrong with free wins!*
+![](https://i.ormos.uk/c4/20/c420db5fe2f5c8efcdf8888ea6a9ed324b36899d3b8bdb081bc3ab20dcfebd9f.jpg)*Nothing wrong with free wins!*
 
 This one went much like the first, with both players throwing out creatures, taking turns exchanging blows as life totals dropped rapidly. Here's how the first five turns went, just focusing on the creatures summoned, since attacking should be obvious for this one.
 

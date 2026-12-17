@@ -44,7 +44,7 @@ archive_source:
   sha256: 27d51fe29473bab328d1388f7d0eee8113fd6686f0ce0bf83f2c6a8adf0e9f53
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a887.jpg)
+![](https://i.ormos.uk/6e/f2/6ef2585334944a3e6edf5994a06759cc1cf43e75fc16576982f3e484ab0b909e.jpg)
 
 It's nice to see that Magic players don't forget their loved ones in their moments of success. As Borut sat down for his first Featured Match ever he didn't forget to send a "Hello" to his mum.
 
@@ -68,7 +68,7 @@ A second [Forest](https://web.archive.org/web/20030705000000/https://gatherer.wi
 
 Bu that gave Wolfgang Eder the opening he needed. He played a second [Patriarch's Bidding](https://web.archive.org/web/20030705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) and the Warchief powered in just enough damage to finish the game before the Angel could help the stunned Todorovic out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a888.jpg)
+![](https://i.ormos.uk/fa/35/fa350e16ea1ea4846d0bb1bef058124a285692a0360f15e95120925550f5245d.jpg)
 
 Maybe he was nervous about his first Featured Match but Borut forgot to name Beast when Eder played Bidding. That would have returned his cycled Tusker to help block the incoming horde.
 

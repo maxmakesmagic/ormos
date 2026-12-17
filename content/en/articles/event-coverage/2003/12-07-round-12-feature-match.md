@@ -44,7 +44,7 @@ archive_source:
   sha256: 46a95c9b0bbf9177d9c0341267342b714ebae7f8852fd35324c17d149b99f331
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm122_1.jpg)
+![](https://i.ormos.uk/e4/29/e429a645452ea60a6c6b34ab38cd90c09f7cb390df946969a4b6d4608d2fbdcf.jpg)
 
 Previously we covered the draft of the second pod and it was predicted that local amateur Hannes Scholz would 3-0 his draft with his affinity deck. So far he's been confirming the facts, having won both of his matches. His opponent, Michal Drahokoupil left the draft table with a less spectacular green-black-red deck, and few expected him to be playing for the victory in the draft, but it has served him well, since it has shortened the distance to the Top 8.
 
@@ -52,7 +52,7 @@ Previously we covered the draft of the second pod and it was predicted that loca
 
 Hannes choose to play first, and he sure did it in style. On his 3rd turn he tapped his [Ancient Den](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den), [Seat of the Synod](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod), [Gold Myr](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) and [Island](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) to play a [Myr Enforcer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). Michal just lays his land number three and passes. Hannes attacks with his Myr Enforcer and Gold Myr and plays another affinity creature, [Somber Hoverguard](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard). Michal finally made his first move with a [Moriok Scavenger](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moriok+Scavenger) returning nothing.
 
-![Seat of the Synod](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
+![Seat of the Synod](https://i.ormos.uk/b0/db/b0dbe43ca67f1429e4c83e769832f1b1c3c681c89fd289e07c7e61f37f50685c.jpg)
 
 The Enforcer and the Hoverguard attacked and left Michal at a precarious 8 after just a few rounds. Michal, just untaped and passed the turn. He really needed a trick to continue the game for a bit longer. Hannes had to attack and after blockers, a [Predator's Strike](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike) and a [Terror](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) on the Hoverguard left Hannes with nothing but lands and Myrs. 
 

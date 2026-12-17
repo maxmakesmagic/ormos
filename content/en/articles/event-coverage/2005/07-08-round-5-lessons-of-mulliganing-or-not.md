@@ -44,7 +44,7 @@ archive_source:
   sha256: 3460c4dee57eb552fdc741e5e7e5362014b286d7d69b0f2b8d10ce341bc8ed6a
 render_recovery: []
 ---
-Invitational winner Terry Soh sat down to watch the feature match from the sidelines alongside some of the game's biggest names. Like Osyp Lebedowicz and Anton Jonsson, Terry had taken a third loss and was effectively eliminated from making Day Two. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm5_derosa_postlethewait.jpg)*Disgruntled railbirds perch above Postlethwait, left, and DeRosa.*
+Invitational winner Terry Soh sat down to watch the feature match from the sidelines alongside some of the game's biggest names. Like Osyp Lebedowicz and Anton Jonsson, Terry had taken a third loss and was effectively eliminated from making Day Two. ![](https://i.ormos.uk/c0/b4/c0b42027f3f1f1fb657a376323ea450294f24439a9143e4f0c826789a79f652e.jpg)*Disgruntled railbirds perch above Postlethwait, left, and DeRosa.*
 
 "Terry, don't you know you can't Day Two a tournament after winning the Invitational? You should have gone to a GP first or something," Osyp chided the Malaysian player.
 
@@ -60,7 +60,7 @@ This game started off very slowly with both players trading Shinen of Star's Lig
 
 [Split-Tail Miko](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko) took most of the wind out of the Genju's sails and Billy's [Mothrider Samurai](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothrider+Samurai) was sidelined with [Cage of Hands](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands), leaving him with the Genju and [Shimmering Glasskite](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite) to race against the [Devouring Greed](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed) he knew DeRosa was holding.
 
-![Devouring Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
+![Devouring Greed](https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg)
 
 [Silverstorm Samurai](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silverstorm+Samurai) ambushed a [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dreamcatcher) but Billy cashed it in with [Hundred-Talon Strike](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Strike) on an unblocked flier. DeRosa cracked back with [Harsh Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harsh+Deceiver) and the Samurai. Plow through Reito dropped Billy down to nine. When DeRosa played [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver), Billy sighed and said, "[Devouring Greed](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed)."
 
@@ -74,7 +74,7 @@ DeRosa played [Genju of the Fields](https://web.archive.org/web/20050708000000/h
 
 Finally he sent in just the Samurai and the Genju. Billy double-blocked the Samurai and put the [Innocence Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocence+Kami) in the way of the land. DeRosa saved his Samurai with his healer and Billy lost his Glasskite.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm5_postlethewait.jpg)*Billy tried to delay the inevitable.*
+![](https://i.ormos.uk/81/21/81218e3a8ebfb5792f3973b0ecaf4a67b351f2108db3a2ef8c0be86a74a465f8.jpg)*Billy tried to delay the inevitable.*
 
 Billy could not muster an attack and fortified with Tori Watchward. When DeRosa announced his own attack he also backed down from a confrontation after Billy tapped his Miko.
 
@@ -98,7 +98,7 @@ Billy narrowed his eyes but let it slide - he shouldn't have, though. DeRosa cou
 
 Billy added [Kitsune Loreweaver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Loreweaver) and [Genju of the Falls](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls). DeRosa sat back on his Genju next turn and animated to block Billy's two ground creatures. Billy basically sealed the game with a [Consuming Vortex](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) that served as a one-two punch of land destruction and enchantment removal.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm5_derosa.jpg)*Antonino kept an eye on the rail.*
+![](https://i.ormos.uk/20/69/2069f826870fa5656464c8230cd077bc357e453cc0ba6dc096060811d8b66626.jpg)*Antonino kept an eye on the rail.*
 
 DeRosa started to climb back in but he could not overcome the fast start from Billy, who topped out with an [Innocence Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocence+Kami). Billy attacked with everything and used Hundred-Talon strike to untap his [Innocence Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocence+Kami) and lock down a potential blocker.
 

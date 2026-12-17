@@ -44,7 +44,7 @@ archive_source:
   sha256: 63eabe41c148a94142ec0bc0ca86b93f16c9c542341992fcabf2e03e6db19594
 render_recovery: []
 ---
-![Tony Gregg](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm8_1.jpg)
+![Tony Gregg](https://i.ormos.uk/16/ba/16ba9d32721cfe952e328f865a2b6c04b13d5450e49f5ec9d5b0c879076dd2bb.jpg)
 
 Tony Gregg is a seventeen-year old Regionals qualifier from Maryland. He's known as a solid PTQ player in the area who frequently top 8s Limited events. This is his second U.S. Nationals. Gabe Walls, on the other hand, was a member of the 2003 U.S. National team, and went on a 6-0 run after losing round 1 yesterday. His friends describe him as "a buffoon… but a threat."
 
@@ -66,7 +66,7 @@ Walls 1 - Gregg 0
 
 Turn 2 [Cranial Plating](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) from Tony was quickly nullified by Gabe's [Stasis Cocoon](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis+Cocoon). Tony cast an ominous [Fleshgrafter](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshgrafter) and [Battered Golem](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battered+Golem), but remained stuck at three land for a couple of turns. On Gabe's side, he built a small army of weenies in [Drill-Skimmer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drill-Skimmer) and [Vulshok Sorcerer](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Sorcerer), but the Skimmer transformed into much more of a flying pest when equipped with [Empyrial Plate](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Plate). [Thermal Navigator](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Navigator) again hit the board from Tony's side, at least giving him a blocker for the 6/5 flier, but he instead chose to take the damage, dropping him to five.
 
-![Gabe Walls](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm8_2.jpg)
+![Gabe Walls](https://i.ormos.uk/3a/10/3a1043db18a72e7adb1caff8350dd53dd8ecfd4ff3bd70ac4a9fe99ce63a6311.jpg)
 
 Gabe followed with a [Myr Quadropod](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Quadropod), making his Skimmer untargetable, as Tony made the mistake of not untapping his [Battered Golem](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battered+Golem) when the 1/4 entered play, since the triggered untapping ability is a "may" affect. It wasn't crucial, however, as Gregg untapped it himself with an [Arcbound Bruiser](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Bruiser), and sacrificed it during Gabe's next attack to give the counters to his [Thermal Navigator](https://web.archive.org/web/20040619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermal+Navigator) and trade with the Skimmer.
 

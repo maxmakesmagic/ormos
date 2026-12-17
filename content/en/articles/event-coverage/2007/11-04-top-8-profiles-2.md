@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/99/68/99686fa08b6353ff15f73d3bb308b7adc34a8255482cba3224bf324f0e0393fa.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkra07/olivier_ruel.jpg)
+![](https://i.ormos.uk/b9/2f/b92f43e1e88121034ea411f31c754cf6f915d175ad9496f853974c2c135ae2e9.jpg)
 
 ### Robert Jacko
 

@@ -121,7 +121,7 @@ In Round 6, Eugene proved that he's the best possible player for this deck. In a
 </div>
 </section>
 
-![Stone Rain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Rain)
+![Stone Rain](https://i.ormos.uk/2c/c7/2cc760f259a60b408d21b0cf9ba2ad8d65bb9b79468f0609d2222ea7cfc57d57.jpg)
 
 Control doesn't always have to be blue and white, though. Chris Fuller is playing a mono-red control deck that makes full use of all the elements of control. Chris (no relation to the infamous Ryan Fuller) said that he got the idea for his unique deck from Alex Shvartsman's Bad Form deck that he played in a PTQ for New Orleans.
 
@@ -266,7 +266,7 @@ Richard Hoaen won a trial with his U/G madness deck and liked it so much that he
 </div>
 </section>
 
-![Braids, Cabal Minion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids%2C+Cabal+Minion)
+![Braids, Cabal Minion](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 Phil Leggate is playing a mono-black deck today, but instead of playing with Zombies, he's going with [Braids](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids). "Zombies are weak against Wake," Leggate said. "They do have [Unholy Grotto](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Grotto)s, but no consistent pressure. [Wrath of God](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) spells game over." He built this version of the deck with assistance from Warren Marsh and Shawn Roush, and it was originally built to beat Blue-Green and Wake.
 
@@ -328,7 +328,7 @@ Despite a few losses today, Leggate still holds his high opinion of this deck. "
 </div>
 </section>
 
-![Natural Affinity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Natural+Affinity)
+![Natural Affinity](https://i.ormos.uk/8c/94/8c948a80161fd87b9fea5147a3abdc64711631ac7d36271f3c471c8c19bb996a.jpg)
 
 Gabriel Nassif is a quiet Frenchman playing a G/W beatdown deck that he built during the car ride down here to Atlanta. "I got the idea for this deck from Peter Szigeti!" he chuckled. He doesn't yet know if the [Savannah Lions](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) are good, but they seem to be working out for the other players in the tournament. Other than that, it's a bunch of strong and cheap green and white creatures, backed up with [Glory](https://web.archive.org/web/20030831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory) in the graveyard.
 

@@ -106,7 +106,7 @@ With each game, minor sideboarding changes occurred, along with big sides in and
 
 ### Game 4
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/QF_Kurihara.jpg)*'Hmmmmm…'*
+![](https://i.ormos.uk/24/ba/24ba01e16328f020a9806c76abd7082db324ecbc858fc6b2dd7f092d3dd11410.jpg)*'Hmmmmm…'*
 
 Again Tormos had a mulligan on the play, rolling his eyes both at the quality of his opening sevens and at the match-up. Before Shingo had arrived for the match, he had said his deck should have a very good match-up against a lot of red decks. The same could not really be said of this pseudo-mirror. He then had to go down to just 5.
 

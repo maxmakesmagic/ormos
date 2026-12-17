@@ -48,7 +48,7 @@ Walking through the rows of tables during the draft rounds on Saturday, one thin
 
 General consensus on the floor was that aggression was the way to go, though. "You need to be aggressive!" was the most echoed statement. Even [Tormented Soul](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Soul) saw plenty of play, becoming a player's favorite among those who championed the aggro plan.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/dt_emanuel_sutor.JPG"></div>&#10;&#10;			<div><i>Emanuel Sutor</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/33/62/336212b791afecfdb6073d1f70c8e3d4c29143a7968895994e8269108564949b.jpg"></div>&#10;&#10;			<div><i>Emanuel Sutor</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 "The mana curve is infinitely important", explained Tai Scharfe, who was one of the many behind the aggressive strategy. Small, fast creatures with evasion, preferrably in red combined with white or black, make the backbone of these decks. Scharfe, for example, had managed to draft a mono-black deck, even, "which is always a 2-1 deck".
 
@@ -56,7 +56,7 @@ To his point, he played just four cards above a casting cost of three, leaving [
 
 Any bomb would have to have a significant impact on the board to even get played in one of these decks. Laying down business every turn from turn 2 to turn 5 was paramount to most players. Cards like the highly valued [Goblin Fireslinger](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) and especially the bloodthirst beaters in *M12* were high on player's pick orders. "I'm happy if I have a deck with Bloodthirst, [Fiery Hellhound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Hellhound) and [Fling](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)", said Florian Pils, who ran a mana curve that had just three creatures at four mana and everything else below that.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/dt_kai_budde.JPG"></div>&#10;&#10;			<div><i>Kai Budde</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/15/0a/150a26260ad02584b49000b32d6f479816b81539a3baef70ad3fca306310c4d9.jpg"></div>&#10;&#10;			<div><i>Kai Budde</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 But not everyone can draft such a deck at his draft table. There is not enough aggression to go around for everybody, so some players either had to settle for second best – cumbersome green-based decks – or an entirely different strategy.
 

@@ -54,7 +54,7 @@ Ogreenc is playing a blue-green deck that tries to win with evasive enchanted cr
 
 Lax had to send back his opening seven, and as he shuffled up a new six he said wistfully "Take me home, [Bronze Sable](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Sable)." Ogreenc got on the board first with [Sedge Scorpion](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sedge+Scorpion) and [Agent of Horizons](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Horizons). Lax played out [Nessian Courser](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser) but declined to block when Ogreenc attacked with both his creatures. Ogreenc made it six damage with [Feral Invocation](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Invocation), leaving Lax at twelve.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/finals_lax.jpg)
+![](https://i.ormos.uk/00/9f/009fdbe38c3472edebd98fa482589fa19416bf2a89b57d9b56d46e683c69bf5c.jpg)
 
 *Ari Lax*
 
@@ -66,7 +66,7 @@ Ogreenc 1 - Lax 0
 
 Now it was Ogreenc's turn to start with six cards. Lax opened with [Tormented Hero](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero) and it got in for four damage while the two played lands. Ogreenc summoned [Opaline Unicorn](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opaline+Unicorn), but Lax was ready with [Artisan's Sorrow](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artisan%27s+Sorrow). Ogreenc played his fourth land but still made no play. Tentatively, Lax put out his [Nessian Asp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Asp), and it resolved.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/finals_ogreenc.jpg)
+![](https://i.ormos.uk/59/1e/591e35735bbd407b4805e4fc1be2112bcc0e7192e658b9ddc8a5070304cf735c.jpg)
 
 *Greg Ogreenc*
 

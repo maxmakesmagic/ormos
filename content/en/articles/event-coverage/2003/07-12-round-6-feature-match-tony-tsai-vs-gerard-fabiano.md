@@ -44,7 +44,7 @@ archive_source:
   sha256: b4c981ab43fb08521482de24a68a4aff3dbcc8e6771d3ba48dbb6f67912ba4b8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a965.jpg)
+![](https://i.ormos.uk/87/ea/87ea6bd197a4c5598d876125d860e685ff1f5ea15191a1acc2288472fedc271d.jpg)
 
 This round saw the ever-loving blue-eyed Gerard Fabiano facing down Tony “The Shark” Tsai. Both were in a chatty mood, probably a result of their 5-0 records. Tsai was with red-white “Slide”, though he’s only running two copies of the eponymous enchantment. Fabiano is with Goblins. To start the match up, Tournament Organizer Mike “The Big Gups” Guptil swung by and told the competitors that they would have to roar every time they sent a creature into the Red Zone. It was not greeted by great yelps of enthusiasm.
 
@@ -72,7 +72,7 @@ With those shenanigans out of the way, it was back to business. Tsai made an Ang
 
 “I think I’m gonna show my hand to this guy, afterwards he can tell me if I made the right play.” – Gerard Fabiano
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a969.jpg)
+![](https://i.ormos.uk/18/00/1800bdad87e784240bfebef1e72589e277a551fa3a63ac90d32722766dffb798.jpg)
 
 He summoned a Clickslither and bashed. Tsai blocked, and Fabiano was happy to eat the Warchief to kill the Angel. Unfortunately for him, Tsai had a second. Fabiano drew and showed him three Shocks. Tsai had still more gas, this time Eternal Dragon. That stopped Fabiano’s attack. They waited a turn. Fabiano found a Siege-Gang Commander and played it.
 

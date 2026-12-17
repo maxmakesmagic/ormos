@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm13)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm13)
 
   
 [Matthias Hunt  
@@ -74,7 +74,7 @@ Anton Jonsson
 Bram Snepvangers  
 (Death Cloud) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
 
   
 [Louis Scott-Vargas Denmark  
@@ -87,7 +87,7 @@ This was set to be a knock-down, drag-out brawl as these two giants of European 
 
 Snepvangers, sporting the Hall of Fame ring he got a couple of years ago, earned his spot in the Hall thanks to his relentlessly consistent play. It didn't matter what event you were at. If he was in the tournament, he was always somewhere near the top. While the major hallmark wins eluded him for the most part, showing the level of consistency that he did over his long career is something of a statistical improbability. After all, high-level competitive *Magic* can be, shall we say difficult?
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/r14_snepvangers.jpg)
+![](https://i.ormos.uk/ad/12/ad12c3ab4590b06f65e9ffe46c748f18a6bf895265beaa3073ef8021e0e01321.jpg)
 
 *Bram Snepvangers shows off his Hall of Fame ring.*
 

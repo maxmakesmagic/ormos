@@ -56,7 +56,7 @@ Denniz Rachid is pretty close to the top of the list of "Names You Don't Know Bu
 
 Jurkovic had a pretty solid year himself, placing 11th at Pro Tour *Avacyn Restored*. The former Slovak National Champion and 2010 Team World Champion is always a threat to break through. And at 2-0 with a very strong Simic deck, Jurkovic is primed for a run this weekend in Montreal.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r3_jurkovic_v_rachid.jpg)  
+![](https://i.ormos.uk/0c/09/0c092549e9f183bb2e24e77e6186e217b732103db88b1599c40c9dfb32068307.jpg)  
 *Two platinum-level pro players from Europe go head-to-head to see who will emerge from the first *Gatecrash* Booster Draft unscathed.* 
 
 Rachid, on the other hand, while 2-0, was not fond of his Naya-flavored deck. He had a few cards that could steal games, but had mostly chalked up his two wins so far to drawing those cards at the right time. He felt he'd need a little bit more luck to squeak through the first draft unscathed.
@@ -77,7 +77,7 @@ Rachid tried to play catch-up with a [Warmind Infantry](https://web.archive.org/
 
 Rachid played the "double strike guy" the following turn, but was already down to 8 life and appeared unable to stop Jurkovic's evasive Simic squad.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r3_jurkovic.jpg)
+![](https://i.ormos.uk/0b/38/0b38147ef689314b24b7b42377be213cfb6ee976f9442d3a3ea6886b7777b07a.jpg)
 
 *Jurkovic's evasive creatures keep the pressure on.* 
 
@@ -101,7 +101,7 @@ Naturally, that sounds like a job for... [Zarichi Tiger](https://web.archive.org
 
 "Do you like my deck?" Rachid said, with a hint of sarcasm.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptgtc13/r3_rachid.jpg)  
+![](https://i.ormos.uk/ea/23/ea23c73aad7d7f85283fab55610c88a6285ad934df31e1b58b46d2e4204d9db2.jpg)  
 *Rachid shows off the big hits of his draft deck, such as...[Zarichi Tiger](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zarichi+Tiger)?* 
 
 But Rachid wasn't done. He started flooding the board himself, as [Wojek Halberdiers](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Halberdiers) and a 3/3 [Miming Slime](https://web.archive.org/web/20130216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Miming+Slime) token continued to complicate the board position.

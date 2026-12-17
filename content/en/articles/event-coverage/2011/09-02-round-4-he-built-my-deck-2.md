@@ -59,7 +59,7 @@ One couldn't be faulted for looking at the Round 4 feature match and wondering i
 
 Pikula opened on a [Preordain](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), and the play was matched first by his opponent, then by Chris again on the second turn. The East Coast stars were frantically digging to the relevant portions of their combo decks: lots of red mana and a storm spell. After they had finished casting [Preordain](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)s, both Pikula and Mowshowitz switched to [Ponder](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s, slowly building to the critical turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm4_mowshowitz_pikula.jpg)
+![](https://i.ormos.uk/3d/ad/3dad4f0c20923a721526cb287b3487a30b471f5a9446a4bd2860374e857d12e9.jpg)
 
 *Zvi Mowshowitz and Chris Pikula are familiar with one another, and with the lights of the feature match arena.*
 
@@ -75,7 +75,7 @@ Mowshowitz 1, Pikula 0
 
 The second game started off with bad news for Pikula, who had to take a mulligan and had no first-turn cantrip. His opponent didn't help matters, opening on [Serum Visions](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) to dig once again for the combo pieces in a race to see who would reach critical mass first. Down on cards, Chris cast a [Gitaxian Probe](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to try to catch up, seeing his opponent had kept a one-land hand. "I'm on a four-outer," Zvi said with a smile.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm4_pikula.jpg)
+![](https://i.ormos.uk/f9/fd/f9fd7743c4ce2661bdc56482947a98cd1ac86cc2c122cfbc46a1187abf871985.jpg)
 
 *Pikula surveys the scene.*
 
@@ -97,7 +97,7 @@ The pace of early cantrips stayed steady in the final game, Zvi opening on [Preo
 
 Chris cast a surprise on his second turn: [Kiln Fiend](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend). The sideboard tech meant he could possibly go off on his third turn, but did his opponent have a means of dealing with the 1/2? Pikula risked it by beginning to go through the motions of comboing. [Rite of Flame](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame) allowed him to cast [Manamorphose](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) and pumped the Fiend to 7/2. A [Ponder](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) made the Fiend 10/2, but Chris agonized over what to do with the top three cards of his deck. After shuffling them in, he drew a replacement copy of [Ponder](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) then went back into deep thought. With cantrips and Rituals in his hand alongside [Grapeshot](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot), it seemed certain the man behind [Meddling Mage](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) was going to finish going off. But to the surprise of everyone, he attacked with [Kiln Fiend](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) instead and passed the turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm4_mowshowitz.jpg)
+![](https://i.ormos.uk/cc/5c/cc5c1f4e3bc3c8c5c40dd75ada5bce6333d3954f5110da225398bc607b7df2be.jpg)
 
 *Zvi gives nothing away.*
 

@@ -56,7 +56,7 @@ We were asked a very good question on CoveritLive that we felt needed some addre
 
 From Ian - @Nate: Could you inquire whether or not the players felt more inclined to play a 'safe' deck in Modern?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/playerspan.jpg)
+![](https://i.ormos.uk/51/ae/51ae6c204c02e052ef1fbe92c5490af3505398b5d96aaa6cc598f20bde514cb2.jpg)
 
 *When you know your opponents well and you know what they want to play, and your Modern deck choice determines a good portion of your success for the weekend, the safe choice ends up being the correct one.* 
 
@@ -68,7 +68,7 @@ Martin Juza, who prepared for this tournament with Shuhei Nakamura and Yuuya Wat
 
 Juza and the Japanese used their knowledge of the players in the field in one way, and Tzu-Ching Kuo used it in another way, in one of the more insightful responses I got to this question. Expecting everyone in the field to be playing decks that relied heavily on using their superior skill to make the best of every decision, as you do when there are sixteen of the best players in the game under one roof, Kuo decided that the more important skill wasn't the plays made in each game. It was the ones made before the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/kuo_safe.jpg)
+![](https://i.ormos.uk/66/2d/662d06c72dcac1250a0a765aa47f21864c0b146ad8f5dcd118e73e35c57379bb.jpg)
 
 *For Tzu-Ching Kuo, the safe decision wasn't in playing a deck that was difficult, but rather playing a deck that will fare well against a field where you know their deck preferences. The hard decision is made before you sit down for your game.* 
 

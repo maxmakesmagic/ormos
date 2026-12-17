@@ -44,7 +44,7 @@ archive_source:
   sha256: 3d629f3b370e7a84295bbeb2d0c7af0c77e20a82db35edebc93b08b766da5523
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpboc04/feat2_1.jpg)
+![](https://i.ormos.uk/ee/3d/ee3d67026ff9170f523f35995e103aee41908f843cea5636921d425beb0265ad.jpg)
 
 Scanning the team list reveals few surprises. German team, German team, French team, Dutch team, German team, New Zealand team, German team…
 

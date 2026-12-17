@@ -63,7 +63,7 @@ Two days of fighting behind them, one more to go. The players in the *Magic Onli
 
 It has been quite the showing for the MOCS players this weekend. Representing 12 out of the over 300 players making up the Worlds field, there were five MOCS players left in contention for Top 8 with two rounds to play. Considering that there were only 20 players in contention at that point, five percent of the total field made up twenty-five percent of the contenders. Insane.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocsday3_1.jpg)
+![](https://i.ormos.uk/8d/60/8d60074318532a6d17d30f5165dde60393c6fdc02071b944f08f6827318124be.jpg)
 
 *Day Three, Modern Constructed. It's still undecided on who will be playing in the finals. Which one of these players will finish on top?* 
 
@@ -105,7 +105,7 @@ With these results in, it was impossible for anyone to overtake the leaders, Rei
 
 You didn't think it was over, did you? Third and fourth places still get a substantial prize, and there was still much contention for them. Ultimately, the surprise of the tournament came when Andrew Cuneo stormed (well not "storm"ed) back from a 1-3 performance to go 4-0 in the Modern portion of the event, which was enough to catapult him into third place. The fourth place slot went to none other than David Caplan, who managed to take his final match against Soewnada's Twin deck to secure fourth place. An unfortunate turn of events for Brandon Burton, who lost to perfect draws from Soewnada in the previous round and again to Yoshidora's Storm deck in the final round to fall just short, sealing things for Caplan.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocsday3_2.jpg)
+![](https://i.ormos.uk/0f/ab/0fabaed3dadd5c2343621a4e3ea298866f017b7c5e9ea4ddce4af081a7241aff.jpg)
 
 *David Caplan not only finished in fourth of the *Magic Online* Championship, but also earned himself a Top 8 in the main event!"* 
 

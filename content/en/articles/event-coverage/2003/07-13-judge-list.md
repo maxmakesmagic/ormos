@@ -44,6 +44,6 @@ archive_source:
   sha256: 2c2fe77074c3ee423b9cfe249858b45140972391827965154ebb0d8e732bb0af
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban03/ajudges.jpg)
+![](https://i.ormos.uk/16/00/1600d3a72b568bac2ea91e4ef53ed82b266f1d2bd8efa56b7b0af5308940e7e5.jpg)
 
 <table><tbody><tr><td><b>Name</b></td><td><b>Country</b></td><td><b>Level</b></td></tr><tr><td>Jacky Yang</td><td>TW</td><td>3</td></tr><tr><td>Anderson Tsai</td><td>TW</td><td>2</td></tr><tr><td>DJonathan Paculio</td><td>PH</td><td>2</td></tr><tr><td>Houng-Woo Lee</td><td>KR</td><td>2</td></tr><tr><td>Kris Ariyabuddhiphongs</td><td>TH</td><td>2</td></tr><tr><td>Monsuporn Lauhaphand</td><td>TH</td><td>2</td></tr><tr><td>Stanley Hooi</td><td>SG</td><td>2</td></tr><tr><td>Sung-Dae Eum</td><td>KR</td><td>2</td></tr><tr><td>Taksapol Sriwachirawat</td><td>TH</td><td>2</td></tr><tr><td>Warut Khern-am-nuai</td><td>TH</td><td>2</td></tr><tr><td>Jun-Shain Wu</td><td>TW</td><td>1</td></tr><tr><td>Ruttawut Roschuen</td><td>TH</td><td>1</td></tr><tr><td>Sikarin Korchareon</td><td>TH</td><td>1</td></tr><tr><td>Sinclair Yuen</td><td>SG</td><td>1</td></tr><tr><td>Pontep Mentrakool</td><td>TH</td><td>0</td></tr><tr><td>Soh Heng Huat</td><td>MY</td><td>0</td></tr><tr><td>Tawjan Punyasingh</td><td>TH</td><td>0</td></tr><tr><td>Topran Kawwichean</td><td>TH</td><td>0</td></tr></tbody></table>

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Rumors of Alex Shvartsman's demise have been much exaggerated. The former GP king was seen having to play in a PTQ at PT Venice and it seemed like he might not be qualified for Yokohama. This proved to be wrong and now, with his business running smoothly in New York, it seems like Shvartsman is back on the GP Trail again.
 
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)
 
 Spring is here and with Nationals and Worlds approaching it's time to wheel Dutchman Tom Van de Logt out of hibernation. For this tournament he's managed to open a black-green deck packed with large beasts. In contrast Shvartsman has to make do with a mediocre green-red-white deck with only a [Dragon Roost](https://web.archive.org/web/20030412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost) to raise a spark of excitement.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 9b9737cbd47219dad2d61141d40b3616c87e7086c4e2dd25f66fec600638887f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a759.jpg)
+![](https://i.ormos.uk/9a/d4/9ad49cfe720a9688370d68cbd0c01a173455c3844e30409d5b080ae01a8d3055.jpg)
 
 Parazzoli can't make Top 8, and is willing to draw, but Finkel isn't sure that a draw will be good enough to carry him to Sunday. On top of that, Parazzoli wants to make Top 32, and won't concede, so both are playing it out- Finkel for Top 8, Parazzoli to play in the next Pro Tour.
 
@@ -58,7 +58,7 @@ Finkel- 1 Parazzoli- 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a760.jpg)
+![](https://i.ormos.uk/62/64/6264438f3f7cedcda280541c42ba950e9486d567283dd5f4a2d080a41b1508c9.jpg)
 
 This time, Parazzoli drew lands and was able to put up a fight. He had [Festering Goblin](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin), and an [Embalmed Brawler](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embalmed+Brawler) that came out as a 2/2. Finkel played a morph creature, and took three damage on the following attack. Parazzoli summoned [Akroma's Devoted](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted), and Finkel played another morph creature. It blocked the Brawler on the following attack, and flipped over after damage went on the stack to reveal [Wall of Deceit](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Deceit), resulting in card advantage. Parazzoli cast Toxic Sliver, and ended his turn.
 
@@ -70,7 +70,7 @@ Finkel- 1 Parazzoli- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a758.jpg)
+![](https://i.ormos.uk/00/ff/00ff53374e7375f9b78b253a7f6717e7e246ee09979f83dc0d5bbf67745f30b1.jpg)
 
 Both players started the game with morph creatures. Finkel attacked with his, and it was unblocked to deal two damage. [Mistform Dreamer](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer) followed, and Parazzoli's morph got through for two damage. [Akroma's Devoted](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted) gave Parazzoli a good blocker on the ground, so the Dreamer came over for two, and Finkel's evasion pressure increased with [Covert Operative](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Covert+Operative). [Noxious Ghoul](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul) killed the Dreamer, but the Operative started swinging. Finkel summoned [Keeneye Aven](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeneye+Aven), and Parazzoli attacked with all his creatures.
 

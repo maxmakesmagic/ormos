@@ -64,7 +64,7 @@ Kai 1 - Rui 0.
 
 ### Game 2
 
-![Neurok Prodigy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Prodigy)
+![Neurok Prodigy](https://i.ormos.uk/0c/ac/0cac7e58d3b63928919e04fca7870d39f02266891c842933814c108fb8598bff.jpg)
 
 Kai started with [Bonesplitter](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter), Vulshok Morningstar and Leonin Stinger while Malheiro opened with [Copper Myr](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) and [Oxidda Golem](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Golem). [Electrostatic Bolt](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) took away the Myr and Rui Malheiro stared at his [Echoing Ruin](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) for a few minutes before deciding if he should use it or play [Serum Tank](https://web.archive.org/web/20040221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) first.
 

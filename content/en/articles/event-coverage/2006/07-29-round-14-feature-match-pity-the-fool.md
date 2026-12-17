@@ -48,7 +48,7 @@ render_recovery: []
 
 Antonino De Rosa, the defending National Champion, is in the unenviable position of facing elimination. Anxious to make the single-elimination rounds and prove he's still the man, he'll have to go through Billy Moreno, considered by many to be one of the great Constructed minds, and himself wanting the title, trophy, hot chyx and random accoutrements that come along with being the Elvis Presley of Magic, at least for one year.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round14_DeRosa.jpg)*The defending National Champion.*
+![](https://i.ormos.uk/f0/ed/f0ed968212531323abb6138efa6c9677de2b66a3a3879360afde5395adbf6bae.jpg)*The defending National Champion.*
 
 Ant brought his angry green-white machine of love, justice, and the American Way, while Billy's black-white Hand in Hand will try to soothe the savage beasts and [Mortify](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) them beyond repair.
 
@@ -98,7 +98,7 @@ Bob turned up [Shining Shoal](https://web.archive.org/web/20060729000000/https:/
 
 Billy dropped a couple more weenies and seemed content to sneak in a few points of damage, but when Ant dropped Yosei, again with a thud and crash, Billy put a hand to the temple and entered his deep thought phase.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round14_Moreno.jpg)*Billy Moreno is either fully concentrating or half asleep.*
+![](https://i.ormos.uk/a8/87/a88702e097763dd09f9922178ce23f5f2222d66864dbcdde728d4ab39fe6c080.jpg)*Billy Moreno is either fully concentrating or half asleep.*
 
 Eventually, his entire team turned sideways.
 
@@ -128,7 +128,7 @@ Moreno dropped [Hand of Honor](https://web.archive.org/web/20060729000000/https:
 
 [Carven Caryatid](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carven+Caryatid) hit the green zone and quickly grabbed the Jitte. When Ghost Council came in, Ant let it through and dropped Yosei, the Great Equalizer. With a muddied up board and options aplenty, Ant let out, "This game is so hard," and a sigh that proved it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Round14_DeRosa_Moreno.jpg)*This game is so hard.*
+![](https://i.ormos.uk/83/2d/832dfd18875e1df3f38beb795436d402f6ce6696510a46b09ebdd183c479cefe.jpg)*This game is so hard.*
 
 Yosei grabbed the Jitte and into the zone he went. Billy Mortified that nonsense, but at the price of everything but [Hand of Honor](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Honor) meeting tap city. On Ant's next turn, a token took up the Jitte and cast himself into the fray: a lonely attacker, though now with two counters.
 

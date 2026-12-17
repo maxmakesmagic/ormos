@@ -44,7 +44,7 @@ archive_source:
   sha256: f870d1cf3aed3cf3f06bd749049ca5b4946cf3c4a9dc239036fd9cf086c662e6
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsev03/a918.jpg)*Mestre and Ruel: a battle for Top 8.*After two full days of Magic this is what it comes down to: one final round. Winner goes to the Top 8, loser gets his money and moves on to the side events. Raul Mestre was already denied a Grand Prix Top 8 (Valencia) by a Ruel brother (Olivier).
+![](https://i.ormos.uk/a1/28/a1289b828a701bad90215d223e4032e3c4a9670a03e15ff0e586e2e3930f8ac8.jpg)*Mestre and Ruel: a battle for Top 8.*After two full days of Magic this is what it comes down to: one final round. Winner goes to the Top 8, loser gets his money and moves on to the side events. Raul Mestre was already denied a Grand Prix Top 8 (Valencia) by a Ruel brother (Olivier).
 
 ### Game 1
 

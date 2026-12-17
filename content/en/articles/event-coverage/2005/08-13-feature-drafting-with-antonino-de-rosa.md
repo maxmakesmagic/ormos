@@ -55,7 +55,7 @@ render_recovery:
 
 Well, if skills at **Magic: The Gathering** have any bearing on actual intelligence, it seems that Antonino De Rosa is the smartest guy in the room, as he is the sole undefeated player at the end of Day One sitting on sweet record of 6-0-1. After playing a UrzaTron deck to 2-0-1 in Constructed, he blitzed his first draft 4-0 on pod 3, and now we'll see if he can repeat this feat on pod 1 and almost lock up his first Top 8 at U.S. Nationals. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/draft2_krempelsderosa.jpg)*De Rosa wanted to cut blue in the first pack.*
+![](https://i.ormos.uk/13/f1/13f18dc8aee68fe9036c8d8088fcc319a529e4a7639ce7cca722c92c3880b40f.jpg)*De Rosa wanted to cut blue in the first pack.*
 
 De Rosa's picks in all caps, other key cards shown.
 

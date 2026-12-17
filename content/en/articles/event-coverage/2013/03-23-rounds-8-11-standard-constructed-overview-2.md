@@ -61,7 +61,7 @@ Junk Reanimator decks (much like the list that Mike Krasnitski piloted to the to
 
 Going into the second day of play, Dmitriy "Butakov" Butakov was in sole possession of first place - but Andreas "Eken." Eklund, Malte "Malteko" Holm, and Hiroki "ht991122" Yamashita were all hot on his heels. When Dmitriy lost his first three Standard matches with his Junk Reanimator deck, it looked like he was going to lose his spot at the top as well. But a win against Christopher "Cozmo" Hartman in the 11th round was just enough for Dmitriy to secure his place in the finals. Joining Dmitriy in the finals was Malte "Malteko" Holm, who was also playing a Junk Reanimator variant.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mocs12/Dimitriy-Butakov.jpg)  
+![](https://i.ormos.uk/65/94/65946afad673e5751bcd7c0200c9f943227d419a4b79ee3e547c2fd2188bee55.jpg)  
 *Dmitriy "Butakov" Butakov* 
 
  
@@ -142,7 +142,7 @@ When asked if there were any key cards that made his deck good, without missing 
 
 Preparing for three different formats (or even just one) can be an arduous, time consuming task. Rather than spend endless hours (which he didn't have) trying to perfectly solve this Standard format Jorge "painas" Pinazo decided to play Naya Blitz – a deck that he felt he could get a good handle on without spending too much time on the deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mocs12/Jorge-Pinazo.jpg)  
+![](https://i.ormos.uk/b8/71/b87133a88ab7afb278eb2e6c603e44047bc0dd7a9ec6309ab021b9b93462786c.jpg)  
 *Jorge "painas" Pinazo* 
 
  
@@ -212,7 +212,7 @@ While he didn't perform all that well today, Shaun "ArsenalMunch" McLaren felt t
 
 Recently, there's been a trend towards making Blue White Red decks particularly controlling. Players have gone as far as to cut their [Restoration Angel](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)s, and [Boros Reckoner](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner)s (both of which were considered staples as recently as Pro Tour *Gatecrash*) in favor of additional counterspells, removal, and hard to answer threats such as [Assemble the Legion](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion)s.
 
-![](http://archive.wizards.com/mtg/images/daily/events/mocs12/David-Caplan.jpg)  
+![](https://i.ormos.uk/dd/3e/dd3ebf3303d199b902abbc99d46d39d2ecd8a3a213c733bc1a5de77861886134.jpg)  
 *David "Goobafish" Caplan* 
 
  
@@ -300,7 +300,7 @@ When asked about his inclusion of [Boros Charm](https://web.archive.org/web/2013
 
 "[Boros Charm](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Charm) is a two of. It's very bad against aggro decks, but it's very good against everything else. It deals with Planeswalkers when you're playing against Jund by burning them out, it protects your team against [Supreme Verdict](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s against [Bant](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) and Esper, but it does come out a lot since there are so many aggro decks."
 
-![](http://archive.wizards.com/mtg/images/daily/events/mocs12/Sam-Pardee.jpg)  
+![](https://i.ormos.uk/1e/10/1e10ce8e63a3a97e97eb8ddccc7d95f410e1e8ba5cd9c4174ae28881d0e1546d.jpg)  
 *Sam "Smdster" Pardee* 
 
  
@@ -377,7 +377,7 @@ David Caplan wasn't the only player at the *Magic Online* Championships who deci
 
 "I tried to go harder with the synergies of the deck. [Boros Reckoner](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Reckoner) is a great card, but it doesn't actually do anything for you. It doesn't work with [Skirsdag High Priest](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirsdag+High+Priest), it doesn't work with the Aristocrat guys, it really just doesn't do anything except 'be a good card'– so I cut that. I added a lot of the steal effects (such as [Zealous Conscripts](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts) and [Mark of Mutiny](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Mutiny)) because I was expecting Reanimator to be pretty popular, and I found that between your [Knight of Infamy](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+Infamy), and [Cartel Aristocrat](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cartel+Aristocrat)s – you can steal their [Angel of Serenity](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Serenity) after they cast it, and then kill it and still be in good shape after they [Unburial Rites](https://web.archive.org/web/20130323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburial+Rites) it against you – which is not the case for a lot of the aggressive decks."
 
-![](http://archive.wizards.com/mtg/images/daily/events/mocs12/Reid-Duke.jpg)  
+![](https://i.ormos.uk/7c/51/7c512cb945d0b8b6b2aea28b1012f7e63537344d5e2da33ac67eb11d13da3e62.jpg)  
 *Reid "reiderrabbit" Duke* 
 
  

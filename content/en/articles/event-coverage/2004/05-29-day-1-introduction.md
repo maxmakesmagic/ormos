@@ -44,7 +44,7 @@ archive_source:
   sha256: a553506612aff1bfbf62dbc93bf7b5fe04c5590c3bf275ca5245601e4641aebc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/day1.jpg)
+![](https://i.ormos.uk/04/d9/04d9109f9449c6f10da114c2886ad913cebb7f1cc1509975703dd8aff3a0902b.jpg)
 
 Welcome to Grand Prix Brussels!
 

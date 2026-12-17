@@ -69,7 +69,7 @@ Traditionally, you might be able to race a [Polymorph](https://web.archive.org/w
 
 Going into the draft rounds, Brown was merely 2 – 1, but his inexperience at this competitive level could probably excuse that somewhat. "I lost a round to my friend Francis (Lam) and his Blue/Green Infect deck. I had no idea what I was supposed to do in that match." Lam also won a Grinder last night, and his list can be found in the Grinders lists we posted earlier today.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/aunat11/01_r4_brown.jpg"></div>&#10;&#10;			<div><i>Dylan Brown is having a whale of a time at his first National Champs.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a0/68/a0684066547a66018c9d3aa5573cb2567f0cc7fa210652587b1f433b58722609.jpg"></div>&#10;&#10;			<div><i>Dylan Brown is having a whale of a time at his first National Champs.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

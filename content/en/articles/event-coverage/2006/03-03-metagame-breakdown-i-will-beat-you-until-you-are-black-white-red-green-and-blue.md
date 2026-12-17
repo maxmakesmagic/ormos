@@ -63,7 +63,7 @@ The last three decks you'll want to note are all new entries to the metagame. Ow
 
 Gruul Beats is a simple, obvious aggressive entry on the list, and eschews the color white in favor of better mana.
 
-![Tallowisp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tallowisp)
+![Tallowisp](https://i.ormos.uk/e3/39/e339c796d8030f3df21fdef5b2a2a0a4e2f7949858100f79b464a9f2193fe092.jpg)
 
 The last deck listed there is called Ghost Dad, and happens to be a (wait for it) Black/White [Tallowisp](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp)/spiritcraft deck. The brainchild of **Magic Online** clan Cymbrogi, the deck has already put two of its members into Day Two here in Hawaii and has a chance to put all five in, provided things go well for the players in the last round. We can't show you any decklists just yet, but you can expect to see every single one of them later in the weekend.
 

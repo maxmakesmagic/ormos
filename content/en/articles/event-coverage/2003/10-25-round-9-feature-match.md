@@ -44,7 +44,7 @@ archive_source:
   sha256: 92ae56753c039e05f4cb2dca204816dc9b6f23b7a40f01a0d52e550d966c13c7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/916.jpg)
+![](https://i.ormos.uk/86/22/8622c68f46566a90be3c8e95f351600e69af886c1ce6537cadf34f4cea94f2e3.jpg)
 
 The very last round today sees two more than accomplished players fighting for a day 2 berth. Rafael Gennari has been a little silent on the Pro Tour scene after his PT top 8 in New Orleans but he's still considered to be Switzerland's best player. Nicolas Labarre is one of the most consistently successful French players in the business with multiple Pro Tour and Grand Prix top 8's.
 
@@ -52,7 +52,7 @@ The very last round today sees two more than accomplished players fighting for a
 
 Rafael won the toss and chose to play.
 
-![Nicolas Labarre](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/918.jpg)
+![Nicolas Labarre](https://i.ormos.uk/89/7d/897de2b6358e6f387c06d4dadae9cc6e80a4900f5ded3180340afccd25e4faff.jpg)
 
 Nicolas showed all three of his colors on turn two with a black Myr, a Mountain and an Island. Rafael one-upped him with [Empyrial Plate](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Plate) and a [Krark-Clan Grunt](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt). It came crashing in for 7 on turn 4.
 
@@ -72,7 +72,7 @@ Nicolas 1 - Rafael 0
 
 Rafael chose to go first again but this time it was Nicolas with the turn 2 [Empyrial Plate](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empyrial+Plate) while Rafael was stuck on two lands and a Myr.
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 Nicolas chose not to kill the Myr on turn 3 and opted for a [Bottle Gnomes](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) instead. This didn't work out too well as Rafael drew a third land and could play a [Tel-Jilad Exile](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile) to stave off any Plate-fueled beatings.
 
@@ -80,7 +80,7 @@ The Myr got killed the turn after and the Gnomes got into the Red Zone but the d
 
 Suddenly, Nicolas' board didn't look too hot anymore with a [Krark-Clan Grunt](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt) toting a Warhammer backed with the regenerating Exiles coming his way. A French [Shatter](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) came to the rescue killing the Warhammer but there was still the whole regenerator issue. A [Clockwork Vorrac](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Vorrac) seemed like the perfect answer.
 
-![Raphael Gennari](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/917.jpg)
+![Raphael Gennari](https://i.ormos.uk/b0/20/b0207e84f71ce11e27786ab182a149c9d0279857df466a2090d5dce89ad38781.jpg)
 
 A [Myr Enforcer](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) and a [Viridian Longbow](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow) cluttered the board leaving Rafael with no cards in hand and no answer to the self-pumping trampler. It seemed like it would only be a matter of time before the Clockwork monster could come in for the kill, especially when backed up with the Plate.
 

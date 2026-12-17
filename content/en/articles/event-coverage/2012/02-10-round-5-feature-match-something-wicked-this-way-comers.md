@@ -44,7 +44,7 @@ archive_source:
   sha256: 8c911fddcb8acb6aea88bb143abecc3119720720fe817cbf4b24941946a8fb6c
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_4)
 
   
 [Matthew Costa  
@@ -59,7 +59,7 @@ Andre Mueller
 Adam Yurchick  
 (White-Blue Delver)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_6)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_6)
 
   
 [Carrie Oliver  
@@ -77,7 +77,7 @@ Yurchick is playing a fairly traditional White-Blue Delver deck, while Mueller i
 
 Mueller's deck uses [Grand Architect](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) and [Heartless Summoning](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartless+Summoning) to help power out quick copies of [Myr Superion](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Superion), [Wurmcoil Engine](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), and other assorted artifacts (like [Contagion Engine](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagion+Engine), [Steel Hellkite](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite), and – wait for it – [Geistcatcher's Rig](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistcatcher%27s+Rig)) that he can tutor up with [Treasure Mage](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r5_mueller_vs_yurchick.jpg)
+![](https://i.ormos.uk/ea/af/eaaf6e5c80574094f6f12364ab58f91a6ab63d42a919c93e705a8b3a54c77e42.jpg)
 
 *Both Andre Mueller and Adam Yurchick have a habit of flying under the radar to successful finishes.* 
 
@@ -97,7 +97,7 @@ While Yurchick had to be content with casting a 1/1, Mueller further built up hi
 
 Yurchick had a couple of [Snapcaster Mage](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s to get additional uses out of his [Ponder](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)s, but he couldn't find anything of use. He quickly found himself down a game to Mueller's explosive Blue-Black deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r5_mueller.jpg)
+![](https://i.ormos.uk/4c/17/4c176f9858d242d96056f2f21d43b7271c758ae03a08b268daa0ba63f3732487.jpg)
 
 *Andre Mueller's unanswered [Grand Architect](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) leads to a quick first game.* 
 
@@ -132,7 +132,7 @@ But the hits just kept coming for Mueller, as he was able to stick a [Wurmcoil E
 
 It looked like Mueller had the match all but locked up when Yurchick found a second [Revoke Existence](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) and a fourth [Snapcaster Mage](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) (flashing back the [Revoke Existence](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence)) to again claw his way to a lead.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptdka12/r5_yurchick.jpg)
+![](https://i.ormos.uk/4f/fb/4ffb8c40b75bee907ccfee92fc71b68a09094b7a477d7c431fec6b24788b493a.jpg)
 
 *Adam Yurchick keeps his head in the game, as [Snapcaster Mage](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Revoke Existence](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revoke+Existence) keep him on even footing against Mueller's monsters.* 
 

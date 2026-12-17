@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## David Williams vs. Jonathan Becker
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm11_1.jpg)
+![](https://i.ormos.uk/2b/89/2b897770c7aae9350aed5b5aab859638a1658f7cb79dcb3558358a2df613fe5a.jpg)
 
 David Williams has a number of tournament successes, most notably in team events, where he has two team Grand Prix wins. He is currently teaming with Bob Maher and Neil Reeves, and is trying to pick up a couple of pro points today to get invitations to the next individual Pro Tours. Jonathan Becker has been playing tournament Magic basically since its inception, and was a member of Tongo Nation, one of the first teams of Magic pros. He is also known for his internet writings. Dave and Jon chatted a bit about playing in the feature match area - both seemed to prefer normal matches to ones in the spotlight, but neither seemed particularly uncomfortable.
 
@@ -77,7 +77,7 @@ Dave led with a [Swamp](https://web.archive.org/web/20040328000000/https://gathe
 
 Jon played another [Island](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), a [Lifespark Spellbomb](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespark+Spellbomb) and a [Somber Hoverguard](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard). The Hoverguard, at least, Dave could deal with, as [Terror](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) sent it to the graveyard. Dave missed another two land drops, though, and watched as Jon drew a card with the Spellbomb, played a [Needlebug](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug), and then drew with the Spyglass and played a [Leaden Myr](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcol04/fm11_2.jpg)
+![](https://i.ormos.uk/c1/1e/c11e5afcf8a2e37656c3a600533abff1fe4fde3ee8280a68a741c24993961d95.jpg)
 
 Dave found a third [Swamp](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) for a [Chittering Rats](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats), but Jon was unfazed, drawing another card with the Spyglass and dropping a [Myr Enforcer](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer). A fourth [Swamp](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) from Dave enabled both [Whispersilk Cloak](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispersilk+Cloak) and [Dross Golem](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem), but Jon sent the Golem back to Dave's library with a [Looming Hoverguard](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard). His attack took Dave to fourteen.
 

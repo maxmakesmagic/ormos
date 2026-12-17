@@ -464,7 +464,7 @@ I woke up late this morning. So late, in fact, I ironed my pants while wearing t
 ![](https://i.ormos.uk/42/75/4275e14222316f708984cb462aa2f7f7ab4ea95f8337211e3d26a2530810f9b1.jpg)*Ok... it looks like if I turn left here, I should be good, right?*  
 ![](https://i.ormos.uk/68/86/68866530aee0c69d6dcb81481c84af060d350e7f86cca73b817de44281d98b92.jpg)*Uh, that's not it. How about this way?*  
 ![](https://i.ormos.uk/ee/f8/eef8615bde2df75d64fe3987e888469a12aad78b7ac9c99650a60685805287e2.jpg)*Don't give me that pouting-model look, Sam Black, I'll get there.*  
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpnas10/I%27m%20dead.jpg)*My boss is going to kill me.*  
+![](https://i.ormos.uk/0a/c8/0ac8033bdd8bb5b1f9cb31a80e9682306307c19d8f143c60b277afda6d4bdf37.jpg)*My boss is going to kill me.*  
 ![](https://i.ormos.uk/07/94/0794e24a4d73384fc28d194bd16c2e030ba4bcb45405d00e9e6552618d88d6d0.jpg)*Can you help me, Flying-Zebra-who's-playing-the-Guitar?*  
 ![](https://i.ormos.uk/6e/51/6e5159d5790d61f4b076d7aeb1ceaaf8253f6460e9b11f0530f1e3388001fef9.jpg)*Find the waterfall? You mean the water fountain, right? There's no way this place has a water fountains and a waterfalls.*  
 ![](https://i.ormos.uk/4e/2c/4e2ca90de82d0a74d68a7d071348a08766396a8ecac77ac997bdfc540d838fec.jpg)*Well, here's the islands that spit water at each other. Are they from Zendikar?*  

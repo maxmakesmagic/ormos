@@ -44,7 +44,7 @@ archive_source:
   sha256: fe9f866870989136956c9bc7c5ab6c6d273597e332310778d8f78e2b4cc4d76b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/sf1_1.jpg)
+![](https://i.ormos.uk/e5/f6/e5f640885d50cf1a40df9b6497ff8cf02c31b997bedf7ec5c6dd1653e0948cf8.jpg)
 
 Jedlicka disposed of his kid brother in the Quarter's and now faces the host nation's last chance to take the title in David Grant.
 
@@ -82,7 +82,7 @@ Jedlicka sent in the Spy and Exile. Grant had to block this time with the Patrol
 
 His damage limitation wasn't too bad. A [Blinding Beam](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) meant Jedlicka couldn't attack him while he was defenceless the following turn. It was still pretty bad though as Jedlicka made sure he had a [Steel Wall](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall) on the table to render the [Neurok Spy](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy) unblockable. A freshly drawn [Test of Faith](https://web.archive.org/web/20040328000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Faith) was cast frivalously on the Mystic and then his mana was tapped out to ensure the Shard would bounce the Elephant tapper.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/sf1_2.jpg)
+![](https://i.ormos.uk/2b/2f/2b2f3e9629018e1578a394e87bf38e2ae1575707cbe4ba142bee0fd4445f6fb0.jpg)
 
 Grant held on. Jedlicka couldn't attack while Grant was defenceless as his creatures couldn't untap because of the Beam. It was fingernails stuff though. A Forger turned the Spy into a 5/5 and Grant was down to five. The next turn the Mystic was active and able to hold that at bay. Grant couldn't attack with his fliers past Jedlicka's Spider.
 

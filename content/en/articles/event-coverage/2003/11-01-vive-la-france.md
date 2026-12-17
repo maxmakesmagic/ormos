@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Goblin Charbelcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Charbelcher)
+![Goblin Charbelcher](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)
 
 While much ado has been made about leaked YMG tech and CMU-TOGIT Chalice technology, three French players have been sitting at the top tables all weekend moving toward the Top 8 with [Goblin Charbelcher](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) decks. Nicholas Labarre, Yann Hamon and Gabriel Nassif all won their fifteenth rounds of play and put them in a position to draw into the Top 8-possibly even make it in with losses.
 
@@ -153,7 +153,7 @@ They threw together a gauntlet of decks that they expected from the field and ev
 
 Although they knew their deck very early on in play testing it was not until the flight to New Orleans that they turned their focus to the sideboard. "We had a ten hour flight with Pierre Malherbaud (the third player to play the list) to work on the sideboard," explained Hamon who is given the bulk of the credit for the sideboard by Labarre.
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 The three were working on two different sideboard plans. The first was for the mirror and included cards like [Steal Artifact](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steal+Artifact) and [Platinum Angel](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel). The second was a transformational plan with [Damping Matrix](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) and [Phyrexian Negator](https://web.archive.org/web/20031101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)s. They decided that if the deck was putting up such good numbers for their small group then most of the bigger teams would have similar decks. "We went with our plan for the mirror because the deck seemed so good-and so obvious-we expected at least 25% of the field to have this deck and Negator is not such a good plan against Charbelcher."
 

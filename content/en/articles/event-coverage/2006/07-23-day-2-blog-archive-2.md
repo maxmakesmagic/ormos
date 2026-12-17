@@ -101,7 +101,7 @@ render_recovery:
 
 ## Sunday, July 23: 11:41 a.m. - Drafting with the Stars
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/kenji2.jpg)*Can Kenji Tsumura make it a hat-trick?*
+![](https://i.ormos.uk/70/9c/709c9a0bf84024eb3e626247155f2ef607cf1a07928f38376cac30ec9a876054.jpg)*Can Kenji Tsumura make it a hat-trick?*
 
 After winning the Player of the year award in 2005 a humbled Kenji Tsumura vowed to improve his Limited game. His title was earned almost entirely on the shoulders of his Constructed performances. With the exception of a Team Limited Sunday appearance all of Kenji's best finishes were in Constructed events.
 
@@ -113,7 +113,7 @@ I had considered covering Antonino's draft at table one but the Champion warned 
 
 **Pack One**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/masterbad.jpg)*Yeah, nice try, Kenji*
+![](https://i.ormos.uk/8c/85/8c8553437547289badca6a003acb639154f769863ed3da19ab870013a14153d3.jpg)*Yeah, nice try, Kenji*
 
 Kenji flipped through his cards and demonstrated a preference for white and green by isolating [Squall Drifter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter), Karlpusan Strider, and [Allosaurus Rider](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allosaurus+Rider) near the front of a pack that also contained [Grim Harvest](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Harvest) (you should be taking this card higher than you currently are dear readers), [Mouth of Ronom](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mouth+of+Ronom), and another card that I assure of high qulity but has been forever lost to my shoddy penmanship. Kenji took the tapper and followed up with [Surging Sentinels](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Sentinels) and a second tapper - sandwiching [Phyrexian Ironfoot](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ironfoot) - within the next few picks. He moved into green with a couple of middle pick Aurochs and [Boreal Centaur](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur)s bat was more than ready to switch out of green should something urgent pop up in the second pack.
 
@@ -182,7 +182,7 @@ Kenji explained after the draft - looking over his scant three snow lands in his
 
 ## Sunday, July 23: 12:16 p.m. - Sam's Big Lie
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/table2.jpg)
+![](https://i.ormos.uk/71/4a/714aea9f308c039ba6b9e7079fc446a2265a572c456870d131a6b88dbcb258fc.jpg)
 
 If you took blood samples from either Sam Gomersall or Paul Rietzl at the start of round one, the liquid might actually be flammable. There appear to be no clear transitions from morning to evening for the hard-partying duo and they were showing the effects of the longer than 24 hour day.
 
@@ -196,7 +196,7 @@ Craig Krempels suspected that the whole head on the table, arms over the head, g
 
 ## Sunday, July 23: 12:33 p.m. - Stay on Target
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/heezy.jpg)*Heezy don't need no steeenkeeen white!*
+![](https://i.ormos.uk/e2/98/e298bb675ab3a1b2f4b3393fe222b7ca4defb065449bb1e1e3b7f7a5126862bb.jpg)*Heezy don't need no steeenkeeen white!*
 
 After the first draft players huddled together in their respective playgroups to compare notes, colors, and stories of bravery and courage. None were braver than Honolulu Champion Mark Herberholz.
 
@@ -210,7 +210,7 @@ Gabe Walls laughed at the prospect of playing in that pod. "So now you have to p
 
 ## Sunday, July 23: 12:54 p.m. - Round 9: Kenji Tsumura vs. Paul Rietzl
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/r9kenji.jpg)*Kenji Tsumura*
+![](https://i.ormos.uk/d6/9f/d69ffe3a89e9a871f6316c8e7f0077845b95cd6d821a55d8e0128942e788d07f.jpg)*Kenji Tsumura*
 
 The first round of day two found "best player in the world" Kenji Tsumura playing against the ever vocal, long time Pro Tour regular Paul Rietzl. Paul's first exclamation of the match was a simple "MASTER!" to Kenji. All the quotes were of course Rietzl's. Kenji pretty much just shrugged and played spells.
 
@@ -256,7 +256,7 @@ Paul mulliganed his first 6 land/ 1 [Bull Aurochs](https://web.archive.org/web/2
 
 "All I have to do is play a [Simian Brawler](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Brawler) and he just can't win ever, right?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/rietzl2.jpg)*Paul Rietzl*
+![](https://i.ormos.uk/8b/76/8b7665dc650ee48174f4ad73493a5b89c8765697dc9fe41f18d13d10a07e67c4.jpg)*Paul Rietzl*
 
 Paul started his game off with a [Boreal Druid](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) and followed up with the turn three 3/3 that Kenji allegedly can't beat. Kenji played a turn three Sentinel again, but this time missed on the Ripple to put any more into play.
 
@@ -272,7 +272,7 @@ After the match all Paul had to tell me how good his deck was and fanned it out 
 
 This round had an interesting announcement from the judging staff. They decided with the high rules level of this tournament that Cumulative Upkeep would not follow the trends of intent that many of the DCI's rulings have been supporting lately. If players draw a card without paying upkeep, it would result in the permanent going away. This seemed to be well received by many of the pros who usually don't disagree with more skill testing in the game.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/yasooka.jpg)*Shota Yasooka*
+![](https://i.ormos.uk/55/f2/55f2bb2d7a78816ac45dcf957d4a7d0de9e1f42ee344e6b37412bc01de5a49e0.jpg)*Shota Yasooka*
 
 This round saw limited expert Rich Hoaen playing against the fine player from Japan who knocked me out of the Grand Prix yesterday, Shota Yasooka. Both players were a bit on the quiet side, intent on the game at hand.
 
@@ -298,7 +298,7 @@ The third game started with 25 minutes still on the clock. Both players played v
 
 Rich started out with a [Boreal Centaur](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur), [Survivor of the Unseen](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survivor+of+the+Unseen) and [Squall Drifter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter) by turn 4. Shota had a [Squall Drifter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter) and a [Kjeldoran Outrider](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider). Rich got a couple free cards out of the Survivor and then let it go. He played [Gelid Shackles](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) locking up Shota's tapper and added another Centaur to the team.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/hoaen.jpg)*Rich Hoaen*
+![](https://i.ormos.uk/a0/d6/a0d63f17465fa534e0cce1027700699e6ce9b72d1c697037ed45e158d0ec6513.jpg)*Rich Hoaen*
 
 Rich kept the pressure on with his Centaurs while Shota just sat, took beats and laid land. His only play for two turns was to remove Rich's tapper with Krovikian Rot. Then he hit his turn six and dropped his [Adarkar Valkyrie](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Valkyrie).
 
@@ -527,7 +527,7 @@ Three players had sterling 8-0 records at the end of play on Saturday. Nathan Ba
 
 ## Sunday, July 23: 2:55 p.m. - Round 11: Neil Reeves vs. Ichiro Shimura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/reeves2.jpg)*Neil Reeves had some tough matchups*
+![](https://i.ormos.uk/a9/5a/a95a629a40abb80c2fb66e89e3cc6326d8a49da10dcea0ded65a8cc1f5879e26.jpg)*Neil Reeves had some tough matchups*
 
 Neil Reeves could only shake his head in disbelief as he sat down for his feature match this round. This was the third straight name player he had to face. His day so far had seen him play John Fiorillo and Mark Herberholz before he rematched against Japanese National team member Ichiro Shimura (actually not really a rematch since Neil played Oiso in the team finals of Worlds but you get the general idea - Ichiro was on the team that defeated Neil's U.S. team - and I am sure they have played each other in the past. Sorry, digressing again.)
 
@@ -551,7 +551,7 @@ Since Neil's deck wasn't actually cooperating either he decided to go for Plan B
 
 "Discard?"
 
-![Ronom Hulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronom+Hulk)
+![Ronom Hulk](https://i.ormos.uk/09/0d/090d00726685eba3e5d12a47513e225118ff3d463ece84f2e8d131842dd10a1e.jpg)
 
 "Yes!" Another theatrical glance to the crowd and Neil 'caught' himself. "I meant…that's fine."  
  Neil's deck kicked in at five mana with [Juniper Order Ranger](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juniper+Order+Ranger). Ichiro was still without a play. Neil's next turn saw him offer up the [Ursine Fylgja](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ursine+Fylgja), "Coca-Cola Bears?"
@@ -588,7 +588,7 @@ Neil paid his upkeep for the tutorchantment and found a snowy [Boreal Druid](htt
 
 Ichiro started moving around his potential attackers. He was trying to see if he could get in with more than just the Centaur. He tried to clear the Druid away with [Feast of Flesh](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feast+of+Flesh) but Neil had the War Cry to save it. He just sent in the Centaur and Neil did not block it. He fell to one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/shimura.jpg)*Ichiro Shimura*
+![](https://i.ormos.uk/6f/84/6f84eeb3368a400db930fa3fb5365ff061c76f1b2594765bc2dca56ebcd7cb42.jpg)*Ichiro Shimura*
 
 Neil dug up a [Boreal Centaur](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur) with his enchantment and played an Outrider.
 
@@ -612,7 +612,7 @@ Antonino opened a pack with four notable cards. [Ronom Hulk](https://web.archive
 
 Ant's second pack wasn't real exciting. His only in color choices were a third [Ronom Hulk](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Hulk) and a [Bull Aurochs](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Aurochs). He chose the [Bull Aurochs](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Aurochs) which seemed to mean he was worried about his curve. He got his fourth [Sound the Call](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call) second pick. The next pack got him an early snow covered mountain without much of note in the pack. Pick four saw his fifth [Sound the Call](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call). Pick six saw his second [Surging Might](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Might), followed by the excellent [Boreal Centaur](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur) and [Sound the Call](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call) number six! The rest of the pack didn't get him a lot of relevant cards besides maybe a late [Freyalise's Radiance](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freyalise%27s+Radiance) and a [Dark Depths](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) that I think only Neil Reeves actually has the guts to side in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/derosadraft.jpg)
+![](https://i.ormos.uk/a3/bd/a3bdaf623173b1422f8d6c70d448b7468c72c3dc84c2a1df02a0324bc26baf6b.jpg)
 
 His first pick third pack was between [Boreal Druid](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) and [Surging Flame](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame). Also of note in the pack was an [Adarkar Valkyrie](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Valkyrie) that definitely was nowhere close to his colors. Ant chose the druid with six three drops probably very fresh in his mind in need of acceleration. His next pick was between another two drop [Bull Aurochs](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bull+Aurochs) and [Arctic Nishoba](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arctic+Nishoba). He chose the giant smasher. His next picks filled out his deck pretty well. He took a second [Boreal Centaur](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur), a [Surging Flame](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame), Magnetic Core and a second snow covered land. His later picks were fairly weak. They consisted of two [Goblin Rimerunner](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rimerunner)s and two Marty of Spores. Ant seemed upset at the end of pack three. He was obviously hoping to pick up a few more [Sound the Call](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call)s.
 
@@ -780,13 +780,13 @@ Neil was planning on winning by fliers but was a little upset to only see two Ma
 
 Or you can take the multiplicity theme to an extreme. Just take a gander at Larry Wayman's deck for Draft Two.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/limited.jpg)  
+![](https://i.ormos.uk/52/3f/523f27a2b916c3bc170d55ae294a8b2fbb0c4021261bea35694349e68f906428.jpg)  
 
 ## Sunday, July 23: 6:06 p.m. - Coming Down the Stretch
 
 It has been in interesting weekend to say the least. DCI Reporter - the software that tournament organizers use to run their events - has been getting a beta test of its latest upgrade. Overall it has been pretty smooth but for this last round it was stubborn about producing pairings which only served to heighten the tension all the players on the bubble were already feeling.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/vipul.jpg)*Kyle Sanchez, left, vs. Vipul Kothari*
+![](https://i.ormos.uk/0e/6e/0e6eae47f7c87c452c00476698580c4145e148e7bd2847e6c334b01c725972bd.jpg)*Kyle Sanchez, left, vs. Vipul Kothari*
 
 Here is how the standings looked at the end of round thirteen:
 
@@ -812,7 +812,7 @@ Here is how the standings looked at the end of round thirteen:
 | 18 | Matt Hansen | 30 Points | Pod 5 |
 | 19 | Kyle Sanchez | 30 Points | Pod 2 |
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/kimhill.jpg)*Alex Kim and Zac Hill draw into the Top 8*
+![](https://i.ormos.uk/f9/8e/f98e4913eb9fa483c93b8dd024b51f2f8e9895cd74a3a60a1d377c85d67c5e14.jpg)*Alex Kim and Zac Hill draw into the Top 8*
 
 Almost all of the players with 34 or 33 points were able to draw their way in except for Pierre Mondon, who was paired down against Antonino DeRosa, and Shuhei Nakamura, who was playing against Vipul Kothari. Brian Fox got paired down against Chris Fennell. It appeared that at least one of the nine 30 point players would make it into the Top 8 due to the vagaries of the final round pairings within each pod.
 
@@ -820,7 +820,7 @@ After Antonino lost Game 1 to Pierre, he was again offered the intentional draw,
 
 Turn five Juniper Order made Fennell's [Kjeldoran Gargoyle](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Gargoyle)s into Exalted Angels and Brian Fox fell to Fennell. Now Fennell had to hope the tiebreakers fell his way.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/kunkel.jpg)*Take that, Josh Bennett!*
+![](https://i.ormos.uk/0f/8a/0f8a7e3fb66749c512b82f600d8c9bb3629533592303f0dcb0162d29106e4783.jpg)*Take that, Josh Bennett!*
 
 Things were much simpler in the Josh Bennett Memorial Feature Match where Jeremy Kunkel was sitting across from Mark Ioli in a clear case of win and in. I call it the Josh Bennett Memorial because he is probably going to keel over from a heart attack when he reads that Kunkel won this match and was heading for his first Grand Prix Top 8 (and earned an invite to Kobe to boot!)
 
@@ -830,7 +830,7 @@ The last match still playing - predictably with one of the participants racing a
 
 ## Sunday, July 23: 6:21 p.m. - Round 13: Shuhei Nakamura vs. Cedric Phillips
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/shuhei.jpg)*Shuhei Nakamura*
+![](https://i.ormos.uk/10/26/102662234406d2a4d5a77f74fcdbf11c8927751ee772f44d678899c0dc34ddc2.jpg)*Shuhei Nakamura*
 
 Its all Japanese feature matches day here at MTG.com. Last round Cedric told me he would probably need to beat Shuhei to make top 8. I mentioned that sounded like a feature match and that the Japanese were 3-0 on feature matches today.
 
@@ -860,7 +860,7 @@ Cedric was now at six. He attacked with both his griffins to even the life total
 
 Game 3 Cedric mulliganed his opening hand again. He ended up keeping a one land hand rather than go down to five. Unfortunately he missed his turn two land drop. Shuhei had no early game pressure on him though. Cedric hit his land the next turn, but still apparently frustrated missed playing his [Rimewind Taskmage](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage). Shuhei was putting no pressure on him at this point, passing on each of his first three turns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstl06/cedric.jpg)*Cedric Phillips straight reppin' Sea-Town #34*
+![](https://i.ormos.uk/38/20/3820f199ee01867d2622d5a3cf5c4139a6d23b1826a2cd9d4d49cfdc6c83daee.jpg)*Cedric Phillips straight reppin' Sea-Town #34*
 
 Turn four found a third land for Cedric, and he played a [Frost Raptor](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor) instead. The boards started to develop now over the next three turns. Shuhei removed the Raptor with a [Surging Flame](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame)s and played a [Gutless Ghoul](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutless+Ghoul) while Cedric added the Taskmage and a [Squall Drifter](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter) to his side. Shuhei had a surprise rare for him though with a [Garza Zol, Plague Queen](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garza+Zol%2C+Plague+Queen). Luckily Cedric was able to tap it. He also had [Gelid Shackles](https://web.archive.org/web/20060723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles) for the queen and the ghoul.
 

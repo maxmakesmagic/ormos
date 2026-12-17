@@ -44,7 +44,7 @@ archive_source:
   sha256: d9b6219782f71fdd1223bcc037605cb9b19f4719348ae8ebac087bb73107d494
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a990.jpg)
+![](https://i.ormos.uk/a7/87/a7874bae63d116d2d879a707f2c208723336fb6e35e111da5eea498be4792a52.jpg)
 
 Both these players are on hot streaks at the moment. Mattias Jorstedt has made it to the top 8 at three out of the last four Pro Tours finally taking a title at the last one in Yokohama. Currently he's breathing down Kai's neck in the player of the year race. Larkin has also had a good year following his quarter-finals finish at last year's World Championships.
 
@@ -57,7 +57,7 @@ Larkin came out of the blocks with a turn one Rootwalla, but his deck didn't pro
 
 The Swede had laid a morph card on turn 3, but was in no hurry to flip it over. After Slicing the 'Walla's he dropped a [Lightning Rift](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) and cycled to shock a freshly summoned [Merfolk Looter](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a991.jpg)
+![](https://i.ormos.uk/50/d0/50d01fb1820e7e76642feceadb26653989677e8078102ff2f1c30b3b67f9d02e.jpg)
 
 From then on the game started to go away from Larkin as Jorstedt unmorphed the [Exalted Angel](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and started swinging. The Irishman dug for answers with [Deep Analysis](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) but none were forthcoming and they were swiftly onto Game 2.
 
@@ -71,7 +71,7 @@ Larkin left the Rift where it was for the moment. He flashed back [Roar](https:/
 
 The Swede cleared the board with [Wrath](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath) and then it seemed like Larkin's blue-green deck had run out of gas. He took more damage to flashback a [Deep Analysis](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). He Rayed away the Rift and then Careful Studied a Rootwalla into play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro03/a992.jpg)
+![](https://i.ormos.uk/40/ac/40acf86b367aa3d59a9fb7eb7925c2f95b6e5cbe60a64b44b04c09d69825f9f3.jpg)
 
 Then the Irishman seemed to draw a bunch of land and not a lot else. Jorstedt got rid of the 'Walla with a [Slice and Dice](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) and then started serving with [Teroh's Faithful](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teroh%27s+Faithful) and [Nantuko Monastery](https://web.archive.org/web/20030704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Monastery).
 

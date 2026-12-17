@@ -54,7 +54,7 @@ Nakamura opened with a [Forest](https://web.archive.org/web/20101128000000/https
 
 Nakamura's [Molder Beast](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) was quickly back in his hand, with Lindgren sending it back via [Lumengrid Drake](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Drake) , the flyer commencing the aerial assault the following turn.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/qf1nakamura.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f6/f7/f6f73094e0547479151632ac443b0c64823ee0914a4b8ad10dfae9300c224add.jpg"></div>&#10;&#10;			<div><i>Shuhei Nakamura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Things were progressing steadily until Lindgren unloaded [Venser, the Sojourner](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venser%2C+the+Sojourner) , blinking out his [Lumengrid Drake](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Drake) to once again send away Nakamura's [Molder Beast](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) . A Japanese [Oxidda Scrapmelter](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Scrapmelter) destroyed the [Sylvok Lifestaff](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Lifestaff) , Nakamura completing the turn with [Tumble Magnet](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tumble+Magnet) .
 
@@ -68,7 +68,7 @@ A second [Clone Shell](https://web.archive.org/web/20101128000000/https://gather
 
 **[Furnace Celebration](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Celebration) 1 – 0 Tommi Lindgren.**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/qf1lindgren.jpg"></div>&#10;&#10;			<div><i>Tommi Lindgren</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/be/1e/be1e413a9e41a7a22686b5e1bc6634e089b1852ecc8470182b0d8225319f5ca1.jpg"></div>&#10;&#10;			<div><i>Tommi Lindgren</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 [Leaden Myr](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr) appropriately 'lead' off for Nakamura, with further acceleration thanks to [Gold Myr](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) . [Throne of Geth](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Geth) was next, and then a turn four [Molder Beast](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast) , which is apparently quite good with a [Throne of Geth](https://web.archive.org/web/20101128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Geth) ...
 

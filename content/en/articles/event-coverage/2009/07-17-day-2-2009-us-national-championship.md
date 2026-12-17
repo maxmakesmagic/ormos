@@ -691,7 +691,7 @@ He said his favorite pieces he’s done for **Magic** are [Unmask](https://web.a
 
 ![Tidehollow Sculler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidehollow+Sculler)
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 The line had started to build up behind me, so I asked one last question before moving on: What’s the best thing about being a **Magic** illustrator?
 
@@ -779,7 +779,7 @@ The table was covered with large-scale prints of his art (and some originals as 
 
  
 
-![Temple Garden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
+![Temple Garden](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)
 
 ![Watery Grave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
 
@@ -801,7 +801,7 @@ He’d been a model interviewee thus far, so I told him I was going to ask the b
 
  
 
-![Twiddle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twiddle)
+![Twiddle](https://i.ormos.uk/1e/40/1e40941196626f24990ad01455fdb94a1b8cd43979f95eeeeff86c44d2974a9f.jpg)
 
 Rob laughed. “That’s the number-one question I get,” he said. When he illustrated [Twiddle](https://web.archive.org/web/20090717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twiddle) for Alpha, the designers were still writing the rules and figuring out the flavor, and they weren’t quite sure yet what “tapping” or “untapping” would really mean in terms of art concept. They’d talked about wizards tapping into skeins of mana “like leylines,” and communicated that the game was color-based. Rob got this image in his head of colored leylines twisting together to perform a magical feat—in this case, levitating a rock. Later, Rob got the finished version of the rules and flavor and was able to pursue better directions for representing it.
 

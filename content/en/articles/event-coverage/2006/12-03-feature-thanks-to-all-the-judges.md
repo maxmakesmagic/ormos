@@ -80,4 +80,4 @@ Even more, as always, it's not just about the work but it's about the people. I 
 
 – Jaap Brouwer, Head Judge
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/judges_wide.jpg)
+![](https://i.ormos.uk/a3/58/a3581b1e48af2ad7adaf304ccc3b644f2a9a1ebad3fc6d7e31d97aae01f2ef3f.jpg)

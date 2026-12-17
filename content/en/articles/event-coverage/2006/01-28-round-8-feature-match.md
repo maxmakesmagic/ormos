@@ -44,7 +44,7 @@ archive_source:
   sha256: cc73108ce2cec8d292a0016fc96757d2a83410fa88253a6797223bc5ef97419e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm8_1.jpg)*Olivier Ruel is somewhere in there, honest*
+![](https://i.ormos.uk/60/cd/60cd87cf5617a3912d39664c6d08fc07699ac0f5fb2943617339ad5469019013.jpg)*Olivier Ruel is somewhere in there, honest*
 
 Both players are good friends of each other and so we should be in for a fun match here.  
  We decided to cover Olivier again because both him and Quention are such clowns so we couldn't let this one pass.
@@ -65,7 +65,7 @@ During sideboarding we played hangman with dutch words but I must be honest by s
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm8_2.jpg)*This is Quentin Martin's 'Olivier owns me' face*
+![](https://i.ormos.uk/4c/87/4c871537ae8e9a4faccebe433159f409f16c44ee033d28fda61e6f04ed143ae5.jpg)*This is Quentin Martin's 'Olivier owns me' face*
 
 Quentin makes Olivier go first and Olivier has to mulligan his first 7. It doesn't seem to hurt Oli at all as he comes out very strong with a Roofstalker Wright and a [Shambling Shell](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell).  
  Meanwhile Quentin only has a [Golgari Signet](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Signet) in his first 3 turns.

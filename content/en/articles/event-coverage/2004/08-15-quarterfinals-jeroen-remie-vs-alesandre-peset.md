@@ -48,7 +48,7 @@ This quarterfinal matchup was a repeat of the table two pairing from round fourt
 
 ### Game 1
 
-![Tooth and Nail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)
+![Tooth and Nail](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)
 
 Peset started this game very strongly with turn two [Oxidize](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) and turn three [Eternal Witness](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) returning [Oxidize](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize). Remie's draw was much slower but land heavy, which is very good if Peset destroys his artifact lands. Remie put some good pressure on but still had a slow draw that gave Peset plenty of time to set up his mana base. Peset did not have [Tooth and Nail](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) when he got to nine mana and at that point things looked good for Remie who won the next turn.  
  Remie 1-0

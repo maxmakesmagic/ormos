@@ -106,7 +106,7 @@ What the woman behind the desk failed to mention was exactly how far that fourth
 
 ## Saturday, August 27: 12:48 pm - Cube It
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_cube.jpg)*The cube!*
+![](https://i.ormos.uk/e2/43/e243963bcdc55de461f440c359b4c3a5a1a0f05744e1e595202eaa62398c70a0.jpg)*The cube!*
 
 Things are running a little behind right now because DCI Reporter imploded, but Gabe Walls and company have an outstanding recent acquisition for wasting time. Since Gabe won $90,000 at the World Series of Poker, he decided to put together a full-fledged cube, with real versions all of the most powerful cards in the game. He's about 90% finished compiling it and pros this weekend have been overjoyed to get to play with the Power 9 in their specialized draft decks. During the last draft, they even got Kenji and Oiso in on the action.
 
@@ -128,7 +128,7 @@ This is what the Day 1 field is playing. Special thanks to judge Mason Peatross 
 
 ## Saturday, August 27: 4:02 pm - Round 4 - Jeroen Remie vs. Richard Hoaen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_hoaen.jpg)*A Happy Rich Hoaen*
+![](https://i.ormos.uk/8b/ca/8bca1eb95b539cf70b91c92af1cb72b7984cbcc80d285e06b692521cb4092b84.jpg)*A Happy Rich Hoaen*
 
 "The same seventy-five…" noted Jeroen Remie as I sat down at the feature match table.  
  "God, the legend mirror match must be soooo stupid," admitted Hoaen, clearly trying to drive me away from the table. "It should get pretty interesting after boards though, because we both have no clue." The deck they are both playing is actually Deck X, Osamu Fujita's white-blue deck from Taipei.
@@ -141,7 +141,7 @@ Hoaen eventually wore Remie down and dropped Hokori and Isamaru on the same turn
 
 Hoaen 1 - Remie 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_remie.jpg)*Jeroen Remie's hands are faster than light*
+![](https://i.ormos.uk/9f/d7/9fd7930d2e349c61137fb5d9b99e0b1949d9da6781474cb1abb32f40b6eefcbb.jpg)*Jeroen Remie's hands are faster than light*
 
 Game 2 was lightning fast, with both players ramping directly into fatties - Remie's Yosei and [Eight-and-a-Half-Tails](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails) squaring off against a lonely [Patron of the Kitsune](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Kitsune) for Hoaen. Protection from White seems pretty good in a battle of white decks, and Remie evened the match at one game a piece when Hoaen drew basically nothing else.
 
@@ -155,7 +155,7 @@ Hoaen 2 - Remie 1
 
 ## Saturday, August 27: 4:09 pm - Round 4 Mini Feature - Kalani Atkinson vs. Charlie Hodges
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_kalani.jpg)*Kalani Atkinson*
+![](https://i.ormos.uk/9f/88/9f8839479d530164a9f1ea1bfd9109e82a281d6cc26467085f993ff3a84f35fe.jpg)*Kalani Atkinson*
 
 Kalani Atkinson is a 29-year-old mother of two from Salt Lake City, who won her Regionals and traveled to U.S. Nationals two weeks ago which she describes as "I got my but kicked." Hodges is a 24-year-old electrical engineer from Boise, Idaho.
 
@@ -177,7 +177,7 @@ Mike Flores also checked in a short while ago telling me he win his PTQ this wee
 
 ## Saturday, August 27: 5:47 pm - Round 6 - John Fiorillo vs. Gadiel Szleifer
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpslc05/b_fiorillo.jpg)*John Fiorillo*
+![](https://i.ormos.uk/86/ae/86ae82651f1ff1ce5778bd50928a2b4e2003974628347d9a5f1b723bdb580c00.jpg)*John Fiorillo*
 
 Gadiel Szleifer is a little bit familiar with this format. After all, he won a Pro Tour playing [Gifts Ungiven](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) back in May, and he's playing the same deck with only slight modifications today as well. Through five rounds, his only blemish is a draw. His opponent is John Fiorillo, editor of Brainburst.com and one of the members of The Seven Kings. John is here this weekend searching for admission into Pro Tour-Los Angeles. His weapon of choice this weekend is Mono-Blue Control, a deck that fares better against Gifts than almost any other in the field.
 
@@ -187,7 +187,7 @@ Gadiel Szleifer is a little bit familiar with this format. After all, he won a P
 
 Szleifer obviously mulliganned his first hand in game 1, but kept his second six, casting a Top on turn 1 and then [Sickening Shoal](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal) removing [Hideous Laughter](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) on turn 2 to kill Fiorillo's [Jushi Apprentice](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice). Two [Pithing Needle](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)s from Fiorillo shut down the Top and a fresh [Ghost-Lit Stalker](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost-Lit+Stalker), making sure Fiorillo could keep a full hand. Szleifer then began to inflict Chinese water torture on Fiorillo, plinking away at John's life two points at a time. Fiorillo's land drops stopped at four, making it very difficult for him to do anything, especially as he began discarding cards. Kokusho from Szleifer met [Hisoka's Defiance](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hisoka%27s+Defiance), as Fiorillo's life dropped to nine and then seven. Fiorillo finally found a fifth land and cast Meloku, losing it immediately to a [Sickening Shoal](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal). A second Meloku stuck and Fiorillo stabilized as Gadiel built mana and began to search for an opening to finish the New Jersey native off.
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 The game then turned *very* slow. Fiorillo began to beat down with Meloku while Gadiel searched for options. A series of spells plus splices let Szleifer kill both of Fiorillo's [Pithing Needle](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)s, animate Kagemaro via [Goryo's Vengeance](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance), and clear the board, though Fiorillo did use [Consuming Vortex](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) to return Meloku to his had. The precarious life total for John was too much though as his board position had been wrecked, and Gadiel finished him off the next turn with a pair of [Vengeance](https://web.archive.org/web/20050828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeance)s ala Goryo, targeting Kokusho and Meloku and attacking for the win.
 

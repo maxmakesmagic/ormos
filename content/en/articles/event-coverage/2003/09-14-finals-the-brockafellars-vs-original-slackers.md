@@ -53,7 +53,7 @@ render_recovery:
 ---
 The magical life has not been overly kind to Brock Parker lately. He did quite well back in the day, and was even qualified for the Masters in 2001 due to solid finishes on both the Pro Tour and the GP circuit. After that he pretty much fell off the radar, even being the topic for such team names as the Brock Bottom. His original teammates Jensen and Linde never really stopped playing with him in team events though, and now here they are in the finals.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a776.jpg)
+![](https://i.ormos.uk/88/54/8854f08f6007318639d8a49500777a6d10c1e521eb034f919f6894ea9fa5631f.jpg)
 
 The Swede Lovre Crnobori has been playing for a few years with the Norwegian pros, doing a lot of money drafting and modoing. The Norwegians are known for their good success in limited formats, and Lovre started to learn fast. He played a few Gateways and a Pro Tour with different established Norwegians getting decent results. Regardless of that he found himself abandoned for this event. He then managed to hook up with fellow Swede Rickard Osterberg and Jake Smith, a Brit living in Norway. It is fair to say that the boys are doing quite well in this tournament. Of note is the fact that the team name under which these three foreigners won a qualifier in Oslo, Norway was Team Norway. Ah, those Europeans and their sarcasm.
 
@@ -65,7 +65,7 @@ Lovre cycled [Macetail Hystrodon](https://web.archive.org/web/20030914000000/htt
 
 Parker 1 – 0 Crnobori
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a777.jpg)
+![](https://i.ormos.uk/bf/b0/bfb0fc7a96df078ffaef97d01f38f75e93f45e635498274bdbc563ce4dab6e3a.jpg)
 
 For everyone planning on playing these Big Men mirror matches, I do not suggest missing land drops.
 

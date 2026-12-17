@@ -44,7 +44,7 @@ archive_source:
   sha256: 01d03e3bb7c969eb6e9e6184ab6b84aed7ec0a64d5ebb01b9c36163daab4d782
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/qf2_1.jpg)
+![](https://i.ormos.uk/ab/9f/ab9f9324e56c648886d3146700cd1ab22fa48aa5fa37f665e7dbc94052d0a025.jpg)
 
 Local hero Maxime and Vassilis Fatouros from Greece are both quite unexperienced. Vassilis competed at his first PT in San Diego earlier this month and Maxime never made a day 2 or won a PTQ before. Vassilis brings Goblins to the table whereas Maxime plays a mono red land dectruction deck.
 
@@ -60,7 +60,7 @@ Maxime is clearly very nervous and should have won Game 1 if he would have been 
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/qf2_2.jpg)
+![](https://i.ormos.uk/6a/22/6a22e29d293db972ec1d0b72cfb549933dbdf72c1d7fde2d2541b149a265ee5a.jpg)
 
 Vassilis has to mulligan but is first to play with a Sledder. Once again Maxime stone rains Vassilis´ land on turn 2. [Slith Firewalker](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker) enters play and red zone for Maxime but is stopped from attacking next turn as Vassilis plays a Warchief and equips it with Skullclamp. Another Warchief comes down which does trade with the Firewalker, yielding Vassilis 2 cards.
 

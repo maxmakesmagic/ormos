@@ -44,7 +44,7 @@ archive_source:
   sha256: 7fc3401a0b0b0e923fadde6cbfe6c9477f94ad28447dc8ad770688b55413d973
 render_recovery: []
 ---
-In the all-German side of the semifinal bracket, Aaron Brackmann faced off against Christian Huttenberger in order to determine who will be facing a Japanese drafter in the finals. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/sf2_huttenberger.jpg)*Christian Huttenberger was in the semifinals of his first Pro Tour.*
+In the all-German side of the semifinal bracket, Aaron Brackmann faced off against Christian Huttenberger in order to determine who will be facing a Japanese drafter in the finals. ![](https://i.ormos.uk/36/44/36443404e96149fe741c035abe6cc8587662be689ed8a33ad1e64152641d6744.jpg)*Christian Huttenberger was in the semifinals of his first Pro Tour.*
 
 ### Game 1
 
@@ -68,7 +68,7 @@ Christian played a [Scatter the Seeds](https://web.archive.org/web/2006050700000
 
 Christian chose to play first, and each player kept for Game 2. The first threat of the game came from Christian in the form of [Freewind Equenaut](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freewind+Equenaut), which was met with one of the three [Silhana Starfletcher](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher)s in Brackmann's deck. The Equenaut would not be getting in just yet.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/sf2_brackmann.jpg)*Brackmann had reason to smile after taking an early lead.*
+![](https://i.ormos.uk/da/8f/da8f26814db1fda9804bf697c88f23c4f0b5d608a31fd644af1a7271a8c50dd1.jpg)*Brackmann had reason to smile after taking an early lead.*
 
 Christian followed up with a [Stinkweed Imp](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and passed to Aaron, who had to use his Starfletcher to help power out a [Bramble Elemental](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental). He took a flying attack from the Equenaut, before [Steamcore Weird](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamcore+Weird) shot [Stinkweed Imp](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) out of the sky, and allowed for an uncontested attack. Christian dredged it back and played it, only to have it hit by a [Seal of Fire](https://web.archive.org/web/20060507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire), allowing for more beatings.
 

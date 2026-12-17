@@ -48,7 +48,7 @@ Jon Sonne and Osyp Lebedowicz were teammates on TOGIT and its variations for yea
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/R5_Sonne_Osyp.jpg)*Osyp Lebedowicz and Jon Sonne battle for the 5-0 record.*
+![](https://i.ormos.uk/20/b6/20b69cdfedc8d6f756a3fd53777637beaf11a20a0e898f91de493e8b2f9fda78.jpg)*Osyp Lebedowicz and Jon Sonne battle for the 5-0 record.*
 
 Sonne opened the match action with a turn-two suspended [Errant Ephemeron](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron), while Osyp cast [Prismatic Lens](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prismatic+Lens) and then [Mana Skimmer](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Skimmer). The Skimmer attacked on turn four to put Sonne's lone red source of mana on lock. Osyp followed this with [Skulking Knight](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Knight) and [Pit Keeper](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pit+Keeper), and then smashed a face-down [Brine Elemental](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) with [Orcish Cannonade](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Cannonade), taking easy control of the game. 
 

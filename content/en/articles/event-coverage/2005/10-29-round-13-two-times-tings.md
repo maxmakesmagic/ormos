@@ -62,7 +62,7 @@ Oiso decided to go for the throat with a [Terravore](https://web.archive.org/web
 
 Nassif, with only cantrips and [Condescend](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)s in hand, began to do some mental math on how much damage he was willing to take from the beast. Nassif had to let the creature continue to attack, as casting [Ice](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) left him wide open for a lethal [Balancing Act](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balancing+Act). Oiso looked like he was willing to take the risk, but ultimately passed with Nassif at 5 life.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm13_oiso.jpg)*Oiso tried to wear down Nassif in Game 1.*
+![](https://i.ormos.uk/18/94/189462ef36d587a8058acef34e2eb49c8f0eaa2bafe0afc09055749068f4b220.jpg)*Oiso tried to wear down Nassif in Game 1.*
 
 Nassif did draw a Brushhopper of his own, but chose to try to bait a counter out of Oiso's hand with multiple [Ice](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice) first. Oiso didn't rise to the bait and stoically let his creature become tapped each attack step and passed the turn.
 
@@ -76,7 +76,7 @@ Nassif offered his [Terravore](https://web.archive.org/web/20051029000000/https:
 
 Nassif 1, Oiso 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/fm13_nassif.jpg)*Nassif knew his Pro Tour life was on the line in Round 13.*
+![](https://i.ormos.uk/30/32/3032c3f0e7c3df0f4355d756096be9b470364038ed663d6decaeadba5be38676.jpg)*Nassif knew his Pro Tour life was on the line in Round 13.*
 
 ### Game 2
 
@@ -88,7 +88,7 @@ Oiso Wished for [Cranial Extraction](https://web.archive.org/web/20051029000000/
 
 Nassif thought things were getting hectic and cast [Obliterate](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) with a green mana floating. Oiso chose to not counter [Obliterate](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) but cast a Chant in response, to prevent a [Life](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) from the Loam casting that turn. Nassif waited two turns to draw another green source and got right back in it with three returned lands.
 
-![Terravore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terravore)
+![Terravore](https://i.ormos.uk/d9/84/d984fbaead921b65d981ffa11c953075f737b7568397e44611970cc2564633e5.jpg)
 
 Oiso did his best to find relevant cards with Top and [Serum Visions](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions), but it was looking like a repeat of Game 1 with fewer lands and cards than Nassif. Oiso still had a chance if he could get a [Terravore](https://web.archive.org/web/20051029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terravore) to stick, it would be lethal in two attacks.
 

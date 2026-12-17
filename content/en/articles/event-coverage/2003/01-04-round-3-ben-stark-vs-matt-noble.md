@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a975.jpg)
+![](https://i.ormos.uk/02/ee/02ee7a36ece47785459c4cfe4955decaf4b6010cceb12e597149e8a9de3bb256.jpg)
 
 The eternal question: Oath versus.....Ghoul Burst? It's the battle of the deck that won PT Houston versus the deck that had an awful showing at PT Houston. Ben Stark himself piloted the [Academy Rector](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector) based deck to a 33rd place finish at that tournament, and he swears that the deck performs better than its history would suggest. Matt won the die roll and chose to play first.
 
@@ -63,7 +63,7 @@ Matt took this opportunity to activate the namesake enchantment of his deck, mil
 
 Ben pondered his board position. He laid down a swamp, giving him the Patterned Bird, a Llanowar Elf, a [Swamp](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), a [Forest](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a [Plains](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains). His first play: hard-casting a second [Cabal Therapy](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy). As it successfully resolved, he picked up his opponent's graveyard, and counted each copy of the cards. Finally, he named [Mana Leak](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)—revealing a hand of [Krosan Reclamation](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation), [Fact or Fiction](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), and two other inconsequential cards. When Ben attempted to flash back his [Cabal Therapy](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) to kill his Rector, Matt responded with [Krosan Reclamation](https://web.archive.org/web/20030104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Reclamation) to shuffle both the second Therapy and the Rector into the library. With no recourse left in the game, Ben scooped.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpno03/a974.jpg)Matt Noble 1 – Ben Stark 0
+![](https://i.ormos.uk/8d/40/8d405b45473b031afb3bbeaf5d1a38e09167f1f6f94a650acf26d4bae645ca53.jpg)Matt Noble 1 – Ben Stark 0
 
 ### Game 2
 

@@ -181,7 +181,7 @@ There's still this weekend to talk about though. The new financial center of the
 
 ## Saturday, December 17: 2:07 p.m. - Round 4: Osyp Lebedowicz vs. Jon Sonne
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchar06/sonne.jpg)*Jon Sonne is hardly a man that would be intimidated by the likes of Joe Black.*
+![](https://i.ormos.uk/e0/22/e0221943aa0d8d5e94eed88d4b7ffb27355f0b2bf848857e71a22a9da68c6687.jpg)*Jon Sonne is hardly a man that would be intimidated by the likes of Joe Black.*
 
 I'm certain this is not the pairing these two players were looking for to kick off their Grand Prix experience, but here they are. Pro Tour Winner Osyp Lebedowicz is playing the uber-popular [Ichorid](https://web.archive.org/web/20051218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) deck, while Jon Sonne - a [Psychatog](https://web.archive.org/web/20051218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) player for the rest of Extended season - has changed his stripes and is running aggro Rock.
 
@@ -248,7 +248,7 @@ I promise never to subject you to such torture again.
 
 ## Saturday, December 17: 7:11 p.m. - Round 8: Kyle Goodman vs. Mike Krumb
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpchar06/r8_goodman.jpg)*Kyle Goodman - Only people who look like this are allowed to wear their collars up.*
+![](https://i.ormos.uk/d1/3f/d13f000bb8c8857b7a3d1e80f921ed9be414093ee4db3c904c0373ca168af675.jpg)*Kyle Goodman - Only people who look like this are allowed to wear their collars up.*
 
 Kyle Goodman is the type of rare Magic prodigy that seems to come along in floods. He, Gadiel Szleifer, and Jeff Garza are all around the same age (practically fetuses), and all have displayed impressive skill in spite of their youth. Perhaps it is the fact that their skull has yet to harden that allows them to hold such vast Magical knowledge, or maybe they store the knowledge in their tails… Garza has since fallen off the face of the earth, but Goodman seems to have solid Constructed finishes at almost every Pro Tour he attends and we all know what Gadiel has done. Goodman's opponent is none other than Michael Krumb, another Midwesterner who has two Grand Prix Top 8s to his name, but has yet to break out at the Pro Tour level.
 

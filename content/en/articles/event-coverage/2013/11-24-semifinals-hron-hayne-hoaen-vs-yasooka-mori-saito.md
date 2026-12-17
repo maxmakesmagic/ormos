@@ -52,7 +52,7 @@ It was very curious to see the two teams' decks after their draft. Somehow, the 
 
 Hayne and Yasooka were the first match to finish, though it took a full three games to get a result. Yasooka was the first up to bat, landing an early [Fleecemane Lion](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleecemane+Lion), which he proceeded to turn into a monster on the fourth turn. Normally, this would signal an aggressive posture, but Hayne's deck had come out swinging, as well. Between [Erebos's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%27s+Emissary), [Ill-Tempered Cyclops](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ill-Tempered+Cyclops), and [Felhide Minotaur](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Felhide+Minotaur), Hayne had quite an army, forcing Yasooka's Lion to play defensive duties. The role of offense was relegated to a [Staunch-Hearted Warrior](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staunch-Hearted+Warrior) onto which Yasooka bestowed a [Thassa's Emissary](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%27s+Emissary). The 7/7 got in for one hit before being cut down to size by a full defensive effort from Hayne, who lost his own monstrous Cyclops in the process.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_hayne.jpg)
+![](https://i.ormos.uk/32/7f/327fd66df7bef7eddc57ba992fd1053b10a7d371250502c62b24a226c9d1ba1a.jpg)
 
   
 *Alexander Hayne*
@@ -63,7 +63,7 @@ As exciting as the first game had been, the second was anticlimactic to the same
 
 "Ok," he said nodding.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_yaso.jpg)
+![](https://i.ormos.uk/d2/da/d2dad900304b128b520f89702121dab56c928ed9b5805b0f2c5d7c78f15af0a0.jpg)
 
   
 *Shouta Yasooka*
@@ -74,7 +74,7 @@ That laughter died quickly in the final game of the match, as he found himself b
 
 This match was not as quick as the one between Hayne and Yasooka, but it was certainly less interesting, mostly because both decks were so insanely defensive. Mori's deck featured two copies of [Akroan Horse](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Horse) to spew out a neverending stream of defenders. Hron's deck, meanwhile, was a heavy black deck that tended towards longer games with his Gray Merchants of Asphodel.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_hron.jpg)
+![](https://i.ormos.uk/12/ee/12ee4da5441dd2375c86bc690e70aecde44a83cab9b40cd9b759602b392e4d40.jpg)
 
   
 *Mike Hron*
@@ -83,7 +83,7 @@ In the first game, things played out just like this, with Mori finding both of h
 
 In the second game, the [Insatiable Harpy](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy) and Gray Merchant once again set up the lifegain express, matched by a more aggressive board from Mori. A [Crackling Triton](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Triton) with [Ordeal of Purphoros](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ordeal+of+Purphoros) was able to deal with the [Insatiable Harpy](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insatiable+Harpy), but the pressure soon came back in the form of [Mogis's Marauder](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogis%27s+Marauder). Again down to 4, Mori was forced to sacrifice his biggest threat, the Triton, to kill a freshly-cast [Blood-Toll Harpy](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood-Toll+Harpy) in order to stay alive. Mori did manage to slightly stabilize with a second [Akroan Horse](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Horse), but a pair of regenerating [Deathbellow Raider](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathbellow+Raider)s were able to rip through Mihara's defenses and eventually finish the match.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_mori.jpg)
+![](https://i.ormos.uk/a2/c3/a2c3125c48971b001bb96150789f620d36daf5d3dd13a36fb4438802de80d1a6.jpg)
 
   
 *Katsuhiro Mori*
@@ -92,7 +92,7 @@ In the second game, the [Insatiable Harpy](https://web.archive.org/web/201311240
 
 Though the match was already decided, and Hron, Hoaen, and Hayne were already headed to the finals, it would be unfair not to include the epic match between Rich Hoaen and Tomoharu Saito. Hoaen started down, forced to mulligan to six on the play. The board developed slowly, mostly due to Saito's reasonably defensive front. [Sylvan Caryatid](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) and [Wavecrash Triton](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wavecrash+Triton) forced Hoaen to keep his team of small white creatures at bay, leaving him to just build up his board. This ultimately played into Hoaen's hand, as his ever-increasing number of white permanents allowed him to drop [Heliod, God of the Sun](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun), and animate it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_saito.jpg)
+![](https://i.ormos.uk/a2/eb/a2eb865db3a17ba9cf739281c5833ff586adc4a36af972479f68233e6cafe298.jpg)
 
   
 *Tomoharu Saito*
@@ -101,7 +101,7 @@ Saito kept things interesting, adding enchantment after enchantment to his [Wave
 
 And he was going to need them. The attacks from the growing Triton had dropped him down to a meager 4 life before he was able to start chump blocking. This left a slight window for Saito to kill Hoaen, but the Limited master had a timely [Ray of Dissolution](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Dissolution) to get rid of an attempted [Nimbus Naiad](https://web.archive.org/web/20131124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimbus+Naiad), which would have been immediately lethal.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/sf_hoaen.jpg)
+![](https://i.ormos.uk/d0/6a/d06aad900f70afff50db763c8600b3568811b968854a41b33408037ef4639f23.jpg)
 
   
 *Rich Hoaen*

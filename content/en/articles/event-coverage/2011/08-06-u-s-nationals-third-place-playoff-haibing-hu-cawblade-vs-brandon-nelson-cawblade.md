@@ -49,7 +49,7 @@ So this match-up is a big deal. I mean, sure there's a difference between the wi
 
 Brandon Nelson knows about line-riding, coming so close to the train multiple times. This weekend marks the *second* time he had to make the Finals to get enough points for the next Pro level, and this is the *second* time he's finished Top 4. The saving grace is that he's completely psyched to represent Team USA. The Minnesota native has rocked this convention hall all weekend and he just needs to rock it a little more.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%201.jpg)
+![](https://i.ormos.uk/20/43/204379571ee592922bee1922a1706efb6350f272859aa38c1907b2d9201ac71d.jpg)
 
 Here to crush his pitiful optimistic Rocky-like dreams is Texas' Haibing Hu. A long-time circuit player, Hu made his big-stage debut all the way back in Pro Tour—Nice in 2002. He has a fantastic story from that trip about German customs officers and emergency passports shipped from America. Ask him sometime. Luckily, since Worlds in on the home front, there should be less customs troubles this time around. Hu, in his Top 8 profile declared on a scale of 1 to 10, representing America was "maybe a 7." A 7?! For that, Hu, I'm openly rooting for Nelson. Whatcha going to do about it, America-hater? Haibing Hu? More like Haibing Boo!
 
@@ -61,7 +61,7 @@ Hu won the die roll, and added to his card disadvantage by going down to six. He
 
 Like a total boss, Hu ripped an Island off the top to play a [Squadron Hawk](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) and act like it was never an issue. While, Nelson, for whom it actually never was an issue, passed the turn right back. Hu, failing to continue his boss-like land-drawing activities, spent the next few turns attacking for one, then discarding – first a [Timely Reinforcements](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements), then a [Squadron Hawk](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk). Speaking of the [Reinforcements](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=220074), Nelson made the totals 20-24 when he cast his own, backed by a [Spell Pierce](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) to answer Hu's.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%202.jpg)
+![](https://i.ormos.uk/d9/69/d9697e0334fc56823c465bafd851a730069abd38ab018bde4da6fc9aa4dd89f3.jpg)
 
 Nelson sat on a Sphinx and three [Mana Leak](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), while Hu had three of his own, though with an [Oblivion Ring](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring), [Day of Judgment](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and another Hawk instead of the Sphinx. Hu hit his fourth land and threw Hawks at Hawks. It was 16-23, and it looked like Hu had drawn out of his land troubles, though he still didn't have the excess to pay for [Mana Leak](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s the way Nelson had.
 
@@ -75,7 +75,7 @@ I bet if we made Brandon score his excitement about Nationals on a 1-to-10 scale
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%203.jpg)
+![](https://i.ormos.uk/77/ea/77ea2cb33c2deb36d889e42357ff017b1edf80ce8e75ca2b9c4573a0deefd2ca.jpg)
 
  
 
@@ -87,7 +87,7 @@ It was now Nelson who was land-light, and making him pay two more for his [Timel
 
 Nelson's soldiers took two loyalty counters off Gideon and the Revoke took down the Sword. The Minnesotan tried to [Mana Leak](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) Hu's [Emeria Angel](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emeria+Angel), but the last card in the Texan's hand was a Leak of his own. Nelson chuckled and the scores soon became 13-6.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%204.jpg)
+![](https://i.ormos.uk/9a/b0/9ab0d8614b148932145e3e477c8d5d370acc86eab11a9ac4f60a08324f5e5faa.jpg)
 
 Nelson still had the [Day of Judgment](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and finally used it with Hu in top-deck mode. Nelson's two-card grip had that Sword and an [Into the Roil](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil). His off-the-top [Gideon Jura](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) was answered by Hu's off-the-top [Consecrated Sphinx](https://web.archive.org/web/20110806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrated+Sphinx). The big flyer drew two for Hu before going back to his hand with the Roil. Hu took 8 and it was 7-6.
 
@@ -115,7 +115,7 @@ He didn't find it.
 
 See? Rootin' for the underdog. Oh yeah.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%205.jpg)
+![](https://i.ormos.uk/f7/7f/f77f104563669ca4c986e3d634e6f5119015959d3ad2c7d8d0ab47a45666f4ef.jpg)
 
 ### Game Four
 
@@ -135,7 +135,7 @@ The extra cards drew him into a [Consecrated Sphinx](https://web.archive.org/web
 
 Ok, so now Hu is no longer the underdog, so my allegiance has switched yet again. This time, it's for America. Whoever wins this game, it's a win for America! USA! USA! USA!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%206.jpg)
+![](https://i.ormos.uk/73/1a/731acec6f3fe5d2fbd2b54b84bd8dfeae99b1ed979ffa0a6437b8d2e39e9cfb5.jpg)
 
 ### Game Five
 
@@ -183,7 +183,7 @@ Nelson was in shock. After this whole weekend, how could it come down to forgett
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/3rd%20place%207.jpg)
+![](https://i.ormos.uk/ea/df/eadfd13bd009b9a57ad9fa8d16d8c16d6c0c1c0d03d7b2ff33c60382bffd1c14.jpg)
 
  
 

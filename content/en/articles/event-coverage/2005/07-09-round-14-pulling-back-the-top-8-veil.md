@@ -44,7 +44,7 @@ archive_source:
   sha256: 3e7721bb2f729c229ba4b1d9c33f15598ab310d9c2b84f93c0318d6c75858a8f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm14_pinkster_fujita.jpg)*The pressure was tightening for a spot in the Top 8.*
+![](https://i.ormos.uk/7f/e9/7fe924696894f9beedacd8d427591d289c48d6f29f9bafe55a5ff09a75a6f81f.jpg)*The pressure was tightening for a spot in the Top 8.*
 
 Both players stood at 10-3 coming into the round. With two rounds to go, it wasn't clear how many players, if any, would make Top 8 with 33 points, so both players were hungrily looking to add another three points to their total. For Tsuyoshi Fujita it would be a chance to improve on the second-place finish already on his resume, which came at Pro Tour Tokyo at the hands of Zvi Mowshowitz and "The Solution." For Pinkster of The Netherlands, it would be a chance for his first shot at a Pro Tour title.
 
@@ -58,7 +58,7 @@ Pinkster 1, Fujita 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fm14_pinkster.jpg)*Wilco wasn't sure when he was quite dead in Game 2.*
+![](https://i.ormos.uk/e8/3e/e83eb8cd3ecf327a6f050030b5a073e3eedb46fb5308d8cfcf69daa1b273a81f.jpg)*Wilco wasn't sure when he was quite dead in Game 2.*
 
 For this one it was Fujita on the attack, starting with [Wicked Akuba](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba), [Raving Oni-Slave](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raving+Oni-Slave), [Hand of Cruelty](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty), and [Kemuri-Onna](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kemuri-Onna). Pinkster did his best to trade the board down to something more manageable but he was too behind on tempo to pull anything off.
 

@@ -48,7 +48,7 @@ After [watching Nicolai Herzog select](/en/articles/event-coverage/2005/11-30-dr
 
 For Round 7, Nicolai was matched up against Tiago Chan of Portugal, an up-and-comer who has put in some solid finishes lately. For his opening hand Herzog opened up five land, [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow), and [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light). After just a brief moment of consideration he tossed it back, peeking at the next three cards, which turned out to be an unimpressive [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains), [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow) No. 2, and [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fh_herzog.jpg)*Mulligans plagued Nico in Round 7.*
+![](https://i.ormos.uk/5c/a7/5ca765b1fdeabb8322e274698372b30cad0940b7cbd13921d9da18386f322fc1.jpg)*Mulligans plagued Nico in Round 7.*
 
 The next one turned out to be good enough to use. He was able to [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) Chan's [Selesnya Evangel](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel), but didn't have anything for the second one that followed it up, and the [Watchwolf](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) that came next made for an impressive board and a ground force that Nicolai wouldn't be getting through anytime soon. When the [Watchwolf](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) hit play, Nico laughed. "That went all the way around the table?"
 
@@ -74,7 +74,7 @@ On Nicolai's next turn he drew the first Evangel, to which we joked that it was 
 
 The centaurs traded, and his opponent, with five open mana, just passed the turn. Nicolai was incredulous.
 
-![Scatter the Seeds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scatter+the+Seeds)
+![Scatter the Seeds](https://i.ormos.uk/8b/51/8b51adb7ec334081755de69967bba75776d3a18ccf6aae008e138b5bc1215649.jpg)
 
 "My turn? Really?" It turned out to be an end-of-turn [Scatter the Seeds](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds), but with two Evangels online backed up by [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer) this wasn't a very threatening play. Nicolai was more alert, sitting up higher in his chair and looking much more confident, but then [Hour of Reckoning](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Reckoning) hit, evening the board at three tokens each. Nicolai gave a big sigh and sent his pile of creatures off to the graveyard.
 
@@ -116,7 +116,7 @@ Game 1 was a rapid affair as the deck just didn't show up to play, sputtering on
 
 That brings us to Round 9 and Tomoharu Saito. Saito was above Nicolai at 6-1-1 after a 1-0-1 start with his draft deck, so a win here for Nicolai would drop one of the table's leaders below him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fh_herzogsaito.jpg)*Nico faced a tough opponent in Tomoharu Saito in Round 9.*
+![](https://i.ormos.uk/46/67/466781d4d41efc93634deb96fadb9dceccd32815a44672ac2778ddc975cf9f8b.jpg)*Nico faced a tough opponent in Tomoharu Saito in Round 9.*
 
 Nicolai's deck showed up to this match with a vengeance. He began on the play with Evangel, [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer), and then a convoked [Root-Kin Ally](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Root-Kin+Ally). Stuck on three lands for a couple turns, this was nonetheless a very strong start while his opponent had a very slow opening developing his mana with a Signet and [Spectral Searchlight](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Searchlight).
 

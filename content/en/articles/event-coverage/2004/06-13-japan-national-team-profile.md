@@ -44,7 +44,7 @@ archive_source:
   sha256: 43d42fdf492152dc480417c0b09c2cdf2f4e8fcef7b7729a5784b03227f89957
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/nt1.jpg)
+![](https://i.ormos.uk/e7/e1/e7e11bf3144a6fc39e2806bd37d5e789d6c07702efd96f486532fc1d83836032.jpg)
 
 Japan has never failed to send high caliber players to the World Championship. This year, the team's chances look quite good, though it lacks some of the powerhouse veterans expected to be on the team. But with a mix of famous names and dark horses, the Land of the Rising Sun has a strong shot at capturing the World Championship.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 7bdfb4f75c1ad209002dd8392037aa32d18b6422a257b95ce942bfca51564c43
 render_recovery: []
 ---
-![Oxidize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidize)
+![Oxidize](https://i.ormos.uk/56/d5/56d55919a8d6687f8dfefc1a87c44d3adf0ce46ab97ee00d7c6aafc85c4cd80e.jpg)
 
 After establishing that Affinity was the obvious deck for this Block format, the next goal of most play test groups was to find the obvious countermeasure. How do you beat a deck full of artifacts? Well, you build a deck that destroys them.
 
@@ -58,7 +58,7 @@ After that, it's a matter of filling out the rest of the deck. [Troll Ascetic](h
 
 Quite a few players also decided to give up on the Green altogether. The Italians have a mono-Red concoction that plays [Solemn Simulacrum](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) as its only artifact. [Slith Firewalker](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker) provides early beats while [Arc-Slogger](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) brings up the rear. The deck uses [Detonate](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate) and [Echoing Ruin](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin) to put the hurt on the lands of Affinity decks and even includes [Molten Rain](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) for additional land destruction.
 
-![Furnace Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)
+![Furnace Dragon](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)
 
 Kai Budde and the Germans have taken a different approach to the mono-Red deck. They've traded in the concept of an artifact-less build for the sheer power of [Furnace Dragon](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon). [Great Furnace](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace)s, Talismans, [Cloudpost](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost)s and [Chromatic Sphere](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)s allow them to accelerate out a Dragon quickly enough to stop Affinity before it gets out of control. Even when the ability isn't devastating, the 5/5 flying body can be enough to bring an end to many games, and the deck is built so that none of its own threats die to the entering play effect.
 

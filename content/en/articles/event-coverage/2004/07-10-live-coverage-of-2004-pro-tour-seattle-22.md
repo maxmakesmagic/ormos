@@ -44,7 +44,7 @@ archive_source:
   sha256: 7d20d79118d150c3e8f601d9ea6771c48814e68305b60a2b095dd53c006557b2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/day2.jpg)
+![](https://i.ormos.uk/5b/3f/5b3f6115dc43c7266c8ef1a4d08f896185499ec883840c407716b11f10647c9d.jpg)
 
 The glass is definitely half-full…
 

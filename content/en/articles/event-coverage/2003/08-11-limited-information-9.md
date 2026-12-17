@@ -424,7 +424,7 @@ In any case I have to say the Krosan Warchief is just in another league, with re
 
 **Ben Stark**: This pack comes down to Krosan Warchief and Ambush Commander. While the Krosan Warchief is faster and more tribal, it doesn't flat out win you the game like the Commander does. The Commander is a bomb while the Warchief is a strong card. So I would take Ambush Commander, the more powerful card.
 
-<figure class="card-frame"><a><img alt="Krosan Vorine" src="http://www.wizards.com/global/images/magic/general/Krosan_Vorine.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Krosan Vorine" src="https://i.ormos.uk/ce/60/ce608e1c499677d997f7699a588c16dcdd339cb24c2f2ea26c62a4b5b9dcba1b.jpg"></a></figure>
 
 **Victor van den Broek**: I'd pick Krosan Warchief here. You have enough beasts already to play it and it's simply insane. Together with Krosan Vorine, you can pick off every single three power creature your opponent has and the Warchief makes sure your Gournas come out in time to stop any flying beaters. Also it's another beast for Wirewood Savage. The other realistic options you've got in this booster are Zombie Cutthroat and Ambush Commander. Cutthroat is good but it's not insane in this particular deck, where your opponent is going to expect your creatures to be big after morphing anyway. Ambush Commander is obviously a bomb, but so is Krosan Warchief. In this particular deck, the Warchief is just much stronger than Ambush Commander because more cards work with it. Just slam down the Warchief and smile.
 

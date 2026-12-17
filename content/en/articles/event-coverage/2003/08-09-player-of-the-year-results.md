@@ -46,7 +46,7 @@ render_recovery: []
 ---
 In addition to crowning the World Champion and the World Team Champions, World Championships closes out the Pro Tour season. That means that the races for Player of the Year and Rookie of the Year are finally decided, and the winners can look forward to a year of recognition and travel awards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a832.jpg)*Kai Budde, 2003 Player of the Year*Before we get to the actual unveiling, let's take a look back at how the season has shaped up.
+![](https://i.ormos.uk/f1/b3/f1b3f7f38178d468ee7ca4038157637e4d096832d3bf47a6ea7cc231c16f8f64.jpg)*Kai Budde, 2003 Player of the Year*Before we get to the actual unveiling, let's take a look back at how the season has shaped up.
 
 First there was Pro Tour – Boston, and it seemed a foregone conclusion that Phoenix Foundation (Budde, Baberowski, Blume) would continue their dominance of the Team Limited format. During the swiss it looked like Courtney's Boys (Wise, Maher, Reeves) would give them a run for their money, but they were bested by the unlikely trio of Canadians called 2020 (Pollock, Rood, Wolfman), who went on to have the honor of losing to Kai's squad.
 
@@ -54,7 +54,7 @@ That meant the Germans were setting the pace for the coming events. Then came Ho
 
 At Venice, Osyp Lebedowicz threw his hat in the ring, adding a Pro Tour victory to his already-solid season to join Maher, Gary and Baberowski in the hunt for Kai. Nicolai Herzog and William Jensen were moving up in the world, too. Still, they couldn't put up another mammoth performance, and at Yokohama Champion Mattias Jorstedt leapt into second place, twelve points behind Budde. That brought us to this weekend.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a815.jpg)*Masashi Ooiso, 2003 Rookie of the Year*Well, it was all settled during the swiss rounds. Budde, making a run at Top 8, saw his nearest competitors for Player of the Year fall by the wayside, ensuring that he would three-peat the coveted title. Yes, another year of free flights and hotels at Pro Tours for everyone's favorite unstoppable German. Granted, this year's race was a lot closer than previous years. Perhaps Budde's getting complacent in his success.
+![](https://i.ormos.uk/63/b2/63b229928e246d37661ee051f9df1c3e013ab94ed56e3284621bf195599580c1.jpg)*Masashi Ooiso, 2003 Rookie of the Year*Well, it was all settled during the swiss rounds. Budde, making a run at Top 8, saw his nearest competitors for Player of the Year fall by the wayside, ensuring that he would three-peat the coveted title. Yes, another year of free flights and hotels at Pro Tours for everyone's favorite unstoppable German. Granted, this year's race was a lot closer than previous years. Perhaps Budde's getting complacent in his success.
 
 At the same time as the big guns were duking it out for Player of the Year, some of the game's fledgling stars were trying to win a free trip to a Pro Tour of their choice by becoming Rookie of the Year.
 

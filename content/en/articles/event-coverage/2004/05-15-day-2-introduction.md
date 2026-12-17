@@ -44,7 +44,7 @@ archive_source:
   sha256: eb5b934f4ca37883ef82a18ec815b0dfd54c6706b5e2062e895921af0975d42d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/day2.jpg)
+![](https://i.ormos.uk/be/ed/beed522478dcd4d9b4f2c924caf72ca7fc1025c6cef95018d257331549a4e836.jpg)
 
 After seven rounds of draft, Anton Jonsson is on top of the standings with an undefeated record of 7-0. Jonsson has been the picture of consistency throughout his career, and at this pace, San Diego will just add another accomplishment to his growing resume. Joining him in the undefeated bracket are Antoine Ruel and Jean Charles Salvin. Christophe Haim is right below them in fourth, and yes, if you're keeping track, three of the Top 4 players at the moment are French. Other French players at 6-1 are Raphael Levy and Antoine Menard. It's been said that France and Japan are the two dominant forces in Magic at the moment, and looking at these standings, that theory gains even more credence.
 

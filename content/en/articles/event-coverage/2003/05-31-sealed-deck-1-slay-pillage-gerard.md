@@ -53,7 +53,7 @@ render_recovery:
 ---
 Scott McCord, Jon Sonne, and Gerard Fabiano make up the New York-based team Slay-Pillage-Gerard (a play on Slay-Pillage-Massacre, which was comprised of McCord, Sonne, and Eric Zeigler). The trio put up an impressive fourth place finish at Pro Tour – Boston, and have been enjoying the "gravy train" ever since, although jobs and other responsibilities have been keeping them from attending all the Pro Tours. All of them had to skip Yokohama, and McCord skipped Venice as well, putting him in danger of losing his qualified status.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a989.jpg)
+![](https://i.ormos.uk/9b/d3/9bd33b267ea1ae23a50149dfa2f6fdf102bb94321519f7dd670380dd64e7d57b.jpg)
 
 McCord is simply using all that as fuel for the fire. He's known as one of the best team limited players in the US, and is intent on leading his team onto Sunday play and beyond.
 

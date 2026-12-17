@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/db1.jpg)
+![](https://i.ormos.uk/eb/2c/eb2c7d9060d889318ca306cd5811c4cbc441ceafa5b2177a98902866f285da57.jpg)
 
 Sam "the Brit" Gomersall has become a well-known and well-travelled face on the Grand Prix circuit. As well as travelling to most of the European events Sam also crosses the Atlantic and turns up to the US GP's as well. Recently he's just completed a whirlwind tour of Asia, starting with PT Kobe and culminating in a 17th place finish at GP Sendai last weekend.
 

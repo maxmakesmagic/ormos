@@ -44,7 +44,7 @@ archive_source:
   sha256: 6814f4d59c4bfc54deeb59bd98dfa757e929cf8588490bd49a3631287c782c81
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm14_1.jpg)
+![](https://i.ormos.uk/6a/f7/6af72b84a5ecb7dc26f5daa39ad0980ffcdf43534b9417adbf1f319a09836131.jpg)
 
 Mr. Ken'ichi Fujita is not just old school- he's ancient. The "Boss" has been playing Magic since before the game had been translated to Japanese, and is still kicking around today, putting up solid finishes in tournaments all the while. He's collected a few Grand Prix trophies and was looking to add a Nationals one to his mantle last year, but he came in ninth on tiebreakers. This time around he's started off at 7-1, and is on his way to taking that extra step towards Sunday. His opponent, Shuuhei Nakamura, is the only player remaining with no losses. Nakamura is another veteran, who has Grand Prix success under his belt, in addition to winning the traditional end of the year tournament in Japan.
 
@@ -62,7 +62,7 @@ Fujita- 1 Nakamura- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm14_2.jpg)
+![](https://i.ormos.uk/84/de/84de373ae12d6d9f423f46c452a9bba14093ae6ea83fdc271d17dea9ed86e43f.jpg)
 
 Nakamura had a Battered Golem, and Fujita cycled through Stand Firm to find some cards he could use. The Golem attacked for three, and Nakamura's [Spire Golem](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Golem) died to [Electrostatic Bolt](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt). Fujita brought out Furnace Whelp, and Nakamura attacked with his Golem. When he played [Chromatic Sphere](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), he forgot to untap the Golem. Fujita's Dragon came through for damage, and [Slith Ascendant](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant) died on the spot to Lose Hope. Thanks to the [Chromatic Sphere](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), Nakamura's Skyreach Manta came out as a menacing 5/5 creature. Fujita only had two mountains, so his Whelp would be unable to force a trade. He untapped, played Wand of the Elementals, and ended his turn. Nakamura attacked with this Manta and Golem, and the Golem traded with the Whelp. Nakamura played another Manta, this time as a 4/4. Fujita just laughed, and conceded.
 

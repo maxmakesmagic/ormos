@@ -75,7 +75,7 @@ After a few more turns of squat from Yasooka and more creatures from Huber, Shou
 
  
 
-![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 Persist in an incredibly powerful mechanic, and in that last game it lived up to the hype it’s been generating. Having to deal with the Finks twice if he was going to at all forced Yasooka to Terror off Mutavaults, which was he would rather have kept around since it was less damage he would take, as well as a method of tying up Huber’s mana. Even when he did manage to kill the Finks, it just came back in a slightly smaller form—one that was still able to trade with most of Yasooka’s men.
 
@@ -95,7 +95,7 @@ Turn five brought an [I](https://web.archive.org/web/20080523000000/https://gath
 
 Huber decided to take it a little slow, and opted to merely send his Perfect and a Mutavault at Yasooka. The Japanese player used [Cryptic Command](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) to bounce the Perfect and draw a card, which shrunk the damage he would take down to 2. Huber replaced his Perfect with a [Chameleon Colossus](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus) and passed the turn back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthol08/Feature1.jpg)
+![](https://i.ormos.uk/64/34/64346e05d6a9a568c297f86e0f1bc9d841cb44fd6992e0b080c9b462dfb2d37d.jpg)
 
 Yasooka was still unable to find a fifth land, and was facing down what seemed like too many threats to deal with. When Huber sent his Chameleon in the drop Yasooka to 1, a [Cryptic command](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+command) bounced it back to Huber’s hand. Yasooka stayed at 5, and Huber just played a [Bramblewood Paragon](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramblewood+Paragon) and redropped the Colossus. On his turn, Yasooka just drew his card, played a land, and said go. When the lethal attack came next turn, Yasooka was forced to [Cryptic Command](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) again to tap Huber’s team and send the Colossus back up to his hand. Huber decided that since Yasooka was more or less tapped out, he’d go for the kill with a Squall Line for the last 5. A Pact of Negation did little more than delay the inevitable. Yasooka could either lose the game to his Pact, or to lethal damage on the next turn to being tapped out. He chose the honorable path, and succumbed to Huber’s army, which had sent just enough guys to kill Yasooka even if he had a Slaughter Pact.
 

@@ -48,7 +48,7 @@ Key:
  CMU: Carnegie Mellon University, an educational facility in Pittsburgh, Pennsylvania.  
  TOGIT: The Only Game In Town, a gaming facility in northern New Jersey
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a871.jpg)
+![](https://i.ormos.uk/ed/62/ed62d7c6a54ef019c6067d19dc6b20042563a53ab03c628bd36f452a36115cb7.jpg)
 
 At the top of the standings, a perfect 6-0 going into today's last round, is Eugene Harvey, a member of two of the current best teams in Magic, CMU and TOGIT. Harvey, the reigning US National Champion and GP New Orleans finalist, grew up in Jersey but went to school in Pittsburgh, and has brought these two groups together. The results have been spectacular.
 

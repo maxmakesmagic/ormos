@@ -127,7 +127,7 @@ A good way to start day two, with the person who has accumulated the most Pro po
 
 ### Game 1
 
-![Aether Vial](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)
+![Aether Vial](https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg)
 
 Olivier wins the roll and keeps. Kai grimaces, and then mulligans. Olivier explained how he had been sleeping in a hotel room which held eight people, with some of the others playing poker all night, the perfect preparation for the second day of a grand prix, while Kai had been staying with Jelger Wiegersma.
 
@@ -239,7 +239,7 @@ Ruben had gone 9-0 on day one and Christian had gone 8-0-1, so I thought I could
 
 I went over to this match on table two as it entered the crucial stage of Game 3. Ruben had an [Aluren](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) deck and Christian a [Life](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life) deck, and they were tied 1-1.
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 Ruben had [Island](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), [Havenwood Battleground](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Havenwood+Battleground), [Yavimaya Coast](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast), [Swamp](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), [Birds of Paradise](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and [Pernicious Deed](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) in play, 18 life and [Cavern Harpy](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cavern+Harpy), [Living Wish](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish) and [Vampiric Tutor](https://web.archive.org/web/20050228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) in hand.
 

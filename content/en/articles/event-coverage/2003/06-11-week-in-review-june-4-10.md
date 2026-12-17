@@ -214,7 +214,7 @@ So far no word of the results at these two tournaments. If you have any informat
 
 ### Nationals: Italy
 
-![](http://www.wizards.com/tournaments/images/nationals.gif)Italy Nationals took place the weekend before last.
+![](https://i.ormos.uk/10/a3/10a369377dadb6b5e8cdecf54492c27665af18d24393f7349bb0ba9dcc47cbb4.gif)Italy Nationals took place the weekend before last.
 
 The Top 8 contained 3 r-g decks, an Astral Slide deck, a Psychatog deck, a Wake deck, a monoblack control deck, and an elf deck. Daniel Canavesi (r-g) defeated Fabio Saviori (Astral Slide), to take the title. 
 
@@ -228,7 +228,7 @@ The 2003 Italian National team is Daniel Canavesi, Fabio Saviori, and Alessandro
 
 ### Event Horizon Invitational
 
-![](http://www.wizards.com/sideboard/images/ehi03/006.jpg)
+![](https://i.ormos.uk/20/de/20de28e0ecd612f9f43673f24681f403e8430a76f8c076b4594d7d0d9ce88b92.jpg)
 
 The Event Horizon Invitational, a semi-Premier invitational tournament organized to celebrate Texas Magic, took place the weekend before last. The tournament used a variety of interesting formats created solely for use in the event: 4-Way Solomon Draft, Build a Better Mousetrap, MQ, Your Own Set of Rules, and Complete the Block. Among those competing in the event were pro players David Williams, Neil Reeves, and Grand Prix-New Orleans Top 8er Carl Lobato. 
 

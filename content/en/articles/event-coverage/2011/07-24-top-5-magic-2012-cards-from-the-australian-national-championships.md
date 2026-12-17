@@ -48,7 +48,7 @@ It's been an exciting weekend here in Canberra, where the brand new Core Set: Ma
 
  
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim%20Lavamancer)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim%20Lavamancer)
+[![](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim%20Lavamancer)
 
 [Grim Lavamancer](https://web.archive.org/web/20110724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)
 
@@ -57,7 +57,7 @@ This fiery little Red one-drop has seen plenty of play in its day, and again thi
   
   
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion%20Ring)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion%20Ring)
 
 [Oblivion Ring](https://web.archive.org/web/20110724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 
@@ -66,7 +66,7 @@ This reprint may have arrived just a moment too late to keep [Jace, the Mind Scu
   
   
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn%20Simulacrum)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn%20Simulacrum)
+[![](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)](https://web.archive.org/web/20110724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn%20Simulacrum)
 
 [Solemn Simulacrum](https://web.archive.org/web/20110724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)
 

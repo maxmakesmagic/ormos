@@ -44,7 +44,7 @@ archive_source:
   sha256: 729c7a241b89eb8c5c122a3c60e2fbc0da29a472ba16d9697103656f37f753f7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/quentin-terry.jpg)*This match drew a crowd right from the start.*
+![](https://i.ormos.uk/ed/b8/edb8db5287b036cf90f00742d8b88c7f26b1e5d6d93dfc2ea7be60c454f3fcfd.jpg)*This match drew a crowd right from the start.*
 
 There has been a rumour running around for a while now that the English cannot draft, but Quentin Martin is looking to put the quash on that bit of nonsense. For this round, it would be none other than Terry Soh standing in his way. Quentin started with a perfect 20 on the die roll, and chose to play first. His red/blue/green deck is running high on four drops, but has fair card quality. He looked at his opening seven, and decided that they just weren't good enough when playing for a Pro Tour top eight. 
 
@@ -74,7 +74,7 @@ Terry Soh wins game 1.
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/terry.jpg)*Soh was up to his usual tricks this match.*
+![](https://i.ormos.uk/ba/7e/ba7e62405b743f011aaad5ffa6002cc97d78485c21c85cc738e82103aa8f2519.jpg)*Soh was up to his usual tricks this match.*
 
 After being very mana flooded in Game 1, Quentin had to mulligan his opening six on the play. Terry had the first good 7 card hand of the match and kept. He also had the first play of the game in [Sell-Sword Brute](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sell-Sword+Brute), while Quentin stuck with his regular [Gelectrode](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) start.
 
@@ -104,7 +104,7 @@ Ultimately it was Quentin that had board advantage, with a Weird, followed by an
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/quentin2.jpg)*Take one down for the Queen!*
+![](https://i.ormos.uk/b3/0f/b30f17f7f4224fecebb7d29291b532991cd794ce2161ec7269b63ce6bea63c2b.jpg)*Take one down for the Queen!*
 
 Time was drawing close in the match, and each player was playing at an impressive rate. Terry took a mulligan on the play, and Quentin did the same.
 

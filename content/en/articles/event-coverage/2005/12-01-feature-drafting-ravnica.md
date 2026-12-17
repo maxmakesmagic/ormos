@@ -80,7 +80,7 @@ This archetype shares the same colors as the previous one but wants entirely dif
 
 ### Selesnya Convoke
 
-![Selesnya Evangel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Evangel)
+![Selesnya Evangel](https://i.ormos.uk/60/04/600489b798c27ddd9bb706525e55d52ed208c4eccda84e7f29c51b78e3592571.jpg)
 
 *Key cards:*  
 [Fists of Ironwood](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood)  
@@ -106,7 +106,7 @@ This archetype combines fat creatures with the inevitability of [Dredge](https:/
 
 ### Boros Rush
 
-![Skyknight Legionnaire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)
+![Skyknight Legionnaire](https://i.ormos.uk/17/c6/17c6546e93123d9bdd712b34e98bae97173394bcb24a3ea335d97dc5f2b7234a.jpg)
 
 *Key cards:*  
 [Skyknight Legionnaire](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)  
@@ -130,7 +130,7 @@ Boros rush decks, as seen in Constructed, simply want to deal 20 damage as quick
 
 I haven't personally drafted this archetype much but I've heard claims that it can work. The idea is to use the controlling side of the Boros guild to slow the game down and win with fliers, or perhaps expensive bombs like [Razia, Boros Archangel](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel) or [Blazing Archon](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon). Decent cards like [Blockbuster](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blockbuster) that other decks can't find a home for can be picked up late, while cards like [Faith's Fetters](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and the [Thundersong Trumpeter](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter) can be snatched up early.
 
-![Drake Familiar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drake+Familiar)
+![Drake Familiar](https://i.ormos.uk/0a/0f/0a0f0386e2308160f3a2c9e3177993922425856e0d9e821bbf2d3ece9df7bb7d.jpg)
 
  
 

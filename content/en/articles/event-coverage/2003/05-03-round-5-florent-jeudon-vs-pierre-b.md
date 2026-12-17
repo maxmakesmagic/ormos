@@ -48,7 +48,7 @@ These players were on a maximal twelve points going into the round. Florent will
 
 ### Game 1
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 Pierre went first and the two players made early creatures that ignored each other. Florent had a [Festering Goblin](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) and a [Severed Legion](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Severed+Legion) against two [Mistform Dreamer](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer)s for Pierre B. Pierre's hand was rather good as well – he had a [Gempalm Incinerator](https://web.archive.org/web/20030503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Incinerator) which could kill any of Florent's creatures with a little help from the illusions.
 

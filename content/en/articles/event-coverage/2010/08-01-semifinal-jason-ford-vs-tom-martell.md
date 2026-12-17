@@ -56,7 +56,7 @@ Martell kicked off the action with a first turn [Sensei's Divining Top](https://
 
 Martel wasted little time breaking the enchantment with an end of turn [Brainstorm](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), and Ford discarded an [Innocent Blood](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) and a [Pernicious Deed](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) after drawing his cards.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/sf2ford.jpg"></div>&#10;&#10;			<div><i>Jason Ford works to stay awake during an epic first game</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/94/c8/94c85c45e20bf6169c3f201025e6688dfd54ce9547a1ea8b545ece49ce36ce8c.jpg"></div>&#10;&#10;			<div><i>Jason Ford works to stay awake during an epic first game</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 A few turns of "draw go" and "draw, Top, go" kept things moving along. Ford [Wasteland](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)ed a [Tundra](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra) and played a [Pernicious Deed](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed). Martell had multiple Tops on the table, but nothing else to worry about with Deed. He continued to activate Top to find an edge.
 
@@ -82,7 +82,7 @@ Martell played the Top then dropped another [Tarmogoyf](https://web.archive.org/
 
 The reason was soon clear, as [Innocent Blood](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) killed the offending 5/6.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/sf2game.jpg"></div>&#10;&#10;			<div><i>Now you know everything you need to know about game one</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/bd/07bd7d809f8d575772091d5cf9745884e172bd52a42b7ceb037d63d1120423d9.jpg"></div>&#10;&#10;			<div><i>Now you know everything you need to know about game one</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Martell continued to play threats, as a Jace began to use its plus-two ability to Fateseal Ford. Factory continued attacking, but now aimed at the Planeswalker. The pattern repeated itself for several turns as Martell used the time Jace bought to work his Tops.
 
@@ -114,7 +114,7 @@ Game 2
 
 The first action of the game was Martell's turn three [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) after both players hit their first land drops. A [Spell Pierce](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Pierce) met [Red Elemental Blast](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast), allowing Martell the luxury of an early [Counterbalance](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance). Though any flips would have to be blind for the time being.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpcol10/sf2martell.jpg"></div>&#10;&#10;			<div><i>After an epic game one, Martell made short work of Ford in game two</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/80/82/80821f59ec2f494506a91b64d5c38a4532cce58e998cb24fb9793ade0b4e1a92.jpg"></div>&#10;&#10;			<div><i>After an epic game one, Martell made short work of Ford in game two</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Ford attempted [Jace, the Mind Sculptor](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) on his turn, but lost it to a [Force of Will](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) that pitched [Vendillion Clique](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendillion+Clique). Martell then had his own Jace.
 

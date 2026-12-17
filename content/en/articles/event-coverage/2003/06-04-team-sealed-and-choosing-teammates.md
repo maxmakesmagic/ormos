@@ -94,7 +94,7 @@ render_recovery:
 ---
 Team play is the perfect hybrid between competitive play and casual play. It combines the tension of competition with the relaxation of playing **Magic** with your friends. You’re not competing with everyone in the room as two people are on your side. Wins are twice as sweet while losses are about half the pain.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/808.jpg)
+![](https://i.ormos.uk/27/eb/27eb2965a672932ba8d8047aaf0665c8c7a554ffe05961436c6d53e586dd97a3.jpg)
 
 That is what makes team play my favorite format. Of course I’ve been on the same team for a long time although our name change from www.star-maker.nl/lap to www.lowlandgames.com might not make that all too transparent. Together with Frank Karsten and Jelger Wiegersma, I’ve played about a tenth of my total amount of tournaments and, as a result, we’re pretty close as a team. When we open our sealed decks, we know what needs to be done and each one of us sorts the cards and lays them out as needed. Communication goes smoothly and we know how to resolve issues if they come up. Those kinds of things are what you want to have in a team. Make sure you know your teammates well – and preferably consider them friends. At the very least, make sure that you are willing to spend a couple of days with your teammates without getting the urge to murder one of them. Friendship is sometimes difficult to find in teams. 
 

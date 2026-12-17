@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## David Humpherys vs. Jens Thoren
 
-![Jens Thoren](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm5_1.jpg)
+![Jens Thoren](https://i.ormos.uk/08/16/0816063870ad33a43a00a57b18d8a954f267b8708e554c13731fd3c3e0f895f8.jpg)
 
 Jens Thoren's reign as the Invitational Champion will come to a close when Bob Maher and Mattias Jorstedt fight it out for the honor of designing the next invitational card on Sunday. They will have their work cut out for them to top Jens's card from last year--[Solemn Simulacrum](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). Jens ended in the middle of a clump of players with 9-6 records that were tied for third but he fell one win short of having a chance to be the fist player to go back to back--or even win two for that matter--in the Invitational.
 
@@ -85,7 +85,7 @@ Jens removed the [Alpha Myr](https://web.archive.org/web/20040514000000/https://
 
 Dave sent in the Den-Guard and got in two more points of damage. He shrugged and played a [Pteron Ghost](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost). Jens sent only his Rats into battle and Dave fell to eighteen. He pushed the Rats card to the bottom of his deck and used the Pendant again on upkeep liking the [Vulshok Gauntlets](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) he saw there even though he did not have the mana to make use of it that turn. He played the equipment and passed with no attack.
 
-![Dave Humpherys](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm5_2.jpg)
+![Dave Humpherys](https://i.ormos.uk/90/34/903437c3161ed6f123a24239c02f087233004b0539f8f401e9e6f356a4bb6cfe.jpg)
 
 Jens had a [Bonesplitter](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) for his Rats and Dave put the [Pteron Ghost](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) in the way. He tried to kill it with his Tooth but Jens was ready with its foil the Scale. Dave made a 6/6 soldier on his turn with the Gauntlets and sent it into the red zone. When he pumped the Den-Guard to a 7/6 Jens slammed a [Murderous Spoils](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Spoils) down. He went to take the Gauntlets but Dave slowed him down and killed the Hoverguard with a [Shrapnel Blast](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast).
 

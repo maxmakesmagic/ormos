@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Ben peers down at his deck with the Eye of the Tiger](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/stark1.jpg)
+![Ben peers down at his deck with the Eye of the Tiger](https://i.ormos.uk/e8/31/e831c95f1de0b462c8b482591c1352718c28314ad97841573d3efef8a3dd63b7.jpg)
 
 Ben Stark has not lost a match on Day One of a Grand Prix since *Mirrodin* was released. Without so much as seeing the cards since the Prerelease, prior to arriving at Grand Prix: Kansas City, he rolled off eight straight wins on Day One. He went on to parlay that performance into a Top 8 finish. He proved himself equally adept at Constructed when he mirrored his Kansas City feat with a 7-0 run on Day One and another Top 8. Granted he had three byes each time but that should take nothing away from the young man who is coming to be regarded as one of the elite American players.
 
@@ -71,7 +71,7 @@ Ben began by sorting out his deck's chaff and tossing it in a pile. With *Mirrod
 
 "Dear God! Is this card good or not?" Ben was referring to the [Eater of Days](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days). "If they can't kill it you definitely win-what are they going to do with the extra turns? Attack you?" Ben set the 9/8 flying trampler aside and plowed forward with the rest of his cards. "I hear these guys are good," he muttered as he laid out a pair of [Arcbound Bruiser](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Bruiser)s. As his deck unfolded Ben did not like the shape it was taking.
 
-![Eater of Days](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eater+of+Days)
+![Eater of Days](https://i.ormos.uk/e1/71/e1711eaa7c435206c809fe2655e14d25653b581f949d72c1d22731d59b4a65b1.jpg)
 
 "I don't like to rely on artifact men because all the good decks have so much removal. My Kansas City deck was so good because it had things like triple [Tel-Jilad Archers](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers)-not like this deck. I do like that my deck does not have any equipment. In Sealed Deck people are all about playing with [Turn to Dust](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Dust) and [Unforge](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unforge), which will be dead draws against me."
 
@@ -85,7 +85,7 @@ With the removal of an [Arcbound Lancer](https://web.archive.org/web/20040207000
 
 Ben made a point of showing off one of his pet cards, the [Slith Predator](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Predator). "One of the main reasons I didn't run the splash is this little beater. He is a personal fave of mine. I want him to come down on turn two. I am happy if he trades with a Myr and I am happy if they have no turn two play." He also cited the green hungry [Tangle Golem](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem) and the triple green [Plated Slagwurm](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Slagwurm) as reasons for sticking to two colors.
 
-![Decisions, decisions.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/stark2.jpg)
+![Decisions, decisions.](https://i.ormos.uk/3c/b7/3cb7211fcbf7bff5a85121f2df86f5069c009ff2a20ac12bfca2040d2d5adc10.jpg)
 
 As he looked over his decklist one final time he contemplated the [Eater of Days](https://web.archive.org/web/20040207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eater+of+Days) again and quickly put it back in his sideboard. "I wish it was less risky. I don't know what situation I might want to side it in. Even a deck with no artifact removal like blue-black could still have bounce."
 

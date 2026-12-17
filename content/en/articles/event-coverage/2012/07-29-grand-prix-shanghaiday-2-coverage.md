@@ -380,7 +380,7 @@ Despite taking a loss in the Featured Match to his fellow countryman (Kuo Tzu Ch
 
 Huang started decently well, but good things never seem to last. He had the choice of [Silklash Spider](https://web.archive.org/web/20120729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silklash+Spider) , [Rancor](https://web.archive.org/web/20120729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) and [Cower in Fear](https://web.archive.org/web/20120729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cower+in+Fear) from a relatively weak pack and his next pack presented him with [Mwonvuli Beast Tracker](https://web.archive.org/web/20120729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Beast+Tracker) , perfect for tutoring up the bomb he had just picked. However, green started to dry up and there was no clear secondary color to dip into. At this juncture, Huang's draft seemed like a fiasco, and he was eager to rip open his next booster to try and pick up the pieces.
 
-![Silklash Spider](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silklash+Spider)![Mwonvuli Beast Tracker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mwonvuli+Beast+Tracker)
+![Silklash Spider](https://i.ormos.uk/2b/99/2b99345c438717472564f627ca2337817c6f0be7d12e7434a15b39051aba692c.jpg)![Mwonvuli Beast Tracker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mwonvuli+Beast+Tracker)
 
 *The two best cards from a pitiable first booster.*
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **Peer Kröger**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a540.jpg)
+![](https://i.ormos.uk/7d/86/7d86662bae62bba10edfba9b7528e25889f6f82b5d7cad87a723cc05fae37389.jpg)
 
 Peer is no stranger to the Top 8 of Pro Tours—although he may be a stranger to players outside of Germany who have not been with the game very long. The Berlin resident made his third appearance on Day 3 this weekend. The last two times were PT Dallas in 1996 and PT Mainz in 1997. 
 
@@ -62,7 +62,7 @@ Pro Tour New Orleans is another story. Despite being back on the gravy train aft
 
 **Gabe Walls**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a533.jpg)
+![](https://i.ormos.uk/1e/b3/1eb315d2a016af2f71925b6472927057ac2d6e99fe6ad0d00a1808dc6ff9be3f.jpg)
 
 Gabe Walls is relatively new to the Pro Tour circuit and until Nationals had not posted any money finishes. He has followed that up impressively with another Top 8 here in Berlin. In addition to his Top 8 finish he also won a key match against fellow Top 8 finisher Tuomo Nieminen that earned him and his teammates the Worlds Team Championship. He has more than made up for his previous lack of winnings with his paycheck for this past week's hard work.
 
@@ -76,7 +76,7 @@ Gabe is currently attending school at All-State University but his thinking abou
 
 **Wolfgang Eder**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a539.jpg)
+![](https://i.ormos.uk/56/d5/56d56d2974899c9fa28b19268396c39686b0ee9b4a0b7ec0581745cb97a6573d.jpg)
 
 Germany's newest member of the Top 8 club is Wolfgang Eder--a Magic everyman. After a questionable play in the Top 8 of the World Championships he was difficult to find. Someone suggested that he did not want to think or talk about Magic after his painful loss. 
 
@@ -90,7 +90,7 @@ His team failed to qualify for Boston, falling in the finals but he is now on th
 
 **Jeroen Remie**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a535.jpg)
+![](https://i.ormos.uk/81/ae/81aef24029af2656f23e834fc1bdb381bedc5cc5c72c6974c4e2ea7dadb93ea2.jpg)
 
 Leading up to Pro Tour Houston, this Dutch player was in the midst of a good year. He picked his game up to a new level in Houston posting his first Top 8 Pro Tour ever. A regular column on Brainburst pushed him further into the spotlight of Magic celebrity. 
 
@@ -104,7 +104,7 @@ He credits the break and new perspective on having some fun with Magic as key to
 
 **Tuomo Nieminen**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a542.jpg)
+![](https://i.ormos.uk/b3/b1/b3b11e61d345d36faff6b576ec56f5469772296f6695e288ee096b97ea0201da.jpg)
 
 Tuomo certainly earned a name for himself this weekend—and perhaps a reputation. During the Swiss portions of the event he only lost three matches all weekend. He had a chance to draw with the reigning World Champion Carlos Romao in the final round but chose to play and knock the champ out of contention for Day 3.
 
@@ -120,7 +120,7 @@ He reconsidered and could not help smiling, "I won so much money this weekend...
 
 **Dave Humpherys**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a536.jpg)
+![](https://i.ormos.uk/76/b3/76b3f1ef48dcc5b546b27234630e17b1054dac52249ab5c30bfd99add4fd9515.jpg)
 
 Dave is one of the original member of Your Move Games. He was attending school in the area when he caught the Magic bug and met Rob Dougherty and company. Since graduating he has been living in San Diego and catching up with friends and family that he hadn't seen much of between grad school and Magic. 
 
@@ -134,7 +134,7 @@ This was Dave's fourth time playing on a Sunday—excluding team events—and it
 
 **Daniel Zink**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a541.jpg)
+![](https://i.ormos.uk/e8/ae/e8ae9ca5beed1e0f392fdbc1c0dca7817bb0282f9b1e7265051fcb5cb24e3054.jpg)
 
 For most players, winning Nationals or placing well at a major tournament would be incentive to dedicate even more time to Magic, but that wasn't the case for Daniel Zink. Zink, a player from Bochum, Germany, had a great run a few years back, winning German Nationals and coming in fourth at the European Championships. After that success, he decided to take some time off for his girlfriend and other interests. He hasn't quite come back at full steam either, and plays about once a month. He does play a lot of Magic Online, however, which helps keep his skills sharp. To get ready for Worlds, he stayed at Dirk Baberowski's house for about four days, testing with Baberowski, Marco Blume and Kai Budde. That preparation paid off, as Zink now finds himself with the opportunity to become a World Champion. It's apparent that he has the talent to win, and with the help of Germany's best, he should be successful for a long time to come. 
 

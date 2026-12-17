@@ -53,7 +53,7 @@ render_recovery:
 ---
 Team Your Move Games is one of the most dominant teams in the circuit. They won the first Team Pro Tour in Washington, D.C. in 1999, and ended up as semi-finalists at the first GP: Pittsburgh in 2000. Since then, their understanding of the intricacies of Team Sealed has only increased. Few large events, either team or individual, go by without a red dragon T-shirt somewhere in the Top 8, and it'll be fascinating to see how Rob, Darwin, and Dave deal with Scourge's impact on this format.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gppit03/a988.jpg)
+![](https://i.ormos.uk/85/cc/85cc79393cb906f4d1a4f664133fe096dcba39a234bf3ba11d9399b45b83de6e.jpg)
 
 "Last time, the reporter kept making fun of us," Darwin jokes. "They kept writing, 'How can you play with those cards? They're terrible!'" Indeed, the boys from Boston are certainly not strangers to the feature-match tables. 
 
@@ -81,7 +81,7 @@ After further consideration, Darwin goes with the Clerics. "I have half-a-dozen 
 
 Rob turns back to his own deck, and now looks through Darwin's rejected black cards to see if he can find something else that fits. Meanwhile, Dave is merrily tossing together a blue/red deck while providing helpful comments on Rob's deck. "The question is, is this green/black better than the green/red?" Rob asks rhetorically. 
 
-![Festering Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
+![Festering Goblin](https://i.ormos.uk/1e/5e/1e5e6cd2691883f1cbc1aded347d7ffac70edb0c0b490e15b92e0987eeff8a8d.jpg)
 
 "I think that Dave's bad cards are worse than your bad cards," Darwin comments. Rob agrees and pulls out the red, replacing it with black. Time for some rearranging! Darwin hands off the black removal, including the [Swat](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat), and lays his deck out again. "The nice thing about this is that it improves Dave's card quality, and doesn't hurt mine at all," Rob adds. "How do you guys feel about me not playing this card?" Rob then asks the table. It's a [Hunting Pack](https://web.archive.org/web/20030531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Pack).
 

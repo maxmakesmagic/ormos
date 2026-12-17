@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a897.jpg)
+![](https://i.ormos.uk/a1/54/a154746b746c1311e60d22ff44d7e730f28074a316195277110a0bc37b04758d.jpg)
 
 The long weekend culminates in this. Asahara's blue-white deck against Tanaka's red-green monstrosity, with cash and glory on the line. Both players are surprisingly relaxed considering the stakes. Fatigue definitely plays a part in that. Both have little energy left to play up to the crowd. They need their best focused on the game at hand.
 
@@ -65,7 +65,7 @@ Asahara 1 – Tanaka 0
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a895.jpg)
+![](https://i.ormos.uk/3b/0f/3b0fe984b4fc248604e3c55fd28e3dd2ff92a42b8addede31511a9e79835301d.jpg)
 
 Tanaka got exactly the start he needed against Asahara's air force for Game 2: Back-to-back Timberwatch Elves followed by [Airdrop Condor](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Airdrop+Condor) to snarl the air. Asahara had opened with [Stoic Champion](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Champion) and facedown [Ascending Aven](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven). He added [Dive Bomber](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dive+Bomber) and [Mistform Seaswift](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Seaswift) to the mix. Tanaka made a [Treespring Lorian](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian), getting ready to attack.
 
@@ -77,7 +77,7 @@ Asahara 1 – Tanaka 1
 
 ### Game 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkyo03/a896.jpg)
+![](https://i.ormos.uk/4d/be/4dbeacf14cd56737d01f7869f4f244ca2133353dca3236e4339428d7062d6393.jpg)
 
 Now it was Tanaka's turn to mulligan. With Asahara leading off, it wasn't looking good for him. Asahara started with a morph. Tanaka played a very unthreatening [Flamewave Invoker](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamewave+Invoker). Asahara showed him [Ascending Aven](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven). Tanaka hit for two and played [Symbiotic Elf](https://web.archive.org/web/20030330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Elf), apparently drawing from the less-than-insane side of his deck. Asahara hit for three in the air and made another morph.
 

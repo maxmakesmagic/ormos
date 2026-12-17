@@ -104,7 +104,7 @@ Rider tried another Centaur, but Hoaen had the [Logic](https://web.archive.org/w
 
 "I don't believe this guy." – Richard Hoaen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a897.jpg)
+![](https://i.ormos.uk/3d/ec/3dec05ce59e7bcfa2fac2919937b86c46b7c06e311dc70d9dac223ac1f4c74ab.jpg)
 
 "Who's the loser match?" – Elijah Pollock
 

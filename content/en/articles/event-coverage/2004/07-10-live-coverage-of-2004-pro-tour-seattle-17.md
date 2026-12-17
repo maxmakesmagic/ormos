@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphei02/a916.jpg)
+![](https://i.ormos.uk/ff/fd/fffd64d9fb11e2ceba33fca3722d2fde06f5eb1f83a6737a088480566b9c65f6.jpg)
 
 For the first time since 1998, the Pro Tour has returned to the city of Seattle. Though it's been a while since the Emerald City hosted the tour, it was originally the ultimate destination for Magic competitors, as it was the location of the World Championships from 1995 to 1998. Here's a stroll down memory lane to see what past action has taken place in Seattle.
 
@@ -164,7 +164,7 @@ Held at the Wizards of the Coast tournament center and won by Czech player Jakub
 
 Held at the University of Washington, this event was won by then-newcomer Brian Selden. Amazingly, despite this event occurring *six years* ago, *six* of that year's top 8 are here this weekend as well -- myself and Alan Comer from Wizards of the Coast, plus competitors Ben Rubin, Jon Finkel (his first Worlds top 8), Chris Pikula, and Raphael Levy.
 
-![One of Magic's funniest, Chris Pikula](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsea04/feat4_1.jpg)
+![One of Magic's funniest, Chris Pikula](https://i.ormos.uk/36/a7/36a7b4eaa8c2e1de9cb209fb9cc735f325f9448a80eaf554120c3cee32bdbcb3.jpg)
 
 One of my fondest memories from this event was when I was in the audience for the finals match between the youngsters Selden (with Recurring/Survival) and Rubin (with the Tempest-based version of the Sligh deck). Brian Weissman and Chris Pikula were doing the commentary for the match, which you could listen in on from the audience by using headphones that were provided.
 

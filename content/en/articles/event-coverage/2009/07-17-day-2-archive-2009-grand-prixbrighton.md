@@ -388,7 +388,7 @@ After having watched mono-black drafting for the last pod here at Grand Prix Bri
 
  
 
-![Bogardan Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)
+![Bogardan Hellkite](https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg)
 
 When Juza opened his pack, he saw two realistic choices staring back at him. One was [Lightning Bolt](https://web.archive.org/web/20090717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), and the other, [Bogardan Hellkite](https://web.archive.org/web/20090717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite). It sounds like a no brainer, right? The mythic rare over the common? Well, while Juza did go for the dragon, it is not quite that simple. By committing to a double red card pick one, he was signing up to potentially having a train wreck of a draft, as red is not a deep colour, and double red is a tough splash.
 

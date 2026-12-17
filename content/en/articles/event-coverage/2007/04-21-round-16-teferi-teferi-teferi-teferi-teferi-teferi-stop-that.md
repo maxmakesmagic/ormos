@@ -50,7 +50,7 @@ This was the question posed by Amiel Tenenbaum as he went to sit down opposite M
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R16_Morita_Tenenbaum.jpg)*Masahiko Morita and Amiel Tenenbaum trade Teferis and counterspells in the final round.*
+![](https://i.ormos.uk/9e/ec/9eec5628135f12c72e02dabe458db509ca47bae7d2be5d60d6b863b60fce1611.jpg)*Masahiko Morita and Amiel Tenenbaum trade Teferis and counterspells in the final round.*
 
 Morita began and went aggressive with a morph off 3 [Island](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s on turn three. He suspended [Ancestral Vision](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) on turn four, attacked and passed. Meanwhile, Amiel was simply playing lands, and building up mana on his storage lands. His first play was an [Aeon Chronicler](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) suspended for 3. All the while Morita continued to beat in with morphs, playing a second one to speed his clock. 
 
@@ -70,7 +70,7 @@ For his own turn, Amiel played [Careful Consideration](https://web.archive.org/w
 
 Amiel played a [Mystical Teachings](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) at the end of turn, and found himself a [Pull from Eternity](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+from+Eternity), which Morita responded to with a Teferi. [Damnation](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) put an end to that plan. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R16_Tenenbaum.jpg)*'Very obvious. Very obvious.'*
+![](https://i.ormos.uk/ec/34/ec342b2d9902890d49de5a77f523b898cc77cbe3837b5da8d3c30276fbe6294f.jpg)*'Very obvious. Very obvious.'*
 
 At the end of his own turn, in response to Amiel tapping out to put a counter on Caliform Pools, Morita played his Pull to stop another [Ancestral Vision](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), then a Teferi of his own to clear the board. Soon, Morita had yet a third Teferi. Amiel had to main phase flash back [Mystical Teachings](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) to find another Pull into Eternity for another Ancestral. Meanwhile, Teferi beat in, and was soon joined by [Riftwing Cloudskate](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), to bounce Amiel's fullest storage land. 
 
@@ -106,7 +106,7 @@ Morita tapped out for an [Aeon Chronicler](https://web.archive.org/web/200704210
 
 [Damnation](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) again cleared the board, and showed the next morph to be a [Willbender](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) too. Morita played Teferi and beat in further, taking Amiel to 6. At this point Tenenbaum had enough mana to make [Assembly-Worker](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assembly-Worker) tokens, but they wouldn't have to block, as he also had a [Sudden Death](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Death) for Teferi. He used [Mystical Teachings](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) to find a Teferi of his own in order to stop a freshly suspended [Aeon Chronicler](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) from Morita. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R16_Morita.jpg)*Morita reaches for victory.*
+![](https://i.ormos.uk/ad/8e/ad8e646bd2d7eb25dcd38f9d0fb4b8a019fd3aab7cb3ca05d7184b54d5869971.jpg)*Morita reaches for victory.*
 
 The Japanese player tried a [Riftwing Cloudskate](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate), only for it to be hit by [Dismal Failure](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismal+Failure). A second one was [Cancel](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)ed. The tide appeared to be turning in Amiel's favour all of a sudden, but time was now very tight. Morita played a morph and passed. Amiel flashed back [Mystical Teachings](https://web.archive.org/web/20070421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) for another one. 
 

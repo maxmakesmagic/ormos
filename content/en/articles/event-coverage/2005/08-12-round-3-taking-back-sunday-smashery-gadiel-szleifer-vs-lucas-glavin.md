@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Taking Back Sunday is not your father's **Magic** team. TBS - their name is taken from the band of the same name -- first came to light in the days leading up to Pro Tour-Philadelphia via a feud with the other American team, TOGIT. When Gadiel Szleifer won Pro Tour-Philadelphia by defeating Japan's Kenji Tsumura, the team lived up to its name.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm3_gadiel.jpg)*Gadiel hopes to take back another Sunday.*
+![](https://i.ormos.uk/04/18/04186f8e14779e0f022c1211f2a7fdbe5b4380fddba9882a8d50f0f0d808b6f2.jpg)*Gadiel hopes to take back another Sunday.*
 
 Still, they are not as rigid or as organized as the teams that have come before them. Rather than searching for a unified team deck, they seem to use their mailing list - which originally started as a MTGO clan - to test their decks out against each other and refine their own lists. It is more of democratic idea exchange than the traditionally hierarchal team structure where an alpha male leads the pack.
 
@@ -86,7 +86,7 @@ Gadiel tried to mount an army to swarm the dragon and get in enough damage but t
 
 Gadiel led off the rubber game with a [Suntail Hawk](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suntail+Hawk) but missed his next two land drops. Lucas did nothing but develop his mana during that time with the usual suspects. Gadiel made a second mana off of [Chrome Mox](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) and played the Skyhunter than had languished in his hand for the past few turns.
 
-![Glorious Anthem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorious+Anthem)
+![Glorious Anthem](https://i.ormos.uk/fb/39/fb394def9800f8b3ae93c19dfec95fe39b2d259024743f865ea852ae9b5af78e.jpg)
 
 Glavin's Shaman sat on the Mox. Gadiel winced as he put another Skyhunter into play.
 

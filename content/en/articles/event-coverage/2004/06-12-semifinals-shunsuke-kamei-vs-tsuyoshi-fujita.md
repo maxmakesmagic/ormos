@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/sf1_1.jpg)
+![](https://i.ormos.uk/e0/22/e022411855f2c169edbfac9166f8d93e84b07a3bfbbdfa1e67a03900de97fbcc.jpg)
 
 With a win here, either Kamei or Fujita will be guaranteed a spot on the Japanese National Team, and will go on to the finals, where the National Championship will be up for grabs. The loser will still be able to make the team via a third/fourth place match. This match should be particularly interesting, since Kamei is playing blue-white control, and Fujita is running red-green Goblins. Kamei has three copies of [Circle of Protection: Red](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) in his sideboard, which are far less powerful due to the fact that Fujita is packing enchantment removal. Beyond that, Kamei has the tried and true recipe of board clearing spells and efficient lifegain that can nullify aggressive decks like Fujita's. Fujita will need to get fast starts, and after sideboarding will need to have all the right answers to [Damping Matrix](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix) and [Circle of Protection: Red](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red).
 
@@ -69,7 +69,7 @@ Kamei- 0 Fujita- 2
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/sf1_2.jpg)
+![](https://i.ormos.uk/5c/56/5c56735bf38a6209620f928ad125b98295065b79f49518bf858e993050044053.jpg)
 
 Fujita had Skirk Prospector and Goblin Sledder in the first two turns, and Kamei played [Damping Matrix](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix). Fujita mana burned to keep Pulse math in his favor, and used [Viridian Shaman](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) to destroy the Matrix. Kamei cast [Wrath of God](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), and Fujita came back with a Warchief. He followed up with a [Skullclamp](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), and Goblin Sharpshooter a turn later was [Mana Leak](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)ed. The Warchief took the [Skullclamp](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp), and attacked for three. Fujita committed a bit more to the board on the next turn with a second Warchief, and attacked for five. [Wrath of God](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) took out the creatures, and Fujita got two cards. Another Warchief resolved, and took the [Skullclamp](https://web.archive.org/web/20040612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) to deal three damage. A turn later, Fujita attacked and Kamei cycled a Decree to make five blockers. It didn't matter, as Fujita played Siege Gang Commander and a Prospector to win the game and the match.
 

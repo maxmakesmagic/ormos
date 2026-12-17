@@ -50,7 +50,7 @@ Osyp Lebedowicz has been absent from recent Grand Prix because he's taking some 
 
 Sitting across from Osyp is one William Moreno, Constructed deckbuilding star. Due to his easy-going nature and occasional hobo-ish appearance, it's easy to give Billy beats, but that doesn't change the fact that he's a good man, an excellent deck designer and one of the better Americans on the Tour lately.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm7_moreno.jpg)*Billy Moreno was in fine form on Friday.*
+![](https://i.ormos.uk/5d/74/5d74ae739fe307b34ec56b35d01ce9b40abf07ef9e132bacb77ef80a5f82c905.jpg)*Billy Moreno was in fine form on Friday.*
 
 ### Game 1
 
@@ -64,7 +64,7 @@ Osyp used [Faith's Fetters](https://web.archive.org/web/20060728000000/https://g
 
 Moreno 1 - Lebedowicz 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/fm7_osyp.jpg)*Osyp battled back, but Moreno's deck was fearsome.*
+![](https://i.ormos.uk/04/82/0482208ed1a04bbfc10aff7727f0325a880c2c1fad74c710e2579a3199d175d3.jpg)*Osyp battled back, but Moreno's deck was fearsome.*
 
 ### Game 2
 

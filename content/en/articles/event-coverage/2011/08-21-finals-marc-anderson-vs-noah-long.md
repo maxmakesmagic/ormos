@@ -44,7 +44,7 @@ archive_source:
   sha256: e4bdfcc5384838dcd3a5dbc584cd2d30e284c554b654e3ca434f03aaad2cac7b
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/finals%20match.jpg)
+![](https://i.ormos.uk/55/e8/55e884787d97a48900d74840dd229762f790433217cebe63be2e5e97daa4d2cf.jpg)
 
 Noah Long offered a handshake to Marc Anderson as they sat down to play. "Congratulations on making the team!"
 
@@ -64,7 +64,7 @@ Long opened with [Raging Ravine](https://web.archive.org/web/20110821000000/http
 
 Long had [Verdant Catacombs](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Catacombs) to cash in his Expedition for a pair of mountains, putting him to the crucial six mana. He [Explore](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore)d, then passed the turn. Anderson [Preordain](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)ed and kept both. Long tapped six and played [Inferno](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno) Titan with one mana open. Anderson tried [Deceiver Exarch](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), but this time Long had [Dismember](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/finalsanderson.jpg)
+![](https://i.ormos.uk/fe/53/fe53e0fd8643d9819eed855fd7567f5476cc20816fb6ca0c06334019f66284d9.jpg)
 
 *Marc Anderson*
 
@@ -78,7 +78,7 @@ Anderson sent back his first hand, and groaned at his second, and went to five b
 
 Long [Explore](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore)d and played out two lands. His board was forest, mountain and two Valakuts. Anderson cast [Solemn \[autocard\]Simulacrum](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+%5Bautocard%5DSimulacrum)\[/autocard\] and got a mountain. Long played a forest and passed the turn back. Anderson cast [Birthing Pod](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) and turned the [Solemn \[autocard\]Simulacrum](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+%5Bautocard%5DSimulacrum)\[/autocard\] into [Acidic Slime](https://web.archive.org/web/20110821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime), killing Long's forest. He grinned sheepishly. "For a mull to five, it's been pretty good."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/canat11/finalslong.jpg)
+![](https://i.ormos.uk/73/f5/73f58c420dc9d0105568723b62504120601b94ecbaf2afc8543d62fae2090a10.jpg)
 
 *Noah Long*
 

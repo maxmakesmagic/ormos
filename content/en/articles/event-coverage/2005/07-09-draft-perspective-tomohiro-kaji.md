@@ -44,7 +44,7 @@ archive_source:
   sha256: 679837d1199dfbc8bddc14a74984be18d0933c1ed39859a69c3ee740a18eeaf5
 render_recovery: []
 ---
-I've been a Tomohiro Kaji fan since I saw him finish second to Tomoharu Saito last November at Grand Prix-Yokohama. At that time, he was a relatively unknown Japanese youngster who was respected in Japan, but who nobody knew elsewhere. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/dr4_kaji.jpg)*Kaji was in line with Geoffrey Siron and Masashi Oiso.*
+I've been a Tomohiro Kaji fan since I saw him finish second to Tomoharu Saito last November at Grand Prix-Yokohama. At that time, he was a relatively unknown Japanese youngster who was respected in Japan, but who nobody knew elsewhere. ![](https://i.ormos.uk/9f/b7/9fb7531570a8ae2fe80a6ccbcde78b9dd10a318c9afe0cbc2f40d697636016b6.jpg)*Kaji was in line with Geoffrey Siron and Masashi Oiso.*
 
 This year has changed that a great deal for Kaji, as a Top 4 at Pro Tour-Atlanta and a 10-2 record going into the final draft has secured his spot amongst **Magic**'s rising stars. He needed a win, a loss, and a draw in his final table to make it to another Sunday. What follows are the relevant picks Kaji agonized over while sitting in Pod 1 with these gentlemen. We've also listed the color archetype of each player so you can better see how the draft sorted out, with Kaji's picks in bold.
 
@@ -102,7 +102,7 @@ Kaji wound up with a solid deck, but not one that you'd want to have to play wit
 
 I'm sure that if he had known red was going to open up in Pack 2, he might have taken the [Torrent of Stone](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone) over the Miko in Pack 2, or maybe he would have taken the [Throat Slitter](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throat+Slitter) in Pack 1 and jumped into black, but after passing two [Devouring Greed](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed)s, Kaji figured that Larsson was in black right next to him, though he didn't necessarily know that Oiso was in black in front of him.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/dr4_kaji2.jpg)*Kaji was pleased with his white cards.*
+![](https://i.ormos.uk/f1/3a/f13a9755e7bd156975a1b7f241b0bd37cea239fb5eaadb5b607b0b6b74969b61.jpg)*Kaji was pleased with his white cards.*
 
 However, once the Ishi-Ishis started arriving, Tomohiro jumped into Red -- though not necessarily with both feet. He kept passing black cards like [Ogre Marauder](https://web.archive.org/web/20050709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Marauder)s, stocking Oiso's deck with gas while Kaji scrambled a bit for playables.
 

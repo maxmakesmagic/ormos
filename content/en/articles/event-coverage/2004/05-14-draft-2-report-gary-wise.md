@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Gary Wise](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/dr3_1.jpg)
+![Gary Wise](https://i.ormos.uk/e6/50/e650f577a887471002d117ac7f2dbad34b7ad9bea0ad865bb20df064b6e405ad.jpg)
 
 Gary Wise sighed as he looked at the cards laid out in front of him that he would use to build his deck, "I know I did something wrong in that draft. That is the problem with not playing as much. In the past I would make mistakes but I would see them. Now I have no idea what went wrong. I guess it was my first pick--maybe I should have taken [Looming Hoverguard](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard)."
 

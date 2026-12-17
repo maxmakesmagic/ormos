@@ -44,7 +44,7 @@ archive_source:
   sha256: c33d0d5fa3adb86cd0205eb8918fa2af38e6fa053c81f3aa23d8551bc5b71694
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm5_1.jpg)
+![](https://i.ormos.uk/19/2d/192dd0c9affa406ecc81c81d2e64cbb9127333a3bf5208a6f2a4154a206123c0.jpg)
 
 Milton's Boyd Hardie is probably best known as "that guy who took his shirt off". Two years ago in this very venue, Hardie won a make-or-break match to put him in the Top 8, and in celebration bared his ample carriage. All photographic evidence was destroyed. Today he's at 2-2 and staring down Gab Tsang, once one of Canada's best, who now wears a goatee, possibly because he is evil. Hardie is with a five-color special loaded with goodies (two Bringers!), and Tsang is a more traditional green-black.
 
@@ -84,7 +84,7 @@ Hardie led with [Tel-Jilad Chosen](https://web.archive.org/web/20040702000000/ht
 
 Tsang swung in with the Creeper again and traded with the [Soldier Replica](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica). Hardie knocked for a Bringer off the top, but was denied. He put down Aether Spellbomb, took three, and watched Tsang play the Big Monitor. Hardie sent off his Spellbomb and got a [Vulshok Berserker](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) into play. Tsang Bashed and did nothing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/fm5_2.jpg)
+![](https://i.ormos.uk/e8/a4/e8a4bdc26fa0f7dd39dca939d8e9de15ebbd847d823d19eb4b17742fa92d530b.jpg)
 
 Finally Hardie's deck did him a favor. Bringer of the Black dawn came into play on his side. Tsang continued to swing, showing that he had [Echoing Courage](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage) in hand. Hardie took it. He tutored up [Clearwater Goblet](https://web.archive.org/web/20040702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clearwater+Goblet) and played it for four. His Berserker soaked up the next monitor hit. He was down to just six.
 

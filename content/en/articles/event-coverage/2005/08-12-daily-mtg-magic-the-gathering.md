@@ -44,7 +44,7 @@ archive_source:
   sha256: 28bd9d7f73ffb128e88c5fe983e8c29709e6ae631e931de143fd610e0800d97b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/bloghead.jpg)
+![](https://i.ormos.uk/fa/83/fa8340880fa98d498f338b824670c891e48fa9c053f3641088349ffc6526bdae.jpg)
 
 **BLOG ARCHIVE** - [Friday](https://web.archive.org/web/20050812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat05/blog1) | Saturday
 
@@ -76,7 +76,7 @@ Got a story suggestion? [Discuss 2005 U.S. Nationals](https://web.archive.org/we
 
 As soon as the 300 blue-shirted JSS competitors sat down Saturday morning for the first round of the Junior Super Series Championship, all their parents were invited to a brunch to meet the Wizards of the Coast staff, Hall of Fame inductee Darwin Kastle, and Magic's creator Richard Garfield.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_guns.jpg)*Come to Nationals and you can face off against Hall of Famer Darwin Kastle and Magic inventor Richard Garfield.*
+![](https://i.ormos.uk/16/5f/165f055729cd707d496c87c26ca2c4b58c85bf76f0243c17fef40e8bd4fef34f.jpg)*Come to Nationals and you can face off against Hall of Famer Darwin Kastle and Magic inventor Richard Garfield.*
 
 Darwin spoke to the assemblage and reminisced about the amazing opportunities that have been afforded him through **Magic**. He reflected on friendships, jobs, and even romances that he would not have had without the last decade of **Magic**. He also talked about what induction into the Pro Tour Hall of Fame meant to him.
 
@@ -132,7 +132,7 @@ If you think it is tough to 3-0 an eight-man draft table, you should try going 4
 
 Randy Buehler and I have spent a lot of time talking about different metrics by which you can gauge a player's success. Randy feels that the percentage of Top 64 finishes a player posts in their Pro career should be examined more closely. If so, Kyle Goodman is off to an impressive career in the early going.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_goodman.jpg)*Kyle Goodman is just a year removed from the JSS.*
+![](https://i.ormos.uk/7e/d1/7ed17ba073d49491cc61912b4acf578af26d949887b3824a2b6b7d094b017a5c.jpg)*Kyle Goodman is just a year removed from the JSS.*
 
 As I walked over to sit down and talk with Kyle Goodman, he was standing by the feature match area chatting with Gadiel Szleifer - a player who knows a thing or two about going from the JSS to the Pros - and Gadiel cut Kyle off and nudged him in my direction.
 
@@ -156,13 +156,13 @@ Kyle was excited about the exotic locales for next year's Pro Tour and hopes to 
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_lunch.jpg)*299 JSS competitors take a lunch break. Lunch break?!?*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_ness.jpg)*JSS Head Judge Jason Ness shows his serious side. Seriously, that is his serious side.*![](https://i.ormos.uk/c7/cf/c7cf78ba99d60ed858187ee4dab37a9aff0df1278558afeafd517c16b18e2846.jpg)*Funny hats are sure way to make the coverage page…*![](https://i.ormos.uk/84/08/84080e083e171030bd1ae06aa35e558412f457585d8f8879312ae35d15ea1d57.jpg)*So is colorful hair…*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_girl.jpg)*Or being a girl.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_lunch2.jpg)*Lunch break is over and it's back to the trenches.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_randy.jpg)*Randy Buehler addresses the troops. 'R&D needs you…'* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_survey.jpg)*…to fill out a survey.'* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_plounge.jpg)*Parents, not Pros, get to lounge at U.S. Nationals…*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_pstand.jpg)*…while not checking the standings, of course.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_scrub.jpg)*The man, the myth, the legend… Scrubbles.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_nyc.jpg)*New York represent!*  
+![](https://i.ormos.uk/37/20/372079aec1ddf1b61990636a86bb5072d2cbcadf061645b13d2ea4833821c261.jpg)*299 JSS competitors take a lunch break. Lunch break?!?*![](https://i.ormos.uk/ca/44/ca443febec112e4ed3659f66466193ddbb6e5df2fa51c751e299a08ee22c2781.jpg)*JSS Head Judge Jason Ness shows his serious side. Seriously, that is his serious side.*![](https://i.ormos.uk/c7/cf/c7cf78ba99d60ed858187ee4dab37a9aff0df1278558afeafd517c16b18e2846.jpg)*Funny hats are sure way to make the coverage page…*![](https://i.ormos.uk/84/08/84080e083e171030bd1ae06aa35e558412f457585d8f8879312ae35d15ea1d57.jpg)*So is colorful hair…*![](https://i.ormos.uk/ef/1a/ef1a9652b788cd0cc13f29219f141947c7bb0596052a7999293c21556ea060f1.jpg)*Or being a girl.*![](https://i.ormos.uk/ac/f7/acf77591f8828db7ebbe1305f0a29285cfea84f27534d35c0e7e17e6d09d00a1.jpg)*Lunch break is over and it's back to the trenches.*![](https://i.ormos.uk/67/53/675335507511f742dd18d5e3a4c6d1e3cc3d4b774a17f79baf0fccdfb07d5ff3.jpg)*Randy Buehler addresses the troops. 'R&D needs you…'* ![](https://i.ormos.uk/fe/d0/fed06d43202ae45c2c553bf585b12216785c3907e6429a192d32b589a8a15755.jpg)*…to fill out a survey.'* ![](https://i.ormos.uk/06/fa/06fa2ada8d77b330dff84ac792a228d6b79a9b60fbc5c6bfd6879c418cc3b8b9.jpg)*Parents, not Pros, get to lounge at U.S. Nationals…*![](https://i.ormos.uk/ad/9b/ad9b88edaf69ffbb4b0dae47cf72c1c71b1f6081b0f64e491d6e3ba3719c1819.jpg)*…while not checking the standings, of course.*![](https://i.ormos.uk/83/be/83bea5051b1c4a7e948b4a77dee0c766f85959d664936febea0d9d72190c5b2d.jpg)*The man, the myth, the legend… Scrubbles.*![](https://i.ormos.uk/09/ea/09ea7611dd4e3def7681978523d78e4765ffbcb37c84ca60e107cdb3f0e37564.jpg)*New York represent!*  
 
 ## Saturday, August 13: 4:27 pm - 52-Headed Giant
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/thg_wallsrietzl.jpg)*Pick a dominant head…*
+![](https://i.ormos.uk/f8/d9/f8d9d2109debaabab522abf7d650567829ca853ff4fc94e52732ac5a5b0c1b3a.jpg)*Pick a dominant head…*
 
 There is plenty to do this weekend and plenty of players to do it all. One of the highlights of the Saturday side event schedule is an unsanctioned Two-Headed Giant tournament using the recently released floor rules. Twenty-six teams have signed up to play in the sealed deck event.
 
@@ -180,14 +180,14 @@ Other notable players teaming up for this event included Jeroen Remie/Adam Berns
 
 Reid Schmadeka was scorekeeping the event and had to get all MacGyver on the tournament to get it to go off. The new DCI Reporter software that is designed for the double entry of Two-Headed Giant teams is not going to be available until next weekend at GenCon when the first sanctioned events take place. In the meanwhile, Reid had to simply enter one player's last name into the first name field and the other player's name into the last name field.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/thg_reporter.jpg)*Schmadeka refuses to be bamboozled by Two-Headed Giant.*  
+![](https://i.ormos.uk/04/cb/04cb881ee878b6848705fe25f4f0adb9dad35e34bf2d4ff930914d2deba03f69.jpg)*Schmadeka refuses to be bamboozled by Two-Headed Giant.*  
   
 
 ## Saturday, August 13: 5:08 pm - To Russia with love
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_levin.jpg)*Levin hopes to make it to Russia for the big event.*
+![](https://i.ormos.uk/ad/48/ad4889d49513dac5842b0e4d5a3fb0694ff4ef46b5983f37193fc544e54181f7.jpg)*Levin hopes to make it to Russia for the big event.*
 
 Eugene Levin wants to go to the Russian Invitational. Levin, whose family left Belarus just after the collapse of the Soviet Union has been living in the United States with his family for more than a dozen years. He is hopeful that he will get a chance to go back and visit that part of the world as a member of the Pro contingent late this September when black-bordered Ninth Edition is released in Russian.
 
@@ -225,7 +225,7 @@ It looked like 31 points was going to be the **Magic** number needed to make the
 
 Lieberman drew a pairing with his good friend Antonino De Rosa which means one of them will be in Top 8 and the other will have to play in one of the few meaningful Round 14 matches.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm13_sonneiden.jpg)*Jonathan Sonne's win over Shawn Iden all but locked up a Top 8 for him.*
+![](https://i.ormos.uk/09/f2/09f23cfc164e99001637c341552ddc8df7c6a7cf1326441e4cd8b3d52b70d9fc.jpg)*Jonathan Sonne's win over Shawn Iden all but locked up a Top 8 for him.*
 
 Jonathan Sonne dispatched Shawn Iden this round and reached the 30-point level but still needs either a draw or a win next round. The only way he would be unlikely to get that draw is if he gets paired down - and the way things break, it could happen to someone.
 
@@ -241,7 +241,7 @@ There were a couple of wild-card matches that would require two wins to reach th
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_vanderbeek.jpg)*Where's Vanderbeek?*
+![](https://i.ormos.uk/a4/25/a4250f2f9760d875d989a31e2b977f2842d14474363aab0663acf4934da75ebc.jpg)*Where's Vanderbeek?*
 
 All day long, the JSS kids have been looking up from their Tooth-on-Tooth mirror matches and pointing across the room at a tall figure wandering about the Feature Match area, the draft tables, and basically anywhere they can find him.
 
@@ -255,7 +255,7 @@ Can you find Vanderbeek? Sure, sure you can find him in this picture, but what a
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_renee.jpg)*Crab counters? What's next…a Homarid-themed deck?*
+![](https://i.ormos.uk/19/2f/192f488d7f1d7b145111c1fd8d942372f9764c5295b95f9e2a92b4c03a397bbc.jpg)*Crab counters? What's next…a Homarid-themed deck?*
 
 Recent Hall of Fame inductee Darwin Kastle and Richard Garfield will be entertaining young and old alike Saturday night for The Greatest Game. Using giant cards and a red carpet-like play mat (you can see it in the opening picture from this weekend), Garfield will take on one lucky winner (coached by Kastle) in a game with the enormous cards. Of course it will require a separate person to manipulate each of the giant cards, so almost everyone will get in on the action.
 
@@ -267,7 +267,7 @@ And what will they use for counters should they become necessary (say for the Cl
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/b_game.jpg)*Get your discard ready…*
+![](https://i.ormos.uk/23/ac/23aca50efcdf43ed7d6697ad4bca14129327724693dd2b0b5a5f7160aef54f7b.jpg)*Get your discard ready…*
 
 Fifty players signed up for the Legacy format Grand Prix-Philadelphia Trial on Saturday evening. I will try to bring you the winning decklists in my column later this week, but for those of you worrying about the high cost of dual lands, Andrew Stokinger says not to fret. He played in the event with a deck called "The Game" that he copied off the internet. The deck requires only a single Bayou and little in the way of high-priced artillery.
 
@@ -281,7 +281,7 @@ Don't forget to check back on Friday for the Top 8 decklists and we'll see if "T
 
 *by Brian David-Marshall*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/blog_JSS.jpg)*Justin Ling stood atop the JSS field Saturday at 8-0-1.*
+![](https://i.ormos.uk/49/b9/49b9690d65dfd517821e8f4acc00659a878d2f88ed14f0cbb1924e8eb8cfaf55.jpg)*Justin Ling stood atop the JSS field Saturday at 8-0-1.*
 
 Day One of the Junior Super Series is in the books and after nine rounds of play, 139 competitors are advancing to Day Two with at least five wins. There were no players with perfect 9-0 records. The best player at the end of the day was Justin Ling at 8-0-1. Justin was playing a [Tooth and Nail](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) deck designed by Jeff Cunningham. If Justin's name seems familiar to you at all it is because he finished 23rd in this event last year and was the highest finishing player in the 14-year old division.
 

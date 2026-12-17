@@ -44,7 +44,7 @@ archive_source:
   sha256: 3f19acaea714b5185bcd98c4a65fe7fa3d3497d39b477987fdf41be0c4c736d3
 render_recovery: []
 ---
-![David Weitz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/fm14_1.jpg)
+![David Weitz](https://i.ormos.uk/4f/43/4f430b8c4a88ad1c14b4becceda8f4671bb04c97852a0e9d927622aa3e5a0bc8.jpg)
 
 David Weitz is a 28-year-old from Youngstown, Ohio who has been on the Pro Tour four times before -- mostly in the olden days. His opponent is none other than the Dragon Master, Brian Kibler. Kibler is one of the more prominent faces of Magic these days, and is coming off a strong Top 8 finish at U.S. Nationals. Lately he has been complaining about playing poorly, but as of right now he still has a chance to Top 8.
 
@@ -60,7 +60,7 @@ Game 2 started out solidly for Kibler, but he lacked most of the action cards Af
 
 "This is not so fresh," complained Weitz, as he was forced to [Fireball](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) away Kibler's [Frogmite](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). "I'm just happy you haven't exploded yet."
 
-![Brian 'The Boss' Kibler](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/fm14_2.jpg)
+![Brian 'The Boss' Kibler](https://i.ormos.uk/c2/16/c216d1415ff5e965c4d9d9a72bbb4e8791b78c39351ca52e07f541eda8fd6c9f.jpg)
 
 "Oh, I'm about to." Kibler cast two [Thoughtcast](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast)s, then cast an [Arcbound Ravager](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) to go along with his Disciple that was already on the board. Weitz cast a Simulacrum and passed the turn. Kibler untapped, counted the artifacts on the board (seven), and showed Weitz the [Shrapnel Blast](https://web.archive.org/web/20040815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) in his hand, doing exactly enough damage to make sure Weitz would not get to draw another card.
 

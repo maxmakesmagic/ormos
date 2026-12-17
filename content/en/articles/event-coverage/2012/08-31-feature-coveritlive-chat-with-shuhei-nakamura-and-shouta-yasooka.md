@@ -52,7 +52,7 @@ archive_source:
   sha256: 8903bb09d69630ac6ba31bdbea7ae5f5d05ffe893b68721c814ab44adce0453e
 render_recovery: []
 ---
-<table><tbody><tr><td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/cilshuhei.jpg"></td>&#10;			<td><img src="http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/cilshouta.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c4/cd/c4cdde953fc031cf3e9c6b6c21a00df5156bec140c89162ca537a0aa52ef3171.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/41/60/416092af59e2fb2f649ef7fd4e2907664270d3243e495553ada98fa8573edc15.jpg"></td>&#10;		</tr></tbody></table>
 
 On Wednesday, Pro Tour superstars Shuhei Nakamura and Shouta Yasooka joined us on CoverItLive to participate in an interview where viewers at home asked all the questions. Below, you can find the transcript of that interview.
 

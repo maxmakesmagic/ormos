@@ -72,7 +72,7 @@ Thought to be metagamed out of existence after taking Grand Prix - Reims by stor
 
 **Aluren - 10**
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 Another deck that's disappeared but not quite. It made a big splash at Houston, but hasn't really been up to snuff since then. Whether it's because of the increased reliance on Duress, or the fact that most everyone knows how the deck works, it seems like no-one fears this deck anymore. These ten will be hard pressed to prove otherwise.
 

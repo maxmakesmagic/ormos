@@ -50,7 +50,7 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/GPAMS01/975.jpg)
+![](https://i.ormos.uk/f9/58/f958a18357ce3c7f1a8b17dcf29841445b997d47ed33f23527244a34987a4de8.jpg)
 
 German Nationals has come and gone and Dirk Baberowski was the last man standing. He met Thomas Neumaier of Bavaria in the finals. He was 8-0 with his Reanimator up to this point. They split the first four games and it came down to the final one. Thomas had to mulligan down to five going first. But his deck was kind. His hand consisted was Barren Moor, swamp, mountain, Burning Wish and Doomed Necromancer. Best five-card hand possible? Probably not, but close at least. Dirk, on the other hand, kept a powerful hand, but it had only one forest. Thomas did draw a fourth land on his fourth turn, but it was a Barren Moor and instead of abusing Visara right away, all he could do was to cast a Necromancer and pass the turn. Dirk didn't have the needed second land right away, as well, but he was doing fine anyway. Visara finally came into play on the fifth turn and Thomas took one of Dirk's creatures down right away. Neumaier summoned a second Doomed Necromancer but missed the land to activate it. Being the pro that he is, Dirk topdecked on his turn and lived the casual players dream - he slammed Coat of Arms on the table, tapping a Llanowar Elves and two Seekers of Skybreak and in came a Wirewood Herald and three Birchlore Rangers. Thomas blocked the Herald but the three Birchlore Rangers on steroids dealt 21 damage. Game and championship to everyone's favorite multiplayer deck! Not quite what I expected going into the tournament, but you have to admit it is both stylish and fun.
 

@@ -395,7 +395,7 @@ I asked him about about if he had been hoping for something to come back from hi
 
 I asked him about a [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb) I thought he took fairly early (though over another marginal card), and he said "Between [Liliana's Specter](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%27s+Specter) and [Gravedigger](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger), you can get a lot of value out of [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb). Specter, trade, [Disentomb](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disentomb), and suddenly they're down two cards. Of course, I never got any Specters."
 
-![Pyroclasm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
+![Pyroclasm](https://i.ormos.uk/9b/cb/9bcb04b532d753aafc1d5b00f41a573928525a1d61815b1d85944a78452ac273.jpg)
 
 On the subject of the [Pyroclasm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) he passed pick 2: "I like [Pyroclasm](https://web.archive.org/web/20100911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) a lot, but not in red-black. It's great as a splash in blue decks and green decks. In decks like this, it's not their 2 drops that you're having problems with, it's their four drops."
 

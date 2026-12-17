@@ -44,7 +44,7 @@ archive_source:
   sha256: bb610630c7621f22062ae8a755e02293a2b20b10d01fc90d9d929ae37017b97c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm4_1.jpg)
+![](https://i.ormos.uk/64/63/64633b8a7949d59825bc849a9c7489a5f0009af88a740b818a379da2b20dcd0e.jpg)
 
 Mr. Kazuya Hirabayashi is a Constructed specialist, and lately has been putting up finishes that show he has the playskill to go along with his deckbuilding reputation. He made the Top 8 of Grand Prix Okayama, and came in ninth and Pro Tour San Diego a few weeks ago, missing the Sunday stage on tiebreakers. This round, he has an affinity mirror match against Kei Ikeda.
 
@@ -62,7 +62,7 @@ Hirabayashi- 1 Ikeda- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm4_2.jpg)
+![](https://i.ormos.uk/65/f1/65f17060c39ddac52fcc2452de0296e9b476dd8db09bf7b34c1f76eb60b3ac7c.jpg)
 
 Ikeda mulliganed down to six. Once again, both sides had a Worker on the first turn. Hirabayashi played [Chromatic Sphere](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere), followed by [Thoughtcast](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). He sent his Worker in for an attack, and it got through for a point. Ikeda's Worker swung back, and he played a Ravager. Hirabayashi's Worker attacked past the Ravager for a point, and Hirabayashi cycled through a Sphere to play a Disciple. Ikeda played [Skullclamp](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) and put it on the Worker, then attacked with his Ravager for three. Hirabayashi was stuck at two lands, and didn't have the action affinity cards to keep pace. Ikeda played a [Welding Jar](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar), then put [Skullclamp](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) on a [Frogmite](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and attacked with his creatures. The Disciple blocked the [Frogmite](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), and the Ravager became bigger as Ikeda drew more cards. With the help of [Seething Song](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song) he used [Shatter](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) to blow up Hirabayashi's [Great Furnace](https://web.archive.org/web/20040610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace), and then played a Talisman along with another Ravager. A turn later, Hirabayashi conceded.
 

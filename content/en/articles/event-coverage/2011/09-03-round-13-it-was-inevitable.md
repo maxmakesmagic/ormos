@@ -57,7 +57,7 @@ France's Antoine Maugard is riding high at 10-1, playing one of the apparent pil
 
 A first-turn [Grove of the Burnwillows](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) for Hampton suggested bad news for Maugard's Affinity deck. If Hampton was playing [Punishing Fire](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire), he could dismantle whatever offense Maugard put together. Hampton played a second-turn [Wall of Roots](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) and passed it back. Maugard played [Inkmoth Nexus](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), animated it, then played a cascade of three [Frogmite](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r13_hampton.jpg)
+![](https://i.ormos.uk/fb/82/fb8265cf1f2dfbbfc42ea3daa5e1c728935216e98f6c651ecddd77d05174d600.jpg)
 
 *Josh Hampton did very little testing with his Red-Green Twelvepost deck, but that doesn't seem to be hampering him much.*
 
@@ -71,7 +71,7 @@ Hampton 1, Maugard 0
 
 Maugard blazed out of the gates in the second game with turn-one [Springleaf Drum](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum), then turn-two [Inkmoth Nexus](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus), [Arcbound Ravager](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager), [Mox Opal](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and [Cranial Plating](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating). Hampton's lone [Stomping Ground](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) appeared massively outclassed. However, he had a [Grove of the Burnwillows](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) to follow it up, and immediately cast [Punishing Fire](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) on [Arcbound Ravager](https://web.archive.org/web/20110903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Maugard chose to let it die.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r13_maugard.jpg)
+![](https://i.ormos.uk/54/22/5422f4d2f857fe52e8816a01d344f2195e26baa83cb4451182fa12636d906d68.jpg)
 
 *Antoine Maugard goes for the classic Ravager.*
 

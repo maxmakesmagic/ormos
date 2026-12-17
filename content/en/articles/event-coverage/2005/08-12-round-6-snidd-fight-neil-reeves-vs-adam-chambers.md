@@ -46,7 +46,7 @@ render_recovery: []
 ---
 The last time Neil Reeves was seen at a high-level event he was playing for the Top 8 of last year's U.S. Nationals (he also lost in the Top 8 of the previous year's Nationals). He lost the first game to a deck registration error and then the next game to a [Fireball](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). Since then, he has nosed around a couple of more Pro Tours and even made the Top 8 of Grand Prix-Austin early after the release of *Champions*. He picked up the 10 points necessary to achieve Level 2 in the Players Club and came to Nationals to try the game on for size again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm6_chambersreeves.jpg)*The bald head of Neil Reeves looms over Adam Chambers.*
+![](https://i.ormos.uk/5c/b3/5cb3d2872b34ccfb015e9d9af22129de4c8042e2cf153e76afec0ee89ccd62ac.jpg)*The bald head of Neil Reeves looms over Adam Chambers.*
 
 Reeves is a consummate gamer, never far from competition. On top of that, he is a coverage reporter's ideal feature match combatant. He keeps up a non-stop stream of talk that is both entertaining and disarming for his opponent. He cultivates a good old boy persona that masks a cutting wit and the fact that he is simply smarter than everyone else. At 5-0 he was in a good position to make another run at the Top 8 that eluded him last year.
 
@@ -62,7 +62,7 @@ Neil leaned over to Gabe Walls at the next table, "I just got [Hisoka's Defiance
 
 Neil brightened as Adam passed his third turn without playing land or spell, "Never mind - unless you have another one."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm6_chambers.jpg)*Chambers faced a tough matchup in Game 1.*
+![](https://i.ormos.uk/61/0f/610f5282ea3d45019b48503969058fb8294cd338ade60543908f0a84c915bd99.jpg)*Chambers faced a tough matchup in Game 1.*
 
 Neil's [Rootrunner](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootrunner) resolved without incident. Adam tried to make a game of it with [Deathmask Nezumi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmask+Nezumi) and a hard-cast Ninja of Deep Hours but Neil followed up with Shinen of Fire's Fury, [Shinen of Life's Roar](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar), and [Loam Dweller](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Dweller) and promised, "I am sending them all next turn."
 
@@ -106,7 +106,7 @@ Neil tried to decide if he wanted to play or draw. "Hmmm…you let me play first
 
 Adam shrugged, "I like him. I like any creature that is five mana or more."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm6_reeves.jpg)*Reeves didn't like his fate in Game 3.*
+![](https://i.ormos.uk/aa/5d/aa5d2b13e2da9e285c61ad53d0314d55c5699aa75abbe3de487d6a8fc3d3d157.jpg)*Reeves didn't like his fate in Game 3.*
 
 "You like 'em Snidd-worthy eh?"
 

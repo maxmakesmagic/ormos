@@ -63,7 +63,7 @@ render_recovery: []
 
 You can't run a Grand Prix with close to one thousand players without some sort of an army. Here's how little tribute to our own army. Thirty judges who spend the last few days (along with the elusive WotC staff led by Erwin Dielens) setting up and running this event.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b15.jpg)
+![](https://i.ormos.uk/ee/ca/eeca6d1c386a357873f3994dff8c3edc9386792bfb2ef5a2ce5d2118ea6f68b0.jpg)
 
 Here they are... the few, the proud, the amazing zebras!
 
@@ -109,7 +109,7 @@ Judging Staff:
 
 We keep delaying feature matches for Kai Budde because we always figure we will stick around at the top tables for the whole swiss portion of the tournament. Every so often, he plays tricks on us and decides to get into trouble.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b13.jpg)
+![](https://i.ormos.uk/e4/6f/e46fb00679d8baa0699a52dfe90c5d3fffc6a1841e6d18f81bd8d288c85706cb.jpg)
 
 So here he is playing the last round of swiss against Claudia Loroff, which should prove a tough. Although not as famous or successful as Kai Budde, Claudia is a great player with some good results in European tournaments.
 
@@ -145,7 +145,7 @@ Claudia 1-1 Kai.
 Game 3:  
  Claudia came out with Hankyu and Kami of the Ancient Law which Kai promptly traded for Orochi Ranger. Kai was absolutely fascinated with the Hankyu, reading it a few times and asking Claudia if it was really any good at all.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b14.jpg)
+![](https://i.ormos.uk/fe/a2/fea273ab253823fd2f5a03eea507a52498e83d5a32422a627d9272083f0b6b90.jpg)
 
 Loroff found a creature and Kai found Cage of Hands to keep it out of his way. His Order of the Sacred Bell entered the game and quickly started making frequent trips to the Red Zone.
 
@@ -165,7 +165,7 @@ Final result:
 
 You all should know Antoine Ruel by now. The saner half of the Ruel Brothers tag team is again storming through a Limited tournament. Accross the table, Markus Schatz started the day with two byes and has also put up an impressive run so far going X-1 so far... with an extra twist: he won the "free trip to the next GP" competition!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b11.jpg)
+![](https://i.ormos.uk/db/bc/dbbcc0bb3838611c7aaa618d46f312dc49086d72eb07117004669103aecbf65c.jpg)
 
 So he has a 6-1 record, a free trip to Grand Prix Helsinki next month and a feature match against a top Pro Tour player. Not too shabby, by anyone's standards. Let's see if his luck holds up in this round.
 
@@ -189,7 +189,7 @@ Game 2:
 
 Cage of Hands came into play locking the Zubera, as they both tried to developed their board position. Schatz unleashed three extra creatures while Ruel stuck to the "tap out to play an annoying creature every turn" plan. The Frenchman lost a Gibbering Kami using its soulshift to get the Kabuto Moth back.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b12.jpg)
+![](https://i.ormos.uk/24/c4/24c4edde3fe97b1ea692bd9a7ad712a6f49192b457d48da318ded7967f9d2409.jpg)
 
 Slowly Ruel was grasping control of the table. Between Kabuto Moth and Cage of Hands Markus had to think his game carefully. Again Antoine pumped out Gutwrencher Oni, with a Ogre in play.
 
@@ -219,7 +219,7 @@ You knew it was coming... we had to call the World Champion, especially since he
 Game 1:  
  The World Champion came out smoking with Orochi Ranger, Kitsune Blademaster and Matsu-Tribe Decoy while his opponent dropped Ashen-Skin Zebura and Harsh Deceiver.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b9.jpg)
+![](https://i.ormos.uk/83/5b/835b718fd6c87b9b6efa54e043f0dc4b6a84944cf58cf3357ab11e44e3ea17f4.jpg)
 
 Kodama's Reach gave Julien two extra lands to play with. The Deceiver tried to stop the Balademaster but Nuijten had Call to Glory to save his creature before playing Moss Kami.
 
@@ -253,7 +253,7 @@ Ondrej: "You win. Nice game."
 
 Julien 1-0 Ondrej.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b10.jpg)
+![](https://i.ormos.uk/89/4d/894dcceb64e4fcb8a6ac640b5f6740784da814f5e7d6692ade340c99c8a65fbb.jpg)
 
 Game 2:  
  Ondrej let JUlien start but still got a chance to play the first creature. With only eleven minutes left on the clock both players played at a lightning pace with Baudys especially interested in finishing this game in a hurry.
@@ -281,7 +281,7 @@ Final result:
 
 ## Saturday, October 9: 5:14 pm - The Story Behind the Magic: European Grand Prixs
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b7.jpg)
+![](https://i.ormos.uk/c1/6e/c16e8aa756e9c75985e4d378e3912c8943b4a8db7c607fb0bb26a02cb415143c.jpg)
 
 For those of you who haven't been to a European Grand Prix lately you no idea what you are missing. The overworked crew came out with a new plan to keep players coming. When you enter the tournament you fill out a little green thingy and drop it in a box.
 
@@ -289,7 +289,7 @@ A few rounds later the event manager - Erwin Dielens - and the Head Judge - Jesp
 
 I didn't get the names of the eight lucky guys who got a free side event for tomorrow but I can give you the names of the two extra lucky guys. Drumroll please...
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b8.jpg)
+![](https://i.ormos.uk/38/99/389979b6d632e510982ae2f32577e2ecda82c546709b862c79186e0931b43f34.jpg)
 
 Andreas Wurzinger from Austria got himself a spiffy new snowboard with exclusive Magic art.
 
@@ -301,7 +301,7 @@ Markus Schatz from Germany got himself a full-expense paid trip to the next Euro
 
 Player of the Year and Constructed mastermind Gabriel Nassif seemed unhappy about his deck in the previous round, so we thought we might as well follow his match to see if he is in trouble or not.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b5.jpg)
+![](https://i.ormos.uk/3c/6a/3c6ac043a0d5fa2d996dd28251950942a7d53e8422b67f8628f2ac131e753289.jpg)
 
 Game 1:  
  Huber started things with Commune with Nature followed by Sakura-Tribe Elder. The Elder gave him the second Swamp and that brought forth Kashi-Tribe Reaver. Nassif used Sift Through Sands discarding Sashi, Daughter of Seshiro before unloading Kami of Twisted Reflection.
@@ -321,7 +321,7 @@ Nassif took a break to think things through. Finally he seemed happy with playin
 
 Again the armed Yamazaki struck back. Gabriel fell to eleven and Huber dropped Vine Kami. The French seemed very worried, doing and redoing the math while reviewing his hand. Finally he came to a conclusion: he passed the turn without doing anything.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b6.jpg)
+![](https://i.ormos.uk/7a/71/7a714e9a85a07f6ad61e6095d581fd9e8e360d743f68461d00e82f18d50b4084.jpg)
 
 Huber took his time as well, but after some hesitation send both his creatures into the Red Zone. After a couple of minutes, Nassif flashed a huge grin and blocked. The legends squared of, while the blue creatures teamed up on the Vine Kami.
 
@@ -341,7 +341,7 @@ This is finally getting interesting. With the three-bye boys getting into the fr
 Game 1:  
  Kuhn opened things with Humbled Budoka and Kitsune Blademaster before Jesse played his first creature: Order of the Sacred Bell. He followed that with Teller of Tales.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b4.jpg)
+![](https://i.ormos.uk/15/63/1563a47af06fe7229e685163f95767511dc4b2575b2e47c1e46451633c5310dd.jpg)
 
 Janosch missed his fifth land drop but still powered out two creatures, to bring his army to five. Still, he couldn't be happy. His blue cards were strandled in his hand, waiting for the first Island. Thankfully the last creature he played was Sakura-Tribe Elder.
 
@@ -371,7 +371,7 @@ He was planning on doing it, either. Instead he dropped Innocence Kami which wou
 
 Keiga slapped Janosch Kuhn around once and the German had to go into "chump" mode. He blocked with Kabuto Moth and used Indomitable Will to keep it on the table. All of the sudden Kuhn had a blocker big enough to kepp Keiga in check... if Jesse would leave it alone.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b3.jpg)
+![](https://i.ormos.uk/3a/2c/3a2c298bd645e6a2a603ba4e699ef0328c3df43c57ebdaf2a674fcb5cdd02855.jpg)
 
 The German drew and carefully considered his options. Finally he dropped a second Order of the Sacred Bell and passed the turn. With his legendary Dragon stopped Jesse settled on using his Soratami Mirror-Guard to power in Kashi-Tribe Warriors by making them unblockable.
 
@@ -390,7 +390,7 @@ Final result:
 
 Like in every Grand Prix there is someone furiously scribbling away surrounded by a large crowd. Yes, there is an artist amongst us. Pete Venters, assisted by his lovely wife, will surely be sick and tired of his own name by the end of the day.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b2.jpg)
+![](https://i.ormos.uk/b3/86/b386a4616e4b5260327efb63ba12972cf5d679ed853bf4ffbcefb1551402a63b.jpg)
 
 The queue is just huge, with players and collectors agonizing over which twenty cards to sign on this pass. When they're done... they go right back to the end of the line for another run. It really isn't easy... Venters has over two hundred Magic cards in his portfolio.
 
@@ -402,7 +402,7 @@ Baron Sengir, Aura Mutation, Crosis, the Purger, Ensnaring Bridge, Force of Natu
 
 When the first round clock starts ticking in a Grand Prix you can clearly see two groups in the room: people with byes and people WITHOUT byes. The players with byes tend to hang out in the free tables testing their decks, or head back to the hotel to take a nap. The players without byes have to buckle up and start battling it out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpvie04/b1.jpg)
+![](https://i.ormos.uk/14/73/147369d2aee85a940bcf961e1815d02517a2a20962fce6d024dc1b43a4e30504.jpg)
 
 The threshold for byes has been getting more difficult as the level increases so you sometimes see some big name, going through a slump, with only two byes. Every once in a while... even with a single bye. Hey, it happens. No matter how good you are, sometimes Lady Luck walks out on you, or you just don't have the time to keep your game in top shape.
 

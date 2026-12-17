@@ -44,7 +44,7 @@ archive_source:
   sha256: 550bb393a85d418e5eb0b0048cd7a9ddc4135880db43ea81ebfe62a42e3090f4
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/qf3_1.jpg)
+![](https://i.ormos.uk/14/b2/14b2ce837118a7345624a45402328d67e837b300ae06b70689d60ddc1e3785f4.jpg)
 
 Dirk Hein is no stranger to Grand Prix Top Eights. He had one in Munich just last season, in Limited as well. Gundersen is the last undefeated player of the tournament storming through the Swiss to end the fifteen rounds with an amazing forty points.
 
@@ -63,7 +63,7 @@ Both players played Myrs and traded them in combat. Thomas cast another Myr and 
 
 Thomas response came with [Nim Replica](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Replica) and [Memnarch](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch). The players traded some creatures for a while, the [Memnarch](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnarch) "killed" the [Frogmite](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) (Dirk sacrificed it to the grunt) and was taken down with an [Echoing Ruin](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Ruin).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/qf3_2.jpg)
+![](https://i.ormos.uk/98/c8/98c81ed29fa3b7b7a75bd5cbc9a75c3c9543b2a27cb467bd4996dada9b3a4ce2.jpg)
 
 A [Nuisance Engine](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine) comes to Dirk's help. With the engine he was now able to create blockers wich can be sacrificed for his grunt, unbalancing the combat phase. Thomas played an [Icy Manipulator](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) and a [Quicksilver Behemoth](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth), but the skimmer kept picking on his life.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpana03/fm4_1.jpg)
+![](https://i.ormos.uk/d3/6d/d36d6e961fa365dd507aebdd98a3657df914045f29b7c10a3d279f2ebb0c2917.jpg)
 
 Michael Pustilnik has been traveling a lot of late. He was just at Grand Prix: Munich where he just missed making Day Two in a grueling round nine feature match. Mike is qualified for Pro Tour Amsterdam but will fall off the train before it pulls into the Kobe station unless he picks up an invitation here or five Pro Tour points between now and then. Mike was playing with a variant of the deck he last used to win a Grand Prix-The Rock.
 
@@ -65,7 +65,7 @@ Mike had no turn one play-he was holding a Bird of Paradise but could not cast i
 
 He activated his Metalworker and showed an Incubator and Monolith to pay for his Incubator along with his Tomb. Mike dug for a card on his turn with Wall of Blossoms but had no other play and a grip full of lands. Eugene thought about Porting Mike on his next upkeep but ultimately had no effects-he would have taken two from his Tomb to do it. 
 
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
 Both players sent the turn back and forth. Eugene used his Metalworker to reveal his Monolith and Ported Mike's Treetop Village during his upkeep. He burnt for one even though he could have tapped his Monolith to go up to four mana and wash his extra mana through the Monolith. He shook his head moments later when he realized his mistake.
 
@@ -95,7 +95,7 @@ Eugene went to negative one and cast Stroke of Genius for five cards. He attacke
 
 There were eight minutes left. Eugene was angry that he drew the Stroke. "The Stroke made me think I could win. If I hadn't drawn the Stroke I would have just conceded. Eugene led off with a Key and followed it with a turn two Grim Monolith. He parlayed that into a [Gilded Lotus](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), which powered out a Chalice for one. Mike Vampiric Tutored for Naturalize and took out the Lotus on his next turn.
 
-![Bosh, Iron Golem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bosh%2C+Iron+Golem)
+![Bosh, Iron Golem](https://i.ormos.uk/1a/21/1a21d9cdb37132bd3dc851c481e8eac0d4f0c485c671243960ffa2fc75672de1.jpg)
 
 Eugene Tinkered away the Chalice and replaced it with [Bosh, Iron Golem](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem). Mike had a [Viridian Shaman](https://web.archive.org/web/20031213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) and killed it before it could do any harm. Eugene passed his next turn without a third land. Mike played land number four and a Deed. Eugene found his third land, which was a Port. Mike Deeded for two and Eugene Stroked for five in response. Mike made another Deed and attacked for two.
 
@@ -107,7 +107,7 @@ Eugene forced Mike to blow his Deed by playing a Key and then using it to cast M
 
 *Turn two of five*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpana03/fm4_2.jpg)
+![](https://i.ormos.uk/62/53/6253c8860fe018cd4e4f7f18fd681109d03e391ef0ed58d70680ef2520ae1858.jpg)
 
 Mike tapped his creatures and two lands. He played a Treetop and Naturalized the Metalworker. He could have taken a gamble and not tapped his guys and tried for the win but Mike did not want to allow Eugene to untap with an active Metalworker.
 

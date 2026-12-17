@@ -44,7 +44,7 @@ archive_source:
   sha256: 778a2ae6baed55e857d0e245740c4d9486d437754b2759fb953300489f6a0ce8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a983.jpg)
+![](https://i.ormos.uk/3e/72/3e72c4021dba503ff14f36b627fe5bc59a9ba26630e5b327d2768ed94691b084.jpg)
 
 Jon Stern was a finalist at this tournament last year and went to Sydney as part of the Canadian National team. He is playing Wake today and lost his first round to a mono-black control deck.
 
@@ -66,7 +66,7 @@ Jon played a [Compulsion](https://web.archive.org/web/20030620000000/https://gat
 
 Jon played an [Exalted Angel](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and Jeff cast [Circular Logic](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) for more than the fourteen mana Jon had available. Jon countered and used [Mirari](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari). Jeff thought for a moment and used a second [Circular Logic](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) on the original spell countering the [Exalted Angel](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). Jon burnt for one and fell to five. He went to four when he cast [Moment's Peace](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%27s+Peace) on the next turn. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a985.jpg)
+![](https://i.ormos.uk/aa/98/aa986c11ba4997365b64082ae6fa6a4440d917a2dbb8b3110db78808460a388a.jpg)
 
 He fell to three the turn after that but was able to [Cunning Wish](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) for [Chastise](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) with a copy of the spell—his original [Cunning Wish](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) was countered. [Chastise](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) with [Mirari](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) on the next turn was met with two [Unsummon](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)s but Jon Compulsed franticly and found a [Memory Lapse](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) for the second [Unsummon](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) but when all of the dust settled, Jeff had added a [Roar of the Wurm](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) and Jon was clinging on by the old fingernails at one.
 
@@ -88,7 +88,7 @@ Jeff cast [Careful Study](https://web.archive.org/web/20030620000000/https://gat
 
 There were only two minutes left now and Jeff fell to 11 flashing back a [Deep Analysis](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). He played a [Wild Mongrel](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) and sent the turn back to Jon who finally played his angel face down. Jeff's Rootwalla made a reappearance at the end of the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natcan03/a984.jpg)
+![](https://i.ormos.uk/51/71/517180717958438ca4d0de744c345cf2297ce092000a20e333f8218bcc7b2c76.jpg)
 
 Jeff fell to eight when he flashed back yet another [Deep Analysis](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) but Jon had the [Memory Lapse](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse). Jeff bashed in and discarded two cards to his [Mongrel](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) including a [Roar of the Wurm](https://web.archive.org/web/20030620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm), which he promptly cast. Jon was on seven and Jeff was on eight when time was called during Jon's next turn. Jon played a Verge and sent the turn back to Jeff. 
 

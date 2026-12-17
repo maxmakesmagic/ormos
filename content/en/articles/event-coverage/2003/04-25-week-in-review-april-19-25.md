@@ -120,7 +120,7 @@ render_recovery:
 ---
 ### Grand Prix-Prague
 
-![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)
+![](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg)
 
 When traveling to Czech Republic, I did not expect an easy tournament. After all, Germany is just around the corner and the country is centrally located in Europe. However, I certainly did not expect to be a part of the largest Grand Prix ever held in Europe, or anywhere outside of Japan.
 

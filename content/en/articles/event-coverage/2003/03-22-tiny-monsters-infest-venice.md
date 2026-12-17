@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Let's face it, everyone loves big, splashy spells. The [Silvos](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvos)es and Akromas of this Tour are the ones getting all the glory. But there are a number of less-than-monstrous creatures being cast in every game that are making a big difference. Here's a short list of some of the more pervasive.
 
-![Festering Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
+![Festering Goblin](https://i.ormos.uk/1e/5e/1e5e6cd2691883f1cbc1aded347d7ffac70edb0c0b490e15b92e0987eeff8a8d.jpg)
 
 **Festering Goblin**
 
@@ -82,7 +82,7 @@ You can't talk about the Goon without mentioning his Antimatter Double, the [Bro
 
 There's always the flipside, though. This guy loves to run interference, and really shines when he gets the jump on an early [Wall of Mulch](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch), forcing through early damage without sacrificing time. With [Goblin Burrows](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Burrows) he gets a lot more dangerous, and he conviently plows through [Broodhatch Nantuko](https://web.archive.org/web/20030322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhatch+Nantuko).
 
-![Thoughtbound Primoc](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtbound+Primoc)
+![Thoughtbound Primoc](https://i.ormos.uk/60/44/604416834647327d6db4322eaa4c49ead1fa4653096777289c30323cc4e603d2.jpg)
 
 **Thoughtbound Primoc**
 
@@ -90,6 +90,6 @@ There's always the flipside, though. This guy loves to run interference, and rea
 
 **Goblin Sharpshooter**
 
-![Goblin Sharpshooter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+![Goblin Sharpshooter](https://i.ormos.uk/b2/6a/b26af3ba349483528fc8c3a3bd96adae62a00ee9100441d03eb0dd40c6c6d7b5.jpg)
 
 He doesn't look so dangerous on his own, but with so many sacrifice effects already in the red deck, he often goes right to the face. Get two of them in play and see how quickly your opponent dies.

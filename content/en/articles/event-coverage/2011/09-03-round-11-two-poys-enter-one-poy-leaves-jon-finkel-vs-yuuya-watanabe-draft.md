@@ -54,7 +54,7 @@ Starting the day on 5-3, both these players needed to make a flawless run throug
 
 Watanabe won the dice roll and began his offense with an [Armored Warhorse](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Warhorse) from his white-blue deck, following that with a [Roc Egg](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roc+Egg) and [Jace's Archivist](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist). An [Alabaster Mage](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alabaster+Mage) followed, and then the Japanese pro cast a [Pacifism](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism) onto Finkel's [Goblin Arsonist](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Arsonist).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r11_finkel.jpg)
+![](https://i.ormos.uk/de/7d/de7d047490315d9c1d7705ef8d771fec97f23545829d44e62f3ccb1823307726.jpg)
 
 *Former Player of the Year Jon Finkel is pretty good at Magic.*
 
@@ -76,7 +76,7 @@ Watanabe turned to an air force and cast [Griffin Sentinel](https://web.archive.
 
 So much for the aerial route! Watanabe returned to the ground approach, throwing down a pair of [Gideon's Lawkeeper](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%27s+Lawkeeper)s and a pair of [Armored Warhorse](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armored+Warhorse)s. That was Finkel's cue to take to the skies himself with a [Skywinder Drake](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywinder+Drake), adding a [Goblin Arsonist](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Arsonist) to deter Watanabe from attacking on the ground. That early flurry of creatures ended with the Japanese pro casting [Jace's Archivist](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist), and the two players paused to take stock of the battlefield.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r11_watanabe.jpg)
+![](https://i.ormos.uk/eb/1a/eb1a151f8c2329d7ad7b8292c316d2e1b152f9dc3eaaafc9657a0c1370a8041a.jpg)
 
 *His opponent, former Player of the Year Yuuya Watanabe is, as it turns out, also quite good.*
 

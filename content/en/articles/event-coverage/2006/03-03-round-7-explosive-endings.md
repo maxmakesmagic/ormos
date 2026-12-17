@@ -44,7 +44,7 @@ archive_source:
   sha256: 348edf822c5d4f28e82de84e677d6400db8ee39e760144e13760ab8e43159949
 render_recovery: []
 ---
-The last time Antoine Ruel played Standard at a premiere event, he went 6-0 with Critical Mass at Worlds, a deck he said he was underwhelmed by in spite of his exceptional performance in Yokohama. His new deck, however, is anything but underwhelming. Dubbed Owling Mine by most of the players running it (who seem to be either French or Japanese), it relies on keeping its opponent's hand full and then using both [Ebony Owl Netsuke](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) and [Sudden Impact](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) to erase their life total. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm7_hoaenruel.jpg)*Rich didn't like his chances against Antoine*
+The last time Antoine Ruel played Standard at a premiere event, he went 6-0 with Critical Mass at Worlds, a deck he said he was underwhelmed by in spite of his exceptional performance in Yokohama. His new deck, however, is anything but underwhelming. Dubbed Owling Mine by most of the players running it (who seem to be either French or Japanese), it relies on keeping its opponent's hand full and then using both [Ebony Owl Netsuke](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Owl+Netsuke) and [Sudden Impact](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) to erase their life total. ![](https://i.ormos.uk/72/60/7260fb6ec986524efba3f16ab37a1cf971745780101f5e4c59a85bca639a5fe4.jpg)*Rich didn't like his chances against Antoine*
 
 "I don't know why you are covering *this* one," lamented Rich Hoaen, "I can't possibly win."
 
@@ -62,7 +62,7 @@ Ruel 1 - Hoaen 0
 
 Hoaen mulliganned to four on the play in Game 2, while Ruel also took a mulligan, noting that if there were any deck where Hoaen had a decent chance of winning after a mulligan to four, it's against Owling Mine.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm7_ruel.jpg)*Antoine's Exhaustions were the difference*
+![](https://i.ormos.uk/53/7d/537d8b6b13a4a29971b6f743793978be27231c27e9aa939f335f0d811e62ec26.jpg)*Antoine's Exhaustions were the difference*
 
 It looked like that prediction would prove fortuitous, with Ruel stalling on two lands, while Hoaen just played lands and Signets until he could cast a [Loxodon Hierarch](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch). Ruel had a Netsuke on the board from the start, but Hoaen was hardly in danger of having seven cards in his hand. However, a well-timed [Exhaustion](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhaustion) plus a [Howling Mine](https://web.archive.org/web/20060303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) made that more of a danger, and suddenly Hoaen looked like he could be in danger.
 

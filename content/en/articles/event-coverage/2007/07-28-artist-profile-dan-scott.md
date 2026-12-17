@@ -103,7 +103,7 @@ One thing I try to do in my art is find other **Magic** artists that I think "ge
 
 ![Sisays Ring](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sisays+Ring)
 
-![Wooden Sphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooden+Sphere)
+![Wooden Sphere](https://i.ormos.uk/d0/5b/d05bbc353dd2b3a321744385b8636fefef86709b7361d1f2da8052c71578cb92.jpg)
 
 ![Crystal Chimes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crystal+Chimes)
 

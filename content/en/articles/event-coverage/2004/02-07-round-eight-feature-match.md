@@ -44,7 +44,7 @@ archive_source:
   sha256: f2a973ebe76769ed01e918fc4faa8c840d10cf15c3f72a35c795e2b5f51bb3f1
 render_recovery: []
 ---
-![How many chicken wings do you guys want?](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpoak04/r8fm1.jpg)C'mon Fabiano, let's just draw."  
+![How many chicken wings do you guys want?](https://i.ormos.uk/df/ec/dfecb857ecfed25467392cad8b48b3dc33d9057a8cb74a034f58617f8beb7b7b.jpg)C'mon Fabiano, let's just draw."  
 
 "If you were playing in a fourteen round tournament would you draw at 6-1? It's better if we just play-I think we're both in no matter what happens."
 

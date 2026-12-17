@@ -44,7 +44,7 @@ archive_source:
   sha256: 73ce6babbbb3fcfb4e23e475f5bf900afc1288140ee5dd560f9bf785c5491b88
 render_recovery: []
 ---
-![Breakthrough](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breakthrough)
+![Breakthrough](https://i.ormos.uk/d0/a2/d0a29a55eb10d39d319bc81a8f929085a9ede82c30887b052ca18c1a17cce6e7.jpg)
 
 Do you remember when Dredge was known as [Ichorid](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid)? Those were heady days, dumping some proportion of your deck into the graveyard, attacking for 3 and such. With [Dread Return](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return), [Narcomoeba](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba) and [Bridge from Below](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bridge+from+Below), the world changed, and suddenly [Ichorid](https://web.archive.org/web/20081101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) was the deck that you absolutely had to have a plan for, or you would just get demolished as it went for a terrifying combo kill.
 

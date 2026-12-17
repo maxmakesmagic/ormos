@@ -44,7 +44,7 @@ archive_source:
   sha256: c9234ac34d2ea5a006c1a9d2e4173b6888276c8e92481c63aed15b0751558371
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm12_1.jpg)*Lubos Lauer, more than just a judge*
+![](https://i.ormos.uk/93/25/93256256dbd67b88ef1ad183502a422dbb4fb0b7b0f2587ee76919ec4b08fc55.jpg)*Lubos Lauer, more than just a judge*
 
 The last time I saw Lubos, he was the head judge at Grand Prix Copenhagen. Apparently, he can play as well: he is 9-2, and still in contention for the top 8. Antoine probably is the better player, but he claims to be a judge as well, although to my knowledge he never was anywhere near head-judging a premier event.
 

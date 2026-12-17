@@ -44,7 +44,7 @@ archive_source:
   sha256: 2fb80875ec0765eb4ffd7987c9ed0ae9a750912b7e059103b3f1868fa3b1a31e
 render_recovery: []
 ---
-![Magic Weekend Coverage Blog](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/blogheader2.jpg)
+![Magic Weekend Coverage Blog](https://i.ormos.uk/11/ba/11babe83392fc194b4f27b0baecf567f42021bb4c3830b19ec10cef60c1fac17.jpg)
 
 At each event there are tons of little tidbits and great stories that don't warrant a full separate feature. They usually dominate the back room conversation but end up on the metaphoric cutting room floor. This time, **magicthegathering.com** columnist Brian David-Marshall is roaming the event snapping pictures, keeping his eyes and ears peeled, and sharing it all in our first ever Magic Weekend Coverage Blog.
 
@@ -128,7 +128,7 @@ He lost the second game and Melnikow locked up a slot. It meant that there would
 
 ### Saturday, June 19: 5:42 pm
 
-![I'm tellin' ya, it's all up HERE man!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/wallsreeve.jpg)
+![I'm tellin' ya, it's all up HERE man!](https://i.ormos.uk/d8/4c/d84c47ea3f74fc004c325573798b2f915124d88c668ae7081f4caab417f67369.jpg)
 
 Neil Reeves has been lurking in the standings with three losses for much of this tournament. He has surfaced very close to the final table and was one game up on Phimus Pan's Affinity deck after feeding his Clickslither a Commander and his Siege-Gang. Phimus had qualified for this event at the Southwest Regionals in New Mexico.
 
@@ -144,7 +144,7 @@ Neil could only shake his head and grin at the final sequence of play, "Did you 
 
 ### Saturday, June 19: 5:31 pm
 
-![Billy Postlethwait mentally prepares for the Lambeau Leaping.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/billy.jpg)
+![Billy Postlethwait mentally prepares for the Lambeau Leaping.](https://i.ormos.uk/a0/3d/a03d964ce628e7c1a3779e856d7c2eb89ff34901a11552c62e21bd6d03b676bb.jpg)
 
 Bonus feature coverage…
 
@@ -158,7 +158,7 @@ Billy was facing off against an army of frogs and a Ravager on Gerry's side of t
 
 Billy blocked the Ravager with his own and saved it with Welding Jar. During the end of the turn Billy did some math and decided to Shatter the Worker. He untapped and played a Disciple. A Shrapnel Blast and a few Ravager sacrifices later Billy was doing the Lambeau Leap into the waiting arms of his friends along the rail. He was a draw away from the Top 8 at US Nationals.
 
-![Gerry Thompson concentrates on the word 'red'.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/thompson.jpg)
+![Gerry Thompson concentrates on the word 'red'.](https://i.ormos.uk/d3/3a/d33ac0cc593fe79cc4fcde42ea92e81b2b6d015d4f9537c830fd8565798bc621.jpg)
 
 ### Saturday, June 19: 4:42 pm
 
@@ -182,7 +182,7 @@ Ben Zoz, who qualified via DCI rating, is playing March of the Machines. He beat
 
 Is it really? Can it be?
 
-![Quinton Hoover is way awesome.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/hoover.jpg)
+![Quinton Hoover is way awesome.](https://i.ormos.uk/3b/f4/3bf4257521872cefb2a460e16d5750d83149cc0823ba5f9ef965e55d2ae7e5fd.jpg)
 
 A real live Quinton Hoover has been sighted at Nationals--although it is pretty hard to catch a glimpse of him behind his throng of fans waiting for a chance to get something signed. Quinton is responsible for some of the most popular images in Magic's history from the tantalizing Earthbind to one his most famous pieces of all time from the original set--Wrath of God. Let's not forget Ball lighting and Illusions of Grandeur while we are at it.
 
@@ -197,7 +197,7 @@ It looks like Zvi just got eliminated from likely Top 8 contention. He was playi
 Billy Postlethwait smiled and shrugged, "It was amazing for me at Regionals. I love the card."
 
   
-![Darrell Riche is exhausted from signing cards!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/riche.jpg)
+![Darrell Riche is exhausted from signing cards!](https://i.ormos.uk/42/d8/42d8b5e3aca19641d5dd76444426b8b5988e945a86212725f8369d34ab39e2a6.jpg)
 
 ### Saturday, June 19: 4:02 pm
 
@@ -209,13 +209,13 @@ For those that were wondering what happened to Josh Wiitanen yesterday, he was d
 
 ### Saturday, June 19: 3:24 pm
 
-![This is what it looks like when your tournament deck goes missing.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/olsen.jpg)
+![This is what it looks like when your tournament deck goes missing.](https://i.ormos.uk/c7/13/c713ddbea1bba15d7a0b6684c3585c0cbabe97d0d90d31219dfb3ce749e7777a.jpg)
 
 A great story came out of the JSS half of the room. Roving reporter Sheldon Menery brought to our attention the story of Alan Olsen. Alan was playing in the JSS Championships and was off to an early 4-0 start with his Goblin Bidding deck. As his fourth match concluded he found that his deck had disappeared. He was upset at having lost his valuable deck and completely distraught at the idea of not being able to fulfill his dream of winning the Championship with the fifth round looming.
 
 He ran around the room looking for his deck when he came to young Adam Boyd who had been playing at his table during round four. Adam had not seen what happened to Alan's deck but did have a similar build of Goblin Bidding that his friend Tanner Gates had intended to play. The decks were different enough in regards to specific cards that they had to scramble to replicate Olsen's starting decklist and sideboard but it was a big headstart. Collin Baird of Pair-o-Dice Games helped track down the final pieces of the puzzle and they had everything pulled together just in the nick of time as round five pairings were posted.
 
-![Huge props to Adam Boyd...](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/boyd.jpg)![...and Tanner Gates (and Collin Baird - not pictured) for saving Alan Olsen's day!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/gates.jpg)
+![Huge props to Adam Boyd...](https://i.ormos.uk/1a/61/1a6174f2c8e6e807670af3168519b538a1900c210c0970a87e7f1431dd638889.jpg)![...and Tanner Gates (and Collin Baird - not pictured) for saving Alan Olsen's day!](https://i.ormos.uk/53/0b/530b8bc5f487b063a14326a71a4bc3288367441a9000c69b3e65590791b05d99.jpg)
 
 ### Saturday, June 19: 2:43 pm
 
@@ -270,7 +270,7 @@ We're coming into the home stretch with only four rounds of Standard standing in
 
 People thought Zvi was insane yesterday when he took Leonin Bola over Fireball. They were ready to commit him after this morning's draft when he took Silver My over Leonin Sun Standard and were signing the commitment papers when he took Pyrite Spellbomb over Viridian Longbow. Whether or not it was the right pick or simply that Zvi can outplay his opponents regardless of the cards he drafts he has swept this pod putting him at 6-1 during the draft portion and 8-2 overall. He stands an excellent shot at making the final table with that record.
 
-![Mike Hall is the US Nationals Draft Champion.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/mikehall.jpg)
+![Mike Hall is the US Nationals Draft Champion.](https://i.ormos.uk/b4/7d/b47d8a1abe6c9f7541bb4aa8e243c755da6e41863fa6e169ad1f79609e518a13.jpg)
 
 ### Saturday, June 19: 1:39 am
 
@@ -288,7 +288,7 @@ Apparently there is going to be a rare Quentin Hoover sighting later this aftern
 
 ### Saturday, June 19: 1:11 pm
 
-![It's like Where's Waldo in here!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/sidevent.jpg)
+![It's like Where's Waldo in here!](https://i.ormos.uk/d7/c9/d7c9e25229c14d3172b099514f51c98447b5a84eeab071642067d6b675d09c1d.jpg)
 
 Holy cow!
 
@@ -300,7 +300,7 @@ I will also have all the deck lists from the block constructed Trial for GP New 
 
 I sat down with JSS Head Judge Jason Ness to talk about the logistics of running a 313 person tournament when all the competitors are aged fifteen or younger. I also asked him the origins of the term "mana booted". "It is mana-hooped. Just like mana-screwed except I can't say 'screwed' at the JSS," he explained. "Mana-hooped is a common term where I come from in Calgary."
 
-![Danger Sense! Tingling!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/judge.jpg)
+![Danger Sense! Tingling!](https://i.ormos.uk/b5/19/b5193faf60dc410fc8d11b84d3bb6d953a735ee5c7b44daf5222438f0ef034ab.jpg)
 
 The tournaments that Jason Ness is used to judging in Calgary are considerably smaller than what he has to deal with today. "My largest events are like one hundred and eighty. This is significantly more players and the logistics of moving those people around is very challenging. From a tournament perspective it is no different than any other REL 3 event."
 
@@ -314,11 +314,11 @@ Jason got the round started and then continued to talk about his players. "By an
 
 ### Saturday, June 19: 11:53 am
 
-![Toronto. Represent.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/toronto.jpg)
+![Toronto. Represent.](https://i.ormos.uk/35/63/3563e34832e3b8c866287d3dca073db22fabe9891b791a4696a8c8a1a3eef1b8.jpg)
 
 The JSS Championships are underway and there are kids everywhere in the hall. There are over three hundred competitors and that number is not going to get pared down anytime soon. There was policy change for the JSS Championships this year based on feedback and questions from parents at past events. The players will be playing sixteen rounds of straight Swiss over the tow day event with no cut and no Top 8. The winners will be determined by Swiss standings. As I waded through the mass of teenage humanity to get to the podium I was waylaid at every step by kids wanting their pictures taken for the web coverage especially the Toronto Crew.
 
-![I can feel your heart!](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/osyp.jpg)
+![I can feel your heart!](https://i.ormos.uk/25/fc/25fc91947b7ffb81ea20088955674239013500231cf7612f77a50ef527ef5748.jpg)
 
 ### Saturday, June 19: 11:44 am
 
@@ -336,7 +336,7 @@ Morgan Douglass drafted a ridiculous deck with trip Arcbound Worker, Energy Cham
 
 ### Saturday, June 19: 11:03 am
 
-![Did someone say 'soccer riot'?](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/jss.jpg)
+![Did someone say 'soccer riot'?](https://i.ormos.uk/b5/91/b591e9cecb5d90b0c6d8edf8a79c0f2486ae13548f6f2a59fb269353e8b82512.jpg)
 
 Sheldon Menery just dropped by to share a list of funny/interesting Standard deck names from the JSS Championships that are going on across the hall.
 
@@ -368,7 +368,7 @@ His draft deck today looks like he is no danger of losing anytime soon. His two 
 Bonus draft coverage…  
  I watched Zvi draft with an eye toward his first picks. He generated a squall of controversy last night when word got out that he picked Leonin Bola over Fireball. "There were some people making fun of the extreme of my position."
 
-![Leonin Bola's hide in fear.](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/zvi2.jpg)
+![Leonin Bola's hide in fear.](https://i.ormos.uk/5f/5d/5f5d7155887d5e7d4bdbc357fc1dcebb73f490807f86c4c2e912785915d33790.jpg)
 
 Zvi was sandwiched between David Solis on his right and Mitch Tamblyn to his left. Zvi picked up his first pack and showed me Leonin Sun Standard, Slith Ascendant, and Skyhunter Patrol and then promptly banished them to the back of the pack. The cards he deliberated over were Silver Myr, Goblin Replica, and Great Furnace. He took the mana-dude. Solis took a first pick Tel-Jilad Archers.
 

@@ -828,7 +828,7 @@ When the world of ***Magic*** looks back on the Jund era, it will be interesting
 
 There's something deeply satisfying about an utterly unloved card like [Sovereigns of Lost Alara](https://web.archive.org/web/20100523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sovereigns+of+Lost+Alara) suddenly springing out of dark corners to do wondrous things in Constructed, and there's no doubt that part of the reason for the deck's popularity is the fact that giving something +10 +10 and so on is a very different experience than Cascading a [Bloodbraid Elf](https://web.archive.org/web/20100523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) into [Blightning](https://web.archive.org/web/20100523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightning) .
 
-![Jace Beleren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace+Beleren)
+![Jace Beleren](https://i.ormos.uk/b4/d7/b4d7e866d452c99a769faf1688cdb4865f5c0764fb1e6c54b2f9452ddeee658d.jpg)
 
 ![Jace, the Mind Sculptor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)
 

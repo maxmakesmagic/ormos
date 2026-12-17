@@ -98,7 +98,7 @@ He turned to the judge showing an [Echoing Truth](https://web.archive.org/web/20
 
 These two players spent the latter part of yesterday playing near each other as the area known as "The Top Tables" grew became increasingly selective and they had no trouble sideboarding even though neither player had revealed very much about the other's deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/b_redchucks.jpg)*Putnam bangs Red with his chucks.*
+![](https://i.ormos.uk/30/05/300573c9ced1b00bbd934d348f8d91540a002f95c2658309dc81ae5f05da6544.jpg)*Putnam bangs Red with his chucks.*
 
 Grant asked about Taylor curious lack of amateur status, "How many Pro Tours have you played in?"
 
@@ -126,7 +126,7 @@ When Grant used those two cards in conjunction on the next turn that was the gam
 
 There were a couple of surprises when I broke down the Day Two field and contrasted each archetype total with how many decks of each type started out on Day One. Goblins was the prevalent Day Two species which was not much of a surprise as it was that way yesterday as well. [Aluren](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) and Reanimator both advanced only one player to today's action although they were fairly high on the list yesterday. RDW also took a hit to its reputation today with only four of thirty-four advancing.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/b_mccall.jpg)*Mac McCall*
+![](https://i.ormos.uk/99/26/9926ca0e4e875b0658b0bdcdc5ecee2826cab21dc381d081ca7ce4ba27856b75.jpg)*Mac McCall*
 
 **Goblins** - 11 out of 39 Day One  
 **Rock** \- 9 out of 33 Day One  
@@ -159,7 +159,7 @@ We have only one undefeated player remaining in the tournament. Portland Amateur
 
 As the players drifted over to the Feature Match area Justin's friends and supporters teased him that he was about to fall beneath the blades of the Japanese buzz saw.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/fm11_oiso.jpg)*Masashi Oiso has skills.*
+![](https://i.ormos.uk/7b/ee/7bee91711881e74c72a0922b49e31939ded3bbe60b25ba0c9eb409baebbdc828.jpg)*Masashi Oiso has skills.*
 
 "I'm sorry Justin its been a nice tournament," chided Paul Rietzl who makes every feature match interesting -- even if he is not playing in it.
 
@@ -328,7 +328,7 @@ Table three saw [Gush](https://web.archive.org/web/20050306000000/https://gather
 
 The feature match this round was between Brad Taulbee's Togs and Geddes Cooper's [Sutured Ghoul](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul). The match went to three games with Cooper getting what he needed in Game 1 while struggling to keep any many on his board vs. a [Dust Bowl](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Bowl) and the abundant card drawing power of the Tog deck in Game 2. Game 3 came down to time and Geddes managed to pull out the win when he [Reanimate](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)d Brad's [Psychatog](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and could deal just enough damage on the last of the extra turns.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/b_taulbee.jpg)*Brad Taulbee*
+![](https://i.ormos.uk/57/5c/575c275b4a9a0689f81216f7a9480a2c33eeea3d8f881334d47c196813bd197b.jpg)*Brad Taulbee*
 
 Table five saw Justin Gary's comeback bid continue as he dispatched Charles Toratani and his Reanimator deck in three games. Justin's Rock deck is perfect against every archetype that does not rhyme with Bobblins. His only two losses this weekend have come at the claws of little red men.
 
@@ -336,7 +336,7 @@ Mitch Tamblyn's day continued it's downward slide. He took a game loss in the pr
 
 ## Sunday, March 6, 4:11 p.m. - Final Round Wrap-Up
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/fm14_fujita.jpg)*Fujita reveals his secret source of power*
+![](https://i.ormos.uk/44/6b/446bc10af2b1e0091d9ab1fa3807ca90bb0faf63098b3af319dfb9b586c3ee88.jpg)*Fujita reveals his secret source of power*
 
 Tsuyoshi Fujita put his deck through its paces before a stunned Daniel Hanson in the final round of action. Hanson was playing Goblins and the winner of this match would likely advance to the Top 8. Although the absence of intentional draws at this tournament meant that anything could happen with tournament leader Grant Struck two full match wins above the nearest player in the standings. In the first game Hanson had only a [Mogg Fanatic](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) in play when a [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tyrant) came [Through the Breach](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) with [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Shoal) back-up. Game 2 took an extra turn when Hanson delayed his opponent with a [Wasteland](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) but a [Blazing Shoal](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Shoal) off the top of Fujita's deck allowed him to do twenty-four with a [Dragon Tyrant](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Tyrant) that launched a [Sneak Attack](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) over Hanson's mounting goblin army.
 
@@ -344,7 +344,7 @@ After the match Tsuyoshi showed off his undergarment that leant him so much succ
 
 The question on everyone's minds seemed to be, "How many Japanese players will make the Top 8?" Tsuysohi looked to be in and the only other viable contender was Shuhei Nakamura who was squaring off with Lance Loden of Kiki-[Opposition](https://web.archive.org/web/20050306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) fame. Shuhei managed to get the win he needed and it looked like the answer to the burning question would be, "Two."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpseat05/fm14_ripley.jpg)*John Ripley*
+![](https://i.ormos.uk/e3/ec/e3ec8df9027a37f2589d3819141549d8e9f6f9dbd855200b7a29bca732f9b783.jpg)*John Ripley*
 
 The Grant Struck expressed has been derailed from the perfect game track in the final round. John Ripley -- who was in 64th place coming into today's battles -- accomplished what no one else this weekend has been able to do. He defeated Struck's Rock deck with a perfect Vial Goblins draw in the last game of the last round. Ripley is likely to make the Top 8 as a result and the two players could easily be matched up in the first round of the Top 8.
 

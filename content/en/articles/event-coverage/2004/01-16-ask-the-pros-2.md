@@ -44,7 +44,7 @@ archive_source:
   sha256: f1cfa7f3aac13011d83380e470ce856c3a135f56f4833cf07f6c9bce76ce75eb
 render_recovery: []
 ---
-![Lumengrid Warden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lumengrid+Warden)
+![Lumengrid Warden](https://i.ormos.uk/8e/6c/8e6c12eafa68d00b64398ca926993430bdd22c43076dd278b82e7d57e769e460.jpg)
 
 Over the past few years, every Magic block has forced players to think about the game in a different way, especially when it comes to Limited and drafting. In Invasion, any number of colors was viable, in *Odyssey* the last two packs were heavily weighted towards specific colors, and *Onslaught* had morph and emphasis on tribes. Since this is the first Pro Tour to feature *Mirrodin* Limited, it's interesting to see what the Pros have to say about the new format after getting a feel for it at the highest level of competition.
 
@@ -58,7 +58,7 @@ Gary Wise- "Like the last two sets, the field has been leveled by the subtractin
 
 Mike Turian- "I like the artifacts. I think it makes for pretty interesting drafting. There's a weird comparison to Invasion and the multi-colored cards, because no matter what you open, there are a lot of possibilities for the best card to take. I think it makes Rochester Draft more interesting. In Rochester Draft, everyone falls into a certain color, but here you're always thinking. You need to think about who's going to take the [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite), who's going to take this or that card. So artifacts are good, there are more choices and just more fun."
 
-![Frogmite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogmite)
+![Frogmite](https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg)
 
 Brian Kibler- "I think that in *Mirrodin* draft, power is generally less important than synergy in terms of overall drafting. But, I think that some cards are far off the power curve. The one thing that I really don't like about this format is that there's no way to smooth out mana draws. If you draw all land, then you draw all land. Previous sets had Wild Mongrel, or Looter, or Spellshapers, or cycling lands. This set, you draw fifteen land, you just draw fifteen land and lose. That's my biggest complaint about the entire format."
 

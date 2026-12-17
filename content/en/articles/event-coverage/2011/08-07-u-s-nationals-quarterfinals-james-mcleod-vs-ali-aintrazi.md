@@ -66,7 +66,7 @@ Aintrazi cast [Inquisition of Kozilek](https://web.archive.org/web/2011080700000
 
 Aintrazi replayed [Jace Beleren](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren), attacked with a [Creeping Tar Pit](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit), and passed the turn right back. Continuing the trend of paying more spells on Aintrazi's turn than his own, McLeod aimed a [Burst Lightning](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) at Jace during the end of turn. Thanks to the copy that had been Inquisitioned earlier, he got the first counter on his Ascension. He drew his card and played a second copy of [Pyromancer Ascension](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), adding a safety net. Aintrazi kept animating and attacking, dropping McLeod to two over the next two turns.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20ali%20mcleod.jpg)
+![](https://i.ormos.uk/a4/19/a419df380e0f0e68d3b3366ab8e3d2f3662ff8dbcbfaeaf59a1f7b613b3262c4.jpg)
 
 At the end of Aintrazi's turn, and interesting exchange took place. McLeod went to cast [Into the Roil](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) with kicker on his counterless [Pyromancer Ascension](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension). Aintrazi responded with an [Into the Roil](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) of his own on the Ascension with a counter. McLeod sacrificed his [Misty Rainforest](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) to fetch an [Island](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) enabling him to [Mana Leak](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak). Unfortnately, as the spells resolved in order, he went so far as to resolve his original [Into the Roil](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) without putting a counter on his Ascension, and Aintrazi stopped him when he tried to afterwards. The Ascension triggers upon *casting* of the spell, not resolution, so with the spell resolved, the time to add the counter had passed. Undeterred by his mental hiccup, McLeod untapped, added the second Ascension to his side, and then cast a [Preordain](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) to turn one of his Ascensions on. He followed that with a second copy, which he got to copy thanks to his Ascensions, and then a third, turning them both on. After that, he got to double up on a [Gitaxian Probe](https://web.archive.org/web/20110807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), drawing a trio of cards.
 
@@ -90,7 +90,7 @@ Not feeling comfortable enough to simply go for things with his Ascension, he de
 
 **James McLeod 2 – Ali Aintrazi 0**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20mcleod.jpg"></div>&#10;&#10;			<div><i>James McLeod</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/35/77/3577b26b313a47a30ff2d1b98134987ac868cc83cb2d970a65f64e397275636b.jpg"></div>&#10;&#10;			<div><i>James McLeod</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Three
 
@@ -124,7 +124,7 @@ Aintrazi tried to make his Sphinx on the following turn, but a [Mana Leak](https
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20ali.jpg"></div>&#10;&#10;			<div><i>Ali Aintrazi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/26/5a/265a863768a544945211278f691592c5996eb3560e47165ab08133d77777f6e8.jpg"></div>&#10;&#10;			<div><i>Ali Aintrazi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -154,6 +154,6 @@ And burn he did. After getting [Duress](https://web.archive.org/web/201108070000
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/qf%20ali%20victorious.jpg"></div>&#10;&#10;			<div><i>Ali, Victorious</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2d/4f/2d4f48fe30a8cddbe8d108ed25a7e000b3d9e885c9a04b08b73e6656dbd1c9ff.jpg"></div>&#10;&#10;			<div><i>Ali, Victorious</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 1e9572eb4eeb163920cdbcefe8cfc1d55d8b9c994063705117093ed4c992c725
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8_thomaskiene.jpg)
+![](https://i.ormos.uk/27/45/274577f765f5a0e6bb92c33fc58a67da04a454e2fff89b94fe2edb6f76d13166.jpg)
 
 **Name:** Thomas Kiene  
 **Profession:** Network Engineer  
@@ -77,7 +77,7 @@ White-blue is the strongest because the tempo draws can let you win without bomb
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-philip.jpg)
+![](https://i.ormos.uk/d2/37/d237d4714ed5df7f789c61330818130f944e9c12e5a861baf38c1055ff8105c7.jpg)
 
 **Name:** Philip Bau  
 **Profession:** Data fixer  
@@ -107,7 +107,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-joshlayne.jpg)
+![](https://i.ormos.uk/60/b5/60b51dd9bb421efd67c624a2ad0c304d1d89c575bc55e695bb2177e102690ac0.jpg)
 
 **Name:** Josh Layne  
 **Profession:** Classical musician  
@@ -137,7 +137,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-nicklynn.jpg)
+![](https://i.ormos.uk/34/81/34811221b5e1769ed75f6203fea5f5334d83eeffc9d3215f7a77dc702933d402.jpg)
 
 **Name:** Nick Lynn  
 **Profession:** Software Engineer  
@@ -166,7 +166,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-paulovitordamodarosa.jpg)
+![](https://i.ormos.uk/8a/97/8a976a3ab03dac36ed09cfe97892f8077e1ce8588f4dfcb2b05811f117aa36df.jpg)
 
 **Name:** Paulo Vitor Damo da Rosa  
 **Profession:Magic** player  
@@ -197,7 +197,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-martinjuza.jpg)
+![](https://i.ormos.uk/01/47/014726e8476c850c19feb981bf88a571af9f1ef4252ad67d2adbe464553865fc.jpg)
 
 **Name:** Martin Juza  
 **Profession:** \*censored\* (Tourist!)  
@@ -229,7 +229,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-jonloucks.jpg)
+![](https://i.ormos.uk/df/0b/df0b5578e110e670e0d4d3d77e8645cd95c42c703c08ffbb960cebc4e385d93a.jpg)
 
 **Name:** Jon Loucks  
 **Profession:** Game Designer  
@@ -259,7 +259,7 @@ What archetype do you feel is strongest in *Magic 2011* Draft and why do you fee
 
 * * *
 
-![](http://archive.wizards.com/mtg/images/daily/events/gppor10/t8-davidochoa.jpg)
+![](https://i.ormos.uk/0d/0c/0d0cab38e9170555e730e0eeb229db7f49de65e2d954330a3613f6b201890049.jpg)
 
 **Name:** David Ochoa  
 **Profession:** Writer, Channel[Fireball](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball).com  

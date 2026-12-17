@@ -44,7 +44,7 @@ archive_source:
   sha256: cfa1bf705b5cf8a79b6c8b1366be8c94460b99157a9372dce53b792973778453
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a899.jpg)
+![](https://i.ormos.uk/3b/77/3b771258fc181e341205fa8f8623991e257d00eb2516bfe0356f6716cc4ed4ad.jpg)
 
 The Feature Matches with Japanese players have been very popular with the spectators today, and this one is no exception. Satoshi Nakamura is one of the best-known Japanese players, for his play skill and his wide assortment of funky hats. The crowd was silently cheering him on against Marco Blume, Germany's two-time Pro Tour champion.
 
@@ -58,7 +58,7 @@ Blume- 0 Nakamura- 1
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a900.jpg)
+![](https://i.ormos.uk/d1/83/d183bd6414bdc9e9367c188320cd8a6f20d078f75eb12ca5c90e81386b644201.jpg)
 
 Blume started with a Taskmaster, which Nakamura matched with [Patron of the Wild](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Wild)\- a trade occurred immediately. [Sparksmith](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) came out once again, but this time Blume was ready with [Erratic Explosion](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion) to deal with it. Both players summoned morph creatures, and Nakamura's was enchanted with [Crown of Fury](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Fury) and attacked for three damage. Blume's attacked and flipped over to reveal [Skirk Commando](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando), killing Nakamura's morph, which happened to be [Skirk Commando](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando) as well.
 
@@ -70,7 +70,7 @@ Blume- 1 Nakamura- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a898.jpg)
+![](https://i.ormos.uk/59/df/59dff95fc255f23b26e52818d9761de613d7a06b67ec3d493df612a5e371dc62.jpg)
 
 Nakamura started off with a Sledder, and Blume played a Drill Sergeant. A trade occurred when Nakamura attacked, and his morph ([Serpentine Basilisk](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpentine+Basilisk)) died to [Chain of Plasma](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma). Nakamura played an Outrider on turn four, while Blume missed his fourth land drop (and had only mountains), and simply played a morph creature. [Shaleskin Plower](https://web.archive.org/web/20030509000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower) hit the board face up to make the Outrider 4/4, and it attacked for damage.
 

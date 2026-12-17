@@ -44,7 +44,7 @@ archive_source:
   sha256: 225107f9ca39a130c32561055b6a004de18a9b32d4769fc027b2e4788dad47a3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/db2_1.jpg)
+![](https://i.ormos.uk/e3/f1/e3f140e483730c9b7b30c58d35ae9544b0efd818bb16fdfb4c698eedf5a68973.jpg)
 
 ### Pod 1
 
@@ -99,7 +99,7 @@ Any doubts about a second color were answered when Mori got Glissa third pick. H
 
 **Mori:** Yeah, I was upset that the cards I opened were weak for me, and didn't have much selection. I don't think I made any mistakes in the draft, but the reason I took that Patrol was that the cards wanted me to draft white, so I did. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/db2_2.jpg)
+![](https://i.ormos.uk/78/1b/781b1763013c30feef403797d3b22a831010892fadf7e197d864a0701017c10c.jpg)
 
 **TW:** How about the [Damping Matrix](https://web.archive.org/web/20040320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix)? It seems like it could be pretty good in your deck.
 

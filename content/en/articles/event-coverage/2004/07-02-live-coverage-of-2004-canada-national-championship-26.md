@@ -44,7 +44,7 @@ archive_source:
   sha256: 373bbd9281122fa94cbe28b3b238c8fbf3ee8e46c8f5a9c6d6409b2fb4ba9250
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat04/dr1_1.jpg)
+![](https://i.ormos.uk/54/1a/541aaf79a838c14297c6905bb4c1f413ab14607ac0c216831167d2df0b2c9b4b.jpg)
 
 Mark Zajdner is probably best known for his lack of an Inside Voice.
 

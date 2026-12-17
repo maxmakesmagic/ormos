@@ -44,7 +44,7 @@ archive_source:
   sha256: cdfd2e18c5aff8da76c13e1c07db82135baaee2d85905d21ba50f898237d5aa1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/qf4.jpg)
+![](https://i.ormos.uk/5f/e3/5fe3032578ddfbdc57677b6fecc39f3cfd4d65e3b8f0fb19de8d287ef15faceb.jpg)
 
 In a top 8 dominated by Germans, fate decided that the only two Frenchmen would face each other in the quarterfinals.Yann Hamon is far from a surprise, after all he won an European Grand Prix using this very same format. Steven Gouin is a name that most of the non French readers are aware off, but he proved his valor on the draft tables to reach here.
 
@@ -56,7 +56,7 @@ Steven won the roll and opted to draw. "Allez France" was heard from the crowd, 
 
 The action really began on the third turns. First it was Yann with [Goblin Replica](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica), then Steven with [Cathodion](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion). Since the [Cathodion](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion) is bigger, the Replica stayed quiet and provided affinity to a turn 4 [Thoughtcast](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) for Yann. Steven played [Bonesplitter](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and attacked, taking a quarter of Yann's life total and passed.
 
-![Tel-Jilad Chosen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Chosen)
+![Tel-Jilad Chosen](https://i.ormos.uk/a9/41/a941f112912d45bc8c5743c67df48a09603a13e6c4e0972c2fcd97d1c06a0187.jpg)
 
 With only one card, Yann turned the game around and put Steven in a defensive position. [Domineer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domineer) made all the creatures in play to be on Yann's side. Steven played a [Wanderguard Sentry](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wanderguard+Sentry) and saw a hand of [Tree of Tales](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tree+of+Tales), [Fangren Hunter](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter), [Goblin Replica](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica), [Cobalt Golem](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem) and [Thoughtcast](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). The Sentry blocked the [Cathodion](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion). Yann took 3 of mana burn, but made sure he was still the only one with creatures in play. After the attack he played a couple more: [Tel-Jilad Chosen](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) and [Silver Myr](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr).
 

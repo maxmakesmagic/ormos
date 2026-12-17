@@ -94,7 +94,7 @@ Nassif was holding [Gnarled Mass](https://web.archive.org/web/20050313000000/htt
 
 Nassif had [Kami of the Hunt](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Hunt) but it had to step aside to let the Mass get by. Adam added a [Soratami Mirror-Guard](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard). Nassif swung with both into Zubera and the Mirror-Guard. Chambers took it and went to 12. [Gnarled Mass](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) finally worked something out with Nassif's mana and hit play only to trade with his counterpart on the next turn. Honden of the Seeing Winds for Chambers but no more critters.
 
-![Honden of Seeing Winds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Seeing+Winds)
+![Honden of Seeing Winds](https://i.ormos.uk/9c/e0/9ce03040f96c4f05b60c62ff54acdeea1520392148614fb0c3a059591bc20893.jpg)
 
 Nassif kept up the pressure with both creatures, and this time the [Floating-Dream Zubera](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floating-Dream+Zubera) jumped in the way. Nassif debated Sniper or [Wear Away](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away). He played the Sniper and Chambers got to draw two cards. He took Nassif down to 10 with the flier and played [Tomorrow, Azami's Familiar](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomorrow%2C+Azami%27s+Familiar).
 
@@ -114,7 +114,7 @@ Both players kept and Chambers led with [Budoka Gardener](https://web.archive.or
 
 Chambers activated and killed the Sniper. Nassif rolled his eyes, "Done?"
 
-![Traproot Kami](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traproot+Kami)
+![Traproot Kami](https://i.ormos.uk/59/ca/59ca807347eb2d366601a09b66f819abbc0f0bde6efe8db34676f0144763dd9c.jpg)
 
 Chambers was not. He laid a [Forest](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and put down the mirror-match critical [Traproot Kami](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traproot+Kami).
 
@@ -130,7 +130,7 @@ Both players had four cards in hand -- we knew two of Chambers' and when he swun
 
 [Scaled Hulk](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk) came down for Nassif. Chambers was out of gas and had to block with his Zubera on the next turn for a card and reaped a [Forked-Branch Garami](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forked-Branch+Garami). Nassif did him one better with Open Fist. All Chambers' deck offered was an [Orochi Sustainer](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer) but Nassif's hand was still full of gas -- [Befoul](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul), [Glacial Ray](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), and [Wear Away](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wear+Away).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/finals_nassifwins.jpg)*And with the handshake, Nassif and Nova became PT champions.*
+![](https://i.ormos.uk/6b/7f/6b7f3599d14cfe3c1df44ced34664c50ca3a393a4e2ae9458debbfb8a8880183.jpg)*And with the handshake, Nassif and Nova became PT champions.*
 
 Chambers looked to be in a bad way -- judging by his board, of course. Looking at him it was no different than when he was bashing an opponent -- totally dispassionate. Nassif played [Kami of Lunacy](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Lunacy) and a turn later drew into [Kami of the Waning Moon](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Waning+Moon) and looked at his [Scaled Hulk](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk). He played the fear inducing flyer and thought some more before sending in the flying kami, [Scaled Hulk](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk), and Open Fist.
 

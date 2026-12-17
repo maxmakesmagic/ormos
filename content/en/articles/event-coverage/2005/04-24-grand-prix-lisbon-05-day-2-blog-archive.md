@@ -85,11 +85,11 @@ render_recovery:
 
 ## Sunday, April 24: 9:41 am - Day 2 Draft Photos
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft1.jpg)*The first draft underway!*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft2.jpg)*Table one, hard at work.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft3.jpg)*Not everyone is keen on watching the draft.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft4.jpg)*John Avon is already swamped with autograph-seeking madmen.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft5.jpg)*126 players trying to open a Jitte...*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/draft6.jpg)*... and now they have to make a deck out of it.*  
+![](https://i.ormos.uk/84/c6/84c6b696e81637db9458221d6f9f490c0d90599d0b494a9d61fad1aeea54a522.jpg)*The first draft underway!*![](https://i.ormos.uk/9f/c1/9fc107e217044b0a7458901405cb8988d6ca55d57f1af5530e1a49721e7c5c25.jpg)*Table one, hard at work.*![](https://i.ormos.uk/36/40/364024074e25db27534ad089d1fcb955494e78f49a682fc3423efee1035a6d34.jpg)*Not everyone is keen on watching the draft.*![](https://i.ormos.uk/55/13/5513ae7a8e929250d7a3f2c6957c7e255c620687a3616b84f66af3838c71ec40.jpg)*John Avon is already swamped with autograph-seeking madmen.*![](https://i.ormos.uk/af/de/afde64851861ab2474d4353a80c650e613406046243767a18dc7a15b82a135c5.jpg)*126 players trying to open a Jitte...*![](https://i.ormos.uk/8c/ce/8cce99457eb26e02d7e31b425f88b6d3e7d723b4ac895288951037efaf26d255.jpg)*... and now they have to make a deck out of it.*  
 
 ## Sunday, April 24: 10:33 am - Feature Match Round Ten: David Jensen vs. Luis Sousa
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/sousa.jpg)*The always cool Luis Sousa.*
+![](https://i.ormos.uk/79/60/796000e40f609d20f3276cc9dbb1487d68540b5d97602e6987b3dfeda71e75fc.jpg)*The always cool Luis Sousa.*
 
 They both had to send their first hands back, but their second ones seemed good enough as they poured Black creatures unto the table. The Portuguese got stuck on two lands for a couple of turns and that gave Jensen a chance to race ahead.
 
@@ -107,7 +107,7 @@ This time Sousa had enough lands in his first seven to operate the whole game. H
 
 David: "First blood."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/jensen2.jpg)*David Jensen and his trusty Black-Red deck.*
+![](https://i.ormos.uk/83/65/83650f92025fb52d2159045306e5f2feb8bbabd07ea21f90a83cccb4ff551adb.jpg)*David Jensen and his trusty Black-Red deck.*
 
 [Brutal Deceiver](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Deceiver) put a stop to those free swings and the Portuguese settled for a [Frostwielder](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder). Things calmed down for a couple of turns until Sousa used [Befoul](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) blow up a key blocker. He sent his crew in and David Jensen answered with two [First Volley](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=First+Volley)s, taking the [Frostwielder](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) away.
 
@@ -125,7 +125,7 @@ David: "Are you slow playing the Ray?"
 
 Sousa shook his head and gave Jensen the turn again. Ryusei brought Sousa to three and he got another draw. His deck gave him… another land. He shook his head and extended his hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/carvalho_luengo.jpg)*Marcio Carvalho apparently can't be stopped. At all.*
+![](https://i.ormos.uk/4a/04/4a0416273fc017ce0f8da3e2d5d941d6de406a7eaba268669eecce5a9cc8e171.jpg)*Marcio Carvalho apparently can't be stopped. At all.*
 
 David 2-0 Luis.
 
@@ -135,7 +135,7 @@ The other table was a battle between Marcio Carvalho (playing Black-Red) and Jor
 
 ## Sunday, April 24: 11:41 am - The Sight And Sounds of the Second Draft
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/morgado.jpg)*Bruno 'Pizza Tactician' Morgado drafting*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/t1.jpg)*Table One hard at work in the second draft.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/a_ruel.jpg)*Antoine Ruel showing his Ninja colors.*![](https://i.ormos.uk/e7/4c/e74c7af3b2c0883e6bcbf355940961c57047b114a847596efa74f13acfb3d990.jpg)*Jeudon and Cabral locked in battle.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/dervelden.jpg)*Stan Van Der Velden: Dutch Superstar*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/squat.jpg)*Cheating on the line to see John Avon.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/svaldi.jpg)*Rafael Svaldi, a Brazilian Judge doing European Judge certification.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/side.jpg)*A wide view of the side event area.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/trade.jpg)*A lot of trading going on...*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/side2.jpg)*The side events are extremely busy.*  
+![](https://i.ormos.uk/22/c1/22c1c9c347e2b96a29a0e224d8e573d7edf2e796871889b19bf915b5489adf48.jpg)*Bruno 'Pizza Tactician' Morgado drafting*![](https://i.ormos.uk/6a/b6/6ab64dadf5141b19397a41ef14fd733868ac4e5698c672b0e7d1c1255403be71.jpg)*Table One hard at work in the second draft.*![](https://i.ormos.uk/ac/97/ac97304e1a96bda4cd1257b00ceb679f3ba26336cc783749c752b4d50204a42f.jpg)*Antoine Ruel showing his Ninja colors.*![](https://i.ormos.uk/e7/4c/e74c7af3b2c0883e6bcbf355940961c57047b114a847596efa74f13acfb3d990.jpg)*Jeudon and Cabral locked in battle.*![](https://i.ormos.uk/30/bf/30bfcf7c0e9fc8dcaeb33640649c5f95f0c83056ae885a43b464dbc9f3186490.jpg)*Stan Van Der Velden: Dutch Superstar*![](https://i.ormos.uk/f1/d8/f1d85b05ef8aac537a5650e677f71dc9518a3dd802d157d97f0cc7ad3a8615fb.jpg)*Cheating on the line to see John Avon.*![](https://i.ormos.uk/a3/f9/a3f9fd33208cc194b2085136a6d8291dacbc76f5084972983d91820c8de03882.jpg)*Rafael Svaldi, a Brazilian Judge doing European Judge certification.*![](https://i.ormos.uk/67/8e/678e41968a1734f7f6d09ff6efcc067b0c590dfd4d7621a343683df12e494daf.jpg)*A wide view of the side event area.*![](https://i.ormos.uk/fb/ef/fbefa43116fc352ddb419a3b8c038e1ee99873ac797aa2169a31b64ef0e47935.jpg)*A lot of trading going on...*![](https://i.ormos.uk/aa/58/aa586212c986dfac475105a6fdfac742171f33463774f0ab3c4d737f51d9b77c.jpg)*The side events are extremely busy.*  
 
 ## Sunday, April 24: 12:15 pm - Drafting with Anton Jonsson
 
@@ -205,7 +205,7 @@ Opening the second booster revealed a Nezumi Cutthoat and a [Cage of Hands](http
 
 ## Sunday, April 24: 12:36 pm - Double Feature - Round Eleven: Vasco Grossman and Joao Martins vs. Ruel Brothers
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/grossman.jpg)*Vasco 'Oldtimer' Grossman taking a beating.*
+![](https://i.ormos.uk/7e/5c/7e5cbffda424c951b752578d5417c33c1fe2de5c94673ae8d8ed787acf74c074.jpg)*Vasco 'Oldtimer' Grossman taking a beating.*
 
 The theme for the round is "Ruel Brothers vs. the Portuguese." The Ruel brothers once played a Portuguese Grand Prix final, and Antoine took that title. Today he doesn't really look like the quieter brother. His deck seems to follow what we call the Andre Valentim school of drafting: Draft big, powerful, expensive spells and somehow survive until turn 4-5.
 
@@ -225,7 +225,7 @@ Antoine 1-0 Vasco.
 
 This time Vasco didn't have such a fast start, playing his first creature - [Ninja of the Deep Hours](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) - on turn four. By then Antoine Ruel was already rolling, with two creatures out and [Befoul](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul) ready.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/a_ruel2.jpg)*Antoine Ruel getting into the block's spirit.*
+![](https://i.ormos.uk/03/12/0312b3b0a5a70f5f4d1e187717e015da6f07ab4d80b473b84b0763cfccbab953.jpg)*Antoine Ruel getting into the block's spirit.*
 
 [Teller of Tales](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales) finally convinced the French to stop his "all out" attacks. He kept sending [Ronin Houndmaster](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster) in alone until he found [Crushing Pain](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crushing+Pain). That allowed him to go back to "all out" attacks.
 
@@ -251,7 +251,7 @@ They both struggled for a few turns, with Joao merely replaying his [Hired Muscl
 
 Olivier: "I messed up. That was a bad play. I thought I would keep the Death."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/martins2.jpg)*Joao 'Random Toni' Martins had some decklist problems.*
+![](https://i.ormos.uk/a2/9e/a29e4fc8453ac2de8fb9212bc167b5498acdb87255e3cfb2ed69e98016d7a2c5.jpg)*Joao 'Random Toni' Martins had some decklist problems.*
 
 They both quickly bounced back playing two creatures each. Ruel sent his crew in and used [Roar](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar) of Jukal and some splicing to keep his creatures on the table. In fact his splicing tricks soon got out of hand, with [Rend Flesh](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh)es and [Kodama's Might](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Might) flying about, constantly messing Joao Martins blocking plans.
 
@@ -271,7 +271,7 @@ Finally he played [Uyo, Silent Prophet](https://web.archive.org/web/200504240000
 
 He swooped in for some damage and Ruel fell to five. The French drew one final card: [Scuttling Death](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death). He sacrificed it to kill a creature and get back the [Hana Kami](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami). On the next turn Frederico Bastos - in the crowd - laughed when he saw the card the French had drawn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/o_ruel2.jpg)*Olivier Ruel played two games in the first three rounds today.*
+![](https://i.ormos.uk/5d/dd/5ddd841d3596e8d0e18a3bdf503395502bad3b6ec6f2abb01ec4ba0a89890d6c.jpg)*Olivier Ruel played two games in the first three rounds today.*
 
 Olivier: "Interesting."
 
@@ -289,7 +289,7 @@ The two players are friends and have a good idea about each other's decks. Frede
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/bastos_grossmann.jpg)*Bastos and Grossman reminisce about the good old days.*
+![](https://i.ormos.uk/9d/cf/9dcfa1ba4ec0677e45e142e50dc93ba2f96096d3cea4689202b58e6902d4bb5a.jpg)*Bastos and Grossman reminisce about the good old days.*
 
 Frederico played first and came out quickly with consecutive drops of [Orochi Leafcaller](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Leafcaller), [Orochi Sustainer](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer) and [Villainous Ogre](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villainous+Ogre). Grossman played [Graceful Adept](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graceful+Adept), a substitute of [River Kaijin](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin), but the extra point of thoughness of the Kaijin would allow him to block the Ogre.
 
@@ -312,7 +312,7 @@ Vasco Grossman 2 - 0 Frederico Bastos
 
 ## Sunday, April 24: 2:46 pm - Feature Match Round Fourteen: Luis Sousa vs. Raphael Levy
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/sousa2.jpg)*Luis Sousa got an eighth pick Hideous Laughter.*
+![](https://i.ormos.uk/71/93/7193814c24e07b6d640088f5e7caa8152ab39ad436c84f42f8909f4016e33262.jpg)*Luis Sousa got an eighth pick Hideous Laughter.*
 
 Pro Tour circuit veteran Raphael Levy is not exactly known for his optimism. So when he explained to a friend that his deck was a pile of… well you get the idea… I didn't take it very seriously.
 
@@ -326,7 +326,7 @@ Luis 1-0 Raphael.
 
 Sousa kept a land heavy hand, played a turn two [Humble Budoka](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Humble+Budoka) but couldn't get his early attack going. Levy had quickly clogged up the floor and on turn four dropped the usual [Frostwielder](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/levy.jpg)*When it comes to Red Legends, Raphael Levy is the man.*
+![](https://i.ormos.uk/26/49/2649001246c36fdc9bcc7cd21f76513be18e9fdfb447a83d2ed09acb489764f2.jpg)*When it comes to Red Legends, Raphael Levy is the man.*
 
 The Portuguese bounced back and managed to breakthrough for some damage. Then Raphael Levy dropped [Ben-Ben, Akki Hermit](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ben-Ben%2C+Akki+Hermit) to a rowdy welcome from his French supporters. Sousa answered with [Sosuke, Son of Seshiro](https://web.archive.org/web/20050424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro).
 
@@ -338,7 +338,7 @@ Free of any speed bumps, Sousa's snakes raced in. Mystic Restraint came right ou
 
 Luis 2-0 Raphael.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/jensen_abreu.jpg)*Jensen and Abreu, staring at the table.*
+![](https://i.ormos.uk/45/93/4593bbdc1e7b5de8cbaa5bc959c1359e2f4b4139b85765746013729d717d4ca7.jpg)*Jensen and Abreu, staring at the table.*
 
 Raphael: "I didn't know you had that Laughter."  
  Luis: "You had to see it. I got it 7-8 picks."  
@@ -350,6 +350,6 @@ On the other table David Jensen's Blue-Red deck faced of against Joao Abreu's Gr
 
 ## Sunday, April 24: 2:58 pm - The Judges!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplisb05/judges.jpg)*You can't have a Magic tournament without these guys.*
+![](https://i.ormos.uk/f0/a4/f0a455697170bfe93c43f357bedbabc9aec90d73c08bc2ec7289759d4737442c.jpg)*You can't have a Magic tournament without these guys.*
 
 <table><tbody><tr><td><b>#</b></td>&#10;			<td><b>Name</b></td>&#10;			<td><b>Level</b></td>&#10;		</tr><tr><td>1</td>&#10;			<td>Bruno Barracosa HJ</td>&#10;			<td>3</td>&#10;		</tr><tr><td>2</td>&#10;			<td>Gijsbert E Hoogendijk HJ</td>&#10;			<td>5</td>&#10;		</tr><tr><td>3</td>&#10;			<td>Federico Calò SK</td>&#10;			<td>2</td>&#10;		</tr><tr><td>4</td>&#10;			<td>Jason B Howlett SK</td>&#10;			<td>2</td>&#10;		</tr><tr><td>5</td>&#10;			<td>Diego Fasciolo</td>&#10;			<td>3</td>&#10;		</tr><tr><td>6</td>&#10;			<td>George Michelogiannakis</td>&#10;			<td>3</td>&#10;		</tr><tr><td>7</td>&#10;			<td>Rafael D Dei Svaldi</td>&#10;			<td>3</td>&#10;		</tr><tr><td>8</td>&#10;			<td>Barthelemy Moulinier</td>&#10;			<td>2</td>&#10;		</tr><tr><td>9</td>&#10;			<td>Carla Graca</td>&#10;			<td>2</td>&#10;		</tr><tr><td>10</td>&#10;			<td>Cyrille Peuvion</td>&#10;			<td>2</td>&#10;		</tr><tr><td>11</td>&#10;			<td>Dimitrios Sazonof</td>&#10;			<td>2</td>&#10;		</tr><tr><td>12</td>&#10;			<td>Iago Lores</td>&#10;			<td>2</td>&#10;		</tr><tr><td>13</td>&#10;			<td>Jean Baptiste Mathieu</td>&#10;			<td>2</td>&#10;		</tr><tr><td>14</td>&#10;			<td>Joao Ramos Graca</td>&#10;			<td>2</td>&#10;		</tr><tr><td>15</td>&#10;			<td>José P Martins</td>&#10;			<td>2</td>&#10;		</tr><tr><td>16</td>&#10;			<td>Kevin Desprez</td>&#10;			<td>2</td>&#10;		</tr><tr><td>17</td>&#10;			<td>Luca Simone</td>&#10;			<td>2</td>&#10;		</tr><tr><td>18</td>&#10;			<td>Nick J Sephton</td>&#10;			<td>2</td>&#10;		</tr><tr><td>19</td>&#10;			<td>Philipp Daferner</td>&#10;			<td>2</td>&#10;		</tr><tr><td>20</td>&#10;			<td>Antonio Jesus Perez Polo</td>&#10;			<td>1</td>&#10;		</tr><tr><td>21</td>&#10;			<td>Carlos Santos</td>&#10;			<td>1</td>&#10;		</tr><tr><td>22</td>&#10;			<td>Javier Campo Diez</td>&#10;			<td>1</td>&#10;		</tr><tr><td>23</td>&#10;			<td>Javier Rodríguez Acosta</td>&#10;			<td>1</td>&#10;		</tr><tr><td>24</td>&#10;			<td>Luis Correia</td>&#10;			<td>1</td>&#10;		</tr><tr><td>25</td>&#10;			<td>Luis Ribeiro</td>&#10;			<td>1</td>&#10;		</tr><tr><td>26</td>&#10;			<td>Nicolás Glik</td>&#10;			<td>1</td>&#10;		</tr><tr><td>27</td>&#10;			<td>Ricardo A Fonseca</td>&#10;			<td>2</td>&#10;		</tr><tr><td>28</td>&#10;			<td>Alfonso Bueno</td>&#10;			<td>3</td>&#10;		</tr></tbody></table>

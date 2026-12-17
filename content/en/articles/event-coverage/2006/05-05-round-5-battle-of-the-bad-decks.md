@@ -56,7 +56,7 @@ Former U.S. National Champion Craig Krempels and Chris 'StrWrsKid' McDaniel are 
 
 Chris led with a [Terrarion](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terrarion), which meant that he could play a [Boros Garrison](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Garrison) on turn two without having to discard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm5_mcdanielkrempels.jpg)*Each player claimed his deck was bad. Someone had to be round.*
+![](https://i.ormos.uk/2f/b7/2fb7d4ec60a885f636c5ceb329d4bac88d1ecab897bb46b0adbfa2de4fbddce4.jpg)*Each player claimed his deck was bad. Someone had to be round.*
 
 "Your deck has something going for it," remarked Craig dryly, as he played a third land and [Freewind Equenaut](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freewind+Equenaut). Chris just played a land and said go.
 
@@ -76,7 +76,7 @@ What happened? [Demonfire](https://web.archive.org/web/20060505000000/https://ga
 
 ### Game 2
 
-![Rakdos Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Guildmage)
+![Rakdos Guildmage](https://i.ormos.uk/44/9f/449ff658a9cdebc36488579c4852459b15a1c67e8954d7edb381070070251bf1.jpg)
 
 Krempels again elected to go first, and had two swamps to power out a [Rakdos Guildmage](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage). McDaniel, meanwhile, made a [Silhana Starfletcher](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silhana+Starfletcher) off a [Mountain](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), [Island](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) and [Forest](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), naming white. His deck was pretty colourful.
 
@@ -94,7 +94,7 @@ An [Izzet Chronarch](https://web.archive.org/web/20060505000000/https://gatherer
 
 There was a suspended moment of disgust as Chris looked at his 6. He went down to five on the play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm5_krempels.jpg)*Krempels had options. Was he really happy? We'll see.*
+![](https://i.ormos.uk/37/a3/37a30ea49781f6547837712a7dd1f0e7fc9c3150c92f1ef39388dc5534c89cf3.jpg)*Krempels had options. Was he really happy? We'll see.*
 
 Chris did have plays though, as he got a turn-three Starfletcher out set at blue, setting him up on four colours. All that was left was for him to do something with them. He attacked with the Starfletcher and then played out a [Scab-Clan Mauler](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler) with bloodthirst.
 
@@ -110,7 +110,7 @@ StrWrsKid cracked back with his fresh 6/6 who killed a [Blind Hunter](https://we
 
 Chris went to 5 on the attack, and Craig played a second Trainee, giving an evil genius laugh to the crowd. All he needed was another magemark to make his flying monkey's lethal.
 
-![Skarrgan Skybreaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Skybreaker)
+![Skarrgan Skybreaker](https://i.ormos.uk/2f/67/2f67172834482ad96ff1fb93cffe1b9c60f40f0a4e06834208c121dcc752769d.jpg)
 
 Chris went in with his Skybreaker uncontested, taking Craig to 11. He then played an [Izzet Chronarch](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) with no targets and passed.
 

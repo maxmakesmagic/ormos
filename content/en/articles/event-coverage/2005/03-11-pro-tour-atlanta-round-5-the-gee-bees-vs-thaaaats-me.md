@@ -44,7 +44,7 @@ archive_source:
   sha256: fa1d3566b853d75bd99c0cf2f6765d7895cac8b6df3ed10ced2dcd0e93e14c56
 render_recovery: []
 ---
-Interesting tidbit about Anton Jonsson. Despite being one of the game's top Limited players -- I know that the term "top Limited player" is an overused Feature Match staple but we are talking about the very tippy-top here folks -- Jonsson has never once made Day Two of a Team Pro Tour. Last season he took the all-star route with Nicolai Herzog and Tuomo Nieminen to no avail. He decided to play with friends from Sweden this time out, hoping for a better result. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm5_jonsson_fennell.jpg)*Fennell, right, wasn't happy when he saw his opponent.*
+Interesting tidbit about Anton Jonsson. Despite being one of the game's top Limited players -- I know that the term "top Limited player" is an overused Feature Match staple but we are talking about the very tippy-top here folks -- Jonsson has never once made Day Two of a Team Pro Tour. Last season he took the all-star route with Nicolai Herzog and Tuomo Nieminen to no avail. He decided to play with friends from Sweden this time out, hoping for a better result. ![](https://i.ormos.uk/45/0c/450c5ff15d64e86237a047f1d1341b2281ffbecdbce1ae39d8d159fe6ceb28cf.jpg)*Fennell, right, wasn't happy when he saw his opponent.*
 
 After four rounds of play, Anton, Thomas Rosholm, and Johan Sadeghpour were facing an elimination match at 2-2. Their opponents were Thaaaat's Me, last seen together when they were winning Grand Prix-D.C. U.S. National team member Bill Stead may be the most well-known member of this team, but when it comes to team events it is all about Charles Gindy. Gindy has played in three different Grand Prix with a different set of teammates each time. His worst finish are finals appearances in Pittsburgh and Chicago, with the win in D.C. sandwiched in between.
 
@@ -66,7 +66,7 @@ The Diviner was pretty useless against a turn-four [Order of the Sacred Bell](ht
 
 "That spirit guy is really doing his thing over there."
 
-![Sakura-Tribe Springcaller](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Springcaller)
+![Sakura-Tribe Springcaller](https://i.ormos.uk/d3/c0/d3c056c4d767e1bc823db0d8b23116d18db281b93be9d867699b7519a19b798f.jpg)
 
 Anton had more land and passed the turn back with a trademark frown. [Kitsune Diviner](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Diviner) continued to underachieve when Fennell dropped Seishiro the Anointed and sent his Order and now-huge Springcaller into the breach.
 
@@ -86,7 +86,7 @@ Anton 0, Chris 1
 
 Anton led off Game 2 with Isamoru, Hound of Konda. He got in for four with no play from Fennell. Anton stalled on two lands and had [Soratami Cloudskater](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater) on turn three. Chris kept the Hound at bay with his [Ronin Houndmaster](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster) and Anton could only get in for one the next turn. He did have a third land for [Kitsune Blademaster](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm5_jonsson.jpg)*Anton Jonsson, master of the gas face.*
+![](https://i.ormos.uk/2e/44/2e4439c8cd40bf8d9701e4d502b7cc0977da88fb36e4c81186f395ae1a0bd39c.jpg)*Anton Jonsson, master of the gas face.*
 
 Chris showed off the Sosuke he had held back last game but Anton was ready with a [Cage of Hands](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands). He attacked with Blademaster and the flier and snuck a Shinobi into play to return the red samurai. Chris replayed the Ronin and added [Frostling](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) to the mix.
 
@@ -114,7 +114,7 @@ The game was so close for Anton and he could feel it slipping away, "And you are
 
 He put the Miko in the way of Eggwatcher, Hound in the way of Sustainer, and Genju in the way of Seishiro. Chris added an [Order of the Sacred Bell](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell) to his army.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm5_gindy.jpg)*Charles Gindy, right, has become a team specialist.*
+![](https://i.ormos.uk/c6/61/c6617f07f74e95c56eaccc605f9a4bb6e0a77481b8a8abcb267bd07e6dee09dc.jpg)*Charles Gindy, right, has become a team specialist.*
 
 *Meanwhile . . .*
 

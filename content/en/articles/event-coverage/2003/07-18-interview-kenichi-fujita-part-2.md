@@ -46,7 +46,7 @@ render_recovery: []
 ---
 **Sideboard**: Does it frustrate you at all that despite being a veteran and a two-time Grand Prix Champion that American and European players aren't as familiar with you as they might be with say, Tsuyoshi Fujita or Katsuhiro Mori?
 
-![](http://www.wizards.com/sideboard/images/natjp03/a982.jpg)
+![](https://i.ormos.uk/a7/5d/a75d97d04a3ddc08a22da102c19d639e059647e21aee24343528b6f18351f869.jpg)
 
 **Fujita**: It doesn't really bother me at all. For one thing, I have absolutely no interest in the whole fame thing. I could care less what people think about me, or if some random European **Magic** player knows who I am. So what if I won two Grand Prix? They were Limited, and they were in Asia, so of course Americans and Europeans aren't going to know about them. Even if they do, they're going to say, "Okay, so he can draft. He got lucky, he got some good cards. No big deal". It doesn't really bother me at all.
 
@@ -114,7 +114,7 @@ render_recovery: []
 
 **Fujita**: Right. Once Japan became unified, people started to say, "Well, okay. We've realized now that there's a bigger world out there." Ishida goes abroad and does well, then Nakamura goes and becomes famous, and plays in the Invitational. So this makes Japanese players more interested in other countries that are playing the game as well. And they realize, "Hey we can get there too. Our guy is in the Invitational; our guy is playing in the Pro Tour". That generates more interest, and that momentum keeps building. Then you get Tsuyoshi Fujita who breaks into the Top 8, it creates a critical momentum, and it just keeps building. Next year, we'll probably see more Japanese players doing consistently better on the Pro Tour.
 
-![](http://www.wizards.com/sideboard/images/JPNAT01/233F.jpg)
+![](https://i.ormos.uk/02/8c/028cbaf62008dbb9acbfb33b361747b4443bc4699e95b7fd059ca9ebfa274662.jpg)
 
 **Sideboard**: As someone who has been around for a very long time, what are your thoughts on the state of Japanese **Magic**?
 

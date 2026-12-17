@@ -54,7 +54,7 @@ Rich Hoaen, who 7-0'd the first day thanks to black-white Clerics, had a similar
 
 But if the rising stock of the Medic as a result of the black-white Clerics archetype is a surprise, eyebrows should be going through the roof as a result of Jeff Cunningham's latest endorsement: [Trickery Charm](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm).
 
-![Trickery Charm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickery+Charm)
+![Trickery Charm](https://i.ormos.uk/f0/2c/f02c0f790a6bc4ca54085ab3d28751d7f42e25110876750b28a8867a5a5f0fbc.jpg)
 
 Yes, [Trickery Charm](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm), the most hated of all the Charms. Cunningham is playing it, and playing it proudly. He'll try to tell you about all the things it does. First off, it's Jump, which can let you go to the face for a quick three or surprise an incoming flier. The type-changing ability can counter [Cruel Revival](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) and [Piety Charm](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm), as well as a couple other tricks. In a topdecking situation, rigging the top four of your library can take care of business.
 

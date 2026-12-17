@@ -48,7 +48,7 @@ Five hundred and eighty-eight decklists is a lot of data, and our tireless scien
 
 **Wake – 95**
 
-![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)
 
 Numerically first although dwarfed by the number of red men in attendance, Wake is Public Enemy #1. It's numbers aren't as dominating as at Worlds, which may be a signal that the hype is dying down, and the hate is taking hold. Against creature decks it boasts an exciting array of Wraths, Fogs and countermagic, and against control it has card drawing and Compulsion, as well as Upheaval post-board. Cunning Wish provides a catch-all solution. The kill comes thanks to Soldiers bolstered by Mirari's Wake, usually endstep at instant speed.
 
@@ -66,7 +66,7 @@ If you listen to Jordan Berkowitz and Zvi Mowshowitz, it's not even close. Mono-
 
 **Reanimator – 32**
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 Who doesn't want to play with the fattest creatures around? What greater joy is there than serving to the dome with Akroma, or flashing back Cabal Therapy by sacrificing Symbiotic Wurm and removing all hope from your opponent? Reanimator does all that and more. Burning Wish gives the deck a virtual fourteen reanimation spells, between Zombify, Stitch Together and Doomed Necromancer, as well as giving the deck more Buried Alives. In a pinch, it also give the deck a bit of a toolbox. If it can outrace the Goblins, it might make a big splash.
 
@@ -84,7 +84,7 @@ Ah red-green. Seems like only yesterday it was the deck everyone was afraid of. 
 
 **Black-White Decree – 27**
 
-![Decree of Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Justice)
+![Decree of Justice](https://i.ormos.uk/52/83/528363df7d44b7ea747de28f0d381fa5afbfa41d26c014c38358595bfe440d96.jpg)
 
 It's entirely possible that Kibler himself convinced twenty-six other players to run his take on Gabriel Nassif's "Decree Dot Deck". The smiling poster boy will bend the ear of anyone who will listen about how good his deck is, even against the mighty Wake. It certainly has creatures wrapped up in a nice little package, with Edicts, Smothers, Wraths and Akroma's Vengeances. Skeletal Scrying and Undead Gladiator give it some draw power, and Eternal Dragon and Decree of Justice mop things up.
 

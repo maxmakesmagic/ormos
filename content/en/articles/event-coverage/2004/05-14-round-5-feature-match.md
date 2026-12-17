@@ -103,7 +103,7 @@ Ruel kept up the pressure with his 4/5 [Razor Golem](https://web.archive.org/web
 
 Ruel had an Auriok Glavemaster and it took the Scimitar but not for long as Nassif had a [Skeleton Shard](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard) and was able to pick up the Ram and kill the Scimitar. He played a Crusher that got locked into orbit with the Mystic. The Mystic could never tap anything else as the Crusher quickly grew to a 10/10 with Nassif's supply of artifact lands and his [Skeleton Shard](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard).
 
-![Olivier Ruel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm13_2.jpg)
+![Olivier Ruel](https://i.ormos.uk/c6/a5/c6a5ccd0113dd23c05352e5ac4b628210663fba56ecfed34568705e088a6bb1d.jpg)
 
 Eventually with the time going to turns Ruel cast [Taj-Nar Swordsmith](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taj-Nar+Swordsmith) with the extra mana for Gauntlets and equipped his Glavemaster. Nassif had [Carry Away](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carry+Away) the Gauntlets and Ruel was doomed either way. He could tap the Crusher or tap the [Cobalt Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cobalt+Golem) that was wearing the Gauntlets. He was dead either way.
 

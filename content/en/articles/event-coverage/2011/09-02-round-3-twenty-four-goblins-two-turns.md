@@ -61,7 +61,7 @@ Chapin lost the dice roll but was still able to make the first play, stealing in
 
 It turned out that Finkel had a lot to think about. As he finally emerged from the tank, his deck exploded into life. Casting a [Rite of Flame](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame) for red mana, Finkel revealed his plan and cast [Pyromancer Ascension](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), then cast a second [Rite of Flame](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame) to add a counter to the Ascension and generate yet more red mana. A [Manamorphose](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) converted the red mana to blue, and that gave Finkel the chance to cast [Preordain](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) for the second time in the game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm3_chapin_finkel.jpg)
+![](https://i.ormos.uk/ff/63/ff63030566eb425d35cc469febf2a41d14d36504d8e00b91be665e6f70c8a4f9.jpg)
 
 *Jon Finkel tells Patrick Chapin what he's in for.*
 
@@ -83,7 +83,7 @@ Seeing that the way was clear, Finkel cast a [Pyromancer Ascension](https://web.
 
 The game turned on that play. For a miserable few turns Jon Finkel could only sit and count his two lands, despite a [Ponder](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and [Gitaxian Probe](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), while Chapin powered onwards. Finally seeking a way out of his mana problems, Finkel cast a well-named [Desperate Ritual](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual), but Chapin was ready and waiting. A [Pestermite](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) entered the battlefield while Finkel was tapped out, and the Faerie untapped an [Island](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) so Chapin could [Negate](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) the [Desperate Ritual](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm3_chapin.jpg)
+![](https://i.ormos.uk/09/d6/09d63c915547ebc43ef2b8e94ed1a9f3db53a8677bc26a1eb5a1160df3d3454b.jpg)
 
 *Unfazed, Chapin fires right back.*
 
@@ -119,7 +119,7 @@ Parry: [Dispel](https://web.archive.org/web/20110902000000/http://gatherer.wizar
 
 ...but Chapin could only counter one of Finkel's spells, and the other resolved, switching Finkel's mana back into the critical blue mana he needed.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/fm3_finkel.jpg)
+![](https://i.ormos.uk/b7/37/b7370f5ee9a07d91975eb56825c900a14555e98e41b5ecdf6db85f77863d7e84.jpg)
 
 *A relentless Finkel takes it home.*
 

@@ -48,7 +48,7 @@ Tomoharu Saito entered his third draft with a perfect 6-0 record and started the
 
 ### Pack 1
 
-![Vesuvan Shapeshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuvan+Shapeshifter)
+![Vesuvan Shapeshifter](https://i.ormos.uk/b0/d2/b0d295d0c2e0d831cb46080ee4b270c68c7bbaecd6fcc846262de2a338a2a8fe.jpg)
 
 Saito's opener appeared to be a strictly average collection. [Dark Withering](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Withering), [Search for Tomorrow](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow), and [Icatian Javelineers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Javelineers) were all fine cards for a deck, but underwhelming as first picks. The rare was another matter. [Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) was not only the only blue card in the booster, it's a very strong one. Saito grew visibly excited at the opportunity to start the draft with blue, and happily took the rare. The next pack had another present for Tomoharu, the timeshifted [Serrated Arrows](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows). Blue's weakness has always been creature elimination, and [Serrated Arrows](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows) filled that hole admirably. The Arrows are a premiere card; to get one passed in a draft is a rare treat indeed.
 
@@ -58,7 +58,7 @@ The next booster had the decent [Herd Gnarr](https://web.archive.org/web/2006102
 
 ### Pack 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Draft3_Drafting.jpg)
+![](https://i.ormos.uk/ed/2e/ed2e8c0e07c4ba49da81bf8ed8c1a5caef7c144e6bda889b38a612cd10441414.jpg)
 
 At Limited Pro Tours the packs are pre-opened and stamped, to prevent people from adding in cards brought from home. Everyone gets three plastic boosters of fifteen cards, instead of the normal shrink wrapped variety one finds in normal drafts. Part of the process of playing with these special cards in Pro Tours is counting them, to ensure there are actually fifteen cards. Mistakes, while rare, have happened, so players are required to confirm that someone didn't make an error in the stamping/sorting process. When Tomoharu was told to count his booster (face down), his timeshifted card was facing the opposite direction. Tomoharu quickly turned it around, but not before we saw a casting cost of \[2G\] and what *looked* like some kind of pachyderm in the art. When the table got the signal to officially look at the booster and start the draft, Tomoharu sloooowly examined each card before getting to the final card, the timeshifted one. Sure enough, a [Call of the Herd](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd) was staring back. Saito ever so gently laid the *Odyssey* special onto his collection, and waited for the next booster.
 
@@ -66,7 +66,7 @@ Nothing *that* special arrived in the next few boosters until pick five, where T
 
 ### Pack 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Draft3_Saito.jpg)
+![](https://i.ormos.uk/1b/5c/1b5cd9bcdd44afd031353d46b68e5054bd72423f51eec260e9d34875bde30fc5.jpg)
 
 Saito's final run started off with a doozy: [Fledgling Mawcor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Mawcor), [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron), and [Gemhide Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver), as well as [Serra Avenger](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Avenger) and [Strangling Soot](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangling+Soot). The Mawcor and Ephemeron were both deeply debated. Although the Mawcor fit the ping theme better, Tomoharu went with Ephemeron. The suspender is overall a touch stronger than the morph, and it fit into the yet-unfilled two mana spot. A second-pick [Riftwing Cloudskate](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) did similar good things in the next pick, as did [Snapback](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapback) the pick after. Fourth pick was the real treat, *another* [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)!
 

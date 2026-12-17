@@ -44,7 +44,7 @@ archive_source:
   sha256: 46145d6dce9a6193acc949b30ead882231cce74550e8a522810f324be5cefad3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a993.jpg)
+![](https://i.ormos.uk/0a/ff/0afffd0588ab11d4dcbaa8909791d9613c0d020c0188afeb858c6d2d1a88260c.jpg)
 
 After three rounds of Standard and three rounds of Rochester Draft, Brian Kibler stands on top with a perfect 6-0 record. What's even more amazing is that Kibler only played one color all day: black. He went 3-0 with an aggro Zombies build, then managed to draft a mono-black deck in his pod and sweep it. Michael McGee also went 6-0. Interestingly, McGee went into the last round at 5-0, and was planning to drop if he finished at 5-1. Why? McGee is qualified for the Junior Super Series tomorrow, and was in a tough situation where he could either hope for another great day in Nationals, or drop and enter the JSS with an anticipated higher probability to walk away with prize money. As is, he had [Echo Tracer](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer) to stop Phil Freneau's [Mythic Proportions](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mythic+Proportions), and will leave the convention center tonight without a match loss to his name. Filling out the undefeated players on the day is Jason Cross.
 

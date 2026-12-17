@@ -44,7 +44,7 @@ archive_source:
   sha256: a9689e4e5ead92c1cb735b4925275a7e90d1284296374ca3b7114ea8bfdf4619
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r5fm1_1.jpg)
+![](https://i.ormos.uk/0f/13/0f13be631ca5f8833fc02a4ec9958e20532a8568341c49a57a2cfdbe60873a99.jpg)
 
 It wouldn't be a Spanish Grand Prix without Roc. He's practically part of the staff around here. Although he might not have a lot of top finishes in his curriculum he is still a force to be reckoned with in his home country. Sam is known, of course, from his Pro Tour results.
 
@@ -85,7 +85,7 @@ The Stinger stepped in the way of the Condor and [Test of Faith](https://web.arc
 
 Sam: "Don't worry. You are still going to win."
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r5fm1_2.jpg)
+![](https://i.ormos.uk/1e/1c/1e1c42d36914bd3093ac1a3516d49a176d064f7fd16e763edf6be9db396c064e.jpg)
 
 The Scales went away but down came [Arc-Slogger](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger). Still somewhat lost in the game Pont tried use [Blinding Beam](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam) on Stinger. He ended up playing a Myr and burning for two. [Auriok Transfixer](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer) entered the game briefly (the [Arc-Slogger](https://web.archive.org/web/20040221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger) promptly sent it away) but it was too little, too late.
 

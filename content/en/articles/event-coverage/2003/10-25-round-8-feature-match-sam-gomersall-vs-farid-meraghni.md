@@ -44,7 +44,7 @@ archive_source:
   sha256: 285e1444ff3aae68477ebc67354dfd358e7862a3085f6185d89acdacc6726e80
 render_recovery: []
 ---
-![Sam Gomersall vs Farid Meraghni](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/926.jpg)
+![Sam Gomersall vs Farid Meraghni](https://i.ormos.uk/d7/f9/d7f946c4ed782afde27d0ddeb406b01858f62b0cb3a43a5e8b847fed648fa6d2.jpg)
 
 Sam won his local 8 player booster draft last week and netted a very nice set of boosters by it: 2 *Mirrodin* and 1 *Scourge* booster. Farid has also won some booster drafts in his life... 
 
@@ -52,7 +52,7 @@ Sam won his local 8 player booster draft last week and netted a very nice set of
 
 Sam won the toss and choose to play.
 
-![Farid Meraghni](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/927.jpg)
+![Farid Meraghni](https://i.ormos.uk/4c/f1/4cf15e7b69df2e230cfe34493efef87301f829bb9eabd0620236d5912a1e3926.jpg)
 
 Sam played a [Gold Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) on turn two to which Farid responded with a [Silver Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr). Sam's Myr gets [Electrostatic Bolt](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)ed and Farid leads a [Skyhunter Cub](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) equipped with [Mask of Memory](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory) into the zone. [Bottle Gnomes](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) on Sam's side of the table tried to hold Farid off a little.
 
@@ -64,7 +64,7 @@ Farid 1 - Sam 0
 
 Sam decided to go first again.
 
-![Sam Gomersall](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplyo03/928.jpg)
+![Sam Gomersall](https://i.ormos.uk/36/6a/366a48b482596988b9b7e8441b4c7dab9232eb3f383f9bc25bf4745ae4f08010.jpg)
 
 [Leonin Den-Guard](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Den-Guard) for Sam opened this game while Farid played a [Gold Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr). [Auriok Bladewarden](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Bladewarden) and [Neurok Spy](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy) were played by Sam on the next couple of turns, while Farid equipped a [Hematite Golem](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem) with a [Mask of Memory](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory). A little later, Farid followed that up with [Spikeshot Goblin](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and [Silver Myr](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr).
 

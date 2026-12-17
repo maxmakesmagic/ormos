@@ -58,7 +58,7 @@ Sinner offered a shrug and muttered something along the lines of "Kind of."
 
 "Nah, I heard, in the end, the best player always wins. There really is no luck in **Magic**," said Müller and stuck out his tongue. He kept his five cards.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm1_Sinner.jpg"></div>&#10;&#10;			<div><i>Denis Sinner</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ff/60/ff604ed7e580b6625c85fe1b483d67e4e9b09fbda9ca74535b6f5605a39e0a7f.jpg"></div>&#10;&#10;			<div><i>Denis Sinner</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Sinner started fast, with [Mirran Crusader](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) and another [Mirran Crusader](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) followed by [Sword of Feast and Famine](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). Müller bought some time with [Solemn Simulacrum](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), but quickly succumbed to the black-protected masses.
 
@@ -80,7 +80,7 @@ The action started on turn four, when Sinner tried for [Squadron Hawk](https://w
 
 The [Hawk](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hawk) attacked and was joined by [Mirran Crusader](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) after the players had traded [Mana Leak](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)s to stop and save the [Crusade](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade)r, respectively.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/gernat11/fm1_Mueller.jpg"></div>&#10;&#10;			<div><i>Andre Müller</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/82/f3/82f3ed66870888f9bdb97e2b3ad7225ff79aba40147414634d77605c67b0b086.jpg"></div>&#10;&#10;			<div><i>Andre Müller</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Müller cast [Inquisition of Kozilek](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), seeing three more [Squadron Hawk](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk)s as well as two copies of [Gideon Jura](https://web.archive.org/web/20110812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura). "But no more land, huh?" Müller said as he used his Tectomnic Edge to keep Sinner off five mana.
 

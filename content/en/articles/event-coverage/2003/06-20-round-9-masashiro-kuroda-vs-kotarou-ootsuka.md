@@ -48,7 +48,7 @@ Kuroda and Ootsuka finished up yesterday in first and second place- Kuroda went 
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natjp03/a960.jpg)
+![](https://i.ormos.uk/37/f5/37f5221dfafe605d554c0dd21a12fe80d4e201058d3c60e1f74c62f764277410.jpg)
 
 Kuroda summoned a first turn Weathered Wayfarer, followed by Daru Spiritualist on turn two. As is expected, he had a third turn morph to continue the curve, while Ootsuka played his first creature on turn three- Death’s-Head Buzzard. The flier was just what Ootsuka needed, as it could wipe out Kuroda’s Daru Spiritualist and Wayfarer if it headed to the graveyard. Kuroda wasn’t eager to attack into it, and built up his side with a morph and Vile Deacon, while Ootsuka had a morph and Screeching Buzzard. Now that the game had slowed down a bit, Kuroda started to gain card advantage with Weathered Wayfarer, searching out a cycling land and using it to draw a card. Screeching Buzzard attacked for two damage through the air, and Ootsuka summoned Carrion Feeder. With the sacrifice ability and Death’s-Head Buzzard, Ootsuka now had a –1/-1 across the board whenever he wanted it. 
 

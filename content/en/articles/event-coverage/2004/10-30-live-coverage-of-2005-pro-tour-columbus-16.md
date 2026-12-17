@@ -46,7 +46,7 @@ render_recovery: []
 ---
 While constructed environments have been known to be inbred, this is a little ridiculous. The players at the top of the standings had so thoroughly played one another that they all got paired down, creating a plethora of bubble matches between players with 36 and 33 points. Mike Turian covered the Nicholas West vs. Jeff Garza match. Here's how the others went down:
 
-![Daru Spiritualist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Spiritualist)
+![Daru Spiritualist](https://i.ormos.uk/d3/86/d386723cf25fb9126e0cd782aaf93c4a5636115abecea2447f4011b6ce0cffd9.jpg)
 
 **Geoffrey Siron vs. Arita Ryuichi**: Game 1 was destructive, with Arita casting a turn-two [Daru Spiritualist](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist), turn-three Shaman En-Kor, activate targeting the Spiritualist for a million (he tried to change this to 2 million, but Siron quickly objected. And no, Siron wasn't going to be doing a million points of damage any time soon.), sacrifice the Spiritualist to [Starlight](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starlight) Sanctum. A turn later, [Enlightened Tutor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) for [Test of Endurance](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) sealed the deal.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 91d1ea6b9d58fbf07560154877ddb4ab130359fc59eb1f2e7ca04596003795c3
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptatl05/top4_lupidia.jpg)*Benjamin Caumes, Nicolas Bornarel, Camille Fenet*
+![](https://i.ormos.uk/56/7b/567bec334fa4f13315fdf0517817df6997b7add9b377bae3ab2cb0af25be6e8b.jpg)*Benjamin Caumes, Nicolas Bornarel, Camille Fenet*
 
 **Les baltringues de Ludipia**
 
@@ -137,7 +137,7 @@ render_recovery: []
  Tsumura: Teammate is Strong! And all drafts blue-white.  
  Saito: Teammate is strong!
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptatl05/top4_nova.jpg)*Gab Tsang, David Rood, Gabriel Nassif*
+![](https://i.ormos.uk/de/08/de0845362bc1f29d29eaae5a953284a7d3e934dc5e42aea6a8c598afcc68f82f.jpg)*Gab Tsang, David Rood, Gabriel Nassif*
 
 **Nova**
 
@@ -188,7 +188,7 @@ render_recovery: []
  Tsang: Not being able to play World of Warcraft on Sunday.  
  Rood: Starting 2-2 and then making Top 4.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptatl05/top4_weadd.jpg)*Don Smith, Andrew Pacifico, Adam Chambers*
+![](https://i.ormos.uk/03/7b/037b9d8bf52600b552896d9a46dbec293602f9115295904d2ecac4413e2d403d.jpg)*Don Smith, Andrew Pacifico, Adam Chambers*
 
 **We Add**
 

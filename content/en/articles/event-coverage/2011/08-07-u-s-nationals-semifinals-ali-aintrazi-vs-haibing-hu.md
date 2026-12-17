@@ -66,7 +66,7 @@ On his turn, Hu went into thought. After a [Preordain](https://web.archive.org/w
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20hu%20quad.jpg"></div>&#10;&#10;			<div><i>'On his turn, Hu went into thought...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3b/18/3b189bd6621f5fbaf036f149933b19868e6444b6d281bda4aae8d24a0c1ff4f7.jpg"></div>&#10;&#10;			<div><i>'On his turn, Hu went into thought...'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -80,7 +80,7 @@ Hu started the second game with a pair of mulligans on the draw, which had to ha
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20hu.jpg"></div>&#10;&#10;			<div><i>Haibing Hu</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/cb/07cb1c49e1c23a57a13e459e33c7105c8d2b3844563a6dfd29c39aafcb69de09.jpg"></div>&#10;&#10;			<div><i>Haibing Hu</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -94,7 +94,7 @@ While sitting at 7 life, Hu managed to find a [Day of Judgment](https://web.arch
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20ali.jpg)
+![](https://i.ormos.uk/2a/f8/2af86775fda0a57374cddb54b7adebb5062e95058e2efb81e032730d3c2f29b4.jpg)
 
  
 
@@ -108,7 +108,7 @@ Aintrazi got a glimpse of the lone [Tectonic Edge](https://web.archive.org/web/2
 
 **Ali Aintrazi 2 – Haibing Hu 1**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/usnat11/sf%20hu%20ali.jpg"></div>&#10;&#10;			<div><i>Ali Aintrazi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/87/a7/87a7cc420b06b5f2c0804d3d608b3e79b237f3e9ec2d8133abfa0a96005f0d69.jpg"></div>&#10;&#10;			<div><i>Ali Aintrazi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game Four
 

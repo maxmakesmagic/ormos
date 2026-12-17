@@ -86,7 +86,7 @@ Jonathan Becker brings you the sights and sounds from Pro Tour-Nagoya.
 
 Players are always nervous when they play in their first Pro Tour. A complex political format such as Rochester Draft can only complicate this for a beginner. Not only do you need to make the right picks, but there is additional pressure regarding which picks not to make -- knowing when to/not to counterdraft is almost as difficult as understanding pick orders, print runs, and archetypes by color combination.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b1.jpg)*If you're gonna hurl, hurl into this.*
+![](https://i.ormos.uk/85/ac/85ac6287e15d86514f7cd07987bb50632a8a4e8e65df588c2e4f180ea5d47b9c.jpg)*If you're gonna hurl, hurl into this.*
 
 It's enough to make you sick. In fact . . . one player (who will remain nameless) sat down for his first ever Pro Tour event and looked around and saw at least six Pro Tour Top 8 appearances between the players on either side of him. He suddenly looked very green and glanced around nervously as his hand went to his mouth. He jumped up from his seat and looked around frantically. He spotted a trash can and proceeded to get sick in it. With that out of the way he returned to his seat and prepared to draft.
 
@@ -102,7 +102,7 @@ I settled in behind Anton Jonsson to watch his first draft on the weekend. Anton
 
 He opened nothing useful and could scarcely believe it himself as he put the 6-mana [Kami of the Palace Fields](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Palace+Fields) on top of his three other cards. This started something of a trend for Anton as his next couple of picks were pricey white fliers. By now, Anton's countryman Simon Carlsson was also in blue-white and Anton watched as the fifth pack was cherry-picked for [Teller of Tales](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales) and [Kami of Ancient Law](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) while he had to take a wormy [Kami of the Painted Road](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Painted+Road).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b2.jpg)*Anton Jonsson was stymied in his attempt to solidify his deck.*
+![](https://i.ormos.uk/d5/af/d5afbd010943f6670fa4de705eef457bb51bd421baa5e8ecbdb6e74795dee884.jpg)*Anton Jonsson was stymied in his attempt to solidify his deck.*
 
 It seemed like Anton was destined to never see another tier-one common creature in blue or white. He did manage to pick up a second [Cage of Hands](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands) along with [Mystic Restraints](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints). His next creature was the decidedly unglamorous [Samurai Enforcers](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+Enforcers) followed up by his second [Consuming Vortex](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consuming+Vortex) before his draft came to its crossroads.
 
@@ -214,7 +214,7 @@ When asked about the opportunity to pick [Eerie Procession](https://web.archive.
 
 While Anton Jonsson went into the archetype somewhat reluctantly Quentin Martin -- who recently came to the **Magic** community's attention by drafting the archetype at Grand Prix-Paris -- is always ready to go in that direction.
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 "I often force the archetype," Quentin said. "Today I picked up an early Peer and Reach but I always take those anyway -- just in case. Then with the seventh pack of the draft I got to wheel a [Dampen Thought](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) and a [Sift through Sands](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift+through+Sands)."
 
@@ -235,7 +235,7 @@ The big buzz of the first draft was Columbus winner Pierre Canali's deck with fo
 *by Brian David-Marshall*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b3.jpg)*Pierre Canali drafted four Dampen Thought*
+![](https://i.ormos.uk/75/ab/75ab2252a54fdf351e58c8adfc9d102c4232631df39cd720a892714481847ed6.jpg)*Pierre Canali drafted four Dampen Thought*
 
 Pierre Canali's good fortune in acquiring four copies of the deck defining instant got me to wondering about how many [Dampen Thought](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) you could expect to see in a 236-person tournament. I took a quick look through the decklists and counted them up. Out of 708 booster packs in the room there, were 23 copies of [Dampen Thought](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought). Sixteen of them ended up in the sideboards of 13 different decks. Among the players who "cacked" one or more copies were Jose Barbero, Jeroen Remie, Gabriel Nassif, and Bernardo Da Costa Cabral.
 
@@ -293,7 +293,7 @@ Pierre Canali 2-1
 
 Those six players with losing records were now in a single-elimination bracket for the remainder of the tournament. Four of those players found themselves sitting down in the feature match area as they began their gauntlet -- oh yeah, Constructed genius Gabriel Nassif would be joining them for a face-off with Siron.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b5.jpg)*Nassif (left) battled Siron in a three-game match.*
+![](https://i.ormos.uk/06/d4/06d4ad27a3267e9e75d86ce5f89d93137f43754628fbc5ec1b807662ba90fe61.jpg)*Nassif (left) battled Siron in a three-game match.*
 
 Geoffrey Siron's red-black deck matched up in round four with Nassif's mono-black speed deck. Nassif's deck featured multiple Cutthroats, Ogres, [Nezumi Ronin](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Ronin)s, [Befoul](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul)s, and Demons. The two players traded a pair of quick games. The third game started out as a race between Siron's [Hearth Kami](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hearth+Kami). It continued to be evenly matched until a fifth-turn [Gutwrencher Oni](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni) held the rat at bay.
 
@@ -310,7 +310,7 @@ As for the unfeatured Columbus Top 8ers . . . Shuhei Nakamura continued to lead 
 *by Brian David-Marshall*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b6.jpg)*Something seems familiar here...*
+![](https://i.ormos.uk/6b/96/6b96b81765a34a2b09aee80dbcd8f980a653a587121061035ef1138353552f5c.jpg)*Something seems familiar here...*
 
 Originally built during the Edo period, Nagoya Castle ultimately led to Nagoya's emergence as Japan's fourth largest city. The castle was destroyed during World War II and has been painstakingly recreated to become the city's top tourist attraction. Dozens, if not hundreds, of **Magic** players, judges, coverage reporters, and event staff have visited the castle in the last week, and each and every one of them was likely struck with the same notion as they gazed at their ticket stub which portrayed four seasonal views of the castle . . .
 
@@ -321,7 +321,7 @@ Originally built during the Edo period, Nagoya Castle ultimately led to Nagoya's
 *by Brian David-Marshall*
 
   
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptnag05/b7.jpg)*Zajdner's lucky button, thanks to a birthday surprise.*
+![](https://i.ormos.uk/a7/17/a717b855773a7d6e8e042d9d03c2f1481f11d994ef5fa79440046c5fd3d9a944.jpg)*Zajdner's lucky button, thanks to a birthday surprise.*
 
 Mark Zajdner went to the Hard Rock Café last night with a group of Magic players in town for the tournament. Jeroen Remie and just about every other Dutch player, Gabe Walls, and Mark's Toronto crowd all had a special treat in store for Mark. They told the waitstaff that they were celebrating Mark's birthday.
 

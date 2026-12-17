@@ -53,7 +53,7 @@ render_recovery:
 ---
 Despite the fact that he is coming off back to back Top 16 finishes at PT Houston and GP Reims Ruud was a little nervous coming into this round of 16. In fact, he tried to organize a 16 way split of $500 per player but it never came together. His opponent Mike Pustilnik has won just about every major tournament there is to win with the exception of an Invitational so I guess Ruud's jitters were understandable.
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 As they shuffled up before the game, Andrew Stokinger asked from the next table if anyone had a die. Mikey P whipped out a container of dies that he carries for just such an emergency and randomization broke out across all eight matches as Mike's dice were handed out like party favors. "Mike, if you were a token I would attack with you!" said Andy. We're still not quite sure what it meant but it sure sounded funny at the time.
 
@@ -69,7 +69,7 @@ Mike - 0 Ruud - 1
 
 ### Game 2
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 Mike started the game with six cards and took a card away from Ruud as well when he [Duress](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)ed an [Opposition](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition). He also saw a [Merfolk Looter](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter), Bird of Paradise and 2 [Deep Analysis](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis). Ruud played the Bird and then the Looter on the first two turns with a Llanowar Elf thrown in for good measure. The Looter was [Smother](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)ed before he came online but Mike had to tap out again on his turn four to cast [Deep Analysis](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) and when he did Ruud played a [Squirrel](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel)'s Nest. Ruud's [Deep Analysis](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) x2 found him plenty of card including [Logic](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic)s for Mike's key spells--a Tog and an [Upheaval](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)--and he was able to play both an [Opposition](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) and a [Static Orb](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Static+Orb) on turn seven. Mike conceded.
 

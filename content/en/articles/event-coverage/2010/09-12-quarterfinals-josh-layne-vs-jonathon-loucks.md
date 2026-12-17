@@ -56,7 +56,7 @@ As the Quarterfinals sat down to play out the final rounds of Grand Prix-Portlan
 
 "I think it's a tell."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/qf-louckslaynetable.jpg)
+![](https://i.ormos.uk/52/f4/52f478e70c7e73a5cfd866ed4e49fbe33d24c558dc4c22964d6d0fb0c027c278.jpg)
 
 **Game 1**
 
@@ -72,7 +72,7 @@ Layne had a glimmer of hope when he cast [Sylvan Ranger](https://web.archive.org
 
 Jon Loucks 1, Josh Layne 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/qf-joshlayne.jpg)
+![](https://i.ormos.uk/4b/e0/4be0f7b48d9edb0ddf6c6b633034d744c893d6a7887ccda5c8169c2975859ce3.jpg)
 
 "You even had an on-color dual!" Layne said, referring to Loucks's turn-two [Drowned Catacomb](https://web.archive.org/web/20100912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Catacomb), "how lucky!"
 
@@ -100,7 +100,7 @@ Loucks was stuck on two [Swamp](https://web.archive.org/web/20100912000000/https
 
 Jon Loucks 1, Josh Layne 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gppor10/qf-jonloucks.jpg)
+![](https://i.ormos.uk/cb/d7/cbd74186d58d64af7b96373b4465afe26a50b6bbe99fdb0f452d03426fee3fe2.jpg)
 
 **Game 3**
 

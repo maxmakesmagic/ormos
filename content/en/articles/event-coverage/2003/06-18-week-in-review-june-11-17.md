@@ -246,7 +246,7 @@ Let's see what's in the news today.
 
 Mexican Nationals took place the weekend before last in sunny... Mexico. 78 players showed up, but only 77 got to play. Apparently, the last guy forgot his deck at home, I'm not really sure. More details on that as they become available.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/LAC00/images/sun206.jpg"><br><i>The 2003 Mexican National Team is Gustavo Chapela, Ivan Cortes and Jose Luis Leal.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1c/aa/1caad837098a159f3c441f69251fe8d7a73fe3afd7b8a6942bc52683014243a4.jpg"><br><i>The 2003 Mexican National Team is Gustavo Chapela, Ivan Cortes and Jose Luis Leal.</i></td></tr></tbody></table>
 
 The tournament was three rounds of Rochester Draft followed by four rounds of Standard. A notable shift in the metagame can be seen in the Standard portion, where r-g and black creature decks dominated. Despite fewer Swiss rounds than normal, many of the country's top players made the Top 8. Ivan Cortes (the defending champ), Gustavo Chapela (the first Latin American champion, former Mexican Champion, and Top 32 at PT Venice), and Carlos Medina (former gravy trainer). The Top 8 contained 3 black creature decks, 3 Wake decks, 1 u-g deck and a Psychatog deck. The finals pitted Gustavo Chapela with his Black Shavings homebrew against Ivan Cortes with Wake. The matchup favored Chapela, and he took it without much fuss.
 
@@ -375,7 +375,7 @@ I was not playing a joke on the Polish people, as one irate emailer suggested, I
 
 Sorry guys, hopefully I'll get the kinks worked out this week.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/858.jpg)
+![](https://i.ormos.uk/7d/13/7d133891be2777c2cb34ac452245304a90e174f2b78627493e8f9e3e778aa341.jpg)
 
 **Of Note** \* Gary Talim and Phil Freneau have dropped Brian Davis as their third for the Pro Tour and are opting instead for Kyle Rose. Rose is up for grabs since his usual team, The GP-New Jersey winning Jokas, currently lack the Pro Tour points necessary to qualify for PT-Boston. On a sadder note, Kyle Rose, former U.S. National Champion, will not be trying to repeat his performance at this year's Nationals. He is not attending.
 

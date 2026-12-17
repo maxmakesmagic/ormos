@@ -53,7 +53,7 @@ render_recovery:
 ---
 Five players paid for the right to draft vintage cards with Matt Linde, William Jensen and David Williams in this event sponsored by Players Choice Sleeves.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a665.jpg)
+![](https://i.ormos.uk/6f/f8/6ff8caf6b5864fb2be110f971337f14ac1e7f69e02f9f2143b3ab9af53947b4e.jpg)
 
 The Arabian Nights packs were the first ones ripped open and there was one big money card. Roberto Gonzalez of New Mexico opened and got to draft a [Library of Alexandria](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria). Under the prize split that the players agreed to before hand Roberto will get to keep that card. Each of the five non-pros at the table will keep what they draft and the winner of the draft will get to take the cards from the three pros. Roberto paid $40.00 for his seat at this draft, and he's ahead of that curve already, one pack in.
 
@@ -77,7 +77,7 @@ Game 2 Matt Linde did it again. He not only cast [Leviathan](https://web.archive
 
 Brian was nearly able to take Game 1 from Matt, but when he used the [Word of Binding](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Binding) to tap all of Matt's creatures Matt simply cast [Crumble](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumble) on one of his creatures. He gained nine life, I think it might have been [Leviathan](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan) he did it to, and managed to win the game. Brian ran out of cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a664.jpg)
+![](https://i.ormos.uk/8d/d2/8dd248388d0631117c44cd8fc8c1e7cad3ef59ec8a8a98c50c291d07d585ff15.jpg)
 
 The second match in Round one featured David Williams against Roberto Gonzalez. Roberto stalled early in the game on land, but managed to keep things going thanks to his [Elves of Deep Shadow](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow). The mana screw from game was all David needed. He sent [Orgg](https://web.archive.org/web/20030629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg) the distance in smashing Roberto's face. 
 

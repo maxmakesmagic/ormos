@@ -44,7 +44,7 @@ archive_source:
   sha256: f6e1fd9a32ea54e816cb134d3918f97992fdb71944c34c68de4f3391fd7f9367
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fin1_1.jpg)
+![](https://i.ormos.uk/12/b5/12b5c5b9c8ac1e00d08c6d4ab1a5c3c478c4033bc43b51194de276e6690c22e4.jpg)
 
 Pro Tour winner and TOGIT superstar Osyp Lebedowicz has already shown he's a master of the Block Constructed format, and coming into this weekend noted Magic pundit Josh Ravitz gave him fifty-fifty odds of making the top 8. Michael Kuhman probably could have gotten 1000-1 coming into the weekend that he would not make the finals, and in the end it would have been a great bet. His Big Red deck has allowed him to survive play mistake after play mistake on his way to a huge payout as both top amateur and at least second place.
 
@@ -58,7 +58,7 @@ In Game 2, a turn 1 Vial from Osyp died to [Shatter](https://web.archive.org/web
 
 Lebedowicz 2 - Kuhman 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gporl04/fin1_2.jpg)
+![](https://i.ormos.uk/8d/38/8d38512280af3ae254eeed13f4535dc37ea0802a94b1bf905bfcaddb67de8c29.jpg)
 
 "What was your opening hand?" asked Osyp. "One land, double [Electrostatic Bolt](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt) and [Shatter](https://web.archive.org/web/20040725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter). I had to keep it because it was too good. I even drew the lands I needed for the first couple of turns, but it didn't matter."
 

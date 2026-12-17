@@ -44,7 +44,7 @@ archive_source:
   sha256: e74eac811615a339cb522a02058a0f3b6aa1cc1c9fc89721a4b47c78acc42dda
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a853.jpg)
+![](https://i.ormos.uk/69/2b/692b21633bccf364b489c455e3edab17a37a0f85054cb52043a2609245e9d32a.jpg)
 
 James won the JSS Qualifier that took place at Grand Prix Boston. James has been playing for almost a third of his life, somewhere between five and six years. Ian qualified through the local JSS Challenge near Carbondale, CO. "It was small," he said. "Only about forty people or so were there."
 
@@ -58,7 +58,7 @@ At the end of James turn, Ian did some cycling. The cards that went toward the g
 
 The [Counterspell](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) from Ian met one from James, and the [Compulsion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) got to stay. Ian chose not to fight over it because he wanted to hold a little counter backup for his own turn, and during his turn he was able to muscle an [Astral Slide](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Astral+Slide) into play after a brief counter war. The two players each had a single non-land permanent on the table at this point, but the [Compulsion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) from James seemed to offer more of an advantage at this point. Ian cycled away another [Choking Tethers](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers), but his table is still relatively clean.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a854.jpg)
+![](https://i.ormos.uk/4e/26/4e2670e525e149d038db892ecd5f88200d3b0aea9c99462e8daaaf5505611bd1.jpg)
 
 At the end of Ian's turn, James had some more things he wanted to do. He cast [Cunning Wish](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to go and get [Mana Short](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Short), and then cast the Short. Ian tried to [Memory Lapse](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse) the [Mana Short](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Short), and James responded with [Counterspell](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Ian then cast [Complicate](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Complicate) on the [Counterspell](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), allowing James to just pick up the [Mana Short](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Short) again during his main phase.
 
@@ -110,7 +110,7 @@ An [Astral Slide](https://web.archive.org/web/20030628000000/https://gatherer.wi
 
 "How many 'togs in those two piles," Ian asked. The two piles he was referring to were the graveyard and the removed from game zone. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a855.jpg)
+![](https://i.ormos.uk/2b/1e/2b1ed718b803a090b145136b3e453421b01345fc78ead01a1428be59d8ddcaa1.jpg)
 
 "Two 'togs," James responded. Having seen two 'togs and an [Upheaval](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) James is running out of things that work in his library.
 

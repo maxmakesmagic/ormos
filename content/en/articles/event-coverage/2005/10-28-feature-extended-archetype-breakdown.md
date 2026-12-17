@@ -98,7 +98,7 @@ render_recovery: []
 
 Welcome to the new Extended, where diversity - at least for the moment - looks just like the old Extended. As expected, Affinity, Goblins, and The Rock make up about a third of the metagame. Of course, that leaves two thirds of the field that is playing something interesting and possibly unheard of before Friday.
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 Before you go weeding through the list, a few disclaimers. PT Jank refers to Red-white Beatdown and burn decks that typically feature a host of burn spells to go along with small fast men like [Goblin Legionnaire](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire). No Stick (Scepter Chant) is no surprise, but the prevalence of Balancing Tings might be. The deck had seen some play on **Magic Online** before this weekend, but an inability to handle a deck rife with counterspells could prove to be its downfall. Heartbeat Combo refers to the [Heartbeat of Spring](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)s/[Early Harvest](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) engine both with and without [Mind's Desire](https://web.archive.org/web/20051028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire) in the deck.
 

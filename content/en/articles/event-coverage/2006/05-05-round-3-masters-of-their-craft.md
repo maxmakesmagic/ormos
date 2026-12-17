@@ -44,7 +44,7 @@ archive_source:
   sha256: e500760a86407b58a54a27a5529787801f847914cd79ebfde6c37d8175190840
 render_recovery: []
 ---
-If you had to pick out the top five Limited players in the world, you would have many good options, but few would be better than either Anton Jonsson or Masashi Oiso. Each has multiple Top 8s in Limited Pro Tours, and is a consistent performer in any format with 40-card decks. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm3_jonsson.jpg)*Anton flashed a familiar face during round 3.*
+If you had to pick out the top five Limited players in the world, you would have many good options, but few would be better than either Anton Jonsson or Masashi Oiso. Each has multiple Top 8s in Limited Pro Tours, and is a consistent performer in any format with 40-card decks. ![](https://i.ormos.uk/a1/f2/a1f2bc5649c7a401e271b610a8c93d1c05b72d55c2267412ca12ebf892f4ca22.jpg)*Anton flashed a familiar face during round 3.*
 
 For this draft, Masashi has a very aggressive red/white/black tempo deck which begins the beats as early as possible, and looks to continue them with efficient guys both in the air and on the ground. It punishes bad draws like few other decks in the format, and where many pros are choosing blue based decks more driven on card advantage, might be a good choice for the metagame.
 
@@ -60,7 +60,7 @@ The spider didn't jump in the way of any of Masashi's attacks that turn, and Ant
 
 For the second game, Anton selected to play first, hoping not to get as far behind on tempo as in the game before. Masashi had the first monster though, in the form of [Sell-Sword Brute](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sell-Sword+Brute), who got to swing uncontested, and was followed up with Shrieking Gargoyle. Meanwhile, Anton's first creature was a [Verdant Eidolon](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Eidolon).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm3_oiso.jpg)*Masashi had to think, but eventually saw his opening.*
+![](https://i.ormos.uk/e2/d5/e2d520379caaae845e5cdc6b23b7a92422bd76064701c80b62fa62e39cd402f0.jpg)*Masashi had to think, but eventually saw his opening.*
 
 Even the ground assault didn't seem to have been blocked for long, as Oiso put out an [Ostiary Thrull](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ostiary+Thrull) to force Anton onto the offensive. Jonsson swung and then made [Golgari Rotwurm](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) - a great target for the Thrull. Masashi stayed back on the ground, but did continue to swing with his Gargoyle, taking Jonsson down to 14. He then played a [Ghost Warden](https://web.archive.org/web/20060505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Warden). On defence, his Thrull and Jonsson's Rotwurm didn't so much fight as tussle; the Thrull broke up any of the Rotwurm's chances of fighting.
 

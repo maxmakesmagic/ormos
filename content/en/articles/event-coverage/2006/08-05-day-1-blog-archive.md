@@ -963,7 +963,7 @@ render_recovery:
 
 ## Friday, August 4: 12:15 p.m. - Round 1: Richard Hoaen vs. Liam Walker
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/hoaen_rd1.jpg)*The grumpy, early morning Hoaen.*
+![](https://i.ormos.uk/19/91/1991d64573fd6ed961113b273a843f67ca6d15e8848a4f6f9a247ddecc86ab18.jpg)*The grumpy, early morning Hoaen.*
 
 A Calgary native, Walker is no stranger to Nationals, having qualified three times before, twice through Regionals and once by way of the Grinders. He was in tough in his first match of the day as he faced off with Pro Tour regular Richard Hoaen, who, I'm told, is very grumpy.
 
@@ -981,7 +981,7 @@ Rich had a [Pyroclasm](https://web.archive.org/web/20060805000000/https://gather
 
 Liam Walker 1 - Richard Hoaen 1
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 ### Game 3
 
@@ -1016,7 +1016,7 @@ Snarky Immigration Officer (SIO): Why are you here?
  SIO: You can go away now.  
  Me: Uh… thanks
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/parliament_booty.jpg)*The back side of Canada's Parliament*
+![](https://i.ormos.uk/78/94/789485d667c3ae522d545326c7147a74abf3073d3cb6a99d9ddabce04742949f.jpg)*The back side of Canada's Parliament*
 
 In all those countries, I have never been poked or prodded by immigration in quite that fashion. Thankfully I made it out of the airport safely, stopped by The Beer Store to pick up party favors for later in the weekend, where I heard at least a couple of people say "aboat" and "eh", and then settled in at my hotel. (*Note*: All of this is true. In coverage we rarely lie, but are experts at exaggerating facts.)
 
@@ -1030,13 +1030,13 @@ I assume that most people have some idea of who I am these days, but I wanted to
 
 **Ben Goodman**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/goodman.jpg)
+![](https://i.ormos.uk/c4/3f/c43f58df9fd915ad2248cf3a778b13733961d466c0a5de459299122864818692.jpg)
 
 Taking time out from his dual career as leprechaun and house elf, Ben decided to take a J. Evan Dean-style journey north of the border, doing coverage and enjoying the general good times to be found in Ottawa-and believe me, there are quite a few. He is best typecast as the Ghost Dad publicist, and as of late he's been prominently featured in a number of budget deckbuilding challenges and arguing 10th Edition card choices on StarCityGames.com, proving his \*ahem\* high status in the writing community. He can be found hoarding pots of gold in enchanted meadows and generally being an entertaining nuisance.
 
 **Chris Millar**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/millar.jpg)
+![](https://i.ormos.uk/d0/8c/d08c946581a899483ed7703b6015917b8d19d47892f474f6b7256ee719911bda.jpg)
 
 Hi, I'm Chris Millar. You might remember me from such event coverage pieces as "Drafting with Ant" and "Round 8 Recap" at Grand Prix-Toronto. As a casual player, you're more likely to find me playing with Sky Swallower than with his Simic cousin, but with a Grand Prix Top 500 finish to my credit, I'm certainly no stranger to the bottom tables of major Magic events. If attendance at GP--Toronto had been much lower, I'm confident that I could've finished in the Top 400. When I'm not dropping out of events after Round 3, you can find me at magicthegathering.com where I'm charged with minding the spume for the House of Cards column. I'm very sad that Jim Roy isn't here.
 
@@ -1044,7 +1044,7 @@ Hi, I'm Chris Millar. You might remember me from such event coverage pieces as "
 
 ## Friday, August 4: 1:23 p.m. - Round 2: Mike Viner vs. Justin Richardson
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/viner.jpg)*Mike Viner*
+![](https://i.ormos.uk/eb/ec/ebec14588c58834ad45bb3611ac1893c2758420626693e26033be25fbab0edd2.jpg)*Mike Viner*
 
 Mike Viner is a denizen of London, trying to make another Top 8 to repeat his performance from two years ago, and so far he's off to a good start with a first round win. Justin Richardson from Toronto has already racked up a few wins this weekend, as he was the recipient of a slot from the grinders. His deck is one of the reasons I'm featuring this match to say, as it's rather… unorthodox.
 
@@ -1056,7 +1056,7 @@ Viner 1 - Richardson 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/richardson.jpg)*Justin Richardson*
+![](https://i.ormos.uk/b0/43/b043e4cee31cce3ae6ff370e93ff0b6b68c5123befd9623be7291f8ce09c8d17.jpg)*Justin Richardson*
 
 Justin immediately parises, and Mike follows suit with two and grimaces as he keeps his 5 carder. The reason is clear when Justin's turn one Birds is not met by a land drop, and both enter draw-go mode. Warhammer enters play and the Birds is appearing a lot more menacing. The R/G player finally draws a land and smokes the Birds, while Justin stays on three lands for multiple turns. Finally, after seemingly infinite [Remand](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)s on the same [Llanowar Elves](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) (to Mike's dismay), an Iwamori drops and Mike concedes to save time.
 
@@ -1072,7 +1072,7 @@ Viner 2 - Richardson 1
 
 ## Friday, August 4: 2:37 p.m. - Round 3: William Stoddart vs. Steven Wolfman
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/wolfman.jpg)*The Wolf*
+![](https://i.ormos.uk/00/4d/004db42ab2f695f4fac94c74acb4a9fddc3162ebf8c7e1e936901fdf424674a5.jpg)*The Wolf*
 
 Steve "The Wolf" Wolfman needs little introduction to fans of Canadian Magic. The two-time Pro Tour Top 8 member has been quiet since his Top 8 finish in Philly last year, but he's here at Canadian Nats and looking to better his previous two Nats Top 8s. His opponent is William Stoddart, a 24-year-old student from Berry, Ontario.
 
@@ -1145,7 +1145,7 @@ Rich expected to finish 2-1 with this deck, though admitting that 1-2 was a defi
 
 ## Friday, August 4: 4:16 p.m. - Round 4: Guillaume Daoust vs. Andrew Noworaj
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r4_noworaj.jpg)*Andrew Noworaj*
+![](https://i.ormos.uk/25/53/25533545bebf70be2f5c040c3f66b11889f2aa4c40337b09db27c2dffdbd6d21.jpg)*Andrew Noworaj*
 
 Andrew is a local player and qualified by making the top 4 of one of the Sealed Deck Grinders on Thursday night. His B/G/r deck packed much back, as the kids say, and featured a seemingly limitless number of 6/6's. Guillaume Daoust is practically a local, hailing from nearby Montreal. He qualified on rating and is playing a W/U/B deck that was chock-full of small Blue and/or White and/or Black flyers and Black removal. Who would win this inter-provincial battle? I guess no one will ever know. Unless they keep reading.
 
@@ -1170,7 +1170,7 @@ Andrew Noworaj 1 - Guillaume Daoust 0
 
 Both players keep their opening hands. Guillaume elected to go first and curved out with [Mourning Thrull](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning+Thrull), [Stinkweed Imp](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp), Blind hunter, and [Agent of Masks](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agent+of+Masks), while Andrew's only play was a turn 2 [Aquastrand Spider](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r4_daoust.jpg)*Guillaume Daoust*
+![](https://i.ormos.uk/c4/e4/c4e4b9d8d72521329098a4d8634c0ce3b06efa074032787b1da7f59333717c2b.jpg)*Guillaume Daoust*
 
 Andrew had a full hand, and Guillaume thought for awhile before sending everybody. Andrew blocked the Agent with his Spider and pumped it up with [Might of the Nephilim](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+the+Nephilim). The rest of the creatures got through, dropping Andrew to 11. Guillaume, meanwhile, was at a healthy 24 life. Andrew looked to get back into the game with his [Vulturous Zombie](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie). Guillaume attacked with his [Stinkweed Imp](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp), and Andrew was set to trade his [Aquastrand Spider](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquastrand+Spider) for it. Guillaume had other plans, using [Carom](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carom) to redirect the Imp's damage to the Zombie, killing it.
 
@@ -1187,7 +1187,7 @@ Andrew Noworaj defeated Guillaume Daoust 2 - 0
 
 ## Friday, August 4: 4:31 p.m. - Round 5: Adam Hurd vs. Kyle Smith
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r5_hurd.jpg)*Adam Hurd*
+![](https://i.ormos.uk/ed/ea/edea2aee1836decee2f585aa2b8dd372e071468147b972b99effd8c0ac394b03.jpg)*Adam Hurd*
 
 Adam Hurd is a 29-year-old retail salesman from Smith Falls, Ontario. Kyle Smith made the Top 8 of this National Championship last year, and the 24-year-old "almost lawyer" is looking to return to that lofty pedestal this weekend. He'll need to improve on his start to the day, since a 1-2 record in draft to match his Standard start would knock him out of contention.
 
@@ -1195,7 +1195,7 @@ Hurd won the die roll, both players kept their hands, and they were off. Hurd ca
 
 Hurd attacked with his Worm again and then [Wildsize](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildsize)d it to smash right through Smith's Savant. Another Savant from Smith on his own turn cleared Hurd's side of the board. Squirter came back down and then died to [Ribbons of Night](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ribbons+of+Night), as Smith started to attack with his Izzet men. Hurd reloaded with a pair of Ragworms, while Smith cast Infiltrator's Magemark on his Savant and continued to beat. [Seal of Doom](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom) killed another Worm, and Smith suddenly had Hurd on the ropes, dropping him to 8 with two [Scorched Rusalka](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorched+Rusalka) and six total creatures in play on Kyle's side of the board. Hurd had staunched the flow of blood from the Savant though, by using [Prahv, Spires of Order](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prahv%2C+Spires+of+Order) every turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r5_smith.jpg)*Kyle Smith is evil. Eeeeeeeevil.*
+![](https://i.ormos.uk/54/c7/54c74c513f341cd3038fe9b392c4966f8718528fef6c458d2e7cf112d7236a58.jpg)*Kyle Smith is evil. Eeeeeeeevil.*
 
 [Patagia Viper](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patagia+Viper) and then [Belfry Spirit](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belfry+Spirit) pulled Hurd right back, but then, just as it looked like Smith might lose it, [Flight of Fancy](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy) off the top gave him another enchanted creature for Magemark to affect, allowing [Gobhobbler Rats](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gobhobbler+Rats) and Rusalka sacrifices to give him the win.
 
@@ -1229,7 +1229,7 @@ McGregor - 1, Samms - 0
 
 Phil keeps quickly, and this time it's Duncan's turn to think. He decides he's happy with his seven, and the first couple turns just have bouncelands, with McGregor discarding a Euthanist. [Freewind Equenaut](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freewind+Equenaut) was matched by [Gnat Alley Creeper](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnat+Alley+Creeper), but [Enigma Eidolon](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon) held the ground for Phil. [Demon's Jester](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Jester) emerged from Duncan's side only to get met by a [Pillory of the Sleepless](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) (and a mill for three). [Greater Forgeling](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Forgeling) came down and attacked into Samms' board with the Creeper, and Equenaut was returned to the hand thanks to Peel. Turnkey decided to return a [Sparkmage Apprentice](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice), and it seemed like Duncan once again had the advantage. He continued to deploy creatures with a [Silkwing Scout](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout) ready to swing in the air.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/canat06/r6_samms.jpg)*Phil Samms, bumblebee.*
+![](https://i.ormos.uk/f1/e5/f1e5b93f2c327bc706d7d4a7ecbeb1e9775330b4a6906a5fd7ca31546ff9bd10.jpg)*Phil Samms, bumblebee.*
 
 He had fallen to eight in the process, though, with Pillory damage pinging away and [Boros Fury-Shield](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Fury-Shield) killing the Turnkey and keeping the replayed Equenaut alive. The next attack had the Scout and the Creeper trade for Samms' Equenaut and Eidolon, and the Forgeling came through for six, dropping Samms to five. Chronarch brought back both Fury-Shield and [Enigma Eidolon](https://web.archive.org/web/20060805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon), though he didn't have the mana to bring down Eidolon as well and was forced to chump block.
 

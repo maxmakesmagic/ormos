@@ -44,7 +44,7 @@ archive_source:
   sha256: e65bccfa6bf10ec40532e12c8eaf5c5799ca6022d0092d69d57971d17b525b6f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm6_1.jpg)
+![](https://i.ormos.uk/56/b2/56b26551e525e86efb091025d1b5b2965ef69aee0bbb3e4b66f392715ef27220.jpg)
 
 Both players have 13 points going into this round and don't need any introduction. Recently both players were in the top 8 of Pro Tour Amsterdam.
 
@@ -56,7 +56,7 @@ Things start to look bad for Farid as he stalls on 3 lands while Olivier develop
 
 1-0 Olivier
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm6_2.jpg)
+![](https://i.ormos.uk/2c/88/2c885876bae512f8b542236a701e89ebee10725bfe5fe8ee90e5fd1464927121.jpg)
 
 Game 2 Farid started with a turn 2 Talisman although he's holding a pair of [Silver Knight](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight)s as well. His plan is to first play a [Wrath of God](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) to clear Olivier's board and then play the Knights. He gets punished for that as Olivier plays a turn 3 [Persecute](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) naming white. This removes Farid's entire hand except for an [Island](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). As if this wasn't enough Olivier drew 5 cards 2 turns later with double Skullclamp and a [Solemn Simulacrum](https://web.archive.org/web/20040529000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum). Down in lands, creatures and with no cards in hand Farid is forced to concede to his fellow countryman and friend.
 

@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Jon Finkel vs. Dirk Baberowski
 
-![Dirk Baberowski](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm1_1.jpg)
+![Dirk Baberowski](https://i.ormos.uk/c4/ed/c4edec5ccc75cde616be00c7396ebba9e0ff68ebba0d45eacffeb37708397a29.jpg)
 
 Round one of Pro Tour San Diego got underway with a bang. This round saw a match-up between the number two and number four players on the all-time money winners lists. Jon Finkel sits in second place with a staggering $290,000 in lifetime Magic winnings. Only Kai Budde is ahead of him. Kai's Phoenix Foundation teammate was his opponent this round. Dirk Baberowski is fourth on the money earner's list with just under $148,000 in winnings. Only Bob Maher separates the two on the list.
 
@@ -109,7 +109,7 @@ Jon played land number six and dropped the [Hammer](https://web.archive.org/web/
 
 "He is awesome." Dirk fell to two and Jon went to thirty-two.
 
-![Jon Finkel](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm1_2.jpg)
+![Jon Finkel](https://i.ormos.uk/d3/a5/d3a569cf131293dc7bda889fedcb59d3e74e140e6ab30f816051849a8f6f5d97.jpg)
 
 Dirk played a [Triskelion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and Gabe Walls exclaimed, "How lucky." Dirk had been holding the [Triskelion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) last turn but had to play and cycle a [Chromatic Sphere](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) to find the sixth land. "Lucky would have been drawing the land instead of the Sphere last turn.
 

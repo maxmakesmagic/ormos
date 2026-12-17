@@ -44,7 +44,7 @@ archive_source:
   sha256: 471fcd78ad8b82ae732c01d71a1e626bbde2772c0d3e7d3bca15e53d06193c78
 render_recovery: []
 ---
-At the close of business Friday, these were the last two teams with undefeated records. As such, they had a 9 a.m. appointment in the feature match area to narrow the undefeated to one team. Boat was sporting a spotless record at 6-0. While Les Baltringues de Ludipia were undefeated as well, there were some streaks in the shine on their record at 5-0-1. They took a draw in the first round but have been tearing it up ever since. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm7_boat.jpg)*Boat (Bastos, Chan, Mariani) went 6-0 on Day 1.*
+At the close of business Friday, these were the last two teams with undefeated records. As such, they had a 9 a.m. appointment in the feature match area to narrow the undefeated to one team. Boat was sporting a spotless record at 6-0. While Les Baltringues de Ludipia were undefeated as well, there were some streaks in the shine on their record at 5-0-1. They took a draw in the first round but have been tearing it up ever since. ![](https://i.ormos.uk/4a/5b/4a5b85d396611c76bb957f5afeaefe79dfa4436b5e39e9ba9d0b8d7271070d44.jpg)*Boat (Bastos, Chan, Mariani) went 6-0 on Day 1.*
 
 Boat is a Portuguese team made up of two-time Pro Tour Top 8 competitor Frederico Bastos, Nagoya 9th-place finisher Tiago Chan, and Pro Tour semi-regular Rui Mariani. When asked for his PT credentials Rui smiled, "I have three GP Top 8 in the last century and two PT Top 32 finishes."
 
@@ -58,7 +58,7 @@ Their team drafts together regularly and has been qualified together for years a
 
 "I think this format is really reactive," explained Bastos. He added with a smirk, "Although what we should have done was choose Seat 2 so we could have opened all the bombs."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm7_ludipia.jpg)*Les Baltringues de Ludipia: Caumes, Bornarel, Fenet.*
+![](https://i.ormos.uk/3e/4b/3e4bb2a9af743bcf030ed09d4c732d4541969bb00021897cc19d3781156f30aa.jpg)*Les Baltringues de Ludipia: Caumes, Bornarel, Fenet.*
 
 Les Baltringues de Ludipia is a French squad with Benjamin Caumes at the center of it. Ben is a solid French Pro who is often overlooked in the recent flurry of French success stories. His last major accomplishment was his quarterfinals clash with Jon Finkel in Yokohama. Since then, he and Nicolas Bornarel have busied themselves with running the game store Ludipia in Clermont-Ferrand, France that is the latter-half of the team name. The former half roughly translates to . . . well . . . I guess "bathhouse" is as close as I can get.
 
@@ -74,7 +74,7 @@ Frederico's deck was capable of some very fast starts and would be in good shape
 
 [Split-Tail Miko](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko) was the initial play from Benjamin while Frederico had a [Minamo Sightbender](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Sightbender). The Portuguese player followed with [Kami of Twisted Reflection](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Twisted+Reflection) while Ben sat back on his healer. Glasskite showed up on turn four for Caumes and Bastos' [Burr Grafter](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burr+Grafter) meant he could get in for three.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm7_caumes.jpg)*Caumes had Meloku on his side.*
+![](https://i.ormos.uk/2a/14/2a14e8bc205a660493b736aff7cc8db51eb6235a3901dd86c95fd7f4d9ebfee5.jpg)*Caumes had Meloku on his side.*
 
 Turn five was exactly what Bastos did not want to see happen on the heels of his slow draw. Caumes flew in for two and tapped out for Meloku. Frederico got in for five with his B-team and hoped he would have time to find some answers with his [Honden of Seeing Winds](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds). The fliers came over for four and Benjamin left a freshly-baked [Kami of Tattered Shoji](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Tattered+Shoji) and one white to activate his Split-Tail.
 
@@ -94,7 +94,7 @@ Frederico's hand for the second game looked much more exciting than the one he k
 
 The players laughed as they stuck on two lands for several turns. Frederico was able to play [Matsu-Tribe Sniper](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper) and two [Minamo Sightbender](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo+Sightbender)s but could not find land number three. Benjamin's land started showing up and he had [Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku) and [Shimmering Glasskite](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shimmering+Glasskite) for back-to-back turns -- he missed a counter on the Waxmane through.
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 Finally, a third land arrived for Bastos, who ultimately decided to tap down the Glasskite for a turn by making it unblockable and then shooting it with the Sniper. This left him without mana to do anything else and contented himself with getting in for one with a Sightbender.
 
@@ -130,7 +130,7 @@ Benjamin activated his Genju twice on the next turn to gain four precious points
 
 [Scaled Hulk](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk) from the Portuguese player preceded an attack with his now 3/3 Kami. Caumes double-blocked and Bastos used his [Child of Thorns](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) to save it. The score was 11-6 in Bastos' favor but the game's momentum had swung around to the French side of the table and a [Soratami Mirror-Guard](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard) came down for the deliberate Caumes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm7_bastos.jpg)*A full Boat looms over the rail.*
+![](https://i.ormos.uk/30/6a/306a6f25f3172b43fe41caa12a65d00b1486e2f0bbf71fc43b14ad0f0221fb31.jpg)*A full Boat looms over the rail.*
 
 With Rui and Nicolas looming on the rail, Bastos played Sosuke, Son of Seishiro and passed the turn hoping that he could draw one of his Sightbenders to push his [Scaled Hulk](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Hulk) through for a truckload of damage before Caumes tapped five or six mana.
 

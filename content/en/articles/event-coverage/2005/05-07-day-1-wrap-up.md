@@ -44,7 +44,7 @@ archive_source:
   sha256: eda30b0e59abc9c667ec6cb60d680cf9dfaa540e74dbbb74564ad977675d76fb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/d1_end.jpg)
+![](https://i.ormos.uk/b1/87/b187da2005f367835079fa58bf18a3bb1efc4d7ca925664e72ddd664bd8710d7.jpg)
 
 Day One of Pro Tour-Philadelphia is over and there are 105 players coming back for more Saturday. Of those 105, only 33 have a loss to give before elimination and the rest of the crowd will be running the harrowing single-elimination gauntlet.
 

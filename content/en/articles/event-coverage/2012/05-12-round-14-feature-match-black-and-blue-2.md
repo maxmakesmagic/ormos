@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm13)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm13)
 
   
 [Jon Finkel  
@@ -66,7 +66,7 @@ vs.
 Gaudenis Vidugiris  
 (Geists)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm15)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm15)
 
   
 [Denniz Rachid  
@@ -79,7 +79,7 @@ It was an all-SCG grudge match. On the left, Josh Cho, an up-and-comer working w
 
 On the other side, Gaudenis Vidugiris is playing for their intra-league rivals, Team SCGBlack, the star-studded superteam that recently fell under the Star City Games banner. He is playing their Geists deck, a last-minute brew by Sam Black. Cho is playing SCGBlue's version of the wildly popular White-Red-Green Wolves and Angels deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r14_cho_vs_vidugiris.jpg)
+![](https://i.ormos.uk/71/73/7173a9d45680eddaf08700d2f7db0228ede7459061f22046745d911cb63d9e26.jpg)
 
 *It's an intra-league grudge match!* 
 
@@ -89,7 +89,7 @@ Cho won the roll and chose to play. Despite fixing his mana with [Evolving Wilds
 
 Cho played out [Gavony Township](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gavony+Township) and swung in with his wolf token. Vidugiris declined to block. Cho passed and flipped his Huntmaster, killing the [Strangleroot Geist](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), who came back as a 3/2. Vidugiris couldn't swing, so he just played an [Invisible Stalker](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r14_cho.jpg)
+![](https://i.ormos.uk/2e/1c/2e1c74788e6c841f02acfb0a51bed33fa8766ab4de91344a381c26a9a654c228.jpg)
 
 *Cho's Wolves and Angels deck sticks to its name in the first game...it plays Wolves and Angels.* 
 
@@ -115,7 +115,7 @@ Cho was also rolling along. [Borderland Ranger](https://web.archive.org/web/2012
 
 Cho had another Huntmaster and an [Avacyn's Pilgrim](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim), but still not enough to deal with Vidugiris's supercharged squad. The 6/6 Pilgrim, 6/6 [Geist of Saint Traft](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), 8/8 Silverheart and 4/4 Angel all hit the red zone. Cho decided to just chump the Silverheart and let himself fall to 2. [Abundant Growth](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundant+Growth) meant he couldn't even flip his Huntmasters. Cho drew and passed, trying to flip them, but Vidugiris had [Wolfir Avenger](https://web.archive.org/web/20120512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Avenger) at end of turn to keep that from happening.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/r14_vidugiris.jpg)
+![](https://i.ormos.uk/e7/e1/e7e18097850e04f53bd5af2410f1243fa5c1dccf05ef51d47aff7cd2fc37258c.jpg)
 
 *The name of the game? Big scary ghosts.* 
 

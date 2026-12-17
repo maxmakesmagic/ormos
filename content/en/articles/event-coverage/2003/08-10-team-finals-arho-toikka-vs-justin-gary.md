@@ -44,7 +44,7 @@ archive_source:
   sha256: a7006cf3045523218cc7159ae04161c08e6858630c715e01495a0c4c66b5bfb6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a467.jpg)
+![](https://i.ormos.uk/eb/85/eb859b7b902c4c8067c532ca9eeacfd99ec0652e07c1c2ac23a1fa36149e7156.jpg)
 
 After the draft, Justin was concerned about his deck's lack of two-drops. If Arho got an aggressive draw, Justin could be in trouble. His opponent had [Wirewood Symbiote](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) and [Timberwatch Elf](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) along with a number of cheap elves.
 
@@ -96,7 +96,7 @@ The two beasts traded in combat and Arho played his own [Timberwatch Elf](https:
 
 Vorine stopped the clock with Arho at twelve. Justin had no other action and the two creatures stared at each other across the red zone\\for several turns. Justin finally drew something and he played a 6/6 [Wirewood Guardian](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Guardian). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a464.jpg)
+![](https://i.ormos.uk/64/c0/64c0cd4a86578dea0893ce2e549f4ab84529a2c1a42cd06c0c7e773756ca8eb9.jpg)
 
 A morph and land number twelve hit play for the Finn and he sent the turn back to Justin who played land number ten. "Sigh," was Justin's reaction to [Wellwisher](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher). His deck's reaction was land number eleven. Justin had the win but failed to see it. He was holding [Wave of Indifference](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave+of+Indifference) and [Wirewood Pride](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride). He could have Waved the [Wellwisher](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), cast [Wirewood Pride](https://web.archive.org/web/20030810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Pride) for +3/+3 and then another +3/+3 would come from the Timberwatch. For whatever reason, he just missed it.
 
@@ -174,7 +174,7 @@ Arho – 1 Justin – 1
 
 "Now it gets exciting! I'm charged up now! The third and final game deciding the World Championship—that is pressure." Justin was pumped up and may have been trying to get inside his foe's head.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a462.jpg)
+![](https://i.ormos.uk/35/f0/35f073508b7ad89a614fbd83f75717165d6fbdba50704a44d5b7ec7a7e4fe80d.jpg)
 
 Arho remained calm and assured Justin, "I can handle it."
 

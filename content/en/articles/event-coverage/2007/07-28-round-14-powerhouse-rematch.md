@@ -50,7 +50,7 @@ As mentioned earlier, at last year's U.S. Nationals, Antonino De Rosa was halted
 
 Friends with a lot of respect for each other's **Magic** talent, the two were quite disappointed that one would have to knock the other out of Top 8 contention. Antonino ran a Rakdos deck that abuses [Greater Gargadon](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon), while Luis Scott-Vargas played an eccentric blue-green-white [Chord of Calling](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) concoction.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Fm14_derosavargas.jpg)*The crowd was thick around the final feature matches of the day.*
+![](https://i.ormos.uk/98/db/98db579fb5e8de269709e5dc3c1c1c79f39c011e9dba1b78a511f5c90f74e824.jpg)*The crowd was thick around the final feature matches of the day.*
 
 ### Game 1
 
@@ -74,7 +74,7 @@ Since Antonino was tapped out, Luis Arrowed Ant's other Rusalka during his main 
 
 After attacking Antonino to 16 with Teferi, Luis saw no need to play anything during his own turn. During Ant's attack, Luis used his last arrow counter on [Mogg Fanatic](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) (falling to 12 in the process) and put his Wall in front of War Marshal, Ant's last remaining creature. Ant thought for a while, bemoaning, "Why is **Magic** so hard?" Eventually, he just played another [Scorched Rusalka](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorched+Rusalka) and passed the turn. At the end of Ant's turn, thanks to Teferi, Luis was able to safely plop down what is likely his favorite card in the deck: [Arcanis the Omnipotent](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent).
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
 As Luis activated Arcanis with a grin, Antonino noticed his glee at playing the flashy legend and commented, "You're such a kid!" Luis then played an [Aven Riftwatcher](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher) and attacked with Teferi, putting him ahead 14-13 in life totals. When Antonino tried to [Threaten](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) Arcanis to cast a Concentrate of his own, Luis simply used Arcanis's second ability to return it to his hand.
 
@@ -86,7 +86,7 @@ Ant again used [Threaten](https://web.archive.org/web/20070728000000/https://gat
 
 De Rosa 1, Scott-Vargas 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/Fm14_derosa.jpg)*Antonino was playing for a spot in his third consecutive U.S. Nats Top 8.*
+![](https://i.ormos.uk/b0/7a/b07aa90bd606181f3f1f50657d8886041e96b7c4e851eefd87759bed70093f7f.jpg)*Antonino was playing for a spot in his third consecutive U.S. Nats Top 8.*
 
 ### Game 3
 

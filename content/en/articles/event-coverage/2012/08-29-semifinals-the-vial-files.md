@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12)
 
   
 [Paulo Vitor Damo da Rosa (Zoo)  
@@ -65,7 +65,7 @@ Shouta Yasooka (U/R/G Control)
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf2)
 
   
 [Semifinals  
@@ -91,7 +91,7 @@ All told, that entire transaction took maybe twenty seconds total.
 
 Finkel had a masterful moment of his own near the end of the tournament. Playing against Jun'ya Iyanaga, Finkel played a [Mana Leak](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) into what looked like three open mana, though one of the lands was an [Arid Mesa](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa). Figuring his [Mana Leak](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) would soon be dead anyway and believing Iyanaga might actually be out of targets, as he had missed once before, Finkel made a calculated call that looked positively brilliant when it checked out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/sf_finkel_v_yasooka.jpg)  
+![](https://i.ormos.uk/cb/0b/cb0bc8001780c0ff44008c202c94c9fa8f6f44f297be47f3bc07e19493044bdb.jpg)  
 *Jon Finkel is aiming to get a win against Shouta Yasooka, the Japanese pro who had been steamrolling his competition with his [Æther Vial](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) deck all weekend.*
 
 I could go on and on and on, but chances are the best of five set ahead will speak for itself.
@@ -108,7 +108,7 @@ Yasooka led with his signature [Æther Vial](https://web.archive.org/web/2012082
 
 Yasooka sent the Clique to the bottom of Finkel's library, so Finkel played his other three drop, [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), on his next turn.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_finkel3.JPG)  
+![](https://i.ormos.uk/6b/c8/6bc8cf817e9c957a883010cbc879db80938d9b03b57fca3b43ebf9cbde580a7c.jpg)  
 *Finkel looks at a grip full of action.*
 
 Digging for more action, Yasooka Vialed in [Snapcaster Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to reuse [Serum Visions](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions) before playing out a second [Æther Vial](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial).
@@ -131,7 +131,7 @@ Or it simply signaled a second [Eternal Witness](https://web.archive.org/web/201
 
 Now with a pair of two-power attackers in play, Yasooka started working Finkel's life total, dropping him to 12 on the next attack. When Finkel attempted to stem the bleeding with [Snapcaster Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage), Yasooka had a [Spell Snare](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare) ready.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_yasooka1.JPG)  
+![](https://i.ormos.uk/81/5b/815be4f34c3718c80b1d30917c6cdddad813c8bebf0f7ea2c21a9db16556adac.jpg)  
 *The face of terror for fifteen players this weekend.*
 
 Finkel fogged for a turn with [Cryptic Command](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command), then followed up with [Geist of Saint Traft](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). But Yasooka had all the answers. [Mana Leak](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) into three open lands looked odd, until Yasooka simply played the second when Finkel paid, countering the Geist and leaving Finkel defenseless.
@@ -152,7 +152,7 @@ Given that, Finkel targeted himself with [Vendilion Clique](https://web.archive.
 
 What he could do is make up for his mana deficiency with a second [Æther Vial](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial). He then used the first to flash in [Snapcaster Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Remand](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) the [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) once again.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_finkel2.JPG)  
+![](https://i.ormos.uk/0c/0e/0c0e4ba5feef71134986abed7e8fef4dfb04f5724cdf015fe250f4044c75cf1e.jpg)  
 *Tarmogoyf and Vendilion Clique launch an all-out assault on Finkel's finger.*
 
 His Vials on three and one now, Yasooka brought in his own [Vendilion Clique](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) on Finkel's next turn, revealing a hand of two [Kitchen Finks](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks), [Phantasmal Image](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Image), two [Path to Exile](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile), [Dismember](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), [Snapcaster Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) and [Restoration Angel](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel). A stacked hand for sure, but Yasooka had shown a propensity for dismantling even the most advantageous positions.
@@ -201,7 +201,7 @@ In other words, things were kind of going his way.
 
 [Dismember](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) targeting [Snapcaster Mage](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) took Finkel to nine life, a costly chunk of life when Yasooka responded with [Remand](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)...twice.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_finkel1.JPG)  
+![](https://i.ormos.uk/8d/27/8d27d1f33a1c15b3ce628e12ba286f3738b60ddb03df1cc6986b40d0a2854b05.jpg)  
 *[Remand](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) can be a headache for the opponent, especially if it's targeting [Dismember](https://web.archive.org/web/20120829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember).*
 
 Just like that, Finkel went from 13 life to 3.
@@ -210,7 +210,7 @@ Finkel tried a desperation [Baneslayer Angel](https://web.archive.org/web/201208
 
 With no more outs and no way to stay alive, Finkel offered his hand to the man who was tearing his way straight to the finals.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/sf_finkel_yasooka_end.JPG)  
+![](https://i.ormos.uk/ae/93/ae935128e9426c10bd34e710d41ffe6ae7969f70bcad8a7355d930d355bba151.jpg)  
 *Finkel offers the handshake, giving the match win to Yasooka and his brutal blue-red-green control deck.*
 
 Shouta Yasooka wins 3-0 and advances to the finals!

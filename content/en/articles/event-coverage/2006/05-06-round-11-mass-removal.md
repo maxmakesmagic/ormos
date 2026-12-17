@@ -69,7 +69,7 @@ Siron beat Caumes back down to 19 with his air swings, and replaced the Jury, ho
 
 "Ce n'est pas possible!" declared Caumes as he drew what was presumably yet another land.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/m11_siron.jpg)*Smug? You tell us.*
+![](https://i.ormos.uk/4e/2c/4e2c946727c397328c9915faa830e9f3f64fbd0e63a85536ab90dcf407a1537c.jpg)*Smug? You tell us.*
 
 "I knew I would win this one," remarked what had to be a pretty smug Siron.
 
@@ -83,7 +83,7 @@ Siron led with a [Terraformer](https://web.archive.org/web/20060506000000/https:
 
 Caumes snuck a [Goblin Flectomancer](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Flectomancer) under the noses of [Soulsworn Jury](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury) and passed. Siron did the same. The first play in the mid-game stalemate was a [Tidewater Minion](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidewater+Minion) from Siron, which was promptly hit by [Wrecking Ball](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball) from Caumes. A [Snapping Drake](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Drake) was countered by [Soulsworn Jury](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulsworn+Jury), and Caumes hen put out [Goblin Spelunkers](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Spelunkers), to create a little attack force of goblins to attack Siron.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptpra06/fm11_caumes.jpg)*The staredown tactic wasn't working for Ben.*
+![](https://i.ormos.uk/b3/50/b350c65e93df87331f8ca43c6a1e51b5822d8b51b15162d409cdd39174699967.jpg)*The staredown tactic wasn't working for Ben.*
 
 Beats were traded on either side, but it looked like Caumes was drawing better this game, with an [Izzet Chronarch](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Chronarch) to get back [Wrecking Ball](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball). Siron played a [Tattered Drake](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattered+Drake) in the hope of mounting a defence. Caumes tried a swing with Spelunkers, only to have Siron use [Terraformer](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terraformer) in order to make his mountainwalk moot, then blocked with his [Tattered Drake](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattered+Drake). He played a [Freewind Equenaut](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Freewind+Equenaut), which ate a [Wrecking Ball](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball), and passed.
 

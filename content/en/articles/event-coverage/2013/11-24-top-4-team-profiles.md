@@ -48,7 +48,7 @@ render_recovery: []
  Alex Hayne (25, magician from Montréal, Canada)  
  Rich Hoaen (28, management consultant from Toronto, Canada)** 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/top4_team_hoaen.jpg)
+![](https://i.ormos.uk/25/8c/258cfd40271ecb237aee4b42c1b85384e59359cf35f576e8b7c4d5eeb77b966c.jpg)
 
 **Where do you usually play *Magic*?**  
 **Alex**: Face to Face Games in Montréal—the best store for *Magic* in Canada!  
@@ -90,7 +90,7 @@ render_recovery: []
  Makihito Mihara (30, salaryman)  
  Kentaro Yamamoto (worker)** 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/top4_team_mihara.jpg)
+![](https://i.ormos.uk/f6/c1/f6c18b44afb26033f9edd843679d70c3d1417d3f35f88824e1bac90a6c08d2e6.jpg)
 
 **How did you form your team?**  
 **Bando and Yamamoto**: We were looking for a third teammate, and we found out that Mihara was available. Lucky!
@@ -131,7 +131,7 @@ render_recovery: []
  Takayuki Kadono (20, salaryman from Yamaguchi)  
  Hiroki Furukawa (31, salaryman from Yamaguchi)** 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/top4_team_shigehara.jpg)
+![](https://i.ormos.uk/c9/fe/c9fe8a00c851f0f1659b6686eeb539d689149c7ef684b9448659b8a7df6c28bc.jpg)
 
 **How did you form your team?**  
  We put it together at the last minute following cancellations from the people who were supposed to be on our team.
@@ -174,7 +174,7 @@ render_recovery: []
 **Tomoharu Saito (30, owner of Card Shop Hareru-ya in Tokyo)  
  Katsuhiro Mori (30, owner of Card Shop Kateru-ya in Tokyo)** 
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpkyo13/top4_team_yaso.jpg)
+![](https://i.ormos.uk/3b/ab/3bab505de8b1e2896eb3a86628580f10ab1ad7be05f52d8dc26417943d18552b.jpg)
 
 **How did you form your team?**  
  Tomoharu took the lead.

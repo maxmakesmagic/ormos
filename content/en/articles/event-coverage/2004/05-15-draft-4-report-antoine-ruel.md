@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm16_1.jpg)
+![](https://i.ormos.uk/3a/11/3a11f15aa1351748ce0d987e46abb0c0bb76846721f432d895b8aac240b777a8.jpg)
 
 At this point in the tournament, Antoine Ruel is the only player without a loss. This is not terribly surprising, seeing as how Ruel has been present at practically every Grand Prix during the *Mirrodin* Block Booster Draft season, and probably knows the format better than just about anyone on the planet. To give you an idea of his schedule, he started with Grand Prix Madrid, came to Japan for Pro Tour Kobe, went to Grand Prix Hong Kong, returned to Japan for Grand Prix Sendai, then went to Grand Prix Birmingham. Along with him on the long trip was his brother Olivier, and Sam Gomersall, who has played well enough so far to be on track for a Top 8 finish. Both are at the first pod on day two, which shows you that practice does account for a lot of success in Magic.
 
@@ -71,7 +71,7 @@ At this point, Ruel's deck looked solid, but not spectacular. However, things ch
 
 **TW:** How do you think it went?
 
-![Spikeshot Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
+![Spikeshot Goblin](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)
 
 **Ruel:** It went well. I just didn't want to go into green, but my deck is good. Look at this! Two [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbed+Lightning)s, [Fireball](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), two [Shatter](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)s, [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt), [Shatter](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter). I need to go 2-1 to Top 8, so it should go fine.
 
@@ -123,7 +123,7 @@ At this point, Ruel's deck looked solid, but not spectacular. However, things ch
 
 **Ruel:** I hope so. I have enough stuff to steal games, like [Fireball](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball).
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 **TW:** Also, you're the only undefeated player at the moment. Did you have any specific strategy this weekend?
 

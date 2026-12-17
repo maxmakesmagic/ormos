@@ -78,7 +78,7 @@ A multitude of decks crossed oceans to make it to Honolulu. But what about the d
 
 Craig Jones has been the poster child for exceptional Day One starts and staggering Day Two collapses. He's been undefeated after Day One at two separate Pro Tours in the past and then utterly collapsed. The most recent of which was Los Angeles last year, where he blew the doors off the field on the first day and then whimpered home to a 30th-place finish at the end of the tournament.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_jones.jpg)*Jones doesn't want another Day Two collapse*
+![](https://i.ormos.uk/88/53/8853f1e8d0a02bc9a28fc0e868c066e92737c55927868b998f309138bf8502aa.jpg)*Jones doesn't want another Day Two collapse*
 
 That's why it was amusing Friday when he breathed a chipper sigh of relief at his 7-1 record to finish Day 1. "I ducked the curse this time - I lost one. Maybe I'll have better luck tomorrow."
 
@@ -100,7 +100,7 @@ With all the Owl decks rising near the top of the standings, there might not be 
 
  
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_fish.jpg)*Those who did not make Day Two must fish*
+![](https://i.ormos.uk/91/42/9142f0c3523a65decf5bdab9d424859f9b99988a860e9adf39b3258d675b2209.jpg)*Those who did not make Day Two must fish*
 
  
 
@@ -162,7 +162,7 @@ Michael Diezel is a 24-year old student from Leipzig, Germany who just happened 
 
 Gabe Walls is anything but conventional, and Masashi Oiso has a touch of whimsy to him as well, which is why it is unsurprising that they shuffled up a full set of player cards and then played "High Card Wins" in order to determine who would go first in their feature match. What is perhaps a bit more surprising, however, is where they ended up rating the players. Photographer Craig Gibson caught an image of the final ordering, with the top left card in the picture the highest-ranked card in the bunch, and the bottom right card counting as the lowest. Make of this what you will.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/blog_playercards.jpg)  
+![](https://i.ormos.uk/b7/c1/b7c1d5cfade2c14455159a61a12fe715a6d9d0ccd544077227c672c645cd1ee8.jpg)  
 
 ## Saturday, March 4: 3:33 pm - The Race to the Finish
 
@@ -199,7 +199,7 @@ Also important to note is that there are something like eight or nine different 
 
 *by Ted Knutson*
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 As the sun sets here on Pro Tour Saturday, we wanted to pass along five facts you might not have known about specific cards seeing play here in Hawaii.
 

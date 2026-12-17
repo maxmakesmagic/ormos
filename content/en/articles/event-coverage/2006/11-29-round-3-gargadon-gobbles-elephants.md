@@ -70,7 +70,7 @@ Tomohiro
 Wesimo  
  In: 2 [Krosan Grip](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip); Out: 1 [Spectral Force](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Force), 1 [Plaxmanta](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds06/Banner3.jpg)
+![](https://i.ormos.uk/af/03/af0387e13df413855a88da2cbcf10bacdca6a8bf56883aab59d39e7e92d8a3a5.jpg)
 
 ### Game 2
 
@@ -82,7 +82,7 @@ With six counters left on the Gargadon, [Phyrexian Arena](https://web.archive.or
 
 [Stonewood Invocation](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invocation) on Elephant allowed Wesimo to stave off the [Condemn](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn). Even though Tomohiro gained some three life through Helix on [Scryb Ranger](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger), he fell to a lowly 2. Death from [Arena](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena) seemed possible, so Tomohiro had to resort to desperate measures: He activated the [Phyrexian Totem](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem), attacked, and [Condemn](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn)ed his own creature just to gain five life, back up to 6.
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 But without blockers, Tomohiro's hand was forced. Wesimo cloaked up a new [Scryb Ranger](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) and attached with that and the Elephant. Five counters had to come off the Gargadon to provide a blocker for Tomohiro. The big sacrifice left him with [Arena](https://web.archive.org/web/20061129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena), the 9/7 monster, and two lands - and just one life. Oh, how Wesimo must have wished for some burn spell in his deck!
 

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 These two players know each other very well. They are both French, and have played a lot of Pro Tours and Grand Prix together.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm4_3.jpg)*Magic: Bringing the world closer together at 10 a.m. on a Saturday*
+![](https://i.ormos.uk/0b/0b/0b0b44f3d06c3fb18b4bd38352fd2436ba5ea22a3f3b64fab71c03db3005434d.jpg)*Magic: Bringing the world closer together at 10 a.m. on a Saturday*
 
 The game started as it often does in this format: [Forest](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)-go, [Forest](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)-go. Levy then used a [Dimir Signet](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Signet) to play a turn three [Moroii](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) and a turn four [Mortipede](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede), showing all kinds of lands except [Mountain](https://web.archive.org/web/20060128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s. Hamon was forced to take a few hits, but could trade the insect for one of his own. However, his black-green-white deck couldn't provide an answer to the vampire in time, and he had to concede in turn seven.
 

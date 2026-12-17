@@ -54,7 +54,7 @@ Lax kept a six card hand while Moir went to five. Lax had turn one [Tormented He
 
 ...until he hit land #6 and cast [Elspeth, Sun's Champion](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elspeth%2C+Sun%27s+Champion). She made three tokens, and Lax suddenly froze.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_moir.jpg)
+![](https://i.ormos.uk/39/bf/39bfefbe33db127a4bc19bca7119946fcb4a05560c94aa79b2ebd707f127b926.jpg)
 
 *Ben Moir*
 
@@ -78,7 +78,7 @@ After a few turns of chump blocking, Moir ran out of spells, and as a result, ra
 
 In the final game, Moir had a fast start with [Priest of Iroas](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Iroas), a [Flamespeaker Adept](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamespeaker+Adept), and [Purphoros's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%27s+Emissary), along with [Magma Jet](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet+) to dispose of Lax's [Leafcrown Dryad](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leafcrown+Dryad). However, Lax had some fine walls on the fourth and fifth turns with two [Nessian Courser](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser)s. The Emissary attacked in, and Moir promptly lost his Adept and [Satyr Rambler](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Rambler+) to a [Savage Surge](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Surge) when he went for a double block.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gptor13/qf_lax.jpg)
+![](https://i.ormos.uk/d1/51/d151f7e3ed10ee61495f226484a456e1c556990bd955fcdc5e76eaa62f410fd2.jpg)
 
 *Ari Lax*
 

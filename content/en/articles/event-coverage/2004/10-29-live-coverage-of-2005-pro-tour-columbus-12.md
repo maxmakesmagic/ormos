@@ -71,7 +71,7 @@ In order to pull the combo off, you need three mana on turn 2, (either from a [M
 Q: *How did you come up with this deck?*  
  A: It's White Weenie. We didn't build it so much as discover it was pretty good.
 
-![Whipcorder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whipcorder)
+![Whipcorder](https://i.ormos.uk/10/7c/107cf411c4f9fcd5635fd4331bb723a2aebc52fc6187b43430690963a7dae25e.jpg)
 
 Q: *Why did you choose this deck?*  
  A: It beats everything but [Pernicious Deed](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) and [Psychatog](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) with [Vampiric Tutor](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)s. It's just a surprisingly good deck, and it's really consistent. Plus, we get to play with [Crusade](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crusade), and uh... [Parallax Wave](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave)s is kinda sexy too.

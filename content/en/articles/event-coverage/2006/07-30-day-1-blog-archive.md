@@ -78,7 +78,7 @@ render_recovery:
 ## Saturday, July 29: 9:30 a.m. - Wish Granted
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/b1.jpg)*Without a pulse*
+![](https://i.ormos.uk/79/6e/796e8126a1d635b6387ee9edf402eeaee4838b91ddc68e2c684fb904bee27337.jpg)*Without a pulse*
 
 Dave Grant shuffled up his pink sleeved deck with glee in preparation for the first round of English nationals. A former National team member, Dave is one of England's better players, though he did confess to feeling a little out of his depth with the deck he was running in the event.
 
@@ -94,7 +94,7 @@ Dave's deck is now officially called '\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 For the last month or so, English constructed specialist has been touting the raw power of the [Magnivore](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) deck to any and all who would listen, whether in person, in articles, in internet chatrooms, anywhere that Magic players congregate.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/wright.jpg)*Stuart Wright and friend*
+![](https://i.ormos.uk/ae/fc/aefc8e5c443537b3ac5a65da4f117496442d43b3317a4541eaf26b0d9f0d32a7.jpg)*Stuart Wright and friend*
 
 Given that there has been a growing trend in recent years for the best players in the country to track down Stuart for the best constructed decklists in important formats, normally having a Stuart Wright crying the power of a single deck from assorted rooftops might have been welcomed by the world's Magic players. It seems that the English are a wary bunch though.
 
@@ -108,7 +108,7 @@ It turns out though, that it's all about red and blue sorceries for Stu though. 
 
 It seems that for the final English nationals for the foreseeable future, there is something of a lack of consensus on what the best deck in standard is. With *Ravnica* allowing players to play with more or less whatever colours they desire, at the relatively cheap cost of a little life taken by the guild dual lands, options are open, as is the field.
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 There are 120 players here today, and the most well represented deck is some variation on Red/Green beatdown, sporting aggressive two drops. There are four dedicated Gruul Decks (a la Heezy Street), plus 10 builds running White (Zoo) and 8 with Blue (Sea Stompy, for a total of 22 decks looking to make a turn one [Kird Ape](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape).
 

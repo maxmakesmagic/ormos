@@ -44,7 +44,7 @@ archive_source:
   sha256: 7cb4efa1e70a82e47939f7ce9a9b415397a81eb33c270d3738f5c789e9b1310b
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r15fm2_1.jpg)
+![](https://i.ormos.uk/40/f1/40f13183191895b67fa7c53260305e34518d732423fe883d300f0e989392e46f.jpg)
 
 Never give up, never surrender. Veteran French player Xavier Petit finished the first day in the magical 128th place. Today he swept his first five rounds to reach this final round still in contention. It's not easy, but he kept believing and working for the Top 8.
 
@@ -94,7 +94,7 @@ The French dropped [Skeleton Shard](https://web.archive.org/web/20040222000000/h
 
 He was sure his Gargoyle could sneak in nine of the thirteen damage and the rest of the swarm could ensure the remaining for points if Jaime Marrero didn't have any tricks in hand (with three White and three Black mana open).
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpmad04/r15fm2_2.jpg)
+![](https://i.ormos.uk/40/32/4032565344792226ef1ab673b738f44740d376f1b9e92914d3a50bf4b4e68a11.jpg)
 
 He sent everyone in and the Spanish dropped [Needlebug](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug) (the third card in his hand, along with [Reiver Demon](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiver+Demon) and [Solar Tide](https://web.archive.org/web/20040222000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Tide)). When the bloodbath ended Jaime was at one and Petit was down to five creatures.
 

@@ -48,7 +48,7 @@ It was old school versus new as Kazuyuki Momose sat down across from Masashiro K
 
 ### Game 1
 
-![Eternal Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
+![Eternal Dragon](https://i.ormos.uk/df/ff/dfffa845c1601932931a9864c222ea0b94bb9a3b1a83177b6c0563ce3dcf980e.jpg)
 
 Kuroda got in with an early [Silver Knight](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Knight), and then both players matched [Lightning Rift](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift)s. Momose had to take two from Kuroda's Rift to dig out a plains with [Eternal Dragon](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon). In fact, both were a little tight on mana, so the next few turns were spent tapping out with cyclers, looking for action. Momose's life total continued to fall.
 

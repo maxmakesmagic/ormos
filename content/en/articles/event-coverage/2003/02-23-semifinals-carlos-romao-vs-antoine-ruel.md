@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsev03/a891.jpg)*A difference of side but not of skill.*Antoine played first and Carlos had to take a mulligan.
+![](https://i.ormos.uk/d4/57/d457e84b9246ce22554d3a8232229c4ef457efdf437c7a779d8a8c8774b60bbb.jpg)*A difference of side but not of skill.*Antoine played first and Carlos had to take a mulligan.
 
 Antoine: "All my opponents are mana screwed or mulliganing today"  
  Carlos: "Caltos!"

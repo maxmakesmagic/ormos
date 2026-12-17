@@ -58,7 +58,7 @@ Finkel continued to stabilize the board with a morph and [Zealous Inquisitor](ht
 
 Finkel- "I forgot about that guy. He's pretty big."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a891.jpg)
+![](https://i.ormos.uk/59/a6/59a648aabb9bc43e338c7367642f6b7eae23f9e1eeb0b1733f7864866c475f54.jpg)
 
 [Whipgrass Entangler](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whipgrass+Entangler) wasn't much of an answer either, since Pustilnik had access to plenty of mana thanks to [Elvish Guidance](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Guidance) and the Channeler. It became apparent that Finkel would need to outrace in the air and finish it with [Cabal Archon](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Archon), so he attacked with the Redeemer and played [Dragon](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon) Stalker. The Guardian attacked, and was chump blocked by Clerics that were sacrificed before heading to the graveyard. Pustilnik added [Titanic Bulvox](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titanic+Bulvox) to the board, but Finkel was able to squeeze through enough damage to take the game.
 

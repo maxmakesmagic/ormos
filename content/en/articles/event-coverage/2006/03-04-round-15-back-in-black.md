@@ -50,7 +50,7 @@ With just one more round to go, both players come into this match looking for on
 
 With that much at stake, this one didn't open the way Ben was hoping as he mulliganned both his first hand and then also his six-card start. At five cards he found a keeper, playing [Tomb of Urami](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tomb+of+Urami) and [Plagued Rusalka](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm15_osyp.jpg)*Osyp looked to snap a Top 8 drought*
+![](https://i.ormos.uk/18/d1/18d1306e51d4098995e80149314ee5dd796f6be321a9206568430b595f5e88dd.jpg)*Osyp looked to snap a Top 8 drought*
 
 Osyp joked about the unusual cards Ben's innovative deck was sporting, then asked him a question: "So you know what I'm playing?"
 
@@ -86,7 +86,7 @@ Osyp played the third piece of the Urzatron on turn four, and casually dropped o
 
 But then Ben played a [Pillory of the Sleepless](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless) on it, which drew chuckles from the crowd. Osyp joked "nice draft deck!"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm15_goodman.jpg)*The wide-eyed Goodman gave as good as he got from Joe Black*
+![](https://i.ormos.uk/e4/96/e49620a99231344b8a38edf4ff40bbb77e01ad47a5f708b6c45738b361266ca4.jpg)*The wide-eyed Goodman gave as good as he got from Joe Black*
 
 "Thanks, it's excellent!"
 
@@ -110,7 +110,7 @@ Next on the draft table all-star's train was [Thief of Hope](https://web.archive
 
 But, he did end up using a [Mana Leak](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) to send the spirit to the graveyard. At this point the game stalled as both players went to the top of their decks looking for action to put the game away. Osyp had a second copy of Keiga in hand, but couldn't stop drawing more 'tron lands to go with it. Another [Kami of Ancient Law](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Ancient+Law) came down, and then Osyp found his action.
 
-![Shining Shoal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shining+Shoal)
+![Shining Shoal](https://i.ormos.uk/cb/b9/cbb9a695357f0fbcc07902579e5b833e1f178db1686c1e88fc6d4e7beac86c8c.jpg)
 
 Sitting on a monstrous 18 mana, Osyp started excitedly flipping the [Blaze](https://web.archive.org/web/20060304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze) with the other cards in his hand. But then he stopped.
 
@@ -132,7 +132,7 @@ Ben barely glanced at his next card, and offered the hand. Michael Flores jumped
 
 Ben smiled ruefully. "It's OK, I won't go to my mom and cry. Luck happens. How do you think I'm here?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/fm15_osypgoodman.jpg)*The youngster corrects Osyp…that's TWO days on the Pro Tour*
+![](https://i.ormos.uk/4a/4e/4a4e8cc900c84a14b42bab3c8aa27d3ef2e85af6530c73122b551c12a340f8b2.jpg)*The youngster corrects Osyp…that's TWO days on the Pro Tour*
 
 At this point, Osyp began a serious celebration for making Top 8, the kind that comes with a dance and everything. "Two years! That's a *long* time! I *am* good!" Hearing the commotion, Randy came over to interview him, starting with "So, how do you feel?"
 

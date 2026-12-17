@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ecded86b1d220bb4b3de3f01ddfaa9948d6c15af733d8b440684f3847426f34
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/qf4_1.jpg)
+![](https://i.ormos.uk/a9/6c/a96ccb1cc820b875e77834645425d032093aae916586e2e7833d26c534184b23.jpg)
 
 This quarterfinal is a matchup between 2 lesser-known Germans. Tobias brought a version of Ravager-Affinity to the table and Xuan-Phi is playing a standard Goblin deck. Before they could start playing, the table judge checked their sleeves and noticed that Tobias's had color differences. He had to resleeve. After putting thirty-or-so cards in new orange sleeves, he realized that he didn't have 60 sleeves of that color. A new pack of sleeves was found that actually held a sufficient amount, and after resleeving again the players were finally ready to go.
 
@@ -86,7 +86,7 @@ Tobias played first and had Arcbound Ravager on turn 2. Xuan-Phi had [Goblin Sle
 
 Xuan-Phi now had to play around [Pyroclasm](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), because had Tobias already drawn lots of cards and there was a good chance he held it. He decided to attack with his creatures and played [Goblin Sharpshooter](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter). Tobias drew more cards with [Thoughtcast](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) and played [Pyroclasm](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) to get rid of all those damage-shooting men. Xuan-Phi saved [Sparksmith](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith) with [Goblin Sledder](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder), and played a new Sharpshooter on his next turn. [Thoughtcast](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast) number 3 gave Tobias more options, and another [Pyroclasm](https://web.archive.org/web/20040530000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) got rid of Xuan-Phi's board. Arcbound Worker was up next, and it quickly got Clamped for more cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/qf4_2.jpg)
+![](https://i.ormos.uk/16/57/1657d53e180f373a3416ce27fb35d4fefb829ce941862b7d16e74c643f03e630.jpg)
 
 Xuan-Phi played Siege-gang Commander and leaned back into his seat as he passed the turn. Being tapped out, there was nothing he could do about whatever Tobias would come up with.
 

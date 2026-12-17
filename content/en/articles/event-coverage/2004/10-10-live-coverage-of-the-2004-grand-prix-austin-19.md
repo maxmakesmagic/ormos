@@ -44,7 +44,7 @@ archive_source:
   sha256: a97c38403d96b103da59beb011a9966a51e51fc209df18839bbd2d407b5bae3f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpaus04/day1.jpg)
+![](https://i.ormos.uk/56/9c/569c45d4734934ad597092a7b591e343eb6a35ee8e40aa4586735158659b00fa.jpg)
 
 Day one has come to a close and the three names atop the standings have the tell-tale asterisk of amateur status. The only pristine records after eight rounds of play belonged to Chris Prochak and Jacob Sklar--check back in the morning for their decklists. They took out a couple of the game's rising stars in the final round in Gerry Thompson and Mitch Tamblyn. Gerry and Mitch will have a chance to avenge themselves in the first pod of tomorrow's Rochester draft action.
 

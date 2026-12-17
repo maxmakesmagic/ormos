@@ -46,13 +46,13 @@ render_recovery: []
 ---
 Sometimes I get myself into a lot of trouble. Last year, I wrote a piece from here at Brazil Nationals with my tongue wedged so firmly in my cheek it required subsequent surgery. In it, I took some blurry photos of *Magic* players, and wove the entirely fictitious tale of many globally famous players coming from around the world to not play in Brazil Nationals. Among them were such luminaries as Sam Black, Ben Lundquist, Guillaume Wafo-Tapa, Michael Jacob, and a certain Pro Tour Honolulu Champion, Mr. Mark Herberholz.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/mark%20herberholz.jpg)
+![](https://i.ormos.uk/b7/c5/b7c5d5a241f703d18556861fefe07aca37639ee766020b18946f5c8b6012f770.jpg)
 
 *Mark Herberholz*
 
 Needless to say, none of those sterling gentlemen were in fact present at the event last year, but it turned out that some jokes are too good to pass up. Meet André Franco:
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/andre%20franco.jpg)
+![](https://i.ormos.uk/4a/52/4a521517e3cb03fab4c74fb08ed5e0cecb985cd5c04f3da41e8a4d94f92c8b82.jpg)
 
 *André Franco*
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: a2bcd83336db6bb020aabb5894f875ad5e221d5d8d4c56ca3886a1870f3438d1
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8tamada.jpg)**Name**: Ryouichi Tamada  
+![](https://i.ormos.uk/b1/d5/b1d5ea1b9568430805c8e2a36e674487e41a19f8df3fb6eca107cb167aeaf959.jpg)**Name**: Ryouichi Tamada  
 **From**: Osaka  
 **Age**: 26  
 **Profession**: System engineer  
@@ -55,7 +55,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** The 12th round when I knew I would be in the Top 8.  
 **Where do you usually play Magic?** At Tournament Center Maho or Niji-iro Kujira.  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8mihara.jpg)**Name**: Makihito Mihara  
+![](https://i.ormos.uk/86/c6/86c6576f9cf7df6b26d966088c546335e9a4a7a064ef4a96c01acbcda5ccab9d.jpg)**Name**: Makihito Mihara  
 **From**: Chiba  
 **Age**: 29  
 **Profession**: Company employee  
@@ -66,7 +66,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** In the 11th round, I was playing a Valakut mirror match. On the turn after my opponent had stripped all the Titans out of my deck with [Memoricide](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide), I ripped 3 Valakuts off the top with my Oracles and came back to win.  
 **Where do you usually play Magic?** LMC  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8takao.jpg)**Name**: Shouta Takao  
+![](https://i.ormos.uk/5a/48/5a487fc8cfb53c8bf68c98a79fefc171af6e88316d9c80f6f840b99088aa1912.jpg)**Name**: Shouta Takao  
 **From**: Nagasaki  
 **Age**: 22  
 **Profession**: Student  
@@ -77,7 +77,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** When I did 21 points of damage by playing the [Crumbling Colossus](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crumbling+Colossus) with [Warstorm Surge](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warstorm+Surge) out, swung with it, then threw it at my opponent with [Fling](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling).  
 **Where do you usually play Magic?** Card One in Nagasaki, Card Kingdom, and premier events in Fukuoka.  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8yasooka.jpg)**Name**: Shouta Yasooka  
+![](https://i.ormos.uk/59/42/59421d6f2e3d26a3207b34b692e2ff12869b9f7d2c0061c8eff39987b3bb10fa.jpg)**Name**: Shouta Yasooka  
 **From**: Japan  
 **Age**: 26  
 **Profession**: Professional *Magic* player  
@@ -88,7 +88,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** My 4th round game against Arita which I thought I was going to lose but ended up winning.  
 **Where do you usually play Magic?** Grand Prixes and Pro Tours  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8fujimoto.jpg)**Name**: Tomoya Fujimoto  
+![](https://i.ormos.uk/58/ae/58ae4986fd3e3d20fd17d8a8387ec9d9e766dc9cabd88d2ae375650c2278de2f.jpg)**Name**: Tomoya Fujimoto  
 **From**: Osaka  
 **Age**: 25  
 **Profession**: Freelancer  
@@ -99,7 +99,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** The last round, when Tamada and I drew into the Top 8.  
 **Where do you usually play Magic?** Amenity Dream Nihonbashi and Rimi-ken  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8ishida.jpg)**Name**: Ryuuichirou Ishida  
+![](https://i.ormos.uk/62/2a/622a69809b0aa3ba491ce7b86e519328b819fb078fffee50a127ac9653381676.jpg)**Name**: Ryuuichirou Ishida  
 **From**: Aichi  
 **Age**: 22  
 **Profession**: Student  
@@ -110,7 +110,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** Either the last round of draft when I ran into Mihara's mill deck, or the Standard match where I pulled off a comeback win against Hirayama with an awesome topdeck.  
 **Where do you usually play Magic?** Chiekeda-tei  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8itou.jpg)**Name**: Kouei Itou  
+![](https://i.ormos.uk/6c/66/6c66991794cf05f7d185248ac08377e10e3f1db5ccdb8052225ebbed486c5b63.jpg)**Name**: Kouei Itou  
 **From**: Saitama  
 **Age**: 21  
 **Profession**: Student  
@@ -121,7 +121,7 @@ render_recovery: []
 **Which match stands out the most for you this weekend?** The last round where I could have won with [Nature's Claim](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim), but I didn't, and ended up winning in spite of all my Valakut abilities getting sucked up by [Spellskite](https://web.archive.org/web/20110718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite).  
 **Where do you usually play Magic?** Hareru-ya  
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/top8ikawa.jpg)**Name**: Yoshihiko Ikawa  
+![](https://i.ormos.uk/53/6a/536a8638cd1146146d62c3650272fd1d6817039b207bc57c8861b6e112fb76d2.jpg)**Name**: Yoshihiko Ikawa  
 **From**: Tokyo  
 **Age**: 25  
 **Profession**: Professional *Magic* player  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 25e1d5b00a583410e8f69d6b7408346d3773c0794a251d5e5a809ebcacedd256
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm3_1.jpg)
+![](https://i.ormos.uk/19/d2/19d2562e24dbd2325ada050fa33ddcbc8094a9a7c9462d1ba03e97aaf14bc4d2.jpg)
 
 Mattias Jorstedt from Sweden had red-hot last season with a couple of Pro Tour top 8 and a title in Yokohama to cap it off. Siron from Belgium had a good season a couple of years back where he finished 9th at PT Osaka but has been quiet of late.
 
@@ -72,7 +72,7 @@ Siron started aggressively with a turn 3 [Scavenging Scarab](https://web.archive
 
 Jorstedt meanwhile had a bunch of Myrs, but then the [Skullclamp](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) came out again to give those myrs something useful to do. A Spectre's Shroud on a [Pteron Ghost](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pteron+Ghost) took the last card from Siron's hand, a [Dross Golem](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Golem), and then returned again for a [Krark-Clan Stoker](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Stoker) as Siron was forced to pop the Replica on the [Skullclamp](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) before things started getting too silly.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm3_2.jpg)
+![](https://i.ormos.uk/64/06/64060ab090ba56856b76b92b00c1188f84a4707d0d544ee307aee5288acdb0ee.jpg)
 
 Siron still had the Scarab and the life advantage, but his deck was running out of steam again. Jorstedt brought out a Haematite Golem and gave it a [Leonin Scimitar](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) to hold the pesky bug at bay.
 

@@ -82,7 +82,7 @@ Arita once again began the game with a mulligan. His deck was looking for specif
 
 Manuel looked at his hand of Sandstone Needle, Crystal Vein, [Chrome Mox](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox), Sneak Attack, Gamble, [Form of the Dragon](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon), [Serra](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra) Avatar and [Through the Breach](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) and thought for a long time. Normally, this hand would have been good enough for a second-turn kill but the two little creatures on Arita's side were preventing Bevand from winning. Eventually he played just the second Sandstone Needle and passed the turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/fm2_4.jpg)*Ryuuchi Arita, left, and Manuel Bevand*
+![](https://i.ormos.uk/4d/51/4d513c53ca9a48f8283e7a471501266eddad5bc82b98466e6cef60274aace8ec.jpg)*Ryuuchi Arita, left, and Manuel Bevand*
 
 Arita used his [Starlit Sanctum](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starlit+Sanctum) to gain 2,000,001 life and then attacked with his Nomads en-Kor. "2 million life, that isn't that much," Bevand responded. Bevand had no reason to concede this game because it was the deciding third game. This time Bevand was going to make Arita earn his victory.
 

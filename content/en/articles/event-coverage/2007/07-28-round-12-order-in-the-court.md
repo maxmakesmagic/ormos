@@ -50,7 +50,7 @@ Excitement levels were high as these competitors sat down for one of the final r
 
 Sanchez, leaning in to Krempels who was sitting on the same side of the table, asked, "Judge, can you ask the Head Judge if we can play this match as Two-Headed Giant?"
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R12_Sadin.jpg)*Steve Sadin (much like Feature Matcher Pat Chapin, right) waits patiently as the match unfolds...*
+![](https://i.ormos.uk/26/f0/26f02c0c12624ed7a47857f9590d26beea093041f52daac88d90a5ed1afe12c5.jpg)*Steve Sadin (much like Feature Matcher Pat Chapin, right) waits patiently as the match unfolds...*
 
 Sadin won the die roll and after Krempels spent some time mulling about mulliganing, elected to keep 7.
 
@@ -80,7 +80,7 @@ The table had become silent after the frenzied chattering so rampant prior to th
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R12_Krempels_Sanchez.jpg)*…but opponent Craig Krempels (with would-be second head Kyle Sanchez) engages in some kind of shenanigans.*
+![](https://i.ormos.uk/5e/4d/5e4da33471c0ff652fb3bbe80bd297ab04e0c703eb4ce6d906121d646199b67c.jpg)*…but opponent Craig Krempels (with would-be second head Kyle Sanchez) engages in some kind of shenanigans.*
 
 Steve led with a [Treetop Village](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and was first out of the gates with plays, again suspending [Riftwing Cloudskate](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate) on turn two. Krempels countered with a Signet of the blue-white variety and Steve's turn-three [Tarmogoyf](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) was stymied by Krempels's turn-three [Court Hussar](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar). In addition the Champ had played a second Signet, putting him at five mana on the third turn to Steve's paltry three.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: f28aff35c62b9d2d78e18f2372c476b28e18b73cda40e47ac30074131fe988db
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm7_1.jpg)
+![](https://i.ormos.uk/da/3c/da3c9d87495852fda76e568c928ee404ac1286d2efe15816550c2483b60107ae.jpg)
 
 This match was a tale of classic European rivalry - Germany against France. Kuhn has been around for a quite a while and he is one of those German names you notice at the top of the tables every once in a while. His two Worlds Top 8's might have something to do with that.
 
@@ -86,7 +86,7 @@ Antoine 1-1 Janosch.
 
 Game 3:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/fm7_2.jpg)
+![](https://i.ormos.uk/a4/c6/a4c69e23d23af567ced59b3c3390a1323618ba2aa2297cdb599040fe60f61674.jpg)
 
 Antoine: "I'm going to go first."  
  Janosch: "Are you sure?"  

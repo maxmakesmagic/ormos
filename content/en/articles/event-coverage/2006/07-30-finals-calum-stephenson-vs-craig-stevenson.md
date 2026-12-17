@@ -44,7 +44,7 @@ archive_source:
   sha256: c938c89f07cc6981b1ef72164bb114ee6a010f975c53f7d6d2c7fd0e67612e1f
 render_recovery: []
 ---
-It is only due to the nuances of English spelling that I am unable to make entertaining little 'father/son final' quips for the duration of this final. Instead, I will have to content myself with pointing out the quality of the finals we have here today. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/stevenson.jpg)*Craig Stevenson*
+It is only due to the nuances of English spelling that I am unable to make entertaining little 'father/son final' quips for the duration of this final. Instead, I will have to content myself with pointing out the quality of the finals we have here today. ![](https://i.ormos.uk/49/6d/496dd059277966bb06eb32d02f8a5a8dfee8c15133bdae661023a72d50e0b339.jpg)*Craig Stevenson*
 
 Craig Stevenson is the editor of StarCityGames.com, and confessed earlier in the day that he 'wakes up with a big smile on his face every afternoon', living the dream of reading Magic articles all day every day, and being paid for it. The cheeky Northern chappy has quite the Magic pedigree himself too. He isn't a stranger to either the Pro Tour where he top 32'd Pro Tour Houston with Red Deck wins, or Grand Prix having made top four with a mono black deck dubbed 'Pirates' in 2002 in Manchester.
 
@@ -74,7 +74,7 @@ Of course, given Calum's start, he would be able to attack around the Paladin fo
 
 The match went to 1-1. In the control mirror for third place, they were still on 20 each in Game 1.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/stephenson.jpg)*Calum Stephenson*
+![](https://i.ormos.uk/b3/61/b3610d4dc953f583afafe2b5fb2309d7d35461acfd7dbb59fd68339114cd1808.jpg)*Calum Stephenson*
 
 Craig led off with a Llanoware Elf, while Calum had a turn one 2/3 [Kird Ape](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) off a [Stomping Ground](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)s. 
 
@@ -110,7 +110,7 @@ Calum's first creature was a Savanna Lions, who was joined by a [Seal of Fire](h
 
 Calum made the questionable play of attacking with his [Savannah Lions](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) into many untapped lands including Vitu-Ghazi, the City Tree. The lions rather predictably traded with a Saproling, and Craig continued to rumble on with filling his board. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/finals.jpg)
+![](https://i.ormos.uk/7b/ae/7baea8b24ffdf076db853ecb0477bf8c599b73c9cbafd0040b46138fb9146419.jpg)
 
 A [Watchwolf](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf) and a [Glare of Subdual](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) were Craig's plays, allowing more attacks to take Calum down to 18. Calum just passed back. Craig had a Jitte and a swing, taking Calum to 13, and effectively gaining him 4 life, at which point the burn to the head looked a little pointless. 
 
@@ -132,7 +132,7 @@ Calum had a [Lightning Helix](https://web.archive.org/web/20060730000000/https:/
 
 On his own turn, Craig cracked back with his pachyderm, and played a [Llanowar Elves](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and a Paladin En Vec to join it. All Calum had was a Tin-Street Hooligan. The game was looking very tight. On just six, it wouldn't take a lot of burn to finish Craig off, but equally, Craig didn't need to beat very hard to take the game away. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/handshake.jpg)
+![](https://i.ormos.uk/4a/57/4a57d8c401c5e84603d0b4788cb9e9c6e341381d3ec75159f5e8b3b217fac423.jpg)
 
 Craig had his one [Chord of Calling](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) to fetch [Loxodon Hierarch](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) number two, and suddenly the game looked a whole lot less tight. On 10 with two elephants, Craig was looking pretty good. A [Lightning Helix](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) at the end of turn made the life totals 7 to 9 in Calum's favour.
 

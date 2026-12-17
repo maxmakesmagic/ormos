@@ -78,7 +78,7 @@ All you need to do to play is sneak up on a player trying to qualify at one of t
 
  
 
-![Troll Ascetic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
+![Troll Ascetic](https://i.ormos.uk/13/dd/13dd451afa5921347af2d3461a243b5c6ab3287bf7335db36348b7b0155eda58.jpg)
 
 This year, with just two LCQs (one draft and one Standard), the pressure is really on, and there were some very good players who found themselves without an invite mere hours before Nationals would begin. Richard Moore proved in 2005 that qualifying in this way does not make you dead money, as he rattled off win after win to go from Grinder to English National Champion. This year, among those hoping to repeat his performance are such names as Neil Rigby, a formidable drafter and deckbuilder who is no stranger to Nationals top eights. He started out at 4-0 and looked confident about getting there again.
 

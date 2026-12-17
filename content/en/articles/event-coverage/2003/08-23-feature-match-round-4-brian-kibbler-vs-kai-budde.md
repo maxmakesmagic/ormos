@@ -44,7 +44,7 @@ archive_source:
   sha256: a4cc5cbae24701feaf34e187a7571dd65a7f09b912b59a6e4a1b88f9991fbba5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a962.jpg)
+![](https://i.ormos.uk/0f/e7/0fe725fb8fd48b50f16211fa66c60be24d29b49b69121aef7e86b1d22af7ab23.jpg)
 
 When you’re looking to pick out a feature match, there are some names that stand head and shoulders above others, and Brian Kibler and Kai Budde stand taller than most. With both players starting the day with three byes, they’re both looking to get their first victim out of the way and make a good start to their respective campaigns.
 
@@ -60,7 +60,7 @@ Kai took his time and decided to swing right back putting all his men into the R
 
 Kibbler reached for his deck box and started his boarding and his mid-game banter. “Very exciting game there.” “Well, that’s Goblins for you” Kai replied picking up his own sideboard. “I think I have a more predefined sideboard plan that you do” Kibbler shot back, knowing that the White Blue deck he was playing was a little rogue. “I pretty much know what you’re bringing in though” Kai smiled and started shuffling up for game two.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a963.jpg)
+![](https://i.ormos.uk/d5/d7/d5d76963e8ab6d79bacaba9d2828b9b681b78f3218d8fdf10245d285c0e07f52.jpg)
 
 Brian bought in his Windborn Muses, taking out Stifles, Decree of Justice, and one Akroma. Hoping to slow Kai down and lower the overall cost of his spells. Kai bought in Shock, expecting Foothill Guides and other annoying, small critters. He took out a few goblins.
 

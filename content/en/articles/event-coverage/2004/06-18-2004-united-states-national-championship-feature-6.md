@@ -44,7 +44,7 @@ archive_source:
   sha256: f498df895656ae4a406b3bfbec48cec0102d5de6da6bcb8f6cc7f9009fcabcb8
 render_recovery: []
 ---
-![Furnace Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)
+![Furnace Dragon](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)
 
 **The Red Army with Zvi Mowshowitz**  
  Zvi Mowshowitz is running the Red men today. When asked about it, he reacted as if there was never really a question. "Well for starters, there aren't really any clever decks out there to play, so we decided to run something consistent that had a good sideboard. Goblins gives us access to [Furnace Dragon](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon), and [Furnace Dragon](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon) just beats Affinity, which after you've looked at the field seems like a very good thing.
@@ -69,7 +69,7 @@ A lot of the decks out there have hands full of dead cards against you, which is
 
 Osyp: "This is the first deck we started testing. I mean, at the beginning, we knew there were really only three decks: Goblins, Ravager, and Elf and Nail. At the time, it wasn't as popular as the rest and when we started testing, we figured out that Elf and Nail is harder to hate out. I knew I was going to play a deck with [Skullclamp](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) in it, and when I tested the deck it did very well, so that old me.
 
-![Vernal Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vernal+Bloom)
+![Vernal Bloom](https://i.ormos.uk/7e/78/7e78fc5b26edff7895534001c88228d0219b0f43f1d9076af09808e1c1580c56.jpg)
 
 It has a good match against Affinity, decent against Goblins. Playing Elf and Nail is better than playing the mirror match for either of the other two decks, so it seemed like the right choice. Plus, if you play the Elf and Nail mirror, it's a lot easier to outplay your opponent, since there are a lot of choices to be made, and I feel I can make those choicer better than anyone else.
 

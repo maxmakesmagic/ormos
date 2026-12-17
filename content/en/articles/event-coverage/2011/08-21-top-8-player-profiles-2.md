@@ -52,11 +52,11 @@ archive_source:
   sha256: 264def11405542e7abf63a7c3d9d2b4aae0dd3790dc54e3e8691a0ed2c4d6597
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20group%202.jpg)
+![](https://i.ormos.uk/35/ca/35cacc869053d83539a79baf3a42f8e987cb6010a24f30217b8f669d7c9c7e8b.jpg)
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20dunn.jpg)
+![](https://i.ormos.uk/53/a5/53a5fed0c974462a963c6b807cf0f1d4344cdd9313f4b76a61ab39a92f3bf9e9.jpg)
 
 ### William Dunn
 
@@ -80,7 +80,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20penton.jpg)
+![](https://i.ormos.uk/4b/ee/4beec516e16b1b34688059292337f3d0e7d1b4b6429e970177bae0c5737fd2f6.jpg)
 
 ### Dominic Penton
 
@@ -104,7 +104,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20harborne.jpg)
+![](https://i.ormos.uk/d9/66/d966d52b7756670021bb8acc3a2e8d6e331642cd91f8ac8951419273645446dc.jpg)
 
 ### Daniel Harborne
 
@@ -128,7 +128,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20pinder.jpg)
+![](https://i.ormos.uk/04/6e/046eeb81116f295c1f42203b5c6c2860a583f010a420c6d2dd8026836d005dfc.jpg)
 
 ### Tim Pinder
 
@@ -152,7 +152,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20hannah.jpg)
+![](https://i.ormos.uk/5b/d2/5bd2e979cf483c7148cb82bdf09b9268d89a27972abd67155d868b388e399b9b.jpg)
 
 ### Jamie Hannah
 
@@ -176,7 +176,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20royde.jpg)
+![](https://i.ormos.uk/d5/64/d564decfadd2c54a87fb8abb36784e8945528cf0c3187d6fb5eb01f8586b01f3.jpg)
 
 ### Daniel 'Royde Rage' Royde
 
@@ -200,7 +200,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20blake.jpg)
+![](https://i.ormos.uk/2e/ea/2eea25804704722e0d1fcc4d4553277e3c2c080a88aefe825476a7faa27b7fa6.jpg)
 
 ### Kevin Blake
 
@@ -224,7 +224,7 @@ render_recovery: []
 
 * * *
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gbnat11/top%208%20-%20sajgalik.jpg)
+![](https://i.ormos.uk/9b/2a/9b2af10dc3083f5d0275a863dbe8492abae3a93994d2b30dfb77c3976fd7dbbd.jpg)
 
 ### Eduardo Sajgalik
 

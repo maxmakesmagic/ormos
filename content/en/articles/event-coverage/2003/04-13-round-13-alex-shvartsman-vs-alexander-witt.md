@@ -64,7 +64,7 @@ Witt didn't hesitate and charged in with his team of Vorine, Murlodont and a mor
 
 The game then stabilized as both players restocked their forces and stared across the red zone at each other.
 
-![Kilnmouth Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kilnmouth+Dragon)
+![Kilnmouth Dragon](https://i.ormos.uk/90/e1/90e11626f4ade633301a4c2ac2cde30a2799a51a186cf4f0bd5172361bb3caeb.jpg)
 
 Witt had both [Wellwisher](https://web.archive.org/web/20030413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher) and [Embermage Goblin](https://web.archive.org/web/20030413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embermage+Goblin) to swing the game in the wrong direction for Shvartsman. A [Kilnmouth Dragon](https://web.archive.org/web/20030413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon) sealed the game.
 

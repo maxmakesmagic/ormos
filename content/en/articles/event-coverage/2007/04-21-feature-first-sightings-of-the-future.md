@@ -44,7 +44,7 @@ archive_source:
   sha256: 65a79bf87a5a52aed65f4b3ecf96a07afcbe29aa7f5821622b90a5166c4ecc7a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/PRE.jpg)
+![](https://i.ormos.uk/7e/9c/7e9c61573cf38c835a530205103208d649d92e8b35e0a0b1fe0141e27dcd9f04.jpg)
 
 While the Pro Tour is the main focus of attention right now for most here in Yokohama, there is a strong contingent of players here for the *Future Sight* Prerelease events also running here this weekend. With the Pro Tour already having cut for Day 2 as I write this, this includes a hefty amount of Pros, who, as gamers, are just as excited about the brand new set as the rest of us. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 7013be533c40ca37194452665af991872722e656e766983d0349133f1f049b76
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmad04/gpmad04_day1wrap.jpg) It's been a long, long day but we are now a single round away from the end of the first day. Somewhere around 2 AM one hundred and twenty eight players will earn the dubious right to sleep a mere six hours and come back to fight for the Top Eight.
+![](https://i.ormos.uk/5a/19/5a19a5c3a53c656132df03c9b6b8177c54425a3932a83da109153298cf0ea67e.jpg) It's been a long, long day but we are now a single round away from the end of the first day. Somewhere around 2 AM one hundred and twenty eight players will earn the dubious right to sleep a mere six hours and come back to fight for the Top Eight.
 
 Stick around for more news of the last round and the 128 heroes that made the cut of the biggest Grand Prix ever. Or at least to check the name of the poor soul who finishes in 129. Now that... that has to hurt. A lot.
 

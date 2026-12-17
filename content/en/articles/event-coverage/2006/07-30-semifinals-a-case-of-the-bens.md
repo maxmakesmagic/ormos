@@ -50,7 +50,7 @@ Up-and-comer Ben Lundquist used his 'Tron to defeat Alex Sittner in the quarterf
 
 With 15 Pro Tour points and counting, Lundquist has staked his claim as a contender for the Rookie of the Year title. But in order to represent Team USA, he'll have to get through Ben Zoz, who's been there, done that, and would like nothing more than be there, do that once again.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/SF_Zoz.jpg)
+![](https://i.ormos.uk/fb/6c/fb6cd24e9fa3485cb22ec267e347bc593e1754b4bbb422329d562e9f05377407.jpg)
 
 ### Game 1
 
@@ -75,7 +75,7 @@ Research resolved for Lundquist - [Demonfire](https://web.archive.org/web/200607
 
 His turn yielded nothing new, and both players appeared wary of opposing countermagic. Zoz dropped his fourth Signet, and after a quick draw-go from Lundquist, he was again contemplating action. He took his time, did nothing, and sent it over.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/SF_FanClub.jpg)*The Official Ben Zoz Fan Club cheers on their - okay, his - hero.*
+![](https://i.ormos.uk/d9/0f/d90fe9d4836e65bde4c390fc9a6f8d304490cecd582544db55d0b3e58f297549.jpg)*The Official Ben Zoz Fan Club cheers on their - okay, his - hero.*
 
 Lundquist's Meloku met [Remand](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand), and Zoz waited and waited and finally had to giggle when Lundquist returned it to his hand without a fight. With only five lands in play, Lundquist had to choose his battles, and the victory in this case would apparently have been textbook pyrrhic.
 
@@ -102,7 +102,7 @@ Zoz hardcast [Angel of Despair](https://web.archive.org/web/20060730000000/https
 
 Lundquist passed it back, and the game slowed to a crawl, even in comparison to the pace so far. Zoz sent the angel into the Red Zone, and the last token took one for the team. Kokusho joined the fray, traded with Keiga, and gave Lundquist the Angel - but dropped him to 2 in the process.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/SF_Lundquist_Zoz.jpg)*Battle of the Bens*
+![](https://i.ormos.uk/fa/f0/faf0059d0cb500f9673a7d0e829db18bdf73d952c4be18dd2e9d7f7890d2811e.jpg)*Battle of the Bens*
 
 Zoz, at 9, added [Court Hussar](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar) and got a comment from the judge to get a move on. An attack put Lundquist to one, and again the judge had to step in when Zoz spent a little too much time in his opponent's graveyard.
 
@@ -122,7 +122,7 @@ Keiga, [Repeal](https://web.archive.org/web/20060730000000/https://gatherer.wiza
 
 Now, with Lundquist empty handed, Zoz searched at will for answers with [Compulsive Research](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) and a second Hussar. Yosei was the ticket, though Lundquist had peeled the [Remand](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand). Zoz tapped out and [Remand](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)ed his own Yosei to prevent Lundquist from digging deep.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/SF_Lundquist.jpg)*Ben Lundquist reaches for his opponent's graveyard.*
+![](https://i.ormos.uk/29/7e/297ecd308fa487b27a61adf57f482733c94c8c1fe6ad71902b0866ce645142d7.jpg)*Ben Lundquist reaches for his opponent's graveyard.*
 
 Lundquist untapped, and a smile nearly crept from his stoic lips as he dropped a freshly-peeled [Demonfire](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire) onto the table, proving once again that [Lurking Informant](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lurking+Informant) is the new technology. Pretty much.
 

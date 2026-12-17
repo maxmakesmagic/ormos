@@ -46,7 +46,7 @@ render_recovery: []
 ---
 World Champion Julien Nuijten needs little introduction to most Magic fans. In a little under a year he went from Grand Prix Top 8 member, to Dutch National Team member, to Rookie of the Year and World Champion, and now he's the only player guaranteed to enter the elite Level 6 of the Pro Tour Players Club this weekend. His opponent is Akira Asahara, a quiet star in Japan, but someone who is still looking for a breakout appearance here on the Pro Tour. He's widely regarded as one of the best Japanese Constructed deckbuilders and is the back-to-back Japanese Finals champion, quite a feat in that talent-rich country.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm6_ashara_nuijten.jpg)*Either Asahara, left, or Nuijten would be eliminated this round.*
+![](https://i.ormos.uk/5d/b2/5db2edfcb5f98ff4d56aa2917bb202d350c041de24eb658c55810d4629ccafea.jpg)*Either Asahara, left, or Nuijten would be eliminated this round.*
 
 In boxing, it's often said that styles make the fight, while in Magic the best matches often come from contrasting personalities and from different deck archetypes. Asahara is playing the fully Myojin-loaded version of Itaru Ishida's Myojin Flare deck, while Nuijten is running an admittedly underwhelming version of Gifts Control. Both players need a win here to both advance to Day 2 and stave off elimination from the tournament.
 
@@ -62,7 +62,7 @@ Asahara 1, Nuijten 0
 
 Nuijten again had to mulligan to start Game 2, showing that luck was leaving him a bit in the cold this match. Three [Time Stop](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop)s plus consistent gas for Asahara in Game 1 combined with three mulligans in two games - the youngest World Champ deserved a break at this point. [Psychic Spear](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Spear) taking [Kodama's Reach](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) plus [Cranial Extraction](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction) nailing a Meloku in Asahara's hand and two more in his deck were just what the doctor ordered, but Asahara brought the awesome Kite + Top engine online and slowly began rebuilding his hand. Nuijten played the only Meloku left in the game, creating some pressure in what had turned out to be a rather exhausting control-on-control matchup. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/fm6_asahara.jpg)*Asahara had the answers to Juilien's deck.*
+![](https://i.ormos.uk/c3/e3/c3e3e919224d7cc3d72839ec7cc2c3be6e7641487cbcf46349ba389399301c83.jpg)*Asahara had the answers to Juilien's deck.*
 
 Another Top activation from Asahara gave a quick peak at [Budoka Gardener](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Budoka+Gardener), a card that screams "Tech!" at the top of its lungs in this incredibly land-heavy format, but Asahara chose to make the right play and cast [Final *Judgment*](https://web.archive.org/web/20050506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), upping the number of Meloku in the RFG zone to four. After Nuijten passed the turn, the humble Gardener entered the game, looking to stir up trouble with three more lands from Asahara. 
 

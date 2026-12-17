@@ -44,7 +44,7 @@ archive_source:
   sha256: 07dde304c3fa8757f499c7f7a6d681db03ccae8d1e8fb48f655f525a5bdb7a74
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a795.jpg)
+![](https://i.ormos.uk/a6/17/a617258173cf5880a33ecd674aba480855be93d3820dd99de3e8c9e879fbaf2f.jpg)
 
 Ikeda is one of Japan's Pro Tour veterans, and has been around for quite some time, playing at most Pro Tours. His opponent this round is Jon Finkel, who seems to be back to his old form. There is a lot riding on this match, since the winner can probably draw into Top 8. For Ikeda, it would be a chance to be in the Top 8 of a Pro Tour in his native country, while for Finkel it would be a second Limited Top 8 in a row, and an affirmation that he is still a major force to be reckoned with.
 
@@ -70,7 +70,7 @@ Once again, Ikeda had a first turn [Imagecrafter](https://web.archive.org/web/20
 
 Both of Finkel's morphs attacked, and after damage went on the stack, an unblocked [Skirk Commando](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Commando) flipped over and threatened to kill the Aven, which was blocking the other morph. Ikeda made the Commando into a Wizard and tried to kill it with [Fever Charm](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fever+Charm), but Finkel countered that with [Ixidor's Will](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%27s+Will), getting a few laughs and camera flashes from the crowd. Ikeda added [Pinpoint Avalanche](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinpoint+Avalanche) to the stack, sending the Commando to the graveyard. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a796.jpg)
+![](https://i.ormos.uk/2c/7a/2c7addc41d7b6c823374b40869c4eaefe7df733d8efdf46c709d066b4809ad98.jpg)
 
 Finkel's morph attacked into Ikeda's, and after damage went on the stack, it flipped over to reveal [Riptide Biologist](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist), and [Imagecrafter](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter) turned Finkel's morph into a beast. At this point the game went into full race mode, with Finkel playing [Ascending Aven](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven) and [Mistform Dreamer](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer). Ikeda's Operative continued to attack, while Finkel swung for five with his flyers, then added a second Dreamer and [Mistform Wall](https://web.archive.org/web/20030510000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall) to his team. It was too late, however, and Ikeda's unblockable creature was able to finish the job in time.
 

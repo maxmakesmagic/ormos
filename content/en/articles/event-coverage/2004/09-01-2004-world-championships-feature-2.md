@@ -55,7 +55,7 @@ As the Standard portion of Worlds comes to an end, a walk around the top tables 
 
 [Mountain](https://web.archive.org/web/20040901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s are the story of the day, while [Swamp](https://web.archive.org/web/20040901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s were nowhere to be found at the top tables. Antoine Ruel beat Japanese National champion Tsuyoshi Fujita to finish the day 6-0. Ruel played Big Red while Fujita's red deck focused on land destruction. Both were playing monored control decks. Marco Blume took blue-red control to a 5-1 record. He played Andrei Hayrynen of the Finnish National Team. Hayrynen was one of the two affinity players at the top tables and the only affinity player to finish undefeated.
 
-![Krark-Clan Ironworks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)
+![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)
 
 Brock Parker took Goblins to a 5-1 record, losing in the last round to old-school player Manuel Bevand, who played a [Krark-Clan Ironworks](https://web.archive.org/web/20040901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks) deck to 6-0. Sasha Zorc, who finished 12th at the Berlin World Championships, played Katsuhiro Mori to see who would end Day 1 at 6-0. Zorc used [Tooth and Nail](https://web.archive.org/web/20040901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail) to beat Mori playing blue-white control.
 

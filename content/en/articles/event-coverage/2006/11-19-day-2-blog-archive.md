@@ -90,7 +90,7 @@ render_recovery: []
 
 We begin Day 2 by following the draft of current Player of the Year leader Shouta Yasooka. As you can see, this wasn't the draft pod he was hoping for. Being sandwiched by Shuuhei and Rich Hoaen is bad enough, but also having to worry about running into Osamu Fujita and Kenji in the same pod is a miserable way to start your morning.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/ted%20draft.jpg)
+![](https://i.ormos.uk/59/c0/59c0999e18704e101e97f506e68758a82daf8946dc37dd0700e8b5973b5fa5c8.jpg)
 
 *There's three talented guys.*
 
@@ -109,9 +109,9 @@ For those of you playing the home game, Hoaen first-picked a [Cancel](https://we
 
 In keeping with this week's theme on Magicthegathering.com, tell us you're your favorite "Legend of Time Spiral" is.
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Ogura.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Jelger.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Saitou.jpg"></td>&#10;					</tr><tr><td><b>Ryou Ogura (Day 1 undefeated):</b></td>&#10;						<td><b>Jelger Weigersma (Day 1 undefeated):</b></td>&#10;						<td><b>Tomoharu Saitou (Day 1 undefeated):</b></td>&#10;					</tr><tr><td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>. He helped me win yesterday.</p>&#10;						</td>&#10;						<td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless">Kaervek the Merciless</a>. He helped me beat Ogura!</p>&#10;						</td>&#10;						<td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a>! What? That's not a legend? It's not in <i>Time Spiral </i>either? Oh… Then I guess <a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>.</p>&#10;						</td>&#10;					</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/e5/01/e501a723b95bfdcd5babdd0bb1a646eaad582c8a34eb7b3b16a6af24fd86e37d.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/4b/38/4b387d059da9b44945f443748f97fbc46b8f9d6fe6d94734f437a3cf75a15b68.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ed/f1/edf1e4432c0ffa0ad3589b34841b292d1efee965e1a539b3a5302f27cfde353d.jpg"></td>&#10;					</tr><tr><td><b>Ryou Ogura (Day 1 undefeated):</b></td>&#10;						<td><b>Jelger Weigersma (Day 1 undefeated):</b></td>&#10;						<td><b>Tomoharu Saitou (Day 1 undefeated):</b></td>&#10;					</tr><tr><td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>. He helped me win yesterday.</p>&#10;						</td>&#10;						<td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless">Kaervek the Merciless</a>. He helped me beat Ogura!</p>&#10;						</td>&#10;						<td>&#10;						<p><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a>! What? That's not a legend? It's not in <i>Time Spiral </i>either? Oh… Then I guess <a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endrek+Sahr%2C+Master+Breeder">Endrek Sahr, Master Breeder</a>.</p>&#10;						</td>&#10;					</tr></tbody></table>
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Morita.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Asahara.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Tiago.jpg"></td>&#10;					</tr><tr><td><b>Masahiko Morita (Day 1 undefeated):</b></td>&#10;						<td><b>Akira Asahara:</b></td>&#10;						<td><b>Tiago Chan:</b></td>&#10;					</tr><tr><td><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a>! It's not a creature, but it is a legend.</td>&#10;						<td>I'm a fan of the back story, and I'm also a big fan of Kamahl, so I have to say <a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebrow%2C+Krosan+Hero">Stonebrow, Krosan Hero</a>, who was a friend of Kamahl's. He's like Zh?ng F?i from <i>Romance of the Three Kingdoms (S?nguó Y?nyì)</i>. I was saddened when he was killed by Karona…</td>&#10;						<td><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator">Shadowmage Infiltrator</a>. Jon Finkel is truly a legend.</td>&#10;					</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/c5/1a/c51a3810a2be2035c6942fa49b2c7b72f7c24ee78a8c9aec1c1ad7a6244cf0a1.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ef/17/ef17972ee65311e7259cc99a8f346e7d19561f7ac5d21fb4dfaaff0ce2583180.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ab/3b/ab3bdccf55a7760a8bd11bc6064afb884c8f336d17fc02e93214bbddc1b5f7c1.jpg"></td>&#10;					</tr><tr><td><b>Masahiko Morita (Day 1 undefeated):</b></td>&#10;						<td><b>Akira Asahara:</b></td>&#10;						<td><b>Tiago Chan:</b></td>&#10;					</tr><tr><td><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flagstones+of+Trokair">Flagstones of Trokair</a>! It's not a creature, but it is a legend.</td>&#10;						<td>I'm a fan of the back story, and I'm also a big fan of Kamahl, so I have to say <a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonebrow%2C+Krosan+Hero">Stonebrow, Krosan Hero</a>, who was a friend of Kamahl's. He's like Zh?ng F?i from <i>Romance of the Three Kingdoms (S?nguó Y?nyì)</i>. I was saddened when he was killed by Karona…</td>&#10;						<td><a href="https://web.archive.org/web/20061119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator">Shadowmage Infiltrator</a>. Jon Finkel is truly a legend.</td>&#10;					</tr></tbody></table>
 
  
 
@@ -119,27 +119,27 @@ In keeping with this week's theme on Magicthegathering.com, tell us you're your 
 
 *by Ted Knutson*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Farms%20003.jpg)
+![](https://i.ormos.uk/11/c3/11c37aeb8b4842112f766ca9801d96bd157284d364fb48c49a3f2c94adfafd0d.jpg)
 
 *Don't ask me why, but on Saturday large numbers of Japanese children were flocking to see…*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Farms%20001.jpg)
+![](https://i.ormos.uk/0b/0c/0b0cca2bfbe2f74e2efc858fc4b611c63dc59b3c24880c5d8650bb6e799000fc.jpg)
 
 *This guy. What does Ken have that I don't have, minus a giant, pointy orange noggin?*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Artist_stuff%20001.jpg)
+![](https://i.ormos.uk/6e/0c/6e0c04a4a4361bd35eb38a7f6b3ce07ef906a3cc41cb2df62c825a6f4f8b4929.jpg)
 
 *Martina Pilcerova brought a number of originals to Yamagata as well as many prints of her brilliant Seething Song.*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Artist_stuff%20002.jpg)
+![](https://i.ormos.uk/4e/cc/4ecc064636f27c21ed5a9758ee2bec5eaa4c7dab985790cefc4060f431a61ee7.jpg)
 
 *Yamagata is a long way from Martina's home in the Slovak Republic, but she says she's loving it here.*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Artist_stuff%20003.jpg)
+![](https://i.ormos.uk/c6/64/c6641f89a9fb1191281650b2fe41df45a1d4dcb1068f99b1da974c739e365a73.jpg)
 
 *Check out this sweet sword.*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/Artist_stuff%20010.jpg)
+![](https://i.ormos.uk/65/2e/652e8096d3fbbabb52b8bfbb407b6d362bf4fc62671beb2fcde98d2c0c176a6c.jpg)
 
 *Can I still claim this as one of my daily servings of fruit?*
 
@@ -174,9 +174,9 @@ In other news, Jelger finished Saito when the Pro Tour-Charleston winner got man
 
 Who are you planning to team up with for the Two-Headed Giant Pro Tour in San Diego next year? If you don't already have a partner, with whom would you like to team up?
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Ogura.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Jelger.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Saitou.jpg"></td>&#10;					</tr><tr><td><b>Ryou Ogura (Day 1 undefeated):</b></td>&#10;						<td><b>Jelger Weigersma (Day 1 undefeated):</b></td>&#10;						<td><b>Tomoharu Saitou (Day 1 undefeated):</b></td>&#10;					</tr><tr><td>&#10;						<p>Takuya Oosawa has asked me if I'd like to go with him already, so I imagine that's who my teammate will be.</p>&#10;						</td>&#10;						<td>&#10;						<p>I'm teamed up with Richard Hoaen.</p>&#10;						</td>&#10;						<td>&#10;						<p>(simply points at Tomohiro Kaji)</p>&#10;						</td>&#10;					</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/e5/01/e501a723b95bfdcd5babdd0bb1a646eaad582c8a34eb7b3b16a6af24fd86e37d.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/4b/38/4b387d059da9b44945f443748f97fbc46b8f9d6fe6d94734f437a3cf75a15b68.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ed/f1/edf1e4432c0ffa0ad3589b34841b292d1efee965e1a539b3a5302f27cfde353d.jpg"></td>&#10;					</tr><tr><td><b>Ryou Ogura (Day 1 undefeated):</b></td>&#10;						<td><b>Jelger Weigersma (Day 1 undefeated):</b></td>&#10;						<td><b>Tomoharu Saitou (Day 1 undefeated):</b></td>&#10;					</tr><tr><td>&#10;						<p>Takuya Oosawa has asked me if I'd like to go with him already, so I imagine that's who my teammate will be.</p>&#10;						</td>&#10;						<td>&#10;						<p>I'm teamed up with Richard Hoaen.</p>&#10;						</td>&#10;						<td>&#10;						<p>(simply points at Tomohiro Kaji)</p>&#10;						</td>&#10;					</tr></tbody></table>
 
-<table><thead></thead><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Morita.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Asahara.jpg"></td>&#10;						<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpyam06/QQ%20Tiago.jpg"></td>&#10;					</tr><tr><td><b>Masahiko Morita (Day 1 undefeated):</b></td>&#10;						<td><b>Akira Asahara:</b></td>&#10;						<td><b>Tiago Chan:</b></td>&#10;					</tr><tr><td>Go Anan!</td>&#10;						<td>Sometime, I would like to have the opportunity to team with Mark Justice, whom I greatly respect, or Masato Sasaki. Of course, Justice and Sasaki would make a good team in and of itself, but I suppose that would never happen…Would it?</td>&#10;						<td>I've gotten offers from a lot of pros, but I haven't made up my mind yet. If I make Level 5, I would like to team up with my friend Frederico Bastos, who hasn't been doing so well lately.</td>&#10;					</tr></tbody></table>
+<table><thead></thead><tbody><tr><td><img src="https://i.ormos.uk/c5/1a/c51a3810a2be2035c6942fa49b2c7b72f7c24ee78a8c9aec1c1ad7a6244cf0a1.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ef/17/ef17972ee65311e7259cc99a8f346e7d19561f7ac5d21fb4dfaaff0ce2583180.jpg"></td>&#10;						<td><img src="https://i.ormos.uk/ab/3b/ab3bdccf55a7760a8bd11bc6064afb884c8f336d17fc02e93214bbddc1b5f7c1.jpg"></td>&#10;					</tr><tr><td><b>Masahiko Morita (Day 1 undefeated):</b></td>&#10;						<td><b>Akira Asahara:</b></td>&#10;						<td><b>Tiago Chan:</b></td>&#10;					</tr><tr><td>Go Anan!</td>&#10;						<td>Sometime, I would like to have the opportunity to team with Mark Justice, whom I greatly respect, or Masato Sasaki. Of course, Justice and Sasaki would make a good team in and of itself, but I suppose that would never happen…Would it?</td>&#10;						<td>I've gotten offers from a lot of pros, but I haven't made up my mind yet. If I make Level 5, I would like to team up with my friend Frederico Bastos, who hasn't been doing so well lately.</td>&#10;					</tr></tbody></table>
 
   
   

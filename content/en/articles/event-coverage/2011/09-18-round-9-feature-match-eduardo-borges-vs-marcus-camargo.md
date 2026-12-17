@@ -52,7 +52,7 @@ Camargo began with an [Island](https://web.archive.org/web/20110918000000/https:
 
 Now we headed towards a second color. [Forest](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) from Camargo led to a blue creature, [Aven Fleetwing](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fleetwing). Borges had [Phantasmal Dragon](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Dragon), but [Arachnus Web](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arachnus+Web) punctured that illusion. The [Aven Fleetwing](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fleetwing) attacked for two, with [Stampeding Rhino](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Rhino) next for Camargo. Borges, still with just [Island](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s in a deck that also wanted to use [Mountain](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s, cast [Mind Unbound](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound), but Camargo was ready with [Acidic Slime](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) to take it out.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm9%20eduardo%20borges.jpg)
+![](https://i.ormos.uk/5a/7c/5a7cdad61cdebf4bca41e89825aa0db4937be4069e763f6df9eb5b451fb63c90.jpg)
 
 *Eduardo Borges*
 
@@ -68,7 +68,7 @@ Camargo 1 - 0 Borges
 
 It was a very different opening hand for Borges, who this time had [Mountain](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s at his disposal. [Island](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) was first, however, allowing a turn one [Phantasmal Bear](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear). [Goblin Piker](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piker) joined the rush on turn two, with Camargo casting [Garruk's Companion](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%27s+Companion) off his two [Forest](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s. In came Borges for four, and he continued to curve out with a [Blood](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419)thirsty [Blood Ogre](https://web.archive.org/web/20110918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Ogre). What a start!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/fm9%20marcus%20camargo.jpg)
+![](https://i.ormos.uk/b6/2c/b62c70e667fb50bffe7a3fdd2f785fbaaa276f21074079313d13c567a6d63af4.jpg)
 
 *Marcus Camargo*
 

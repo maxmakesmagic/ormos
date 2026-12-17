@@ -58,7 +58,7 @@ Paul wasn't quite on the ropes, but he was definitely edging towards them. He us
 
 Calum simply attacked and passed. Paul was on just 3. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/wildfire.jpg)*Nice Wildfire*
+![](https://i.ormos.uk/df/24/df24e616924ea3b8d5de3d08968e8c433096a86025783161053b41f3a39d9800.jpg)*Nice Wildfire*
 
 'This feels good…' smiled Calum, enjoying himself just a little too much. 
 
@@ -80,7 +80,7 @@ Calum wins game 2, to take a 2-0 lead, needing just one more to advance to the f
 
 For the third game running, [Kird Ape](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) was a 2/3 on turn one. I checked with Calum whether or not it is, as the crowd surmised, nice. Turns out it is. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ennat06/calum2.jpg)*Calum Stephenson*
+![](https://i.ormos.uk/66/2d/662dc72f5630688bc921759756f4b70eec6b0f1d4379433c3b035a60d6e17ae5.jpg)*Calum Stephenson*
 
 The following turn a second Ape showed up, along with a [Lava Spike](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) to the face. Paul used a [Volcanic Hammer](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) to take down one Ape, but Paul was still in a lot of trouble, getting hit by a Flames of the Blood hand to take him down to 9. A [Simic Signet](https://web.archive.org/web/20060730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Signet) came out for Paul, which looked to be in trouble as a Tin-Street Hooligan came along.
 

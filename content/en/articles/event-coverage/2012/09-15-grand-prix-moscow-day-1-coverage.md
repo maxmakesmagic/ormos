@@ -427,7 +427,7 @@ This was my first visit to Russia, and I wasn't sure what to expect from Moscow.
 
 None of all that, as it turned out. Moscow is just a modern metropolis with normal people living there. While I've only seen the richer areas of Moscow and there may still be economic and political problems in Russia, the city of Moscow made a very good impression on me. The Russian people that I got to know are friendly, and all the monuments in the city convincingly showcased Moscow's history and power.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpmos12/St.%20Basil%27s%20Cathedral.JPG)
+![](https://i.ormos.uk/93/8c/938c5ae1a87b3b2cf3dcb8acf324b2c3cb3ffc55ecab84423b15009a76c764ef.jpg)
 
 *St. Basil's Cathedral.* 
 
@@ -779,7 +779,7 @@ All too often, players try to find excuses for keeping a questionable hand. It t
 
 Three-time Grand Prix Top 8 competitor Menno Dolstra is currently sitting at a 5-2 record and has been very happy with one card in particular from his deck: Clone. Now this is really a prime example of a card that opens up all kinds of surprising possibilities, and Menno has already had two opportunities to use Clone in a cool way today.
 
-![Clone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)
+![Clone](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)
 
 In Round 3, Menno was facing down a Vampire Nighthawk and was struggling to claw back into the game. Menno had a Thundermaw Hellkite that could tap down the Nighthawk for a turn and swing for five, but his opponent was not too worried about that, expecting that his Nighthawk could trade for the Hellkite on the next turn. But he didn't expect the Clone. It turned into a second Thundermaw Hellkite, which allowed Menno to tap down the Vampire Nighthawk again and attack for lethal damage with two hasty Dragons.
 
@@ -899,7 +899,7 @@ Martin Juza had opened a sealed deck pool containing Slumbering Dragon and Ring 
 
 And Lukas Jaklovsky has been beating opponents with Rancor-powered Hamletback Goliaths. The big issue with Hamletback Goliath used to be that it is just a big guy that can still be chumpblocked by a 1/1 token. But Rancor can come to the rescue. Hurrah for trample!
 
-![Hamletback Goliath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hamletback+Goliath)![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Hamletback Goliath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hamletback+Goliath)![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
 * * *
 

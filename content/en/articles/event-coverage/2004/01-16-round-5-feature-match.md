@@ -44,7 +44,7 @@ archive_source:
   sha256: bd8dc703dc761202f57ceb3ebb4861d530ea13e0eadc93d89e0957ffd1ebc2cf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm8_1.jpg)
+![](https://i.ormos.uk/ff/19/ff199ac952a806c43537728bcee177c96ce5fc4714d00f9fa1afb76efd43e3bc.jpg)
 
 These two are both Old Schoolers from their regions. Japan’s Osamu Fujita has been glowering his way to victory for some years now, and Norway’s Nicolai Herzog’s grin is practically trademarked. They also share the honor of having swept their first pod, well on their way to securing their seats for drafts three through five.
 
@@ -58,7 +58,7 @@ Herzog 1 - Fujita 0
 
 Herzog opened with [Talisman of Dominance](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance) and a late [Disciple of the Vault](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault). He [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter)ed it up but was stopped by a [Shatter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) from Fujita. Fujita fought back with a [Vulshok Berserker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Berserker) but it fell to [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror). Then Herzog dropped [Nim Lasher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Lasher) and then [Nim Shrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker). Unfortunately for him, Fujita had made a [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) and now had [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow). It shot down the Shrieker before Herzog could find his [Slagwurm Armor](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagwurm+Armor).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm8_2.jpg)
+![](https://i.ormos.uk/01/70/0170f33ae13106197177bcce557c8e82064ae4598eb359631cb348013bfe8efe.jpg)
 
 Fujita made a Lasher of his own after falling to nine from Herzog’s. He hid behind his regenerating blocker. Herzog matched his [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem), and a turn later swung in. [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate) took down his golem, and Fujita double blocked with Lasher and [Pewter Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pewter+Golem) to take down Herzog’s Lasher. Both went to the graveyard.
 

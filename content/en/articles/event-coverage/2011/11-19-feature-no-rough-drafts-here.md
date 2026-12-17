@@ -64,7 +64,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/pv.jpg)
+![](https://i.ormos.uk/17/f1/17f115d315dd61e689ef655241793a6cdaa98106772fb6db7351b29588b882c3.jpg)
 
 *Paulo Vitor Damo da Rosa (BRA)*
 
@@ -72,7 +72,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/andreas_nordahl.jpg)
+![](https://i.ormos.uk/1d/40/1d409137c02e2de25815487b59de3304531cfd3b742bd09b1247b2aacdc76876.jpg)
 
 *Andreas Nordahl (NOR)*
 
@@ -80,7 +80,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/robert_van_medevoort.jpg)
+![](https://i.ormos.uk/a5/36/a5367d68a31237c48d2445cefcb8ecb34ad052e6341e6a9a7a25b7cd2b33b766.jpg)
 
 *Robert van Medevoort (NLD)*
 
@@ -88,7 +88,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/conley_woods.jpg)
+![](https://i.ormos.uk/d3/91/d391c1399705597e5f5ce9bde5447b1ce5394431664767a7232162085f909358.jpg)
 
 *Conley Woods (USA)*
 
@@ -96,7 +96,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/ian_wood.jpg)
+![](https://i.ormos.uk/e0/7c/e07c2a8e47b354eddb6bebdae59e109e9871f134e2bbde517d29145040544128.jpg)
 
 *Ian Wood (AUS)*
 
@@ -104,7 +104,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/david_reitbauer.jpg)
+![](https://i.ormos.uk/21/40/21409fe044bd7de2671157e757520362bfe38e5d39e082774dbdd0fb09ad53e5.jpg)
 
 *David Reitbauer (AUT)*
 
@@ -112,7 +112,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/peleira.jpg)
+![](https://i.ormos.uk/9a/5f/9a5f5b7b0d52e8a69a7ed61240f8db164771bac52f01ef6fe60034270f72b878.jpg)
 
 *Mauro Peleira (PRT)*
 
@@ -120,7 +120,7 @@ I have heard many players whose opinions I respect say that *Innistrad* Draft ma
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/tobias_grafensteiner.jpg)
+![](https://i.ormos.uk/9f/46/9f4656bc6ab5bf6391dacc5be7ec34170fa17495e2bb8c08404124f77d8defad.jpg)
 
 *Tobias Grafensteiner (DEU)*
 

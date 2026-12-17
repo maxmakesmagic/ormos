@@ -44,7 +44,7 @@ archive_source:
   sha256: 8d8523a721589aacf29ff5619a45b0063046652d9bd78fda5fcf2471bc7005df
 render_recovery: []
 ---
-![Watch live streaming video on Day 3](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/vhelp.jpg) To view the Pro Tour San Diego 2004 video coverage files you'll need to ensure you have the latest version of [QuickTime](http://www.quicktime.com/) installed on your computer. You can download the latest version of [QuickTime](http://www.quicktime.com/) by clicking [here](http://www.quicktime.com/).
+![Watch live streaming video on Day 3](https://i.ormos.uk/db/23/db23f1d299052e16fb3e5d6b0e1eb6db5dbedc9ff14f49db6eb8752ce56591c4.jpg) To view the Pro Tour San Diego 2004 video coverage files you'll need to ensure you have the latest version of [QuickTime](http://www.quicktime.com/) installed on your computer. You can download the latest version of [QuickTime](http://www.quicktime.com/) by clicking [here](http://www.quicktime.com/).
 
 Once you've installed [QuickTime](http://www.quicktime.com/), you'll want to save the .zip file to your computer instead of opening it. Select the 'Save' option instead of 'Open' when it prompts you to do so. 
 

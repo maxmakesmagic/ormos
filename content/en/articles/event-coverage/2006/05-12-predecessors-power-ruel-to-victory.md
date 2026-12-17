@@ -54,7 +54,7 @@ Cunningham lost to Ruel in the Block Party format during the Swiss rounds of the
 
 Both players kept their opening hand. Ruel started with [Lay of the Land](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land) while Cunningham had only an [Island](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island). Cunningham had [Careful Study](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) in his hand but didn't cast it since he had no good cards to discard, a rarity with his Blue-green Madness deck. The block party deck that Cunningham played is the deck that he has become famous for. A second-turn [Wild Mongrel](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) was exactly what Cunningham wanted to see. Ruel was playing Domain, his deck focused on getting control with [Collective Restraint](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint) and [Global Ruin](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Global+Ruin). 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/final_jeff1.jpg)*Cunningham thought he had the favored matchup in Block Party.*
+![](https://i.ormos.uk/be/01/be012915a4a3d83a40f337924f8d1c1006373a7daef2e0973683667ab35823aa.jpg)*Cunningham thought he had the favored matchup in Block Party.*
 
 Cunningham swung over for three on the third turn, pitching a [Careful Study](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study). This set up his [Circular Logic](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic) for one on Ruel's turn-four [Collective Restraint](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint).
 
@@ -70,7 +70,7 @@ Yet on the top of his deck a [Wild Mongrel](https://web.archive.org/web/20060512
 
 A second [Addle](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Addle) on blue took [Circular Logic](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic), leaving Jeff with no permission. Ruel didn't have another land however and was stuck on two mana. Control decks always need more than just a couple of lands, usually wanting at least four mana. Jeff's turn saw him play [Quiet Speculation](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation) to fetch [Roar of the Wurm](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm), [Deep Analysis](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) and [Ray of Revelation](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Revelation).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/final_antoine2.jpg)*Antoine suffered from low mana in the first match.*
+![](https://i.ormos.uk/70/ae/70ae89d8943cf940b2c2e549161738b828af24f3b232311d234be75e8df9e87f.jpg)*Antoine suffered from low mana in the first match.*
 
 Ruel had another turn of no land. Unlike in their Swiss meeting, it seemed as if this time Cunningham had all the luck. A turn-four [Roar of the Wurm](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Wurm) meant that Ruel needed a land as soon as possible if he were to have any chance.
 
@@ -90,7 +90,7 @@ Cunningham was forced to mulligan again in Game 2, but got off to a blistering s
 
 Ruel's draw in Game 3 missed his two-drop but was set to present a series of huge problems for Jeff with a steady stream of powerful creatures. Jeff was forced to spend his first three turns doing nothing but cycling [Stun](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stun) desperately searching for his fourth land. Without it, he could not play his [Solemn Simulacrum](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) to stabilize his mana base. Instead, he could only play a Dimir Guildmage who was unable to profitably block either of Ruel's attackers. The fourth land did however arrive on the following turn, but it was too late as [Sudden Impact](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) sealed the second match for Ruel, sending the Invitational to the Auction of the Geniuses.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/final_jeff3.jpg)*Gabriel Nassif watches on as Cunningham dropped the second match.*
+![](https://i.ormos.uk/0b/d5/0bd569c67ce3b6ebca55c80bc5b1f2cbb48c7284089eb59cbee18bd6e2c2539f.jpg)*Gabriel Nassif watches on as Cunningham dropped the second match.*
 
 Jeff Cunningham and Antoine Ruel were tied at one match apiece.
 
@@ -106,7 +106,7 @@ Ruel took [Llanowar Elves](https://web.archive.org/web/20060512000000/https://ga
 
 Ruel was generating card advantage, but requests that the [Dark Confidant](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) be gentle were denied and he took away six life over his first two turns. Only Jon "[Shadowmage Infiltrator](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator)" Finkel could profitably block anything and every potential spirit token was starting to look deadly. Finkel was sent off in search of something useful, finding Sensei's Divining Top. Bob was now tamed but could he stabilize the board without dying? There were only four life left to play with.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi06/final_antoine3.jpg)*A crowd gathered around Antoine as he closed in on victory.*
+![](https://i.ormos.uk/94/ed/94edda2fcdb83c9afe4ce9fbd3c6e43bd2d708449388828c747368cd279b08f3.jpg)*A crowd gathered around Antoine as he closed in on victory.*
 
 Jeff would certainly send all his creatures in, knowing that blocking would generate many spirit tokens and that Ruel would have to go down to one. Antoine made one last attempt to find something, but there was nothing that could save him and the match moved to a Game 3 that would decide the winner of the 2006 Magic Invitational.
 

@@ -44,14 +44,14 @@ archive_source:
   sha256: 1083bdd713980bc70f0fad183396a96fb3fb41f45216285303acb4443954e3e9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm12_3.jpg)*French Champion, Julien Goron*
+![](https://i.ormos.uk/93/26/9326c0ca3e75236c9bd04d732b7b442b950a56022b840d019dd6cca97f66dd0b.jpg)*French Champion, Julien Goron*
 
 It's round 12, and again two players with X-2 records are in the feature match area. Julien is the current French champion, and had some solid results on the Pro Tour circuit in 2005. Jeroen was Dutch champion in 2004, is a Pro Tour champion, but had a rough season in 2005, where he even dropped to level three in the Pro Players Club. Maybe this is his opportunity to come back with a good finish.
 
 It seems like Jeroen drafted a five-colour deck this time, as [Dimir Aqueduct](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct) replaces a [Plains](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains) on turn 3 with a [Forest](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and a [Mountain](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) already in play. His two-drop: [Vinelasher Kudzu](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu). The Kudzu never misses out on a counter in this game, and is dealing first 3, then 4 and then 5 damage to Julien. [Golgari Rotwurm](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) is Jeroen's next threat, alongside two [Selesnya Evangel](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel)s.  
  Julien is still in this game though, a turn 3 Fangtail and a [Firemane Angel](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel) keep things quite balanced. The Angel attacks a few times, and [Vinelasher Kudzu](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu) gets sacrificed in response to Boros-Fury Shield. Now that Jeroen is no longer attacking, Julien starts shooting Remie each turn as well. [Tattered Drake](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tattered+Drake) might be an answer to [Firemane Angel](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel), but [Sparkmage Apprentice](https://web.archive.org/web/20060129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkmage+Apprentice) in combination with the Fangtail clear the way for a lethal attack.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphass06/fm12_4.jpg)*Pen-Chewing Champion, Jeroen Remie*
+![](https://i.ormos.uk/51/2f/512ff5a80a74c4c21dc8d1475961492605b25487eef775ff8eb22c5081f8518d.jpg)*Pen-Chewing Champion, Jeroen Remie*
 
 Julien 1-0
 

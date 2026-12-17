@@ -107,7 +107,7 @@ Welcome to Kuala Lumpur! The crack reporting squad of Nate Price, Bill Stark, Sc
 
  
 
-![Mulldrifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulldrifter)
+![Mulldrifter](https://i.ormos.uk/dd/f8/ddf8567dd1b0ab15bc8f6d14661e007a5da32454377c4f6d3da6a22a97bc0773.jpg)
 
 After a day or so of watching drafts, it's always interesting seeing the cards that drift to the tops of most pro's pick orders. Noticeably near the top are a bunch of rare cards—the planeswalkers, of course, as well as cards like [Profane Command](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command) and [Mirror Entity](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity). Uncommons even get the nod, since [Shriekmaw](https://web.archive.org/web/20080215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shriekmaw) is so good. Cards like these change the game immediately, and players respect their power. Also swimming amidst the school of powerful bomb rares is an unlikely candidate. It's not as flashy, it clearly isn't as hard to get, and yet it's every bit as powerful as some of these rares can be.
 

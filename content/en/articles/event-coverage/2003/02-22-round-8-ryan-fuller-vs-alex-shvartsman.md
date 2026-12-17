@@ -46,7 +46,7 @@ render_recovery: []
 ---
 One year ago, one season ago, I covered the feature match involving these two players in this very format- Sealed Deck. That was in Grand Prix-Hong Kong, and involved *Odyssey*-only Sealed deck. Both players met in the round of four, where Fuller had little trouble disposing of Shvartsman with his deck featuring Overrun. Then again, Shvartsman didn’t really stand much of a chance, with his sealed deck shining with bombs such as Zoologist and Bloodcurdler. One can only imagine how poor his card pool was back then.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbos03/959.jpg)
+![](https://i.ormos.uk/f3/28/f328f4be23a068ae3f0a6bc7e400c38f90e1b6e08cafa5c6a8dacea1fe4040a8.jpg)
 
 Now, both players move onto the Sealed Deck involving *Onslaught* and *Legions*. Both players confessed to not having a heck of a lot of experience with *Legions*\- In fact, Fuller’s experience with the new set involves reading and re-reading the spoiler over and over again on the flight over to the United States. Shvartsman is out to try and avenge his loss from Hong Kong.
 

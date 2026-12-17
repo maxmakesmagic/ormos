@@ -620,7 +620,7 @@ The second is that Anton Jonsson, who hates (HATES!) Constructed, remarked this 
 
 *by Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_aruelhat.jpg)*I don't care that he's wearing this just to be ridiculous.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_pizza.jpg)*I'm pretty sure this is what the damned are forced to eat.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_hat2.jpg)*Just don't try to get your hands on his Lucky Charms.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_indhall.jpg)*One of many beautiful sights ignored by today's Pro Tour crowd.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_jsquad.jpg)*This is how cool the Japanese are: Not only are they going to massacre this event, they don't even use chairs.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_spread.jpg)*It took players a while to realize that they could take this food and not get in trouble.*  
+![](https://i.ormos.uk/8b/73/8b73b07898d3e221d14c197c1ad96525ecb1d59e7e6c74df23243bbe0e7deb42.jpg)*I don't care that he's wearing this just to be ridiculous.*![](https://i.ormos.uk/3b/73/3b731d938d948e3018acf334028858346d66a815265a18c72f21386d0fc5341a.jpg)*I'm pretty sure this is what the damned are forced to eat.*![](https://i.ormos.uk/c8/c4/c8c4c178db7f9748900f414865c618775a7748f551e91f041512dc68d85e575a.jpg)*Just don't try to get your hands on his Lucky Charms.*![](https://i.ormos.uk/bb/a6/bba6cb1beb1c4ecae74bcdaebf2b61068af6efa0af85608bac7eff78df9c8383.jpg)*One of many beautiful sights ignored by today's Pro Tour crowd.*![](https://i.ormos.uk/e1/a0/e1a03b1682800285c0f00385901d37ca305418ccfab750742e26b32e9642fa9b.jpg)*This is how cool the Japanese are: Not only are they going to massacre this event, they don't even use chairs.*![](https://i.ormos.uk/5a/93/5a93da5d679c9a3282e4fb7d1fe05087a3151e9f51a738b02b4ef23987dd06b7.jpg)*It took players a while to realize that they could take this food and not get in trouble.*  
 
 ## Friday, May 6: 12:17 pm - This Ain't Your Grampa's Webcast
 
@@ -642,7 +642,7 @@ All the information is [here](https://web.archive.org/web/20050507000000/http://
 
 ### First Cash
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_koska.jpg)*Adam Koska earned $100 the easy way.*
+![](https://i.ormos.uk/16/7c/167c139aad4b8ce2b9887df5efbef28e62b357602ceb94540f7ef2e2abc0e3fc.jpg)*Adam Koska earned $100 the easy way.*
 
 The first player to pick up a $100 match win was Adam Koska of the Czech Republic. He didn't even have to break a sweat: The odd number of people gave him the bye, and consequently, the cash. How very lucky.
 
@@ -662,7 +662,7 @@ It's hard not to make a big deal out of [Umezawa's Jitte](https://web.archive.or
 
 Which of the following cards are being played this weekend?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_lotsocards.jpg)
+![](https://i.ormos.uk/dc/47/dc47b57188fa6e5da55b4ab196e1ddf453cf6c172115e5450c4d195854a79b36.jpg)
 
 Answer:
 
@@ -676,7 +676,7 @@ All of them. Every last Man-Jack of them. There are some interesting stories beh
 
 In the fight between Shu Komuro and Canada's Jeff "Ffej Ffejerson" Cunningham, Komuro and his Hana-Control deck busted a 2-0 cap directly in Cunningham's heart. His White-Green control failed to serve up the necessary goodies.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_aten1.jpg)*Aten bested Gomersall in a battle of Invitationalists.*
+![](https://i.ormos.uk/70/dc/70dc939a6efc58ee5e6353057b2b39d15364ee4f4199b07860dca2d3e5d546e8.jpg)*Aten bested Gomersall in a battle of Invitationalists.*
 
 In a clash of the soon-to-be Invitationalists, curmudgeon Tim Aten dispatched the universally beloved Sam Gomersall 2-1. [Hana Kami](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) recursion took down the first game, Game 2 went to Gomersall off a blunder of Aten's, and when Gomersall refused to draw spells in the third game, his fate was sealed.
 
@@ -690,7 +690,7 @@ The match between Gabe Walls's Hana-Control deck and Craig Krempels's Snakes wen
 
 Triple Elimination isn't all six-round days and lunch breaks. The downside is that players start dropping early and don't stop until it's over. It's that much worse for the bunch out after round three, because they didn't even score any skins money. Here are some unlucky notables:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_suicide.jpg)*The back tables were full of elimination matches by mid-afternoon.*
+![](https://i.ormos.uk/ee/73/ee73bab5020b09efbda760623d400609a25d8658629bef15f35c7dc081f76b0a.jpg)*The back tables were full of elimination matches by mid-afternoon.*
 
 Wilco Pinkster, Grand Prix-Paris Champion
 
@@ -712,7 +712,7 @@ Thirty-two others join them going home empty-handed. Stefan Heumann and David Ga
 
 *by Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_buddebye.jpg)*The German Juggernaut had plenty of time to chat during Round 4.*
+![](https://i.ormos.uk/74/58/7458cbb5ec3f7a92b330c8e2393fb7f635461866fd0f606ae75fc3310b4dd137.jpg)*The German Juggernaut had plenty of time to chat during Round 4.*
 
 No, no, it's not what you think. This isn't another story about how the German Juggernaut has lost a step. In fact, Kai started this tournament 3-0. It's just that, with every match worth cash, Wizards is handing out byes to the highest-ranked players, not the lowest. So now Kai's 4-0 and feeling fine. Conspiracy theorists, begin your manifestos.
 
@@ -757,7 +757,7 @@ Justin Gary's Multicolor Snakes took down Ryo Ogura's Big Monster Jumble 2-0.
 
 Tsuyoshi Fujita's Big Blue-Green took care of Pierre Canali's Sway the Stars in decisive 2-0 fashion. The first game, Canali Swayed into nothing, and then found himself with just three [Final *Judgment*](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)s against Fujita's four dragons. The second game ended when Fujita dropped a pair of [Mindblaze](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindblaze)s on his head.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_remieback.jpg)*Jeroen Remie couldn't escape the back tables and inevitable elimination.*
+![](https://i.ormos.uk/8a/f6/8af66ce2390be3705faf1d836b869cfe0d727c9aa2fb5b6c5c80918e73b22c05.jpg)*Jeroen Remie couldn't escape the back tables and inevitable elimination.*
 
 Even more revolting was the way Oliver Oks took down Gerard Fabiano's green-white control. Down a game and with his back to the wall, facing a board of Meloku, [Myojin of Seeing Winds](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds) and [Myojin of Cleansing Fire](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire), Fabiano was barely holding on, hiding behind a Yosei and a [Genju of the Cedars](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Cedars). He ripped a Top and traded it for a second Yosei. He swung and played the second, aiming to lock Oks for two turns. Instead, Oks let both die, stacked their triggers, and showed Fabiano a [Time Stop](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stop). It was sickening.
 
@@ -781,7 +781,7 @@ Gabe Walls lost his feature match against Masahiko Morita when he couldn't stop 
 
 Across the way, Jelger Wiegersma was getting the bum's rush from a resurgent Kai Budde. Said Wiegersma: "He just crushed me. His deck is really good against the control decks."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_british.jpg)*The British? Fighting? In Philadelphia? What is this, 1776?*
+![](https://i.ormos.uk/6d/4b/6d4b6c3e75b89359def622c62af2f35c2cd3620d1018af7033ecd396d384d3dd.jpg)*The British? Fighting? In Philadelphia? What is this, 1776?*
 
 Lastly there was the so-called "Battle for Britain": John Ormerod (apparently back from the dead) against Craig Jones. They were both with black-green control decks, except Ormerod had white for Wrath effects, and Jones had Hana-Kami tricks. Both agreed it was too close a match to predict.
 
@@ -825,7 +825,7 @@ Raphael Levy
 
 This round, the Pit was filled with elimination matches. Winners would get to come back in the morning, losers would be turned into spectators.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/b_ishida_saito.jpg)*After Round 6, one of these players would be done for the tournament.*
+![](https://i.ormos.uk/ae/66/ae66d2cd16be9a83f9852d170045d1d8afd84aeb266fa630ca935e4ca551d75c.jpg)*After Round 6, one of these players would be done for the tournament.*
 
 In the all-Japan feature of mastermind Itaru Ishida versus Tomoharu Saito, Ishida emerged the victor in two quick games. Game 1 went his way despite Saito setting up an enormous turn with [Heartbeat of Spring](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring) and [Myojin of Seeing Winds](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds). Ishida didn't even blink. He forced the Myojin activation with [Final *Judgment*](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment), and then dropped [Myojin of Night's Reach](https://web.archive.org/web/20050507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Night%27s+Reach) to leave Saito empty-handed.
 

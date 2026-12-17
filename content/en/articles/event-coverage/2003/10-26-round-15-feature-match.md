@@ -44,7 +44,7 @@ archive_source:
   sha256: 8e77afa736bbea5420b6627b84cec0d4883bba779a279b480452b24176b613d6
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a853.jpg)
+![](https://i.ormos.uk/1f/58/1f58471c230f6661dbdfb0e8a5a2b0f979ed74f248fce849a98a20449fd22bf1.jpg)
 
 Jelger is a well-known pro player from the Netherlands with a Pro Tour top 8 and multiple Grand Prix top 8s. He also told me that he is especially proud of his 4-8 record in Masters series. Lionel is a relatively unknown player from France who is hoping to make his breakthrough here. Only the winner of this match will make top 8. For Lionel there is also qualification for PT Amsterdam at stake.
 
@@ -54,7 +54,7 @@ Lionel won the die roll and decided to play first, but Jelger had the first play
 
 Unfortunately Jelger was able to save his [Skyhunter Cub](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) with Predators Strike. Lionel had some gas left after the Wrath: [Mirror Golem](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem), [Soldier Replica](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica), and [Skyhunter Cub](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub). Jelger had an [Arrest](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) for the [Mirror Golem](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem), and topdecked [Leonin Scimitar](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar) which turned his [Skyhunter Cub](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) into a 4/4 flyer. Lionel couldn't find a flyer, removal card, or equipment for his own [Skyhunter Cub](https://web.archive.org/web/20031026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) and had to concede.
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a854.jpg)Jelger 1 – Lionel 0
+![](https://i.ormos.uk/43/8b/438b40ff8e541cbc17d68cb050f58dcc3f4b35941168384c7b38eb06cf74178d.jpg)Jelger 1 – Lionel 0
 
 ### Game 2
 
@@ -65,7 +65,7 @@ Lionel: "Taking a mulligan makes people lucky"
 
 Jelger 1 – Lionel 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gplyo03/a855.jpg)
+![](https://i.ormos.uk/60/03/60037511df2cd128c8bd1a23761db155eda28ef4015428f7c9c44b9a292b964b.jpg)
 
 Playing only one last game for a top 8 slot and lots of money made both players uncomfortable, so they agreed on a 20 percent money split.
 

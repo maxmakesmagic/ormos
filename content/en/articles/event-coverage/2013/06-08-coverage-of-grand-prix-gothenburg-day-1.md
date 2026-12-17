@@ -596,7 +596,7 @@ For a first glimpse at what succesful Sealed Decks look like in the new *Dragon'
 
 Later in the day, we'll reveal both the identity of the player and the 40 cards of his main deck. How close can you get to his 40? Do you pick the same colors, go for the same rares, line up the same creatures, choose the same spells? Test your Sealed Deck building skill against one of the best players of the game now!
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20151011090403/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13a)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20151011090403/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13a)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20151011090403/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13a)
 
@@ -614,7 +614,7 @@ Below, we provide one of the Sealed pools that an unnamed pro had to work with t
 
 For now, we keep our pro's final deck a secret so as to not spoil your fun; and we keep our pro's identity secret so as to not spoil his/her fun. (There's free wireless internet at the tournament site, after all.)
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20151011104842/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13b)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20151011104842/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13b)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20151011104842/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13b)
 
@@ -1277,7 +1277,7 @@ We've decided to things a little differently at this Grand Prix. We're not going
 
 ### Fredrik Persson's Sealed Pool:
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20151011124454/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c1)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20151011124454/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c1)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20151011124454/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c1)
 
@@ -1285,7 +1285,7 @@ We've decided to things a little differently at this Grand Prix. We're not going
 
 ### Thoralf Severin's Sealed Pool:
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20151011124438/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c2)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20151011124438/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c2)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20151011124438/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c2)
 
@@ -1293,7 +1293,7 @@ We've decided to things a little differently at this Grand Prix. We're not going
 
 ### Jan van der Vegt's Sealed Pool:
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20151011094831/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c3)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20151011094831/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c3)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20151011094831/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gpgot13c3)
 

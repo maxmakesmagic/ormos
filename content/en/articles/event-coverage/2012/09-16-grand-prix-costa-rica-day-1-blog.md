@@ -159,7 +159,7 @@ One of the most informative things we can do during a Sealed Deck Grand Prix is 
 
 For reference, here is the Sealed pool for Grand Prix Costa Rica:
 
-[![](https://media.magic.wizards.com/image_legacy_migration//magic/sealeddeckbuilder/assets/Frontloader-Preview.jpg)](https://web.archive.org/web/20120916000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gp%20Costa%20Rica%202012)
+[![](https://i.ormos.uk/db/7b/db7b346a572f6abfc2124de8bcbe450278987ac01aa223721834f0c302fbebd3.jpg)](https://web.archive.org/web/20120916000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gp%20Costa%20Rica%202012)
 
 [![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20120916000000/http://www.wizards.com/magic/sealeddeckbuilder/index.html?draftid=gp%20Costa%20Rica%202012)
 

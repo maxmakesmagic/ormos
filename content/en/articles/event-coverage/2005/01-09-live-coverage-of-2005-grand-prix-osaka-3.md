@@ -54,11 +54,11 @@ render_recovery: []
 
 ## Sunday, January 9: 9:33 am - The Dial Goes to 15?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/b14.jpg)*The Styling Valkyries*
+![](https://i.ormos.uk/89/45/89450dce3a5d707d6187ec980792ffb75746f8350d8218527a246aa00429f42d.jpg)*The Styling Valkyries*
 
 Friday night's dinner was Korean Barbecue, which apparently stay open until whenever, but Saturday we switched it up and went with Pub food. Peppered pork, tuna and beef tartar, salad with corn flake croutons, random pickled stuff - one of the nice parts about Japanese pub food is the variety of textures and tastes you get to sample in just one sitting. Anyway, the point of this story (if there is one) is not the food, but the beverages! Last time I was in Japan, Ron Foster introduced me to wonderful sake. Sake is the only wine I've seen that comes with a rating scale that defines how dry the taste is, and the higher the number, the more Saharan the sake. At Yoko, I discovered that like a deodorant commercial, drier equals better. When we were perusing the menu, Ron exclaimed "Oh my God. 15! I didn't know they made a fifteen. We have to try this!" So we did - many times - and it was glorious. The taste was like the memory of a sweet kiss you had a couple of hours ago. Oh, and the best part about enjoying an evening of dinner and sake? No hangover in the morning.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/b13.jpg)*Guess which one is Eli*
+![](https://i.ormos.uk/9d/ef/9def326b7719cf4e426eb6f91f13b87e88aea679afdae56e9290448677bf18c2.jpg)*Guess which one is Eli*
 
 The picture that you see here is Tokyo female team The Valkyries, who didn't make Day 2, but who did make the best fashion statement of the tournament. I didn't talk about it much in Chicago because Kate Stavola threatened to do me grievous bodily harm if I played it up, but there were two teams featuring women that finished in the money there. Kate's team DoomBot finished in 9th place, and He's Not Our Dad, a team made up of edt, Star Wars Kid (Chris McDaniel), and Alana Burman ended Sunday in 7th. Going into today's action, Ai Shimoji's team Triple Mulligan was leading the standings, meaning there's a good chance that she and her team will at least make money, and possibly finish in the Top 4. This lends itself to the observation that not only are girls playing Magic, but they are also winning, and taking home a lot of money in the process. I hope this trend continues, because if it does, Friday Night Magic will be the destination of dates everywhere, women will be winning Pro Tours, and the world as we know it will be a much better place. Seriously guys - teach your wife or your girlfriend the game - it's quite possible that she's better than you.
 
@@ -72,7 +72,7 @@ Seat A: Itaru Ishida vs. Ai Shimoji
  Seat B: Tsuyoshi Ikeda vs. Ryuichi Arita  
  Seat C: Jin Okamoto vs. Takashi Akiyama
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/b9.jpg)*Easy on the Ai's*
+![](https://i.ormos.uk/70/f6/70f60d2b3db97ad2e4692826cf25e3403865cf8b0100a594a5ce33c8f5418331.jpg)*Easy on the Ai's*
 
 Itaru Ishida is widely regarded as a Team Limited genius, and he has two Team Masters finals and a second place finish at Pro Tour: Seattle to back up that perception. Under his direction his team, the latest version of shopfireball.com, has been known to run circles around opponents at the Rochester draft tables, and they'll need to if he's going to guide them to another Premiere event Top 4 finish. Across the table from him sits the lovely Ai Shimoji, girlfriend of Pro Tour Seattle and Columbus Top 8 member Ryuichi Arita. When Arita found out that one of his teammates from Seattle needed to work this weekend, he and Ichiro Shimura chose to split for this event, allowing Arita to play with Ai and Yokohama Top 8 member Takashi Akiyama.
 
@@ -86,7 +86,7 @@ Turn 1 [Hankyu](https://web.archive.org/web/20050109000000/https://gatherer.wiza
 
 About this time, Ryuichi reported that he had won his first game in seat B, while Akiyama dropped game 1 against Okamoto down in seat C
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/B10.jpg)*A very confident Ishida*
+![](https://i.ormos.uk/35/4e/354e464d2f9662c3e5944cf705ac0dc10600abc168e2871e7b2da3532c011d0f.jpg)*A very confident Ishida*
 
 [Earthshaker](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker) traded with Scuttles, [Wicked Akuba](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wicked+Akuba) took down a blocking Keiga with help from [Strength of Cedars](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Cedars), but Ishida made like Steinbrenner and offered him a raise in pay to come work for his side. Ai forgot that she still controlled Tenza (it was currently equipping Ishida's Akuba), forcing her to take a couple of extra points of damage in the next two of turns before Ishida officially ended things by casting [Soratami Savant](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Savant) with twelve land on the table, ensuring that Ai would never be able to cast anything ever again.
 

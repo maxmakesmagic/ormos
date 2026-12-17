@@ -142,7 +142,7 @@ Fifteen players are here in the main event today thanks to rattling off five str
 
 **Grinder 10** - Guess what won grinder 10 for whom? *Who* was Eduardo Saraiva. *What* was [Splinter Twin](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) again.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/branat11/splintersmountains.jpg)
+![](https://i.ormos.uk/ea/23/ea231fb0faeed3ce2ae4deb735cfae0f27573ce8448e60a1846782471b717715.jpg)
 
 **Grinder 11** - Three to go, and here's the first appearance of [Valakut](https://web.archive.org/web/20110917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190400). With time running out, Tarciso Costa made his way into Nationals.
 

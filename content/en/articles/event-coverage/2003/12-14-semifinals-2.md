@@ -77,7 +77,7 @@ Peter comes back hard with a [Seat of the Synod](https://web.archive.org/web/200
 
 ### Game 2
 
-![Shadowmage Infiltrator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadowmage+Infiltrator)
+![Shadowmage Infiltrator](https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg)
 
 Ben played first and mulliganed to six. Peter then mulliganed as well, and kept his six.
 

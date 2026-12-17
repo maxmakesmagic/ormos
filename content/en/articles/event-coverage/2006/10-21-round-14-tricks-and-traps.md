@@ -48,7 +48,7 @@ We're nearing the end of the road now. Both of these players are in spitting dis
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Round14_Kitamaya.jpg)*Kitamaya Maseya has a rough start.*
+![](https://i.ormos.uk/86/0e/860ee94c3304be653f9eab226bbb12197011070649bb2f580acdf6a70eb46d42.jpg)*Kitamaya Maseya has a rough start.*
 
 Things started about as badly as they could for Kitamaya, as he mulliganed to a back-breaking four cards on the play. Despite the turn-zero Fugue, Kitamaya actually put up a fight with sequential morphs ([Soul Collector](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Collector) and [Fortune Thief](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune+Thief)). Unfortunately for Kitamaya, Kenji's draw was excellent. Looter *il*-Kor, [Crookclaw Transmuter](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crookclaw+Transmuter), and Stromcloud Djinn put Kenji squarely in the driver's seat. Too soon, Kitamaya was forced to rely on his Ali From Cairo clone, praying his opponent's black-blue deck couldn't find an answer to a 0/1 red creature. After Kitamaya tapped out to play [Pardic Dragon](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pardic+Dragon), Kenji killed Kitamaya in style, with [Ixidron](https://web.archive.org/web/20061021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron) giving him a morph-swarm kill. Whatever does the job!
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 95a9b85d411691d9033d77bcef5d4da351d0bb6ede7ceb6cb80a86fcc13bab80
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm7_1.jpg)
+![](https://i.ormos.uk/85/1a/851aea32c71c2978ab6e114ec9e92b84250565eedcfa9dcfea2055f64f9d4826.jpg)
 
 With both players on 5-1-1 and both needing a win to advance to day two, this promised to be an adrenaline-pumping, jaw-dropping action-fest between these two British superstars. Craig Stevenson of team Leeds is a frequent Pro-Tour attendee, and top-eighted *Odyssey* Block Constructed GP London last year. Simon Marshall-Unit is a rising English contender with a good record in a several previous events, and is looking to punch through to day two and make a name for himself at a major international event.
 
@@ -104,7 +104,7 @@ Craig shot Simon and untapped, in deeper... trouble than a potholer who'd tunnel
 
 Sadly Simon had not forgotten how to operate his Skeleton shard and used it to retrieve the [Lodestone Myr](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) from the bin. Simon replayed it. Craig used a [Looming Hoverguard](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard) to return the [Lodestone Myr](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) to the top of Simon's library this time, making the situation look a little less hopeless for our Northern Hero.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm7_2.jpg)
+![](https://i.ormos.uk/f6/1c/f61cdef5229244ffcb88beba9b3c59fd74378d4c601d7687d9ac5bd5b7dbc42a.jpg)
 
 Simon attempted to put [Leonin Bola](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola) onto the [Arcbound Worker](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker), but Craig had an Echoing decay as a response!!! The cheeky scouseboy was all out of tricks, but it's never wise to discount the top of this man's deck! He untapped, drew, swung in with a looming hoverguard reducing Simon to 7, and declared "Searing Flesh!"
 

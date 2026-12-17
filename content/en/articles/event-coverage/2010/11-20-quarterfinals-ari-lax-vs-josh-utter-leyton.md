@@ -46,7 +46,7 @@ render_recovery: []
 ---
 A young up and comer, Ari Lax found himself sitting once again on the Grand Prix Sunday stage. Across the table from him in the Quarterfinals? The seasoned veteran Josh "Wrapter" Utter-Leyton of [Channel](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)[Fireball](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball).com. A testing partner of big names like Brad Nelson, Conley Woods, and Luis Scott-Vargas, Josh was definitely one of the fiercest competitors in the Top 8.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qfarilax.jpg)
+![](https://i.ormos.uk/07/de/07de38a9d562b00778c6a2b182e89ffa979cf929fa68b610e053c3bf1e428af2.jpg)
 
 *Ari Lax*
 
@@ -58,7 +58,7 @@ Ari Lax 1, Josh Utter-Leyton 0
 
 The second game started out a bit better for Josh who opened on a second-turn [Glint Hawk Idol](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol). A [Strider Harness](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strider+Harness) and [Chrome Steed](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) gave him metalcraft and a 4/4, but Ari was right behind. He used [Gold Myr](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) to accelerate out a [Molder Beast](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Beast), casting [Vulshok Replica](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Replica) and [Panic Spellbomb](https://web.archive.org/web/20101120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panic+Spellbomb) in the meanwhile.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpnas10/qfutterleyton.jpg)
+![](https://i.ormos.uk/56/67/56670ecfe9fe79fe7dfe2d9d2920bbfb79ce0ba57def221c33449108cdaa2efb.jpg)
 
 *Josh Utter-Leyton*
 

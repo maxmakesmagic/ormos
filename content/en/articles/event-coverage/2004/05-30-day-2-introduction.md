@@ -44,7 +44,7 @@ archive_source:
   sha256: e254887af1a2a92780dfc79e002e82d66cd21a3c12622ffd966506560b920aa9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/day0.jpg)
+![](https://i.ormos.uk/fe/d1/fed119185539ac8d0d416d733728b025bbb848ba3b3f99801573bd3a69d59824.jpg)
 
 Welcome to Day two of Grand Prix Brussels. 734 players showed up to play yesterday and after a day of carnage there are now only 64 remaining. Six rounds will be played today followed by a top 8 knockout to decide the champion of GP Brussels.
 

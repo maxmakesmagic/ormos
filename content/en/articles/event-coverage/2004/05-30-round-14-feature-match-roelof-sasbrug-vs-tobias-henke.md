@@ -44,7 +44,7 @@ archive_source:
   sha256: 99b7b463b73c06e60ce711c6c99db36b01350e5e21b2e273bd6a6425e1d74317
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm18_1.jpg)
+![](https://i.ormos.uk/2f/2b/2f2b388d7e288dcb9cbef8e95633b7e623dfe3fb7b71e310105739fe213530cc.jpg)
 
 After 13 rounds and not much sleep both players need one more win in order to make their first lifetime top 8. Tobias is playing the German affinity deck and Roelof plays Goblins.
 
@@ -65,7 +65,7 @@ Roelof keeps but once again Tobias takes a trip to Paris, twice this time.
 
 Yet again Tobias' first 7 cards are not quite what he was hoping for but he decides to take the gamble.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/fm18_2.jpg)
+![](https://i.ormos.uk/30/13/30137a5753e1bbf637318b51a7623ca652db4b549f195dd27a78e31322e5da2a.jpg)
 
 Although Tobias' draws are good Roelof seems to have all the answers in the beginning of the game: both Arbound Ravagers die and after having dealt with that Roelof lays down 2 Sharpshooters.
 

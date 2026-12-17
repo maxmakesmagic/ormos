@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Unlucky Rocco Palumbo. One turn from being Top 8 on the previous round, he has to face his worst match up as Luca Cialini and his blue Green deck stand in front of him on this last round's feature match.
 
-![Rude Awakening](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rude+Awakening)
+![Rude Awakening](https://i.ormos.uk/06/40/064030e9dd249c7ee3535d47c50c02072ab4642267e82cb09ddf6c83477d5aa6.jpg)
 
 Luca wins the dice roll and this is unbelievably strong with 3 [Condescend](https://web.archive.org/web/20040912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend) in opening hand. While the first one finds Talisman of impulse, he chooses to play Ascetic Troll on turn four to put some pressure on Rocco.
 

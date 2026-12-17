@@ -66,7 +66,7 @@ Maher 1 – Gomersall 0
 
 “That was quite a game, considering double-mulligan, on the play.” – Bob Maher, Jr.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpdet03/a974.jpg)
+![](https://i.ormos.uk/ba/65/ba65a5c77f18542a44093b62c69e795f30da1fb22b14c0d377aa4d80a707d162.jpg)
 
 Maher played an early Lightning Rift, quickly Wiped Clean by Gomersall. Both players started to accumulate mana, plainscycling their Eternal Dragons. Maher played another Rift. Before things could get too crazy, Gomersall came down with Withered Wretch to remove Maher’s from the game. It swung in, but Temple of the False God gave Maher plenty of mana to cycle Decree of Justice, make three soldiers, and shoot down the Wretch. The men hit, and Maher gave it back to Gomersall.
 

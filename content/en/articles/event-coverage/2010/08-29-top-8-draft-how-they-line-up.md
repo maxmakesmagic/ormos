@@ -44,7 +44,7 @@ archive_source:
   sha256: 442c99fb35d5a2572f062f4ce9c2407debf1f266782ec8ed9ef20960980d88a2
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/t8dgrp.jpg)
+![](https://i.ormos.uk/44/99/4499b8ff585bb4149bf6225908390b412f85e664edbeb33c449585c0e04c61b6.jpg)
 
 With a Top 8 draft pod that comprised so many top players it was hard to know where to look - the champion could so easily come from any quarter; from seasoned pros like Sam Black to Swedish hope Kenny Oberg, to a wildcard like Markku Rikkola who is by his own admission playing the best *Magic* of his life. With such an unpredictable Top8 we thought that rather than follow a single drafter we would to take a step back and track all eight of your contenders as they entered the starting gates.
 
@@ -64,7 +64,7 @@ Quarter Final Two: Nikolai Herzog vs. Kenny Oberg
 
 In Three Words: "Really really aggressive"
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gpgot10/t8doberg.jpg"></div>&#10;&#10;			<div><i>With a strong Red/Green deck under him was Kenny Oberg destined to pick up the trophy?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e6/d0/e6d068c7b612b54203d44c3541146a17f5f8d7a201d9088b489e9e64fc99ee1d.jpg"></div>&#10;&#10;			<div><i>With a strong Red/Green deck under him was Kenny Oberg destined to pick up the trophy?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 **Kenny Oberg** was initially unsure about his deck, but once he'd finished the build he decided that it was very similar to the decks he'd made earlier in the day so he was pretty happy. Also in red/green his quarterfinal against Herzog would be decided by pure muscle power.
 

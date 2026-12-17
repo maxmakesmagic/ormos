@@ -74,7 +74,7 @@ Kuroda 1, Komuro 1
 
 As both players considered their sideboard options and shuffled up for Game 3, there was a noticeable change in the atmosphere of the match. The beating Shu had just delivered to Kuroda had clearly given him more confidence, as well it should have. Perhaps Kuroda was human after all? Perhaps he *could* be beat here in his lair?
 
-![Nezumi Graverobber](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
+![Nezumi Graverobber](https://i.ormos.uk/5c/cf/5ccfee0b1a2b70b8b013de8f0cb3172559a23be00364299a629d3e3b523e0e79.jpg)
 
 The change wasn't just Shu, however. The genial Kuroda was gone, replaced by the remorseless machine of destruction that had dismantled Anton Jonnson the round before. That famous stare was back, and it was leveled squarely on his opponent, who surely had noticed the transformation. A turn-two Graverobber wasn't just put into play, it was snapped into play, loudly, a clear statement of dominance. Stuck with a handful of removal that couldn't kill anything on the table, spells that he couldn't afford to put in his graveyard, and no current way to kill the Graverobber, the situation was bad indeed for Shu.
 

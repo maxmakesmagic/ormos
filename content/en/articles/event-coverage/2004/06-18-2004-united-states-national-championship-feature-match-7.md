@@ -44,7 +44,7 @@ archive_source:
   sha256: 08498d7a557a8c27851583f412ba2d72383ab17a1ba32f8568c485fb14195fb5
 render_recovery: []
 ---
-![Tom Guevin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm3_1.jpg)
+![Tom Guevin](https://i.ormos.uk/35/33/3533f29eb84ade188d77fcb58fa2c70b5c4ebb9ac28011451180c1cdeddb6508.jpg)
 
 Jordan Berkowitz and Tom Guevin are two of the more "colorful" players on the Pro Tour currently. They were once teammates as part of the YMG conglomerate, but it seems that relationship is at least temporarily over.
 
@@ -102,7 +102,7 @@ Tom Guevin 1 - Jordan Berkowitz 1
 
 They were mostly silent before the final game, except for a musing from Tom, "So who do you think they were referring to with the unsporting conduct announcement this morning, you or me?" At the beginning of the day, Head Judge Mike Guptil had announced that the judges would not be tolerating any unsportsmanlike behavior.
 
-![Jordan Berkowitz](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat04/fm3_2.jpg)
+![Jordan Berkowitz](https://i.ormos.uk/c6/d2/c6d265513c1a28ba7bec5d9106cc8941e9144d68dc4b14fd3bf1761907a22b33.jpg)
 
 Tom shipped his hand back for a new six, but found only one [Forest](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest). Down to five he went. He started with [Forest](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) and Birds, and had [Vine Trellis](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) the next turn, which seemed like an auspicious start. Unfortunately he spent the next five or six turns drawing nothing but lands and mana producers. Berkowitz developed his board, drawing cards with Clamp and eventually finding two Disciples. Two [Shrapnel Blast](https://web.archive.org/web/20040618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)s finished the match.
 

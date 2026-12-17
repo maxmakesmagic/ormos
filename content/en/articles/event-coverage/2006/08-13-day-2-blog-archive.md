@@ -113,7 +113,7 @@ After the draft, he commented: "I should have taken black. I didn't, I was too a
 
 Pack 2, Harald opened [Deepfire Elemental](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deepfire+Elemental), [Squall Drifter](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Drifter), [Greater Stone Spirit](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Stone+Spirit), Phyrexian etchings and [Ronom Hulk](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Hulk), taking the Elemental with a mighty shake of his head. Pick two, [Goblin Rimerunner](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rimerunner) over [Darien, King of Kjeldor](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darien%2C+King+of+Kjeldor), [Gutless Ghoul](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutless+Ghoul), [Drelnoch](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drelnoch), [Snow-Covered Plains](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Plains) and [Tresserhorn Skyknight](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tresserhorn+Skyknight). Another Etchings was in pack three, where Harald took [Skred](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred) #3 over [Phobian Phantasm](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phobian+Phantasm). The rest of pack two was unspectacular, although both black and blue were pretty much open. Harald passed a [Chill to the Bone](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill+to+the+Bone) fifth, pick eight featured [Chill to the Bone](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill+to+the+Bone), [Deathmark](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), [Zombie Musher](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher), [Ronom Serpent](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Serpent) and [Diamond Faerie](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diamond+Faerie) (Harald took the Chill).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/stein.jpg)*The plan didn't work the way he wanted, as Harald Stein let the Black slide past.*
+![](https://i.ormos.uk/17/5f/175f068862c4d955c62cc6d4ef8222b41e83275c3d851d33a885283544a2607a.jpg)*The plan didn't work the way he wanted, as Harald Stein let the Black slide past.*
 
 He got two more [Kjeldoran Outrider](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider)s, two more [Goblin Rimerunner](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rimerunner)s, a fifth-pick [Snow-Covered Mountain](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Mountain) and a [Greater Stone Spirit](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Stone+Spirit) for his deck. Of note was the pack with [Dark Depths](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) and [Ronom Serpent](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronom+Serpent), both of which made it around the table. Harald had to decide in pick 12 which one to take and chose the Serpent.
 
@@ -129,7 +129,7 @@ Harald was not really content, although he did have the six Rimerunners, which h
 
 Language shouldn't be a problem at a National championship. But since you can play where you live, make sure that you at least understand some of it. Amiel Tenenbaum, a Frenchman living in Germany, was not too happy when he realized that today's *Coldsnap* draft would be a "Kälteeinbruch" draft, played with German cards. Amiel hadn't drafted *Coldsnap* before and didn't know just what the cards exactly did. Yesterday evening, he was looking to the judges for help. But what should they do? Give English boosters to his draft table while everybody else was drafting German cards? That wasn't going to happen.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/amiel.jpg)*Frenchman Amiel Tenenbaum and the helpful translation guide.*
+![](https://i.ormos.uk/f7/92/f7926f389c390c39cbbf6d48467e5f2deacdd106e39ed0b788345ee67291d96d.jpg)*Frenchman Amiel Tenenbaum and the helpful translation guide.*
 
 I took pity on Amiel and handed him my *Coldsnap* player's guide from the Fat Pack, which has a picture of every card in English. Amiel sat down yesterday evening and took a good look at the cards, and had the guide ready while playing the *Coldsnap* rounds this morning. "Without it, I wouldn't have been able to understand my first pick", Amiel said, "but I would have picked it anyway: It has lots of text, so it must be good, right?" The card he was talking about was the blocker-switching, already confusing [Balduvian Warlord](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Warlord), or rather the Balduvianischer Kriegsfürst.
 
@@ -139,7 +139,7 @@ Headjudge Philipp Schulz had allowed Amiel that guide: "The alternatives would h
 
 ## Saturday, August 12: 1:13 p.m. - Don't look the wrong way
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/headjudge.jpg)*Headjudge Philip Schulz keeps watch over it all.*
+![](https://i.ormos.uk/96/48/9648606635ee8f9ef36df48e6cb80caa0ae41903dec4a47abac90c7ac75c67bb.jpg)*Headjudge Philip Schulz keeps watch over it all.*
 
 Drafting holds many perils. For one player, the icy wastes of Terisiare led to downfall, as he was caught peeking at his neighbor's cards during the *Coldsnap* draft. One of the floor judges caught him peeling and alerted a second judge to verify his observation. Both judges saw the player looking at his next man's cards repeatedly, and that lead to a disqualification from the tournament.
 
@@ -171,7 +171,7 @@ Amiel Tenenbaum 1 - 1 David Brucker
 
 Amiel was on the play with turn three and turn four [Sound the Call](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call)s, David had [Krovikan Scoundrel](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Scoundrel) and [Garza's Assassin](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garza%27s+Assassin). The Assassin took down a token, but Amiel had yet another [Sound the Call](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sound+the+Call) plus a [Boreal Centaur](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur), bringing a potential 11 damage to the the table. David's [Gutless Ghoul](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutless+Ghoul) and [Krovikan Scoundrel](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Scoundrel) looked tiny in comparison.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/brucker.jpg)*David Brucker heard the call and succumbed to its sound.*
+![](https://i.ormos.uk/ec/f2/ecf2c28002a5009d8278da8f92561a5ac38f3c42f251a2fd8f66347a8cab6184.jpg)*David Brucker heard the call and succumbed to its sound.*
 
 Amiel checked out his guide again and thought long and hard. What he was looking for, we don't know, but what he had was a [Thermopod](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermopod) with haste. Two 4/4 Wolves and the 'Pod smashed into the red zone, and David double-blocked one token with both Ghoul and Scoundrel. That took care of one token, and [Chill to the Bone](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chill+to+the+Bone) removed the other one. The lifegain from the Ghoul canceled the [Thermopod](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermopod) damage, and David recovered his Assassin to deal with [Thermopod](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thermopod).
 
@@ -260,7 +260,7 @@ If you want to see Max's deck, look no further: Here it is, mostly tested on MTG
 
 ## Saturday, August 12: 4:55 p.m. - Round 12: Matthias Ludewig vs. Bodo Rösner
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/rosner.jpg)*Bodo Rösner still has a chance...*
+![](https://i.ormos.uk/c8/47/c847904f8ac501797ba82ec07eb32feeeb175f47e5cb3c5c93cf4907daf05701.jpg)*Bodo Rösner still has a chance...*
 
 The two players know each other well, as they come from the same town, Bremen, and live in the same hotel room at this nationals. Bodo has a grand Prix Top 8 from way back to his name, Matthias is the maintainer of a local Magic site for the Bremen region. The two players were on 24 points each, and had to win their last three rounds to be safe in the Top 8.
 
@@ -300,7 +300,7 @@ Matthias Ludewig 1 - 1 Bodo Rösner
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/ludwig.jpg)*... Matthias Ludewig is out of contention.*
+![](https://i.ormos.uk/17/97/17977f94129f4adf26b6a12ca66c06c27411e8a75c5cdae49604ed80069c9a16.jpg)*... Matthias Ludewig is out of contention.*
 
 Matthias decided to play and to mulligan twice. Unfortunately, he knocked over the top of his deck and revealed a Jitte, which earned him a warning for looking at extra cards and a shuffle of his deck by the judge. Matthias would have loved to draw that Jitte to go with his [Kird Ape](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape). But instead, Bodo made a Meloku. Matthias asked if Bodo would want to draw intentionally  
  about an ID at that point to preserve both their chances for Top 8, but Bodo declined. With the win on the table, he didn't want to take any chances, despite knocking his friend out of the Top 8.
@@ -315,7 +315,7 @@ Also, there are more Solar Flare decks on the top tables than I had initially th
 
 ## Saturday, August 12: 5:24 p.m. - Wayne England in his trenches
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/england.jpg)
+![](https://i.ormos.uk/26/85/2685657d602b2de9348643d16bba34827fb35633a1f94b87f71f5207a8e643a1.jpg)
 
 It looks so innocuous, the man just sitting there and moving his pen in gentle strokes across the playmat, bringing to life the pictures that adorn the cards we play with. But it is a taxing occupation: "Sketching is a highly conscious process", explains Wayne England, artist on duty, "it's not like doodling, where you don't actually think." His work so far has mostly not been signing cards. The players had higher expectations.
 
@@ -347,7 +347,7 @@ Thanks, Canada! The extra try at getting a better hand of cards comes closest to
 
 ## Saturday, August 12: 6:15 p.m. - Round 13: Stefan Meewes vs. Maximilian Bracht
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/bracht3.jpg)*Bracht had designed last year's winning deck, with Ninjas, and has the chance to become the next Ninja champion.*
+![](https://i.ormos.uk/80/31/8031aa22ed9c8e615d62cc356ba15b6a233376e5d262ef64d2a7e1588fd9bfae.jpg)*Bracht had designed last year's winning deck, with Ninjas, and has the chance to become the next Ninja champion.*
 
 It was Sea Stompy, piloted by Stefan Meewes, against Erayo-Ninja, built and piloted by Maximilian Bracht. A win would have put Stefan on 30 points and kept his hopes for Top 8 alive, and Bracht was safely in if he won this match, enabling him to get an intentional draw in the last round.
 
@@ -383,7 +383,7 @@ Stefan struck back with [Plaxmanta](https://web.archive.org/web/20060813000000/h
 
 Maximilian went to 15 from an attack that gave Stefan a [Ninja of the Deep Hours](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). Maximilian showed me his hand with Jitte he played, equipped on the unblockable Sophisticate and used to kill Stefan's [Ninja of the Deep Hours](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). Umezawa's forking stick threatened to take Stefan out if he couldn't deal with it soon - but he did have a fork of his own, dismantling Maximilian's pointy stick.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/meewes.jpg)*Plaxmantas are smaller than Higure, and Meewes' chances were ninjitsu'd away.*
+![](https://i.ormos.uk/00/64/006426255d26a55662356f039938c2dc4d1423c1c0aa662ccf905de95d80e56b.jpg)*Plaxmantas are smaller than Higure, and Meewes' chances were ninjitsu'd away.*
 
 With the Jitte gone, Maximilian wanted a new threat and found it in a ninjitsu'd [Higure, the Still Wind](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Higure%2C+the+Still+Wind), who searched out a [Ninja of the Deep Hours](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). "I think you could have won this game", said Bracht, obviously ignoring that the match was still on. Stefan looked on the ropes with 11 life because he had no answer for either the Sophisticate or the Higure. [Vinelasher Kudzu](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu) and Oboro joined together for a 2/2. An all-in attack gave Maximilian a [Ninja of the Deep Hours](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) in play and one in hand because Stefan didn't block anything and went down to 4 life.
 
@@ -397,7 +397,7 @@ That result put Stefan on a 9-4 record and out of the Top 8, and Maximilian to a
 
 ## Saturday, August 12: 6:38 p.m. - The Final Round
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gernat06/thomsen.jpg)*One man, two Biorhythms and three Summer Blooms: Sascha Thomsen is happy with his finish, almost making Top 8.*
+![](https://i.ormos.uk/72/5f/725fde9b71e5275914de0854d059c24a5f2878f322e864692e3d7bdb7869ca28.jpg)*One man, two Biorhythms and three Summer Blooms: Sascha Thomsen is happy with his finish, almost making Top 8.*
 
 Boy, was I wrong about the [Biorhythm](https://web.archive.org/web/20060813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) decks! Sascha Thomsen actually managed to slip under my radar and piloted the deck to a last-round clincher for Top 8. He lost to Tobias Henke with a hand-crafted burn-and-weenie-deck, who now is one of the top 8 players fighting for trips to Paris tomorrow. Henke won the match in quick fashion, just like Amiel Tenenbaum did, who beat Christian Lührs in a Vore versus Sea Stompy match.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm1)
 
   
 [Alexander Hayne  
@@ -64,7 +64,7 @@ vs.
 Brian Kibler  
 (Cube Draft)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3)
 
   
 [Alexander Hayne  
@@ -80,7 +80,7 @@ Both players, however, found themselves in similar situations after losing in th
 
 "I was planning to be ramp in pack 1, but you took all the fatties," Kibler told Juza as they looked at the [Show and Tell](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell) languishing in Kibler's sideboard.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/r2_juza_vs_kibler.jpg)
+![](https://i.ormos.uk/65/09/650982adc34fb563f653ea01efa30d8d2a2f15a705a62ca32d1bdefa2c003dec.jpg)
 
 *Both Martin Juza and Brian Kibler are working with what they got from the Cube Draft, after their initial archetype plans went awry.* 
 
@@ -98,7 +98,7 @@ From there it just went from bad to worse for the Czech superstar.
 
 Kibler, meanwhile, started about as well as he could, ramping [Joraga Treespeaker](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) and following up with a [Llanowar Elves](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and an [Acidic Slime](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Slime) for Juza's [Isolated Chapel](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isolated+Chapel)...all before Juza could even cast a spell.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r2_kibler.jpg)
+![](https://i.ormos.uk/da/2d/da2df1151f384929939d64242c06a644b9b85caa7e828647ac0a5b00f0a156a7.jpg)
 
 *Kibler came out of the gates with a blazing fast start.* 
 
@@ -112,7 +112,7 @@ Juza considered a [Vampiric Tutor](https://web.archive.org/web/20120828000000/ht
 
 That finally forced Juza to pull the trigger on the tutor, searching up a [Dark Ritual](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) to enable the slew of six-drops stuck in his hand, including the [Sphinx of Jwar Isle](https://web.archive.org/web/20120828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Jwar+Isle) he eventually slapped onto the table.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r2_juza.jpg)
+![](https://i.ormos.uk/17/eb/17eb351b2a21e9caf88847a88001fc50b3615544e7540289ae5ee3a1642b0a4d.jpg)
 
 *Juza fights back with a shrouded Sphinx, but he's struggling to keep up.* 
 

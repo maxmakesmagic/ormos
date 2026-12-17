@@ -171,7 +171,7 @@ The first of the returning mechanics, scry, is a perfect thematic fit for the fl
 
  
 
-![Read the Bones](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Bones)![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Read the Bones](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Bones)![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
  
 

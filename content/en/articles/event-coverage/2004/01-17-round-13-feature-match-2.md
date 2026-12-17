@@ -44,7 +44,7 @@ archive_source:
   sha256: 8e5f68cf15f998f42e194174fa057a5a1cc7adc963f9d86c68d4f06f7b3da322
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm25_1.jpg)
+![](https://i.ormos.uk/42/63/4263863e9260a8c47a5e68d2fc88cb2fb032e6cd092723da333c8d9e7edabacd.jpg)
 
 There's been a lot of speculation among players about what record will be needed to make the Top 8. The best guesses have thirty-four points as the mark of safety. That's good news to Sweden's Anton Jonsson, who's sitting pretty on thirty-three with three rounds left to play. Likewise for Cornelissen, who hasn't seen Sunday in a while, and for whom a win would mean a return to greatness.
 
@@ -64,7 +64,7 @@ Cornelissen 1 - Jonsson 0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm25_2.jpg)
+![](https://i.ormos.uk/83/68/83680ca4349777f0f6713abe341dedbb0cb5c8d6b4bc742cd6bd0f67cfe5ab93.jpg)
 
 In a complete reversal of the first game, Cornelissen got to spend the early turns getting free hits with [Tel-Jilad Chosen](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) while Jonsson did nothing but Journey for two lands, then play [Mask of Memory](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+Memory), then [Gilded Lotus](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus). Unfortunately, Cornelissen had no more inexpensive monsters to punish Jonsson's sluggishness. In his hand were [Rustmouth Ogre](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rustmouth+Ogre) and [Malachite Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malachite+Golem).
 
@@ -84,7 +84,7 @@ Cornelissen showed a new strategy for the deciding game. [Electrostatic Bolt](ht
 
 Finally, a forest, and with it [Bottle Gnomes](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes). Jonsson accepted four damage and watched as Cornelissen added [Tel-Jilad Chosen](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen) and [Copper Myr](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr) to the table. Jonsson played a Journey of his own. Cornelissen hit him for six more and dropped [Icy Manipulator](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator), further complicating things for the Swede.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fm25_3.jpg)
+![](https://i.ormos.uk/c6/cb/c6cb5c6307c15a692f0d38961430190b1b91cebc7c150cffbb98bb28531ff230.jpg)
 
 Jonsson smashed it with a [Deconstruct](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct) and dropped [Tel-Jilad Chosen](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen). He needed a little more. Cornelissen brought him to five, losing his Chosen. Jonsson played an Archers and fell to one. Kamiel was running out of gas. He ripped [Malachite Golem](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malachite+Golem) and put it into play. Jonsson frowned. He spilled out Aether Spellbomb and a second Archers, tapping out. He gave it back to Cornelissen.
 

@@ -333,7 +333,7 @@ Today in Florence, thousands of brave souls will exert themselves over twenty si
 
 When you have a one of the most successful players such as Shuuhei Nakamura on a 9-0 record going into Day Two of a Grand Prix, it’s kind of a no-brainer who we should watch draft. The Scars of Mirrodin draft strategies are becoming well established now, after a string of Grand Prix have featured the format, but did Shuuhei retain an edge over the rest of the field?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/shuhei_draft.jpg)
+![](https://i.ormos.uk/ea/96/ea96b269c764325f9eb325c26364dba4239fc3aa0cc2b82ae437a8b6f67c3c6c.jpg)
 
 PACK ONE
 
@@ -483,7 +483,7 @@ With a big sigh of relief, Nakamura took the match - but he knew it had been clo
 
     *by David Sutcliffe*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/orb_crown_sceptre.jpg)
+![](https://i.ormos.uk/4e/69/4e697755cad77630259294eea6587ddb8b503cb4a0f87e3a48eca9895d927606.jpg)
 
 Looking beyond next month’s climactic World Championships in Japan the schedule for 2011 Grand Prix tour [has been announced](/en/articles/feature/2010/10-22-2011-grand-prix-schedule-announced) and one date stands out as having been suddenly given a special significance.
 
@@ -495,7 +495,7 @@ April 29th - Royal Wedding of Prince William to Kate Middleton - London, England
 
 Ah.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/kate_william.jpg)
+![](https://i.ormos.uk/31/16/3116b67dab216005349a167551908f658276b8a06b8d620698a331319901e043.jpg)
 
 At European Grand Prix it has become a tradition that the Friday before an event features something a bit special alongside the usual array of tournaments, Grand Prix Trials, Super FNMs, and other many side events... but this is the first time that Wizards of the Coast has been able to arrange for a royal wedding to be held just a mile away!
 
@@ -516,7 +516,7 @@ So, there you have it. By royal appointment you are hereby invited to the first 
 
 With only two more weeks before the final event of the 2010 pro season, let’s talk to some of the players who will be competing in the World Championships as part of their country’s national team.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_preparing_simon%20bertiou.jpg)
+![](https://i.ormos.uk/50/31/5031b95b350b37522e5fa9f28bf731f269236f918f407fd6cf768141ca56788d.jpg)
 
 Simon Bertiou is the reigning Greek national champion and will be leading his team in Chiba. “That is, if the Greek authorities manage to finally give me a new passport,” he said, talking about one of the troubles a world-travelling Magic player must face. “I think, I should be fine, although I might have to reschedule my flight.”
 
@@ -524,11 +524,11 @@ He did most of his testing on Magic Online with other Greek players. “For Exte
 
 “I think it’s a good choice for a format as wide-open as Extended,” Bertiou went on. “ It’s fast, powerful, and quite flexible. As for Standard, I’m leaning towards Boros. You might be able to tell: I like aggressive decks.”
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_preparing_tobias%20grfensteiner.jpg)
+![](https://i.ormos.uk/a3/5d/a35d50c53eecfed6c587f871b37ae2922e1982ed6d6b7d44e754d5f2722bea8f.jpg)
 
 The runner-up from German Nationals, Tobias Gräfensteiner, had a different story to tell about his preparations. “The fact is, I haven’t played a single game in any of the Constructed formats so far,” he admitted. “And I’m the one of us who’s going to play Legacy.” However, he will be joining Sebastian Thaler and his test group next Friday, then travel to Japan with the others on Sunday. “This leaves about a week of serious testing. That’s the time when you get the most work done, anyway.”
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_preparing_robert%20jurkovic.jpg)
+![](https://i.ormos.uk/29/69/2969603bee4ddae6f07774803c14362cecc9323e2d2079b69a3df33d9c03fc55.jpg)
 
 Robert Jurkovic is on the Slovakian national team and has made similar plans: “I did research and testing on Magic Online, but so far nothing’s set in stone. I’ll be in Japan next week, and that’s when most of the testing is going to take place.” He himself only needs a Standard and an Extended deck. “No Legacy for me,” Jurkovic said with a sigh of relief.
 
@@ -538,7 +538,7 @@ England’s national team member Daniel Gardner is also still doing well in this
 
 So how is this process working so far for him? “I’m more or less settled on blue-white for Standard unless anything else comes up. I just always seem to do well with blue-white. And apparently in Extended, these ramp decks with the hideaway lands are quite good.”
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/blog_preparing_tine%20rus.jpg)
+![](https://i.ormos.uk/00/b5/00b5ac9828fc64bfa1d9169a02b6ef8c598caeec83ddea0c8844923fca2331e0.jpg)
 
 Tine Rus of the Slovenian national team gave a sad little chuckle when asked about his preparation. “This year’s Worlds really has a great set of formats: Standard and especially the new Extended. I only wish I had more time to test, to really get creative. There are so many options! In Standard I currently like Vampires with red, and the blue-red-green control is obviously a strong deck, and I’m sure one could even build a good version of mono-red, but it all depends on the metagame which is really hard to predict,” he praised (and lamented) the diversity of the format. “I’ll probably end up playing some sort of control deck. I usually do that.”
 
@@ -568,7 +568,7 @@ Juza opened with [Myrsmith](https://web.archive.org/web/20101127000000/https://g
 
 Next, Mitamura summoned [Plated Seastrider](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Seastrider) which stopped all of Juza’s combat. And soon after, the Japanese went on the offensive himself with [Lumengrid Drake](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Drake). Juza made another [Myrsmith](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myrsmith), but Mitamura topped that with [Hoard-Smelter Dragon](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoard-Smelter+Dragon). Juza cast [Arrest](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest) on the Dragon, but Mitamura returned it with [Disperse](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disperse) and recast it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd12_martin%20juza.jpg)
+![](https://i.ormos.uk/c6/de/c6de512260f306a7b2b5a91d939425ed072d979330fc49b9233a0804faeea586.jpg)
 
 *Martin Juza*
 
@@ -584,7 +584,7 @@ With the damage Mitamura had taken earlier, the Golem trifecta didn’t take lon
 
 Kazuya Mitamura 1 - 1 Martin Juza
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd12_kazuya%20mitamura.jpg)
+![](https://i.ormos.uk/a6/94/a6941f79e2768e9edb61a9e1e12d035b896c36ab26794eb35b78dc5d36be9fcb.jpg)
 
 *Kazuya Mitamura*
 
@@ -605,27 +605,27 @@ Kazuya Mitamura 1 - 2 Martin Juza
 
 *Players were greeted at the GP by this Mirran artifact, explaining the battle for Mirrodin*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---2.jpg)
+![](https://i.ormos.uk/0f/a6/0fa63b72b86845efca634726f5a18c6e80e9379962554b0215b098a1ec4de17a.jpg)
 
 *Ahead of a long day, the Planeswalker cushions led to many relaxing in the arms of Chandra or Elspeth*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---3.jpg)
+![](https://i.ormos.uk/61/a9/61a935402ea722cebb8bfdf1df6b08b20fe60cb4f8bb80cf58d77ffaed4c0829.jpg)
 
 *Surrounded by the worlds he's created, Magic artist Rob Alexander meets his many fans*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---4.jpg)
+![](https://i.ormos.uk/e4/c2/e4c2b0ba74e14c73594db8bdd6baeef334439a7de75378fb588a0d376cf1b2b8.jpg)
 
 *Or perhaps you'd want to own the original oil art for one of Volkan Braga's pieces?*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---5.jpg)
+![](https://i.ormos.uk/ca/cc/cacc8d38f6ebe4815fdd7ece699f25ba5f365e5e9d9ec68f94777a933123c340.jpg)
 
 *In a lull, the hard work of trading for those final elusive cards could begin*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---6.jpg)
+![](https://i.ormos.uk/6e/bb/6ebb168413b39bb447e76f86bc472609dce167fa8b7dc01cc7d49c63776c9314.jpg)
 
 *And as the first day dragged into the night, the Planeswalker cushions again proved popular*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/photoblog---7.jpg)
+![](https://i.ormos.uk/6e/63/6e635a354ced95bc43c73beb38362a493190daa46726836f3a299368a23dafba.jpg)
 
 *Any table could be used to host a throwdown game*
 
@@ -633,7 +633,7 @@ Kazuya Mitamura 1 - 2 Martin Juza
 
 *Or you could play against one of the gunslinging Pros*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/Photoblog---9.jpg)
+![](https://i.ormos.uk/82/cc/82ccf4ab7f8f2d06803921174e568730219a662968dac9dffaad0197ff166f4a.jpg)
 
 *And finally, how many Magic tournaments have their own ice cream parlor?*
 
@@ -698,7 +698,7 @@ Mario Pascoli 1 - 0 Victor Rubio
 
 Rubio chose to play first, drew his cards, sighed, and mulliganed to six. Another sigh, another mulligan.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd13_victor%20rubio.jpg)
+![](https://i.ormos.uk/5f/7f/5f7fa51d0d49833acfa5173e8a68ba2c4ad68a7107922be969a30ff9ddc803ac.jpg)
 
 *Victor Rubio*
 
@@ -717,7 +717,7 @@ Mario Pascoli 2 - 0 Victor Rubio
 
 Lino Burgold probably can’t wait for 2010 to end - the young German had a smashmouth 2009 and was crowned the Rookie of the Year following two Grand Prix Top8s, including a win at Grand Prix Hanover. His sophomore year on the Pro Tour had been less kind and Burgold had only accrued 10 Pro Points over the course of the season. The final Grand Prix was offering Burgold an opportunity to end on a high note, however, as he was still very much in contention for a Top8 berth here in Florence.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd14_burgold.jpg)
+![](https://i.ormos.uk/a7/95/a795a4d4079edc8030b1aa879ac1c54c2fccf17525b3589cdc4bafccaa96bdfb.jpg)
 
 *Lino Burgold*
 
@@ -733,7 +733,7 @@ Poison decks often thrive on making quick starts, so it seemed unlikely that Rub
 
 Playing a [Cystbearer](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) and leaving two swamps untapped to threaten a [Grasp of Darkness](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) did enough for Rubio to persuade Burgold to step off the gas for a turn. From there the two players traded creatures and removal spells - [Necropede](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropede) and [Twisted Image](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Image) for a [Cystbearer](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer), [Grasp of Darkness](https://web.archive.org/web/20101127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness) for the Berzerkers, and the board was clear.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/fm_rd14_rubio.jpg)
+![](https://i.ormos.uk/9e/1c/9e1c86caff02d20db5b729e9572e0b452973d3be6e7603388aa8a2b3fa17117a.jpg)
 
 *Victor Rubio*
 
@@ -796,7 +796,7 @@ We expected this result, and the two players who could afford to ID do so - both
 
 A little more surprising. This is fine for Jorg Unfried, who moves up to 38 points but there’s an element of risk for Victor Rubio - his 37 points only puts him into the tiebreaks mixup. His tiebreaks were very good going into the round, however, so if any player on 37 points made it into the Top8 it was likely to be Rubio.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/numbers%20-%20numbers.jpg)
+![](https://i.ormos.uk/9b/bf/9bbfc932b45c6fb7d3f9cea0bd4e2904de4c143895b0488409ef4f30494f4ab4.jpg)
 
 <table><tbody><tr><td>4:28</td>&#10;			<td>WIN - Gabriele Vistarini defeats Sebastien Thaler.</td>&#10;		</tr></tbody></table>
 
@@ -828,7 +828,7 @@ This had been a tight matchup between two players on 36 points - the winner woul
 
 That result had seismic implications for the Top8, and those players whose hopes were pinned on tiebreaks. There were now seven players on 38 points or more, with two players on 36 points playing each other - Rivello and Aceto. If that match ended in a winner then the Top8 would be sealed up with a clean break at 38 points. Only if the Rivello-Aceto match ended in a draw could one of the players on 37 points scrape into the final Top8 berth.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/gpflo10/numbers%20-%20dragons.jpg)
+![](https://i.ormos.uk/fe/2d/fe2de980273a1ac14cbafded6470f3688704d44024c042d59f944b0bbf0b0771.jpg)
 
 <table><tbody><tr><td>4:58</td>&#10;			<td>WIN - Pierluigi Aceto defeated his countryman Mattia Rivello</td>&#10;		</tr></tbody></table>
 

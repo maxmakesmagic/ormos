@@ -60,7 +60,7 @@ These decks are the ones that like to stall, draw cards, kill opposing creatures
 
 **Madness Decks: 35 Total**
 
-![Wild Mongrel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
+![Wild Mongrel](https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg)
 
 *Torment* introduced the madness mechanic to Magic, and immediately players picked up on the synergy of playing [Wild Mongrel](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) plus [Basking Rootwalla](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)/[Arrogant Wurm](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrogant+Wurm) for the win. The below decks all are variants on these three creatures.
 
@@ -71,7 +71,7 @@ These decks are the ones that like to stall, draw cards, kill opposing creatures
 
 **Beatdown Decks: 27 Total**
 
-![Blistering Firecat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blistering+Firecat)
+![Blistering Firecat](https://i.ormos.uk/30/ea/30eac04de260e7f9a00168a453633609dd903438651afb7fed59b7213f5f861b.jpg)
 
 The Beatdown decks don't give answers—they ask the questions. "Can you deal with this?" "What's your life total?" and "Are you dead yet?" are commonly heard queries from the mouths of these mages.
 
@@ -92,7 +92,7 @@ These decks took the world by storm during States in 2002. By combining cycling 
 
 **Reanimator Decks: 11 Total**
 
-![Doomed Necromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)
+![Doomed Necromancer](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)
 
 For the past two months, these decks have been all the rage on Magic Online. Finally, they make their debut at a major live tournament. [Doomed Necromancer](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Necromancer) resurrects any number of huge fatties sent to the graveyard via [Buried Alive](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive), and then [Oversold Cemetery](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery) assures you'll be repeating this trick over..and over...and over. [Anger](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anger) assures that the [Necro](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necro)mancer will see fair use the turn it gets player.
 
@@ -101,7 +101,7 @@ For the past two months, these decks have been all the rage on Magic Online. Fin
 
 **[Opposition](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) Decks: 9 Total**
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 Why let the opponent play the game? [Opposition](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition) decks seek to drop a ton of small, cheap creatures and then lock down the board using [Opposition](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition). They eventually win through attrition.
 
@@ -110,7 +110,7 @@ Why let the opponent play the game? [Opposition](https://web.archive.org/web/200
 
 **Threshold Decks: 4 Total**
 
-![Werebear](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Werebear)
+![Werebear](https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg)
 
 The less-played twin of Madness decks, these mostly U/G decks fill the graveyard quickly with [Careful Study](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study) and [Mental Note](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note), and then play down seriously under-costed creatures like [Nimble Mongoose](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Mongoose) and [Werebear](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Werebear) for a speedy win.
 
@@ -120,7 +120,7 @@ The less-played twin of Madness decks, these mostly U/G decks fill the graveyard
 
 **Combo Decks: 4 Total**
 
-![Mirari's Wake](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirari%27s+Wake)
+![Mirari's Wake](https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg)
 
 Combo decks are control decks without the control and Beatdown decks without the attack phase—they just want to plow ahead with building towards their combination of cards which will win the game in one fell swoop.
 
@@ -129,7 +129,7 @@ Combo decks are control decks without the control and Beatdown decks without the
 
 **[Braids](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids) Decks: 2 Total**
 
-![Braids, Cabal Minion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids%2C+Cabal+Minion)
+![Braids, Cabal Minion](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 Everyone's favorite Dementia Summoner wrecks havoc with the opponent's board.
 

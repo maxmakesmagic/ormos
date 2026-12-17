@@ -420,7 +420,7 @@ Of note was Ryan Mark Beley’s Kithkin deck that took out the last Trial. He th
 
 *by Noel Neo*
 
-![Stillmoon Cavalier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stillmoon+Cavalier)
+![Stillmoon Cavalier](https://i.ormos.uk/09/16/091657c43f6a0480079284013ef013d40b53368c678c99bd4321cca9d8fff3d5.jpg)
 
 If there is a card that defines this event, it would be [Stillmoon Cavalier](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier). With Kithkin being a dominant deck in the format and the plenitude of black creatures and removal spells in Faerie, Doran and Aggro Red decks, the Cavalier often doubles as an impassable wall and an unblockable attacker that cannot be removed.
 

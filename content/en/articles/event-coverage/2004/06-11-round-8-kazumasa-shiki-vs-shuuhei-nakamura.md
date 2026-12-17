@@ -44,7 +44,7 @@ archive_source:
   sha256: 57851f33fe7be35b65bac8c3043d5585f8435356a10b0cd274011b4922f0c67b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm12_1.jpg)
+![](https://i.ormos.uk/00/a7/00a72815d3c4fe5c1834c2fcc3f0bb6ebc8f2e857eec3491298b4df2405401c5.jpg)
 
 Shiki and Nakamura are the only two players without a loss in this tournament, and after this match only one of them will remain undefeated. Shiki hopes it's him; otherwise he'll have to take off his shirt that proclaims "Undefeated". Much has been made of Shiki's incredible accomplishments this season, which makes this match against veteran Shuuhei Nakamura all the more interesting. Nakamura certainly has the edge when it comes to experience, but Shiki has shown that he is able to put up solid finishes under pressure.
 
@@ -64,7 +64,7 @@ Shiki- 1 Nakamura- 1
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat04/fm12_1.jpg)
+![](https://i.ormos.uk/00/a7/00a72815d3c4fe5c1834c2fcc3f0bb6ebc8f2e857eec3491298b4df2405401c5.jpg)
 
 Nakamura had a first turn Longbow and second turn Pentad Prism, while Shiki played Trinket Mage to get a Bola. The Prism made Nakamura's Manta 4/4, and Shiki played [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr), then gave the Bola to the Mage. This kept the Manta from doing any damage, and Nakamura's [Yotian Soldier](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) matched Shiki's Bruiser. Nakamura pulled ahead a bit with Baton of Courage and [Somber Hoverguard](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard), and put the Longbow on the Solider to kill Shiki's [Iron Myr](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr). Nakamura added yet another big threat to his side in [Quicksilver Behemoth](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Behemoth), and Shiki's [Serum Tank](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank) tried to give him the cards to fight back. Nakamura's second Skyreach Manta would have meant the end for Shiki, although he kept fighting back by destroying the threat with [Goblin Replica](https://web.archive.org/web/20040611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica). Still, he had very few resources left to combat Nakamura's army, and conceded a few turns later.
 

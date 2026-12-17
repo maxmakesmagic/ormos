@@ -46,7 +46,7 @@ render_recovery: []
 ---
 It's always tough to figure out how to cover Dave Williams. On the one hand his best **Magic** is probably behind him, but on the other hand he's unquestionably the biggest celebrity in the room. On the one hand he's a long-shot to make Top 8, but on the other hand he's charismatic and clearly loves playing **Magic**. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/feat6_williams.jpg)*Williams had a frustrating end to Day 1.*
+![](https://i.ormos.uk/e6/cb/e6cb7df3d109cf2dc6d1abb8ef2f977df6efad4422b8a29faa1ea576e1f6b4f1.jpg)*Williams had a frustrating end to Day 1.*
 
 One of the most interesting stories so far this weekend is all the old names that came out. I grew bored years ago of the "guy who used to be good but doesn't play as much anymore is in contention for one last Top 8" storyline, but that's not what's going on here. Instead you have a bunch of guys who now make more money playing poker than they ever could hope to playing **Magic**, but they've realized that the money wasn't why they played the game. They played **Magic** because it's such a fun game and the lifestyle around the game is good times. So they've decided to keep playing **Magic**, just for fun.
 
@@ -54,7 +54,7 @@ Williams wrote in his blog last week about how frustrating poker can be and how 
 
 Dave got off to a great start at 3-1 on Friday. His mtgsecrets.com "Insider" deck put up a 2-1 record, and he might even have beaten Kate Stavola if he had had time to test the Rats matchup and realized how powerful Ink-Eyes could be. (He lost Game 1 when he served with a Bringer and go, was attacked back by a dork that turned into Ink Eyes and stole Black Bringer out of Dave's yard.) It still wasn't a good matchup, though, and 2-1 with a very rogue design seems fine even if he does insist it has good matchups against all the top decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/feat6_williams2.jpg)*A crowd looked on at Williams' first match Saturday.*
+![](https://i.ormos.uk/41/77/4177b46c5683d76c317a5d0531e61520bd1f4d1a3c56d4401f437a051c6244cd.jpg)*A crowd looked on at Williams' first match Saturday.*
 
 Williams then drafted a really tight red-green deck, but didn't get to play nearly as much **Magic** with it as he would have liked. He won the first match, but then picked up a game loss for misregistering his deck and then quickly lost Game 2 to Bill Stead. He knew he had passed an amazing white deck to Stead, so he wasn't that disappointed by the result and he figured two more wins would still leave him in good shape at 5-2. He was, however, very disappointed when he arrived 30 seconds after Round 6 began. That game loss was followed by a double-mulligan in Game 2 against Eugene Harvey and suddenly he was 3-3. He thought about flying back to Vegas on the spot, but decided to stick around. He had 45 minutes to get off tilt and he figured he came to play **Magic,** so he should do that for at least one more round. If he won Round 7, he'd still be in Top 8 contention and if he lost, well then hey, at least he got to game and that wouldn't make the flight home taste a little better.
 

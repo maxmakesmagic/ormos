@@ -46,7 +46,7 @@ render_recovery: []
 ---
 At 2-0, Yuuki Hirose found himself at the feature match table facing the man last seen on the Sunday stage at Pro Tour Nagoya last month, Toshiyuki Kadooka. On that occasion the Japanese man couldn't quite bring off the home victory against the American David Sharfman, but he has started here with a handy couple of wins, and both players know that a win here will guarantee at least a positive record heading into the Limited rounds.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm3%20pro%20tour%20nagoya%20finalist%20toshiyuki%20kadooka.jpg"></div>&#10;&#10;			<div><i>Pro Tour Nagoya Finalist Toshiyuki Kadooka</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ac/11/ac118fb80a54795ff820e3fe939dad5ca16bd5f21cbd1ff213d04c7f30aeb840.jpg"></div>&#10;&#10;			<div><i>Pro Tour Nagoya Finalist Toshiyuki Kadooka</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 1
 
@@ -60,7 +60,7 @@ Kadooka cast [Everflowing Chalice](https://web.archive.org/web/20110716000000/ht
 
 Hirose continued to try to struggle his way out of a dreadful situation, but another [Summoning Trap](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap) from Kadooka was always going to make things even more ghastly. [Wurmcoil Engine](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) duly arrived, but at least Hirose was putting up some kind of fight, casting [Avenger of Zendikar](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) for eight 0/1 plants. Emrakul attacked, with plantlife disappearing almost as quickly as it had arrived. Hirose added [Solemn Simulacrum](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) to the battlefield, with Landfall triggering to make his remaining plants just that little bit bigger.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm3%20quicksilver%20amulet%20and%20emrakul.%20mmmmm..jpg"></div>&#10;&#10;			<div><i>Quicksilver Amulet and Emrakul. Mmmmm.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/7e/b5/7eb52e68f3adffbee7c3a2722f514044f3f6c328ee1e189178b011e46b852427.jpg"></div>&#10;&#10;			<div><i>Quicksilver Amulet and Emrakul. Mmmmm.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Kadooka sent both Emrakul and [Wurmcoil Engine](https://web.archive.org/web/20110716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine) into the fray, causing Hirose to once more work through his diminishing options. Shortly after 'diminishing' came 'none', and we were heading for game two.
 
@@ -74,7 +74,7 @@ Valakut opened the second game for Hirose, with no turn two acceleration. Kadook
 
 **Kadooka 1 - 1 Hirose**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/jpnat11/fm3%20yuuki%20hirose.jpg"></div>&#10;&#10;			<div><i>Yuuki Hirose</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a7/2e/a72e6a52e7c907b3f2d8dad8aa1336302d11357326d4278360cbb51c818de0a8.jpg"></div>&#10;&#10;			<div><i>Yuuki Hirose</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 3
 

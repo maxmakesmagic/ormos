@@ -44,7 +44,7 @@ archive_source:
   sha256: 31d2096918a5854dfb6038600b893eb0730195b1534a5826487f89d4559ec5c7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/d1bhead.jpg)
+![](https://i.ormos.uk/c0/05/c0058c249f19f74e1ff227354639ab963144c5d9ec41a326fcc81f818b849511.jpg)
 
 Popular Magic columnist and former Arnold-movie villain Josh Bennett is roaming the halls of Pro Tour Atlanta to bring you all the entertaining stories and tidbits straight from the tournament floor.
 
@@ -72,10 +72,10 @@ Got a story suggestion? [Discuss 2005 Pro Tour Atlanta](https://web.archive.org/
 
 The whimsy of the Pro Tour doesn't slow down just because it's 10 a.m. and the competitors are about as alert as the cast of a 1950's zombie movie. No sir, there's zaniness around every corner. Here's a peek.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_curve.jpg)*Redefining the Mana Curve.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_media.jpg)*No one is shocked to see the media in a tizzy of that dreamy Osyp Lebedowicz.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_labarre.jpg)*Nicholas LaBarre works his own version of 'The Hustle'.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_couch.jpg)*10:30 a.m. and already time to call it a day.*
+![](https://i.ormos.uk/16/16/16168740e822e2f88a7f3d82568b14a7967ed00152476c0f9cbba74285a4f8f4.jpg)*Redefining the Mana Curve.*  
+![](https://i.ormos.uk/13/7e/137e14e424333004ba0ab32359c9d46d465b708780a537ea2eefb7d7265b39cc.jpg)*No one is shocked to see the media in a tizzy of that dreamy Osyp Lebedowicz.*  
+![](https://i.ormos.uk/77/64/7764d67b424900afb36f254a0f2d7ea8507bc54e89942ef04a7944f281b50efa.jpg)*Nicholas LaBarre works his own version of 'The Hustle'.*  
+![](https://i.ormos.uk/da/a6/daa69590ed9da18ba0288f9a0e031f1d969c9efe4d9d0d8f94883a6b3a31a92f.jpg)*10:30 a.m. and already time to call it a day.*
 
  
 
@@ -89,7 +89,7 @@ Correction: Ken Krouner does NOT room with Adam Chambers. The two were roommates
 
 While the undefeateds stole the spotlight for Round 7's Feature Match, two of the big names were slugging it out with the rest of the plebs. Both Von Dutch (Jeroen Remie, Jelger Wiegersma, Kamiel Cornelissen) and Shinichide Pon (Masashi Oiso, Katsuhiro Mori, Masahiko Morita) were sitting at 4-2, with a long day ahead of them. The story of their draft was short and bittersweet. The Japanese out-opened and out-drafted the Dutch. Both sides knew it as they sat down to fight it out.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_vondutch_pon.jpg)*That's a lot of power sitting at one table.*
+![](https://i.ormos.uk/62/42/6242379741a5876e73d365727a867220c737092da033504d50d2e463d2dd05d9.jpg)*That's a lot of power sitting at one table.*
 
 Cornelissen/Morita was the first match out of the gates. Cornelissen curved out viciously with Isamaru, [Samurai of the Pale Curtain](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain) and [Kitsune Blademaster](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster) before Morita could come up with one of his own. Morita frantically tried to come up with an offense of his own.
 
@@ -99,7 +99,7 @@ Remie renewed his commitment to drawing too many lands against Oiso. On turn fou
 
 Cornelissen took to the air against Morita with [Floodbringer](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Floodbringer) and [Sire of the Storm](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sire+of+the+Storm). Morita's deck refused to fight, and Cornelissen was up a game. About that time Mori was showing Wiegersma a [Hinder](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder) for his last ditch effort, putting the Japanese in the lead two games to one.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_pond.jpg)*Oiso, left, sees something he likes.*
+![](https://i.ormos.uk/89/d5/89d5f897d95a6cc4971ac910e63f455351e9ac4e6efbf63921d8dfef256aa4ed.jpg)*Oiso, left, sees something he likes.*
 
 Remie's second game against Oiso started with a pair of [Jukai Messenger](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jukai+Messenger)s, a [Matsu-Tribe Sniper](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper) and a Taproot Kami. Oiso had only a [Petalmane Baku](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku) and accepted his two a turn, waiting to develop his board. [Skullmane Baku](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku) showed up to the party and took down the forestwalkers with the help of [Torrent of Stone](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone).
 
@@ -111,7 +111,7 @@ Shonichide Pon 1, Von Dutch 0
 
 However, Cornelissen wasn't about to let things stay unbalanced. Morita had micromanaged his way back into the game thanks in part to [Skullmane Baku](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmane+Baku), but Cornelissen was still pressing and had cards to spare. It's hard to call a board stabilized when you're at two. Cornelissen showed him a [Blessed Breath](https://web.archive.org/web/20050311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath) in his hand, and the teams were tied.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_dutchpon.jpg)*Remie's hand came first, with Wiegersma's to follow.*
+![](https://i.ormos.uk/f9/f8/f9f89e2dd3a100773b6c112d4cc8e02257e7528c61554fbc608f2822beb356e9.jpg)*Remie's hand came first, with Wiegersma's to follow.*
 
 Shinichide Pon 1, Von Dutch 1
 
@@ -128,7 +128,7 @@ Shinichide Pon defeats Von Dutch 2-1
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_hump.jpg)*The man of many names.*
+![](https://i.ormos.uk/be/a0/bea0d1e1bf214b445ab0940d80189f8ac3521774e4c54e00b39ff63f134bb5c7.jpg)*The man of many names.*
 
 Here's one for all you science groupies:
 
@@ -143,10 +143,10 @@ Overheard shouted at Meloku, the Clouded Mirror: "Why did I have to open you?!?!
 
 *by Josh Bennett*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_judges.jpg)*Sheldon 'Bonecrusher' Menery shepherds the zebras.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_reporters.jpg)*BDM shares a particularly cutting Mad Lib with fellow reporter Ted 'Fawn' Knutson.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_bling.jpg)*I believe 'Bling Bling' is the correct term.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_badass.jpg)*90% Badass. 10% Croissant.*  
+![](https://i.ormos.uk/f4/7c/f47c90e489c30d80882a1171b3ef36923ca5fb8ec44b3bc8c8e99017df38d818.jpg)*Sheldon 'Bonecrusher' Menery shepherds the zebras.*  
+![](https://i.ormos.uk/7d/e5/7de584cbd0501353b0d400dbed12f29ccb9032923613b0e05853c2a4c20fa11e.jpg)*BDM shares a particularly cutting Mad Lib with fellow reporter Ted 'Fawn' Knutson.*  
+![](https://i.ormos.uk/15/90/15901336316d74c44ae02dc0fa8aa3966c846306ecf18fe01c2f06b35f4faad1.jpg)*I believe 'Bling Bling' is the correct term.*  
+![](https://i.ormos.uk/ce/80/ce802d7f97a3dc9fa5e3e890799338850a9e5a88f7d1eac53d631f8e942e0fc4.jpg)*90% Badass. 10% Croissant.*  
   
 
 ## Saturday, March 12: 2:14 pm - A Bit of Prime Mockery
@@ -167,7 +167,7 @@ Suffice it to say, hopes were not high for "Dave's the Boss" in their upcoming m
 
 "He has EVERY BLACK LEGEND in the format."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_nezink.jpg)
+![](https://i.ormos.uk/ce/fe/cefea9591b93646f5b03868b5a53297d9a9dbaac9a019adf6228cb0be7bd396b.jpg)
 
 "Not Kokusho."
 
@@ -189,7 +189,7 @@ Suffice it to say, hopes were not high for "Dave's the Boss" in their upcoming m
 
 It might be too soon to remind you that the Japanese are stomping over the Pro Tour like so many foam-rubber monsters terrorizing a cozy seaside town. Still, it's worth pointing out that after eight rounds they were sitting in the No. 2 and No. 3 spots in the standings. The two sleeper teams One Spin (Tomohiro Kaji, Kenji Tsumura, Tomoharu Saito) and Gatas Brilhantes (Tomohide Sasagawa, Shu Komuro, Ichirou Shimura) are showing the old masters just how it's done.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_japan.jpg)*One Spin, foreground, and Gatas Brilhantes loom large in Atlanta.*
+![](https://i.ormos.uk/db/ee/dbee9f3ad50764b0a5d40002b4d3ed0c804e5d35e62a82312071370738cb0816.jpg)*One Spin, foreground, and Gatas Brilhantes loom large in Atlanta.*
 
 Now you might wonder if these guys have the chops to stay the course to the final four. The big names in Japanese **Magic** definitely think so. Tsuyoshi Fujita says that one of the big intangibles working for these two teams is their youth. They still have a very real passion for the game, and playing it is fun to them. That positive attitude bleeds into their play and keeps their play tight.
 
@@ -213,11 +213,11 @@ The tradition of the Saturday PTQ is going strong this weekend, with 176 hopeful
 
 The field looks to be mostly made up of Goblins, Red Deck Wins, Mind's Desire, Affinity and Life. We'll bring you Top 8 decklists once we have them, but first more photos.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_ted.jpg)*Ted 'Clever Fellow' Knutson is dwarfed by awesome computing power.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_rivals.jpg)*Two rivals prepare the next dilemma.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_young.jpg)*Indoctrination is beginning extra early this year.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_bthompson.jpg)*Visiting Artist Ben Thompson basks in his glories.*  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_jnelson.jpg)*Visiting Artist Jim Nelson flips the biggest possible Nighteyes.*  
+![](https://i.ormos.uk/17/13/17132ac4e30112fceec8bd8cd58dc5eeac8e4facfcda707affff0d5d51c8e455.jpg)*Ted 'Clever Fellow' Knutson is dwarfed by awesome computing power.*  
+![](https://i.ormos.uk/98/a4/98a4d09ec70d0b4cfb4f4d6e9569ec2a81a5a743150ac5905380352133cb2c1d.jpg)*Two rivals prepare the next dilemma.*  
+![](https://i.ormos.uk/e2/20/e220ad301150ae8cc84a94deb3ac4e1d545de5e80f7e7c9c79e9a0715a3503a8.jpg)*Indoctrination is beginning extra early this year.*  
+![](https://i.ormos.uk/72/50/7250896f22a47d3e64e09058d4c735ba3f99bf630d0cf988a1f5fca1841c7686.jpg)*Visiting Artist Ben Thompson basks in his glories.*  
+![](https://i.ormos.uk/a2/53/a2538c4ddb4b2fbaab0bb8a20409556d18675fa9d7826ad578469f6e6e91f3a2.jpg)*Visiting Artist Jim Nelson flips the biggest possible Nighteyes.*  
   
 
 ## Saturday, March 12: 6:41 pm - Odds and Ends
@@ -225,7 +225,7 @@ The field looks to be mostly made up of Goblins, Red Deck Wins, Mind's Desire, A
 *by Josh Bennett*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_chicken.jpg)*Oomens (left), Maaten and Nuijten are carrying the Dutch banner.*
+![](https://i.ormos.uk/32/03/3203e793f790fb0b9762e512db10e5d8a96baa2dcbb8e35f0fbd70743ae662cb.jpg)*Oomens (left), Maaten and Nuijten are carrying the Dutch banner.*
 
 Chicken Ranch have picked up where Von Dutch left off, and a win in Round 10 would secure their place on Sunday. The "other" Dutch team is composed of Julien Nuijten, Wessel Oomens and Rogier Maaten, and is a hell of a squad in their own right. It would be incorrect to dismiss them as "World Champion and Friends." Maaten was the 2003 Dutch National Champion, and just recently came second at Grand Prix-Eindhoven. Wessel Oomens has been tangentially associated with the Dutch Pro community since he Top 4'd Grand Prix-Amsterdam seven years ago, but he's only recently rededicated himself to things. His return was punctuated by a Top 4 at Grand Prix-Paris this year.
 
@@ -257,7 +257,7 @@ Not everything that happens at the Pro Tour makes it to the published webpage. H
 
 *   Think Positive with Josh Ravitz
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_shoe.jpg)*Bill Stead's kicks are looking raggedy.*
+![](https://i.ormos.uk/bb/a8/bba828b67711851ceb97caff4dc2443a264041e92ccc98a7f8340503318e6a00.jpg)*Bill Stead's kicks are looking raggedy.*
 
 Apparently Bill Stead needs a money finish more than he's let on. Just look at his Chuck Taylors.
 
@@ -277,7 +277,7 @@ Current Music: Dying Under this Oath of Romance - Gone Now and Never Coming Back
 
 You might not remember, but back in "tha day" ESPN wanted to get professional **Magic** out into living rooms across America. The results were less than glorious. Since then, opportunities to enter the televisual medium have been scarce. Powerful scarce.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_g4.jpg)*David, left, and Tom saw their fill of the Pro Tour in Atlanta.*
+![](https://i.ormos.uk/d5/db/d5dbeb66a7d42f5e22d4f3411f6bee48cb75eea0448a4e07d761c1a586d88b42.jpg)*David, left, and Tom saw their fill of the Pro Tour in Atlanta.*
 
 It's high time that changed, and to that end G4 sent its roving segment producers Tom Rowles and David Prager to do things up right. The fruits of their labours will be shown on G4's marquee show: ScreenSavers. Originally devoutly tech-driven (one episode featured a race to overclock a Sega so that Sonic would run without slowdown), ScreenSavers has evolved into an exploration of all facets of gamer culture. Rowles only half-jokingly likens it to The Man Show.
 
@@ -295,7 +295,7 @@ So check your local listings and tune in. All signs point to awesome.
 
 I'm a huge Gab Tsang fan. I mean, it's not like it's a secret. He might tell you otherwise. There was an incident regarding a careless turn of phrase in the coverage of the most recent Canadian Nationals. I still maintain that when you stop playing **Magic** for two years, you can be called a "former great." Anyways, he's gotten his revenge on me this weekend. The jerk.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_tsang.jpg)*Gab's back at it!*
+![](https://i.ormos.uk/4b/48/4b48b859c3d45b3935bed08948841ce384f73f36c2c10ec1ed75972b1bdb2e18.jpg)*Gab's back at it!*
 
 Now, before I get too carried away, I want to talk about Rood and Nassif.
 
@@ -323,4 +323,4 @@ As for the rest of the Top 4, I know, I know. They worked very hard this weekend
 
 One last photo:
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/b_safety.jpg)*A gruesome warning.*
+![](https://i.ormos.uk/f9/26/f926ae3e7cd6a0d4f6b8b0232f96468790c1c37b63144d293fe45105bd6457de.jpg)*A gruesome warning.*

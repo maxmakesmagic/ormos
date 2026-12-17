@@ -44,7 +44,7 @@ archive_source:
   sha256: 48a2e2b6d9cb650276f51bbc1b8bbdb0c94b3dd539aa3bd25a973025089a1df5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a893.jpg)
+![](https://i.ormos.uk/51/fe/51fe4f7eb7a021126cd76135985b5c0298c3ff94222abc5d5b978ddf6e114778.jpg)
 
 Antonino and Brian have met a number of times before, and Antonino has won them all but as he said, “that was in Limited, and I fancy my chances better there.” This is the first time they’ll have played in a constructed format and Antonino is looking to extend his record whilst Brian is looked for payback.
 
@@ -64,7 +64,7 @@ Antonino bought in Wing Shards, Flamewave Invoker, two Akromas, a Decree of Anni
 
 Brian chose to play first and kept his hand, and Antonino kept too. Kibler started well with a turn two Stabiliser. “That’s fair,” Antonino exclaimed – knowing he was in trouble. Both players dropped turn three morphs and Antonino turned his over and flew over for four with his Exalted Angel. Kibler attacked back, but didn’t unmorph his guy. “Maybe it’s not an Angel,” De Rosa offered.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gplon03/a894.jpg)
+![](https://i.ormos.uk/37/17/3717cee9ad210527d79837b144625b4205a31ec5f8291da4961f68bb9c7fa336.jpg)
 
 The next turn he attacked again and played out a Flamewave Invoker and, in his end step Kibler unmorphed his Chromeshell Crab and swapped it with De Rosa’s foil Angel. “That’s very Shiny.” “Yeah, but you should have taken the Invoker,” Antonino said. “You think it’s distracting me, and that’s why I took it?” He untapped and sacrificed a Flooded Strand to fetch another Island – taking him to ten life. “Two kabooms from Invoker away,” Antonino noted. “I *may* get to attack you though,” Kibler replied and announced a Decree of Silence: “I get the talking stick, you don’t.” Antonino didn’t look too pleased, “firm but fair.” Kibler attacked with Antonino’s Angel to take him more than two ‘kabooms’ away from death.
 

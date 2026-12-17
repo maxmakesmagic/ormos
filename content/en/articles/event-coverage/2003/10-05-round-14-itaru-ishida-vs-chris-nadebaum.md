@@ -54,7 +54,7 @@ Chris played Itaru in the previous draft and Lost 1-2, and is now looking to eve
 
 Chris lead off with creatures, a [Auriok Transfixer](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer) and a [Auriok Bladewarden](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Bladewarden).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/641.jpg)
+![](https://i.ormos.uk/57/e9/57e942bef7e39570e59fe7c2614ec2f7124ff3cae3ecb481ecbc9e245dd528ff.jpg)
 
 Itaru's first play was on turn three with a [Krark-Clan Grunt](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt). Itaru then played a 0/1 [Nim Shrieker](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker) and attacked for two. Chris could only attack, with a [Raise the Alarm](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) and two [Razor Barriers](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razor+Barriers) in hand.
 
@@ -68,7 +68,7 @@ Itaru leads 1-0
 
 (Chris brought in a Nuriok Hoversail and 2 Nuriok Familiars.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsyd03/648.jpg)
+![](https://i.ormos.uk/7a/db/7adbb50ac8ccb494330bd3da4b88d4b301100fb744c92cff08798ff089ba9552.jpg)
 
 Chris started off aggressively and started to attack on turn 3 with his raise the alarm tokens and played out a [Soldier Replica](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica). Itaru played a [Wizard Replica](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard+Replica) which got bounced with an [AEther Spellbomb](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AEther+Spellbomb). Itaru replayed it on his next turn. Chris played a bargain priced [Somber Hoverguard](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard), for only 5 mana. Itaru had a [Frogmite](https://web.archive.org/web/20031005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) which was only two mana and a Grunt.
 

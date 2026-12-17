@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Does your deck have a name?" asked Mori as he sat down at the table. Johan shook his head sadly. "My deck is named BabyStar." And you people think American deck names are seemingly random and unintelligible.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R6_Mori.jpg)*Katsuhiro Mori, piloting 'BabyStar.'*
+![](https://i.ormos.uk/53/43/534373d6c6309b5bf45e8b574cce8c916ba30cc157980728dbc46e293747c42e.jpg)*Katsuhiro Mori, piloting 'BabyStar.'*
 
 Still, you have to give Katsuhiro Mori his due. He has been one of the world's top deck designers since Kamigawa Block Constructed, and he now has *Legions* of pros who wait with bated breath for him to deliver decklists before each Pro Tour. Mori's opponent this round is the inimitable Johan Sadeghpour. This Swedish clothes horse and Pro Tour-London Top 8 member is generally considered to be a Limited specialist, but he started the tournament 4-0 this weekend and feels he has an excellent deck for the tournament field.
 
@@ -68,7 +68,7 @@ Johan sighed at the win, saying "These games are nice." Mori chuckled a little a
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R6_Sadeghpour.jpg)*Johan Sadeghpour rocks the checkered shirt.*
+![](https://i.ormos.uk/65/bc/65bcd5cf3fa714027765e84fcc0dfe57658708a2bdeb0b142ffc4f8ae68801a2.jpg)*Johan Sadeghpour rocks the checkered shirt.*
 
 Game 2 kicked off quietly, with both players building mana until Mori suspended an [Aeon Chronicler](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler), only to see it disappear when Johan tutored for and played [Pull from Eternity](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+from+Eternity). This did leave Johan's Mystic Teachings open to [Extirpate](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate). Mori put a morph into play and then went beatdown via the morph, Teferi, and [Shadowmage Infiltrator](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowmage+Infiltrator). Teferi died immediately to [Sudden Death](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Death), but Johan was clearly under the gun. [Brine Elemental](https://web.archive.org/web/20070420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) locked Johan down for an extra turn, dropping him to 3 on the attack. Teferi followed that, and Johan could not find the help he needed to escape.
 

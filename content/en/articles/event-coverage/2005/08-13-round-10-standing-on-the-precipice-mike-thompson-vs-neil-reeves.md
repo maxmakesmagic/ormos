@@ -56,7 +56,7 @@ Thompson was forced to mulligan his opener, complaining that the second set wasn
 
 [Child of Thorns](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns) and [Akki Underling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling) for Reeves squared off against Thompson's [Hand of Cruelty](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) and [Frostling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) on turn two, as both players jockeyed for position. Reeves cast [Gnarled Mass](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) on his third turn and Thompson used his [Frostling](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling) to get rid of the Child, making sure Reeves wouldn't be able to use it to gain an advantage in combat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm10_Thompson.jpg)*Mike Thompson is looking for a breakthrough performance.*
+![](https://i.ormos.uk/68/9b/689b3070719bb62e169819a69d6f45e663cf1705481efe172ae0c4541f701c6a.jpg)*Mike Thompson is looking for a breakthrough performance.*
 
 Turn four was where the separation began, as Thompson stalled while Reeves kept laying various weenies that sat back on defense while [Gnarled Mass](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass) kept swinging past the Hand. A [Kami of the Hunt](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Hunt) and [Soratami Cloud Chariot](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloud+Chariot) finished Game 1, with Thompson drawing nothing to go along with his [Hand of Cruelty](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) and a hand full of lands.
 
@@ -70,7 +70,7 @@ Late [Goblin Cohort](https://web.archive.org/web/20050813000000/https://gatherer
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat05/fm10_reeves4.jpg)*Reeves engages in a little sleight of hand…or does he?*
+![](https://i.ormos.uk/24/08/24089a7269fb21c9107fdb5dba8144504188dbc7c07c046c90bcf4cd2da1fbe7.jpg)*Reeves engages in a little sleight of hand…or does he?*
 
 Game 3 again started slowly for Thompson, as his draws simply would not cooperate. Reeves played out a series of weenies, and Mike traded with them early, but rapidly ran out of creatures.
 

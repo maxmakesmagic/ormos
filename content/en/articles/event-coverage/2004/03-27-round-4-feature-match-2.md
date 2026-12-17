@@ -44,7 +44,7 @@ archive_source:
   sha256: f8be4119a3ec60257426b1efc9ffe1a668f884e4fb0f0d4d23be0064267b5aeb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm2_1.jpg)
+![](https://i.ormos.uk/46/a9/46a936e54481517c803278523b9c3ec15387d5b35380d8fc18bef8006a746d5b.jpg)
 
 Round 4 and in come the big guns. Tuomo Nieminen is a Finnish pro and part of the national team that made the final of the team event at World's last year. He also made the Semi's of the individual event. Budde is possibly the biggest gun of them all, but this year faces a strong challenge to the throne from players like Gabriel Nassif despite winning the largest ever Grand Prix in Madrid last month.
 
@@ -88,7 +88,7 @@ The Finn fought back, attacking with the Ogre and backing it up with a [Fangren 
 
 Budde turned the screw dropping an artifact land, Bolas and a [Myr Enforcer](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) to grow the Crusher into a frightening 5/5. Nieminen's options seemed limited. The autobolt capabilities of the Mirror combined with the Bolas made attacking hard and blocking nigh on impossible. An Essense Drain on the Cathodian switched the life totals 14 to 11 in favour of the Finn, but the board position was not good. An Electrostatic bolt on the Enforcer improved it somewhat.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbir04/fm2_2.jpg)
+![](https://i.ormos.uk/82/f1/82f1aec4734966abf832fa61b2c04a66864dffcb8a0adfd549068b3116f5d0f9.jpg)
 
 Unfortunately Budde ripped [Betrayal of Flesh](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Betrayal+of+Flesh). One dead [Fangren Hunter](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter) and a very much alive [Myr Enforcer](https://web.archive.org/web/20040327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) tipped the scales back to very much in favour of the German. Nieminen popped a Spellbomb in search of an answer.
 

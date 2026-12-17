@@ -44,7 +44,7 @@ archive_source:
   sha256: 5487311b4026b1c9c18d557cc643101cbf829793e81e5b4020a67bd693aa093a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpmun03/d2hein.jpg)
+![](https://i.ormos.uk/3b/ab/3bab88d9e1e420c21b4c7cf70a0a75b99ccb5230c9c7c6d395a20c7d4a830051.jpg)
 
 With only two losses former German national champion (1998) Dirk Hein had the best chances to make top Eight. But first he had to draft once more, and the competition at the second table was tough: Yann Hamon and Antoine Ruel, to name just a few. 
 
@@ -54,7 +54,7 @@ He started the second draft in exactly the same fashion: sitting in the eighth s
 
 Two seats on his right the pack opened up with a [Viridian Shaman](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman) and a [Tel-Jilads Archer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilads+Archer). The first pick was the Shaman, but surprise and frustration showed clearly on Dirks face, when Aaron Brackmann, sitting on his right, suddenly took the other green card. Dirk drafted a [Myr Enforcer](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) instead and had to adopt his strategy quickly. He had a few white cards already, but the competition for that supposedly good colour was tough. Dirk bought some time by drafting good artifacts like [Bonesplitter](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter) and [Mirror Golem](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Golem). 
 
-![Molder Slug](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molder+Slug)
+![Molder Slug](https://i.ormos.uk/d9/dd/d9dd6df4fea3a8be77d185500632ad955f8d270c6def0d090f0b79cc06f72e11.jpg)
 
 Going into the second booster he had the first pick, and chose [Grab the Reins](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grab+the+Reins) - maybe red would bring him more luck. In the next few boosters he didn't get lucky and couldn't draft any useful card. By the end of the second pack he had some blue cards like [Thirst for Knowledge](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge), a little black, a [Granite Shard](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granite+Shard) and more artifacts, [Vulshok Gauntlets](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Gauntlets) and [Fireshrieker](https://web.archive.org/web/20031207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker). But he was still extremely short on creatures.
 

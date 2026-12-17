@@ -44,7 +44,7 @@ archive_source:
   sha256: 3648d67312e17a0251659175e4f02f6fdad731c897bdf366edd743a433e1e957
 render_recovery: []
 ---
-![Rakdos Augermage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Augermage)
+![Rakdos Augermage](https://i.ormos.uk/3d/7a/3d7a8b773558c89d9553fb63b4e23f13c059669b287f313f8c26bc1be8a90bf2.jpg)
 
 Malaysia's Terry Soh is best known for dominating last year's **Magic** Invitational, where he earned the right to appear in the art of the Invitational card he designed: the gruesome [Rakdos Augermage](https://web.archive.org/web/20060506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage). Terry has proved equally adept at RAV-GPT-DIS draft, posting ten wins out of 12 rounds. Needing only a 1-1-1 record to make Top 8, Terry planned to stick to the same combination he'd taken in all four previous drafts: the popular Blue-Green-Red. For this draft we recorded all of the picks by each player, so once we've got it online you'll be able to use the [Draft Viewer](https://web.archive.org/web/20060506000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=5_6_2006_6_20_40_0) to follow the draft yourself!
 

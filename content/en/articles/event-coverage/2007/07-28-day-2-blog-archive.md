@@ -119,7 +119,7 @@ It's rather bright, and very early here at M-Fest day two, and players are filte
 
 **Dave Grant**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/dave_grant.jpg)*Dave Grant, a bit TOO early in the morning*
+![](https://i.ormos.uk/91/ad/91adf7dbc16946ece5a619fb38d353e53109c8994546c8add68b8f69000d09e4.jpg)*Dave Grant, a bit TOO early in the morning*
 
 One of the 'Old School' players who is always a good bet for Nationals, Dave was a bleary eyed blur this morning as he zipped around the hall scouring for the final cards for his Rakdos deck. Yesterday he could be seen asking for 'some red and black cards'. For anyone that took the time to find out what he needed, you'd find out that he was in fact 57 or so cards short. He had 3 Dark Confidant…
 
@@ -133,7 +133,7 @@ The other Stevenson from the finals of last year's English Nationals, Calum has 
 
 **Daniel Yendall**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/daniel_yendall.jpg)*Daniel Yendall - ever-confident!*
+![](https://i.ormos.uk/c7/c6/c7c6577b92ab4b22e71175dee00288ab33146e0157393c9cdb6a3d3660556cb0.jpg)*Daniel Yendall - ever-confident!*
 
 Last year was Daniel Yendall's first multi-day event, and after he crashed out of RGD draft 0-3, he though, much like in any PTQ, that he was all done. When he was told that he could win out and make top eight, he just laughed, proceeded to do exactly that, and then narrowly missed out on making it into the national team. This year, he's raring for a second bite of the cherry, and looking frustratingly awake and confident in spite of having been up late into the night, working out the final card for his main deck. Oh to be 15 again.
 
@@ -147,7 +147,7 @@ There is a core contingent of players whose big plan for Nationals is to ask Stu
 
 **Nick Lovett**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/nick_lovett.jpg)*Last year's 3rd place at Worlds Nick Lovett*
+![](https://i.ormos.uk/42/63/4263ecf19b08391d7ba63326fdfb2a0cd2341e51c7a86b3e5e94a5f29b712d10.jpg)*Last year's 3rd place at Worlds Nick Lovett*
 
 Last year, Nick snuck onto the Welsh national team without too many people noticing, then proceeded not to lose a constructed match at Worlds until the semi-finals. Since then he's been enjoying level 3 status and flying around the world playing on the Pro Tour, and generally having a whale of a time. This year, he had two options going into the event… one 'exciting', and one 'boring Rakdos deck'. We on the coverage team are hoping for excitement, but Nick is known for making good constructed choices, so one way or another we're sure he'll choose the right one.
 
@@ -172,7 +172,7 @@ If Craig Stevenson is to defend his title, he will have to go through 178 others
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/craig_v_quentin.jpg)*Round 1 Feature match Craig Stephenson vs Quentin Martin*
+![](https://i.ormos.uk/bb/6c/bb6c59a7c85d818c44928e6dca5d43a65d780bc15d70ebafbf36071118021ff7.jpg)*Round 1 Feature match Craig Stephenson vs Quentin Martin*
 
 Round one saw a pretty saucy pairing - the current English National Champion against the English player who is currently at the top of the English game when it comes to Pro Tour performance. Quentin currently writes about limited for **magicthegathering.com**, and had his laptop all ready in case he needed to take notes.
 
@@ -182,7 +182,7 @@ Quentin began slowly with a karoo on turn two, followed up by a [Compulsive Rese
 
 Craig had a [Glare of Subdual](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual) the following turn, showing that he was still pretty happy with the plan that had served him so well the year before. Quentin, the control player in the matchup, just continued to play land, and wait for Craig to bite first.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/Craig_stephenson.jpg)
+![](https://i.ormos.uk/83/d1/83d1619c33fa342a1bc9aae1c64f0a4988e4bf85ab9a83b3005ca89cd5d4055e.jpg)
 
 A [Summoner's Pact](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) from Craig found [Troll Ascetic](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic), who soon joined Craig's Mox Radio team. This was enough to prompt a [Wrath of God](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) from Quentin, who had effectively, Time Walked Craig's following turn, which was consumed with paying for his pact. This time was used well by Martin, who made a couple of signets and [Lightning Angel](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) to get in with, taking the life totals to 18-17 in his favour.
 
@@ -198,7 +198,7 @@ Craig didn't need to do a great deal more to win this game, making a few saproli
 
 Quentin had a mulligan for game 2 on the play, but led off with a quick [Lightning Helix](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) on Craig's [Llanowar Elves](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and had a Signet to accelerate apace also. Craig's next threat was a troublesome one. [Troll Ascetic](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) might well be the best threat in the format right now, and Quentin would have to race with lifegain or play [Wrath of God](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) to deal with it. He chose the former option to start, using a second [Lightning Helix](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) on a [Treetop Village](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) to effectively fog for a turn, (with bonus [Stone Rain](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) thrown in).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/quentin_looks_fearful.jpg)*Quentin is looking afraid... or is it a bluff?*
+![](https://i.ormos.uk/f9/40/f940da2406518018a419bda86dd2b409e7bb01b3f530d6811b835b8ecba6b6c3.jpg)*Quentin is looking afraid... or is it a bluff?*
 
 Quentin was soon facing another [Treetop Village](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village), but his lifegain was keeping him nicely in the race, especially in the face of [Horizon Canopy](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy) pain whittling down his opponent. Quentin had the time to suspend an [Aeon Chronicler](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler) for two, and left a [Court Hussar](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Court+Hussar) in the way of [Troll Ascetic](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) to buy the time to make the most of those cards. [Faith's Fetters](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) on Monkey Town bought more time for Quentin, who was busily building up lands for a pontentially huge [Demonfire](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire).
 
@@ -215,7 +215,7 @@ Craig Stevenson wins 2-0!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/calum_v_ian.jpg)*Round 2 Feature match Calum Stephenson vs Ian Pirouet*
+![](https://i.ormos.uk/29/f3/29f3850c02924f03463c243f90183e5ab915cd97a5490c48556520bc1ee022e7.jpg)*Round 2 Feature match Calum Stephenson vs Ian Pirouet*
 
 Last year, both members of our round 2 feature match made it through to the top eight of English Nationals, and this feature match reporter managed to spectacularly Iain's name wrong. It's become something of a tradition now, so if any selective dyslexia appears in the coverage of the following games, it is all an in joke… promise. Both of these players are regulars at Eclectic Games in Reading and had tested the matchup pretty thoroughly, declaring it to be something of a bloodbath - one which they both desperately wanted to prevail in.
 
@@ -227,7 +227,7 @@ Piroetu led off with a suspended [Riftwing Cloudskate](https://web.archive.org/w
 
 Calum played a Hierarch, and chuckled as his opponent missed on Aethermage's Touch at the end of turn. He was taking a lot of pain from [Horizon Canopy](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horizon+Canopy), but had the [Griffin Guide](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide) for [Loxodon Hierarch](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) to (hopefully) stem the beats. With just one card in hand, it looked that Ianis had run out of gas. Looks were deceiving though, as a [Bogardan Hellkite](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) sprung out to deal five to Stephenson's face. On just 4 now, he was dead to the team of flyers coming in.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/Calum_stephenson.jpg)*Calum Stephenson ponders on how to better Magic...*
+![](https://i.ormos.uk/2e/59/2e59d4f17d5771f2e7b8d9ef8ea6bbbe07edf328fac5cff2b7ca7d60fc87a39e.jpg)*Calum Stephenson ponders on how to better Magic...*
 
 ### Game 2
 
@@ -767,22 +767,22 @@ Here at M-Fest, we have 3 **Magic** artists in house doing signings, pictures, a
 
 Jean-Sebastien Rossbach is here with some beautiful illustrations including the [Edge of Autumn](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn) artwork, which is even more impressive as a large print than a future-shifted Sorcery.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/jean-sebastian_rossbach.jpg)*Jean-Sebastial Rossbach*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/Katsuhiro_Mori_token_by_Jean-Sebastian.jpg)*Katsuhiro Mori Token by Jean-Sebastian Rossbach*
+![](https://i.ormos.uk/08/0f/080f286fd6c0b018bff6a0b24fb226d67baa78967ef8ff258389f8af3d1d03e9.jpg)*Jean-Sebastial Rossbach*![](https://i.ormos.uk/0a/bf/0abf462674ca97f900e469d0f39fbcbeb1120cd81a5471d68c7521eca60785d7.jpg)*Katsuhiro Mori Token by Jean-Sebastian Rossbach*
 
 Dave Kendall, whose latest masterpiece is the new Goblin token in 10th Edition is also here, along with R.K.Post, who when not signing Morphlings and Ichorids and [Lightning Angel](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel)s is showing off some of his stunning non-**Magic** art, including work for the Wizards of the Coast Dungeons and Dragons line.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/dave_kendall.jpg)*Dave Kendall*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/jonathon_sonne_token_by_dave_kendall.jpg)*Jon Sonne Token by Dave Kendall*
+![](https://i.ormos.uk/fc/58/fc58d067b701e1314eccb0d7131cbb56a65ca62803ee3ee7e644b8fc3e5c894e.jpg)*Dave Kendall*![](https://i.ormos.uk/fa/4e/fa4ef7ee0df3bb4200c02692e22f1201b09b327e85c0e35620f2e309a9fbb6ad.jpg)*Jon Sonne Token by Dave Kendall*
 
 For this event, as a little challenge, I gave each artist a Pro Player card to work with, to create a new token card. The results are, quite frankly, spectacular. Dave Kendall has turned Johnathan Sonne into a Goblin that isn't a million miles away from the new 10th ed artwork, for a classier [Siege-Gang Commander](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) Token. R.K. Post's Kenji Tsumura is a little demon who you definitely wouldn't want to sit down against. Finally we have Katsuhiro Mori as a Kamigawa block legend. Each of the artists here at the show really excelled themselves, showing that they are at these events to do more than just write their name on cards.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/rk_post.jpg)*rk post*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/kenji_tsumura_token_by_rk_post.jpg)*Kenji Tsumura Token by rk post*  
+![](https://i.ormos.uk/f4/a9/f4a925ff26fbca1aad8a1dd3a9910efa7ae06e034091b2887e4b6398ca9e9242.jpg)*rk post*![](https://i.ormos.uk/6b/37/6b3785ba28e7eb42c4d15861b9ed5621a23fd73e39fe9679265dd442e60d1f5e.jpg)*Kenji Tsumura Token by rk post*  
 
 ## Friday, 4:07 p.m. - Round 5: Tom Harle vs. Andrew 'Boomer' Clayton
 
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/andrew_v_tom.jpg)
+![](https://i.ormos.uk/4d/69/4d692a375ac27d2fa06e618d0bdf8cbcec7fdb06de3b59a48acfa6467504b79e.jpg)
 
 For some reason, in spite of the fact that Andrew Clayton was on the English national team last year, he rocked up to round 5 of the Great Britain Nationals with a plush Welsh dragon on his side. Tom Harle, who has also represented England at Worlds, and won an English Nationals back when it was a qualifier for UK Nationals way back when was clear in his sentiments. He was playing for England.
 
@@ -813,7 +813,7 @@ Tom Harle wins 2-0!
 *by Tim Willoughby*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/nick_lovett_v_stephen_murray.jpg)
+![](https://i.ormos.uk/9c/28/9c280efaf0f25ac17b649e5e1785da6bcff6877d3039ab04020614e3b73afe45.jpg)
 
 In case anyone was in any doubt about the fact that this was the United Kingdom Nationals, rather than the English Nationals, one need only look to the top of the standings going into round 6. Nick Lovett and Stephen Murray, members of the 2006 Welsh and Scottish national teams faced off at 5-0, with each agreeing that they didn't mind too much who won Nationals, as long as it isn't an English player. No national rivalries there.
 
@@ -853,7 +853,7 @@ Stephen Murray wins 2-1!
 
 The picture pretty much tells the story here. 20+ Saprolings in play on both sides. Even with a judge's help, things get a little silly when both players have a [Sprout Swarm](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprout+Swarm) in play, and there are rumours of at least one deck in draft one that ended up with *four*!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/saproling_war.jpg)![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/saproling_messup.jpg)  
+![](https://i.ormos.uk/7f/c2/7fc2bef6cbe111dead9c29a8857dbfefc990385847f0c94825ae9803579c65b6.jpg)![](https://i.ormos.uk/31/e7/31e761e5d509a7e181fcad3aa4e00b60096e2a81514367268234191fa82ec6c3.jpg)  
 
 ## Friday, 7:33 p.m. - Round 7 Richard Moore vs. Stuart Wright
 
@@ -867,7 +867,7 @@ Richard Moore's deck is pretty nuts. [Damnation](https://web.archive.org/web/200
 
 Stuart led off with a Looter *il-*Kor, and soon had a second to join it, while taking the beats from a [Blazing Blade Askari](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Blade+Askari). All that card drawing found Stuart a [Spiketail Drakeling](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Drakeling), which quickly died to [Fatal Attraction](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fatal+Attraction).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gbnat07/Stu_v_Rich.jpg)
+![](https://i.ormos.uk/56/26/5626dea4f42932796c6b8e4e122937635188f3b9335b2a0935d684d113b6bd18.jpg)
 
 Richard tried for a [Festering March](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+March), but was stopped by a [Logic Knot](https://web.archive.org/web/20070728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Logic+Knot), which Stuart had proclaimed as they were shuffling up to have been really good for him in the draft, where apparently almost every other player has some number of dragons.
 

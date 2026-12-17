@@ -113,7 +113,7 @@ Only one Grave-Troll [Psychatog](https://web.archive.org/web/20051105000000/http
 
 Usually it’s round four when the big guns come out but this round was just too tempting to ignore. Tuomo Nieminen is one of the top Finnish players and is the current National Champion. Svend Geertsen is one of the top Danish players from a while back but has been quiet in recent times. Geertsen is running the Aggro Rock deck Raphael Levy ran in LA last weekend while Nieminen is running the Heartbeat combo.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_geertsen.jpg)*Svend Geertsen*
+![](https://i.ormos.uk/1c/41/1c410c9f90219f0c21604725f8283238ed20df2e4d4db3f6654b3a3d7176ab22.jpg)*Svend Geertsen*
 
 Geertsen led off with an [Overgrown Tomb](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) and [Birds of Paradise](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) that enabled him to slip a [Troll Ascetic](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) in on turn two. Nieminen led off with an island and finally tipped off what he was playing with a Tribe Elder. The Tribe Elder got in the way of an Ascetic and then Geertsen followed up with a second Troll. [Duress](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) netted a [Fact or Fiction](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) and revealed an unexciting hand of [Early Harvest](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) and [Moment’s Peace](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%E2%80%99s+Peace) . Nieminen ripped a Heartbeat of Spring off the top and put it into play as Geertsen made a third Troll.
 
@@ -127,7 +127,7 @@ But why give him another turn. He cast [Early Harvest](https://web.archive.org/w
 
 Nieminen 1-0 Geertsen
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 Geertsen stumbled with a mulligan to six. If he drew a second black source his first turn [Birds](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds) would ramp into a second turn Hypnotic Specter. Geertsen didn’t draw the land. He went to [Naturalize](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) a Divining Top and then stopped mid-cast when he realized it was a bad idea. Nieminen called a judge over for clarification and it was determined that Geertsen hadn’t correctly announced the spell and wouldn’t have to go through with it, but should be a little more careful in future. Instead Geertsen netted a [Fact or Fiction](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) from Nieminen’s hand with a [Cabal Therapy](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) .
 
@@ -137,7 +137,7 @@ Raphael Levy had told me this was supposed to be a good match for Aggro Rock, es
 
 The Gifts gave Geertsen a choice of [Fact or Fiction](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) , [Early Harvest](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) , [Nostalgic Dreams](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams) and [Deep Analysis](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) .
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_nieminen.jpg)*Tuomo Nieminen*
+![](https://i.ormos.uk/b4/fc/b4fc1d20be26c0c57e6e8fc1ad36184c11b01072e6036b2bf2997545c6612bda.jpg)*Tuomo Nieminen*
 
 “I hate this card,” Nieminen said, referring to Gifts Ungiven. “It’s too good, but it’s difficult to play.”
 
@@ -153,7 +153,7 @@ Tuomo Nieminen beats Svend Geertsen 2-0.
 
 ## Saturday, Nov. 5: 1:39 p.m. - Any Islands, anyone?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_budde.jpg)*Kai Budde, showing an off-limits Forbid.*
+![](https://i.ormos.uk/b7/b5/b7b5f6a9154794b913809210d734eac558cba90786193263d507837d9b37b979.jpg)*Kai Budde, showing an off-limits Forbid.*
 
 Kai Budde is undoubtedly the greatest Magic player the world has seen, but this little gem goes to show that even best can sometimes slip up. Budde’s been a little quiet of late, even foregoing the recent Pro Tour in Los Angeles. Denmark is just across the border though and so the German [Juggernaut](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) decided to put in appearance. Kai is running the [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) deck that splashes green for [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) . Unfortunately there was a slight error with his deck list. While [Forbid](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) would be insane with [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) there is the small problem that [Forbid](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) is no longer legal in post-rotation Extended. Nice combo though.
 
@@ -163,7 +163,7 @@ For the error Kai has the disadvantage of having to start out with a game loss a
 
 ## Saturday, Nov. 5: 3 p.m. - Round 4 Action
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm4a.jpg)*Jørgensen, left, fell in a close match to Levy.*
+![](https://i.ormos.uk/39/0a/390ad031f04138ed1827733ff4cfa96a183cb3c183b964a681ddf5402575da7c.jpg)*Jørgensen, left, fell in a close match to Levy.*
 
 After getting lucky with round 3, round 4 ended up being a bit of a damp squib as all the big name players managed to miss each other. I pitted a couple of Danish players against Raphael Levy and Jelger Wiegersma and let them get on with it while I got caught up.
 
@@ -171,7 +171,7 @@ Levy finished 14th in Los Angeles and is running close to the same Aggro Rock de
 
 In the other feature match Kenneth Hansen’s red deck also took Jelger Wiegersma’s Tog deck to three games. In the decider the Dutchman managed to weather a hail of land destruction to send through a lethal Tog.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm4b.jpg)*Wiegersma fought off a tough opponent in Hansen.*  
+![](https://i.ormos.uk/85/5d/855dd0f25372094f5b7a245a50fa5af61f40f72c8261a6ea60e9d4158f965ff7.jpg)*Wiegersma fought off a tough opponent in Hansen.*  
 
 ## Saturday, Nov. 5: 3:30 p.m. - Round 5: Frank Karsten vs. Kai Budde ("Karsten recovers from a slight case of over-dredging")
 
@@ -179,7 +179,7 @@ After the drought of decent matches last round we have a juicy match between Fra
 
 An early Tog from Budde was met with [Force Spike](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) . This left the Dutchman the opportunity to resolve a Gifts Ungiven to start the [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) engine. Budde attempted to put in a spoke by using [Cunning Wish](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) to fetch a [Coffin Purge](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Purge) . Unfortunately for him Karsten was waiting with another [Force Spike](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) and there was nothing to stop Karsten getting the engine up and purring. A second Tog was met with a [Mana Leak](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) and it looked like Budde was going to have a lot of trouble pulling this first game out of the hole.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm5budde.jpg)*Kai Budde.*
+![](https://i.ormos.uk/75/37/75375c2a6b54d9e4945300c07cda959db7ac57d436fa58bc78482eb2becb3247.jpg)*Kai Budde.*
 
 Karsten aggressively went for [Genesis](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) . I’m not sure if this was correct as he had a mitt full of counters and it allowed Budde to Gifts for his own [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) engine. But I’m not a control player so what do I know.
 
@@ -187,7 +187,7 @@ While Karsten clubbed with the [Genesis](https://web.archive.org/web/20051105000
 
 Karsten knocked him to two but still failed to find any counter magic in his turn. Budde was down to two life but a [Ghastly Demise](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Demise) / [Coffin Purge](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Purge) Combination provided a permanent answer to [Genesis](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) . Karsten now only had a [Stinkweed Imp](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and one remaining [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) to deal the last two points of damage. If Budde had an answer to the last Tog then there was a real chance Karsten would end up decking himself after exhausting his deck of threats.
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
 Sure enough that’s exactly what happened. Karsten found his last tog and managed to push it through Budde’s [Counterspell](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and [Mana Leak](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) , but he then had nothing in the tank to stop Budde resolving a [Pernicious Deed](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) . Once the Deed blew there were no threats left in Karsten’s deck and Budde had managed to win despite discarding on turn four after failing to find a land.
 
@@ -201,7 +201,7 @@ With only fifteen minutes on the clock Karsten needed to go aggro. He flopped [G
 
 Karsten kept up the aggression, following with a [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) . Budde made a [Wonder](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder) to block for a turn.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm5karsten.jpg)*Frank Karsten.*
+![](https://i.ormos.uk/23/8e/238ee417fd1d4d94918da4322c492c82927169023a459af0ec8804ff2afe3ddd.jpg)*Frank Karsten.*
 
 Karsten showed two counters and asked if that was enough. Budde shook his head. Of course it wasn’t enough. Budde made his move when Karsten went for end step Gifts Ungiven. [Smother](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) backed up with two [Counterspell](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) was enough to send the Tog to the bin. It was only temporary though. [Genesis](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) fetched it back and now Budde was out of answers.
 
@@ -227,7 +227,7 @@ Round 6 threw up another couple of juicy feature matches but as I haven’t yet 
 
 I told Raphael Levy and Olivier Ruel to make up something interesting and they duly obliged. Apparently Levy (Aggro Rock) lost Game 1 to Ruel (Affinity) because he named [Forbid](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) with [Cabal Therapy](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) . I don’t know about you but I think they might be lying.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm6ruellevy.jpg)*Levy and Ruel battled into Game 3.*
+![](https://i.ormos.uk/69/39/6939fd454fe78004f20de3bf2a35a8a8aa92b5cf6306b8f820f27927df479564.jpg)*Levy and Ruel battled into Game 3.*
 
 Game 2 was interesting. Ruel shut down [Sword of Fire and Ice](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Fire+and+Ice) with a Pithing Needle only for Levy to [Putrefy](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) it and then bust through a Sworded up [Birds of Paradise](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) . A second [Putrefy](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) on [Cranial Plating](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) hamstrung most of Ruel’s offence and the game fell to Levy soon afterwards.
 
@@ -235,7 +235,7 @@ On the other table Jelger Wiegersma’s Tog deck paired off against the Billy Mo
 
 Game 2 seemed to go much the same way. An early [Aquamoeba](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) was Putrefied and I returned in time to see a lethal Tog marching into the red zone with [Counterspell](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) back up for Delere’s attempted [Smother](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) .
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm6jelgerdelere.jpg)*Delere couldn’t stand up to Jelger’s assault.*
+![](https://i.ormos.uk/07/1e/071e6839536126d22605986fc3973774de11b945c73f463b8062be039c79f0aa.jpg)*Delere couldn’t stand up to Jelger’s assault.*
 
 Jelger Wiegersma beats Andre Delere 2-0
 
@@ -249,7 +249,7 @@ Olivier Ruel beat Raphael Levy 2-1.
 
 ## Saturday, Nov. 5: 5:15 p.m. - New Pro Player cards
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_ruud.jpg)*The World Champ lends a hand.*
+![](https://i.ormos.uk/3c/86/3c86cfd780be92b1b47218b206ded96a7c2cef18c57ce91f8c85846011fde003.jpg)*The World Champ lends a hand.*
 
 Are you unhappy that the first round of Pro Player cards passed you by? Well, why not make your own? Julien Nuijten of course already has a card ... being the World Champion will do that for you. But that hasn’t stopped him from being busy with some photoshoppery. So magicthegathering.com is now proud to present the all-new player card for Dutch superstar, highest Dutch finisher at PT Los Angeles and all-round hero Ruud Warmenhoven. Ladies, still your beating hearts, your idol is now available in cardboard form. See your nearest Dutch World Champion for further details.
 
@@ -259,7 +259,7 @@ Are you unhappy that the first round of Pro Player cards passed you by? Well, wh
 
 Normally this would be an elimination match as both Bernardo Da Costa Cabral and Kai Budde have picked up a loss and a draw. However the low turnout combined with the three bye factor might mean that the loser could still sneak in with two losses and a draw. It’s not exactly something you’d want to bet your house on so both players will be wanting a win here. Unfortunately it’s another Tog on Tog mirror (how else do you think they picked up draws) and again we might be here for some time.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm7budde.jpg)*Budde couldn’t afford another loss.*
+![](https://i.ormos.uk/63/dd/63dd4f25ba6e513db5327f1bf11358973e17a43ad1333d1d32ae9b9c883549dd.jpg)*Budde couldn’t afford another loss.*
 
 The beginning of the game saw the slow development you’d expect from two control decks. Da Costa Cabral cast [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) on turn two but after that was content to sit back and wait until he ran out of land to play. An early Tog was met with [Putrefy](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy) . The only other play was a [Pernicious Deed](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) from Budde.
 
@@ -273,7 +273,7 @@ Help, it’s turn 22 and there’s only been about three spells cast in the whol
 
 Turn 25 and Da Costa Cabral went for his second [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) . Budde aimed a [Smother](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) at its head. There followed a brief [Counterspell](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) war with the end result that we were back to where we started, but with fewer cards in each player’s hands. Budde used a [Gifts Ungiven](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) to thin some useless [Force Spike](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike) s and sac lands out of his deck.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm7tog.jpg)*A Tog is on the table! A Tog is on the table!*
+![](https://i.ormos.uk/bb/2e/bb2edc0581abb0517033aa6a1e81397447b648b288ee2e802216fb9a33d2056b.jpg)*A Tog is on the table! A Tog is on the table!*
 
 Turn 26 and Da Costa Cabral went for [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) number three. Another counter war followed but this time the Tog stuck. The Tog was on the table! The Tog was running into the end zone!
 
@@ -291,7 +291,7 @@ Both players boarded in [Duress](https://web.archive.org/web/20051105000000/http
 
 In the control matchup both players want to continue to lay land. Unfortunately for the Belgian he ran out of land after three turns. A [Duress](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) was [Counter](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counter) ed. Da Costa Cabral Leaked back only to net nothing more exciting than a duplicate [Pernicious Deed](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) in Budde’s hand.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm7cabral.jpg)*Cabral mounted a late assault, but it wasn’t enough.*
+![](https://i.ormos.uk/91/13/9113b84d91adeecc84e9e48bbfeea5f14bffa06696ed28e88eb05b897ae96362.jpg)*Cabral mounted a late assault, but it wasn’t enough.*
 
 Budde got a Tog to stick, but only for one non-lethal attack. Da Costa Cabral’s Tog never even arrived as it ran into a second [Mana Leak](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) . Budde got the security of a [Pernicious Deed](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed) in play. Da Costa Cabral used Gifts Ungiven to find the [Life from the Loam](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) engine but dredge can be a two-edged sword in this matchup. The first dredge put a [Psychatog](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) , Deed and Logic into the graveyard. At least Da Costa Cabral could get his mana sorted now.
 
@@ -309,7 +309,7 @@ Kai Budde hangs on to a 1-0 victory over Bernardo da Costa Cabral.
 
 Well we’re halfway into the last round and the top 64 is shaping up. Olivier Ruel is playing Rogier Kleij of the Netherlands on table one and Jelger Wiegersma is playing Pasi Virtanen of Finland on table two. The winners of those matches will have the honor of going into day two with perfect 8-0 records.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_satlastround.jpg)*Players could see the cut in sight during Round 8.*
+![](https://i.ormos.uk/20/89/20898f1300a7f99133c210f5b03d183d07f0e19cecdc2f824a337827a624a321.jpg)*Players could see the cut in sight during Round 8.*
 
 Out of the name players Frank Karsten, Julien Nuijten, Raphael Levy and PT LA winner Antoine Ruel are through win or lose. Kai Budde, minus a way to actually win the mirror other than decking after the removal of his illegal [Forbid](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbid) , finds himself embroiled in yet another mirror match to decide whether he continues to day two. As I walked past Budde again wanted to point out how his deck continued to fail to make a land on turn 4 despite the addition of a basic [Island](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) .
 
@@ -317,13 +317,13 @@ The feature matches for this round were both elimination matches. Amiel Tenenbau
 
 Wessel Oomens survives to day two with a 2-1 win over Amiel Tenenbaum.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm8bubble.jpg)*Oomens and Tennenbaum were on the bubble.*
+![](https://i.ormos.uk/bc/23/bc232a1c2c8624547b67714aa8499edaa10b893301aeb3a3eb3c9d1a0e1ec24d.jpg)*Oomens and Tennenbaum were on the bubble.*
 
 On the other table Jose Barbero was up against Lars Dam from the host nation. In the first game the Argentinean’s affinity stat wasn’t fast enough to prevent Dam going off with his Heartbeat combo. Game 2 looked like curtains for Barbero. [Moment’s Peace](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moment%E2%80%99s+Peace) bought two turns against his large Ravagers, but then a couple of cheeky [Disrupt](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt) s hit a couple of keys spells and it was time for a decider.
 
 On the top tables Olivier Ruel won out against Rogier Kleij and ends the day 8-0. The Frenchman is looking for a big finish here to try and make up some ground on his rival, Kenji Tsumura, in the Pro Player of the year race. Tsumura has a five point lead and is also in day two of GP Kitakyuushuu, also taking place this weekend. Ruel will have one eye on how that Grand Prix pans out as he attempts to pick up his third GP title of the year tomorrow. His first opponent tomorrow will be Pasi Virtanen, who won out in the other top of the standings clash.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcop05/blog_fm8combo.jpg)*Barbero was on the ropes against Dam.*
+![](https://i.ormos.uk/b0/c6/b0c6f03941a2f6fb6c6a2071882d64b4fd97705341ee15ae8e841b6332e77c16.jpg)*Barbero was on the ropes against Dam.*
 
 Back to the other feature match and it doesn’t look good for Barbero. His affinity deck had only mustered a [Frogmite](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite) and [Cranial Plating](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) while Dam’s Heartbeat deck had a Heartbeat of Spring in play, a lot of land and a ton of cards in hand. As time is called Barbero is sitting back with that “Am I dead yet” look familiar to all players on the wrong side of a combo going off. I went over in time to see Dam Wish for [Opportunity](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) , [Recollect](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect) [Nostalgic Dreams](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams) , cast [Early Harvest](https://web.archive.org/web/20051105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) .... Lets just leave it at that.
 

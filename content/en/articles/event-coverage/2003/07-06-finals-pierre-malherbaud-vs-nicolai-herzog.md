@@ -71,7 +71,7 @@ Herzog madnessed out a Rootwalla with [Careful Study](https://web.archive.org/we
 
 Herzog Studied for an answer, netting another free Rootwalla and added an [Aquamoeba](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) to put pressure on the Frenchman.
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 Sure enough Necromancer became Akroma, Angel of many abilities and she rushed in to smash Herzog for 6. The Norwegian hadn't found an [Unsummon](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) so his only strategy was to try and swamp the first-striking, non-tap to attack monstrosity. A [Mongrel](https://web.archive.org/web/20030706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mongrel) got slaughtered by the blue-haired killing machine, but its death allowed the others through for 7 damage.
 

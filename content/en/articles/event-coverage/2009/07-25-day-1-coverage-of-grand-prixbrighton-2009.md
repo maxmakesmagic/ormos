@@ -243,7 +243,7 @@ During round 2 I was cruising around trying to get a feel for what colours are b
 
  
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 While Olivier Ruel, who is very happy with his deck today, has managed to stay in just 2 colours, favouring one heavily, for many others this just hasn't been possible. Looking around, it seemed that for most players, red was the most commonly splashed colour, and typically for some of the powerful suite of removal spells that the colour offers. [Lightning Bolt](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt), [Pyroclasm](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Fireball](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and the occasional [Earthquake](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthquake) are great reasons to think about having mountains in play, but it seems that most players, at least for sealed, are eschewing red permanents.
 
@@ -625,7 +625,7 @@ By the same tenet, [Negate](https://web.archive.org/web/20090725000000/http://ga
 
  
 
-![Enormous Baloth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enormous+Baloth)
+![Enormous Baloth](https://i.ormos.uk/7d/66/7d667ef11eb8748bb8c627e71544ad21d2974c46a5fe11c10de70796522f3ef2.jpg)
 
 By a similar tenet, [Enormous Baloth](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) has gone up in my estimation. He looks like a big dumb monster, and that is because that is exactly what he is. If you're looking for card advantage though, he will often be a source of it. [Craw Wurm](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm) is a powerful monster, but trading with it isn't necessarily so tough. The big baloth though almost always requires a few cards to stop, and demands action fast, as on his own he swings for as much as many teams of creatures. He isn't a reason to move into green on his own, but in green [Enormous Baloth](https://web.archive.org/web/20090725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) is a card that would now make my pile of plays where previously it might not.
 

@@ -91,7 +91,7 @@ I tried to complain to management about the whole "hands turning blue" situation
 
   
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/goldberg.jpg)*Not shown: Candle, string, mousetrap, 10-ton anvil.*
+![](https://i.ormos.uk/38/69/386988cfbcbe9bea68f0707aa2ad4af88bf7d8f7d8e365322dd9d5fbdfdde7e8.jpg)*Not shown: Candle, string, mousetrap, 10-ton anvil.*
 
 Many of you probably know Doug Beyer and John Friggin' Rizzo from their writing on magicthegathering.com and StarCityGames.com, but one person you might not have heard of is Kelly "Ladies' Man" Digges, cub reporter and event editing lackey. Kelly is a native of Champaign, Illinois and has been hired to help Events Producer Greg Collins not have to work 20-hour days at every Pro Tour.
 
@@ -127,7 +127,7 @@ Zoz and Scott-Vargas have a full win on the field, so they will really need to t
 
   
   
-![](https://i.ormos.uk/3f/01/3f01e35627a7cd2a93a61124b3f81e0918d56f1ca163e16d41d5a688dc2a719c.jpg)*I wonder if he knows he has a muppet on his head…*![](https://i.ormos.uk/70/dd/70dd6eb70e71f480a0d5c156411266765d93f0bcd8444879bc9d72f871cba3d5.jpg)*The Learn to Play area shows off D&D minis. Shades not included.*![](https://i.ormos.uk/81/a1/81a1a092a9bdf7480d676650bbca2905d42096ac5b7d518cc4b4cd96358ccce9.jpg)*Apparently being the Director of R&D breeds mad groupies, yo.*![](https://i.ormos.uk/54/f7/54f76fa4cecb14e959b067800b1098b184bfef39be4b74163e39f2d22ce0fc6f.jpg)*JSS weekend means small children. Many, many small children, in fact, but few so cute as this little man.*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat06/Grandma.jpg)*Lecturer/Wearable Art Designer Marjorie Nezin. Also known as the coolest looking grandma ever.*  
+![](https://i.ormos.uk/3f/01/3f01e35627a7cd2a93a61124b3f81e0918d56f1ca163e16d41d5a688dc2a719c.jpg)*I wonder if he knows he has a muppet on his head…*![](https://i.ormos.uk/70/dd/70dd6eb70e71f480a0d5c156411266765d93f0bcd8444879bc9d72f871cba3d5.jpg)*The Learn to Play area shows off D&D minis. Shades not included.*![](https://i.ormos.uk/81/a1/81a1a092a9bdf7480d676650bbca2905d42096ac5b7d518cc4b4cd96358ccce9.jpg)*Apparently being the Director of R&D breeds mad groupies, yo.*![](https://i.ormos.uk/54/f7/54f76fa4cecb14e959b067800b1098b184bfef39be4b74163e39f2d22ce0fc6f.jpg)*JSS weekend means small children. Many, many small children, in fact, but few so cute as this little man.*![](https://i.ormos.uk/44/e2/44e24a9df074fb87a210e0a5e0356dce44ca9f2fed726584a569cb69f0451d50.jpg)*Lecturer/Wearable Art Designer Marjorie Nezin. Also known as the coolest looking grandma ever.*  
 
 ## Saturday, July 29: 5:18 pm - Rubber Game
 
@@ -137,7 +137,7 @@ Zoz and Scott-Vargas have a full win on the field, so they will really need to t
 
 The feature match area was one too small for this round, with three matches playing key roles in determining who gets to continue on with a shot at becoming the U.S. National Champ. Alex (John) Sittner of Utah faced Tim Aten of Bittersville in the match that did not get featured. The two players split the opening games, with Aten's [Wildfire](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) Tron taking the first and Sittner's black-white discard deck taking the second.
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 Both players kept their opening hands, with Sittner casting a turn-two [Dark Confidant](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) to Aten's turn-two and -three [Izzet Signet](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Signet)s. Turn-four Keiga, the Morning Star from Tim earned an ominous "this is baaad" from Sittner, but the Utah boy blew up Tim's hand a turn later with [Blackmail](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blackmail) plus [Cry of Contrition](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cry+of+Contrition), meaning that between those two cards and a [Shrieking Grotesque](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrieking+Grotesque), Aten had now discarded two [Tidings](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidings) and a [Wildfire](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire). Ugh. [Umezawa's Jitte](https://web.archive.org/web/20060728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) from Sittner earned a flag from the ref for piling on.
 

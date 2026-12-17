@@ -89,7 +89,7 @@ Krouner was able to reply with a somewhat unspectacular [Embalmed Brawler](https
 Krzywicki 2 - Fear 0  
  (3 x 1)-1+1 1 - My Giants 0
 
-![Clone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clone)
+![Clone](https://i.ormos.uk/4c/7b/4c7b34bb6b385824329a9eb68561c3a55be799766de1efa20d3dde2f9980ad40.jpg)
 
 Long compounded Ken's troubles with a [Sootfeather Flock](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sootfeather+Flock), and Krouner, with many options in hand including [Feeding Frenzy](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeding+Frenzy) and [Swat](https://web.archive.org/web/20030912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat), lapsed into thought.
 

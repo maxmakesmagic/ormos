@@ -50,7 +50,7 @@ Ervin Tormos burst onto the Pro Tour scene in 2005 with a Top 8 at Pro Tour-Los 
 
 "I wonder who the most famous MODO player is?" mused Tormos, annoyedly waiting for the round to get underway.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/usnat07/R7_Tormos.jpg)*Ervin Tormos proceeds carefully*
+![](https://i.ormos.uk/72/fa/72fa7a3897e9c71915809281bb4e89eaef71863ca54d420845b9a87343a97446.jpg)*Ervin Tormos proceeds carefully*
 
 While waiting, both players had placed their initial hands faced down in front of them and Tormos even took a peek at the first four cards from his hand, a play usually looked down upon by pros who fear giving up information from their hand that might influence whether or not their opponent will mulligan. Whether Luis gained that advantage or not, he made the decision to go to six cards before coming out of the gates.
 

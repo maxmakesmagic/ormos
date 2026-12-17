@@ -64,7 +64,7 @@ A turn later, Stuart had another.
 
 'I wasn't informed that I was meant to be trying to be fair…'
 
-![Sek'Kuar, Deathkeeper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sek%27Kuar%2C+Deathkeeper)
+![Sek'Kuar, Deathkeeper](https://i.ormos.uk/e4/de/e4dee206c15bdaff29e08aaf432ea16645aaaf0e99a69876743f02ffa11623ed.jpg)
 
 A couple of swings later, Iain was out of cards in hand, and scooping it up.
 

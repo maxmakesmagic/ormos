@@ -44,7 +44,7 @@ archive_source:
   sha256: eacf8281b8a8296b2fe5ee473f0232f0da1e9b53cabfaadb3b168409dd5560b6
 render_recovery: []
 ---
-Shuffle shuffle shuffle. Exchange decks. Shuffle shuffle. It is a ritual that has happened many times this weekend but these riffle shuffles have a little more snap. A lot of pride is on the line. Don Smith would join a very short list of players who won at their very first Pro Tour. Gab Tsang would show why he was the original Juggernaut on the **Magic** Pro Tour. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/finals_smith.jpg)*Smith's return to the game proved fruitful.*
+Shuffle shuffle shuffle. Exchange decks. Shuffle shuffle. It is a ritual that has happened many times this weekend but these riffle shuffles have a little more snap. A lot of pride is on the line. Don Smith would join a very short list of players who won at their very first Pro Tour. Gab Tsang would show why he was the original Juggernaut on the **Magic** Pro Tour. ![](https://i.ormos.uk/d6/fd/d6fd652d9544737fef5cefafc3c42e15a3d00b49093853ef03873861eecaf347.jpg)*Smith's return to the game proved fruitful.*
 
 Smith's road to the Top 4 started back in 1995 when teammate Andrew Pacifico invited him to a local tournament in Florida. Pacifico won the tournament with a deck featuring a Sol Ring and a Dragon Whelp. Pacifico would later win a J.S.S. championship while Smith's involvement in the game wavered. Sunday, 10 years later, they are teamed trying to claim the title of Pro Tour Champions. Opportunities like this are what makes the Team Pro Tour so special.
 
@@ -56,7 +56,7 @@ Now that you have seen Smith's hand, Tsang was holding, [Distress](https://web.a
 
 Tsang choose [Waking Nightmare](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare) and play continued. Tsang played out a second-turn [Cruel Deceiver](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver) opting to wait on his [Distress](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress). Smith threw out the [Shinka Gatekeeper](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper).
 
-![Kabuto Moth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)
+![Kabuto Moth](https://i.ormos.uk/ac/65/ac65930cd9098d83ecf087afeffc310593dce33406d305a605263946a79ddf9c.jpg)
 
 Tsang had drawn [Kabuto Moth](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kabuto+Moth) and happily played it out. The Moth was one of the cards that Smith said he had feared when talked to before the match. He felt that he needed to be the aggressor in the matchup and that the Moth gave his best plans to win real problems. He felt so strongly about needing to be the aggressor as to leave [Hideous Laughter](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) in his sideboard.
 
@@ -78,7 +78,7 @@ Smith played first again Game 2. He didn't have a one- or two-mana play but neit
 
 Smith then played out a second Bleeder. His deck seemed to love to give out multiples of the same creature, last game with the [Shinka Gatekeeper](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper) and this game the [Takenuma Bleeder](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Takenuma+Bleeder).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/finals_tsang.jpg)*Tsang can hardly control his excitement.*
+![](https://i.ormos.uk/41/f3/41f36daa74892b5d3f05d1d079c23bb4ee9bdd0e3fcfd6a833a05dff1f717d63.jpg)*Tsang can hardly control his excitement.*
 
 Tsang dropped out one of his bombs, Yakora, the Prisoner. With Yakora out as a 5/5 it would certainly cause a large threat to Smith. Smith played out a [Kami of Fire's Roar](https://web.archive.org/web/20050313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Fire%27s+Roar) before passing the turn.
 

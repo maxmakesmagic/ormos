@@ -48,7 +48,7 @@ In the pantheon of **Magic**, Limited and Constructed have always had cards that
 
 Wait, scratch that last one. In the *Ravnica* Block Constructed environment of plentiful mana and beefy bombs, average draft picks suddenly take on a whole new cast. Here are some cards, due to the unique constraints and opportunities of Team Unified Constructed, which have gotten a new chance at Pro Tour glory.
 
-![Boros Fury-Shield](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Fury-Shield)
+![Boros Fury-Shield](https://i.ormos.uk/62/38/6238b7298365299fdeb91099388c719d90ad4e5137df1e2277e70e016a4830f4.jpg)
 
 **[Boros Fury-Shield](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Fury-Shield)**
 
@@ -60,7 +60,7 @@ Speaking of combat tricks, here's another that's been getting some play. A one-s
 
 On defense, [Gather Courage](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage) allows your green or green-blue monster to survive combat, while still keeping up [Remand](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) mana for the [Skeletal Vampire](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire) looming. It's not splashy, but [Gather Courage](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gather+Courage) is often exactly the card the green-blue decks need to get their bigger and better online turns later. Crafty players haven't ignored its other purpose; two more damage to the nugget has won more than a couple of games this weekend.
 
-![Skullmead Cauldron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullmead+Cauldron)
+![Skullmead Cauldron](https://i.ormos.uk/99/ee/99ee29f73f2d8684902461f4933c93bd1dfe2c3e747ad8b9b5983770c931d944.jpg)
 
 **[Skullmead Cauldron](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullmead+Cauldron)**  
  This artifact was designed for Limited play as an enabler for the hellbent mechanic, but in truth hasn't shown up anywhere in that venue. The Rakdos draft decks just want to beat down, and the Constructed decks have better options for lifegain spells. Yet it is a very *consistent* lifegain effect, and that comes in handy for a certain [Searing Meditation](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Meditation) card that's been floating around the tournament hall. Osyp had some cauldrons in his red-blue-white Searing Angel deck, which had the extra bonus of being a discard outlet for [Firemane Angel](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel).
