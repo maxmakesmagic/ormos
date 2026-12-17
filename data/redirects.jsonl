@@ -1,5 +1,11 @@
 {"path": "/authors/alison-luhrs-d8bdf1ba", "target": "/authors/alison-luhrs", "kind": "author-alias"}
 {"path": "/authors/alison-luhrs-dc12793a", "target": "/authors/alison-luhrs", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-dde0d30d", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-staff-09563661", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-staff-454f1ac0", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-staff-78c2317f", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-staff-7f461e93", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/authors/magicthegathering-com-staff-9d94536a", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
 {"path": "/authors/simon-goertzen-d35890fd", "target": "/authors/simon-gortzen-65ca6136", "kind": "author-alias"}
 {"path": "/cat/articles/event-coverage/1969/12-31-pro-tour-gatecrash-qualifier-season-top-8-standard-decklists", "target": "/cat/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists", "kind": "path-history"}
 {"path": "/dan/articles/event-coverage/1969/12-31-pro-tour-born-of-the-gods-qualifier-season-top-8-standard-decklists", "target": "/dan/articles/event-coverage/undated/pro-tour-born-of-the-gods-qualifier-season-top-8-standard-decklists", "kind": "path-history"}
@@ -4279,6 +4285,12 @@
 {"path": "/en/articles/youmakethecard3/2006/01-25-you-make-the-card-3-wrap-up-2", "target": "/en/articles/youmakethecard3/2006/01-25-you-make-the-card-3-wrap-up", "kind": "path-history"}
 {"path": "/en/authors/alison-luhrs-d8bdf1ba", "target": "/en/authors/alison-luhrs", "kind": "author-alias"}
 {"path": "/en/authors/alison-luhrs-dc12793a", "target": "/en/authors/alison-luhrs", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-dde0d30d", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-staff-09563661", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-staff-454f1ac0", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-staff-78c2317f", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-staff-7f461e93", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
+{"path": "/en/authors/magicthegathering-com-staff-9d94536a", "target": "/en/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
 {"path": "/en/authors/simon-goertzen-d35890fd", "target": "/en/authors/simon-gortzen-65ca6136", "kind": "author-alias"}
 {"path": "/es/articles/event-coverage/1969/12-31-day-1-player-list", "target": "/es/articles/event-coverage/undated/day-1-player-list", "kind": "path-history"}
 {"path": "/es/articles/event-coverage/1969/12-31-round-1-results", "target": "/es/articles/event-coverage/undated/round-1-results-2", "kind": "path-history"}

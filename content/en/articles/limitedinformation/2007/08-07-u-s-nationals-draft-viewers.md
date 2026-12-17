@@ -8,8 +8,9 @@ published: '2007-08-07'
 column_slug: limitedinformation
 column: Limited Information
 authors:
-- slug: magicthegathering-com-staff-7f461e93
-  name: Magicthegathering.com Staff
+- slug: magicthegathering-com-staff-e1e04d6d
+  name: magicthegathering.com Staff
+  byline: Magicthegathering.com Staff
 detected_lang: en
 metadata_evidence:
   title:
