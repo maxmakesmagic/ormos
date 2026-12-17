@@ -25,11 +25,11 @@ def test_lists_archive_with_repo_token() -> None:
         assert next(objects, None) is not None
 
 
-def _response(status, data=None, retry_after=None):
+def _response(status, data=None, retry_after=None, ray=None):
     response = MagicMock()
     response.__enter__.return_value = response
     response.status = status
-    response.getheader.return_value = retry_after
+    response.getheader.side_effect = {"Retry-After": retry_after, "CF-Ray": ray}.get
     response.read.return_value = json.dumps(data).encode()
     return response
 
@@ -138,3 +138,32 @@ def test_rejects_incomplete_pagination(monkeypatch, second_cursor, error):
 
     with pytest.raises(r2_list.R2ListingError, match=error):
         list(listing.objects())
+
+
+@pytest.mark.parametrize(
+    "fields,detail",
+    [
+        ({"result": [{"key": "private-key"}]}, "result=list[1], result_info=missing"),
+        ({"result": None, "result_info": {}}, "result=null, result_info=dict"),
+        (
+            {"result": [], "result_info": {"cursor": "private-cursor"}},
+            "rows=0, is_truncated=missing, cursor=str[14]",
+        ),
+    ],
+)
+def test_listing_error_describes_the_failed_page(monkeypatch, fields, detail):
+    """Identify the page and malformed fields without exposing the payload."""
+    connection, listing = _listing(
+        monkeypatch,
+        _page("private-key", truncated=True, cursor="private-cursor"),
+        _response(200, {"success": True, **fields}, ray="1234abcd-LHR"),
+    )
+
+    with pytest.raises(r2_list.R2ListingError) as failure:
+        list(listing.objects(per_page=10))
+    message = str(failure.value)
+    assert "page=2 per_page=10 scanned=1" in message
+    assert "attempt=1 cf-ray=1234abcd-LHR HTTP 200" in message
+    assert detail in message
+    assert "private-" not in message
+    assert connection.request.call_count == 2

@@ -25,7 +25,7 @@ from botocore.config import Config
 from botocore.exceptions import BotoCoreError, ClientError
 
 from .paths import read_json_lines
-from .r2_list import R2ListingError, R2ObjectListing
+from .r2_list import R2ListingError, R2ObjectListing, diagnostic_id
 from .upload_plan import InventoryPlan, SiteObject, UploadPlan
 
 if TYPE_CHECKING:
@@ -44,6 +44,22 @@ DELETE_BATCH_SIZE = 1_000
 logger = logging.getLogger(__name__)
 Item = TypeVar("Item")
 Result = TypeVar("Result")
+
+
+def _log_client_error(error: ClientError, context: str = "") -> None:
+    """Log request identifiers without echoing service messages or headers."""
+    meta = error.response.get("ResponseMetadata", {})
+    headers = meta.get("HTTPHeaders", {})
+    logger.error(
+        "R2 %s failed: HTTP %s code=%s request_id=%s cf-ray=%s retries=%s%s",
+        error.operation_name,
+        meta.get("HTTPStatusCode", "-"),
+        diagnostic_id(error.response.get("Error", {}).get("Code")),
+        diagnostic_id(meta.get("RequestId") or headers.get("x-amz-request-id")),
+        diagnostic_id(headers.get("cf-ray")),
+        meta.get("RetryAttempts", "-"),
+        context,
+    )
 
 
 def _objects(path: Path) -> Iterator[SiteObject]:
@@ -208,7 +224,22 @@ class R2Deployment:
             request["Body"] = payload
             request["ContentLength"] = size
             request["ContentMD5"] = b64encode(transport.digest()).decode("ascii")
-            response = self.client.put_object(**request)
+            try:
+                response = self.client.put_object(**request)
+            except ClientError as error:
+                # Site PUTs can recover from a failed precondition in _upload.
+                if (
+                    record is None
+                    or error.response["ResponseMetadata"]["HTTPStatusCode"] != 412
+                ):
+                    target = "site" if record is not None else "state"
+                    condition = "If-Match" if "IfMatch" in request else "If-None-Match"
+                    _log_client_error(
+                        error,
+                        f" target={target} condition={condition} bytes={size}"
+                        f" key_sha256={sha256(request['Key'].encode()).hexdigest()}",
+                    )
+                raise
         return response["ETag"]
 
     def _put_state(
@@ -372,18 +403,27 @@ class R2Deployment:
                         if not remaining:
                             return
         except R2ListingError as error:
-            logger.warning("R2 object listing unavailable: %s", error)
+            logger.warning(
+                "R2 object listing unavailable (unseen_keys=%s): %s",
+                f"{remaining:,}",
+                error,
+            )
 
     def _verify_uploads(
         self, listing: R2ObjectListing, pending: dict[str, UploadResult]
     ) -> None:
-        logger.info("Checking %s uploads in the R2 object listing", f"{len(pending):,}")
+        total = len(pending)
+        logger.info("Checking %s uploads in the R2 object listing", f"{total:,}")
         for key, remote in self._listed_objects(listing, pending):
             result = pending[key]
             if remote.get("ETag") == result.etag and _matches(remote, result.record):
                 del pending[key]
         if pending:
-            logger.info("Checking %s uploads with S3 HEAD", f"{len(pending):,}")
+            logger.info(
+                "Checking %s of %s uploads with S3 HEAD",
+                f"{len(pending):,}",
+                f"{total:,}",
+            )
             for _ in _parallel(
                 self._verify_upload, pending.values(), workers=self.workers
             ):
@@ -404,6 +444,12 @@ class R2Deployment:
             for key, remote in self._listed_objects(listing, previous):
                 if (etag := remote.get("ETag")) and _matches(remote, previous[key]):
                     old_etags[key] = etag
+            if len(old_etags) < len(previous):
+                logger.info(
+                    "Checking %s of %s existing objects with S3 HEAD",
+                    f"{len(previous) - len(old_etags):,}",
+                    f"{len(previous):,}",
+                )
 
         def publish(record: SiteObject) -> UploadResult | None:
             result = self._upload(
@@ -599,7 +645,12 @@ def main() -> int:
             deployment.plan_inventory(args.inventory, args.output)
         else:
             deployment.run(args.site, args.output, apply=args.apply)
-    except (BadZipFile, BotoCoreError, ClientError, OSError, ValueError) as error:
+    except ClientError as error:
+        # _put_file logs each failed PUT alongside its own request details.
+        if error.operation_name != "PutObject":
+            _log_client_error(error)
+        return 1
+    except (BadZipFile, BotoCoreError, OSError, ValueError) as error:
         logger.error("%s", error)
         return 1
     return 0
