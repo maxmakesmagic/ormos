@@ -29,6 +29,7 @@ from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
+RANDOM_ARTICLE_BATCH_SIZE = 512
 MINISITES_ROUTE = "/minisites"
 CountedLink = tuple[str, str, int]
 
@@ -619,8 +620,29 @@ class Site:
         )
         if minisites:
             choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
-        self.groups_page("/", SITE_NAME, choices)
+        self.home_page(choices, [a.path for a in articles if a.path in listed_paths])
         self.search_navigation(records, media_records)
+
+    def home_page(self, groups: list[CountedLink], article_paths: list[str]) -> None:
+        """Let the browser fetch just one batch of paths per random article."""
+        size = RANDOM_ARTICLE_BATCH_SIZE
+        for start in range(0, len(article_paths), size):
+            write_new(
+                self.output / "assets" / "random-articles" / f"{start // size}.json",
+                json.dumps(article_paths[start : start + size]),
+            )
+        self.page(
+            "/",
+            render_page(
+                "directory.html",
+                SITE_NAME,
+                "/",
+                groups=groups,
+                script="/assets/random-article.js" if article_paths else "",
+                article_count=len(article_paths),
+                batch_size=size,
+            ),
+        )
 
     def search_navigation(
         self, records: Iterable[Document], media_records: Sequence[MediaSearchRecord]

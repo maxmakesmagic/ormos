@@ -35,7 +35,13 @@
   </section>
 </div>
 <section class="archive-home-index" aria-labelledby="archive-directory-heading">
-  <h2 id="archive-directory-heading">Browse the archive</h2>
+  <div class="archive-home-browse">
+    <h2 id="archive-directory-heading">Browse the archive</h2>
+    {% if article_count %}
+    <button type="button" id="random-article" data-count="{{ article_count }}" data-batch-size="{{ batch_size }}" hidden>Random article</button>
+    {% endif %}
+  </div>
+  <div id="random-article-status" role="status"></div>
   {{ counted_links(groups, "directory") }}
 </section>
 <div class="archive-home-supporters">{{ home_supporters() }}</div>

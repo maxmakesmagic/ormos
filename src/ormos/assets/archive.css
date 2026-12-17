@@ -531,8 +531,18 @@ html:has(> body.archive-home), body.archive-home { overflow-x: clip; }
 .archive-home-search button:active { text-decoration: underline; }
 .archive-home-search :is(input, button):focus-visible { z-index: 1; outline-color: var(--home-gilt); }
 .archive-home-index { margin-block: clamp(2rem, 5vw, 3.5rem); }
+.archive-home-browse {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  margin-bottom: 1rem;
+}
+.archive-home-browse button { background: transparent; color: var(--accent); }
+.archive-home-browse button:hover { background: var(--accent); color: white; }
 .archive-home-index h2 {
-  margin: 0 0 1rem;
+  margin: 0;
   font-size: clamp(1.65rem, 4vw, 2.5rem);
   overflow-wrap: break-word;
   min-width: 0;

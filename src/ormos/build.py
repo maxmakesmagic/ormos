@@ -38,6 +38,7 @@ SITE_ASSETS = (
     "ormos-home-preview.png",
     "ormos-mark.svg",
     "ormos-wordmark.svg",
+    "random-article.js",
     "search.js",
     ASSOCIATED_PAGES_SCRIPT,
     MEDIA_NOT_FOUND_SCRIPT,

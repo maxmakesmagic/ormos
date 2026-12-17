@@ -1,5 +1,6 @@
 """Check the generated archive navigation."""
 
+import json
 import re
 from dataclasses import replace
 from pathlib import Path
@@ -43,6 +44,43 @@ def _write_navigation(
 def _pagination(page: str) -> str:
     start = page.index('<nav class="pagination"')
     return page[start : page.index("</nav>", start)]
+
+
+def test_random_article_batches(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Offer each standalone article once, even in a partial final batch."""
+    monkeypatch.setattr("ormos.site.RANDOM_ARTICLE_BATCH_SIZE", 2)
+    branch = _document("branch", "2004-02-05")
+    intro = Document.read(
+        {
+            "id": "intro",
+            "kind": "article",
+            "path": "/en/articles/intro",
+            "published": "2004-02-09",
+            "associated_pages": [branch.path],
+        }
+    )
+    first = _document("first", "2004-02-10")
+    last = _document("last", "2004-01-01")
+    event = _document("event", "2004-02-07", "event")
+    deck = _document("deck", "2004-02-08", "deck")
+    _write_navigation(tmp_path, [branch, first, intro, event, deck, last])
+
+    home = site_file(tmp_path, "/").read_text(encoding="utf-8")
+    assert 'src="/assets/random-article.js"' in home
+    assert 'data-count="3" data-batch-size="2"' in home
+    batches = tmp_path / "assets" / "random-articles"
+    assert json.loads((batches / "0.json").read_text()) == [first.path, intro.path]
+    assert json.loads((batches / "1.json").read_text()) == [last.path]
+
+
+def test_no_random_article_without_articles(tmp_path: Path) -> None:
+    """Omit the button and script if the archive only contains events."""
+    _write_navigation(tmp_path, [_document("event", "2004-02-07", "event")])
+    home = site_file(tmp_path, "/").read_text(encoding="utf-8")
+    assert "Random article" not in home
+    assert "random-article.js" not in home
 
 
 def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:
