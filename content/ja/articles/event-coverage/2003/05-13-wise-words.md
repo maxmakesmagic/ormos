@@ -7,7 +7,12 @@ title: 'Wise Words: メガチームと出会う'
 published: '2003-05-13'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: akane-sawada-7350b007
+  name: Akane Sawada
 detected_lang: ja
 metadata_evidence:
   title:
@@ -68,8 +73,6 @@ render_recovery:
   - 《強制/Compulsion》
   occurrences: 1
 ---
-*Translated by Akane Sawada*
-
 たったの一週間で、驚くほど状況が変わることもあるもんだ。まさにこの7日間というのがそれに該当している。オレは起こりつつある変革に身構えながら、アメリカの国境付近へと向かっていた。それなりに楽しく過ごしてはいたが、心は明らかに上の空だった。しかし今、オレはついにカナダのトロントへ戻ってきた。赤いゴールテープを突き抜けて、アパートの部屋へと飛びこむような気持ちだった。
 
 胸中はそんなところであったが、現実としてオレは「CMU\_TOGIT」という超巨大チームと過ごしていた。CMUは大集団であり、その全貌を知ろうとするのは困難なことだ。オレもプロツアーとなればチームメイトと過ごすが、メーリングリストには20人以上のプレイヤーを数えるこの大チームが、いかにしてうまく組織として機能しているのか大いに関心があった。何事もなければ、オレはいつもピッツバーグ経由か時々ニュージャージー経由で旅路を行く。ここ6ヶ月の間と比べると、より多く「生」でマジックのプレイができたことは、喜ばしいことだ。

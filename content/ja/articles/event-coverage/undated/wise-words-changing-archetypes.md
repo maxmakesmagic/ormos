@@ -7,7 +7,13 @@ title: 'Wise Words: Changing Archetypes'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
+  byline: '*ぱお*/米村 薫'
 detected_lang: ja
 metadata_evidence:
   title:
@@ -450,8 +456,6 @@ render_recovery:
   - Auramancer
   occurrences: 1
 ---
-*Translated By \*ぱお\*/米村 薫*
-
 ![](https://i.ormos.uk/95/3a/953aaa26f6d1188de23ebcef4844b80fe703f98308387bc929f179d337890751.jpg)
 
 いつものことだが、新しいセットが既存の環境に参入してくる時、限定環境と構築環境それぞれに新しいタイプのデッキができるというだけでなく、これまで存在していたデッキも変化していくわけだ。今週のWise Wordsでは、トーメントが加わったことによりオデッセイの限定環境がどう変化したかをチェックしてみよう。 

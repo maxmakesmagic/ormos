@@ -7,7 +7,12 @@ title: 'Wise Words: ヴェニス'
 published: '2003-04-12'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -128,8 +133,6 @@ render_recovery:
   - 《クローサの拳カマール/Kamahl, Fist of Krosa》
   occurrences: 1
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　大陸を離れて、Neil Reevesと旅をしたところ、彼と私の間で興味深い相違点が明確になった。私は、世界の多様性を見るのが好きだ。カナダより古い建物。私が住んでいる世界と、あまりにも異なる様々な世界。旅をすると、そうした相違点が見えてくる。私は観光は好きではないが、500-1000年前の古い巨大な建物の側に座り、眺めているだけで何時間も時を忘れてしまう。
 
 <table><tbody><tr><td>&#10;<h3><i>今回のイベントで最高の笑顔を見せたのは、Tomi Walamiesだった。</i></h3>&#10;</td></tr>&#10;</tbody></table>

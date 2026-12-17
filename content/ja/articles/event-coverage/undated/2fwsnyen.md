@@ -7,7 +7,12 @@ title: オンスロート・リミテッドレビュー ：ビースト
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: akane-sawada-7350b007
+  name: Akane Sawada
 detected_lang: ja
 metadata_evidence:
   title:
@@ -555,8 +560,6 @@ render_recovery:
   - 《ドカーン！/Kaboom!》
   occurrences: 1
 ---
-*Translated by Akane Sawada*
-
 シリーズ6回目となる、リミテッド・プレイでのオンスロートのカード考察だ。5回目の記事は[ここ](/en/articles/event-coverage/2003/02-18-onslaught-limited-review-zombies)で読める。
 
 ### 《ビースト/Beasts》

@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: reinakazawa
   name: Rei Nakazawa
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -62,8 +65,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　現実世界では、大都市は興奮や興味深い出来事と同義語です。マジックも例外ではありません。ここ数年、毎年新しいブロックを初めて眺めるたびに、私のあごは落ちっぱなしです。ラヴニカでも多くの新しい出来事が、メカニズム的にもクリエイティブ的にも起こっていて、その物語に費やされた空間は直前の神河ブロックにも匹敵します。そんな世界が皆さんに届けるものをいち早く紹介できるのは嬉しいかぎりですね。
 

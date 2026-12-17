@@ -7,7 +7,12 @@ title: Wizards of the Coast インビテーショナル
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: danielmyers
+  name: Daniel Myers
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 event_code: jpnews
 detected_lang: ja
 metadata_evidence:
@@ -239,8 +244,6 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### 候補者の経歴
 
 ここからの文章は、Wizards of the Coast インビテーショナルにおける24人の候補者の略歴です。それぞれの略歴の横にあるカードは、そのプレイヤーが優勝した場合にマジック・オンラインの「アバター」になるカードです。

@@ -7,7 +7,12 @@ title: スカージカードプレヴュー：《正義の命令/Decree of Justi
 published: '2003-05-16'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -138,8 +143,6 @@ render_recovery:
   - 《星の嵐/Starstorm》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 トーナメントプレイヤーvsカジュアルプレイヤー。この両者の間には**Magic**が生まれたその日より続く大きな溝がある。前者は優秀なカードを好み、後者はデカさを好む。前者は10回中10回の勝利を願うが、後者は10回中たった1回の勝利で良い、勝利は一時の事で馬鹿げているからだ。俺も昔《Shaharazad》/ 《Fork》なんて基本的に勝つ事を考えていないデックを作って、対戦相手に「悪いんだけど俺もう行かなきゃ。」って言わせていたもんだ。さて、じゃあ今度は人類に可能な限りの速度で倒してやろうかな。
 
 この両者がお互いを認めあえる点は非常に少ない。**Magic Online**で非常に人気のあるカードとして、《獣群の呼び声/Call of the Herd》と《黎明をもたらす者レイヤ/Reya Dawnbringer》がある。呼び声は優秀なパワーカードであるが、面白みには欠ける。一方でレイヤは重たく扱い辛いが、ひとたび場にでた時には…そりゃあもう…イケてるさ！　問題なのは両カードには何年もの隔たりがあるという事だ。トーナメントプレイヤーはレイヤを試してみようとも思わないし、カジュアルプレイヤーは彼の象デックの中には何か別の象を入れるだろう。

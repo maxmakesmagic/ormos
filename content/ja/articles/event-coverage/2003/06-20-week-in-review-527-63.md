@@ -7,7 +7,12 @@ title: 'Week in Review: 5月27日～6月3日'
 published: '2003-06-20'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: jeffcunningham
+  name: Jeff Cunningham
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: en
 metadata_evidence:
   title:
@@ -603,8 +608,6 @@ render_recovery:
   - 《樺の知識のレインジャー/Birchlore Rangers》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 こんばんは。そしてWeek in Reviewへようこそ。
 
 最近のニュースについて見ていくことにしよう。

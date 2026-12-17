@@ -7,7 +7,12 @@ title: Some Near Misses
 published: '2003-11-02'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: paulsottosanti
+  name: Paul Sottosanti
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptno03ja
 detected_lang: ja
 metadata_evidence:

@@ -10,6 +10,9 @@ column: House of Cards
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 4jq6mc89
 detected_lang: ja
 metadata_evidence:
@@ -183,8 +186,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　かつて[黒特集](/en/articles/houseofcards/2004/02-05-black-out)（注：リンク先は英語）の時の僕の記事で、僕は「世の中にレアのネズミなんてものは存在しない」なんて文章を書いた（ああ、はいはい、《霧衣の究極体/Mistform Ultimus》ね。でも言いたいことはわかるだろうさ）。しかしどうやら、*神河物語*のデザイナーは僕をバカみたいな感じにしようとしてるみたいだね。ああ、どうやらこいつは、今後何ヶ月もの間僕を虜にするために登場してきたみたいだよ。他にどんな理由があって、こいつは毎日僕に向かって「やあ」なんて語りかけてくるんだい？ こいつは陰謀だね。他にどんな理由があって、ブライアン・ティンズマンが夜に僕の部屋に忍び込んで、僕の豚さん貯金箱の中身を入れ替えるなんて事があるんだい？ 絶対やつがやったんだ。他にどんな理由があって、僕がビル・ローズに僕の考えを盗まれないように、夜寝るときにアルミ箔の帽子をかぶっている件について、彼がなんのコメントをしないなんてことがあるんだい？ 彼はそいつを出し抜く方法を見つけたからさ。他にどんな理由があって、*神河物語*にこのカードが入ったんだい？ 
 

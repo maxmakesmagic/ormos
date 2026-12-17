@@ -10,6 +10,9 @@ column: Latest Developments
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 4z5cek2x
 detected_lang: ja
 metadata_evidence:
@@ -247,8 +250,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ### 微妙な重複
 

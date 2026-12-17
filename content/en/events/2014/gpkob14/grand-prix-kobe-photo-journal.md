@@ -7,7 +7,12 @@ title: GRAND PRIX KŌBE PHOTO JOURNAL
 published: '2014-08-22'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: asako-seo-fc26c4cb
+  name: Asako Seo
+translated_by:
+- slug: ben-swartz-aef3719c
+  name: Ben Swartz
 event_code: gpkob14
 detected_lang: en
 metadata_evidence:
@@ -52,8 +57,6 @@ archive_source:
   sha256: 6b209b396728ec8b7d4e0fd07053068b995c4189de9a5a11158980210854e37e
 render_recovery: []
 ---
-*By Asako Seo, translated by Ben Swartz* 
-
 At last, Grand Prix Kōbe 2014 has started. Let's make our way to the tournament venue.
 
 The venue is at the Kōbe International Exhibition hall. The Port Liner Monorail's Shimin Hiroba station is nearby. The monorail connects from downtown Kōbe passes through the venue and terminates at Kōbe Airport. 

@@ -7,7 +7,12 @@ title: 'Week In Review: April 11-18, 2002'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -142,10 +147,6 @@ render_recovery:
   - Faceless Butcher
   occurrences: 1
 ---
-### 
-
-*Translated by miyaken*
-
 ### U.S. Regionals
 
 ![](http://www.wizards.com/regionals/images/regionals.gif)昨年同様、多くの参加者を集めた U.S. Regionals は、我々を失望させることはなかった。 参加者が一番多かったオハイオバレーには、700 人近いプレイヤーが集まったのだ。 ノースイーストとニューイングランド―メタゲームを語る上で一番重要な地域のひとつ―は、それぞれ 300 人以上の参加者が集まった。 ちょうどこの記事を書いているころ、Sideboard スタッフの手によって、トーナメント結果の半分ほどが[こちら](/en/events/2002/2002regionals/u-s-and-canada-regionals-decklists)に掲載されている。 トーナメント主催者から結果が到着するたびに、より多くの結果が掲載されることになるだろう。 

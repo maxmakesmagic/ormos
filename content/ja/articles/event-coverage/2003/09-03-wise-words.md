@@ -7,7 +7,12 @@ title: 'Wise Words: 大急ぎ'
 published: '2003-09-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -135,8 +140,6 @@ render_recovery:
   - 《突進する石背獣/Charging Slateback》
   occurrences: 2
 ---
-*Translated by miyaken*
-
 数週間、オレは Wise Words の全計画が立ててあるパソコンに向かった。イベントが過ぎ去り、オレの進路は舗装された道のようにクリアになり、すべてが済んだときに考察するためにオレが必要としたものは、ブリキ男（心）、臆病なライオン（勇気）、そしてスケアクロウ（もしオレが知恵を持っているなら……）。あの数週間は、オレの前にすごい霧が立ちこめているかのように見え、締め切りはオレを地獄へと歩を進ませる。
 
 その数週間の中から、今回の話題を取り上げよう。

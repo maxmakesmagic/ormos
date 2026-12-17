@@ -7,7 +7,13 @@ title: Extendedフォーマットの変更について
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: kylemurray
+  name: Kyle Murray
+  byline: Kyle Murray, Magic Brand Manager
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: jpnews
 detected_lang: en
 metadata_evidence:
@@ -45,10 +51,6 @@ archive_source:
   sha256: 46b8c6fc916bd4cc4e16c232951534f925614ac42f6cbb5873161ceb1a44c55a
 render_recovery: []
 ---
-### 
-
-*Translated by Keita Mori*
-
 今秋、時期大型セットである Onslaught が加わることで、Extended フォーマットは大きく変貌を遂げることとなりました。Standard が 3 セット（=ブロック）ごとに「入れかわる」のと同様に、Extended も 3 ブロック単位でのものとなります。Standard が 4~6 セットで構成されるように、Extended は 6~8 セットで構成されます。
 
 この変更によって Onslaught 参入後に Extended を構成する実際のセットは以下の通り。Onslaught、Odyssey、Invasion、Mercadian Masques、Urza’s Saga、Tempest です。ちなみに、基本セットはリリースされた時期のセット（=ブロック）に含まれるものと数えられます。つまり、6 版(Classic)と 7 版が新 Extended フォーマットに含まれます。

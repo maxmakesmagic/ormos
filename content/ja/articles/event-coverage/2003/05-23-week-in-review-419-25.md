@@ -7,7 +7,12 @@ title: 'Week in Review: ４月19日～25日'
 published: '2003-05-23'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -110,8 +115,6 @@ render_recovery:
   - 《チェイナーの布告/Chainer’s Edict》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### グランプリ・プラハ
 
 ![](http://wizards.com/grandprix/images/NEW_GP.jpg)

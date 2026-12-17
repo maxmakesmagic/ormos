@@ -10,6 +10,9 @@ column: Building on a Budget
 authors:
 - slug: nateheiss
   name: Nate Heiss
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 68knjwce
 detected_lang: ja
 metadata_evidence:
@@ -160,8 +163,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　今日の“お手軽デッキ”は、ちょっと先の未来を見てみようと思う。今回も普段どおりにデッキを組むけれど、普段と違うのは神河物語のプレビューカードを使うことだ……おまけにカード４枚が費用ゼロだしね！ 
 

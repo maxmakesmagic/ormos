@@ -7,7 +7,12 @@ title: 'Wise Words: Adventures in Sealed Deck'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: en
 metadata_evidence:
   title:
@@ -527,8 +532,6 @@ render_recovery:
   - 《沼/Swamp》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　これまでの“Wise Words"の記事には、どうやらパターンがあるようだ。“Wise Words"は大抵、（リミテッド王国にはまりっぱなしの）マジックの技術か、プロツアーのコミュニティに誰がどんな奴で誰が誰に揉め事を起こしてるかを知らせるためのゴシップかの、２つのカテゴリーのどっちかに落ち着くことになる。
 
 <table><tbody><tr><td>&#10;<h3><i>誰にだって、うまくいったトーナメントもあれば、ろくでもなかったやつもある。</i></h3>&#10;</td></tr>&#10;</tbody></table>

@@ -7,7 +7,12 @@ title: Wizards of the Coast インビテーショナル
 published: '2003-02-08'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: danielmyers
+  name: Daniel Myers
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 event_code: jpnews
 detected_lang: ja
 metadata_evidence:
@@ -61,8 +66,6 @@ render_recovery:
   occurrences: 2
 ---
 ### さあ投票してください！---今回は、本当に投票できます
-
-*Translated by Kenji Suzuki*
 
 ### 編集者から一言
 

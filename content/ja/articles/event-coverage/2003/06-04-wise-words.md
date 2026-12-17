@@ -7,7 +7,12 @@ title: 'Wise Words: 日本の話'
 published: '2003-06-04'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,8 +49,6 @@ archive_source:
   sha256: 9447e9880bf5977e4019654f1a6e85a100ff667b9658cbd3b3323e5e9817746d
 render_recovery: []
 ---
-*Translated by miyaken*
-
 オレはいま、東京から横浜へと向かうバスの中で、少しばかりわくわくしている。オレにとって日本という国は実にすばらしい国だ。日本で開催された過去 3 回のプロツアーで、7 位、11 位、31 位という成績をオレに与え、そのことを語る機会をこうして与えてくれているのだから。そうそう、日本人はすばらしい文化や歴史を持っているにもかかわらず、世界で一番そのことについて無頓着な人々だ。
 
 <table><tbody><tr><td>&#10;<h3><i>外国を飛び回るデカい口をしたカナダ人なら、ちょっとおもしろい話がある</i></h3>&#10;</td></tr>&#10;</tbody></table>

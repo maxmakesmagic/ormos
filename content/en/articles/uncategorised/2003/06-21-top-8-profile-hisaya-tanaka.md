@@ -10,6 +10,9 @@ column: Event Coverage
 authors:
 - slug: keita-mori-a4707b34
   name: Keita Mori
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 detected_lang: en
 metadata_evidence:
   column_correction:
@@ -67,8 +70,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-*Translated by Ron Foster*
-
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/natjp03/a947.jpg)
 
 The 2002-2003 Pro Season is one Hisaya Tanaka is not likely to forget soon. After placing 13th at PT Chicago—the highest ranked Japanese player at that event—he went on to become the GP Kyoto Finalist, solidly establishing his credentials as one of Japan's best Limited players. Now, he hopes to add another title to his résumé: National Champion.

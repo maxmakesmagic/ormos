@@ -7,7 +7,13 @@ title: 'Week in Review: ３月22日～28日'
 published: '2003-04-17'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+  byline: Alex Shavartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -100,8 +106,6 @@ render_recovery:
   - 《触れられざる者フェイジ/Phage the Untouchable》
   occurrences: 2
 ---
-*Translated by Kenji Suzuki*
-
 ### プロツアー・ベニス
 
 小さいTimmy（訳注：巨大なクリーチャーで攻撃するなど、派手な手段で勝つことが好きなタイプのプレイヤーのこと）の諸君にとってはこれ以上幸せなことはないことだろう。

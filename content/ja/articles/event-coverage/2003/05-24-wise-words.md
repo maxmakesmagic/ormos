@@ -7,7 +7,12 @@ title: 'Wise Words: ミルトン'
 published: '2003-05-24'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -56,8 +61,6 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　私は疲れきっている。私の仕事は、ゲームをプレイし、そのために世界中を旅して、個人的な経験談を原稿にまとめることだ。この作業には、1週間に40時間もかからない。私は週末を、オタクに囲まれて過ごす。ヴェニス、シカゴ、横浜……私は既に、地球を2～3周した。かつて、世界が遠ざかる様を窓に張り付いて熱心に眺めていた子供は、今では読書に耽り、ふと目を上げると離陸したことに気がつく程度にまで、無関心になってしまった。
 
 　完璧に疲れきっている。怒りっぽいといってもいい。

@@ -7,7 +7,13 @@ title: Grand Prix Kyōto 2015 Photo Journal
 published: '2015-04-18'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: asako-seo-fc26c4cb
+  name: Asako Seo
+  byline: Seo Asako
+translated_by:
+- slug: ben-swartz-aef3719c
+  name: Ben Swartz
 event_code: gpkyo15
 detected_lang: en
 metadata_evidence:
@@ -52,8 +58,6 @@ archive_source:
   sha256: 43d85a4b065c63efb3dd40d76e03774a8316f118ac4425ab47c89b2f9ecde42b
 render_recovery: []
 ---
-*By Seo Asako and translated by Ben Swartz*
-
 During Spring in the ancient capital of Japan many Legacy decks have bloomed here at Grand Prix Kyōto 2015. Join us, won't you?
 
 * * *

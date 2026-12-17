@@ -7,7 +7,12 @@ title: 'Wise Words: 黒'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -569,8 +574,6 @@ render_recovery:
   - 《呪われたケンタウルス/Accursed Centaur》
   occurrences: 1
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　今私がこれを書いている時、私の部屋は洗濯物やカードや本などでぐちゃぐちゃになっている。まだプロツアーまで2週間もあるというのに、なぜ私が荷作りを始めているのかというと、私は今回も、ウィスコンシンのMaher家に厄介になる予定だからだ。半年前みたいに。Maher家ではBob、Courtney、猫のBrinkley、そしてNeil Reevesと会えるだろう。Courtneyの息子たちは、マスターズ・ヴェニスの準備をするのだ。準決勝でKai、Dirk、Marcoらと対戦できるように。
 
 　向こうに着いたら、もうすぐ消滅するマスターズや、先週起きたことなどについて、このコラムで取り上げる予定だが、とりあえずその前に、やっておかなければならないことがある。すなわち、オンスロート・カード・ランキングでまだ残っている、青と黒だ。今週は、沼の暗い栄光を取り上げる。本稿でいくつかの疑問が解消すれば、幸いである。

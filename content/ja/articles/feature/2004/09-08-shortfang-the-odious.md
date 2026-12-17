@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: mikeflores
   name: Mike Flores
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: rcap1v8m
 detected_lang: ja
 metadata_evidence:
@@ -239,8 +242,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　私がこのカードを好きな理由はたくさんあります。
 

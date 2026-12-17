@@ -7,7 +7,12 @@ title: 'Pro Tour-Houston Preview: The Playtest Groups'
 published: '2002-11-09'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: ken-krouner-ba405f74
+  name: Ken Krouner
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:

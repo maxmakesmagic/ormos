@@ -8,8 +8,14 @@ published: '2009-12-16'
 column_slug: feature
 column: Feature
 authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+- slug: sandra-regalado-3cfdc9a6
+  name: Sandra Regalado
+- slug: daniel-mencia-a2014b0a
+  name: Daniel Mencía
+translated_by:
+- slug: eli-shiffrin-3d3539fb
+  name: Eli Shiffrin
+  byline: Eli Shiffrin (L3, USA)
 detected_lang: en
 metadata_evidence:
   title:
@@ -61,8 +67,6 @@ archive_source:
   sha256: 441ba97b759d3238686fc5ec7097acc191a503278df7b2e681317eff8e3e3437
 render_recovery: []
 ---
-*Translated by Eli Shiffrin (L3, USA)*
-
 ### Introduction
 
 In this guide, we will discuss Two-Headed Giant (2HG), the multiplayer *Magic: The Gathering* format in which two teams of two players each face off for one game. This format, which has been DCI-sanctioned since 2007, is still unknown to many due to it being played so rarely; for that matter, it's rare to have the opportunity to judge such an event seeing as there are so few tournaments in this format.

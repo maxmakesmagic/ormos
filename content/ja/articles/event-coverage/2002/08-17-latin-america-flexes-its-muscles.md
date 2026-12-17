@@ -7,7 +7,12 @@ title: Latin America Flexes Its Muscles
 published: '2002-08-17'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: joshbennett
+  name: Josh Bennett
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:

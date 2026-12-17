@@ -7,7 +7,12 @@ title: レギオン・リミテッドレビュー：緑
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -359,8 +364,6 @@ render_recovery:
   - 《樹根スリヴァー/Root Sliver》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 リミテッド環境から見たレギオンのカード評価シリーズ連載も、これが３回目だ。２回目は[こちら](/ja/articles/event-coverage/undated/xwj5nt9c)でどうぞ。
 
 ### 緑

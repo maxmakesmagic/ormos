@@ -7,7 +7,12 @@ title: 'Week in Review: ７月２日～８日'
 published: '2003-07-31'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: jeffcunningham
+  name: Jeff Cunningham
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -282,8 +287,6 @@ render_recovery:
   - 《陰謀団式療法/Cabal Therapy》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 Week in Reviewへようこそ。
 
 最近起こったニュースを見ていくことにしよう。

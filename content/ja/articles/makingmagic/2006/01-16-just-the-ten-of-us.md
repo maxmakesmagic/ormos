@@ -10,6 +10,9 @@ column: Making Magic
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: r27yxmy3
 detected_lang: ja
 metadata_evidence:
@@ -229,8 +232,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ![](https://i.ormos.uk/a7/4e/a74e887535f48a448379a3e62d9f605450eb6340d21b1050a2615f1691bad93e.jpg)
 

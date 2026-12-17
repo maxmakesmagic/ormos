@@ -7,7 +7,13 @@ title: 'Deck Tech: Affinity'
 published: '2004-02-27'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: paulsottosanti
+  name: Paul Sottosanti
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+  byline: 森 慶太
 detected_lang: en
 metadata_evidence:
   title:
@@ -51,8 +57,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Translated By 森 慶太
-
 ![Scale of Chiss-Goria](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scale+of+Chiss-Goria)
 
 「![Tap](/assets/mana/tap.svg):対象のクリーチャーはターン終了時まで +0/+1 の修正を得る」

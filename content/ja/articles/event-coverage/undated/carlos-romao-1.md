@@ -7,7 +7,12 @@ title: インタビュー：Carlos Romao ～ パート１
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -65,10 +70,6 @@ render_recovery:
   - Memory Lapse
   occurrences: 1
 ---
-### 
-
-*Translated by Kenji Suzuki*
-
 君達が「マジック世界チャンピオン」という言葉について考えるときには、その権威が頭に思い浮かぶことだろう。Kai BuddeやJon Finkelといった真のスーパースターが、世界一を決めるこのトーナメントにおいて勝利することによって、その伝説的と言える戦歴を輝かせることとなった。これは驚くべき事ではない。なぜならこのトーナメントの環境自体、他のどんなトーナメントよりも技術を要求するものだからだ。全 18 回戦、3 つの異なったフォーマットで、通常のプロツアーよりも土地事故や相性の悪い組み合わせで負ける可能性がずっとずっとある。結果として、ベスト 8 は通常多くのベテランプレイヤーで埋め尽くされ、お互いにこのゲームにおける最大の名誉のために戦うということになる。
 
 ![](http://www.wizards.com/sideboard/images/worlds02/507.jpg)

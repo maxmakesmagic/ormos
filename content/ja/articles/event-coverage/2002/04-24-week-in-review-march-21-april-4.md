@@ -7,7 +7,12 @@ title: 'Week In Review: March 21 - April 4'
 published: '2002-04-24'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -115,8 +120,6 @@ render_recovery:
   - Compulsion
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### グランプリ－バルセロナ
 
 <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPBAR02/917.jpg"><br><i>日の当たる場所に躍り出た Noah Boeken。</i></td></tr></tbody></table>

@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: reinakazawa
   name: Rei Nakazawa
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -66,8 +69,6 @@ render_recovery: []
   
 
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ![](https://i.ormos.uk/02/2f/022fb21b43b06d272041e7c17ee61ad2481840467148f40acd76d365935078c8.jpg)
 

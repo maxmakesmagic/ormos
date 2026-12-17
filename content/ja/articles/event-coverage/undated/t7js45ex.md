@@ -7,7 +7,12 @@ title: オンスロート･リミテッドレヴュー:兵士
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:
@@ -436,8 +441,6 @@ render_recovery:
   - 《疾風衣の走り手/Gustcloak Runner》
   occurrences: 1
 ---
-*Translated by Keita Mori*
-
 これはリミテッドフォーマットにおけるオンスロートのカード考察記事の第二稿目ということになる。第一稿を読んでないというキミはとりあえず[ここ](/ja/articles/event-coverage/undated/pm94zfpc)を参照するように。
 
 ### 《兵士/Soldiers》

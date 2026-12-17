@@ -7,7 +7,12 @@ title: 'Week In Review: February 1-7, 2002'
 published: '2002-02-21'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -139,8 +144,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### Coming Up: グランプリ－ハイデルベルグ
 
 ![](https://i.ormos.uk/fd/df/fddfee672c07d16fbb35b69d1c892b2453f3a711d8f9fb6f318517601453edca.gif)プロプレイヤー連中にとって、ここ数週間は*トーメント*プレリリース以外なにもないオフだった。 現在*トーメント*はどこの店に行っても売っているので、ドイツで開かれるグランプリ－ハイデルベルグに向けて練習しているのではないだろうか。 プロツアーニース予選シーズン最初のこのグランプリは、初日がシールド戦、翌日は*オデッセイ－オデッセイ－トーメント*のブースタードラフトとなっている。 

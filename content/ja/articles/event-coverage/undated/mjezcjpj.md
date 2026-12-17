@@ -7,7 +7,12 @@ title: レギオン・リミテッドレビュー：白
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -318,8 +323,6 @@ render_recovery:
   - 《板金スリヴァー/Plated Sliver》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　リミテッド環境から見たレギオンのカード評価シリーズ連載も、これが5回目だ。4回目は[こちら](/ja/articles/event-coverage/undated/xv86kw31)でどうぞ。
 
 ### 白

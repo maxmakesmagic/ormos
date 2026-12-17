@@ -7,7 +7,12 @@ title: Week In Review： １月４日～７日
 published: '2003-02-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -77,8 +82,6 @@ render_recovery:
   - 《戦慄をなす者ヴィザラ/Visara the Dreadful》
   occurrences: 2
 ---
-*Translated by Kenji Suzuki*
-
 ### グランプリ・ニューオリンズ
 
 プロツアー・ヒューストンから数週間がたち、エクステンドのシーズンがグランプリ・ヒューストンでまたこの地に帰ってきた。この地は、現地の人が嘆いているのを聞いたことがあるかもしれないが、マジックの天国とは言えない。プレイヤーもマジックをプレイする場所も比較的少ないのだ --- しかしバーボン・ストリートが多くの若いプロプレイヤーを引きつけるということもあり、それはこの地をトーナメントの開催地としてすばらしいものにしてくれる。それにも関わらず、参加者は他の北アメリカでのグランプリと比べると非常に少ないものになった。400人にも満たなかったのだ。これを説明する説はいくつもあるが、プロツアー・シカゴが近いとか、マジック・オンラインが出来たことにより、グランプリでの現地テストというものから、マジック・オンラインがそのテストとしての役割を取って代わったということはある。

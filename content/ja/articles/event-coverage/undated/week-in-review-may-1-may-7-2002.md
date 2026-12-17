@@ -7,7 +7,12 @@ title: 'Week In Review: May 1 - May 7, 2002'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -51,10 +56,6 @@ render_recovery:
   - miyaken@iname.com
   occurrences: 1
 ---
-### 
-
-*Translated by miyaken*
-
 ### プロツアーニース
 
 ![](http://wizards.com/sideboard/images/PTNice02/654.jpg)

@@ -7,7 +7,13 @@ title: Grand Prix Kobe 2015 Photo Journal
 published: '2015-11-20'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: asako-seo-fc26c4cb
+  name: Asako Seo
+  byline: Seo Asako
+translated_by:
+- slug: ben-swartz-aef3719c
+  name: Ben Swartz
 event_code: gpkob15
 detected_lang: en
 metadata_evidence:
@@ -52,8 +58,6 @@ archive_source:
   sha256: 07459fe03dc8868a2fec6ae03cc5d2dbeeb19761e7380b8ff64fdd234d90970b
 render_recovery: []
 ---
-*by Seo Asako and translated by Ben Swartz*
-
 Welcome to Grand Prix Kobe 2015. Because the event is so large, the Side Events and artists are on the first floor, while the main event is on the second floor. Let's explore!
 
 * * *

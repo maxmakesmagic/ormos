@@ -7,7 +7,12 @@ title: Last Chance Qualifier
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: jeffdonais
+  name: Jeff Donais
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptbos02
 detected_lang: ja
 metadata_evidence:

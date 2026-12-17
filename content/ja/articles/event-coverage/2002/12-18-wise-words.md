@@ -7,7 +7,12 @@ title: Wise Words ～ かつてのヒーロー
 published: '2002-12-18'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -130,8 +135,6 @@ render_recovery:
   - 《悟りの教示者/Enlightened Tutor》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 今日私はちょっと悲しい。
 
 でも私は自分を幸せだと思うべきなのかもしれない。トロントの南部に良い場所を見つけることが出来たし、ヒューストンでの週末は良いものになったし、イングランドに居たときには無かったケーブルモデムとケーブルテレビと、そして車を今は手に入れたし。生活のちょっとした出来事の多くが今まさに私に良いように進んでくれている。私はもっと喜んでいるに違いないと思うかもしれない。

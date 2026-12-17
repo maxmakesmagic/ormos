@@ -7,7 +7,13 @@ title: 'Week in Review: ２月19日～26日'
 published: '2003-03-29'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+  byline: Alex Shavartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -160,8 +166,6 @@ render_recovery:
   - 《激浪の多相の戦士/Riptide Shapeshifter》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### グランプリ・ボストン
 
 600人と少しのプレイヤーがボストンで行われる通算３回目のグランプリに参加した。２つとかそれ以上の不戦勝を誇らしげに持っている人たちがたくさんいるのをみて、オーガナイザーは１日目を---数えてみよう---スイスドロー**９回戦**で行うことに決めたのだ。現在に至るまで、１日目が９回戦で行われたグランプリで私が覚えているのは日本で開かれたものだけだ。しかしそれは大きな問題にはならず、イベントは非常にスムーズに進行した。最終ラウンドは午後11時より前に終わったが、これは朝にシールドデッキを構築して登録するという余計な時間がかかる事を考えれば明らかに偉業と言えるものだろう。

@@ -7,7 +7,12 @@ title: 'Wise Words: なんと言えばいいのだろう？'
 published: '2003-07-12'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: takafumi-sugiki-05411b56
+  name: Takafumi Sugiki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -71,8 +76,6 @@ render_recovery:
   - 《流れ込む知識/Rush of Knowledge》
   occurrences: 2
 ---
-*Translated by Takafumi Sugiki*
-
 一体、なんと言えばいいのだろうか？捕球できると思ったゴロをイレギュラーしたとしかいいようが無い。みんな「選手権で一体何が起こったのか？」をオレに聞きたがっていて、そんな時に頭をよぎるのは１日目を終了した時点でもらっていた祝いの言葉だった。しかしながら、2回目のドラフトで微妙な間違いを犯してしまうという羽目に陥った（これについては来週書くつもりだが、これは、難問としか言いようが無い。読んでくれ！）。運という、みんなが忘れてしまいたい要素も、ゲームの一面としてあった。
 
 　オレにとって哀歌がふさわしいものだったが、最近の選手権の中では1、2を争うくらい楽しかった。伏兵ジョッシュ・ライダーの勝利や、言葉のジャブでオレを負かそうというピート・ラドンジックの面白く、くだらない試みや、モントリオールの美しさと国の代表を賭けて戦うことへの純粋な喜び。しかし、オレの個人的な連勝からの連敗街道への墜落より、もっといろんなことがこの週末は起こったわけで、時間も紙面もあることだし、それらを書いてみようか。

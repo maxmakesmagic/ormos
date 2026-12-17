@@ -7,7 +7,13 @@ title: 第九局焦點對戰：Kai Budde（德國） v.s. Brian Davis（美國�
 published: '2000-01-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: anthonyalongi
+  name: Anthony Alongi
+translated_by:
+- slug: credit-8573a0f5
+  name: 杨俊杰
+  byline: 楊俊傑
 detected_lang: zh
 metadata_evidence:
   title:

@@ -7,7 +7,12 @@ title: Oddysey Block Team Rochester
 published: '2002-09-28'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: aaronforsythe
+  name: Aaron Forsythe
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:

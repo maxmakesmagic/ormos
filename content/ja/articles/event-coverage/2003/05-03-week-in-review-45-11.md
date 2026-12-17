@@ -7,7 +7,13 @@ title: 'Week in Review: ４月５日～11日'
 published: '2003-05-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+  byline: Alex Shavartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -192,8 +198,6 @@ render_recovery:
   - 《炎の冠/Crown of Flames》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### グランプリ・京都
 
 ![](https://i.ormos.uk/71/d2/71d2e930db6dd56e55491d43e7c2000f13c4378a9f30b79738a011651edf1498.jpg)

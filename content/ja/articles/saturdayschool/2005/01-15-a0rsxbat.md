@@ -10,6 +10,9 @@ column: Saturday School
 authors:
 - slug: johncarter
   name: John Carter
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
 detected_lang: ja
 metadata_evidence:
   title:
@@ -90,8 +93,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Kaoru Yonemura*
 
 　神河謀叛のプレビューが始まり、前々から予告していた通り、土曜学校でも謀叛のプレビュー・カードを取り扱います。このカードはあまりに大きいので、詰め込むのにくつべらが必要なほどでした。先に勉強を済ませてしまって、お楽しみはその後に取っておきましょう。
 

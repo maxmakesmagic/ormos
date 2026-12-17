@@ -7,7 +7,12 @@ title: 大陸選手権の賞金分配に関して
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: sideboard-staff-549040fa
+  name: Sideboard Staff
+translated_by:
+- slug: yoshiya-shindou-4526305a
+  name: Yoshiya Shindou
 event_code: jpnews
 detected_lang: ja
 metadata_evidence:
@@ -45,10 +50,6 @@ archive_source:
   sha256: 415d688c79ac6da9d119b4facedb52c4635f3961819ca4652043059661ff3b55
 render_recovery: []
 ---
-### 
-
-*Translated by Yoshiya Shindou*
-
 変化しつづける世界の Magic トーナメントでの賞金の配分を適切かつ効率良く行うために、Wizards of the Coast 社は、2002 年以降の大陸選手権に関して、若干の変更を行うことを決定した。
 
 参加国のもっとも少ない 2 つの大陸選手権、すなわちアジア・パシフィック選手権と南米選手権は、今後は開催されない。その賞金の一部は、その地域に属するいくつかの国の国別選手権の賞金に加算されることになる。その正確な金額は、その国での DCI 公認トーナメント活動のレベル、DCI に登録したプレーヤーの人数、Magic: The Gathering 全体の実績などにしたがって決定される。例えば、日本選手権の賞金総額は $50,000 になる（去年の $ 30,000より増額）。正確な賞金の配分額は、2002 年 3 月に発表される。

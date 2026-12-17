@@ -7,7 +7,12 @@ title: Wise Words：横浜
 published: '2003-06-06'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -66,8 +71,6 @@ render_recovery:
   - 《焼けつく肉体/Searing Flesh》
   occurrences: 2
 ---
-*Translated by Yoshiya Shindo*
-
 　日本におけるプロツアーも、その第四章が記録された。アジアの美を詩的に語るとか、横浜の歴史に触れるとか、まあそんな類もありだろうが、なにしろオレは12時間前に飛行機を降りたばっかりで、最悪の時差ぼけで、今日が新しいアパートへの引っ越しで、おまけにこのページをたわごとで埋めるための、週末に起こった様々な話が多すぎると来たもんだ。とにかく先に進めよう。
 
 ### チャンピオン

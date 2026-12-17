@@ -7,7 +7,12 @@ title: 2004 World Championships Feature
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: eventcoveragestaff
+  name: Event Coverage Staff
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 event_code: worlds04ja
 detected_lang: ja
 metadata_evidence:

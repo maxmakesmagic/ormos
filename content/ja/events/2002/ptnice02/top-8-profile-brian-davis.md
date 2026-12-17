@@ -7,7 +7,12 @@ title: Top 8:Brian Davis
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptnice02
 translation_of: s2717q4h
 detected_lang: ja

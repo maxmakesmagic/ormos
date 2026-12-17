@@ -8,8 +8,11 @@ published: '2010-04-12'
 column_slug: uncategorised
 column: uncategorised
 authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+- slug: mariano-lahoz-8780c7da
+  name: Mariano Lahoz
+translated_by:
+- slug: damian-hiller-fb915e47
+  name: Damian Hiller
 detected_lang: en
 metadata_evidence:
   title:
@@ -60,7 +63,7 @@ archive_source:
   sha256: 0ecc0752d0a047c8ced4d67bdf8d70a7cb304bd1324fecccc825d493cc132af1
 render_recovery: []
 ---
-Translated and edited by Damian Hiller
+Edited by Damian Hiller
 
 First of all, I'll introduce myself. My name is Mariano Lahoz and I'm at the moment a L1 judge since three months ago and I've been an organizer for almost three years. I live in Neuquen, Argentina. In this article I'm going to comment on my experience of becoming a certified L1 Judge, for which I needed to take the exam three times in order to accomplish my goal.
 

@@ -7,7 +7,12 @@ title: 'Top 8 Profile: Tooru Maegawa'
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: takayuki-nagaoka-6f491dc4
+  name: Takayuki Nagaoka
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 event_code: natjp03
 detected_lang: en
 metadata_evidence:
@@ -88,8 +93,6 @@ render_recovery:
   - Ray of Revelation
   occurrences: 35
 ---
-*Translated by Ron Foster* 
-
 ![](http://www.wizards.com/sideboard/images/natjp03/a948.jpg)
 
 Tooru Maegawa burst onto the stage like a comet at this year's National Championship. While this is his first major appearance, he's actually been playing since the beginning, starting with a Japanese 4th Edition Starter pack 7 years ago. All the years of practice have paid off this weekend, with a Top 8 finish and a chance to take a National title for the 23-year old college student.

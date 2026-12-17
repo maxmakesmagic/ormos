@@ -7,7 +7,12 @@ title: Wise Words - 2002年総括
 published: '2003-01-31'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -82,8 +87,6 @@ render_recovery:
   - 《樹皮革のやっかいもの/Barkhide Mauler》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　本題に入る前に、前回のWise Wordsでの白のリストに続けて、残りの４色も載せていくことを書いた。一応、その予定はそのままで、数日後には第二段がウェブサイト上に載ることになるだろう。だが、とりあえずここではそいつは一旦おいておくことにしよう。ここでは新年を迎えるにあたり、365日程前に書いた同じような文章と同様に、先をどうこう言う代わりに去年一年を振り返ってみることにする。
 
 　そこの“Wise Words - さらば2001！”と題された文章で、オレはこんな予言をした。

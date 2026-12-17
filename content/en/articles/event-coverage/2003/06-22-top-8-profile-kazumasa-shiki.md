@@ -7,7 +7,13 @@ title: 'Top 8 Profile: Kazumasa Shiki'
 published: '2003-06-22'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: credit-d65bd478
+  name: 松井健治
+  byline: Kenji Matsui
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 detected_lang: en
 metadata_evidence:
   title:
@@ -51,8 +57,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-*Translated by Ron Foster*
-
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natjp03/a951.jpg)
 
 This is Shiki's third Nationals, and hopefully the third time's the charm for this 19-year old player from Nagasaki. 

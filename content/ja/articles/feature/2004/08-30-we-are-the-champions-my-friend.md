@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: reinakazawa
   name: Rei Nakazawa
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 5ygj8j03
 detected_lang: ja
 metadata_evidence:
@@ -63,8 +66,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 [![](https://i.ormos.uk/0a/d2/0ad2926b89a444618104b87b61e8919c99ad45c7d3182cdfff85c1e05e3ef876.jpg)](https://web.archive.org/web/20071103113840/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1&lang=ja) 　あるものは神河(かみがわ)を「萬の物語の地」と呼びます。しかし、これらの物語も、神がその意志を貫き通したら、悲劇として終わってしまうでしょう。神河物語(かみがわものがたり)では新たな次元が登場しますが、そこは今深刻な状況に陥っています。血に飢えた大峨(おおが)や策略に長けた学者から自らの崇拝者を襲う神のごたごたまで、確かにそこには千の物語があるようです――あるいは、それ以上の。
 

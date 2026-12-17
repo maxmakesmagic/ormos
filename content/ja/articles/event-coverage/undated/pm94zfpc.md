@@ -7,7 +7,12 @@ title: オンスロート・リミテッドレビュー ：クレリック
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:
@@ -492,8 +497,6 @@ render_recovery:
   - Wheel and Deal
   occurrences: 1
 ---
-*Translated by Keita Mori*
-
 この記事はリミテッド・プレイにおける***オンスロート***のカード考察連載の第一稿目ということになる。
 
 ### はじめに

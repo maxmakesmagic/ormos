@@ -7,7 +7,12 @@ title: 'Wise Words: ピッツバーグ'
 published: '2003-08-06'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: takafumi-sugiki-05411b56
+  name: Takafumi Sugiki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -184,8 +189,6 @@ render_recovery:
   - 《切り刻まれた軍勢/Severed Legion》
   occurrences: 2
 ---
-*Translated by Takafumi Sugiki*
-
 　ピッツバーグに行けば、オレはいつでも良い時間を過ごせる。ＧＰデトロイトが終わったあと、ユージン・ハーヴェイ、ポール・ゾットザンティを引き連れ、オレの89年式"旧式"日産マキシマに飛び乗った。そして、マイク・チュリアンが危なっかしい運転をする、ネイト・へイス自慢のオレのよりまだ新しい車とレースしながら、悪名高きホバートハウスへ向かった。そこのソファーでオレはざっと500時間ぐらいの夜をすごしたことがあるかな。この、寄り道は世界につながる作業といえる。4週間ほど、CMU-TOGITの叡智はベルリンでの世界選手権で予定されている3種類のフォーマットを研究するのだ。そのためにこうやって向かっている。入り浸ることを、巨大なポテト（訳注：チュリアンのこと）の女友達レイシェルに謝らなければならない。ヘイスとゾットはいい奴なのだが、このついて回る余計な巨体は忘れてくれ。
 
 <table><tbody><tr><td>&#10;<h3><i>ゲームは友愛に起因する</i></h3>&#10;</td></tr>&#10;</tbody></table>

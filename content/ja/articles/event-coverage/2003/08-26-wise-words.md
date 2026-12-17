@@ -7,7 +7,12 @@ title: Wise Words:投票のススメ
 published: '2003-08-26'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:
@@ -76,8 +81,6 @@ render_recovery:
   - Searing Flesh
   occurrences: 1
 ---
-*Translated by Keita Mori*
-
 「何をいまさら？」
 
 なんと悲しい現実だろう。オレがマジック・インビテーショナルのウェブ投票枠で誰を選ぶかについてプロプレイヤーと話すとき、ほとんどの場合にこんな答えが返ってくるのだ。フィンケル、モーショヴッツ、キブラー、ワイズ。フィンケル、モーショヴッツ、キブラー、ワイズ。フィンケル、モーショヴッツ、キブラー、ワイズ。以下繰り返し。うんざりだね。連中は投票する前から結果が決まりきっているかのような気になって、そのせいか、誰に票を投じるかに頭を悩ませることもないだろう、ということになり、実際にインビテーショナルの投票枠はまったく代わり映えのない顔ぶれで埋まってしまうというからくりだ。

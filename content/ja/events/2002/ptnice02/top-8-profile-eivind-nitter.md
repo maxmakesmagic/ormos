@@ -7,7 +7,12 @@ title: Top 8:Eivind Nitter
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: kim-eikefet-e30511d7
+  name: Kim Eikefet
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptnice02
 translation_of: z5dc3xy5
 detected_lang: ja

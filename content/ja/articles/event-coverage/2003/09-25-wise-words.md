@@ -7,7 +7,12 @@ title: 'Wise Words: 戻ってきたぜ！'
 published: '2003-09-25'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: takafumi-sugiki-05411b56
+  name: Takafumi Sugiki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -86,8 +91,6 @@ render_recovery:
   - 《精神の願望/Mind’s Desire》
   occurrences: 1
 ---
-*Translated by Takafumi Sugiki*
-
 　*この記事は8月１4日に書き終えたものでありますが、停電とノートパソコンの不調により投稿が翌週の月曜となってしまいました。*
 
 *ここにお詫び申し上げます。ゲイリー・ワイズ*

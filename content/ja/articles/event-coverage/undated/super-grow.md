@@ -7,7 +7,12 @@ title: メタゲーム解析：Super Grow
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: brian-kibler-d5bc25d4
+  name: Brian Kibler
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -282,8 +287,6 @@ render_recovery:
   - Price of Progress
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 （文中敬称略
 
 Alan Comer が GP ラスヴェガスにおいて、大量の軽クリーチャーやキャントリップ、マナいらずの（ピッチスペル）打ち消し呪文といった搭載した青緑デッキを操って 9 位入賞を果たしたとき、多くの人々の反応は、単に彼は運がよかったのだろうというものだった。とにかくそのデッキは、単なる山積みされたクズカードにしか見えなかったのだ。マーフォークデッキに緑をタッチして《クウィリーオンのドライアド/Quirion Dryad》だって？ 土地が 10 枚こっきり？ それは Alan Comer によるいつもながらのイカレたデッキの一つにしか見えず、「強そう」というよりは「妙ちきりん」と言った風だった。

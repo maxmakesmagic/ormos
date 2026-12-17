@@ -7,7 +7,12 @@ title: Wise Words：トップ10一覧
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -534,8 +539,6 @@ render_recovery:
   - 《樹を跳ねるロリアン/Treespring Lorian》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　ある晩、部屋に座っていたときに、オレは最近疲れ果ててきていることに気がついた。２ヵ月後にはヒースローからボストンに叩き帰されることを告げられたあの日以来、生活はちょっとばかりとんでもないことになっちまった。荷物を置いたまんまの引越し、予期せざる古い友人や家族との再会、フィラデルフィアやらヒューストンやらシアトルやらロサンゼルスへの旅、来るべき休日と頭に叩き込まなきゃいけないまったく新しいリミテッド環境、かすんだ目でコンピューターに向かい、立て続けに５ゲームも６ゲームも負け続ける**Magic** Online。休みが必要なのはわかりきったことだ。
 
 <table><tbody><tr><td>&#10;<h3><i>おそらく、オレはコンピューターに向かう時間が長すぎたんだ。モニターを見つめ続ける時間が長すぎたんだ。毎日のドラフトの中での、惰性でとっていく機械的な……</i></h3>&#10;</td></tr>&#10;</tbody></table>

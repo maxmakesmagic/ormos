@@ -7,7 +7,12 @@ title: Wise Words：日本
 published: '2003-06-26'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -65,8 +70,6 @@ render_recovery:
   - 《釣り合い/Equilibrium》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　今回のコラムはずっと書きたかったやつだ。と書き出すと、「でも、ゲイリー、“Wise Words”はお前のコラムだろう？ 何を書くかはお前が選んでるんじゃないのか？ 最終決断をするのはお前じゃないのか？」とか聞いてくるやつもいるだろう。親愛なる読者諸君よ、これはまったく正しい。題材を選ぶのは**オレ**だし、この尊き狩猟場での最終決定をするのもおそらくは**オレ**だろう（おそらく、な）。しかし、今回のWise Wordsは、岡本尋(\*)と日本人ジャッジの進藤欣也(\*\*)から必要な情報をもらってようやっと完成の目を見たんだ。
 
 \*) 彼は英語をしゃべれないんで、彼との会話は少々イライラものだろう。何せオレも日本語は“サッパリ”だからだ。  

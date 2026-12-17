@@ -7,7 +7,13 @@ title: Wise Word：青
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+  byline: Gary 辛らつな顧問Wise
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -534,8 +540,6 @@ render_recovery:
   - 《諜報網/Spy Network》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 オンスロートの青を大枠で考えると、なんてひどいんだ、とただ思うことだろう。何て言うか、どこかの好き者共が作る、世界中のグロテスクな見せ物をかき混ぜたようなごった煮を見せられる、映画研究会顧問のような気分だ：頭に涙型のシンボルが押してあるだけで、全ての不適合を容認しなくちゃいけないわけだ。
 
 <figure class="card-frame"><img alt="Arcanis, the Omnipotent" src="https://i.ormos.uk/1a/10/1a10db57c554e12ca59bc136e900d8aecf1ad2f9d7dc58b480bacd48b480b600.jpg"></figure>

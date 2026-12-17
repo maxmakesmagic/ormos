@@ -7,7 +7,12 @@ title: Week in Review特大号：６月18～７月１日
 published: '2003-07-16'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: jeffcunningham
+  name: Jeff Cunningham
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: en
 metadata_evidence:
   title:
@@ -848,8 +853,6 @@ render_recovery:
   - 《サバンナ・ライオン/Savannah Lion》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 *技術的な問題ため、先週分の記事は掲載されませんでした。先週分は今週の記事に含まれています。*
 
 Week in Reviewへようこそ。

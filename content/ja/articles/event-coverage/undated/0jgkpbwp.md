@@ -7,7 +7,13 @@ title: 「カード流出が何だって？」
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: kylemurray
+  name: Kyle Murray
+  byline: カイル・マーレイ
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,11 +50,7 @@ render_recovery:
   - sbjapan@wizards.com
   occurrences: 1
 ---
-### 
-
 from magicthegathering.com
-
-*Translated by Yoshiya Shindo*
 
 マジック・マーケティング・ディレクター、カイル・マーレイからのメールより。
 

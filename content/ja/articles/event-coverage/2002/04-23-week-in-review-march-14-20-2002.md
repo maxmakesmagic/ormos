@@ -7,7 +7,12 @@ title: 'Week In Review: March 14-20, 2002'
 published: '2002-04-23'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -131,8 +136,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### プロツアー大阪
 
 ![](http://www.wizards.com/sideboard/images/PTOSA02/677.jpg)前回アメリカ人がプロツアーに勝ってからちょうど一年。  

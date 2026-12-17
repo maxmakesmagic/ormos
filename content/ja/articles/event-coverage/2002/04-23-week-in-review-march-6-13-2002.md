@@ -7,7 +7,12 @@ title: 'Week In Review: March 6-13, 2002'
 published: '2002-04-23'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -91,8 +96,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### Coming Up: プロツアー大阪
 
 今年で 2 回目となる日本でのプロツアー。 今年ブロック構築の舞台となったのは大阪。 飛行機で東京から南へ 2 時間半の大都市だ。 主要チームがプロツアー大阪のためにどんなことになっているのか緊急速報してみようか。 

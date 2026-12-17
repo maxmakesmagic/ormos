@@ -7,7 +7,12 @@ title: スカージカードプレヴュー：《ゴブリンの戦長/Goblin Wa
 published: '2003-05-15'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: mikeflores
+  name: Mike Flores
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -206,8 +211,6 @@ render_recovery:
   - 《霊体の地滑り/Astral Slide 》
   occurrences: 4
 ---
-*Translated by Rei Hashimoto*
-
 <figure class="card-frame"><a><img alt="Suq'Ata Lancer" src="https://i.ormos.uk/e5/60/e560bd9a6d612f0ea61875d6c461759126708f0016c2480007007d75f73df3ad.jpg"></a></figure>
 
 速く、単純かつ優秀：《スークアタの槍騎兵/Suq'Ata Lancer》は赤の3マナ2/2速攻として初めて登場し、永きに渡りその最高の例としてあげられてきた。トッププレイヤー達はヴィジョンズのドラフトでは当初からこいつを素早くピックしたし、側面攻撃のあまりの有能さと攻撃力から、こいつが構築デックの大黒柱になったのもまさに“速攻"だった。元来、赤黒や赤単のビートダウンデックのパーツとして考えられがちだが、《スークアタの槍騎兵/Suq'Ata Lancer》はPTパリにおけるDarwin Kastleの赤青デックや、Paul McCabeがプレイヤーオブザイヤーを確固たる物にした1997年の世界選手権ベスト8のデックにも姿を見ることができる。テンペストが発売になり、3マナどころか1マナのパワー2クリーチャーが登場してもなお、《スークアタの槍騎兵/Suq'Ata Lancer》は赤単デックで使用され続けた、例えばAndrew Pacificoの1998年のアメリカ選手権でのデックだ。そしてついにはエクステンドという環境にさえこいつは現れた、1990年後半に主流であった白赤ベースのPTジャンクだ。

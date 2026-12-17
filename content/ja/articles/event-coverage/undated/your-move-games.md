@@ -7,7 +7,12 @@ title: Your Move Gamesの内側から
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: robert-dougherty-896f8c78
+  name: Robert Dougherty
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -37,10 +42,6 @@ archive_source:
   sha256: 043279cf04ceaa0b3230a557a02d117a8d6e186ec6c48d9c10ef13c6a1c89d6d
 render_recovery: []
 ---
-### 
-
-*Translated by Yoshiya Shindo*
-
 ![](https://i.ormos.uk/2c/41/2c4153462c0c1df20291d12d90c45aa7dce81d8eca8efb3aa575ad902e2425df.jpg)
 
 　チーム"Your Move Games"（以下YMG）は、長い間プロツアーを席巻し続けています。私たちは、数年に渡って何人ものプレイヤーをプロツアーのトップ８に送り込んでいます。フォーマットに革新をもたらすようなデッキや高い技術で、複数のプレイヤーが同じプロツアーのトップ８に名乗りを上げたことも一度ではありません。その時々にわたり、他のチームが肩を並べたり、あるいは私たちを越えたりするようなこともありましたが、私たちほど長い間成功を収め続けているチームはありません。

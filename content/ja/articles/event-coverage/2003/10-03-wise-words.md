@@ -7,7 +7,12 @@ title: Wise Words：禁止カード
 published: '2003-10-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -282,8 +287,6 @@ render_recovery:
   - 《蓄積した知識/Accumulated Knowledge》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 **ban  
  《動》 1.（公的な命令の元に）禁止する。〔類〕forbid。 2.南アフリカのかつてのアパルトヘイトにおいて（違法行為の容疑下にある人物の）移動や集会の自由を剥奪する。 3.〔古〕呪う。 《名》 1.協会による公式な破門または断罪。 2.法または公式の命令による禁止。 3.（特に公の意見として表明された）譴責、断罪、非難。 4.呪い。まじない 5.（中世における）軍隊への召集。**
 

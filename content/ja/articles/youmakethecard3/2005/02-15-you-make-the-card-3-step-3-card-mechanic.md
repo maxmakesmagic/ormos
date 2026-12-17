@@ -10,6 +10,9 @@ column: You Make the Card 3
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 9xvrs6p5
 detected_lang: ja
 metadata_evidence:
@@ -70,8 +73,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 （「カードを作るのは君だ！」をご存じない？ まずは[こちら](/ja/articles/youmakethecard3/2005/01-25-you-make-the-card-3-step-1-card-art)をお読みください）
 

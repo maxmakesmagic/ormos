@@ -7,7 +7,12 @@ title: DCI News and Notes - April 11, 2002
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: jeffdonais
+  name: Jeff Donais
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,10 +49,6 @@ render_recovery:
   - jeff.donais@wizards.com
   occurrences: 1
 ---
-### 
-
-*Translated by Keita Mori*
-
 <table><tbody><tr><td><i>-サイドボードオンラインの新連載へようこそ。これは DCI マネージャー（最高責任者）である Jeff Donais 自身によって DCI 関連のニュースをお届けするコラムです。</i></td>&#10;</tr>&#10;</tbody></table>
 
 みなさん、ごきげんいかがでしょうか。

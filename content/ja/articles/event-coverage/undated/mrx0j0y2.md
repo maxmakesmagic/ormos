@@ -7,7 +7,12 @@ title: 'オンスロート・リミテッドレビュー: ゴブリン'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -464,8 +469,6 @@ render_recovery:
   - 《こじ開け/Break Open》
   occurrences: 1
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　リミテッド環境における、オンスロート・カード評価シリーズ第7弾。第6弾は[ここ](/en/articles/event-coverage/2003/03-05-onslaught-limited-review-beasts)参照。
 
 ### ゴブリン

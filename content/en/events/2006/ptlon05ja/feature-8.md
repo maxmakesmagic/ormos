@@ -8,6 +8,9 @@ published: null
 column_slug: null
 column: null
 authors: []
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 event_code: ptlon05ja
 detected_lang: en
 metadata_evidence:

@@ -7,7 +7,12 @@ title: Rochester or No?
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: aaronforsythe
+  name: Aaron Forsythe
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptchi03
 translation_of: 28dh9kh8
 detected_lang: ja

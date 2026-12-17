@@ -7,7 +7,12 @@ title: Top 8 Profile：Youhei Yamamoto
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: masami-ibamoto-77c51eb4
+  name: Masami Ibamoto
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 event_code: natjp03
 detected_lang: en
 metadata_evidence:
@@ -86,8 +91,6 @@ render_recovery:
   - Persecute
   occurrences: 30
 ---
-*Translated by Ron Foster* 
-
 ### • King of the Grinder
 
 ![](http://www.wizards.com/sideboard/images/natjp03/a958.jpg)

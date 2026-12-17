@@ -7,7 +7,12 @@ title: 'Wise Words: 2度目の引っ越し'
 published: '2003-04-23'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -50,8 +55,6 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　これまでの全人生が、1台の車の中に収まっているというのは、妙に愉快だ。実際には、私の人生の一部分はまだイギリスにあるし、別の一部分はここ、母の家にもある。今私は、父の遺品を整理しながら、どれを持っていき、どれをここに残すか検討しているところだ。ともあれ、イギリスにいる「友人」が勝手に持っていったDVDコレクションを除けば、私の全財産は車の中で、ピッツバーグへ向けて明日旅立つのを待っている。
 
 <table><tbody><tr><td>&#10;<h3><i>　この半年の経験から私は、強いチームを持つことの重要性をさらに痛感した。</i></h3>&#10;</td></tr>&#10;</tbody></table>

@@ -7,7 +7,12 @@ title: オンスロート・リミテッドレビュー ：ウィザード
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: akane-sawada-7350b007
+  name: Akane Sawada
 detected_lang: ja
 metadata_evidence:
   title:
@@ -534,8 +539,6 @@ render_recovery:
   - 《諜報網/Spy Network》
   occurrences: 1
 ---
-*Translated by Akane Sawada*
-
 シリーズ4回目となる、リミテッド・プレイでのオンスロートのカード考察だ。ちなみに3回目の記事は[ここ](/ja/articles/event-coverage/undated/gyfp00tc)をみてくれ。
 
 まず、このシリーズの続きをずっと待っていてくれた皆へ詫びを言いたい。連載開始時、オレはこのセットを充分にはプレイしておらず、さしたる検証もせぬまま考察に取りかかった。このセットを部族という概念で解説するのが最上の方法だと語った際、オレはそれが間違いであることに気がつかなかったのだ。だが、引き受けたからにはこの仕事を責任を持ってやり遂げるつもりだ。ただし、部族という概念で説明を続ける以上、オレに***レギオン***を理解するための時間を与えてほしい。待たせてしまうことは、非常に心苦しいのだが。

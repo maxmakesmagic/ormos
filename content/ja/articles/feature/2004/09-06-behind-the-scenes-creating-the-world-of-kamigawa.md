@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: jeremycranford
   name: Jeremy Cranford
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: j10n7t6v
 detected_lang: ja
 metadata_evidence:
@@ -63,8 +66,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 [![](https://i.ormos.uk/0a/d2/0ad2926b89a444618104b87b61e8919c99ad45c7d3182cdfff85c1e05e3ef876.jpg)](https://web.archive.org/web/20050205013713/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1&lang=ja)
 
