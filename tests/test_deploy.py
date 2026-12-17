@@ -1,9 +1,10 @@
 """Exercise archive deployments against an in-memory R2 client."""
 
 import json
+import logging
 from base64 import b64encode
 from collections.abc import Iterator
-from hashlib import md5
+from hashlib import md5, sha256
 from io import BytesIO, StringIO
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, cast
@@ -20,6 +21,7 @@ from ormos.deploy import (
     UPLOAD,
     R2Deployment,
     _deployment,
+    main,
 )
 from ormos.paths import read_json_lines
 from ormos.r2_list import R2ListingError
@@ -317,16 +319,79 @@ def test_conditional_upload_conflict_checks_the_live_metadata(
     assert not client.uploaded
 
 
+def test_put_conflict_reports_safe_request_details(
+    tmp_path: Path,
+    archive: tuple[_FakeR2, Path],
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    """Report an R2 conflict and leave the upload for normal recovery."""
+    client, site = archive
+    key = "private-key.html"
+    (site / key).write_text("test", encoding="utf-8")
+    put = client.put_object
+
+    def conflict(**request):
+        if request["Bucket"] == STATE_BUCKET:
+            return put(**request)
+        client.site_requests.append(("PUT", request["Key"]))
+        raise ClientError(
+            {
+                "Error": {"Code": "PutConflict", "Message": "private-message"},
+                "ResponseMetadata": {
+                    "HTTPStatusCode": 409,
+                    "RequestId": "request-1",
+                    "HTTPHeaders": {
+                        "cf-ray": "abcd-LHR",
+                        "authorization": "private-token",
+                    },
+                    "RetryAttempts": 2,
+                },
+            },
+            "PutObject",
+        )
+
+    monkeypatch.setattr(client, "put_object", conflict)
+    monkeypatch.setattr(
+        "ormos.deploy._deployment",
+        lambda **kwargs: R2Deployment(client, STATE_BUCKET, SITE_BUCKET),
+    )
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "ormos-deploy",
+            "--site",
+            str(site),
+            "--output",
+            str(tmp_path / "plan"),
+            "--apply",
+        ],
+    )
+    assert main() == 1
+    assert caplog.text.count("R2 PutObject failed") == 1
+    assert "target=site condition=If-None-Match bytes=4" in caplog.text
+    assert f"key_sha256={sha256(key.encode()).hexdigest()}" in caplog.text
+    assert (
+        "HTTP 409 code=PutConflict request_id=request-1 cf-ray=abcd-LHR retries=2"
+        in caplog.text
+    )
+    assert "private-" not in caplog.text
+    assert client.site_requests == [("PUT", key)]
+    assert _archive_objects(client.state)[UPLOAD] == [key]
+
+
 @pytest.mark.parametrize("interrupted_listing", [False, True])
 def test_batched_uploads_list_before_and_after_writes(
     tmp_path: Path,
     archive: tuple[_FakeR2, Path],
     monkeypatch: pytest.MonkeyPatch,
     interrupted_listing: bool,
+    caplog: pytest.LogCaptureFixture,
 ) -> None:
     """Check the existing upload in both scans and use HEAD for the missing row."""
     client, site = archive
     unlisted = "new.html"
+    caplog.set_level(logging.INFO, logger="ormos.deploy")
     (site / KEEP).write_text("updated", encoding="utf-8")
     (site / unlisted).write_text(unlisted, encoding="utf-8")
     previous_etag = client.objects[KEEP]["ETag"]
@@ -351,15 +416,22 @@ def test_batched_uploads_list_before_and_after_writes(
     }
     assert ("HEAD", KEEP) not in client.site_requests
     assert client.site_requests.count(("HEAD", unlisted)) == 1
+    assert "Checking 1 of 2 uploads with S3 HEAD" in caplog.text
+    assert ("unseen_keys=1" in caplog.text) == interrupted_listing
+    assert ("Readback stopped" in caplog.text) == interrupted_listing
     assert set(client.inventory()) == {KEEP, unlisted}
 
 
 def test_batched_upload_refuses_metadata_drift_with_the_same_etag(
-    tmp_path: Path, archive: tuple[_FakeR2, Path], monkeypatch: pytest.MonkeyPatch
+    tmp_path: Path,
+    archive: tuple[_FakeR2, Path],
+    monkeypatch: pytest.MonkeyPatch,
+    caplog: pytest.LogCaptureFixture,
 ) -> None:
     """Confirm a listing mismatch with HEAD and preserve the live metadata."""
     client, site = archive
     old_etag = client.objects[KEEP]["ETag"]
+    caplog.set_level(logging.INFO, logger="ormos.deploy")
     client.objects[KEEP]["CacheControl"] = "public, max-age=10"
     (site / KEEP).write_text("replacement", encoding="utf-8")
     monkeypatch.setattr("ormos.deploy.BATCH_READBACK_MIN_UPLOADS", 1)
@@ -377,6 +449,7 @@ def test_batched_upload_refuses_metadata_drift_with_the_same_etag(
         )
 
     assert client.site_requests == [("HEAD", KEEP)]
+    assert "Checking 1 of 1 existing objects with S3 HEAD" in caplog.text
     assert not (client.conditions or client.uploaded or client.deleted)
     assert client.objects[KEEP]["ETag"] == old_etag
     assert client.objects[KEEP]["CacheControl"] == "public, max-age=10"

@@ -38,6 +38,10 @@ uv run --locked python -m zipfile -c ../ormos-upload-plan/deployment.zip ../ormo
 
 The deploy command runs up to 32 R2 requests at a time. Use `--workers` to set the concurrency when you run it locally.
 
+If an R2 listing stops, the warning gives the page number, the number of objects read across the bucket (`scanned`), and the number of requested keys still missing (`unseen_keys`). The deploy also uses S3 HEAD for objects whose metadata differs, so the HEAD count can exceed `unseen_keys`.
+
+For a failed PUT, use the request ID and `cf-ray` to trace the request. To find the affected site file in the run's `upload.ndjson`, compare `key_sha256` with the SHA-256 of each `key` encoded as UTF-8 without a trailing newline. The plan's `sha256` field hashes the file contents.
+
 If a deployment stops partway through, dry runs use the last completed inventory. The next production run checks pending uploads and deletions before it plans new changes. If you update site objects directly in R2, do it between deployments. Refresh the deployment inventory before the next run.
 
 The default Ubuntu runner clears unused toolchains before checkout. If it lacks enough free disk, set `ORMOS_RUNNER` to a GitHub-hosted Linux runner label with at least 40 GiB free. Fork builds use `ubuntu-24.04`.

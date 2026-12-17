@@ -1,6 +1,7 @@
 """Read object metadata in batches from the Cloudflare R2 REST API."""
 
 import json
+import re
 from collections.abc import Generator
 from contextlib import closing
 from dataclasses import dataclass, field
@@ -28,6 +29,27 @@ class R2ListedObject(TypedDict, total=False):
     Metadata: dict[str, str]
 
 
+def diagnostic_id(value: object) -> str:
+    """Limit service codes and request IDs to short, single-line identifiers."""
+    if isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9._-]{1,128}", value):
+        return value
+    return "-"
+
+
+def _field(data: dict, name: str) -> str:
+    """Describe a listing field without disclosing object names or cursors."""
+    if name not in data:
+        return "missing"
+    value = data[name]
+    if value is None:
+        return "null"
+    if isinstance(value, (list, str)):
+        return f"{type(value).__name__}[{len(value)}]"
+    if isinstance(value, bool):
+        return str(value)
+    return type(value).__name__
+
+
 def _read_page(response: HTTPResponse) -> tuple[list[object], str | None]:
     try:
         data = json.loads(response.read())
@@ -38,7 +60,10 @@ def _read_page(response: HTTPResponse) -> tuple[list[object], str | None]:
     objects = data.get("result")
     info = data.get("result_info")
     if not isinstance(objects, list) or not isinstance(info, dict):
-        raise R2ListingError("R2 object listing is missing results or pagination data")
+        raise R2ListingError(
+            f"invalid listing fields (result={_field(data, 'result')}, "
+            f"result_info={_field(data, 'result_info')})"
+        )
     truncated = info.get("is_truncated")
     if truncated is False:
         return objects, None
@@ -49,7 +74,10 @@ def _read_page(response: HTTPResponse) -> tuple[list[object], str | None]:
         or not cursor
         or not objects
     ):
-        raise R2ListingError("R2 object listing returned invalid pagination data")
+        raise R2ListingError(
+            f"invalid pagination data (rows={len(objects)}, "
+            f"is_truncated={_field(info, 'is_truncated')}, cursor={_field(info, 'cursor')})"
+        )
     return objects, cursor
 
 
@@ -107,9 +135,16 @@ class R2ObjectListing:
             try:
                 connection.request("GET", path, headers=headers)
                 with connection.getresponse() as response:
+                    ray = diagnostic_id(response.getheader("CF-Ray"))
+                    context = f"attempt={attempt + 1} cf-ray={ray}"
                     if response.status == 200:
-                        return _read_page(response)
-                    failure = f"R2 object listing returned HTTP {response.status}"
+                        try:
+                            return _read_page(response)
+                        except R2ListingError as error:
+                            raise R2ListingError(
+                                f"{context} HTTP 200: {error}"
+                            ) from None
+                    failure = f"{context} HTTP {response.status}"
                     if response.status not in (408, 429) and response.status < 500:
                         raise R2ListingError(failure)
                     retry_after = response.getheader("Retry-After")
@@ -136,24 +171,31 @@ class R2ObjectListing:
         path = f"/client/v4/accounts/{account}/r2/buckets/{bucket}/objects"
         params = {"per_page": str(per_page)}
         previous_key = ""
+        scanned = 0
         cursors: set[str] = set()
         with closing(
             HTTPSConnection("api.cloudflare.com", timeout=_REQUEST_TIMEOUT)
         ) as connection:
             while True:
-                rows, cursor = self._page(connection, f"{path}?{urlencode(params)}")
-                if cursor is not None and cursor in cursors:
-                    raise R2ListingError(
-                        "R2 object listing repeated a pagination cursor"
-                    )
-                for row in rows:
-                    key, record = _read_object(row)
-                    if key <= previous_key:
+                try:
+                    rows, cursor = self._page(connection, f"{path}?{urlencode(params)}")
+                    if cursor is not None and cursor in cursors:
                         raise R2ListingError(
-                            "R2 object listing returned unordered keys"
+                            "R2 object listing repeated a pagination cursor"
                         )
-                    previous_key = key
-                    yield key, record
+                    for row in rows:
+                        key, record = _read_object(row)
+                        if key <= previous_key:
+                            raise R2ListingError(
+                                "R2 object listing returned unordered keys"
+                            )
+                        previous_key = key
+                        scanned += 1
+                        yield key, record
+                except R2ListingError as error:
+                    raise R2ListingError(
+                        f"page={len(cursors) + 1} per_page={per_page} scanned={scanned} {error}"
+                    ) from None
                 if cursor is None:
                     return
                 cursors.add(cursor)
