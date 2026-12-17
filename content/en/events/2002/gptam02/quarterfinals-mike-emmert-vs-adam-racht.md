@@ -137,7 +137,7 @@ render_recovery:
   - Strength of Lunacy
   occurrences: 85
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a189qfrakemm.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Racht vs. Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7f/6c/7f6cb89a1ef3d070bc59154e194d42d8d178c9cbab0fcd0dd238b63916aa2aaa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Adam Racht vs. Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This top 8 feature match pitted two relative unknowns to the Pro Tour scene. Mike Emmert is one of Maine's finest recently winning the Maine States, and frequently mentioned in the ranting of John Rizzo. Adam Racht came into the top eight as the top amateur, and was guaranteed $2,300 already. Racht drafted a black blue deck with Sengir Vampire and Cultural Exchange as his bombs. Emmert on the other hand had no true bomb cards but his deck was chock full of quality stars such as two Mystic Zealots, two Resilient Wanderers, two Shelters and a Hypochondria.
 
@@ -157,7 +157,7 @@ While the two were side boarding I asked them about any major accomplishments th
 
 Emmert started off the game with a Peek and saw 2 Dirty Wererats, Zombie Assassin, Scrivener and Cultural Exchange as Racht's spells. Emmert hoped that a fourth land wouldn't come as the game could easily get out of hand if it did. The land did come and the Wererat that was summoned on turn 4 was matched by a Resilient Wanderer. A Strength of Lunacy on the rat made it a big problem and the damage race had begun. A second Wanderer came down but they were soon staring at the second rat. Knowing that he had to race at this point, both Wanderers got Protection from Black with a land and a Mystic Familiar being discarded to do deal four. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a188qfemmert.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e6/0e/e60e145b25d8e588b9f6ca5ea600493fa695fe06a700cb5d694fe5f977e03873.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The turning point of the game came as Adam left 5 mana open and passed the turn. The Wererats showed no fear of a Second Thoughts and came across to deal 6. Emmert showed that he was not a bluffer and sent the rat to a happier place. Racht was still winning the race with the 4/4 Wererat, but was unable to cast any creatures that could block the Wanderer's effectively. The 2 Wanderers just kept coming across for 4 a turn and a Cephalid Sage finally came to play for Adam. A Shelter was used to keep the Sage around for a while as a blocker for the large rat, and the Wanderers just kept bring the beats. An Aven Cloudchaser finally showed up and took care of the Lunacy and all of Racht's hopes.
 

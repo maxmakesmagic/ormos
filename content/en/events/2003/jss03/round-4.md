@@ -83,7 +83,7 @@ render_recovery:
 ---
 Matt qualified for this event in Vancouver, WA through the JSS Challenge Series. He's been playing this game for three years. He's playing Blue-Green Madness in this event today.
 
-![](http://www.wizards.com/sideboard/images/natus03/a810.jpg)
+![](https://i.ormos.uk/1a/3a/1a3ab06cb9eba852d9be69017a0692ccd4e8865f4358beee16be0cd0b3fd0f7a.jpg)
 
 Brandon qualified through a JSS Qualifier he won in Mobile, AL. He's been playing for about a year and half, having started playing during the *Odyssey* block. Brandon is playing the Squirrel-Opposition deck that was popular a while back. 
 
@@ -99,7 +99,7 @@ Stuck for too long with only four mana, and unable to resolve his Opposition, Br
 
 Matt decided to bring in three copies of Stupefying Touch, two Gigapede and two copies of Naturalize. The two copies of Naturalize are the only enchantment removal he can bring to bear in this match, and they could be key. The seven cards replaced were two Phantom Centaurs, Basking Rootwalla, Arrogant Wurm, Aquamoeba, Unsummon and Upheaval.
 
-![](http://www.wizards.com/sideboard/images/natus03/a811.jpg)
+![](https://i.ormos.uk/40/36/4036be7a46bf8ee2fce47517d12c45cf7f984b7cfdb26f47ec0323b29ba17a1f.jpg)
 
 Brandon decided to remove a Merfolk Looter, two copies of Squirrel Nest, a Deep Analysis and one of his Opposition. He replaced them with three copies of Engineered Plague and two copies of Krosan Reclamation. 
 
@@ -114,7 +114,7 @@ Brandon only had one land on the table after three turns, but he had used that o
 
 Matt swung with his Mongrel, still complete with activated abilities, and it ran headlong into a Squirrel token. The Squirrel Nest sat on the one land that Brandon had played, and it appears to have decided that its mission in life is the production of chump blockers. It produced chump blocker after chump blocker, keeping the Mongrel on Matt's side of the table firmly away from the head of Brandon.
 
-![](http://www.wizards.com/sideboard/images/natus03/a809.jpg)
+![](https://i.ormos.uk/af/f5/aff50c4361b1a35f38b353d1a9f4bcf455a6ecc214f5aa31940c5bc6679be575.jpg)
 
 The Mongrel made a swinging motion into the Red Zone from Matt's side again. He was joined though by an Arrogant Wurm that had been madnessed onto the table. The Mongrel and Wurm received further company in the form of another green hound. Brandon had fallen silent. The mouth had slowed down as the game got out of control. Still unable to find a second land, and forced to start blocking with his mana producing Birds and Elves, Brandon was left with few options.
 

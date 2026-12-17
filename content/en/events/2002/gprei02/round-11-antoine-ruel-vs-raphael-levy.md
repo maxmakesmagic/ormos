@@ -80,7 +80,7 @@ This round saw an all French match-up with both players on 8-2. Like a lot of ot
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gprei02/a929.jpg)
+![](https://i.ormos.uk/ad/97/ad97386a0da827f16bf12c8dca55cc76fd2d625e3cad7c598deef6a85f43e3bf.jpg)
 
 The first play was Raphael's second turn Wall of Blossoms. In response Antoine Brainstormed and used a Polluted Delta to shuffle away two Diabolic Edicts – they're almost entirely useless in the match. Antoine summoned a Psychatog on his third turn. Raphael played an Eladamri's Vineyard which allowed Antoine to cast Fact or Fiction and still have Counterspell mana open. Raphael split the Fact, Intuition and Memory Lapse, or Psychatog and two lands. Antoine took the two card pile. He attacked with the Psychatog but didn't try to bust it past the Wall of Blossoms.
 
@@ -92,7 +92,7 @@ Antoine sides in Engineered Plague and Duress, whereas Levy could only improve h
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gprei02/a928.jpg)
+![](https://i.ormos.uk/7c/e8/7ce8621b94382ce9903b44145966dbf36186b53ebcd3d092f6d49923874f2034.jpg)
 
 Raphael had a first turn Vineyard this game. Antoine had to burn for two as his only play was a Duress, but at least the Duress got rid of Aluren and left Levy with just Bird; Cavern Harpy and land. Raphael drew and cast Intuition for three Cabal Therapies. The Therapy didn't take any Psychatogs as Raphael had hoped. Since Antoine knew Raphael was missing both Aluren and Raven Familiar he could afford to tap out for a Fact or Fiction.
 

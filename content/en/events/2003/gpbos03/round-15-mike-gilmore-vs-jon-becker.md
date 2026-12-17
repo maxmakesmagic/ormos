@@ -80,7 +80,7 @@ render_recovery:
   - Crown of Suspicion
   occurrences: 27
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a912.jpg)
+![](https://i.ormos.uk/a9/c8/a9c88ff86f3dfa22a796d8d6bbd349b05f05642922daea32c43c238f01f6a632.jpg)
 
 Mike Gilmore is a Boston local player who came to the event unqualified for Pro Tour Yokohama. He has two previous top 32 grand prix finishes, but he is looking for a top eight here.
 
@@ -94,7 +94,7 @@ While both players are normally very chatty and relaxed, they were completely si
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a908.jpg)
+![](https://i.ormos.uk/a2/f1/a2f1724d923fcfecb02484c76adba4bf73b374352439fc0d93eac841a8d3aab7.jpg)
 
 Gilmore won the die roll and chose to play. He led with a turn three morph, which was met by Becker’s Nantuko Husk. The morph came through for two damage and was joined by Symbiotic Elf. 
 
@@ -108,7 +108,7 @@ Becker – 0, Gilmore – 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a909.jpg)
+![](https://i.ormos.uk/92/1f/921f3186e7b29883779775e62f574d4b9c315c03642fecdd62cc5a341f9c8540.jpg)
 
 Jon chose to play first, but was beaten out of the gate by Gilmore’s turn two Shepherd of Rot. Both players played turn three morphs. Gilmore decided to try to end the game quicker by activating his Shepherd at Jon’s end of turn, continuing to do so throughout the entire game. 
 

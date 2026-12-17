@@ -116,7 +116,7 @@ Josh Tabak 1 – Jeff Garza 0
 
 Jeff led with a Krosan Verge, and Josh responded with a Forest and a Llanowar Elf. His second-turn play was a Wild Mongrel, followed by a face-down morph creature on his third turn. Jeff just sacrificed his Krosan Verge and then played another land – a Skycloud Expanse. He finally got to cast one of those Wraths of God that he'd been talking about all through the first game, and all of Josh's creatures hit the graveyard.
 
-![](http://www.wizards.com/sideboard/images/natus03/a757.jpg)
+![](https://i.ormos.uk/d4/41/d441e63bfc329ac8d13e6bd01dd4497866626b8ae64a15c4f2de946b5dc8632c.jpg)
 
 Josh, completely unfazed by this turn of events, played a Grim Lavamancer and then swung with it on the next turn. He played another to keep it company, and Jeff had no responses. He instead sacrificed another Verge to find some more land, and then played a Deep Analysis. 
 

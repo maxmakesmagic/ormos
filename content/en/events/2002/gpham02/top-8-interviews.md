@@ -55,7 +55,7 @@ render_recovery: []
 ---
 ### Simon Hockwin
 
-![](http://www.wizards.com/sideboard/images/gpham02/881.jpg) **Age?**  
+![](https://i.ormos.uk/4a/a1/4aa1e590fd0f6f32bfa8a84e824c905b35996ae0eeae26e9753e9c51ea57ea33.jpg) **Age?**  
  21
 
 **Occupation?**  
@@ -86,7 +86,7 @@ render_recovery: []
 
 ### Arndt Meier
 
-![](http://www.wizards.com/sideboard/images/gpham02/886.jpg) **Age:**  
+![](https://i.ormos.uk/4e/66/4e666ea6b042ae4ed560cf091be7aeaa9ee2fe49c6db77a3cfb18e3c5da2410c.jpg) **Age:**  
  24
 
 **Occupation:**  
@@ -117,7 +117,7 @@ render_recovery: []
 
 ### Jens Krause
 
-![](http://www.wizards.com/sideboard/images/gpham02/885.jpg) **Age?**  
+![](https://i.ormos.uk/e3/7d/e37d15803421b177c977026af4292e273990cbcb6444745c23a99741227f2947.jpg) **Age?**  
  19
 
 **Occupation?**  
@@ -148,7 +148,7 @@ render_recovery: []
 
 ### Patrick Plößer
 
-![](http://www.wizards.com/sideboard/images/gpham02/887.jpg) **Age?**  
+![](https://i.ormos.uk/44/55/445531e1315659682c73182edb2862244f057f3108750bf5acaab4c389b8b859.jpg) **Age?**  
  17
 
 **Occupation?**  
@@ -179,7 +179,7 @@ render_recovery: []
 
 ### Nico Wendt
 
-![](http://www.wizards.com/sideboard/images/gpham02/884.jpg) **Age:**  
+![](https://i.ormos.uk/20/a5/20a5bf53480e267e9ac31ce30ece8ec2af46dd7f7891c1c9e4459c6940b73218.jpg) **Age:**  
  19
 
 **Occupation:**  
@@ -210,7 +210,7 @@ render_recovery: []
 
 ### Piotr Sienko
 
-![](http://www.wizards.com/sideboard/images/gpham02/882.jpg) **Age?**  
+![](https://i.ormos.uk/b6/29/b629dfbc37d0a67637a7c9ccace3fa02a084d0168222055801462eed7f316521.jpg) **Age?**  
  18
 
 **Occupation?**  
@@ -241,7 +241,7 @@ render_recovery: []
 
 ### Dennis Schmitz
 
-![](http://www.wizards.com/sideboard/images/gpham02/883.jpg) **Age:**  
+![](https://i.ormos.uk/e8/1c/e81cb0a1533b6635283370927d04c4ca05a527f2842d189a020ea49645950261.jpg) **Age:**  
  23
 
 **Occupation:**  
@@ -272,7 +272,7 @@ render_recovery: []
 
 ### Jean Charles Salvin
 
-![](http://www.wizards.com/sideboard/images/gpham02/888.jpg) **Age:**  
+![](https://i.ormos.uk/d0/40/d0403ac0820bda9206c1c39f5959ebc0ef7e7a36a78ab785996e68c3c01ffe6f.jpg) **Age:**  
  19
 
 **Occupation:**  

@@ -78,7 +78,7 @@ render_recovery:
   - Looming Hoverguard
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a882.jpg)
+![](https://i.ormos.uk/23/80/23804fd23f2afc84c35dbaf2ddf7de2ba0c9172c652c23499523a801be697824.jpg)
 
 A rematch of round 12 of GP London. Jelger won that match but ended up barely missing top 8 whereas Yann made it all the way to the finals before losing to visiting South American Diego Ostrovich. Both are 9-1-1 right now and in a great position to make it to the final eight once more with the winner of this match only needing three more points to make it.
 
@@ -86,7 +86,7 @@ A rematch of round 12 of GP London. Jelger won that match but ended up barely mi
 
 Yann won the toss and chose to play and both players mulliganed. A Liar's Pendulum for Yann would make for some fun guessing games as he activated it on turn 2 for Mountain with a Plains and a Forest in play. Jelger called his bluff and said no. He was correct. Yann did have a Great Furnace though giving him all his colors on turn 3. Jelger in the meanwhile was building up his board with a Mask of Memory and a Serum Tank to give him some extra card drawing power. A Turn to Dust and a Shatter took care of that and all Jelger had afterwards was a Wizard Replica to Yann's freshly summoned Needlebug.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a883.jpg)
+![](https://i.ormos.uk/5c/07/5c071f5f80e4868f12ba8aafe3cee478604fa89acd90f8ad6a0b868c7f74446f.jpg)
 
 The Liar's Pendulum got a Creeping Mold from Jelger after guessing wrong twice and both players were left with very little cards in hand after their mulligans and the artifact destruction war. A French Goblin Dirigible got countered by the Replica and Jelger's Fangren Hunter looked great. Until Yann imprinted his Isochron Scepter with a Predator's Strike that is. Suddenly the Needlebug could take down the Hunter as well as race him effectively. Yann chose to race as he was slightly up on life. A Troll Ascetic off the top made the damage race academical as Jelger's Crystal Shard couldn't target any of Yann's creatures.
 
@@ -96,7 +96,7 @@ Jelger 1 – Yann 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a884.jpg)
+![](https://i.ormos.uk/1c/49/1c49fb7de1c60499fa3fd0a3602ca93b0490f00d61978b763f9b5d1a5a03f801.jpg)
 
 Yann once again chose to play and this game got underway with no mulligans on either side. A Liar's Pendulum for Yann would make for some more fun guessing games as Yann started working it on turn 2 and revealed he didn't have his third color, Red, but he did have Troll Ascetic and Goblin Dirigible. Jelger accelerated into a third turn Crystal Shard and a fourth turn Fangren Hunter. Yann one-upped him with an Isochron Scepter once again imprinted with Predator's Strike.
 

@@ -80,7 +80,7 @@ render_recovery:
   - Inspirit
   occurrences: 43
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a998.jpg)
+![](https://i.ormos.uk/3d/ec/3dec369ff64ed47543a504d56f37dbb0c545551bf7648dbaf3187abc72b9eef3.jpg)
 
 When I covered this draft pod I focused on Mike Turian, Craig Krempals and Osyp Lebedowicz—all three of them lost in the first round. Ben Rubin was all the way on the other side of table drafting under the Sideboard radar. Mentioned in the coverage was Osyp's pick of Sparksmith over Insurrection—a card that ended up in Allan Shuldiner's deck. 
 

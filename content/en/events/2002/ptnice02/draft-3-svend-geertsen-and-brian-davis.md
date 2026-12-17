@@ -70,7 +70,7 @@ The table shakes down like this:
 
 Svend opened a rather "blah" first pack; none of the cards were great other than Wayward Angel, which he took. He later admitted to not liking white, so he was quite uncomfortable picking the Angel first.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a850.jpg)
+![](https://i.ormos.uk/16/7d/167db521d00ed672aef1fba0204fed8805083f1a91b81c79286ac102cc803f2f.jpg)
 
 Davis took a Repel and passed a Psychatog and a Second Thoughts. Davis claimed he took the Repel to keep his options open, but the Psychatog is good enough that by passing it, he almost guaranteed a fight for blue. If Svend could have peered into the future, he would have take Second Thoughts. But instead he took the more powerful 'Tog, showing a willingness to abandon white immediately.
 
@@ -92,7 +92,7 @@ I suppose he was willing to give up blue after the Afflict; he took Devoted Care
 
 In *Torment*, Davis got a few high-quality goodies: Soul Scourge, Skywing Aven, Possessed Aven, and a sixth-pick Balshan Collaborator (Kai counterdrafted a second Collaborator with his 8th pick). Davis also nabbed 4 Obsessive Searches (he ended up playing only 2) to help him find the goods.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a846.jpg)
+![](https://i.ormos.uk/22/90/22903e984dc980f3e776a777af92eb4aa6329f658024420a0bdea4d3b379834c.jpg)
 
 Svend was all over the place again, taking Cabal Torturer, Hydromorph Gull, and Militant Monk – double mana in all three. He got plenty of cards, but his deck is not smooth at all, and I expect him to have trouble casting everything, especially if he only plays 17 lands. Svend feels he has the tools to win, and if the draws come up right he'll be in good shape.
 

@@ -134,7 +134,7 @@ render_recovery:
   - Timberland Ruins
   occurrences: 118
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a881.jpg)
+![](https://i.ormos.uk/ef/09/ef09ae903841a14518da6aac175a555f02655888e9a5b39a08aafc7d071ab213.jpg)
 
 Christophe Haim is a Frenchman on a good run. He finished in the Top 8 at Pro Tour Osaka and has made the French National team with a third place finish at their nationals last week. Benafel is one of the best American players with numerous high Pro Tour and Grand Prix Finishes as well as good runs on the Masters both as an individual and part of the ABU team. Although mainly famous for coming second he has an individual win at Grand Prix Amsterdam to his credit.
 
@@ -168,7 +168,7 @@ Haim's draw was equally unexciting as an Auramancer was followed by a Pilgrim of
 
 With a pro-red guy on the other side of the table the Firecat wasn't anything useful but Benafel found a use for it on an important 5th turn when he summoned a Sadistic Hypnotist. Benafel sacrificed both to gut Haim's hand.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a882.jpg)
+![](https://i.ormos.uk/dc/21/dc21856f69976d47b9ddf2de4a5501baad5b0e4d4df98a058ce8f976024fa34f.jpg)
 
 With his opponent's resources badly depleted Benafel cruised into a strong position with two consecutive Soul Scourge.
 

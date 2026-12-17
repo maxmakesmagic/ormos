@@ -107,7 +107,7 @@ render_recovery:
   - Think Tank
   occurrences: 72
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a994.jpg)
+![](https://i.ormos.uk/b0/dc/b0dcbe6f3d1044cca3a0df008090f055ab28db8a5c1fc0f1c63b20eb81720a4f.jpg)
 
 The Singaporean version of Sam Lau has won his national championships (1999), and made Top 8 at APACs twice (1998 and 2001). He's suffered a mediocre run of limited events since then, and so finds himself with only two byes this weekend. He almost earned a third during a trial yesterday, but dropped his final match when he cast what he thought was a game-winning Upheaval. His opponent tapped five, and Lau realized there was a Beast Attack in his graveyard.
 

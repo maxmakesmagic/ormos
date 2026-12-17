@@ -85,7 +85,7 @@ render_recovery:
   - Wirewood Savage
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a988.jpg)
+![](https://i.ormos.uk/29/88/2988128c5592d6ed073fc32f8819a55e30dc25c5b2110ecd27e150b8020f37a5.jpg)
 
 Nick Chin Wee Cher has built solid R/G deck with solid beast beats and good support cards including the ever-amazing Sparksmith. Unfortunately his opponent, 11-year old Kevin Di Yao Goh has a very similar theme
 
@@ -103,7 +103,7 @@ Goh – (+ 1 Goblin Grappler, - 1 Bloodstoke Howler. Cher – (+ 1 Forest, - 1 M
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a987.jpg)
+![](https://i.ormos.uk/6a/e9/6ae9a57d9e00becd6019357fd3a26cbb6aabe8623d43cdafd015cf4c75170681.jpg)
 
 After a long pause Nick was forced to mulligan to 6, and was put on the back foot with a first turn Defiant Elf. They both dropped morphs on the third turn, but Kevin looked the stronger, getting his Sparksmith out first this time. Nick pushed back as he sensed Kevin was still on the defensive, attacking with 2 morphs and a Grappler. A provoked Sparky, picked off his fellow goblin before blockers were declared as the two morphs were chumped by a couple more goblins that were produced by a Warbreak Trumpeter morphing in. Although being able muster a 6th turn Tribal Golem, Nick's offensive had stalled (the Sparksmith had been busy), as he was left with just one other defender (a morph).
 
@@ -111,7 +111,7 @@ Kevin dropped a Glowering Rogon, but could not amplify it as the only other card
 
 The last remaining morphed creature – a Battering Craghorn - caught Kevin by surprise as it took down the 4/4 Rogon with the aid of the sledder. Even with a now active Smokespew, Kevin again needed blockers dropping the wall like Hundroog, as Nick continued to throw everything at his young opponent, who traded were he could but still dropped to a meager 2 life.
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a989.jpg)
+![](https://i.ormos.uk/79/5b/795beedac64ef7ca3e93d785ee1ee5b07994dc09a72e3aa7cb5b6339f1b41672.jpg)
 
 With just a Hundroog and a Wirewood Elf defending against an Elvish Warrior and a Battering Craghorn, and just 1 swamp available, the Scion of Darkness was cycled away as our youngster looked for an answer. An answer indeed, was found in the form of a Doomed Necromancer. 
 

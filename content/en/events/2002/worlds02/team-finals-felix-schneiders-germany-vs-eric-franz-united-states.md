@@ -295,7 +295,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a562.jpg)
+![](https://i.ormos.uk/eb/68/eb6807b9f0e6f00c07272ea251c09bd2dbccb7dd46407bb1a45c9b16a2aa5af8.jpg)
 
 After an against-all-odds, horribly cliché yet unbelievably real 5-0 run in yesterday's Team Rochester Draft rounds, the United States team has found itself where no one expected them to be- in the Finals against Germany. This is somewhat fitting, as the Germans were aiming to do everything in their power to keep the Americans out. They had the chance to shut out the Americans by beating them, and lost. From there, if Germany had played against Denmark in yesterday's final round, they would have conceded to put Denmark in the finals and make it impossible for the Americans to make it in. Germany didn't mind conceding in that scenario since they were already a lock for Sunday. Luckily, the fate of the Americans was placed in their own hands, and they played Denmark for the right to play here today. In a nail-biter of an ending, Franz discarded Glory in the third and deciding game to attack for the win. 
 
@@ -311,7 +311,7 @@ Schneiders- 0 Franz- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/worlds02/a561.jpg)
+![](https://i.ormos.uk/46/b7/46b773ddef8a3cbef543f41b86163cbb75617a899d2e066e125061cae8cd6b27.jpg)
 
 Schneiders started with Careful Study, discarding a land and Beast Attack. Franz had a first turn play of his own- Benevolent Bodyguard. The next turn saw Schneiders play Compulsion, and Krosan Restorer was summoned on the following turn. Mental Note put two lands in Franz's graveyard, and Militant Monk improved board position slightly. At this point, Ranks had lost his match. Aven Cloudchaser destroyed Compulsion, and Beast Attack was flashed back on end step. Hydromorph Guardian and Basking Rootwalla added to the team, giving Schneiders a clear advantage on the board. Franz played Deep Analysis, hoping it would provide some answers. Coral Net targeted the Beast token, but that was stopped thanks to Schneiders' Guardian. The German then attacked for six damage with the Rootwalla and Beast (one point prevented by Monk), and summoned Wormfang Crab. Franz chose to take out the Beast token. 
 

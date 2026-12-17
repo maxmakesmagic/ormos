@@ -70,7 +70,7 @@ render_recovery:
   - Rotlung Reanimator
   occurrences: 13
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a929.jpg)
+![](https://i.ormos.uk/5f/1c/5f1c08ec9db493322379d24e419d6e41ad3a73bfc9841116f60dc8f4cac230df.jpg)
 
 Brian Kibler, a fan of creatures called “So-and-so, the Such-and-such”, is trying to cement his hold as king of the North American Grand Prix. In the 2001-2002 season, he made Top 8 of all but one of them, and the student is looking to earn yet another here at Boston. At 10 – 1, armed with a very aggressive red/white deck, his chances are good.
 
@@ -80,7 +80,7 @@ They started off with some friendly banter, demanding that they get the most att
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a932.jpg)
+![](https://i.ormos.uk/4d/2d/4d2d2048387aa1eae54ffe3cbb8cc0e382b134aab1faa29d26d926a012f16899.jpg)
 
 Rubin won the die roll and chose to play. He kept his first seven, but Kibler had to mulligan his hand twice. His five card draw was borderline, giving him a turn one Goblin Taskmaster and turn three Wingbeat Warrior. 
 
@@ -96,7 +96,7 @@ Rubin – 1, Kibler – 0
 
 Kibler chose to play this game, but had to ship his opening seven. While most players would pump the fist at the mulligan, the third mulligan of the game was just too much. Kibler kept his second hand, and Rubin again stuck with his first seven. 
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a931.jpg)
+![](https://i.ormos.uk/c5/23/c523b7838f78efd8a68b220e49f2d1f37c9ff68fb5520fdb9b8c9d68b4e0cb03.jpg)
 
 Kibler’s draw was very good for six cards. He opened with a turn three morph that was Shocked immediately. A turn three Thoughtbound Primoc from Ben drew first blood, but it was stalled by a Gustcloak Savior from Kibler.
 

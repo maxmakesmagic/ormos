@@ -76,7 +76,7 @@ There they are folks, the Masters in all their glory. Each player on that list e
 
 ### The Winners
 
-![](http://www.wizards.com/sideboard/images/pthou02/528.jpg)
+![](https://i.ormos.uk/a5/11/a51198f2c6fce1ed1f72a3e05c7c8fe0db9bfec07eea13941da4dd62b7f1a153.jpg)
 
 Over the years, Ben Rubin has been accepted as the king of the Masters. The man won two of the things in the first year of the Masters run, sandwiching a 2-1 performance between the two of them. 12-1 in the Masters. Think about how good that must feel. Almost as good as receiving multiple $20,000 checks I’d imagine. Almost.
 
@@ -84,7 +84,7 @@ Rubin’s numbers are pretty impressive: 12-4 over six events, and average incom
 
 Now, those who are familiar with the Pro Tour’s personalities will likely point at Fuller’s numbers and scream “CHEATS!” After all, the man has been disqualified from two Pro Tours, served a suspension and hardly carries with him the most sterling of reputations, but think about what he did with those few opportunities he had: 13-3, $62,000 over five events. That’s over $12,000 (better than a Semifinal finish) per tournament. Yes, those numbers were aided by his win in the Team Masters in Tokyo, but that record came against some of the finest players in the world, most of them being experienced enough in tournament play that Fuller’s supposed tactics would definitely be handicapped, and if they lacked that experience, the abnormally high judge:player ratios of the Masters meant there was always someone watching, especially for a guy with a rep like Ryan’s. Of all the players to ever participate, he’ll be the saddest to see the Masters go.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/699.jpg)
+![](https://i.ormos.uk/fd/8b/fd8b6d13c20d35801bc2640045d39260a1ecc5bf71481001b52a63214637eed5.jpg)
 
 Third on the all-time Masters money list was Bob Maher, he of the win-to-finish-things-up in Yokohama. Before Japan, he was still averaging a little more than the average Masters payout of $5,000 for each performance, but the win at the end sent his numbers through the roof. Fuller’s teammate Chris Benafel comes fifth on the list with $45,000, thanks largely to his New Orleans Finals appearance and ABU’s Tokyo win.
 
@@ -96,7 +96,7 @@ Most of the more explosive numbers on the list belong to those players who had M
 
 It’s tough to look at anyone who made the Masters as a loser in any of this. After all, the least one could walk away with was $2,000 for their troubles, a reward very few have seen in relation to **Magic**. Really, though, with that average payout of $5,000, there have to be two kinds of losers: those who kept coming back without success, and those who made it to a few only to fail to make it past the first round.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos02/750.jpg"><br><i>Not a big fan of the Masters Series.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/98/5c/985c8f43246aebda9f4254d9b1f01d21bd3a710c9322227c9c246a24b71cb369.jpg"><br><i>Not a big fan of the Masters Series.</i></td></tr></tbody></table>
 
 Despite being fourth on the Masters money list, you have to think Kai Budde will be happy to see the series go. Long has the Juggernaut moaned privately and publicly about his Masters woes, not going so far as to blame the tournaments themselves, instead just being frustrated with his apparent bad luck in them. Despite Phoenix Foundation’s win in Osaka, Kai’s lifetime record in the Masters is 6-10, which doesn’t leave many wins once the Osaka 3-0 is removed from the equation. Kai managed to lose to the only Masters competitor ever, Alan Shuldiner, to compete without a pro point in his career. He managed to lose to Zila, despite the Californian’s two-year absence from competitive play. Really, he managed in one way or another to lose to just about anyone who was put at his table, from rivals (Maher) to teammates (Patrick Mello). Yes, Kai will still be taking a likely pay cut with the new end of year payout being much more spread out than Masters money, but I think Kai will happily trade the few extra bucks for the opportunity to focus on one event per PT.
 

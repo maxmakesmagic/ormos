@@ -247,7 +247,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpams03/a873.jpg)
+![](https://i.ormos.uk/99/7b/997b9aeae716de0fdc07e09a66faaf2018a6a33522d6362d16ada7be278baf72.jpg)
 
 One more match to go. Will it be the multinational Rankko Bongo Wheshiwheshi (Brazil, Argentina, France) or the equally multinational Ace Ten Off (USA, Netherlands)?
 
@@ -277,7 +277,7 @@ I left to take the pictures I needed of the finals.
 
 It wasn't quite over though. It turned out Finkel was badly flooded as the only other threat he could muster was an Elvish Aberration. Romao came out of the screw with some morphs and Starlight Invoker, but the Timberwatch Elf meant all he could do was throw them in the way of the Aberration.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a864.jpg)
+![](https://i.ormos.uk/12/01/1201d841497e04907e29ff0fd7da80fce659dabf3cb6970a9867d4c8391d52ee.jpg)
 
 Finkel forced it through and gave it steroids in the form of an Accelerated Mutation. Romao tried to counter it by flipping over an Aven Liberator. Finkel shook his head and after reading the card more carefully Romao scooped.
 

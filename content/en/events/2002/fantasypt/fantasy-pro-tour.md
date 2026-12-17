@@ -67,7 +67,7 @@ The person whose team wins the most money at the event will be the winner. The w
  7th Place: 10 boosters  
  8th Place: 8 boosters
 
-![](http://www.wizards.com/sideboard/images/EN2002_2003season.jpg)
+![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg)
 
 *   [World Championships Results](/en/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
 *   [Pro Tour Yokohama Results](/en/articles/event-coverage/undated/fantasy-pro-tour-yokohama-results-2)
@@ -75,7 +75,7 @@ The person whose team wins the most money at the event will be the winner. The w
 *   [Pro Tour Chicago Results](/en/events/2003/ptchi03/fantasy-pro-tour-chicago-results)
 *   [Pro Tour Houston Results](/en/articles/event-coverage/2002/11-14-fantasy-pro-tour-houston-results)
 
-![](http://www.wizards.com/sideboard/images/EN2001_2002_season.jpg)
+![](https://i.ormos.uk/c9/19/c9199997ec7450363d72c6e19dc0bd71a89f4ec457b85cdb67da5b2c6c5cb52f.jpg)
 
 *   [World Championships Results](/en/articles/event-coverage/undated/fantasy-pro-tour-world-championships-results)
 *   [US National Championships Results](/en/articles/event-coverage/undated/fantasy-pro-tour-us-nationals-results)
@@ -84,7 +84,7 @@ The person whose team wins the most money at the event will be the winner. The w
 *   [Pro Tour San Diego Results](about:blank)
 *   [Pro Tour New Orleans Results](about:blank)
 
-![](http://www.wizards.com/sideboard/images/EN2000_2001_season.jpg)
+![](https://i.ormos.uk/76/3b/763b130103cb0d41165f91e3a7ed4c9f598f2954d5b453faf050a7708961db9d.jpg)
 
 *   [Worlds Results](https://web.archive.org/web/20191220102928/http://www.wizards.com/sideboard/article.asp?x=sb20010818a)
 *   [Pro Tour Barcelona Results](about:blank)
@@ -93,7 +93,7 @@ The person whose team wins the most money at the event will be the winner. The w
 *   [Pro Tour - Chicago Results](https://web.archive.org/web/20191220102928/http://www.wizards.com/sideboard/article.asp?x=sb20001221b)
 *   [Pro Tour - New York Results](https://web.archive.org/web/20191220102928/http://www.wizards.com/sideboard/article.asp?x=sb20001031b)
 
-![](http://www.wizards.com/sideboard/images/EN1999_2000_season.jpg)
+![](https://i.ormos.uk/10/0e/100e2c7a0d056641418aa5583b9bb6c6adf6d0c5915b411483c1e841cf7d14b5.jpg)
 
 *   [Worlds Results](https://web.archive.org/web/20191220102928/http://www.wizards.com/sideboard/article.asp?x=sb20000927a)
 *   [US Nationals Results](https://web.archive.org/web/20191220102928/http://www.wizards.com/sideboard/article.asp?x=sb20000621b)

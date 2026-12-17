@@ -87,7 +87,7 @@ Waiting silently, like two sprinters at the starting line, Sam and Vincent held 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a979.jpg)
+![](https://i.ormos.uk/90/a5/90a5c2ed89f418ed1f202a503ebe81e23eecce77e9f093f0efe94332b0476f1d.jpg)
 
 Vincent was carrying 2 byes into this event, and following an opening win is paired with Sam Lau, a local legend from Singapore.
 
@@ -103,7 +103,7 @@ Sideboarding: Both players – No changes.
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a978.jpg)
+![](https://i.ormos.uk/9c/69/9c69bf78ed323cc486a0fda7315c46ec43a79e8cd652a90de94f017bbd44acba.jpg)
 
 Again Sam is forced to mulligan to 6 but hey, but even though it worked the first time, he was wary of the tri-colour deck – unable to think why Vincent would be playing the blue splash.
 
@@ -117,7 +117,7 @@ Again, no sideboarding.
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a977.jpg)
+![](https://i.ormos.uk/8e/5d/8e5d3dce07358c291ebe6e4b314454764c63bf91663e253fe9ac0d8badc160ef.jpg)
 
 Sam pondered for a moment but decided hat for once he would keep the 7 cards he started with, and opened with a second turn Goblin Turncoat. He sense yet another stall for Vincent who played a Skirk Marauder face up on the second turn. Going for the kill he amplified his Brawler to 4/4 (Wretched Anurid & Noxious Ghoul) this time as Gan had to cycle a Barkhide Mauler to find a 3rd land (a third Mountain at that...). Even taking 3 damage a turn, Lau knew the race would go is way dropping a Wretched Anurid and then a Prowling Pangolin on successive turns – the match over as Gan was unable to find a fourth land until turn 6 – leaving him to lament the perils of a "3-colour special."
 

@@ -65,7 +65,7 @@ render_recovery:
   - Screeching Buzzard
   occurrences: 7
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a834.jpg)
+![](https://i.ormos.uk/23/44/2344dfc3f6e5ddcbaa8a0148c9d2f2195f708528e2d5bc5dcfaadad3a25ec0b3.jpg)
 
 Both players have a good start for this season. Dirk just came out of his win in Boston with his Foundation. Boberg is a Swede from Linkoping, still unknown intenationally. He is qualified for Houston at the PTQ GP London, his first ever. The top 8 here earned him a slot for PT Chicago on his first try. 
 
@@ -82,7 +82,7 @@ Baberowski decided that Boberg should go first. "Maybe I'll draw land"
 
 Fredrik played a turn two Sparksmith. He then succeeded in drawing the island he needed on turn 3, and used it to play out his Mistform Dreamer. Dirk's turn 3 was Crown of Suspicion to kill off the Sparksmith. Boberg attacked with his Mistform, played out a morph creature and passed the turn, missing his turn four land drop.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a842.jpg)
+![](https://i.ormos.uk/9c/a0/9ca0f0366c063f8803938b888c9b5be614be7241136daaffb9c9d25a024224ef.jpg)
 
 Dirk played a turn 3 morph creature. Boberg played the Lavamancer's skill on the Mistform, then changed its creature's type to wizard. The wizarded Mistform then killed off the morph creature.
 

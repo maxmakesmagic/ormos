@@ -263,7 +263,7 @@ render_recovery:
 ---
 In 2002 Pro Tour - Boston, Gary Wise was part of team Courtney's Boys. It made Top 4 back then, only to lose in the semifinals to 2020, who were definitely the underdog in that match. This year, Gary's teammates are Mike Turian and Eugene Harvey, and they're facing another underdog in Original Slackers. The Norwegian team went undefeated on day two, so it seems like they know what they're doing.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a806.jpg) **Zabutan Nemonaut:**  
+![](https://i.ormos.uk/cb/3f/cb3f6db6b559d018b971afabad6de84f76f35f215820390a28d50cb93df97893.jpg) **Zabutan Nemonaut:**  
  A: Mike Turian  
  B: Gary Wise  
  C: Eugene Harvey
@@ -281,7 +281,7 @@ Mike's *Legions* booster didn't have a Timberwatch Elf in it, and as such, Zabut
 
 Up next was a Goblin Goon for Lovre, which could be a problem for Mike if Lovre plays first. Eugene received an Aven Redeemer of his own, Gary picked up a Goblin Clearcutter to help out his mana curve and Sparksmith, and Mike picked up Withered Wretch over Smokespew Invoker, which ended up in Jake's deck. Osterberg picked up White Knight and Gempalm Avenger from the pack, and Jake picked a Crypt Sliver. On the way back, there were still some playable cards left in the pack, with Mike taking a Glintwing Invoker and Gary picking up a Patron of the Wild. The next *Legions* pack was quickly divided between the teams. Eugene picked up his second Aven Redeemer, Gary picked up a Timberwatch Elf, and Mike Turian received a Wall of Deceit against Lovre's green monsters. Crested Craghorn and Daru Mender made it to Osterberg's deck, while Riptide Mangler and Vile Deacon were added to Jake's arsenal. Lovre had to settle for a Branchsnap Lorian and Glowering Rogon. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a805.jpg)
+![](https://i.ormos.uk/b7/ce/b7cedf44e33dc7ceb856253d73f0fd24eda96dd4fb2d382c7d83f4812949941d.jpg)
 
 The last *Legions* pack was stuffed with goodies. Gary Wise received another Timberwatch Elf, and Mike Turian was forced to d-draft a Windborn Muse. Rickard Osterberg picked up an important Whipgrass Entangler for the white mirror, while Jake received another Vile Deacon and Lovre a Gempalm Strider. With four cards left in the pack for Gary Wise, Eugene took two blue cards to make sure that Gary would receive a pick from the pack. The Norwegian team picked up Gempalm Incinerator, Needleshot Gourna, and Krosan Vorine from the remains, and Gary ended up with a Wirewood Channeler.
 

@@ -68,11 +68,11 @@ The reality is apart from both of those. The new card pool has drummed up new de
 
 Poor, poor Superman. There's just no place for the "Best Creature Ever Printed" these days. The shortage of blue pure control decks (though there are a few, such as Ed Fear's) means that their kill card of choice just isn't showing up. Meanwhile, The Rock dominates by throwing out Spiritmongers, a creature that barely saw play in Standard Constructed when it was legal. How times have changed.
 
-**Flametongue Kavu**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Flametongue Kavu**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Speaking of which, didn't this guy get crammed into any Standard deck that could make room for red mana? If Spiritmonger could get called up to the big leagues, why not this pervasive four-of? Seeing the field, the answer is obvious: He just doesn't do enough. Fatties he can't kill come out too quickly, and against aggressive weenie decks the Flametongue player is dead before their two-for-one can matter. It's just odd to see FTK and Spiritmonger undergo this reversal of fortune.
 
-**Tradewind Rider**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Tradewind Rider**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Remember when William Jensen won the Extended Masters with Tradewind-Survival? Ok, maybe examples involving a snapped-in-half card like Survival of the Fittest isn't the best way to sell Tradewind Rider. The thing about Tradewind is that it's a fan favorite, and though everybody knows that it doesn't give enough bang for its four mana price tag, they've still got rose-colored memories of frustrating opponents with it. It has been seen in some rebel decks, but even the Awakening decks have left their Tradewinds at home. 
 
@@ -82,11 +82,11 @@ Remember when William Jensen won the Extended Masters with Tradewind-Survival? O
 
 And what happened to Stompy? The release of *Onslaught* and its new fetchlands had lots of players guffawing about the possibility of a 3-Land Stompy, but it just never came together. The loss of Winter Orb hurt the most, turning its disruptive plan into "Make guys, attack with them". That sort of thing is best left to Sligh.
 
-**Quirion Dryad**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Quirion Dryad**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Alan Comer's little monster that could defined last year's Extended Qualifier season. All the cantrips are still in place, as is most of the free countermagic, but no variant of Gro is being played. The loss of Winter Orb is bad, but without Tropical Island, the mana becomes a real nightmare. Land Grant can only fetch forest. It feels like it has potential, but needs so much work that people wisely invested their effort elsewhere.
 
-**Armageddon**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Armageddon**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 After Reanimator and Aluren, the best decks are mid-range control decks. That must mean that Armageddon is a good tool against them. The problem is that The Rock has eight mana creatures and Yavimaya Elder, so even against such a painfully slow deck you'll have to work to get the most out of blowing up their lands. Compounding the issue is that aggressive decks, the decks that could best exploit Armaggeddon, are having a tough time overall. 
 
@@ -96,14 +96,14 @@ After Reanimator and Aluren, the best decks are mid-range control decks. That mu
 
 A card that was banned in Standard has to be a candidate for consideration. After all, cycling cards are ripping up Standard as we speak. There's a few roadblocks to making the Fluctuator deck work. Optimizing it means all your lands come into play tapped, slowing the kill down a great deal. Pinpoint discard like Duress and Cabal Therapy are everywhere. The fastest it can reliably kill with Lightning Rift is turn five, and no-one's crazy enough to go for the Vine Dryad - Invigorating Boon kill, particularly with Diabolic Edict lurking around every corner. Or maybe it's just really good, and everyone thought it was already banned in extended.
 
-**Crystalline Sliver**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Crystalline Sliver**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 There's nothing wrong with an aggro-control strategy. The Slivers were great, versatile beatdown. Sure, the mana base was destroyed by the removal of dual lands. Sure, Force of Will took away it's best reactive card. And it doesn't have Demonic Consultation to find tutor up its answers. Or Swords to Plowshares to deal with Reanimator. The sad reality is that all the Slivers are legal, but all the cards that made Slivers good are gone.
 
-**Price of Progress**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Price of Progress**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 This card used to be the number one killer. Everyone was dual land crazy, splashing for as many powerful effects as they could. Sure, the duals rotated out, but there were still painlands and the Invasion duals. That got pre-empted by *Onslaught*'s fetchlands. Suddenly players could have all the right colors of mana with only basic land in play. There were some painlands, but they weren't everywhere. Pricing for four isn't nearly as incredible as smacking someone around for a dozen.
 
-**Powder Keg**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+**Powder Keg**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 The New School board sweeper is also taking the weekend off. For one thing, the best aggressive decks are starting off with eight mana Verdant Forces instead of Jackal Pups and Mogg Fanatics. Also, it's just inferior to Pernicious Deed in a lot of situations. Unless mono-blue counter decks lose their fear of goblins don't expect to see many Kegs.

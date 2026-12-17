@@ -53,7 +53,7 @@ archive_source:
   sha256: e3b67e1451ca04cbb9181c956990c465d723dc11779b6c4214789025b22ecdaa
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a914.jpg) **Name:** Olivier Ruel
+![](https://i.ormos.uk/68/6d/686d927580dbc1d1e715be0774c938012d61a24981b2c74cf9c7c0f4b4fd64ec.jpg) **Name:** Olivier Ruel
 
 **Age:** 20
 

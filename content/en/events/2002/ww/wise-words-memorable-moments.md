@@ -244,7 +244,7 @@ Justice was playing Necro just like everyone else, but evidently doing so better
 
 ### LA Riots
 
-![](http://www.wizards.com/sideboard/images/PTTOK01/833.jpg)
+![](https://i.ormos.uk/ef/3c/ef3c63e633dde2e031ae6543ac9c46851c4abef1a6d14ae81d954de30136b4de.jpg)
 
 Before the final of the second PT-LA, Mark Rosewater held one of the funnier interviews of all time, asking Tommi Hovi a number of lengthy and detailed questions to which he repeatedly received one word answers. This was being viewed by virtually the entire Pro Tour on a very large screen at the site and by the end, the crowd was in hysterics, with Rosewater begging to be pulled off the floor. Then the mood changed.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 95f379ff257801cb00d170dc0f0e9a22e6a55f32c05b779488c47b059adb7880
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a936.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Zink vs. Matthis Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/99/cf/99cf74fb5201ee11b0c67cd2a3e1b11095fe9f1a6faac9593108887e58143ae7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Zink vs. Matthis Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Round 8 saw Pro Tour regular Matthias Jorstedt from Sweden matched up with the German National Champion Daniel Zink to see who could go unbeaten into day two. After some friendly banter and thorough shuffling a roll of the dice saw Zink choosing to play first with both players keeping their opening hands.
 

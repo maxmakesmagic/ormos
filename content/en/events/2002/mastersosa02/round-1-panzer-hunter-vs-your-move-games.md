@@ -71,7 +71,7 @@ Game 2 was going Kastle's way. He had an early Dreamwinder backed by Patriarch's
 
 YMG 1 - Panzer Hunters 0
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a471.jpg)
+![](https://i.ormos.uk/15/df/15df8ad5a850d983f81c25806bf0d86a5c7c8f73b25cf7bdaab5beb258d747ec.jpg)
 
 Ishida stepped on whatever hope Humpherys had left for the first game with Psionic Gift on a Mesmeric Fiend. That dispatched Cephalid Scout just before Aboshan made his appearance. By then he was too late.
 

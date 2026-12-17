@@ -96,7 +96,7 @@ Pack two had some serious sauce in it: Bruneau busted open a Silent Specter for 
 
 Krempals' neighbors (Nassif and Bruneau) both wound up black-white so Krempals got to draft all the red and green cards he wanted. Huey noticed that none of these three was blue and so he went into blue as his second color. That made for three blue-red mages at the table, but Huey had the best position for it (he was in seat 3 with the nearest competition 4 seats away whereas the others were in seats 5 and 7). In the end Huey wound up with three copies of the all important Lavamancer's Skill whereas Benafel and Chong got only one each.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a855.jpg)
+![](https://i.ormos.uk/8a/44/8a444f719b6b56236f0abfd1a7d1ea6d4b692428fb27fbc46f7472235047e773.jpg)
 
 I thought Krempals drafted the best deck at the table. He didn't do anything super-special, but he did communicate his color preferences really effectively during the second and third packs and he was very nice to his neighbors. He got rewarded by being passed packs with decisions for him like "Do you want your third Shock or a Centaur Glade?" He took the Shock and Eisel wound up getting the Glade 5th. When Krempals opened up pack 16 he got to take Kamahl over Wirewood Savage. Krempals' last pack had a Jareth for Bruneau and the second Lavamancer's Skill for Jensen and he had to "settle" for Wirewood Savage. Krempals even got passed a Krosan Tusker fourth in pack 22 and then got to choose between Wirewood Savage and Krosan Tusker in pack 23 (he took the Savage).
 

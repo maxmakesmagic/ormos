@@ -76,7 +76,7 @@ render_recovery:
   - Goblin Grappler
   occurrences: 26
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a965.jpg)
+![](https://i.ormos.uk/19/47/194720095eb211167e98585868c51ca57d767a65c040a3b3fe269536d143be4b.jpg)
 
 On one side, the one, the only, Mike Turian. CMU mainstay. Brain Trust. All around great guy. On the other, Canada’s rising star, David Rood. Still feeling the flush of his Pro Tour finals appearance at Boston last year. The battleground: Sealed deck. Turian was confident. Rood, less so. 
 
@@ -96,7 +96,7 @@ He tried to turn that around with Arcanis, the Omnipotent. Turian was unfazed. H
 
 Turian 1 – Rood 0
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a966.jpg)
+![](https://i.ormos.uk/1e/61/1e615c25b44df47eac339ee495a0989ebedcd77abe23ba3ee1898bd18ecfb7ad.jpg)
 
 Rood opened up a hand of Mages Guile, four land and Fateshaper and Crowd Favorites. He kept, and cycled into Glory Seeker and morph to bring the beats. Turian was behind, with just a morph of his own. He tried to trade morphs, but Rood’s was Defender of Order. Turian’s Aven Redeemer got ready to hold the fort.
 

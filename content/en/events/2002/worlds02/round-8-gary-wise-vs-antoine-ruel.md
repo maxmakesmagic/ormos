@@ -673,13 +673,13 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/worlds02/a870.jpg)
+![](https://i.ormos.uk/08/08/0808699f724277f0bdb61768401a592063bddcfded2289899286202b24a194b6.jpg)
 
 Wise started off with Hapless Researcher, while Ruel had Seton's Scout. The Researcher got through for a point, while Pilgrim of Virtue stayed back on defense. Ruel killed it off with Sonic Seizure, and Wise asked for a die to roll rather than picking a card. He borrowed one from Itaru Ishida at a nearby feature match table and rolled, revealing Fiery Temper. "Hey Itaru, next time lend me a different die." Wise build up his side with Mystic Zealot and Aven Flock, while Ruel had Phantom Centaur. With Wise tapped out, Ruel burned away the Flock with Sonic Seizure, and Wise borrowed another die from Ishida. This time, Anger was randomly discarded, which got a good laugh out of the onlooking crowd. 
 
 The path was now clear for the Centaur, and it dealt five damage. Wise summoned Battlewise Aven, and Ruel played Longhorn Firebeast. Wise countered it with Rites of Refusal, discarding an island. This left him with no cards in hand, but he now had threshold, making his Aven bigger. The Zealot and Aven double-blocked the Centaur, bringing it down to 3/1 while the Aven died. Wise peeled Hydromorph Gull off the top, with a "I was holding it!" Ruel summoned Springing Tiger, and was two cards away from threshold. The game was now at a standstill, with both players hesitant to attack. Wise surprised everyone watching when he played Coral Net on Springing Tiger.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a873.jpg)Wise- "I like it maindeck."  
+![](https://i.ormos.uk/f7/f3/f7f3fb7d84bb7056ee5cfed3667abaee0fab49d1064c960cd0c4d720e21982fc.jpg)Wise- "I like it maindeck."  
  Ruel- "I don't."
 
 If Coral Net was a surprise, Ruel had a better one. He tapped four mana, and summoned another Phantom Centaur.
@@ -698,7 +698,7 @@ Wise- 0 Ruel- 1
 
 Ruel opened with Chatter of the Squirrel, followed by Seton's Scout. The Scout was enchanted with Coral Net, and headed right to the graveyard on upkeep. Wise then played Aven Smokeweaver to hold back Ruel's squirrels. When the fourth turn came around, Ruel brought out Phantom Centaur.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a872.jpg)Wise- (Sigh)  
+![](https://i.ormos.uk/84/f5/84f5e25dd7b2f9e4611a6771b7481b7ada0f9893aded14d03442c2917fa31ba0.jpg)Wise- (Sigh)  
  Ruel- "I do have two in my deck."  
  Wise- "Shut up!"
 

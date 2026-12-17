@@ -125,7 +125,7 @@ render_recovery:
   - Voice of the Woods
   occurrences: 115
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a747.jpg)
+![](https://i.ormos.uk/fb/5c/fb5ca0ab20cffeca529e78b0f0c8db7a329675029dd07c7a89c773a91ceb14aa.jpg)
 
 Bram Snepvangers and Chris Benafel are both trying desperately to make the Top 8. Brian Kibler has been helping Benafel along, first by passing him the ultimate red-green deck, then by getting a match loss in their meeting last round by misregistering his deck.
 
@@ -171,7 +171,7 @@ Snepvangers had to mulligan to start the final game, and Benafel did, in fact, p
 
 Again, Bram's mulligan hand gave him the Sharpshooter, but this time Benafel had the tempo advantage due to going first. The American's Elvish Warrior and Wirewood Savage had dropped Bram to 14, and then Benafel dropped a Tephraderm—a bad target for the Sharpshooter—to complicate matters.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a748.jpg)
+![](https://i.ormos.uk/8f/f9/8ff920510a909c973568b7c2ffe46303f5f4d6b157aa6c899c25f2b709755dc7.jpg)
 
 Time became an issue at this point, as it often does in Benafel's matches, and he called over the table judge to make sure Bram was playing at a reasonable pace. Granted, Snepvangers is a "deliberate" player, but Benafel's actions probably were more to rattle the Dutchman than to accuse him of stalling.
 
@@ -185,7 +185,7 @@ On his next turn, he drew a Charging Slateback, but had to play it face up in or
 
 Bram attacked with his Undorak, which wasn't blocked, and killed the Savage with Commando Raid. Benafel traded his Slateback for Then time ran out.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a749.jpg)Benafel: "Bram, if we're gonna draw, do you wanna do something?"  
+![](https://i.ormos.uk/a5/f0/a5f00c714123e1685d4c3b1310747aa298d3cf62a18eec9431d942e5bbaf7d3f.jpg)Benafel: "Bram, if we're gonna draw, do you wanna do something?"  
  Bram: "There's not a lot we can do that's legal."  
  Benafel: "There's a lot of stuff can do."  
  Bram: "There's a lot we can do, but not much of it is legal."

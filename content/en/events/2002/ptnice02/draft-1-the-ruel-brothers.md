@@ -136,7 +136,7 @@ This was the seating plan:
 
 And so fate dictated that the two French brothers should sit down next to each other on their own turf – a situation that is deemed to be a huge advantage should the players know their own draft preferences. In this case of course, they did...
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a983.jpg)
+![](https://i.ormos.uk/34/64/3464b348c08cbabb7b6c8280f42ccce148eab3b811ae4af98f5f338533b9cca7.jpg)
 
 Olivier: " Antoine knew I liked drafting white/blue, so I thought it natural that he might end up black/green to my left.'
 
@@ -182,7 +182,7 @@ Savage Firecat, Childhood Horror, Elephant Ambush, Nantuku Disciple, Barbarian L
 
 Booster 1: **Firebolt**, Beast Attack, Balshan Griffin, Mystic Zealot, Krosan Avenger, Patriarch's Desire, Muscle Burst. Yes, this booster was pretty nuts and Olivier spent quite some time wondering what the right pick was – his hand straying to the Zealot on numerous occasions.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a985.jpg)
+![](https://i.ormos.uk/36/c4/36c43bb8a2659840edda2cf65143cd0bb7fac6136c8e67fbf7a4d1921680e408.jpg)
 
 Booster 2: Ember Beast, **Flame Burst**, Millikin, Repel.
 

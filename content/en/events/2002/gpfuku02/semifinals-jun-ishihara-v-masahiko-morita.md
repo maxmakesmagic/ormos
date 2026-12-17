@@ -88,7 +88,7 @@ render_recovery:
   - Childhood Horror
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/gpfuku02/885.jpg)
+![](https://i.ormos.uk/93/10/9310031558e3ab8349990a4bf760f11e9a920b2cde436955f56cd19122b17e9d.jpg)
 
 Tradition is on amateur Jun Ishihara's side this round. Both of the last two Japanese Grand Prix have been won by amateurs, and Ishihara is gunning to make it three. He squares off against one of Japan's top limited players, Masahiko Morita. Morita is thirsty for a title after losing in the finals of Grand Prix - Shizuoka. 
 
@@ -102,7 +102,7 @@ Ishihara was all beatdown in game two, busting out Barbarian Outcast and Barbari
 
 Ishihara hit for four again, and Morita was powerless to stop him. When he had no answer for Ishihara's Halberdier, the game was over.
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/886.jpg) Ishihara's start was less brutal in game three. Morita had time to use Far Wanderings to accelerate to Rabid Elephant while facing only a Cabal Torturer. Halberdier showed up to help out, just in time to stop a Springing Tiger from wreaking havoc.
+![](https://i.ormos.uk/31/d3/31d314331bd481e82199748fbcdc1b47d74f6c58bba06c7dff6756c3875ef4c9.jpg) Ishihara's start was less brutal in game three. Morita had time to use Far Wanderings to accelerate to Rabid Elephant while facing only a Cabal Torturer. Halberdier showed up to help out, just in time to stop a Springing Tiger from wreaking havoc.
 
 Crippling Fatigue teamed up with the Torturer to fell the Tiger. Morita just brought it back with Morgue Theft, putting it right into play. Chainflinger added to Morita's woes, but his Elephant was still getting through. He made the "combo" of Squirrel Nest and Krosan Restorer, keeping Ishihara's goons busy.
 

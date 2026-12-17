@@ -53,7 +53,7 @@ archive_source:
   sha256: b73c4f519b561e9f76acccb196ebdb8780222e54e0e4a7db4c9ad70b2f03ba48
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a879.jpg)
+![](https://i.ormos.uk/87/f4/87f4dfb297bdaa63afdbf805ceb3c468e01926a6478755e6b241bc0537aab67b.jpg)
 
 We are finally covering a Kai Budde match. Probably the best player of the world. Leading the race for Player of the Year to achieve this title for the third time. The only person in the world to have won five Pro Tours.
 
@@ -80,7 +80,7 @@ Budde 1 – 0 Coeckelbergh
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/euro02/a881.jpg)
+![](https://i.ormos.uk/7f/29/7f29b2b2dcd307d17dc831d18ae0bf2cda54628c35bcb7385176fa9cae3938f3.jpg)
 
 Both players acted more controllish this game and the first play was Coeckelbergh's Duress revealing a brutal hand but with no more land other than the three already in play. Only 3 turns after did Budde find a fourth land to be able to cast his Fact or Fiction. So he did and it revealed :
 

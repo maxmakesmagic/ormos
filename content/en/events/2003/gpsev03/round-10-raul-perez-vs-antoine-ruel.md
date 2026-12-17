@@ -75,7 +75,7 @@ render_recovery:
 ---
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a940.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raul Perez just got trampled by Caller of the Claw.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9a/8e/9a8eec7465358cb95a107dd6aee3f019a347984771e5c96b252751fb074ffd89.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Raul Perez just got trampled by Caller of the Claw.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 They came out on opposite sides of the life spectrum: Perez losing life with Wretched Anurid and Ruel winning life with Wellwisher. This did not bode well for the Spanish played who was soon staring at three elves.
 
@@ -87,7 +87,7 @@ Antoine 1-0 Raul.
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a943.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and his mighty elves...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4e/69/4e697a87fd2c9caf131c37f9e5c92ed3617672bec92929029fef0f2c8f64b734.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and his mighty elves...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Things didn't start well for Raul Perez, who was forced to take a mulligan. He played a first turn Festering Goblin but couldn't follow up on that. Antoine Ruel was alone in his little world pumping out elves like a maniac. In two turns, he had Birchlore Rangers, Elvish Vanguard and Stonewood Invoker.
 

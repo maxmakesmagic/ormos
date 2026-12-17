@@ -76,7 +76,7 @@ render_recovery:
   - Moment's Peace
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a937.jpg)
+![](https://i.ormos.uk/ac/d7/acd7b1df315938cb4d8131a7a07f67b72babda6474ab4dc7b2d29f0d2b2c3d53.jpg)
 
 Alexander Witt is best known for grinding into the Masters at Nice last year, and winning the whole thing. Today he's playing Wake, which is the deck of choice for the Dutch in Standard this week. Alex Shvartsman is a Pro Tour veteran, with more success on the Grand Prix circuit than any other player in history. He's running a Sligh deck designed by Seth Burn dubbed "The Red Army". It's a Goblin deck built for pure aggression, and utilizes Burning Wish for utility and disruption.
 
@@ -84,7 +84,7 @@ Alexander Witt is best known for grinding into the Masters at Nice last year, an
 
 Shvartsman had a second turn Goblin Piledriver, followed by a Warchief and an attack for five damage. Witt had cycled Renewed Faith, and sacrificed Krosan Verge to accelerate a bit. Wrath of God killed the two Goblins, and Shvartsman came right back with another Warchief and a Sledder, dealing three points of damage. On the following turn, Burning Wish searched out Cabal Therapy. Shvartsman cast it, and in response Witt cycled Decree of Justice to make three 1/1's. The Therapy named Mirari's Wake, and Witt's hand was revealed to contain nothing but another Decree and lands. Goblin Grappler hit play, and attacked along with the rest of the team. Three Soldier tokens teamed up on the Warchief, which took down two of them.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a938.jpg)
+![](https://i.ormos.uk/32/5f/325fc89d2ce19500539ee497e6d68e1bfa9d6aedd3859989e7f59697f6cce848.jpg)
 
 After the attack, Goblin Grappler was sacrificed to flash back the Therapy, taking out the Decree in Witt's hand. A cycled Gempalm Incinerator handled the remaining token to clear the way for an attack, and Skirk Prospector added a little more pressure. The two 1/1 Goblins attacked for two points every turn, as Witt drew nothing but lands and Mana Leaks. Eventually he drew Compulsion, and got to work cycling away the excess lands in his hand during his turn, looking for something that would help him stabilize. With Witt's blue tapped out, Shvartsman was able to resolve Siege-Gang Commander, and deal the final points of damage.
 
@@ -96,7 +96,7 @@ Shvartsman started off with a Prospector, and a Piledriver was Mana Leaked. Burn
 
 Shvartsman- "I'm going to read that for a while."
 
-![](http://www.wizards.com/sideboard/images/worlds03/a939.jpg)
+![](https://i.ormos.uk/09/49/09499d1ed4bb1703364249d643ad852f47c30b9591e7a4380875608d601f5b05.jpg)
 
 The Prospector was sacrificed to flash back Therapy, taking away Compulsion. A Warchief resolved on the following turn, attacking for two points of damage. A Sledder and Sharpshooter came out a turn later, and Witt cycled Decree of Justice after Shvartsman's attack. Before blockers, the Sharpshooter took down every 1/1 token. Compulsion gave Witt a little more to work with, but Shvartsman kept the pressure on, summoning Siege-Gang Commander. The following attack would have been brutal, if not for Moment's Peace.
 

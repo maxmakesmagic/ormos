@@ -63,7 +63,7 @@ He drew more land. Fact or Fiction was countered by Circular Logic. Song drew a 
 
 Song 1 - Wong 0
 
-![](http://www.wizards.com/sideboard/images/gptai02/a974.jpg)
+![](https://i.ormos.uk/ec/cb/eccb788b57076254b22082b82754098cb76282df61408c142968c602afd67eb4.jpg)
 
 Wong had an excellent draw for the second game, and again Song had to send his back. He got an early Looter, and tried to follow up with Mongrel. Wong was ready with Memory Lapse for the Mongrel and Fire for the Looter. The Mongrel came back and Wong tapped out for Flametongue. Song was ready with Circular Logic.
 
@@ -71,7 +71,7 @@ That turned things around in a hurry. Now Song was free to cast Quiet Speculatio
 
 Wong tried his best to appear unconcerned. He went for Flametongue. Song tried to stop it with Circular Logic, running straight into Memory Lapse. The Mongrel fell. The Aquamoeba charged, and pitched a Roowalla to trade with the Kavu. Song still wouldn't touch his Roars, holding back on his Circular Logic.
 
-![](http://www.wizards.com/sideboard/images/gptai02/a972.jpg)
+![](https://i.ormos.uk/dd/19/dd19935dc4bc6806b50d66c98a3ee62df864d56e5623a87b533f6a37684b2123.jpg)
 
 Wong Looted, looking for Long-term answers. A Logic pushed through Engineered Plague on Lizards, dispatching the Rootwallas. At last he had time to breathe. Song went for a Roar, and got Lapsed. He made a Looter of his own and hoped for the best. Fortunately the Compost was keeping him tanked up. Cremate got a Roar and gave him a card.
 

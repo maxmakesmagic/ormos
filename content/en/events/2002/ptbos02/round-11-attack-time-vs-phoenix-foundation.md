@@ -109,7 +109,7 @@ render_recovery:
   - Second Thoughts
   occurrences: 62
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a812.jpg)
+![](https://i.ormos.uk/e9/34/e934e9a58abbede270f07e0891a4292b1e13b19956f10f9cdc0f3dbf0ad53c4a.jpg)
 
 Phoenix Foundation is the picture of professionalism. Kai Budde, the poster boy of the entire pro circuit, is a fair and friendly opponent. The same thing can be said of his two compatriots, Marco Blume and Dirk Baberowski.
 
@@ -147,7 +147,7 @@ Tommy had a Hallowed Healer, claiming, "Kai plays a threat, but Tom answers! He 
 
 Kai added a Puppeteer and a Cephalid Inkshrouder. At the end of Tom's turn, Kai debated what to tap with the Puppeteer. "Judge, can you watch this match for slow play?" asked Tom. Kai looked at him and shook his head. "You can try it, I suppose," said the German.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a811.jpg)
+![](https://i.ormos.uk/4e/df/4edf8307757d42c220ee0ec9445e4f482c1213003de96a21c17924b7f3a2f7cd.jpg)
 
 Guevin eventually drew Fiery Temper to kill the Puppeteer which allowed him to use his Healer again. But Kai kept up the pressure with an Aether Burst, then a Breakthrough for 4 with an empty hand. Tom Cagemailed the Mongrel after it hit him. The Kai played a Battlefield Scrounger, and Tom played a Phantom Flock.
 
@@ -173,7 +173,7 @@ So now Tommy had to win. "Come on, guys!" he yelled to the crowd in an attempt t
 
 "BOSTON! BOSTON!" came a yell from the balcony, which turned out to be from the +b Mark LePine, here to check out what he is forbidden from participating in.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptbos02/a802.jpg">&#10;        </div>&#10;        <div>&#10;          <i>By this point, Kai was just toying with his opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/50/64/50642889d06b47e6d28edf5aa97befa302ec636ea9f57e1fbf48d9acbbc223f6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>By this point, Kai was just toying with his opponent</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The cheering didn't do much good. Kai came out quickly with a Basking Rootwalla and a nifty Elephant Guide for it to wear. It kept attacking and attacking, and Guevin was eventually forced to start throwing stuff in front of it. Guevin had a Second Thoughts in his hand, but couldn't get close to five mana.
 

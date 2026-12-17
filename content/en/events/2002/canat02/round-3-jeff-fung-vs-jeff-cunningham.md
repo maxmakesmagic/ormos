@@ -102,13 +102,13 @@ render_recovery:
   - Simoon
   occurrences: 61
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a976.jpg)
+![](https://i.ormos.uk/0c/24/0c244b8b4ecf62ecac5343363393f371751eaab9b439f4026006d0b44a94b516.jpg)
 
 If you want to talk about Canada's current crop of star players, you want to talk about Jeff Cunningham. His Top 8 at Pro Tour San Diego this year catapulted him to the public eye, and his consistent strong showings have validated that result. The same can be said of Jeff Fung, and neither of these young upstarts were happy to see such a challenging match so early in the tournament. Fung is playing a blue-red-white aggro-control deck, while Cunningham is running red-green 'Tog-hate beatdown.
 
 The opening turns were pure savagery. Cunningham busted out a pair of Basking Rootwallas. Fung plucked Fire/Ice and wiped his board. Then Cunnigham missed his third land drop. Fung looked at the three Memory Lapses and smiled. Volcanic Hammer was played three turns while Cunnigham struggled to get his third land. Opposition made it even trickier..
 
-![](http://www.wizards.com/sideboard/images/canat02/a977.jpg)
+![](https://i.ormos.uk/8a/b9/8ab9127d3488646ed8f0040fbf3e4fcda537eced32eef410c9577c102422ecf2.jpg)
 
 The situation after the final Lapse was Cunningham with a full hand and three land, and Fung with five land, Opposition and Sunscape Familiar. Fung wondered aloud what he needed. He drew Lightning Angel.
 
@@ -118,7 +118,7 @@ Fung 1 - Cunningham 0
 
 Cunningham had to mulligan in the second game, and the forbidden look revealed land on top. However, the correct decision paid dividends, as his six cards were just great. He led with Yavimaya Barbarian and started hitting. Fung dug with Merfolk Looter. Eventually he found a Flametongue Kavu and struck. Cunningham reset the board with Violent Eruption.
 
-![](http://www.wizards.com/sideboard/images/canat02/a978.jpg)
+![](https://i.ormos.uk/5b/83/5b83b618ec2a7a1c2e2c325103ffcc9dc6651a6a981a2ecb07624e1d8a21be0c.jpg)
 
 Another Barbarian came swinging, and joined by Grim Lavamancer, but they were beneath Fung's notice. He had all the hits he needed. Lightning Angel. Goblin Trenches. And then finally Worship, the nail in the coffin. Cunningham played along, but it was hopeless, what with the endless supply of creatures from the Trenches.
 

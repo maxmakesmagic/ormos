@@ -92,7 +92,7 @@ render_recovery:
 ---
 <table>&#10;    <tbody><tr>&#10;      <td>2020</td>&#10;      <td>www.star-maker.nl/lap</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Steven Wolfman</td>&#10;      <td>Frank Karsten</td>&#10;    </tr>&#10;    <tr>&#10;      <td>David Rood</td>&#10;      <td>Victor van den Broek</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Elijah Pollock</td>&#10;      <td>Jelger Wiegersma</td>&#10;    </tr>&#10;  </tbody></table>
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a868.jpg)
+![](https://i.ormos.uk/e2/d1/e2d1f8812901bee24c8b360b9c06ea14c6422d6dda71f4c682e314f264117a12.jpg)
 
 Both of these teams, from Canada and The Netherlands respectively, came into this draft at a strong 6-1.
 
@@ -115,7 +115,7 @@ Pollock's pack provided a second Overrun, but he did pass a second Ghastly Demis
 **Rood:** Also, their first picks were blue, and if they took the Psychatog there's no way for all of them to play blue without splashing. So we figured if they have to splash that's fine, and we'd rather have the Whispering Shade.  
 **Pollock:** He took black to go into his normal seat. I took Werebear. Basically, we have a set plan and since the first two guys took blue cards there's no way that we can know what they're going to be playing at that point.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a870.jpg) **Sideboard:** So you'd rather stay with the plan as far as the seating goes instead of just taking the better card.  
+![](https://i.ormos.uk/7b/47/7b47df60083d652929eec0952df362a7d51d607eff0814f8e7fa3363a3038203.jpg) **Sideboard:** So you'd rather stay with the plan as far as the seating goes instead of just taking the better card.  
 **Pollock:** The majority of the time. If they're in something that will give us a big advantage to switch around, then we'll try to change our plan. 
 
 **Sideboard:** Psychatog is a card that I don't see passed too often.  

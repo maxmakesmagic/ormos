@@ -77,13 +77,13 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a819.jpg) Jeroen started off rather quickly with a second turn Iron Myr and third turn Goblin Replica. The Grey Ogre was good enough to keep Yann's second turn Slith Predator at bay, but the Frenchman added a Tel-Jihad's Chosen to his forces. Jeroen played a Fangren Hunter on his fourth turn and it would be the first creature to actually attack in this game. The Dutchman cast another Myr and a Frogmite and Yann finished off the Goblin Replica with an Irradiate as he had two artifact lands out.
+![](https://i.ormos.uk/a3/00/a30084f6cf934f9133f8eafff6abeee797a2fe41a71745a8ad9c74994cdf9a23.jpg) Jeroen started off rather quickly with a second turn Iron Myr and third turn Goblin Replica. The Grey Ogre was good enough to keep Yann's second turn Slith Predator at bay, but the Frenchman added a Tel-Jihad's Chosen to his forces. Jeroen played a Fangren Hunter on his fourth turn and it would be the first creature to actually attack in this game. The Dutchman cast another Myr and a Frogmite and Yann finished off the Goblin Replica with an Irradiate as he had two artifact lands out.
 
 The Frenchman cast a Woebearer one turn later but that too wouldn't stop Jeroen's Fangren Hunter. Yann Deconstructed the Frogmite and played a Mirror Golem with protection from artifacts and creatures. His Slith Predator, Tel-Jihad's Chosen and Woebearer proceeded to make their entry into the red zone, where the Predator traded with one of Jeroen's Myrs. The Dutchman's Electrostatic Bolt finished off the Mirror Golem and he swung back for 5 damage, putting Yann at 7 life. 
 
 Yann's Woebearer returned his Mirror Golem back to his hand and he replayed it. Spikeshot Goblin and Dross Prowler made it into play next and Jeroen put an end to the threat of Yann's fear creatures by paying the full 7 mana for a Myr Enforcer. That wouldn't stop the Mirror Golem though and it dropped Jeroen to 8 life. He didn't have a play on his turn, and Yann's all out attack was enough to finish the Dutchman off.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a820.jpg)Hamon 1 – Remie 0
+![](https://i.ormos.uk/82/c3/82c37b3ee0f7f458724ca37cf6df364130201eca5dd4aa9df81441ad1746595c.jpg)Hamon 1 – Remie 0
 
 ### Game 2
 

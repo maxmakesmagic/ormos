@@ -224,7 +224,7 @@ render_recovery:
   - Jareth
   occurrences: 214
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a555.jpg)Where should I start?
+![](https://i.ormos.uk/dd/d4/ddd4bf50ebd51dfd1e07bb20cd98dd558f399ffc50bfaca5d7d7e559f47072d1.jpg)Where should I start?
 
 There are so many storylines for this round. That in and of itself is fascinating. This was supposed to a round without storylines. The finals for the Team Draft had been decided—USA beat Japan and Finland took out France—and although there was still a round to play it was largely meaningless. In fact, the American team was planning on rare drafting and then conceding to the Malaysian team to just be silly.
 
@@ -308,7 +308,7 @@ Tuomo Nieminen was looking to crush Carlos's dream for the second straight day. 
 
 If Carlos was looking for revenge he might need some help. Tuomo had dominated the tournament all week with only three match losses in a staggering twenty one games. Over that span he had only lost nine individual games. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a554.jpg)
+![](https://i.ormos.uk/ed/5c/ed5c1c807642a1044ab337b5d07e3dfd06bffc1a7e1270b5689a2b9d72584245.jpg)
 
 While Carlos's deck ended up being a spicy little number with gobs of removal, Tuomo's deck featured a pair of Stoic Champions and seven solid cyclers. The Finn had a good amount of his own removal plus he had Crown of Awe, which was going straight in the deck. That card was just one example of how the Finns felt the draft was lost by the Brazilian team. "They don't take cards away from us," explained Tomi. "I have an Imagecrafter and a Seaswift—they should not have let me get the Crypt Sliver, for example."
 

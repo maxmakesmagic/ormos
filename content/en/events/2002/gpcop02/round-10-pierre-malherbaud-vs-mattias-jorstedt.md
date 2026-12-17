@@ -81,7 +81,7 @@ render_recovery:
   - Sparksmith
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a911.jpg)
+![](https://i.ormos.uk/0d/45/0d453d85387a3b48abf8f2cd028c62ccf84d8cb9db6e9a504d8f97594e45ccd0.jpg)
 
 Both Pierre Malherbaud and Mattias Jorstedt are experienced Pro Tour players but day two hasn't been too kind to both of them as both started with a loss, putting them both on 7-2.
 
@@ -99,7 +99,7 @@ Malherbaud 1-0 Jorstedt
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a912.jpg)
+![](https://i.ormos.uk/38/25/382567c4c184d89f1728aaf4ff0170fefc102eff14821eda109e9e6e854d2655.jpg)
 
 Mattias started off with his own Taunting Elf, and a turn three Morph. Pierre answered with a Severed Legion and decided not to block. Mattias increased his ground force with a Barkhide Mauler and a Snarling Undorak, whereas Malherbaud could only add a Screeching Buzzard.
 
@@ -109,7 +109,7 @@ Malherbaud 1 – Jorstedt 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a913.jpg)
+![](https://i.ormos.uk/6c/dd/6cdd83ffe239a0cd2d9956a470fba0a3c4e60ae122d8c3476ba481e83b2f31cc.jpg)
 
 Jorstedt had to start the third game off with a mulligan. He started off reasonably quickly regardless, with a Birchlore Rangers enchanted by Crown of Vigor swinging in on the second turn.
 

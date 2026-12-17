@@ -74,7 +74,7 @@ render_recovery:
   - Nim Shrieker
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a888.jpg) Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
+![](https://i.ormos.uk/cc/ee/ccee6f34686b7f0fd3f01f16b50e390fad07d9be9732a7c1b0e38000084383d6.jpg) Reinhard Blech triumphed recently in Grand Prix Genova. His opponent, Dirk Baberowski, also from Germany, is no stranger to success with multiple Pro Tour titles under his belt.
 
 Baberowski threatened an affinity style start to the first game as his deck whipped out Welding Jar and Aether Spellbomb on turn 1. He unfortunately didn't have any Enforcer to take advantage of it but it did allow him to comfortably Irradiate Blech's third turn Spikeshot Goblin.
 
@@ -82,7 +82,7 @@ Baberowski bashed away with a Neurok Spy and Leaden Myr while Blech was struggli
 
 As fast as Blech could put the cards out Baberowski was sending them to the bin. A second Spikeshot Goblin fell to an Irradiate before Blech finally found a fourth land to bring out a Vulshok Berserker on defensive duties.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a889.jpg)
+![](https://i.ormos.uk/b9/e4/b9e4afe35aac558c3e4f4708ef951d73142d3267fc329284814a02086cd74b90.jpg)
 
 That paused Baberowski as he brought out a Lodestone Myr and gave it a Bonesplitter to play with. Blech found another land and brought out a Leadfoot Ogre. Together they brought down the Myr and the 'splitter was passed to the Spy.
 
@@ -96,7 +96,7 @@ The Spy got blasted by "Spikey" and the troublesome Gauntlets were passed to the
 
 "Spikey" shot the Golem and needed a breather to recharge as Blech summoned some Tel-Jihad Chosen. Exiles followed and held the Gauntlets for a while.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a890.jpg)
+![](https://i.ormos.uk/73/bd/73bd143f6db14d8fb7473ca6d89d0b9ecb3cf5049af183e89b5ec59159ea4a5d.jpg)
 
 Baberowski was struggling with some land and not a lot else. Spikey shot his last creature, the Soldier, and Baberowski drew and then conceded as he wasn't coming back into this game.
 

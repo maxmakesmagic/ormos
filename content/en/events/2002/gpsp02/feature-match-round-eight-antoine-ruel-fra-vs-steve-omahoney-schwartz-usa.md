@@ -86,7 +86,7 @@ This is where you want to be at the start of the Day two: undefeated and playing
 
 ### Game one
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/959.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Everyone was eager to start the second day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d8/0f/d80f8b859351271715308db37f198b2948e86694c17bc011a11253d0f8971bbe.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Everyone was eager to start the second day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The day didn't start well for Ruel, who had to take a mulligan. The American came out with a crucial play: Merfolk Looter. Antoine had no immediate way to deal with it so he played Nightscape Familiar.
 
@@ -119,7 +119,7 @@ Antoine 1-0 Steve.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/956.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve OMS and Antoine Ruel fighting...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/26/df/26df04bcd282bbae2bf573ef85ad2c32d610bfbf1f58524b993224ee7a077da7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve OMS and Antoine Ruel fighting...</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Again Antoine Ruel had to take a mulligan. They both came back playing as fast as possible, trying to make sure they would have enough to play a third game if needed. OMS again played Merfolk Looter on turn two.
 

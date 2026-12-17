@@ -207,7 +207,7 @@ render_recovery:
   - Chill Haunting
   occurrences: 209
 ---
-![](http://www.wizards.com/sideboard/images/ptbos03/a825.jpg)
+![](https://i.ormos.uk/3d/fc/3dfcbd1e0aececa662ac76a0eacdc9f8b9013efec42cb328803787015f26b6d3.jpg)
 
 What would the ultimate Swiss round of a Pro Tour be without a tale of the local heroes vs. the big bad pros? Mike Turian, Gary Wise, and Eugene Harvey were the beneficiaries of a concession from Phoenix Foundation last round that has left them in a position to win out into the Top 4. Standing in their way are three local players--Jacob Rabinowitz, Danny Mandel, and Jeff Magid. None have anything approaching the resume of the titans that stand in the way of their shot at a Pro Tour Day 3 appearance, but they are seasoned products of the YMG machine.
 
@@ -291,7 +291,7 @@ About two-thirds of the way through the draft, the pressure started to show on t
 
 The other controversial pick came when Jacob opened Twisted Abomination and Bladewing the Risen. Jacob defensively drafted the Zombie and insisted that Danny take the Dragon. Danny was reluctant but ultimately more obedient than his counterpart. Jacob explained that he was concerned about two copies of Crown of Awe and wanted to give Danny an evasion creature. He reasoned that both creatures cost seven, since you always want to leave up one black for the Abomination when you play it. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a826.jpg)
+![](https://i.ormos.uk/9a/eb/9aebfad8943d1c34140a1f08ac7574cf250e7f07e70a62d60d65751c2a56c698.jpg)
 
 Danny was still reeling from the draft and asked, "Do you know Towly? Because I have no idea what is going on." As he and Jacob sorted through the deck, Danny bemoaned the Daru Lancers that would hold his attack at bay. Jacob flopped a pair of Frenetic Raptors in front of his teammate and yelled, "That's why I had you draft these! They are 6/6 creatures for six mana."
 

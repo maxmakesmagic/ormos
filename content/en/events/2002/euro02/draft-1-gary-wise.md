@@ -82,7 +82,7 @@ render_recovery:
   - Swelter
   occurrences: 23
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a984.jpg)
+![](https://i.ormos.uk/ee/4c/ee4cf978f94081917f29e7c590ba2ee7fb5e910b15c0c832c1e3d636f91d76de.jpg)
 
 Amsterdam starts and none other but the Canadian Gary Wise is attending. So we decided to see what the person, who tells us what to draft in Limited and at sideboard drafts and if he does well with it.
 

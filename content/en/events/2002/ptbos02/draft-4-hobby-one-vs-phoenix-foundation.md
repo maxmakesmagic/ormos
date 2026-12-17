@@ -110,7 +110,7 @@ render_recovery:
   - Kirtar's Desire
   occurrences: 62
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a965.jpg) 
+![](https://i.ormos.uk/fa/8f/fa8fee02c61f6a508ba24c2a76ec1ab67d371dbf2eb6a60ff9d94e39b5cb0eb8.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Hobby One</td>&#10;      <td>Phoenix Foundation</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Florent Jeudon</td>&#10;      <td>Dirk Baberowski</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Antoine Ruel</td>&#10;      <td>Kai Budde</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier Ruel</td>&#10;      <td>Marco Blume</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -122,7 +122,7 @@ Budde opened the next pack, and despite the fact that he was solid in green/blue
 
 Jeudon opened and gladly took a Butcher, passing Violent Eruption to Blume. Baberowski got Waste Away, and Olivier drafted Vengeful Dreams, and a possibly splashable Fiery Temper. Budde's pack made him less than happy. He took Possessed Aven, but Baberowski had to counterdraft Violent Eruption. Olivier got Skywing Aven, and Antoine took Coral Net. Baberowski opened and took Gurzigost. He was only slightly committed to white, so green was an option. Olivier took a second Fiery Temper, showing that he was intending to splash red for them. Pardic Collaborator made its way to Jeudon. Olivier's pack gave him Hydromorph Gull, Deep Analysis went to Antoine, and Jeudon took his second Butcher. Blume drafted Pardic Arsonist, and Baberowski took Krosan Constrictor, showing he was intending to play green as a support color so he could use Gurzigost. 
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a850.jpg)
+![](https://i.ormos.uk/cd/c1/cdc14a81f780955f1fb22f0c49f52b58d2e0d16be588528089887e190e8ea38c.jpg)
 
 Antoine opened and counterdrafted Filth, which could have been bad news for Jeudon if Baberowski had gotten it. Olivier took Jeska, Warrior Adept, suggesting he might be committing his red splash further. Budde drafted Serene Sunset and Keep Watch and Anger went to Blume. Budde's pack provided an obvious pick in Phantom Centaur, but also contained Guiltfeeder. He asked Baberowski in signals if the rare would be a problem for his deck, and Dirk confirmed that it wouldn't be. This let Blume take Vigilant Sentry rather than counterdraft. As the last few packs finished up, Blume got Shieldmage Advocate, Jeudon got a possible splash card in Unquestioned Authority, and Antoine picked up Thriss, Nantuko Primus as well as Grizzly Fate.
 

@@ -1679,7 +1679,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a649.jpg)
+![](https://i.ormos.uk/44/94/44940accf3d4b9bd40b1b75a88b185565bfd4a9ef4cf4dbd1f70cc4915dd9add.jpg)
 
 This is the one we've all been waiting for: the Germans versus the Dutch. These two national teams have both been anointed as the proper successors to Team USA as Worlds team champions, but (with apologies to the dozen other countries who still think they're in contention) only one of these two will actually get to win. The winner of their round 20 feature match will have almost clinched a seat on stage on Sunday while the loser will have some serious work left to do.
 
@@ -1693,7 +1693,7 @@ Budde declined a Balshan Griffin in order to draft Bomb Squad in pack 3. He seem
 
 When Kai took that first pack Dreamwinder, he gave Schneiders a Shelter. A couple of packs later he drafted a Rabid Elephant for himself while directing Schneiders to take Mystic Zealot. Thus, Germany wound up with green-blue (splashing red) in their middle seat and white-red on the left. It was hard to tell whether the packs or Kai's preferences put them into this unconventional set-up, but either way Kai seemed confident in all the picks he was calling.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a650.jpg)
+![](https://i.ormos.uk/fa/e8/fae8cc4779b80fbbbd0a5524d54b4326917c712b4d136988f3d309debdd9affb.jpg)
 
 Watching Kai direct Schneider's picks in *Judgment* was particularly interesting. he took one Phantom Nomad over both Spurnmage Advocate and Guided Strike. Then in the next pack they took another Phantom Nomad over Prismatic Strands and Valor. Schneiders seemed confused at first, but he followed instructions. The next pack had yet another Phantom Nomad, but Germany drafted Battle Screech instead. Next up came the first Arcane Teachings of the draft. Schneiders clearly wanted it, and it would obviously have been good on his phantoms, but there was no good green or blue cards for Budde so he took the Teachings for himself and Schneiders got a Phantom Flock instead. The second Teachings showed up in the final pack of *Judgment* and Tom van de Logt drafted it. Van de Logt had been exclusively green-black up to that point, but he wound up splashing for his team's only two red cards: that Teachings and a Lava Dart.
 

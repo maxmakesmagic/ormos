@@ -53,7 +53,7 @@ archive_source:
   sha256: ded42d41361da9dd2fba4077e5368d1df8efce84de702b5d3fa8e2b7f6439d4c
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a942.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers vs. Tom van de Logt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/de/0e/de0e402d17d0c7cec090ac60bf1744beebe417e3e97cbae31022ff04d757cbcf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers vs. Tom van de Logt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tom van de Logt is the current World Champion and playing against fellow Dutchman, the experienced Bram Snepvangers.
 
@@ -69,7 +69,7 @@ Snepvangers got rid of the Aven with a Waste Away only for van de Logt to dig it
 
 Van de Logt sent the Possessed Aven into the Grotesque Hybrid, Snepvangers saved his creature with Embolden but van de Logt chose to let the Aven die rather than save it with a Pilgrim of Virtue.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a945.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tom van de Logt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/eb/7b/eb7b21321fd1c2875b237cc34c3e596646fea75a6a24c3f790e8b24df5270c00.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tom van de Logt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It didn't look to matter as Snepvangers still hadn't cast anything else. Van de Logt summoned a couple of fliers and then cleared the Hybrid out of the way with a Patriarch's Desire.
 
@@ -93,7 +93,7 @@ The board state and life totals were fairly even at this point. Snepvangers had 
 
 Snepvangers was down to seven and being nibbled for one a turn by the Escape Artist. He removed the Faithful with a Waste Away and started to race with a Werebear and Skyshooter. One a turn to two a turn is not a quick race but van de Logt was only on thirteen and threshold was approaching for the bear.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a946.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/39/fb392f5476842798fcce91ed2df2a370eedf57598ecf360a04b16cd925a21e88.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Bram Snepvangers</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A Scout speeded up things for van de Logt and he was able to start sacrificing land to try and make the game certain.
 

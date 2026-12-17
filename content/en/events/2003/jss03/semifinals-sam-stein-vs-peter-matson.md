@@ -101,7 +101,7 @@ render_recovery:
   - Turbulent Dreams
   occurrences: 147
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a690.jpg)
+![](https://i.ormos.uk/b2/67/b267f96d6a65b1e8b6c4c324f798e1a1cf1b66554d1f40b924f9be6dda956558.jpg)
 
 A crowd has gathered to watch these matches, though it could have something to do with the U.S. Nationals semifinals going on at the next table. Regardless, I'm certain that at least Sam and Peter's parents were cheering their kids on. Most of the spectators were kids who'd played in the JSS previously, either in the championship yesterday or the grinders on Friday, and all were interested in seeing who would win this match.
 
@@ -141,7 +141,7 @@ Sam swung with the Llanowar Elf and then played a Karplusan Forest. He didn't pl
 
 Peter played a Phantom Centaur and passed the turn. Sam then played a Flaring Pain and Firebolted the Centaur to kill it. Peter, unperturbed, played a Ravenous Baloth and passed. Sam tapped four and played a Violent Eruption, killing the Baloth, and swung again with his mighty Elf. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a692.jpg)
+![](https://i.ormos.uk/c5/3d/c53dba6599b583c29d2058de4d1674c9734d4f33f82699ef5c33eb393bddc3d6.jpg)
 
 Peter played another Phantom Centaur and passed the turn to Sam, who drew his card and nodded his head. "One card?" he asked Peter. When Peter answered in the affirmative, Sam shook his head instead and played Call of the Herd, then flashed it back. Peter then played a Wonder and passed the turn back to Sam. Sam counted up his lands as he untapped them and flashed back Flaring Pain. He flashed back the Firebolt to kill the remaining Phantom Centaur, and Peter thought about it for a minute. "Yup," he said as he put the Centaur into the graveyard.
 
@@ -159,7 +159,7 @@ Sam Stein 1 – Peter Matson 1
 
 Sam led Game 3 with a first-turn Mountain and a second-turn Wild Mongrel. Peter played an Island, a Forest, and a Wild Mongrel of his own. Sam discarded a Violent Eruption to his Wild Mongrel, and chose to deal all four damage to Peter's Mongrel. Peter pitched a Wonder to the Mongrel, but didn't throw away any more cards and let the Mongrel die.
 
-![](http://www.wizards.com/sideboard/images/natus03/a689.jpg)
+![](https://i.ormos.uk/82/b1/82b1231dfaf981ee5496f00eaf4e5f2514b640ccba03c54c9fa2638b94897cc1.jpg)
 
 On his next turn, Peter cast a Quiet Speculation, getting Roar of the Wurm, Roar of the Wurm, and Deep Analysis. Sam swung with his Mongrel to take Peter to 15 life, then played a Krosan Reclamation at Peter and flashed it back. Peter was forced to reshuffle his Roars, his Deep Analysis, and his Wonder – a dramatic shift in the momentum of the game.
 

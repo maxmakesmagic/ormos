@@ -87,7 +87,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a882.jpg)
+![](https://i.ormos.uk/73/0e/730ea8d7606899782940b05f783c111d95be7d442afcdba260b27428699f620a.jpg)
 
 Wilfried had to start with a mulligan. He cycled Chartooth Cougar to give him a Mountain for Goblin Sledder and Flamewave Invoker. Andre got a hit in with Withered Wretch and then unmorphed Sootfeather Flock to drop the Frenchman to fifteen. Ranque gave the Flamewave InvokerExtra Arms, using it to destroy the Withered Wretch.
 
@@ -105,7 +105,7 @@ Andre played an early Withered Wretch and then a turn five Call to the Grave. Th
 
 Wilfried got to eight mana and then could kill the Vulture with Skirk Outrider and Krosan Vorine in the same turn allowing him to keep the Vorine alive for long enough. At the end of the turn there were no creatures in play, so Call to the Grave was buried. Even so he was only on five life and Andre had Aphetto Vulture back in play.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a884.jpg)
+![](https://i.ormos.uk/ec/db/ecdbce5f75adc32567669d621d3302551a32496f61aa68bb7fbc14469c44494f.jpg)
 
 Wilfried made Totem Speaker and Symbiotic Elf, and went down to two from the Vulture. He topdecked rather a good card – Venomspout Brackus. This gave him three life from the Brackus. Wilfried's attack knocked Delere to fifteen. The German put Wilfried down to two for the second time and passed the turn without playing anything else. Ranque attacked with all his men and used Accelerated Mutation to give the Brackus +7/+7. This made seventeen damage in total – game and match to Wilfried Ranque!
 

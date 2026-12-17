@@ -90,7 +90,7 @@ render_recovery:
   - Nether Spirit
   occurrences: 85
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a903.jpg)
+![](https://i.ormos.uk/d7/5e/d75e07793ec4454cc49b6fae0ee48c3458fbaf1a963b46ed548c8b0b64d9b40a.jpg)
 
 This has to be a storeowner's dream.
 
@@ -134,7 +134,7 @@ Both were dispatched via Edicts, and a Treetop Village joined the Elders for a l
 
 Dougherty 2 – Kastle 1
 
-![](http://www.wizards.com/sideboard/images/pthou02/a902.jpg)
+![](https://i.ormos.uk/8c/2d/8c2d32ba6eea2562263f74907092dea034987df75ad47255a98174bc8508c9d3.jpg)
 
 Dougherty went back into full Reanimator mode for game 4, putting the three Exhumes and one Engineered Plague into his deck and pulling 2 Negators and 2 Edicts.
 
@@ -154,7 +154,7 @@ Darwin drew a Diabolic Edict and was looking good. But Rob's draw was better: hi
 
 No sweat. Rob still had Exhume in his hand and put the Verdant Force back out. Darwin brought back an Elder, which he sacrificed to get the second forest necessary to animate both Treetop Villages.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a899.jpg)
+![](https://i.ormos.uk/01/72/01723add776ada1cf68688c538ff9b9b7786b9f2befd1400b7ab1d16446a7e27.jpg)
 
 Rob was at two life, with a Force, one token, and a Butcher (holding a Butcher) in play. Darwin took the opportunity to attack with both Villages. Dougherty was forced to block with the Butcher, lest he die from trample. Both Villages died, but Verdant Force ended up under the Butcher. Dougherty was left with a single Saproling.
 

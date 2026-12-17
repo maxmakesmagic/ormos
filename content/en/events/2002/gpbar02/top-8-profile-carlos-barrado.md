@@ -53,7 +53,7 @@ archive_source:
   sha256: f4fcbcf0d426ec22fa31f345bf4f17be0c2ad878a23385ebeae803a99c0a2500
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a912.jpg) **Name:** Carlos Barrado
+![](https://i.ormos.uk/32/cb/32cbc0ab6b8fbb258a152389d1868fc53c9a41f305fb3f06f5f4b2338a38505d.jpg) **Name:** Carlos Barrado
 
 **Age:** 25
 

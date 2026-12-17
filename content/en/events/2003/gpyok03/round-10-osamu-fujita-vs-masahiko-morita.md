@@ -98,7 +98,7 @@ Morita 1 - Fujita 0
 
 Both players matched third-turn morphs in the second game. Fujita drew his fourth-turn card slowly, but it refused to be a land. He hit for two and played a Temple of the False God. Morita had no such difficulty, and after worrying about the threat of Wing Shards, flipped up his Angel and swung in. Fujita found a Secluded Steppe the turn after, switching on his Temple and letting him return fire.
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a945.jpg)
+![](https://i.ormos.uk/cb/cd/cbcdc51b84b45f26c8bd50ef69be88b79bcde0470bfac5f8431b7e0825c84869.jpg)
 
 Fujita kept his Angel home and then Fujita did the same. They built still more mana. Finally, Morita hit eight land and dropped Akroma, Angel of Wrath, swinging in. Fujita took it, then weighed his options at end of turn. He needed one more land to cast an Akroma of his own. He could cycle Akroma's Vengeance to get rid of Morita's legend, and hope to draw the land he needed. He could Oblate his own Astral Slide to increase his odds. He even had a second Slide in hand.
 

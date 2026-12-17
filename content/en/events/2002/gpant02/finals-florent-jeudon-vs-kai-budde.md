@@ -53,7 +53,7 @@ archive_source:
   sha256: 8c05afc1371660504cfbc30ae35838d9810e593ee28d49ecd260409f4bdf6425
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a852.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Florent Jeudon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/32/a8/32a80bc5885703053c909915dd4bdc8a839c0777db56594c9b40e6eb089a55e5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Florent Jeudon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Florent Jeudon is the lesser-known member of the French Black Ops team behind the Ruel brothers. This is his chance to follow in their footsteps and claim an individual title for himself. What else can be said about multiple Pro Tour and Grand Prix champion Kai Budde as he guns for his sixth Grand Prix title.
 

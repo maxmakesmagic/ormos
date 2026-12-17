@@ -85,7 +85,7 @@ render_recovery:
   - Gravel Slinger
   occurrences: 38
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a883.jpg)
+![](https://i.ormos.uk/44/30/4430c5e128f415468f157f847829d28e32febeb73b9817a68417669906107780.jpg)
 
 Last year's finalist Eric Franz has already spent his fair share of time in the Feature Match Area this weekend, but this was a first appearance for Gerard Fabiano. He was pumping the fist when he knew he was going to be covered. The lynchpin of Pro Tour – Boston Top 4 finishers Slay-Pillage-Gerard, Fabiano is one hoopy frood, and is never seen without his towel.
 
@@ -105,7 +105,7 @@ Franz swung in again, and pumped twice to kill the Warhawk. He still had enough 
 
 "That was an insane rip." – Gerard Fabiano
 
-![](http://www.wizards.com/sideboard/images/natus03/a884.jpg)
+![](https://i.ormos.uk/3d/ea/3dead47ff72d45b7d91316676b380284bfa094c5e208d27ab727f852b24b8783.jpg)
 
 Fabiano sat back on his men. Franz erred again, swinging with both his creatures. Franz blocked the Vengeful Dead with his Stinger and cycled his Gempalm Avenger. After offing the Dead with first strike, he shot down the Basher. He was at a "comfortable" one. If Franz had swung with just the Basher, he would still have had the Dead to deal the final point of damage on its way out.
 
@@ -123,7 +123,7 @@ Franz faced a hard decision with his first seven cards: Six swamps and a Death's
 
 Franz swung in with his Sliver, and Fabiano blocked with both Knight and Stinger. Franz pumped to kill the Stinger, then played a morph. Fabiano hit land number five to make a 3/3 Warhawk. Franz took control with Call to the Grave. Now he had Necropotence AND The Abyss.
 
-![](http://www.wizards.com/sideboard/images/natus03/a882.jpg)
+![](https://i.ormos.uk/00/d1/00d113930739ff21f378033df41a981258e39bea52b3041513f7aa8003671f8a.jpg)
 
 Fabiano sent his Silver Knight to the yard and hit with his men. Franz blocked morph with morph, but Fabiano revealed Daru Lancer to get rid of Franz's. Cloudreach Cavalry joined his team. Franz, now at just eight life, considered his options. The Muse hit for three. He waited.
 

@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Pro Tour – Yokohama looks like it might be the deciding stop in the Rookie of the Year race. With just a handful of Grand Prix before World Championships, a strong finish here could make all the difference. Interestingly, the number one and two rookies have both managed to 4-0 their first pod, ensuring that the race will be close.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a926.jpg)
+![](https://i.ormos.uk/4d/7a/4d7a0d1d293ce532052d5cabb24cd527a6809b49180e998d36e41484eda5e2d0.jpg)
 
 Currently heading the race is Masashi Ooiso of Japan. He first came to the scene when he joined up with the members of Hato Beam, a strong team from his home town Hiroshima. Led by Takao Higaki, at the time they were a collection of Japanese players looking to make their mark.
 
@@ -67,7 +67,7 @@ Ooiso felt the dividends almost immediately. While he made Day 2's of Pro Tours 
 
 Five points behind him and his closest competitor is American Craig Krempels. Though Krempels is just a few points ahead of Jun Ishihara, Craig Stevenson and Valentin Moskovich, but none of them are playing at this event, so a big showing here will go a long way to deciding the title.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a924.jpg)
+![](https://i.ormos.uk/66/18/6618bb532697436efb538e3afe1b9fac2c5e9db74304d5e88260de7383e569f7.jpg)
 
 A year and a half ago, Krempels was new TOGIT recruit and not the first name on anyone's list of rising stars. After all, TOGIT has a lot of talented undercarders on their roster. His first points came courtesy team events, just like Ooiso. He, Patrick Sullivan and Adam Horvath came fifth Grand Prix – New Jersey, then went on to put up a ninth place finish at Grand Prix – Boston. 
 

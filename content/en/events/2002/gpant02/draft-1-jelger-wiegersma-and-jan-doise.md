@@ -132,7 +132,7 @@ render_recovery:
   - Crackling Club
   occurrences: 78
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a929.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma and Jan Doise</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/49/4f/494f8b111b9bf17f9649fdc173b431cf6cb89fac70764db679c3844e6a6de3f5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jelger Wiegersma and Jan Doise</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 At table 6, Jan Doise and Jelger Wiegersma find themselves in an unusual situation. Although they're sitting next to each other, Jan to Jelger's left, they will have to play first round. I spoke to both players before the draft and while Jelger strongly prefers blue/something, Jan said he would take whatever would come.
 

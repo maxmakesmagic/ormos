@@ -215,7 +215,7 @@ Though the name "Zabuton Nemonaut" may not mean much to you, don't fret. That is
 
 To start off, Wise took the white cards, Harvey the green cards, and Turian the black cards. With only the murmur of dozens of other teams as a backdrop, each player got down to the risky business of forming first impressions and making preliminary cuts. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a988.jpg)
+![](https://i.ormos.uk/5f/71/5f716c3748501148a743074eae0d9372777bb22c13c66db39bd62581ceed4716.jpg)
 
 "We have no Stingers," Gary noted immediately, before handing the white to Turian to see what he could do with it in combination with the black. Eugene noted that they had a Slate of Ancestry, a powerful card for a Cleric deck likely to have many creatures alive into the midgame. Unfortunately, the cards were such that no Cleric deck was possible.
 

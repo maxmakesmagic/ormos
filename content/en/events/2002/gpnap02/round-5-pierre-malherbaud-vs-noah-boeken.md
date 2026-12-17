@@ -53,7 +53,7 @@ archive_source:
   sha256: 64fe3e7c1d2003c07e676cc0c996903d0ac39e8eb555e43fb682aa464c62a59b
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a957.jpg)
+![](https://i.ormos.uk/ab/85/ab85f5951aba589cc7dca0accb5d3864e8ea344ca5ffdf5f9cd5edd54eb30c74.jpg)
 
 Former European Champion Noah Boeken broke a drought of high money finishes by winning Grand Prix Barcelona two weeks ago. His opponent is solid French player Pierre Malherbaud. Malherbaud has been National Champion twice and made top 8 in Grand Prix London last year.
 
@@ -81,7 +81,7 @@ Boeken 1-1 Malherbaud
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a956.jpg)
+![](https://i.ormos.uk/c7/56/c75694ae0674a06ae2cecc38d84091fff28a8b8d6caeb307a2fb94cc8f0949ed.jpg)
 
 Boeken made Malherbaud go first but this didn't really pay off as he was the one who had to mulligan. Boeken's beatdown curve was matched by Malherbaud's removal. Firebolt killed Filthy Cur, Afflict killed Patchwork Gnomes and Ghastly Demise killed Krosan Constrictor.
 

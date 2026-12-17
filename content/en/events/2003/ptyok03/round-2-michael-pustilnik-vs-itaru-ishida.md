@@ -88,7 +88,7 @@ render_recovery:
   - Forgotten Cave
   occurrences: 52
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a948.jpg)
+![](https://i.ormos.uk/b6/b5/b6b5a6b28f0a26ef46307d1db791afacd850c74d057a086bac0e9f8b93da540c.jpg)
 
 Michael Pustilnik and Itaru Ishida have plenty in common. Not only are they both two of the Tour's stronger players, but they have similar reputations for being the quiet, reserved type. And they both wear glasses! How crazy is that?
 
@@ -96,7 +96,7 @@ Michael Pustilnik and Itaru Ishida have plenty in common. Not only are they both
 
 Pustilnik opened with Goblin Taskmaster, and Ishida had Wretched Anurid. Pustilnik's morph creature became Exalted Angel, and it attacked for four damage in the air. Solar Blast was cycled to kill the Taskmaster, and Deathmark Prelate took down the Angel after two attacks. Daru Stinger came down as a 3/3, revealing two Gempalm Avengers, and died to Pinpoint Avalanche. Gempalm Avenger provided a solid 3/5 body to work with, but Ishida started to get ahead, playing Corpse Harvester to go along with his Prelate. The Avenger attacked for three and was joined by the second, along with Starlight Invoker. This left Pustilnik with no cards in hand, and seven lands out. Ishida summoned Menacing Ogre\- he bid one, while Pustilnik bid three. As a 3/3, the Ogre stayed back.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a947.jpg)
+![](https://i.ormos.uk/aa/92/aa9228426ff4a69faae77300a6c7305275cb8fcab2d48f5f86609d8f8495ca5e.jpg)
 
 Pustilnik attacked with both Avengers, and one was double blocked by the Ogre and Harvester. Another Avenger was cycled, and first strike took down the Harvester. It was sacrificed before dying. This attack brought Ishida down to one life point, but the game wasn't over yet as he brought out Lavaborn Muse and Nantuko Husk. Pustilnik got his eighth land, and gained five life. He attacked with both Avengers, and they were gang blocked and traded with the Muse and Ogre. The Husk attacked back, and Pustilnik blocked with his Invoker, offering a trade with the Prelate. Instead, Ishida sacrificed the Husk to kill the Invoker, and summoned Ridgetop Raptor. Pustilnik came back with Glory Seeker and Tephraderm, and things seemed even until Ishida used Aphetto Dredgings to bring back Nantuko Husk, Corpse Harvester and Wretched Anurid. 
 
@@ -110,7 +110,7 @@ Ishida mulliganed his opening hand. Pustilnik summoned Weathered Wayfarer, and i
 
 The Tephraderm attacked for four, and White Knight along with Starlight Invoker gave Pustilnik a little more defense on the ground. With the game slipping away for Ishida, Wave of Indifference cleared the way for an attack, bringing Pustilnik down to nine. The Tephraderm attacked for four damage, and Pustilnik played Dragon Roost. A 5/5 flyer was generated in a turn, and it attacked along with Tephraderm. Goblin Taskmaster and Turncoat blocked Tephraderm, while Screeching Buzzard chump blocked the Dragon. Tephraderm traded with the Taskmaster, Ishida drew on his turn, and conceded.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a949.jpg)Pustilnik- 1 Ishida- 1
+![](https://i.ormos.uk/0f/76/0f76d609527f4212c853f6ecf667779fc8489e189db9957732c46ae4cd9c3a9e.jpg)Pustilnik- 1 Ishida- 1
 
 ### Game 3
 

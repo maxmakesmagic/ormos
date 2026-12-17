@@ -79,7 +79,7 @@ Labarre has not posted any Day 3 appearances in some time but he remains in the 
 
 Apart from Magic, Labarre is an English student in France pursuing his PHD in Theories of Mass Culture in the United States. His rumored career as a Science Fiction novelist was derailed when the publisher he was working with went bankrupt.
 
-![](http://www.wizards.com/sideboard/images/ptno03/819.jpg)
+![](https://i.ormos.uk/b8/69/b86929d46c08d0d47fa3b53d3a942a0da673b9ae8ac8e092cc2e0f683b3fb527.jpg)
 
 **Yann Hamon** 
 
@@ -91,7 +91,7 @@ He and Nicolas first joined forces when preparing for Chicago in 2001. He still 
 
 Yann is a French teacher of high school age students-a job that not only takes up his free time but initiated a move away from Rennes, France. With his usual playtest group of Pierre Mahlerbaud and Labarre located in Rennes he barely gets to play Magic anymore outside of the Pro circuit. Of course since the move he has posted two GP finals appearances and the Top 8 this weekend. 
 
-![](http://www.wizards.com/sideboard/images/ptno03/823.jpg)
+![](https://i.ormos.uk/ca/5b/ca5bfe11d13221795dbc2f424fcba10e2c89011c02491b3ae027d15116a5b42e.jpg)
 
 **Tomohiro Yokosuka** 
 
@@ -103,7 +103,7 @@ He had a keen eye for the expected metagame, focusing mainly on Tinker and Gobva
 
 Still, he's very satisfied with his performance. No longer in school, he plans to devote his time to Magic in hopes of becoming a professional. With a Top 32 and a Top 8 to start off his career, he's well on his way.
 
-![](http://www.wizards.com/sideboard/images/ptno03/824.jpg)
+![](https://i.ormos.uk/66/5d/665daf491b96f6e287d35e3413cc2a1a1428eb94ca7f6ed6d6df8e6f675a4140.jpg)
 
 **Hans Joachim Höh** 
 
@@ -111,7 +111,7 @@ Hans is a philosophy student from Bochum, Germany. He started playing Magic back
 
 For this tournament Hans tested with Kai, Dirk, and pals. He was really excited to learn from the best. What happened was that during the last week of testing almost everyone switched to Tinker. Hans tried to tell others that the right call is to splash red for the mirror match, but the people with better resumes kept disagreeing. Andre Muller and Fabio Reindhart trusted their homeboy, and Andre netted a 20th place finish while the old school people did worse with their monoblue Tinker. This shows that sometimes magic egos might be in the way of seeing the right solution. Let's all learn from the example.
 
-![](http://www.wizards.com/sideboard/images/ptno03/825.jpg)
+![](https://i.ormos.uk/dd/c3/ddc3571c7ed015d6142a8946b9829d546ac1467ec44e1194a8745d9ac8b85b90.jpg)
 
 **Gabriel Nassif** 
 
@@ -120,7 +120,7 @@ This kid has been around. Second at a Team Pro Tour, second at Yokohama Masters,
 During his less Magical hours Gabriel is a university student. He is starting his third year, but it is actually more like a second one as he failed the previous year. One cannot seem to succeed in everything, it seems. Gabe also likes to play basketball a few times a week.  
  But what about mom? "She doesn't care anymore."
 
-![](http://www.wizards.com/sideboard/images/ptno03/820.jpg)
+![](https://i.ormos.uk/38/94/3894eeab51267946f6cb6262bdd6e8373402766fa48bc491798f626bd88b7f3d.jpg)
 
 **Rickard Österberg** 
 
@@ -130,7 +130,7 @@ He started this tournament 3-3, and then remembered something. His girlfriend ga
 
 "Shout-outs to all my fellow slackers!" - Rickard Österberg
 
-![](http://www.wizards.com/sideboard/images/ptno03/821.jpg)
+![](https://i.ormos.uk/4e/00/4e00c368e29fab8abd560602f899b4750d62c25196598861475d98b84aadaa97.jpg)
 
 **Eugene Harvey** 
 
@@ -144,7 +144,7 @@ Harvey is one of the lynchpins of the CMU-TOGIT connection. He was a regular at 
 
 Harvey first caught the Magic world's attention when he was "some random guy" on the US National team with Trevor Blackwell and Brian Hegstead. He spurred the US on to a Team Championship at Worlds that year and has remained in the public eye ever since. He was the US National Champion the year after that. He has followed up with a string of strong GP finishes including a win at GP Atlanta and making the finals of GP Detroit. His only singles Pro Tour Top 8 was at the last Chicago tournament and he is considered one of the World's best players to have never won a Pro Tour. He was hoping to change that this weekend. North America was hoping so as well.
 
-![](http://www.wizards.com/sideboard/images/ptno03/822.jpg)
+![](https://i.ormos.uk/25/c9/25c9363d1654094cd14210048c18e35ccdf82502245d88d957d7baef55946d22.jpg)
 
 **Masashi Oiso** 
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: ee4639e7e906f7d2a9aa1fbcab96e77c1705e62568b5403982f621ca18e739bf
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a845.jpg)
+![](https://i.ormos.uk/f0/4e/f04e0454e047f77a0b8f12b620ce2c255bff0a10283f6e55cad827b1eed28280.jpg)
 
 These players were both pretty surprised when they heard they would be featured. The idea was brought up by Irish judge Oli Bird, who really liked to see some Irish guys covered. After explaining what they were doing in the feature match area while out of contention for Top 8, the conversation shifted to their chances. 
 
@@ -69,7 +69,7 @@ Kearney boarded in two Frantic Putrifications, two Gainsays and two Firebolts, w
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/euro02/a844.jpg)
+![](https://i.ormos.uk/c3/37/c3374e2b89100ed4030da24ab64a5ba9be6efec21859cb1ccf0d8c22cfeabf4b.jpg)
 
 The second game saw enough lands on both sides of the table. Smyth came out blazing with second turn Mongrel, third turn Arrogant Wurm but was soon stopped by the presence of the allmighty Flametongue Kavu. Smyth had one of his own, which gunned down Kearney's Merfolk Looter. 
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 68ceac2378daf5fd6caa7d0da0efa08eabc7040679a63662abece65bca59e9c8
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a995.jpg)
+![](https://i.ormos.uk/0e/f2/0ef21d94c5e0bdb56207066166cdc0b6404d88fbec47589ae6c5b88e1924ccbf.jpg)
 
 Amsterdam has always been a favourite location for a lot of players. Situated in the middle of Europe, it is easy to get to, and it is also a nice city with plenty of opportunities for people to have fun and enjoy themselves. Originally, the 2002 European Championship was supposed to be held in England, but it was eventually moved to the Dutch capital instead. "Amsterdam has everything you want and you can do anything you want to do, all within ten minutes from the centre," Noah Boeken says.
 
@@ -67,7 +67,7 @@ Inside the building, however, people are instantly in familiar surroundings. Gre
 
 As usual, the players will compete in two different formats. The first format of the tournament is *Odyssey* Block Booster Draft. After seven rounds of draft, the players will go on to seven rounds of pre-*Judgment* Standard. Then, the Top 8 players will bring their Standard decks to the final playoff, where they play for $15 000 and the European Champion title.
 
-![](http://www.wizards.com/sideboard/images/euro02/a994.jpg)
+![](https://i.ormos.uk/31/0d/310d19f40f3e8c5176c2de5a3fe2c98474e728996a1ebdcf15a70292ca4e302f.jpg)
 
 "I don't like the formats. Drafting black is a risk, you can't control it. If the guy behind you jumps to black, it will be good for him. It is very much about luck. This is probably the worst draft format. Or, *Homelands/Fallen Empires* was probably worse," Kai Budde says. For the Standard portion, he doesn't really expect anything new. In fact, Kai would have skipped the Euros to go to Grand Prix-New Jersey if it hadn't been really expensive to go there because of the summer holidays. So while he is playing for a Top 8 finish and hoping to win the only title he lacks in his collection, Kai's highlight of the weekend will be the soccer World Cup finals between Germany and Brazil.
 

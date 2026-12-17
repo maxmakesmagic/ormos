@@ -85,7 +85,7 @@ These decks are unique on day two, Ruud is using the old-school Oath deck with B
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gprei02/a904.jpg)
+![](https://i.ormos.uk/8d/b8/8db8038b81e20c3a0d73110cd322fb4223b8006e8e87055cd32d44b161350d7c.jpg)
 
 The game started off particularly slowly even for a control mirror as the players were deck-checked. Eight minutes later the game could finally begin.
 
@@ -103,7 +103,7 @@ Ruud Warmenhoven 1 – Manuel Bevand 0
 
 With less than twenty minutes left in the round they started Game 2. Ruud went first and Living Wished for a Dust Bowl since Manuel had begun with a Treetop Village. The Bowl reduced Manuel to only blue mana as it also destroyed a Yavimaya Coast. Then the players spent several turns doing nothing but lay lands and getting them destroyed by Dust Bowls. Bevand did manage to play a Powder Keg though.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a903.jpg)
+![](https://i.ormos.uk/98/ed/98ed22ae5df1e2c0a0210ff05729bce8c5fbeab790188241fa1dc976d98a5bb0.jpg)
 
 Since he was a game down, Manuel had to try and find some way to win within the time, so he very hopefully attempted a Morphling, which was Mana Leaked. Bevand won the Accumulated Knowledge war to draw four cards. Ruud had to tap out to Cunning Wish for his Knowledge and play it, which allowed Bevand to sneak through both a Palinchron and a Morphling.
 

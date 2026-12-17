@@ -88,7 +88,7 @@ render_recovery:
   - Solar Blast
   occurrences: 49
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a940.jpg)
+![](https://i.ormos.uk/63/b8/63b8041b8596bb276a14130e19128a7cb8e03ea72729833a9eaac86466e79684.jpg)
 
 You might have heard of these players before. After all; they've both won more than one Pro Tour. Kai is perhaps the most successful Magic player of all time, with more major event victories than anyone, including PT Barcleona, PT Chicago, and Worlds 1999 but Dirk is no slouch either. He won PT Chicago 1998. The two are recently best known for playing on the same team (along with Marco Blume), Phoenix Foundation that won both the Pro Tour in Boston two weeks ago *and* the Pro Tour New York a year ago, not to mention the most recent Team-format Masters. They are also both on 7-0, sure of making day two but looking for a perfect record.
 
@@ -102,7 +102,7 @@ The Symbiotic Beast started to swing in, but Dirk had aVitality Charm allowing h
 
 Kai had four insects, a Courier, a Symbiotic Elf, and a Wellwisher. Dirk used his Brackus to shoot the Bloodwing which blocked his Daunting Defender. He also had a Snarling Undorak and a Daru Lancer. Kai attacked losing a Courier and an Insect but dropped Dirk to four.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a941.jpg)
+![](https://i.ormos.uk/2a/e5/2ae578568de1f7dc764fd226a5fe967ecc5b1e9e356bf3491adcc7d7b85ea8e1.jpg)
 
 Baberowski made a Krosan Groundsaker and a Crowd Fazvorites and started to attack. More insects hit play as Kai morphed his Bloodhatch Nantuko to block making a total of eight insects. Even so it appeared that Dirk was getting back in the game. After all, Kais's guys were only 1/1, and Dirk now had a lot of fatties. He played Mobilization which sped up the task since it meant that his Cropwd Favorites and Daru Lancer could attack without tapping. Kai soon found his fifty point life total eroded, and he failed to topdeck Kamahl in time. It came to a point where all of Budde's insects had to block, and since Dirk had a burn spell it still wasn't enough to stay alive. It was a pretty amazing comeback from four life facing down nine creatures; but he drew a lot of consecutive lands at a point where any trick would probably have won him the game.
 
@@ -118,7 +118,7 @@ Dirk Baberowski 1 – Kai Budde 1
 
 Dirk made a first turn Goblin Sledder but it only got one hit in before both players made a third turn morph monster. Budde played Symbiotic Elf which traded for the Sledder after Dirk attacked with his Morph monster. Kai then used Pinpoint Avalanche on a second Morph. Symbiotic Beast traded for Barkhide Mauler leaving the board position at six insects for Kai, and a Dive Bomber and Skirk Commando for Dirk. The players were playing very quickly.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a942.jpg)
+![](https://i.ormos.uk/fb/1f/fb1f4cc205db6cd42bf4136041dee3aff6ebba7d821a8ec1d63a79397543e5c3.jpg)
 
 Budde used Vitality Charm on one insect to kill a Bomber, another Insect traded for the Commando, leaving the board empty except for three insects. As in the first game, Dirk began to make a comeback, with two further Morphs and a Mobilization. All Kai could add in the meantime was a Goblin Sledder and a Flamestick Courier. The Sledder traded for a Morph that turned out to be Venomous Brackus. Budde drew a Chain of Acid to kill the Mobilization which had only managed to put one Soldier into play. Kai made a Krosan Tusker rather than cycling it since he had plenty of lands. Dirk answered with a Krosan Groundbreaker. Budde made another gigantic Krosan – a Colossus, which was dealt with via Sandskin.
 

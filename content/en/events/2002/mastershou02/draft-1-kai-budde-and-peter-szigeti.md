@@ -166,7 +166,7 @@ The second set of packs worked out well for Kai: he took Shock first, then Wirew
 
 At one point Kai took a Tranquil Thicket over a Wooded Foothills even though the fetchland was in his colors. He later explained that you will always have enough playable cards in this format, so all you need to do is make sure you don't get mana screwed or mana flooded. To do so you should draft plenty of cycling lands so that you can afford to play 18 lands. Kai even said that he played 19 lands, five of which cycled, in a 40-card deck at a recent Grand Prix.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a969.jpg)
+![](https://i.ormos.uk/96/85/968506ceccba1a41c2525ad83d47672cbf2fd14535b8133a9edacc7b83f4b113.jpg)
 
 I heard several PT players joking last night that it's possible to gauge people's ability to draft by how many cycling lands they end up with—the more the better. (When asked how many cycling lands they would play in this format, Dave Humpherys answered 18, and Gary Wise said, "Why stop there? 20." Kai did go against this belief when he took a Heedless One over another Thicket with his 28th pick, claiming that if he could have gotten more Elves in pack three, the Avatar would have been good in his deck. As it was, he didn't even play it. He did end up with three Tranquil Thickets, but a fourth would have been nice.
 

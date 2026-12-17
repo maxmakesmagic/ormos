@@ -104,7 +104,7 @@ render_recovery:
   - Kamahl’s Sledge
   occurrences: 45
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a144d1rubin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a1/cc/a1cc1f7928daf6dbfe1ad4519e87633c117605e230da1a550373c5c0df7cce11.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I sat down with perennial favorite Ben Rubin after the first booster draft on day two of Grand Prix Tampa. During the 30 minute deck construction period, I got to ask him a few questions about his draft.
 
@@ -180,7 +180,7 @@ Pick 15: **CONFESSOR**
 
 ### SECOND PACK (*ODYSSEY*, PASSING RIGHT)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a145d1rubin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/03/f9/03f99740b916a180f8e99e10cd4e538cf87e18fce8d80b649df2f27e6790ac30.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Rubin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Pick 1: **AVEN SMOKEWEAVER**, Frightcrawler, Aether Burst, Dreamwinder, Nantuko Disciple, Leaf Dancer
 

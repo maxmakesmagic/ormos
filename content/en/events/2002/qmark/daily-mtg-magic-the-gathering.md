@@ -45,7 +45,7 @@ archive_source:
   sha256: fc7a6f6104f31727708b89500935cb70152037fea43ff14083f80086b06fb8d9
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ENquestionmark2.jpg)
+![](https://i.ormos.uk/a7/b1/a7b16f75355da785993b2243ac048ef3a0c02680bdd99e4a360fe70b3e754367.jpg)
 
 Question Mark is closed for re-tooling.
 
@@ -55,4 +55,4 @@ Questions will be accepted until Midnight (EDT) each day (Friday questions are d
 
 Unless otherwise specified, all answers will refer to cards in the basic sets or tournament-legal expansion Answers will not come from any Portal set, any Unglued set or any promotional cards that were not tournament legal. 
 
-![](https://www.wizards.com/sideboard/images/ENtodays_question.jpg)
+![](https://i.ormos.uk/ba/32/ba3281bdabb4ef6e263cb456603bf5733932aace1f19ca0cea2bee9658a64a5f.jpg)

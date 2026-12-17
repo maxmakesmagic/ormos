@@ -77,7 +77,7 @@ render_recovery:
   - Skirk Marauder
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a976.jpg)
+![](https://i.ormos.uk/44/0c/440cf3cce8e8ad1dd1ee488559e7bb1f122d0b75530109ff998d6b64be38ade5.jpg)
 
 The two players began by rolling Wang's die and when De Rosa rolled up a 20, Wang declined to roll saying "I can't beat that!". After much convincing from De Rosa he rolled, and of course turned up the 20 himself. The two joked about it but karma was on De Rosa's side when he won the next face off, with a score of 11 to 4. 
 
@@ -95,7 +95,7 @@ De Rosa leads 1-0
 
 Despite Wang being from China and speaking little English the two communicated freely and joked pointing at cards as they were shuffling up for the second game. Wang's comment that the "6/6 was just too big" brought De Rosa to remark that he was indeed "large and in charge."
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a975.jpg)
+![](https://i.ormos.uk/ce/ca/cecab86394d668dc98969dabd415807ef60b489f3f2d09351b3c364b0ef51c35.jpg)
 
 Wang elected to go first and led with a third turn Timberwatch Elf. De Rosa cycled Gempalm Incinerator at the end of the turn and played down a morph. After laying down his Wirewood Lodge, Wang thought for a second and then played down a Crown of Vigor on the Elf, pushing it forward into the red zone to deal first blood. Not to be outdone De Rosa attacked back and played out a Ridgetop Raptor, forcing Wang to rethink his strategy as he left his oversized elf at home and played a Slateback. Seizing his opportunity De Rosa hit the elf with a Pinpoint Avalanche and sent his two creatures past the helpless Slateback.
 

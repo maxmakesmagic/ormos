@@ -256,7 +256,7 @@ render_recovery:
   - Root Sliver
   occurrences: 251
 ---
-![](http://www.wizards.com/sideboard/images/ptbos03/a842.jpg)
+![](https://i.ormos.uk/5f/b3/5fb31ca7b5cd8c179d08a60733a55399cd1275851ca15d0eca503f823a4f8e1a.jpg)
 
 This is the second year in a row that the Guevins, the unpredictable Tom and comparatively predictable Peter, have been within striking range of the Top 4. This time around they haven't got Danny Mandel with them, instead opting for Paul Rietzl, who recently ground in to U.S. Nationals. All their hard work and preparation is going to be put to the test this round when they face Bottom Set, the powerhouse trio of Dave Williams, Neil Reeves and Bob Maher.
 
@@ -372,7 +372,7 @@ Here again, Rietzl shows how much he loves the Goo.
 
 Maher hated the Mage with a smile, for Guevin, who flailed his arms.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a841.jpg)
+![](https://i.ormos.uk/cf/9c/cf9c510e0ac0d150c6cde2fa426ba014d97b5553db592946edcb94c6c55fb86e.jpg)
 
 As they built their decks, Bottom Set were reluctant to give themselves an advantage. Williams looked like a sure winner, but Maher and Reeves weren't sure how their matches would go. Maher feared the speed of Tom's deck, and almost wound up playing One With Nature and Treetop Scout, saying "If I get lands, I'm gonna win." 
 

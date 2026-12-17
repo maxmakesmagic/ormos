@@ -138,7 +138,7 @@ render_recovery:
   - Words of Worship
   occurrences: 132
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a880.jpg)
+![](https://i.ormos.uk/ae/6e/ae6e4cae189d77b0b012f1922f6625b46c427f568bbf5709abcfc93a7f5b30ab.jpg)
 
 It would be hard to find two people with such polar opposite reputations and personalities, within Magic circles or otherwise. Cornelissen is very quiet and reserved, and lets his game talk for itself. On the other hand, a big part of Long's game is his talk. Both players are looking to bring their game back to top form. Cornelissen was heralded as the next big thing a few seasons back due to his back-to-back Finalist appearances in Pro Tours, and while he has had consistent finishes since then, he is looking to revisit Sunday once again. Mike Long was once considered one of the top players in the game, and won Pro Tour Paris way back in the day when the format was Mirage Block Constructed, with his signature ProspBloom deck. Once considered the most heinous villain on the Pro Tour, Long's finishes and antics have both decreased as the years passed by. The most likely scenario is that Old Man Long has mellowed out a little, or perhaps young punks on the Pro Tour have taken the spotlight from him.
 
@@ -154,7 +154,7 @@ Long offered an intentional draw and was denied, so his mind turned to business.
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a881.jpg)
+![](https://i.ormos.uk/c4/96/c49654ad661c9b7f8b8bf2ba5e85eff44920acdc36208c913df7f85d2c0409b7.jpg)
 
 Long started off strong with a second turn Sparksmith, and Cornelissen had Wirewood Herald. Long added a morph creature to his side, and Cornelissen cycled a Krosan Tusker. The morph creature was turned up to reveal a Craghorn, and Sparksmith shot down the Herald; Cornelissen fetched Elven Riders. The Craghorn attacked for three, and Cornelissen started building up green fat with Barkhide Mauler. However, things got very ugly very quickly, as Long played Gratuitous Violence and Dragon Roost. Cornelissen had an impressive army on the ground with Barkhide Mauler, Elven Riders and Venomous Brackus, but the air kept filling with 5/5 fliers. Long joked "I keep drawing cards but all I can do is make Dragons." Cornelissen killed two off at once with Cruel Revival and Smother, and Long was not phased. "Keep killing them off, and we'll make more! Eventually I'll be making two a turn." The Riders attacked for three and Cornelissen made a 6/6 Stag Beetle; it was contained with Mistform Mask. Soon the growing army of heavy hitting Dragons became too hard to handle, and the game was over.
 
@@ -164,7 +164,7 @@ Cornelissen- 1 Long- 1
 
 Long mulliganed to start, and jokingly offered the draw again. He sent his hand back a second time, and kept joking about the intentional draw offer that was "still on the table". Long looked at the now five card hand one by one, wincing as each was revealed. Cornelissen started with double Wirewood Herald, and Long had a morph creature. Both Heralds attacked into the morph creature, and Vitality Charm helped finish the job. It headed to the graveyard and was revealed to be Riptide Biologist, which Long obviously would have preferred to keep around. The Herald fetched Elvish Warrior, and it came out the same turn. Choking Tethers slowed down Cornelissen's attack a little by tapping down the Warrior, and Elven Riders fell to Pinpoint Avalanche. Cornelissen innocently asked how many cards Long had in hand, and the answer was three. Blackmail followed, and the choice was between Blatant Thievery, Sage Aven and Mountain. Long had five lands in play, and Cornelissen let Thievery head to the graveyard. 
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a882.jpg) Sage Aven offered a blocker and gave Long a chance to dig for answers. Battering Craghorn came out face up, and Sage Aven attacked for one. "Two mulligans dawg! I might pull it out!" Cornelissen's Herald and Warrior attacked, and the Craghorn blocked the 1/1. Tribal Unity let the Herald live, and the Warrior got through for extra damage. Mistform Wall died to Smother, and Sage Aven blocked and killed the Herald, letting Cornelissen get Wirewood Savage. Mistform Mask went on the Warrior. Spitting Gourna made things look a lot worse, while Long was essentially drawing nothing bit land. He was getting bored, and started joking around with the Mask. "Wall! Elf! Wall! Elf! Wall! He's really confused." A turn later, he conceded.
+![](https://i.ormos.uk/e5/de/e5de19eaa1c52c54835a21a2d51fa6ccc0f5952c69bed356edb4b9c4e62ef7df.jpg) Sage Aven offered a blocker and gave Long a chance to dig for answers. Battering Craghorn came out face up, and Sage Aven attacked for one. "Two mulligans dawg! I might pull it out!" Cornelissen's Herald and Warrior attacked, and the Craghorn blocked the 1/1. Tribal Unity let the Herald live, and the Warrior got through for extra damage. Mistform Wall died to Smother, and Sage Aven blocked and killed the Herald, letting Cornelissen get Wirewood Savage. Mistform Mask went on the Warrior. Spitting Gourna made things look a lot worse, while Long was essentially drawing nothing bit land. He was getting bored, and started joking around with the Mask. "Wall! Elf! Wall! Elf! Wall! He's really confused." A turn later, he conceded.
 
 **Final Result:** Cornelissen- 2 Long- 1
 

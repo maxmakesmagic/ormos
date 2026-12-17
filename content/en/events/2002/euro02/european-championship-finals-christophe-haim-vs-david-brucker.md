@@ -45,7 +45,7 @@ archive_source:
   sha256: f7a67ac47e3ec7b23a0c55f5666c15e7715a5e6a67730047fcf4122a35d95037
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a783.jpg)
+![](https://i.ormos.uk/f4/ce/f4ceacc890ce51afc00f1c548b5e01759b0fbe666fcc532043dbe8aa6cda5f9a.jpg)
 
 They are both not having an easy day, despite being in the finals. To get here Haim had to kick out two countrymen, and friends. First he defeated Olivier Ruel in the last round yesterday for a spot in today's Elite Eight and today he defeated Amiel Tenenbaum in the quarterfinals. 
 
@@ -103,7 +103,7 @@ When Haim tried a Aquamoeba Brucker had the Counterspell, and with a card alread
 
 He even allowed the flashback and a Looter to resolve on the following turn. He untapped and played Psychatog giving Haim something to think about for a change. The Frenchman tried to hurt it with Flametongue Kavu and they got into a counter war. After a Counterspell and a Gainsay the red creature entered play.
 
-![](http://www.wizards.com/sideboard/images/euro02/a782.jpg)
+![](https://i.ormos.uk/86/d1/86d1bec59f6bcd6852650ae48ef01cf6afac5f8c19687622552794828d23e30e.jpg)
 
 The German stared at his three-card hand for a long time. He needed to figure out if he could discard anything and remove his graveyard to save his creature. Finally he settled on discarding Upheaval.
 
@@ -125,7 +125,7 @@ After much jiving with the cards Christophe Haim kept exactly the same sixty car
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/euro02/a775.jpg)
+![](https://i.ormos.uk/0a/78/0a78266643c34ac169bbc285625f34c22367039617fb45ee6bc0c41899d5ab75.jpg)
 
 For the third consecutive game in these finals Brucker's touch forced Christophe to mulligan. His second hand wasn't great but after shaking his head he kept it. He had no second turn play and lost Gainsay to Brucker's third turn Duress (yes, the only one he sideboarded in). He did ask David to discard the Roar instead but the German only smiled.
 
@@ -157,7 +157,7 @@ Well, at least in entered play because on the following turn Brucker had the Cha
 
 Through it all Christophe Haim kept his cool. He finally got Aquamoeba to stick around and even resolved Merfolk Looter. On his six turn he entered the Red Zone for the first time.
 
-![](http://www.wizards.com/sideboard/images/euro02/a773.jpg)
+![](https://i.ormos.uk/da/97/da974d7995930b4832b3a3c3dbec7dc12a3c15e62bfd5f213378ffffbb9850a9.jpg)
 
 It didn't end well because Brucker had Ghastly Demise and on the following turn flashbacked Chainer's Edict to take out the remaining creature. Despite having his opponent tapped out Haim could do nothing to capitalize on it. He simply played a land and passed the turn.
 

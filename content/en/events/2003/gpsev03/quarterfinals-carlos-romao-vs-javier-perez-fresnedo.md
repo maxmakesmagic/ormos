@@ -74,7 +74,7 @@ render_recovery:
 ---
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a896.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fresnedo and Romão fighting it out.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ab/8b/ab8b23757b52f6ad6f658574fbff1d8e94db6d053d28439c8b2f1057110839ca.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fresnedo and Romão fighting it out.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Romão kicked the game off to a flying start with Taunting Elf, Goblin Turncoat, cycled Tusker and played a morph. All this while Fresnedo absorbed damage and played two morphs. When Fresnedo finally settled the game he was at twelve and Romão's army had a Taunting Elf to push the damage.
 

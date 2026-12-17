@@ -109,7 +109,7 @@ The match started with two words of wisdom from Chris Benafel:
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpmil02/909.jpg)
+![](https://i.ormos.uk/fa/91/fa9190f60956a5a011dec4e3d4241bfdd7ff80d56c6545bfdd81bf291af17a98.jpg)
 
 At least before sideboarding, Chris was right on about the first observation. Mike won the roll and played first, but kept drawing cards that were useless against Benafel's creatureless deck. He stared at Repulse and Aether Burst, discarding them when his own Fact or Fictions brought him above eight cards. Benafel on the other hand kept a tight grip, and played land after land, building his hand with Fact or Fictions of his own, and keeping Mike's mana tight with the Ice half of Fire/Ice.
 
@@ -119,7 +119,7 @@ Chris Benafel 1-Mike Pustilnik 0
 
 ### Game Two
 
-![](http://www.wizards.com/sideboard/images/gpmil02/910.jpg)
+![](https://i.ormos.uk/af/18/af1869220b11ef1434e1dd28c9bd87d55090fcace8a98aa1448954a0af282534.jpg)
 
 Once again the good doctor chose to play first, and this game he came out blazing. A second turn Nightscape Familiar fueled the way for a third turn Psychatog backed by a Gainsay for Benafel's Counterspell. This time the game went completely in the opposite direction, as Chris drew nothing but lands, and faced down an angry Tog. With his life total rapidly dwindling, Benafel played down a Goblin Trenches. At the end of his turn, Dr. P used Mana Short to force Benafel's hand (Chris made 4 goblins in response), but they met with an Engineered Plague. 
 
@@ -129,7 +129,7 @@ Chris Benafel 1-Mike Pustilnik 1
 
 ### Game Three
 
-![](http://www.wizards.com/sideboard/images/gpmil02/911.jpg)
+![](https://i.ormos.uk/b5/aa/b5aa2b70d832847115ab28ba444dee29126c1aea11a37881e09b549700963e51.jpg)
 
 Chris started out the first dozen turns the same way his previous game had began-by playing a land each turn.. The only problem was that lands were the only cards he seemed to be drawing. Mike had the exact opposite problem-he took a one-land mulligan and was stuck at three lands until the 10th turn. 
 

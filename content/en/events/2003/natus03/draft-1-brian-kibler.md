@@ -142,7 +142,7 @@ In *Legions*, Kibler stayed on target with Embalmed Brawler, and picked up Withe
 **Sideboard:** I was surprised you took it, since the pack still had Blackmail, Crown of Suspicion and Misery Charm.  
 **Kibler:** I think the card can just be really powerful in a mono-black deck.
 
-![](http://www.wizards.com/sideboard/images/natus03/a904.jpg) **Sideboard:** But you didn't know that you were going to go mono-black, did you?  
+![](https://i.ormos.uk/61/81/61817729446ef09810681647bbc3cbe8d448a64286a1ece9196769814605c59c.jpg) **Sideboard:** But you didn't know that you were going to go mono-black, did you?  
 **Kibler:** I was actually looking to at that point. I pretty much kept all my picks away from other colors. The hardest pick for me in the draft was the Windborn Muse, not taking it and choosing Skinthinner. There were only two white drafters at the table at that point. I would have picked it if I was at the other side of the table, but I was between them, so my white picks really wouldn't be impressive. Also, a lot of the white cards end up being tribally related, and I have a Zombie deck. 
 
 **Sideboard:** Also, I wouldn't imagine that Windborn Muse is optimized as a splash card.  

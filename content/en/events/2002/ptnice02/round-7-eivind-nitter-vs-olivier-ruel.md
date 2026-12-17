@@ -129,7 +129,7 @@ render_recovery:
   - Volley of Boulders
   occurrences: 150
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a865.jpg)
+![](https://i.ormos.uk/fb/1a/fb1a1774496cdf78b5d4be80875c9f22e62e9deca5e81e320f2f0b4596820b42.jpg)
 
 Two of Europe's finest Magic players squared off in the final round of day one. The winner would draft on Saturday, and the loser would go sightseeing. 
 
@@ -145,7 +145,7 @@ The board continued to be locked up, as Ruel brought out a Patchwork Gnomes, and
 
 Nitter sent a huge Mind Sludge at Ruel, drawing out the Circular Logic. Ruel used his own Kirtar's Desire on Nitter's Zealot, which cleared the way for his own. With the assistance of his Decoy tapping down healers, Ruel seemed to be finally breaking the stalemate. However, Nitter had a Shelter, and targeted his Zealot to take away the Desire. The board was now back to square one. Ruel summoned Aven Flock to build up the air a bit more. 
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a866.jpg)
+![](https://i.ormos.uk/18/bc/18bcabb7ef170f4dc721eceedda98453ec350d91ff9a309ae95d9a5c65f7f031.jpg)
 
 Nitten drew, and said "Oh my God!" a few times with a stunned look on his face, as Ruel clutched his Pooh bear and cowered in fear. Crippling Fatigue targeted the Aven Flock with Ruel tapped out, and Gloomdrifter hit play to annihilate the board. The end result was Soul Scourge, Gloomdrifter, Rotting Giant and Mystic Zealot on Nitter's side, and only a Zealot and Teroh's Faithful on Ruel's. Still, Ruel bounced back, summoning Auramancer to bring back Kirtar's Desire, which was played on Nitter's Zealot. A second Desire was played on the Gloomdrifter, and Ruel attacked with his whole team. Soul Scourge blocked the Zealot, and Rotting Giant blocked the Patrol Hound to kill it. This brought Nitter to one life point. Ruel continued on the offensive on the following turn by playing Strength of Isolation on his Auramancer. With Nitter at one, the last point of damage was squeezed out to give Ruel the first game.
 
@@ -161,7 +161,7 @@ Nitter- 1 Ruel- 1
 
 While laying out his seven card hand, Nitter accidentally flipped over an Aven Cloudchaser, which is a big deal in a matchup involving so many Kirtar's Desires. I can't do Ruel's reaction justice. Nitter simply banged his head against the table.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a867.jpg)
+![](https://i.ormos.uk/66/56/6656a48b8ee7023ad68fedc749cde9f052df94ee3019de39fa137146d182b802.jpg)
 
 Mirror Patrol Hounds started the game off, and Ruel sent his in for two points. The second time, Nitter had mana available so he blocked. Ruel gave his Hound first strike, discarding Strength of Isolation, which he played on the dog. Nitter used Shelter to save his Hound, and brought out Aven Cloudchaser to kill off the enchantment. Ruel cast Kirtar's Desire to stop Nitter's Patrol Hound, and a Soul Scourge was countered by Ruel thanks to Patrol Hound madness casting of Circular Logic. Both Patrol Hounds traded to clear up the board a bit, and it was now simply Nitter's Cloudchaser against Ruel's Patchwork Gnomes. 
 

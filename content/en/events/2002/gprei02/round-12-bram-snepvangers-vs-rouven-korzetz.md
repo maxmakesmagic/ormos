@@ -65,7 +65,7 @@ render_recovery:
   - Masticore
   occurrences: 8
 ---
-![](http://www.wizards.com/sideboard/images/gprei02/a916.jpg)
+![](https://i.ormos.uk/57/5a/575a3fe75b0e2ce43f8720437b0457ea9475546569e73baf0098f974d46c3324.jpg)
 
 Bram is still reeling from the beating he got last round at the hands of Patrick Mello's Sligh deck and finds himself at 9-1-1 going into this round, still toting his trusty Rock deck. Rouven Korzetz is not that well known internationally but he's been tearing up the opposition here in Reims with a Suicide Black deck featuring Plague Spitters.
 
@@ -77,7 +77,7 @@ Bram wrecked Rouven's hand next turn with a Duress and a Therapy, using the Bird
 
 Game 1 to Rouven
 
-### ![](http://www.wizards.com/sideboard/images/gprei02/a917.jpg)Game 2
+### ![](https://i.ormos.uk/1f/e3/1fe38f6a6534ab29345c8e4ef1b8f9b0ac588f99bb7a93622e60b0fe72241f93.jpg)Game 2
 
 With Bram going first this game his chances to shut down Rouven's offense increased dramatically, once again proving how important the die roll can be in this format. Decks like Suicide Black and Sligh that can kill on turn 5 with disruption backup are a lot easier to handle when you get a chance to play some spells before they get their creatures in play.
 

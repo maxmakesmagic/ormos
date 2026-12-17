@@ -53,7 +53,7 @@ archive_source:
   sha256: ff737d7a5f4e5b6dd90d031d4e59598e9982b562f72199ba72c5ab5efa4edb9f
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a951.jpg">&#10;        </div>&#10;        <div>&#10;          <i>N.G.O.K.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6d/9e/6d9e766ea9f9b7b9f68a8d6096fe71fabc472ac67b0c60dd0e792e4265d04142.jpg">&#10;        </div>&#10;        <div>&#10;          <i>N.G.O.K.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It's an all-out war of the acronyms. At least, that's how it looks. On one side is S.S.D., standing for "Syami Shu D" which can be very loosely interpreted as "Sneaky, Shu(uhei), and the Villain". They are Naoki Kabouchi, Shuuhei Nakamura and Kimio Imai, and are the least-decorated members of the Top 4. They hope to change that with this draft. Their opponents' name, N.G.O.K., stands for N(a)G(a)OK(a), in homage to their third wheel, Takayuki Nagaoka. Masayuki Higashino and Tsuyoshi Fujita have gone through more than their share of thirds, and they hope Nagaoka will be the one to put them over the top.
 
@@ -61,7 +61,7 @@ N.G.O.K. kicked off. Initially, S.S.D. set themselves up loosely. Nakamura would
 
 The first bombs came late in the first pack. Nagaoka cracked a pack that would run through his team, and it contained both Savage Firecat and Shower of Coals. They put the Shower with Higashino and the Firecat with Nagaoka. When a second Shower fell into Kabouchi's pile, it seemed like S.S.D. had found a home for their red. An Engulfing Flames confirmed it.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a962.jpg">&#10;        </div>&#10;        <div>&#10;          <i>S.S.D.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/fb/57fb3091b04489c9ea51ec5e61886edda93c9489b16d1a392e3cb7ef89523fbd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>S.S.D.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For the second set of packs, things pretty much continued in that vein. Higashino kept his curve low and doubled-up on Dusk Imps. Fujita got started into black for Psychatog and ended up gtting a Patriarch's Desire to go with it. Nagaoka's red-green continue to pile up tricks and monsters.
 

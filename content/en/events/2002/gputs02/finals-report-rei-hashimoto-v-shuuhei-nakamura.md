@@ -82,7 +82,7 @@ render_recovery:
   - Solar Blast
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gputs02/920.jpg)
+![](https://i.ormos.uk/e9/d4/e9d487ab3f1dbd1ab42c41fc07cdb66f1a8b079150b96b28a20e0ba2ba0e052b.jpg)
 
 Shuuhei Nakamura has been quietly building his reputation as one of Japan's top pros. He made the finals of Japan's largest Grand Prix, Kobe, and then directed his team S.S.D. to the finals of Grand Prix - Nagoya earlier this year. Now he finds himself just one match win away from a title of his own. Rei Hashimoto is also hungry for some recognition. He's a pro player from way back, but cut back on his Magic to pursue school. He came back for another run, and he's finally on the verge of greatness.
 
@@ -98,7 +98,7 @@ Hashimoto decided to press. He tapped out but one for Grassland Crusader, and sw
 
 Nakamura 1 - Hashimoto 0
 
-![](http://www.wizards.com/sideboard/images/gputs02/921.jpg)
+![](https://i.ormos.uk/de/b1/deb1ccc051e9d8200b4d4992d7d95c5769b90c722717c97ceeb9d5b796f8512b.jpg)
 
 Hashimoto's quick beats from Glory Seeker and a morphed creature were soon shut down by Mistform Wall. Not right away, Nakamura wasn't about to risk it in combat. No, he waited a turn and enchanted it with Lavamancer's Skill, turning it to a Wizard to start picking off Hashimoto's creatures. Still, he was reduced to ten before getting to a stable situation. His Wall stared at Daunting Defender and a tapped Daru Lancer.
 
@@ -108,7 +108,7 @@ Hashimoto, unsurprisingly, sat on his seven mana. Nakamura swung in again. A Dra
 
 Nakamura 1 - Hashimoto 1
 
-![](http://www.wizards.com/sideboard/images/gputs02/922.jpg)
+![](https://i.ormos.uk/1b/26/1b26e8c7e9c4c9836851bb8f5ecffd5c1533d9c6ae4cd62041dbd27934716c3a.jpg)
 
 Nakamura kept a hand short on blue mana for the final game. He answered Hashimoto's Medic with a morph, but didn't find an island to make things ridiculous. He dropped Lavamancer's Skill on his Ogre and hoped. Hashimoto untapped and Shocked it. A small silver lining was that he swung with his Medic, letting Nakamura cycle Solar Blast to kill it. It gave him another mountain.
 

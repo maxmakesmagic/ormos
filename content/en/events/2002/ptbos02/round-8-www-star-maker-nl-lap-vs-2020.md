@@ -109,7 +109,7 @@ render_recovery:
   - Nomad Mythmaker
   occurrences: 65
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a870.jpg)
+![](https://i.ormos.uk/7b/47/7b47df60083d652929eec0952df362a7d51d607eff0814f8e7fa3363a3038203.jpg)
 
 The success of Canada's 2020 comes as a surprise to everyone, including its members. Not that they're stumbling into their first success. David Rood is one of Canada's rising stars, with a Top 8 at this year's Nationals and strong showings across the North American Grand Prix circuit. He's brought out the best in Steve Wolfman and Elijah Pollock, two on again, off again Pro Tour players.
 

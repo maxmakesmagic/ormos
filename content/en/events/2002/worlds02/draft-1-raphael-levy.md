@@ -108,7 +108,7 @@ render_recovery:
   - Unhinge
   occurrences: 101
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a887.jpg)
+![](https://i.ormos.uk/94/4f/944ff345793143da063466b52adad8e8b93f9bc5677d676046e42a2fb976d885.jpg)
 
 Levy may be relatively young, but don't let that fool you- he's one of the Pro Tours most accomplished veterans. The Frenchman made Top 8 at Worlds back in 1998, and had a Top 8 at Chicago 99 with a deck that sported, among other things, Fire Whip/Quirion Ranger technology. Yesterday he ran his somewhat unconventional green/blue threshold deck to a 5-1 record, and sat down at the draft table today in prime position to make a run for another Worlds Top 8 four years after his last one. 
 
@@ -140,7 +140,7 @@ With *Torment* came a first pick Grotesque Hybrid, and a second pick Chainer's E
 **Sideboard:** So it's more of a counterdraft, but it also helps you out against other black decks.  
 **Levy:** Yeah. I could have taken the Lava Dart, but...
 
-![](http://www.wizards.com/sideboard/images/worlds02/a788.jpg) **Sideboard:** I think most people would have taken the Lava Dart. I'm not saying that what you did was wrong, but I think most people would take the Dart. You also counterdrafted a Wormfang Drake fourth pick. There was just nothing in that pack for you?  
+![](https://i.ormos.uk/45/b4/45b4e43810dd905372ab58d80cbc599385a85ecda79e5fbc21747433f15203f7.jpg) **Sideboard:** I think most people would have taken the Lava Dart. I'm not saying that what you did was wrong, but I think most people would take the Dart. You also counterdrafted a Wormfang Drake fourth pick. There was just nothing in that pack for you?  
 **Levy:** There was absolutely nothing else.
 
 **Sideboard:** You took Stitch Together over Goretusk Firebeast and Earsplitting Rats. Some players like the Firebeast, but I saw you give it no respect whatsoever. You took Web of Inertia over it. You just don't like the card?  

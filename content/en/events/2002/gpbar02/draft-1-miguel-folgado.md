@@ -81,7 +81,7 @@ render_recovery:
   - Mind Sludge
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a939.jpg)
+![](https://i.ormos.uk/f3/39/f339f345582339dc7631c35feb6f2c9b1ccfe2afc2cdd2da49716e2c6034e244.jpg)
 
 Miguel Folgado is part of a Spanish family of Magic players: his wife, his son and his daughter play Magic and they are one true play testing team.
 

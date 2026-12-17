@@ -53,7 +53,7 @@ archive_source:
   sha256: 2b1d8f8139a4d69e05137cda3f701d9fff5470f2f5e57b0d2c687fc1a76d1003
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/945.jpg">&#10;            <img src="https://i.ormos.uk/eb/0d/eb0d2dc593238a581ea5ba9c52bdbc42844862906e1e9fd691c6f52fa4c33e75.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/62/7e/627e485a292b2a9e60c4c637206b3be2706c7af631a1abe35bce4d25c3be8914.jpg">&#10;            <img src="https://i.ormos.uk/eb/0d/eb0d2dc593238a581ea5ba9c52bdbc42844862906e1e9fd691c6f52fa4c33e75.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 While Humpherys brought the beats with Nimble Mongoose and Wild Mongrel, Pikula set up his yard with Careful Study and a pair of Merfolk Looters. Two Roars were in his yard, and he had three shots to get the green source he needed.
 
@@ -65,7 +65,7 @@ Pikula was no longer able to attack for the win, and Humpherys had enough to swi
 
 Humpherys 1 - Pikula 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/944.jpg">&#10;            <img src="https://i.ormos.uk/9f/7c/9f7c603172e45135b7753a29c6eb48e84288a88a6df966177d298e103a7427eb.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/91/d9/91d923bfecf6f313339a5202428d74e7bb7a9c680ea753784a031e4563347b14.jpg">&#10;            <img src="https://i.ormos.uk/9f/7c/9f7c603172e45135b7753a29c6eb48e84288a88a6df966177d298e103a7427eb.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Again, Pikula had double-Looter action. Humpherys had double-Mongrel, though, and answered a Phantom Centaur with Flametongue Kavu to tak out a Looter. Another was stopped by Circular Logic, but Humpherys had Wonder in his hand, and sailed over for eight, leaving Pikula at 5.
 

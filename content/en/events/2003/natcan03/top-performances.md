@@ -137,7 +137,7 @@ Canadian Nationals required players to perform well in to different Magic discip
 
 We thought it would be interesting to acknowledge the players who went 5-1 or better within each format. There were more players with that record in the Rochester portion because of multiple draws by Top 8 hopefuls in the last three rounds of the tournament.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natcan03/a883.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Hoaen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c5/40/c540c368167fa83eb87997d64dbc9dccc00af512f17485cb768539a5410793c6.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Hoaen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Rochester Draft Standings:**  
 
@@ -155,7 +155,7 @@ Aeo Paquette is an up and coming player from British Columbia. He recently finis
 
 Benjamin Page is another PTQ player—this time from New Brunswick—who made a spirited run at the Top 8. David Monast and Peter Yang are also relatively unknown players who came tantalizingly close to changing that this weekend. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/natcan03/a884.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Josh Rider</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b7/4d/b74d766a157cfe4e93c1161a7559ce5c0fd4e7d9f860464e21132cf3df3ba85f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Josh Rider</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Standard Standings:**  
 

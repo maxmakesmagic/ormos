@@ -85,7 +85,7 @@ render_recovery:
   - Profane Prayers
   occurrences: 40
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a863.jpg)
+![](https://i.ormos.uk/63/af/63af62dd28ae8768b6d402339c599b4fa1b8ceabe87038b31573330d9007f29a.jpg)
 
 Milton drafted a solid W/B deck featuring Akroma's Vengeance, Tristan had drafted a seemingly W/R deck but ended up with so much lot white including Jareth and Aven Brigadier that he played mono white.
 

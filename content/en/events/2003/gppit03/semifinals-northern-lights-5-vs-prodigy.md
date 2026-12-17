@@ -92,7 +92,7 @@ render_recovery:
 ---
 Mike Long and his Northern Lights #5 crew are used to the spotlight. Long has played in an uncountable number of high-pressure matches. Justin Schneider was a junior PT champion years ago, and hasn't lost his edge since. Only Mike Krzywicki may not be a familiar face, but with the other two flanking him, he's been a pillar all weekend.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a965.jpg)
+![](https://i.ormos.uk/33/23/332346596406127656717afd1a6492b589729d120cd7031b23b81c92079d6ff3.jpg)
 
 Across from them in the semifinals are three guys from Florida that go by "Prodigy": Charles Gindy, Jamie Duguid, and Manny Orellana. Did they expect to be here? Let's just say they were rearranging their flight plans between rounds today.
 
@@ -127,7 +127,7 @@ Had Orellana realized Long's Carrion Feeder was incapable of blocking, he would 
 "I'm the worst," said the Floridian to he friends in the crowd.  
  "Yep, it gets pretty good up here at the pro level," Long chided. "You ARE a pro now," he added, hinting at the handful of PT points each player gets for making the top 4.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a940.jpg)
+![](https://i.ormos.uk/87/ab/87ab1e2fd633fa1e2fb5ffe4f0f7437b034d2e541d17cab17df92e67de35deb9.jpg)
 
 During all this ruckus, Krzywicki managed to steal Game 1 from Gindy when Gindy blinked first on a board full of creatures. It really looked like Gindy had the upper hand the whole way, including a face-down Chromeshell Crab. But he made a bad attack that Krzywicki had an answer to, allowing Krzywicki to strike back for the kill.
 

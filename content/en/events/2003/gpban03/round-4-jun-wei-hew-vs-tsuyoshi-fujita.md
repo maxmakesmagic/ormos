@@ -436,7 +436,7 @@ Jun-Wei – 1 Tsuyoshi – 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gphir03/a952.jpg)
+![](https://i.ormos.uk/fc/a4/fca499b56b090e59d6cddc30f25bdffa207e9631cc4e8add342425e535bb07e4.jpg)
 
 Jun kept his opening hand but Tsuyoshi double mulliganed. It was Tsuyoshi's third and fourth mulligan of the match. "I feel bad," said an obviously lying Hew.
 

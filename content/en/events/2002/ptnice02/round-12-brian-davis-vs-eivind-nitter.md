@@ -168,7 +168,7 @@ Davis 1-0 Nitter
 
 In game 2 Nitter found land and held off Davis's early beats in the form of Organ Grinder and Crypt Creeper with a Phantom Whelp and Dreamwinder.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a759.jpg)
+![](https://i.ormos.uk/7e/62/7e62eee1456b3f401cf7889b0490fb92ce20a0c7a580122e0cef5903955db3bf.jpg)
 
 Davis sac'ed off a Diligent Farmhand to find his second swamp so he could cast his Carrion Wurm. Normally it would be a problem but Nitter had the Kirtar's Desire to neutralise it.
 
@@ -204,7 +204,7 @@ Davis continued to pose problems as a Painbringer appeared and was followed by a
 
 Finally Nitter found a 5th land and could think about offence as Hydromorph Gull swooped into play. Defence was more of a problem though as Davis sac'ed the Creeper to remove the Repel in Nitter's graveyard and give him a card in his own graveyard to feed the Painbringer so it could remove the Monk.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a762.jpg)
+![](https://i.ormos.uk/cf/84/cf84a399098b785e5718b8b101510eba954c9088be820fb656ef5e7b5791c7bc.jpg)
 
 The Carrion Wurm wandered into the red zone and was pumped by the Nantuko disciple for a fat 8 points of damage to drop Nitter to 3.
 

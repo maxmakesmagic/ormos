@@ -53,7 +53,7 @@ archive_source:
   sha256: bc7db57ffaf71298ccbe84962e2dccd887be16a726a2d526cc497b744027b8ed
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a957.jpg)
+![](https://i.ormos.uk/77/9a/779acb671233494ae7d0b4e795801f42b878aaecb136b9d6914c55ff6663e269.jpg)
 
 Many of the Magic: The Gathering artists don't play the game themselves, which means that their perception of the power of a card stems from the feedback from the players. Matt Cavotta, however, has played the game since The Dark. "I don't know if a card will stink until after I have made the art. If it does, then I get disappointed, especially when the art is something I'm proud of," he admits.
 

@@ -169,7 +169,7 @@ render_recovery:
   - Unified Strike
   occurrences: 177
 ---
-![](http://www.wizards.com/sideboard/images/gpla02/972.jpg)
+![](https://i.ormos.uk/fd/dc/fddcd3bbcf6407f3b7c58eec03af5f8c7cad548341a150ca5cd8df645362cea1.jpg)
 
 Rising star Ben Stark called himself the ‘poor, poor sap who has to play against double Visara.dec’. He modestly claimed this even though he finished tenth GP Detroit and thirty-third at PT Houston. Dave Williams, the recipient of mucho de la Visara, needs no introduction as the man who came off a year long ban to rise back into the top ranks of pro tour players.
 
@@ -181,7 +181,7 @@ Dave Williams won the die roll and chose to play. He rolled his neck around and 
 
 Dave went turbo mono-black with five swamps, two face down creatures, and an oversold Cemetary. By contrast, Stark stalled on three lands (a Plains, a Forest and a Mountain), and traded a Skirk Commando for a Snarling Undorak (both still face down). This left Williams with three creatures in graveyard, and one card in hand after he used Smother to kill Stark’s last morph creature. Stark went nuts by playing Wirewood Herald and Wellwisher, allowing him to gain six life a turn. He attacked the Herald into Dave’s still unrevealed morph creature, tutoring for Wirewood Savage, but casting Snarling Undorak before the attack (which he immediately realized as a mistake).
 
-![](http://www.wizards.com/sideboard/images/gpla02/971.jpg) Dave summoned Screeching Buzzard, which was Pacified. The morph creature (Brackus #2) chumped the Undorak, and Dave brought back his Festering Goblin. He didn’t need to cast it that turn, as he drew a sixth land and brought out Visara. Ben sighed, played his  
+![](https://i.ormos.uk/04/fe/04fe0a618e2f5de7ca568bd66fde587f696026a35585492f8f45630a072289eb.jpg) Dave summoned Screeching Buzzard, which was Pacified. The morph creature (Brackus #2) chumped the Undorak, and Dave brought back his Festering Goblin. He didn’t need to cast it that turn, as he drew a sixth land and brought out Visara. Ben sighed, played his  
  Savage, and passed the turn. Dave spent his next turn cycling Barkhide Mauler, and casting Festering Goblin and Nantuko Husk. This allowed him to constantly cycle card drawing (the Mauler) or creature kill (the Festering Goblin) via his Oversold Cemetary. It didn’t matter.
 
 “I have no way to deal with Visara”, said Stark. “Even though I’m at thirty-four life, let’s just go to the next game.”
@@ -197,7 +197,7 @@ Between games, Ben sided out his white to add black and Visara to his deck.
 
 ### Game Two:
 
-![](http://www.wizards.com/sideboard/images/gpla02/970.jpg) Ben chose for Dave to play first. Dave’s second turn Headhunter traded with Ben’s second turn Wellwisher, and Ben’s third turn Wirewood Savage was Swatted down. The beats came fast and furious as Ben traded a morph creature for Dave’s morph creature. Stark cast Blackmail with Dave only having two cards in hand. 
+![](https://i.ormos.uk/e4/34/e4346e6892937f2e0241fb17d2a82ad204c9293f67cbaccc1eae5b17e5a36480.jpg) Ben chose for Dave to play first. Dave’s second turn Headhunter traded with Ben’s second turn Wellwisher, and Ben’s third turn Wirewood Savage was Swatted down. The beats came fast and furious as Ben traded a morph creature for Dave’s morph creature. Stark cast Blackmail with Dave only having two cards in hand. 
 
 ”Come on, show me the woman!” he exclaimed.
 

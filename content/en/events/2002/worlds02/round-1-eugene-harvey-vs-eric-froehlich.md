@@ -391,7 +391,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a976.jpg)
+![](https://i.ormos.uk/fd/0b/fd0b641639b35aadfac52f6c9d2af849459701e348d9677644f060271dd9d207.jpg)
 
 U.S. national champion Eugene Harvey had to be feeling the pressure when he sat down for round 1 of Worlds. A year ago he was also on the U.S. team, but he was a relative unknown and no one was expecting anything special from him. Sure the U.S. team was expected to win, and they did, but that pressure was nothing compared to this year. This time around, Harvey is the team captain and the only well-known name amongst the three of them. To make things even tougher, the Dutch are fielding one of the most star-studded national teams of all time. And some guy named Kai Budde is anchoring the German team.
 
@@ -399,7 +399,7 @@ With all these thoughts no doubt swirling around in his head, Harvey was forced 
 
 Both players dropped first turn Llanowar Elves off of painlands. Harvey's painland of choice was a Yavimaya Coast, so Froehlich knew right away that Harvey was running essentially the same Opposition deck that had carried him to the title in Orlando two months ago. Froehlich's first land was a bit more confusing – Karplusan Forest. He then followed up with a basic Plains and an Anurid Brushhopper. Lo and behold the Magic Colony is running a fairly innovative and brand new archetype. Their *Judgment* fueled design features both rare incarnations (Genesis and Glory) and Living Wish along with Sylvan Safekeeper, Phantom Centaur and even Phantom Nishoba, among others, in the sideboard. Meanwhile, it's got aggressive creatures from red, green, and white along with the ubiquitous Fire and Flametongue Kavu. They've tuned "Red Zone 2k2" against all the expected deck types and they think they're ready to surprise the world.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a974.jpg)
+![](https://i.ormos.uk/f5/4c/f54ce85a5d66473bc5893a932fa2d836cf03c3cebf96ba14c6da9f8d77a19df7.jpg)
 
 Harvey played a turn 2 Wild Mongrel (and a second Elf), but Froehlich was ready with turn 3 Flametongue Kavu. Harvey took two from his painlands to drop Opposition and braced himself to take 8 damage from Froehlich's creatures. His plan was to untap with two Elves in play to fuel that Opposition, but Froehlich had other ideas. One Fire dropped Harvey down to zero creatures in play and he promptly scooped up his now useless Opposition and started shuffling up for game 2.
 

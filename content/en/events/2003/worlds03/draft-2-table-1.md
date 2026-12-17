@@ -111,7 +111,7 @@ render_recovery:
   - Piety Charm
   occurrences: 76
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a795.jpg)
+![](https://i.ormos.uk/8c/41/8c41258be288b3b2207ed2519dc1ca39303491051e078869010ddf95b98aac88.jpg)
 
 I'm not sure I know how to write this article without cursing ...
 
@@ -137,7 +137,7 @@ Soh first picked a Krosan Tusker from his own pack and Kroger took Festering Gob
 
 Kroger's questions got answered in pack #7. He cracked open Akroma's Vengeance so now he was stuck fighting for white and black come hell or high water. Zink never took a relevant white card after his pack 1, pick 3 Daru Lancer so Kroger wound up fighting 3 other players for white along with 3 other players for black. That's obviously a pretty mediocre position, but I'm not sure there was anything else he could do. After Lauriol took Solar Blast from that pack, Niemenen took Mistform Dreamer and it was now obvious to everyone that he would be the table's other blue mage. With Kroger giving up on his one Ascending Aven, no one else ever threatened to fight Niemenen and Remie for blue so they got to divide up between just the two of them (in seats 1 and 5).
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds03/a797.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sylvain Lauriol chats with Head Judge Rune Horvik</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c0/3b/c03bf90202f80186c2ba5dcda653b1edec782f2f7c9b5b41d37a6849e246cb2a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sylvain Lauriol chats with Head Judge Rune Horvik</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 When Kroger's pack got to Zink, four cards had already been drafted from it (including Kotiranta's third pick Wretched Anurid) and Wirewood Savage was still there. As of this point (halfway through pack 7), the table still had just one green mage and Zink made a fairly obvious but very wise audible – he decided to be the table's other green mage. From that point on he drafted a red-green deck with several cards that rewarded him for playing lots of beasts. In addition to that Savage he picked up multiple Skirk Outriders in *Legions*.
 

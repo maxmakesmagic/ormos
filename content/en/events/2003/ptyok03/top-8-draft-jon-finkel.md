@@ -88,7 +88,7 @@ render_recovery:
   - Forgotten Cave
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a743.jpg)
+![](https://i.ormos.uk/9f/25/9f25da93c11dc778750e9161d9cd7f5aa2fb34ac9efb200ae55dd60429fc40de.jpg)
 
 Eric Froehlich has to be nervous. He is currently teaming with Jon Finkel for the Team Pro Tour that kicks off the impending season. If manages to win his third Pro Tour this afternoon he will have enough pro points to get the band back together. With 50 points could potentially drag the OMS brothers out of retirement and reform Team Antarctica.
 
@@ -102,7 +102,7 @@ John let out an audible sigh as his next pack had only an Aggravated Assault in 
 
 The tide of the second pack rolled in with some sweet waves for Jon. He opened his second goblin—a second Sparksmith—and was passed a second pick solar Blast. His third pack offered him another Elvish Warrior, a Primal Boost, Whipcorder, and Gustcloak Harrier. Jon seemed to resolve himself to G/R and took the Boost. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a741.jpg)
+![](https://i.ormos.uk/85/b2/85b2e8cf2370a1940b2d745f0fa93716a67d2b4e7d0251594db0185f1a9b79ee.jpg)
 
 The waves kept on rolling in. Fourth pick Thoughtbound Primoc was followed by a surprising Stag Beetle—the pack also offered Erratic Explosion—and a Skirk Commando and Elvish Warrior broke onto Jon's beach as well. Jon was hard pressed to take the Warrior as he wanted a Goblin Sledder. His eighth pick was a Wirewood Elf and that was about it with only a few off-color morphs and some late counter drafts on the back seven.
 
@@ -112,7 +112,7 @@ I might be wrong but I could have sworn I saw a certain German mopping his brow 
 
 Jon had to choose between a Krosan Vorine and a Brontotherium—and he had just passed a Vorine to take the elemental—and he chose the fattie after much debate. After getting a Stonewood Invoker in the next pack Jon was passed another Brontotherium and Jon seemed to be kicking himself over passing on the Vorine. The rest of *Legions* was a stampede of green fatties with Jon seeming to have his choice of Rogons, Needleshots and Branchsnaps every pick. Somewhere in the middle of his green picks he picked up a Goblin Clearcutter—only his fourth goblin that would likely make the deck.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a735.jpg)
+![](https://i.ormos.uk/f0/c6/f0c663dbfed58537147fe4a05ecc0ab40c11b300a2dd39171498ec8842850859.jpg)
 
 When the last Dripping Dead was passed to each player Jon turned around with a big grin and made an elaborate pantomime of wiping the sweat from his forehead, "Pheeeew!"
 

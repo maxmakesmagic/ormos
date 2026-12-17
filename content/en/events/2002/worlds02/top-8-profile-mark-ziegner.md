@@ -55,7 +55,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a591.jpg)
+![](https://i.ormos.uk/3c/00/3c00a8107a1ccbef32691fec062556977d35ba33b33281aa251f8876f7f7791c.jpg)
 
 Mark Ziegner came into this tournament as a footnote to Kai Budde—a lucky member of Budde's National Team that was destined to play in the team finals on Sunday. That may still be true, but Ziegner has stepped out of Budde's shadow and stolen quite a chunk of the spotlight for himself.
 

@@ -79,7 +79,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a936.jpg)
+![](https://i.ormos.uk/95/44/9544d41bc8b047fbedb9b1e77bc99c60ecc51cbd38fa20e3a3433b3f51c94765.jpg)
 
 Polgary wins the die roll and elects to play first starting off the quarterfinals with a mulligan. He sums up the situation quite well when he smiles and says "bad start", shuffling the horrible 7 cards back into his deck. His new six card hand is good enough and he begins his summoning with a turn 2 Stonewood Invoker, which is backed it up by a turn 3 Wirewood Savage. Tang simply cast Swat during his main phase, putting an end to any kind of card drawing shenanigans that Polgary might be dreaming about. Polgary keeps playing creatures during his turn, crashing in for two with his Invoker and dropping a morph while Tang plays out a Wirewood Channeler. 
 

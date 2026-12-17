@@ -138,7 +138,7 @@ render_recovery:
   - Invigorating Falls
   occurrences: 86
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a207sfmalkenn.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka vs. Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1b/13/1b13c09b1957b0696e373cb63050fc366a35908971f55decdbfebdde52bf9b44.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka vs. Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sol Malka, adored by magic players across the nation played in his first career Grand Prix top eight, and advanced to his first career top four this weekend. The creator of the popular Rock and His Millions deck was playing an aggressive Black Red deck that featured Cabal Torturer, Pardic Collaborator, Faceless Butcher, Barbarian Outcast (multiple copies) and other utility black and red creatures. Patriarch's Desire, Afflict, Morbid Hunger, and multiple copies of Unhinge rounded out the deck. Koby Kennison was running a Black Red Green deck. Grotesque Hybrid, Krosan Constrictor, Duck Imp, and Puppeteer were some of the creatures that his deck featured, while he also used Patriarch's Desire, and the broken Crippling Fatigue to hold off creature based assaults.
 
@@ -148,7 +148,7 @@ Kennison blazed out of the gates with a turn three Puppeteer, which was matched 
 
 Sol Malka 1-0. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a205sfkennison.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/ca/f2ca9bc89013c138e3c25248b75fd20138f0898153a0d8e172a7f9e5b8e7af51.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koby Kennison</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It appeared as if Koby simply ran out of gas. He was mana flooded for a good portion of the game, and he drew at most, three threats out of his deck. During the side boarding break, a worn swamp was replaced in Kennison's deck, and it was on to the second game in the best of three match. Koby wanted to get out of the gates, and opted to play first. No Mulligans were taken.
 
@@ -156,7 +156,7 @@ A second turn Barbarian Outcast was the first threat on the table. Dusk Imp came
 
 Match tied 1-1. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a195qfmalka.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cb/11/cb114d950a784c928cef94825d7ed253241eb376dd304bdb5c0de3719856e866.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sol Malka</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It all came down to this. Third game. Sol choose to draw first, and a second turn Werebear blazed out of the gates for Koby, Barbarian Outcast was Sol's reply, and Koby answered back with a Dusk Imp. An Afflict ended the flying days of the Imp, but something more was needed for the Rabid Elephant Koby triumphantly slammed down. Always the man with an answer, Sol played a Faceless Butcher and took out the huge beast. Gravedigger came down for Koby's Dusk Imp, and double Crippling Fatigue gave him his Rabid Elephant back. Things were starting to look bad for Sol. Still he had some tricky stuff and Liquid Fire destroyed the foamy mouth pachyderm. The Dusk Imp came back into play on the following turn for Kennison, and suddenly, Malka found himself mana heavy. Two turns in a row, he drew land, and took beats from the Imp, and Gravedigger. Barbarian Outcast was made for Malka's team, and it threw it's tortured soul in the path of an oncoming Gravedigger to protect it's only friend. Cabal Torturer was the next card for Malka, but it paled in comparison to the swamp walking Krosan Constrictor that was summoned the turn that followed for Kennison. Malka drew no action and ridded the game of the Swamp walking snake., The Grotesque Hybrid made his contracted appearance for the Florida player. Playing with desire, like a caged animal, the People's Champion raised his hand, and wind milled his arm to the top of his deck during his draw step. He needed a spell to deal with the flying Hybrid that had been knocking him down. At two life, he pleaded with his draw.
 

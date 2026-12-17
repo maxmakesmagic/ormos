@@ -78,7 +78,7 @@ render_recovery:
   - Pacifism
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a828.jpg)
+![](https://i.ormos.uk/4e/5e/4e5e0caa40c3374318dad31742bc69381d3c8f2b752b43d7e1d409e79625467d.jpg)
 
 Kai is looking to win his 127th event tonight after crushing Jens Thoren in the semifinals. Another Jens is trying to prevent him from adding another title to his name; Jens Krause seems on a pretty hot streak lately, top 3ing GP Hamburg two weeks ago. It's an interesting matchup pitting Kai's small fliers and little ground creatures against Jens' bigger but slower fat creatures. Kai seems to have a small advantage going in but it can go either way.
 
@@ -90,7 +90,7 @@ A Birchlore Rangers showed up to fix Jens's mana but he didn't have a fourth lan
 
 Jens was still looking for his second color but he had access to 6 mana by now so he could at least cast some green fatties to stop Kai's Lancer from dealing too much damage. When he passed the turn without casting anything Kai knew something was up. He atacked anyway and got his Lancer killed by a Cruel Revival. 6 Forests and an Elf later, Jens played a Krosan Groundshaker all but locking up the ground. It didn't stop Kai's two Gustcloak Harriers though. The game turned into a race, Kai's two Gustcloak Hariers against the Groundshaker. When Jens added a Krosan Tusker to the fray though, things weren't looking too good for Kai.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a830.jpg)
+![](https://i.ormos.uk/5b/40/5b402dd9742c580499e4ba895fdc9f39a256c90fcd2c3e7c39c4e7cc3e1f9079.jpg)
 
 Jens attacked next turn and when Kai declared his blockers, he cast a Tribal Unity for 4 and gave his blocked Beast trample to deal about 129253174 damage to Kai. That was game.
 
@@ -102,7 +102,7 @@ Kai kicked off Game 2 and debated playing a cycling land turn 1, he didn't thoug
 
 Jens debated blocking Kai's morph creature for a full two minutes after deciding to let it through. Ofcourse it was a Skirk Commando taking out Jens's newly morphed Spitting Gourna, one of Jens' only solutions to Kai's fliers. An Aven Soulgazer further increased the pressure on Jens to find some fatties and race. He found some help in a couple of Elves as he played a Symbiotic Elf and a Everglade Courier. A Wirewood Savage threatened to get out of hand real quick too as Jens played a Symbiotic Beast to draw the first of what would be many a card. The card advantage continued as Jens took out Kai's Skirk Commando with a cycled Primal Boost. Kai really needed some fliers fast to prevent Jens from overpowering him with card advantage and bigger creatures.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a829.jpg)
+![](https://i.ormos.uk/60/ef/60ef69e55a28105dfe34501dfafd42c8188fbb4d82e009f2fc33912782108884.jpg)
 
 A Pacifism on the Symbiotic Beast helped a little but a Krosan Tusker came down next to replace the Pacified monster. Another Pacifism took that down too and Kai's Soulgazer looked like it might actually kill Jens on it's own. With three more attacks to go Jens considered his options carefully and decided to add yet another Beast to the board in a Barkhide Mauller. It was unable to block fliers though so Kai's Soulgazer was still looking good. Cruel Revival took it out when Jens was on 6 and Kai's whole game plan crumbled to dust right there. Jens' creatures outnumbering his about 3 to 1 Kai had to find an answer to the Monsters real quick.Go didn't seem that exciting. Next turn, what little chance Kai still had was ruined by a Tribal Unity for 6 turning all of Jens' Elves into superelves eliminating Kai's entire blocking team.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 679b366445fe6d9337fef5b8e09946d39bfc91bc1bb65ec7ee87fb978880daab
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a959.jpg)
+![](https://i.ormos.uk/9b/8d/9b8dfdf44800324f2aa5f22fd3f79aba32aaef7544e6bdc143a099a2feaacc96.jpg)
 
 Carlos Romao is the World Champion from last year and was only a match short of a chance to defend his title in the top 8 of this year. The Brazilian champion last year, he had to content himself with runner-up this year. His opponent is also far from home. Jose Barbero is the current Argentinean Champion. They played together as part of the GP Amsterdam winning Rankko team and know exactly what the other is playing today.
 
@@ -63,7 +63,7 @@ Barbero won the coin flip and opted to go first. Romao was forced to mulligan an
 
 “He Paris’ed 3 Silver Knights even though he knows I’m playing Goblins,” Barbero translated.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a960.jpg)
+![](https://i.ormos.uk/6b/c9/6bc90058ec57cd6b3cf80f7aecdfc06131cd78d0191aadfedc70e8585201c78a.jpg)
 
 Barbero came haring out of the blocks with the turn 2 Piledriver, turn 3 Warchief combo while Romao was slowed by having to play a cycle land. The Brazilian laid a plains and showed Wing Shards mana. Barbero didn’t care as his perfect curve sent a Siege Gang Commander and 3 little buddies into the red zone.
 
@@ -77,7 +77,7 @@ Romao had more fight in him this time. Renewed Faith clawed back some life and t
 
 Barbero replenished his forces with a second Siege Gang Commander only for Akroma to dish out her Vengeance again.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a961.jpg)
+![](https://i.ormos.uk/42/f6/42f67297a0604a7a683efb34a8699f0539a2bac916b73f164f0485aa2eff00fd.jpg)
 
 The Goblins kept coming. War Chief and Sledder poured into the red zone. A Sulfuric Vortex added to the clock.
 

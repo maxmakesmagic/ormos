@@ -53,7 +53,7 @@ archive_source:
   sha256: d0ae6f05ea606b0061aed8f04611fd7cc8fc725bac95ef55d49dfa5e6d7998b7
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/993.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's all over the city!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b2/b9/b2b9d70d7469855ef4aa5e40203576b0010d9a8b30c7833ab39147a4d19bb9a7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's all over the city!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first rule is quite simple: don't call it soccer. Ever. That immediately labels you as someone who has no interest or basic knowledge of the game. Which in some places, or with some crowds, can be a capital crime.
 
@@ -63,7 +63,7 @@ Two weeks ago the country stopped. We are not making this up. The whole country 
 
 This nation might be crazy for the game but it's not alone. Especially if you consider that FIFA (the international federation) has more members than the United Nations. Over two hundred countries in the world play the game. In some it's merely another sport, sometimes even just played by a few fanatics. But it others... it's more than a sport. Much more than a sport. Brazil is the only country to have played in every single World Cup. And each time the same fever takes over. For months before the tournament, and often months after, the national football team is all people talk about.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/988.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Still, some Brazilian Magic players got it all wrong.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bc/ad/bcadacdbf79700ce460421a241b483cadf076565d0e218dcbb9f02a1062d366d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Still, some Brazilian Magic players got it all wrong.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Two small episodes clearly show how deeply football runs around here. One is the origin of the most famous Carnival in the world. Rio's spectacular extravanganza apparently had its origins in football. In the early thirties a sport newspaper, Mundo Esportivo, was looking for something to fill its pages during the football "holidays". Since samba was such a popular entertainment back then they decided to set up a contest between all the different schools. Several decades later... well, we all know how crazy Rio gets during Carnival.
 

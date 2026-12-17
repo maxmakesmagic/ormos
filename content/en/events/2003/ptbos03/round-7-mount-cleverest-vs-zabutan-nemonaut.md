@@ -90,7 +90,7 @@ render_recovery:
   - Ixidor's Will
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/ptbos03/a889.jpg)
+![](https://i.ormos.uk/29/6e/296ef4b5460fd45d462d3afb494c6c344b101c24da0e611d9a9e8d21a490f948.jpg)
 
 If there's a team that can beat Phoenix Foundation, it's Zabutan Nemonaut. Gary Wise and Mike Turian won this Pro Tour back in 2000, and this time around have top American player Eugene Harvey on the team instead of Scott Johns. Throw into the equation the fact that all three are teammates 365 days out of the year as members of CMU-TOGIT, and you have a squad that is fully capable of taking down the seemingly undefeatable Germans. In the first round of draft, they're up against Jeff Cunningham and Brett Shears, who have picked up European Pro Tour veteran Tomi Walamies to round out their team. 
 
@@ -106,7 +106,7 @@ Harvey seemed to be in a great position thanks to Extra Arms on Spectral Sliver,
 
 In game 2, Cunningham and Turian played first turn Taunting Elves. Cunningham's draw was explosive, with Stonewood Invoker, Timberwatch Elf, and a pair of Elvish Warriors that all came out very quickly. Turian tried to slow things down by unmorphing Willbender to change a Timberwatch pump and Temporal Fissuring the Timberwatch, but Cunningham draw was simply too fast and Enrage dealt lethal damage to put Mount Cleverest up a match.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a888.jpg)
+![](https://i.ormos.uk/54/4e/544e9f50ebfb2384cb79a10c00cc7c6e2dac8317aefd911fe0248235c4440b20.jpg)
 
 Wise was down a game, and had to win the next two to keep his team in the match. He played a second turn Skinthinner, followed by a third turn Dragon Shadow to put a quick clock on Walamies. The evasion-Skinthinner plan seemed like it would be stopped by Vengeful Dead, but Wise made his creature even bigger with Clutch of Undeath. Walamies still had an answer, playing a Toxin Sliver that blocked and traded with the big Skinthinner. Wise wasn't out of resources, though, summoning Prowling Pangolin. Walamies kept responding with the right answer, playing Deathmark Prelate. Vengeful Dead was sacrificed to kill the 6/5 Beast, and Wise was out of threats while Walamies had plenty in his hand.
 

@@ -82,7 +82,7 @@ render_recovery:
   - Piety Charm
   occurrences: 63
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a921.jpg)
+![](https://i.ormos.uk/cb/12/cb124c0fbc412cae93bc4b8c29382d224e1bbd32fca74cea527539ff2ab64e6f.jpg)
 
 Mowshowitz, ever the white lover (at least, when it comes to draft) has a hyper-aggressive blue-white Soldier deck that he was showing off to us at the Sideboard just prior to the start of the round. Armed with many, many, many creatures that say “Creature-Soldier” on them, along with some with words like “Amplify” meant that things could get ugly, very quickly.
 
@@ -96,7 +96,7 @@ Now, the board stood at four creatures to one. If it wasn’t Starstorm or Slice
 
 Mowshowitz 1 – Wagener 0
 
-![](https://www.wizards.com/sideboard/images/gpbos03/922.jpg)
+![](https://i.ormos.uk/1e/38/1e3831e9a3b8bfbf38ca560b973fb4ea75ab1b8ec4998185a7d9c89f9e8a5dc9.jpg)
 
 It was now Wagener’s turn to try and seize the tempo advantage with a Goblin Taskmaster that scored a point of damage. When Mowshowitz had nothing to do on his second turn, things were starting to look up, as the Taskmaster went in for another point of damage before being joined by a morph creature. Mowshowitz played out his own morph that then traded with the Taskmaster, effectively nullifying a turn. Aven Redeemer would soon put an end to any savage beatings Wagener had in store for him.
 
@@ -118,7 +118,7 @@ Snapping Thragg, backed up by a Shock was enough to take down both the Pearlspea
 
 Mowshowitz 1 – Wagener 1
 
-![](https://www.wizards.com/sideboard/images/gpbos03/923.jpg)
+![](https://i.ormos.uk/1e/a8/1ea8c9166eef6b9aa7cdbc3e12d33554cb0c84c5df963b7f712113de039361b1.jpg)
 
 Playing first, Mowshowitz had nothing to contribute to the board in the early game, except for a third turn Mistform Dreamer. On the other side of the table, Goblin Taskmaster made a re-appearance, taking two points out of Mowshowitz’s life total before being joined in by a Dreamer of Wagener’s own. Creatures started to flood the board. Aven Retainers were matched with morphs, which brought out Gustcloak Harriers.
 

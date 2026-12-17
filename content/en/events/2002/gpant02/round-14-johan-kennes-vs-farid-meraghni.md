@@ -53,7 +53,7 @@ archive_source:
   sha256: f52cd2ec5b234a11a0c3ef98419e28630cd50153e7256da1dc31115d7dfb87ef
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a888.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Johan Kennes</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5c/47/5c47c0e23a0d71cf2255682d82866c583725f795ca9cd5505eca4f7df71d696c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Johan Kennes</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "My rating in Limited is around 1690. This is only my sixth sanctioned tournament in Limited and the first time I've drafted in a big tournament."
 

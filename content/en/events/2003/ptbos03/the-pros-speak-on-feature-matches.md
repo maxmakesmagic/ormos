@@ -79,7 +79,7 @@ Time to go get some answers!
 **SB:** Do you remember your first feature match?  
 **ZM:** My first feature match was at Pro Tour - Los Angeles 2. I was a junior and \[my opponent and I\] were both 5-0. Neither one of us was a name--no one knew who I was at the time--and so we were just sort of asking each other "Do you know why we're featured? Is it because of you?" It wasn't a big deal--just a match with people watching, and I'd played with people watching before. They didn't even have mats back then, so--just a match.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a933.jpg) **SB:** So for you, it wasn't really anything exciting.  
+![](https://i.ormos.uk/2b/9c/2b9c0d05cc69ce2cb219e2fd114a50f9162c3370a22d3062c1ddd41e5bbed010.jpg) **SB:** So for you, it wasn't really anything exciting.  
 **ZM:** Heh--in my first Masters feature match, I spent five minutes talking my opponent into an intentional draw!
 
 **SB:** Obviously you've had a lot of feature matches since then; do they evoke any feelings in you now?  
@@ -92,7 +92,7 @@ Time to go get some answers!
 **SB:** How do you feel about feature matches in general?  
 **MZ:** I love to have feature matches personally. I like to get out there, put on a show, talk a little bit of trash--not even really talk trash, you know, but just have some fun. I think as a whole that feature matches are great. They give people following along at home something to do, and also some of the lesser players at the event a chance to watch the really good players. I know I love reading them on the Internet, I do that all the time. What have the other people been saying?
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a954.jpg) **SB:** Well, for example, Zvi said that to him, feature matches are more of an inconvenience than anything.  
+![](https://i.ormos.uk/88/90/88901adca056c491c68c9638301e2558916383bf6d7181c1f02b99dbd03a2995.jpg) **SB:** Well, for example, Zvi said that to him, feature matches are more of an inconvenience than anything.  
 **MZ:** See, that's the difference between someone who has had infinite feature matches and someone who hasn't had many. I hope I have that many feature matches some day, and it could happen--I think I'm playing really well these days.
 
 **SB:** Do you think you would ever get tired of feature matches?  

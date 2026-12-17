@@ -53,7 +53,7 @@ archive_source:
   sha256: 1c51e8578866979ee95c19a5235b2e248e7bc0b3cfab31f1979887f691d677c9
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a854.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon vs. Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/95/3e/953e8510e3c2093bdb5d0549292505f7d5c7dd5fa87d88e2bf59a9093ff41246.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon vs. Mattias Jorstedt</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 As the players were checking their decklists, Jorstedt noticed that Jeudon had listed Shadowblood Ridges on his decklist and not the Shadowblood Eggs he was actually playing. After a brief conference the judges issued a warning but decided that as the error had been missed for the first match and judges hadn't picked up on the problem during the decklist checking no card replacement would be carried out.
 

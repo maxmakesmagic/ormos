@@ -84,7 +84,7 @@ I hope you single-ply types got the message. Every vote counts, and what’s mor
 
 The thing is, I can understand players being driven to skip the process. After all, sixteen votes for four slots seems a little silly in that a lot of the time, in a field of competitors who don’t get the benefit of television or otherwise constant exposure, often those votes will be reduced to name recognition. ‘Finkel, Mowshowitz, Kibler, Wise’ make a little more sense now?
 
-![](http://www.wizards.com/sideboard/images/worlds03/a822.jpg)
+![](https://i.ormos.uk/a9/d4/a9d4c7fda1d94c915b7fdb20aae3eb1f6cb394b7c69d072ec3ba056257179a74.jpg)
 
 Jonny Magic is only the last Greatest Player Ever before our present Greatest Player Ever, and his name is synonymous with the game. Zvi provides strategic advice and insight unmatched in the Constructed arena. Kibs is playing better than ever before while constantly contributing in communal ways, at the same time holding a place in the minds and hearts of all children thanks to one Rith, the Awakener, while I, well, I guess I write sometimes and got carried to a Top 4 finish in Boston…crashed and burned at Yokohama and Berlin…um…well, the others are all certainly solid citizens.
 
@@ -101,7 +101,7 @@ Sincerely,
 
 ### Tomi Walamies
 
-![](http://www.wizards.com/sideboard/images/worlds03/a737.jpg)
+![](https://i.ormos.uk/d4/65/d465157895fb517b8adddfd97e0c895ee0a57a51ae71a07538e75ecaf7095435.jpg)
 
 Tomi’s was one of the first boxes I checked when filling out my Invitational ballot, voting for players who I felt had combined strong years with communal contributions and/or been teammates of mine at some point over the millennia. Tomi finished second in last year’s Invitational in Seattle, after which he managed to finish second in Venice and win his third National Championship in a row before advancing to the finals of the team competition at Worlds. Beyond his playing accomplishments, Tomi also writes some of the funnier material on the web as far as **Magic** goes over at Star City, which usually means there’ll be some pretty good post-Invitational storytelling going on should get the invite.
 
@@ -111,7 +111,7 @@ For the first time since 2000, Jon brings to the table vote-worthy merits aside 
 
 ### Brian Kibler
 
-![](http://www.wizards.com/sideboard/images/worlds03/a845.jpg)
+![](https://i.ormos.uk/e6/99/e699bc0179aa700f56a754b2125c76b4fb84901d9829c748d1526230c917d86c.jpg)
 
 Recently graduated from University, Kibler is playing better **Magic** now than he ever has, as evidenced by his victory in Boston and a number of near-misses. That said, he still hasn’t found that one big jewel for his Top 8 crown this year, and his writings have slowed to a crawl. If you’re looking to vote purely on play accomplishment, I think next year is Brian’s year, but for now, solid play, deck building and communal contributions make him worthy of your check mark. Then again, I don’t think I needed to tell you that.
 
@@ -129,7 +129,7 @@ Alex and I aren’t getting along too well right now, but I can stay objective i
 
 ### Jin Okamoto
 
-![](http://www.wizards.com/sideboard/images/worlds03/a454.jpg)
+![](https://i.ormos.uk/e9/a2/e9a262a5afa9a4e7564d2c752f1526966d1f9eb47c7892d610719871fa57a08d.jpg)
 
 Well, you know his name now thanks to his coming second at Worlds, but what you may not know is that most Japanese players were calling Okamoto their country’s best before Berlin. The winner of the last APAC Championships in 2001, Jin has since been posting strong finishes, earning enough pro points to qualify him repeatedly for the Masters despite not having that one Top 8 finish that usually is instrumental in qualifying players for those payout tourneys. Okamoto, whose writing for *Sideboard Japan* goes unrecognized on this side of the ocean thanks to translation issues, had more pro points in 2002-03 than any other player not already qualified. Probably among the Top 4 in terms of most deserving, his was the second name I checked off in casting my ballot (you’ll never guess who number one was).
 

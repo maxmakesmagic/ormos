@@ -73,7 +73,7 @@ render_recovery:
   - Mistform Mask
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a957.jpg)
+![](https://i.ormos.uk/26/cd/26cdfa29a303a6a98c88eed0d6607fca845d8eec78ed7faeaefefeeabc6bf8e9.jpg)
 
 Jelger and Eivind both won their first round today and now find themselves at 4-0. Both are looking to get some extra pro tour points to stay firmly on the Masters gravy train. Jelger's deck is a very good Red/Green with 4 out of the 5 rares from his pool of cards. Eivind's playing Blue/Green with Quicksilver Dragon and Dispersing Orb as his game breakers.
 
@@ -81,7 +81,7 @@ Jelger and Eivind both won their first round today and now find themselves at 4-
 
 Jelger kept a two mountain hand first game but skillfully drew a forest to accelerate himself to 5 mana on turn 3 with an Elvish Pioneer and a Wirewood Elf. He then used all this mana to play...a morph creature. A Symbiotic Elf from Eivind blocked Jelger's morph guy which turned out to be a 5/5 Brackus and the Elf was roadkill.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a958.jpg)
+![](https://i.ormos.uk/f0/10/f010552ea0e5063fbd0afc1965c0f14aaf741740a26eb5d41ff355095cf4b338.jpg)
 
 Eivind played a Quicksilver Dragon the next turn and Jelger took a chance targeting it with Erratic Explosion. A Treespring Lorian hit and the Quicksilver Dragon left play without impacting the game at all. Eivind still had some creatures left and the next two turns brought a Krosan Tusker and a Disrupting Orb to make things interesting..
 
@@ -99,7 +99,7 @@ A turn 9 Krosan Colossus drew some "Ooooh"s and "Yummy"s from the crowd. It didn
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a959.jpg)
+![](https://i.ormos.uk/52/17/521717f14c2106486312ed5e972fba35ffd910d2f80d15baf646a113b25e4d1d.jpg)
 
 Eivind's hand this game contained both his 9/9 and his 5/5 flier so he kept with a smile. The first creature to hit the table was a morph dude and despite Jelger's efforts to keep Eivind from attaking his morph dude into Jelger's by shoving his in front of Eivind's, Eivind was the one to draw first blood this game. A Symbiotic Elf made live difficult for Jelger but when he played his 5th land he decided to just hide behind his Morph guy, respresenting some large creature. A Rorix entered play the turn after and Jelger went aggro.
 

@@ -81,7 +81,7 @@ render_recovery:
   - Misery Charm
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gputs02/976.jpg)
+![](https://i.ormos.uk/ce/2c/ce2c3054be1a7bd8428bbd991f09060212fba88b2d043ffe1a7d7a333e0bac61.jpg)
 
 Masaei Miyamori may look like he just picked up the cards, but don't let that fool you. The thirteen year-old wunderkind has been tearing up Japanese tournaments for over a year. He's second on Hobby Japan's Junior (15-and-under) rankings list, just behind Shinsuke Hayashi. Today he's already at 4-1, and making a run at Day 2. His opponent this round is the always-stoic Kentaro Yuasa, whose pace of play verges on impercebtible. 
 
@@ -93,7 +93,7 @@ Things were downhill from there. The floodgates were opened to swarm attacks fro
 
 Yuasa 1 - Miyamori 0
 
-![](http://www.wizards.com/sideboard/images/gputs02/977.jpg)
+![](https://i.ormos.uk/e3/4c/e34c86103ea9207c49a13b3d78db65f1338c007aeded01efb382752b368e2a1f.jpg)
 
 Miyamori's draw for game two was more suited to racing. He started with Thoughtbound Primoc and Dive Bomber opposite Yuasa's Battlefield Medic and Severed Legion. Yuasa made Nantuko Husk, still behind, and Miyamori came back with Wirewood Elf and a secret man. Yuasa hit for four and made a secret of his own.
 

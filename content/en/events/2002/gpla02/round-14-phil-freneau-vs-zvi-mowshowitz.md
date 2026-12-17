@@ -129,7 +129,7 @@ Zvi won the die roll and chose to play. Neither player took a mulligan as the ma
 
 ### Game One:
 
-![](https://www.wizards.com/sideboard/images/gpla02/907.jpg)
+![](https://i.ormos.uk/9c/2c/9c2cc0e9447d275d082276ea10e260623720559d518327b065339f8564a09f59.jpg)
 
 Zvi opened strong with Foothill Guide, a morph creature and Wellwisher. Phil answered with Battlefield Medic and two morph creatures. Mowshowitz came across the red zone with his morph guy (backed by five untapped lands, most of them Forests), and then cast Barkhide Mauler. Freneau would have none of those beatings, as he enchanted the beast with Pacifism, relegating it to the bench.
 
@@ -153,7 +153,7 @@ Game one took twenty five minutes. “I hope this next game doesn’t take as lo
 
 ### Game Two:
 
-![](https://www.wizards.com/sideboard/images/gpla02/908.jpg)
+![](https://i.ormos.uk/f5/5a/f55adc7e090763df2b0a2b48d3c8c541d1f90ecc1a176affa3b2d57a4c633678.jpg)
 
 Zvi chose to play first, making the first move with a second turn Wellwisher. Phil cast Wretched Anurid, while Zvi could only play a third land and say go. Morph creature #1 on Phil’s board joined the zombie beast, and a Pacifism on Zvi’s newly recruited Gustcloak Skirmisher allowed him to swing for five. 
 
@@ -170,7 +170,7 @@ Phil: “This is the game for all the bananas”
 
 ### Game Three:
 
-![](https://www.wizards.com/sideboard/images/gpla02/909.jpg)
+![](https://i.ormos.uk/c8/4a/c84a6509a54e3a935bee7180d54fc5d69161c04a1e09222116c375f8a057c841.jpg)
 
 Phil’s game three plan consisted of cycling Secluded Steppe on turn one, Renewed Faith on turn two, and laying nothing but lands on turns three and four. Meanwhile, Zvi played a turn three morph creature followed by Gustcloak Skirmisher. Turn five brought Prowling Pangolin onto the board, with Mowshowitz declining to sacrifice his creatures. He retaliated with Symbiotic Elf, which in turn stood face to face with Daunting Defender. 
 

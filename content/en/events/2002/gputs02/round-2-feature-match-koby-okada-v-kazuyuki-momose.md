@@ -103,7 +103,7 @@ Momose 1 - Okada 0
 
 Okada had a slow start for the second game, still shaking his head at his blunder. He had Death Pulse for Momose's Nosy Goblin, and when Momose made a morphed creature he answered back with a massive Prowling Pangolin. Swat left Momose with just a Charging Skateback. They traded hits. Momose made a Goblin Machinist to chump. Commando Raid took out Okada's mystery ogre. But still he was far behind. Anurid Murkdweller further Complicated things. Okada tried to play cagey about the Wave of Indifference in his hand.
 
-![](https://www.wizards.com/sideboard/images/gputs02/990.jpg)
+![](https://i.ormos.uk/1d/61/1d61722150faaf87111ae7b1dc70e702e7c95be4f19029d414ef81542b9f7b29.jpg)
 
 Momose attacked, bringing Okada to eight. Erratic Explosion on the Murkdweller hit Doom Cannon and succeeded. Sandskin took care of the Pangolin. It was a solution that would make winning tricky for Momose. Okada played Spitting Gourna. Momose answered with a Morph. Okada could have gone for the throat, with Wave of Indifference, Primal Boost and Misery Charm for the kill, but chose to slow-play it. His hand was forced when Momose blocked and revealed Skittish Valesk. The Boost made the rescue. Okada made Undead Gladiator. Slice and Dice got rid of both.
 

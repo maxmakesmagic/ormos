@@ -97,7 +97,7 @@ render_recovery:
   - Tombfire
   occurrences: 80
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a937.jpg)
+![](https://i.ormos.uk/de/76/de76477e0829b9afec2933e809f836b65960f8e8bd999db799a7b6f7a8f17368.jpg)
 
 There's a lot of people rooting for William Jensen this weekend, more than usual. Jensen is playing a heavily-metagamed black-red mana-denial deck, aiming to punish a field dense with mono-black control. 
 
@@ -113,7 +113,7 @@ Jensen 1 - Williams 0
 
 "What was I thinking? I kept about the worst hand ever. That was like mulliganing to three." - Dave Williams
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a933.jpg)
+![](https://i.ormos.uk/95/51/9551f602ddb5ef565eefb4fd5a838ec6d4dc3ad071309985bf316c978a612036.jpg)
 
 Williams curved out with a Cabal Therapy for Innocent Blood (seeing a hand of five land, Earth Rift and Diabolic Tutor), making sure the way was clear for his turn-two Millikin, turn-three Braids. Jensen was dismayed.
 
@@ -127,7 +127,7 @@ Jensen 1 - Williams 1
 
 "I tried my best to give that one to you. I was doing stuff like that all day yesterday. I attacked into Moment's Peace, it was right there in the graveyard." - Dave Williams
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a935.jpg)
+![](https://i.ormos.uk/68/c4/68c4f8618a74a7d2b5404880828c9d99dcfa37cdb97f86061d26eb322ecd6d77.jpg)
 
 Jensen was delighted to play first. Williams was first on the board with Millikin. Jensen Pacted into Burning Wish and kept Williams in check with Rancid Earth. Williams busted out another Millikin, and Jensen hammered with Innocent Blood and another Earth.
 

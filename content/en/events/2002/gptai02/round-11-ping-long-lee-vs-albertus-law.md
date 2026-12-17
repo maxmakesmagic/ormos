@@ -53,7 +53,7 @@ archive_source:
   sha256: 839786a878b20edcda0f1e50188c736939147506ff6b229443c60277591099f9
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gptai02/a962.jpg)
+![](https://i.ormos.uk/91/db/91dba3f8fe83b0897680619c4051ab8cb62a9803d36ea5df7b3c7e3cdb1c0da4.jpg)
 
 Albertus Law is part of a strong cadre of Singaporean players in attendance this weekend. All are playing the same deck, Psychatog with Red. Not just any red, though. In addition to Flametongue Kavu and Fire/Ice there is the ultimate technology of Burning Wish, tutoring from the board. A single copy of Obliterate has already caught a couple players off-guard.
 
@@ -63,7 +63,7 @@ Law started with an Urborg Volcano and was quickly under the gun from Wild Mongr
 
 Lee untapped and played Living Wish. Law allowed it. It fetched Wonder, over Genesis and Flametongue Kavu. Unfortunately, Lee had no island to bring the jedi online. He was also short on action. Law was busy with two Familiars and a Looter on table. He stopped a treacherous kicked Jilt with Memory Lapse, and was firmly in business.
 
-![](http://www.wizards.com/sideboard/images/gptai02/a963.jpg)
+![](https://i.ormos.uk/11/56/1156bc04708c596ddbacd28c06c033fa846b512c2b8a2ce51e13171e01daaa04.jpg)
 
 Next turn brought Fact or Fiction, and he scored Flametongue and land over two Looters and a land. The Flametongue took care of the Mongrel. Lee surprised no-one by bringing out the Jilt. He offed the Kavu and bounced a Familiar. Law meantime resolved another Fact or Fiction, topping up on lands. Lee made another Mongrel, but he was way behind.
 
@@ -75,7 +75,7 @@ Lee led with Sylvan Safekeeper and then Merfolk Looter. Law put him in a difficu
 
 Law kept him off green mana with Ice, and when the Roar finally did hit the graveyard, he was ready with Cremate. Eventually, Law was able to play Psychatog with enough mana to pay for Circular Logic. Lee shrugged and played Gainsay. Law's hand was three Flametongues and Chainer's Edict.
 
-![](http://www.wizards.com/sideboard/images/gptai02/a964.jpg)
+![](https://i.ormos.uk/94/6b/946baedbc70a8b55123228fd6897714e4403d37d4eec2eca69825d98f4a8cb71.jpg)
 
 Lee made another Safekeeper. He had a Logic for the flashed-back Edict, but that tapped him out, and Law simply cast another. Next Lee tried Wild Mongrel. Law made a Flametonge, and stopped Jilt with Memory Lapse. Now he had Lee on a clock. Nightscape Familiar improved his situation. Jilt undid it. Lee tried Merfolk Looter. Logic stopped a Flametongue. Law went to his sideboard with Burning Wish, getting rid of Lee's graveyard, as well as his Looters, the outstanding Logic and Mongrels. It also revealed that Lee had no more Roar of the Wurms in his deck.
 

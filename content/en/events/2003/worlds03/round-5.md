@@ -239,7 +239,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a883.jpg)
+![](https://i.ormos.uk/e1/7c/e17c47788551f7417e2022e1a4aa6aaebad9b833e54229031926910833cc30ec.jpg)
 
 Jordan Berkowitz qualified for the Pro Tour via the PTQ system as recently as Pro Tour Yokohama. He needn't have bothered but how could he have known he would finish in the Top 4 at Pro Tour Venice. He has followed that up with another Top 4 finish at US Nationals. The former local standout was becoming the breakout player of the year. He became friends with Neil Reeves and even acquired his trademark toothpick. He was sitting at 4-0 here at the World Championships and was forgoing the toothpick for another powerful totem—William Jensen's player badge.
 
@@ -275,7 +275,7 @@ Jordan laughed, "They should have included all the ways we qualified, Pro Points
 
 "Really? Mine's not so good either. I'm only sixth in the world in composite."
 
-![](http://www.wizards.com/sideboard/images/worlds03/a884.jpg)
+![](https://i.ormos.uk/f4/fd/f4fd6ee56cc1ede7af9c7e8561429c912c22b6a38b8272d38854099e8c2a9d98.jpg)
 
 Dirk opened with a Krosan Verge and his opponent came back with a Raging Goblin which was followed by a Piledriver. Dirk had some early game after sideboard and he played his third land and an Anurid Brushhopper. Jordan shook his head, "He is good."
 
@@ -305,7 +305,7 @@ Jordan was wary of Wrath and did not add to his round forces and merely swung in
 
 He played a Krosan Verge and sent the turn back with two mana open—a Forest and a Skyshroud Expanse. Jordan chose not to add to his attack with additional goblins because he was anticipating Moment's Peace. Dirk was anticipating it too but he tapped badly and could not make the green mana he needed to cast it. Instead he cycled Renewed Faith. Both players were besides themselves over the mistake. Dirk for not tapping correctly and Jordan for not realizing that his opponent had done so.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a885.jpg)
+![](https://i.ormos.uk/68/f1/68f1306af0ae39122a67fca008064df65d94d52704f2b35a123f68c13e6d8a2b.jpg)
 
 Jordan regrouped and wondered aloud, "Do the Germans have Transcendence? I don't think they do." He played a Sulfuric Vortex and Dirk dropped to four on the next turn.
 

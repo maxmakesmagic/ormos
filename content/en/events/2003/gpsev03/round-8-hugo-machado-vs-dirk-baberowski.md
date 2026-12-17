@@ -79,7 +79,7 @@ render_recovery:
   - Gravel Slinger
   occurrences: 29
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a956.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai keeping an eye on Dirk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d7/8d/d78d5d0a12530e1123f5c2c21537ebbf9a5496a7f9cc050bb6311ba4fe7ac818.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai keeping an eye on Dirk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Normally being 6-1 one round from the end of the first day of Grand Prix is nothing but good news. But today it isn't good enough. They have to play this last round with the winner coming back tomorrow and the loser going home. Hugo Machado is a former Portuguese National Champion and Dirk Baberowski you all know, from three Pro Tour wins (just to mention the more obvious).
 
@@ -93,7 +93,7 @@ Indeed his start wasn't very impressive: Wall of Hope and Headhunter. Then thing
 
 When Baberowski reached eight mana his own Smokespew Howler kicked in. Machado was now losing a creature per turn. Dirk sent in the Muse but Hugo declined to kill it, instead chumping with the Elvish Warrior. By then the German's setup was impressive. Hugo revealed a Skinthinner to shot down a Glarecaster going down to eleven.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a955.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Despite the pressure Dirk always has a smile.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d5/57/d5570d558ee1b7bf888c7543ad3883ca4090bb8aebf2bcebec930029a235893b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Despite the pressure Dirk always has a smile.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hugo: "Think well, you might lose."
 
@@ -113,7 +113,7 @@ Still the German dutifully played two Soldiers and set about using the Slate to 
 
 Dirk: "So many cards I have to kill."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a954.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Portuguese cheering for their former Champion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d6/e8/d6e8e94cc0c75c43b2c5e599aa948829f1e64f33a5711295a394695d002ab49c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Portuguese cheering for their former Champion.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He started by throwing three creatures in front of the Symbiotic Elf before playing two more blockers. Machado set his Smokespew Invoker to work. Soon his attacks had brought Baberowski down to one creature and he seemed anything but pleased with the cards his Slate delivered. Still he found a Profane Prayers to end the reign of the Invoker and player Aven Redeemer to start rebuilding at a still healthy sixteen.
 
@@ -123,7 +123,7 @@ Dirk 1-1 Hugo.
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a953.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Machado adjusts life totals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/23/33/233399e33b4ff8575ba702bf78062f5af357ab01f0ddc0e9f84a326c4eb47319.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Machado adjusts life totals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Machado stalled on two lands and was forced to discard. Meanwhile Baberowski dropped two morphs and set out to win the game. Finally finding his third land Hugo played Timberwatch Elf before playing a Morph. Dirk constantly rechecked his three morphs looking for the edge and finding no way to further pressure the Portuguese.
 

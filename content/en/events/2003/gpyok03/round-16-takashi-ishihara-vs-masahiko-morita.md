@@ -57,7 +57,7 @@ Masahiko Morita is here to crush some dreams. The consummate silver medallist ha
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a909.jpg)
+![](https://i.ormos.uk/5f/52/5f5228f518513eaa27a2b48fb6892436b2038dbc94373e58346191043223d42a.jpg)
 
 Both players matched facedown Angels, but Ishihara only swung for two, preferring to wait on his mana. Morita yielded to Wing Shards and stayed home. Soon they were both unmorphed and staring at each other. They both started to work their Eternal Dragons. Morita swung in with his Angel and drew out the Wing Shards. He tapped seven to replace it with Eternal Dragon.
 
@@ -67,7 +67,7 @@ Morita was farther ahead on mana, thanks to a pair of Temples. He brought back h
 
 Ishihara played a second Rift, and hoped to race Morita's Dragon. He brought him down to one, but was at six himself. He tried to cycle him out on his turn, but Morita was the non-Active player, and was able to use the stack to his advantage. He could resolve his Rift trigger first, then respond to Ishihara's triggers with more cycling of his own. As he had two cyclers in hand, that was game.
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a910.jpg)Morita 1 – Ishihara 0
+![](https://i.ormos.uk/a8/7c/a87c9b02bc1f1a05c7e487e1bae2cec5ba99387e0d790741d5d2229063c231dc.jpg)Morita 1 – Ishihara 0
 
 ### Game 2
 

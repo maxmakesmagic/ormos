@@ -110,7 +110,7 @@ render_recovery:
   - Venomous Vines
   occurrences: 65
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a821.jpg) 
+![](https://i.ormos.uk/08/a8/08a870deb18805acdb712dadbb7ded3dfec9f62563f1df22ec1dace35c849376.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Courtney's Boys</td>&#10;      <td>www.star-maker.nl/lap</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Gary Wise</td>&#10;      <td>Frank Karsten</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Neil Reeves</td>&#10;      <td>Victor van den Broek</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Bob Maher, Jr.</td>&#10;      <td>Jelger Wiegersma</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -140,7 +140,7 @@ Reeves opened *Judgment* and took Wormfang Crab, while Maher got Shieldmage Advo
 **Reeves:** I have no idea what they were thinking.  
 **Wise:** Those two Shades should be nuts though.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a822.jpg) **Sideboard:** You had a choice between either taking the Butcher or giving them Llanwan, and you took the Butcher. Were you not concerned about...  
+![](https://i.ormos.uk/7b/f3/7bf325c22040373d50f77a94b215fffa1a38ced4f6dfa83ec81ec75e5711b438.jpg) **Sideboard:** You had a choice between either taking the Butcher or giving them Llanwan, and you took the Butcher. Were you not concerned about...  
 **Maher:** There's no point in giving them a Butcher and a Hybrid. They had two black players, so we couldn't give them the two black cards.  
 **Reeves:** If they only had one black player we may have taken Llawan, but it would have just been a bad Grizzly Bear in his deck. The Butcher wins that matchup a lot of the time.
 

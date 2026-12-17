@@ -136,7 +136,7 @@ render_recovery:
   - Accelerate
   occurrences: 101
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a169fm11cunningham.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/08/a5/08a5c713173fc9d92da186f9ae7898d72cf7d267d1887887cd5cd8e29391955c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This match was light-hearted, as Mike Turian is always a pleasure to play against, and Jeff Cunningham is quickly becoming one of my favorite players to watch.
 

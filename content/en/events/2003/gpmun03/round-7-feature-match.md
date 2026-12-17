@@ -76,7 +76,7 @@ render_recovery:
   - Fireshrieker
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm7_1.jpg) This match was a tale of classic European rivalry - Germany against France. Kuhn has been around for a quite a while and he is one of those German names you notice at the top of the tables every once in a while. His two Worlds Top 8's might have something to do with that.
+![](https://i.ormos.uk/da/3c/da3c9d87495852fda76e568c928ee404ac1286d2efe15816550c2483b60107ae.jpg) This match was a tale of classic European rivalry - Germany against France. Kuhn has been around for a quite a while and he is one of those German names you notice at the top of the tables every once in a while. His two Worlds Top 8's might have something to do with that.
 
 Antoine is mostly known for his Team. Together with his brother Olivier and Floreunt Jeudon they are one of the oldest Teams on the Pro Tour. That doesn't mean he can't survive on his own. A long-time Pro Tour regular, he has a number of strong individual finishes to his credit.
 
@@ -116,7 +116,7 @@ Antoine 1-1 Janosch.
 
 Game 3:
 
-![](http://www.wizards.com/sideboard/images/gpmun03/fm7_2.jpg)
+![](https://i.ormos.uk/a4/c6/a4c69e23d23af567ced59b3c3390a1323618ba2aa2297cdb599040fe60f61674.jpg)
 
 Antoine: "I'm going to go first."  
  Janosch: "Are you sure?"  

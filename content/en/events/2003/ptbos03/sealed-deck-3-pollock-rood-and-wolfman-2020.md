@@ -203,7 +203,7 @@ After hearing of 2020's unconventional Team Sealed building methods earlier toda
 
 Though Elijah was more than happy to be part of the action earlier today when I needed an interview, he was not involved in the opening of product. It was David Rood and Steve Wolfman who did the busting and sorting, with Elijah looking on to see which cards he would be using to smash face. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a914.jpg)When each *Onslaught* starter yielded a Sparksmith, Elijah held them out to me and made the solemn promise:
+![](https://i.ormos.uk/97/6a/976a126a4810a7efd78e1419e9c6470a1b61171d35e51dbdc04739da6d99ac93.jpg)When each *Onslaught* starter yielded a Sparksmith, Elijah held them out to me and made the solemn promise:
 
 "I can't lose."
 

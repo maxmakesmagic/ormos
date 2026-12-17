@@ -174,7 +174,7 @@ render_recovery:
   - Words of Wilding
   occurrences: 166
 ---
-![](https://www.wizards.com/sideboard/images/gpla02/985.jpg)
+![](https://i.ormos.uk/70/21/702177e44ebdfb25bf7e532dc77abd565304e1a61e77644eef150deb66627310.jpg)
 
 Constructed kingpin Brian Kibler faced down the Shockingly famous Tony Tsai in this, their first round wihtout byes. Tsai asked if Kibler wanted to arm-wrestle for choice, but after sizing him up, thought better of it and went to the dice. Kibler lost the roll, but had the first play of the game: Sparksmith. Tsai responded with a pout. That expression deepened when he failed to play a third land. He shrugged. "Kept the two-lander."
 
@@ -186,7 +186,7 @@ Tsai was much more satisfied with his hand for game two. He started with Goblin 
 
 "How embarassing." - Tony Tsai
 
-![](https://www.wizards.com/sideboard/images/gpla02/983.jpg) Kibler cycled Barkhide Mauler, readying Aphetto Dredging. He spent his next turn playing Explosive Vegetation, pitching his excess land to the Taskmaster. He Dredged up the Mauler and cycled it, pitching more useless lands. He managed a Sparksmith, but though it lived to dispatch the Slaver, Tsai soon found Shock to get rid of it.
+![](https://i.ormos.uk/68/f6/68f62827f0271d708499732bfc8bc4ed234872d47c85c8daeb26651db1ffe780.jpg) Kibler cycled Barkhide Mauler, readying Aphetto Dredging. He spent his next turn playing Explosive Vegetation, pitching his excess land to the Taskmaster. He Dredged up the Mauler and cycled it, pitching more useless lands. He managed a Sparksmith, but though it lived to dispatch the Slaver, Tsai soon found Shock to get rid of it.
 
 By the time he had Patriarch's Bidding (getting back just the Mauler), he was facing down Rotlung Reanimator. Tsai wisely chose to get back his Slaver, a Cleric. Kibler's draw was not improving. He was forced to trade his Treespring Lorian for Tephraderm while Tsai's Airdrop Condor went overhead. Tsai sped the inevitable with Erratic Explosion.
 
@@ -196,7 +196,7 @@ With two ridiculous games out of the way, both players mulliganed to six. It was
 
 "And I'm not out of acceleration." - Brian Kibler
 
-![](https://www.wizards.com/sideboard/images/gpla02/982.jpg) Wirewood Elf joined the Pioneer. Tsai cycled Dirge of Dread and swung for one with his Goblin Sledder. Kibler fired back two damage. Tsai punished him with Cabal Slaver to steal Aphetto Dredging. Kibler had no play and held back. Tsai's Lay Waste on his swamp was backbreaking. Then came Nosy Goblin.
+![](https://i.ormos.uk/77/5e/775eeea084d010c922fe0641f886b769c1a00085d5b5b0abbd8ef531da5a971d.jpg) Wirewood Elf joined the Pioneer. Tsai cycled Dirge of Dread and swung for one with his Goblin Sledder. Kibler fired back two damage. Tsai punished him with Cabal Slaver to steal Aphetto Dredging. Kibler had no play and held back. Tsai's Lay Waste on his swamp was backbreaking. Then came Nosy Goblin.
 
 Kibler drew, but it was not the sixth mana he needed for Symbiotic Beast. He cycled Swat and there it was. Unfortunately, now he had to let Nosy strip the other Dredging since he needed his Wirewood Elf to live. Tsai kept up the pressure with Frightshroud Courier and Festering Goblin.
 

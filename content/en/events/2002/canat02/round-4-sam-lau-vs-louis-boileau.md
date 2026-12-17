@@ -104,7 +104,7 @@ render_recovery:
   - Urza's Rage
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a967.jpg)
+![](https://i.ormos.uk/c0/4e/c04e440328d4463fc69a876d01e6c485b0868955fd6f6da00fb070c2d95a5bb2.jpg)
 
 "Since Krakower isn't here, I'm the old guy," said Sam Lau. This match is the young vs. the not-so-young; Louis Boileau is all of 19, whereas Lau is a more-worldly 33. Boileau has the more impressive overall resume, including multiple top 8's at Grand Prix and a top 8 at Nationals last year. But Lau has accomplished what Boileau is trying to do today – secure a seat on the Canadian National team.
 
@@ -118,7 +118,7 @@ Boileau took advantage of Lau tapping out, dropping a Flametongue Kavu on the Fa
 
 Lau Probed with kicker again on his next turn, and Boileau let it resolve without pitching his two cards to the Mongrel. Were this Game 2, Lau could have made him pay by laying a black land and Ghastly Demising it after Probe resolved, but Boileau's mistake made no difference.
 
-![](http://www.wizards.com/sideboard/images/canat02/a969.jpg)
+![](https://i.ormos.uk/51/21/512115ddcf376bf477304ea5ea0e48d9fa5b9f7f2abdde3be0ca553345f37037.jpg)
 
 Boileau attacked for four and played another land, lamenting that 10 of his first 13 cards were land. But one of them was a Keldon Necropolis, which may come into play, considering Lau was down to 8.
 
@@ -130,7 +130,7 @@ Louis kept a hand with only a Karplusan Forest and a Keldon Necropolis for land,
 
 The trouble was that Lau was also stuck on two. He debated for a while before playing a Familiar, which would force Boileau to Firebolt it. Louis obliged and attacked again.
 
-![](http://www.wizards.com/sideboard/images/canat02/a968.jpg)
+![](https://i.ormos.uk/60/34/603449379d9c9317f65272891c3da4056283ae74a0a0e4c495520da821270247.jpg)
 
 Lau found his third land first and played a 'Tog. Boileau inhaled, knocked on his deck, and drew a Karplusan Forest. He played it and attacked with the Mongrel. When Lau didn't block, Boileau madnessed a Violent Eruption at him, taking him to 7. Both players did nothing for a turn, then Lau cast Repulse on the Mongrel. Lau responded with another madnessed Eruption, taking him to 3.
 

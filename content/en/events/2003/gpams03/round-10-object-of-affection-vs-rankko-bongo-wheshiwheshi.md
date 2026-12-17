@@ -108,7 +108,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 64
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a910.jpg)
+![](https://i.ormos.uk/75/4a/754a9199cf5448b63a560da5f6d996cf04e2ba1e42de88b6831f35897e464e02.jpg)
 
 Object of Affection are all members of team Punisher, Anton Jonsson, Jens Thoren and Tomi Walamies. After nine rounds they lead the standing with eight wins and a draw, close behind in second place are Rankko Bongo Wheshiwheshi, a bizarrely named alliance between the two top South American players, Jose Barbero and Carlos Romao, and that colossus of French Magic, Wilfried Ranque. Unfortunately this reporter didn't wake up in time to watch the draft, so this report will have to be without the benefit of knowing what morphs each player has.
 
@@ -124,7 +124,7 @@ Jose Barbero 1 – Anton Jonsson 0
 
 This was the first game to finish. Jens and Carlos were locked in a white black mirror match where Carlos had a Stinger and Jens had a Whipgrass Entangler. Historically the matchup favors Soldiers, although I didn't see what cards were drafted, as the cleric deck is very easy to counterdraft. Just picking up it's Whipgrass Entangler for your Soldier deck, as well as any Misery Charms you see, will often be too much for the clerics to deal with.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a903.jpg)
+![](https://i.ormos.uk/31/43/31435cb737c679f1390825f0a120403eb736bcf60704119a807a06b55e329d53.jpg)
 
 Wilfried and Tomi seemed to be playing at a very sedate pace in their Green-Black mirror match, the third mirror match of the draft.
 
@@ -144,7 +144,7 @@ In Game 2 of his match, Tomi Walamies had a dream draw. Third turn Krosan Warchi
 
 He only had the mana to regenerate one of them, so Wilfried attacked with his Barkhide Mauler, Sootfeather Flock, and Wirewood Guardian. Jens had to let his Gourna die when Ranque unmorphed Patron of the Wild on the Flock. It didn't make the slightest bit of difference anyway, as his remaining card in hand was Ambush Commander. This made the Timberwatch Elf a little insane. Tomi attacked with his angry Forests and Wilfried conceded.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a901.jpg)
+![](https://i.ormos.uk/c8/e9/c8e98b68cbc36570f61268a3bb56e7553cf3b219ef710928a538fb627985a792.jpg)
 
 Things were looking very good for Jens in his third game. He was keeping all of Carlos' creatures at bay with a Whipgrass Entangler as he swung in with Essence Sliver and Bladewing's Thrall. It quickly became clear that this wasn't a game that was going to matter in any case – Tomi was stuck with only Swamps as land in the deciding game between himself and Wilfried.
 

@@ -277,7 +277,7 @@ render_recovery:
 ---
 [Draft Coverage](/en/events/2002/gpnj02/draft-coverage-illuminati-vs-your-move-games) 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/890.jpg)
+![](https://i.ormos.uk/8e/4c/8e4cb5a9f6ccc7cea27a37bbd2c8c5e1183a515b8addab46b267b3abb4902dd7.jpg)
 
 This was a match up fit for the grandest setting. Both teams are made up of some of the best players in the history of **Magic**. Illuminati, whose members include Pro Tour Tokyo champion Zvi Mowshowitz, multiple Grand Prix Champion Alex Shvartsman, and former U.S. Nationals Champion Justin Gary, were making a strong run towards a victory this weekend. Their opponents, Your Move Games, are just as accomplished. This group has multiple Pro Tour Top 8s, and is the oldest active team currently competing. 
 
@@ -285,7 +285,7 @@ As I sat down I could read the matchups across the table just by the lands that 
 
 Shvartsman opened up with a turn three Chlorophant, which was just a 1/1 dork that threatened to grow in a very un-dork like manner. Dougherty summoned forth two three power monsters- Krosan Avenger and Brawn. A Centaur Chieftain from Alex traded with the Avenger, and Brawn was joined by the Leaf Dancer before bringing Shvartsman to seventeen. The Chlorophant received some Unquestioned Authority, and swung for four, bloodying Dougherty for the first time. 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/889.jpg)
+![](https://i.ormos.uk/23/b0/23b0b5893ef8b0d4566e840dda3fbda5bf34ed83837c2b490387e8b79b1e86fe.jpg)
 
 Rob hit back hard for five with his two creatures, and then went for the gullet with a Giant Warthog which would have been an unmatched monster, if only it had resolved. Alex had Circular Logic ready and waiting, and further compounded Dougherty's woes by summoning Dreamwinder. The Dreamwinder was crunched by Brawn, which found some Sudden Strength to overcome the blue meanie. Alex seemed like he would finally have to stay back on defense, but the Narcissism he played ensured that lethal damage would be stacked on the next turn, thanks to an 11/11 protection from creatures, former dork Chlorophant.
 
@@ -293,7 +293,7 @@ Down the Table, Zvi seemed sad, probably because he was beaten game one. Next to
 
 Game two with Alex and Rob started off similarly to game one, with a turn three Chlorophant, the dork-plant from hell. Dougherty once again played Brawn on turn four, matched by Shvartsman's Dreamwinder. The 'Winder and Brawn met in mortal combat once again, sending both monsters to the graveyard, and Dougherty tried his hand at summoning Nightmares in the form of Soul Scourge. 
 
-![](http://www.wizards.com/sideboard/images/gpnj02/888.jpg)
+![](https://i.ormos.uk/d7/9d/d79d477ba5122e212dc2e05e7abf226cdc3675d55fbe71fa3dba7c8ef6e31112.jpg)
 
 Alex sent with his 3/3 plant, but Dougherty didn't want to trade with the Scourge. Dougherty hit for three with the Scourge, and brought out a Krosan Archer, while Shvartsman deployed the trick of tricks, Elephant Ambush. He then untapped, played Narcissism, and served with the team. Everything was good, as Plant and Animal were reunited, fighting good or evil, depending on who you ask.
 

@@ -96,7 +96,7 @@ render_recovery:
   - Mesmeric Fiend
   occurrences: 89
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a732.jpg)
+![](https://i.ormos.uk/77/5a/775ad5731621f3f49a410543b674967f00e6f212eced7318f63cac8618bb9c9c.jpg)
 
 These two met in the Semifinals of Worlds last year, where Van de Logt barely pulled out the win with Urza's Rage, surprising the crowd and the commentators. Of course, Van de Logt went on to smash Alex Borteh's Fish deck with his black/red machine, taking the World Championship. Van de Logt has already been to Sunday at Worlds twice, and once today is over he may find himself there yet again.
 
@@ -108,7 +108,7 @@ Ruel- 1 Van de Logt- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/worlds02/a733.jpg)
+![](https://i.ormos.uk/83/b5/83b56c0b26bf00759b288bebb5d8b0cc128d865a6d65134b0cc37eb001d9ac3b.jpg)
 
 This game was much better for Van de Logt, as he actually played two lands in a row, and even played a Nantuko Shade. Ruel's Quiet Speculation got two Roar of the Wurm and Deep Analysis. The Shade attacked for three, and was joined by another, while Ruel flashed back Deep Analysis and cast Basking Rootwalla. Van de Logt went into race mode, swinging with both his Shades and dealing eight damage to bring Ruel to six. At this point, however, Ruel got to four lands and was able to flash back Roar of the Wurm. One Shade attacked, and was double blocked by the Wurm and the Rootwalla. Thanks to Cabal Coffers, the Shade became massive and took down both creatures, but also headed to the graveyard in the exchange. Careful Study gave Ruel a madness Arrogant Wurm and put another Roar in the graveyard, but Van de Logt had Chainer's Edict to clear the way for the Shade and the win.
 
@@ -116,7 +116,7 @@ Ruel- 1 Van de Logt- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/worlds02/a734.jpg)
+![](https://i.ormos.uk/d5/d9/d5d9026376ba2fe0b481b7dce17cf2a06ec3857a1b14c3ecda8680ad3369b3d2.jpg)
 
 Van de Logt swung and missed with a Tainted Pact that hit two swamps in a row. Ruel played his first spell of the game on turn four when he summoned Aquamoeba, and Van de Logt cast Chainer's Edict. Aether Burst was played in response, saving the 1/3 madness outlet. Ruel replayed it, and then cast Standstill. Van de Logt broke it with Mutilate, and Ruel discarded Roar and Deep Analysis before it resolved and killed the Aquamoeba. Roar was flashed back, Van de Logt put up a huge Wurm barrier in the form of Grotesque Hybrid, so Ruel flashed back Deep Analysis and played Wild Mongrel. Another Edict was Enveloped, and Nantuko Shade was countered with Circular Logic. 
 

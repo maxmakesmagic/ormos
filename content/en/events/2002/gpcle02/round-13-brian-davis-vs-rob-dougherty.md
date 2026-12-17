@@ -102,7 +102,7 @@ render_recovery:
   - Squirrel Nest
   occurrences: 105
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a908.jpg)
+![](https://i.ormos.uk/99/31/99319b91005c5bfc4f9ffb229405363f6fe7058faeb3e8f9af039417399be6de.jpg)
 
 Dougherty and Davis are among some of the most successful North American pros at the moment. Today, they find themselves in the comfortable position of being able to Top 8 with a 1-1 record. Dougherty continues to use the blue-green tempo deck he's been playing for several tournaments now since the World Championships. Brian Davis is playing an Upheaval-Infestation deck he worked on together with Kenny Hsiung and Gerard Fabiano. At the end of day 1 Davis was undefeated at 8-0 and the combined result of his group was 23-0-1! 
 
@@ -114,7 +114,7 @@ Despite having plenty of powerful spells between his hand and graveyard, Dougher
 
 On his own turn, Davis attempted to remove Mongrel via Innocent Blood, only to have Dougherty play Basking Rootwalla as an instant. Chainer's Edict found a second Rootwalla to munch on. Out of removal spells, Davis used Aether Burst to bounce Wild Mongrel and then cast Zombie Infestation and Standstill. The game was stalled once again with both players drawing and passing the turn and with Dougherty discarding his eighth card every time.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a905.jpg)
+![](https://i.ormos.uk/6a/e4/6ae463f5a0c5c576e2e2d6e6fc177cb4cb0b8134c41bba90d2eaeb2b68c596ba.jpg)
 
 Finally, Doughery broke Stanstill with Careful Study. He played Basking Rootwalla via madness and then summoned Wild Mongrel and Werebear, with Davis allowing all those spells to resolve. At the end of turn, Davis Aether Bursted Mongrel and Rootwalla back to Doughery's hand and cast Flash of Insight with flashback for four. On his turn, Davis tapped out to cast Upheaval and used Infestation to Circular Logic Doughery's Envelop for one mana. He replayed Zombie Infestation and was able to make five tokens and keep seven cards in hand. Doughery chose not to play out the next few turns.
 
@@ -124,7 +124,7 @@ The first spell of the second game was Dougherty's Quiet Speculation, putting tw
 
 Over the next few turns Dougherty would cast Roars out of his graveyard and Davis would remove the tokens with Innocent Blood or Chainer's Edict. Finally, Dougherty managed to keep a non-land permanent in play. He summoned Wild Mongrel and Davis did not do anything about that, choosing to take two damage next turn. When Dougherty cast another Roar, Davis used Aether Burst to remove the token and bounce Wild Mongrel back to Rob's hand. At this point, Dougherty was down to thirteen points because of Acorn Harvest's flashback and all the damage he had to take from a pair of Centaur Gardens. Davis countered Wild Mongrel with Circular Logic, discarding an excess Zombie Infestation to make a token and attacked for two on his turn. Dougherty attempted to reset the game with Upheaval, but Davis had Envelop ready. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a911.jpg)
+![](https://i.ormos.uk/04/de/04de0f9c748c93f5a1e17f6c7888c0d2942cdc69e80147e2e005d77054e59610.jpg)
 
 Down to five life points, Dougherty ended his turn with Phantom Centaur and Basking Rootwalla in play. Davis tapped out on his turn to re-cast Chainer's Edict out of his graveyard. Dougherty summoned another Rootwalla. With a blocker at hand, he was able to attack with a Centaur, bringing Davis down to thirteen life. Davis went down to nine in order to draw four cards with Skeletal Scrying. He drew an Aether Burst but chose to hold it, hoping to be able to attack Dougtherty for the win on the following turn. 
 

@@ -81,7 +81,7 @@ render_recovery:
   - Dirge of Dread
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a918.jpg)
+![](https://i.ormos.uk/86/bc/86bc32bf6647076c427cf0389efee35b4d2a8f36e92e23b613015777f3c1a099.jpg)
 
 Canada's Gary Wise and France's Raphael Levy both have impressive resumes, including Worlds Top 8's and just about everything else one can accomplish in this game, and now they are playing for possibly the most important thing of all: money.
 
@@ -93,7 +93,7 @@ Levy put out a Catapult Squad and kept Glory Seeker back to keep it company. Wis
 
 Levy started playing out his string of Daru Cavaliers at this point, but couldn't get them into play fast enough to stop the Shrieker. Dive Bomber took care of the first attempt at blocking and Pacifism took the second Cavalier out of the mix, but a well-timed Sunfire Balm allowed Levy to take down the Lancer. The Frenchman was hanging on at two life, but the last Daru Cavalier gave him four Soldiers, which brought Gary's ability to engage in combat to a halt. Prowling Pangolin and Festering Goblin came down on Levy's side, and the 6/5 started in on Gary.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a930.jpg)
+![](https://i.ormos.uk/1f/0c/1f0cafbaa3dc0f0ac7b61207d2f37e0b455403a00f1b9516a46f80f6b09096f9.jpg)
 
 There were quite a few cards Gary could have drawn to break up Levy's Soldier wall, and he peeled one of them—Daunting Defender. By making the Mistform Shrieker into a Cleric, he cut the potential Catapult Squad damage in half, from four to two, which wasn't enough to kill the flier. Levy just shook his head and said, "Nice topdeck," before scooping.
 
@@ -109,7 +109,7 @@ Then Levy started in on his chain of Daru Cavaliers, causing Wise to stick out h
 
 Wise's deck came to the rescue over the next two turns, coughing up Mistform Dreamer and another Shrieker. "It's good to be the only blue drafter at the table," said Wise.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a932.jpg)
+![](https://i.ormos.uk/ab/49/ab49ed51965a4e1390f8907e4f7954d11a09e1b93d3746dde04e43c7573ae7ae.jpg)
 
 Levy played out Prowling Pangolin and a Daru Healer and it looked like Gary was going to lose the race. But a full-strength Choking Tethers swung things back in Wise's favor; he would win in the air as long as he could block the Pangolin.
 

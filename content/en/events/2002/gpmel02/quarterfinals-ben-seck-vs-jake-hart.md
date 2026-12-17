@@ -80,7 +80,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a866.jpg)
+![](https://i.ormos.uk/2b/be/2bbefc52eb5b1ef016b59916a72632f1459d10f712d901b11112081f0987f7d7.jpg)
 
 After winning the die roll Seck opened the game with a first turn Imagecrafter and looked to be in some real trouble when a Sparksmith hit the table on the other side. Seck had the answer however slamming down a Lavamancer's Skill onto his Imagecrafter and then pinging the smith before it becomes active. Hart had no real plays over his next few turns, trapped by the threat of the skilled up wizard.
 
@@ -96,7 +96,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a867.jpg)
+![](https://i.ormos.uk/5c/c8/5cc80c6168b1973d2e3ddcfa5d87fdc636a85506b8c903f7edf1574902e6e894.jpg)
 
 With the quarter final hanging in the balance Seck elected to play first playing the now familiar turn one Imagecrafter. Hart had a much different turn 1 however playing a Mountain and Fever Charming it. Hart then played a turn 2 Information Dealer and matched Seck's turn 3 Mistform Dreamer with one of his own. The two Dreamers traded blows for 2 turns until both players played Sage Avens to stop the attack phases dead in their tracks. Seck played his Callous Oppressor but Hart used his Information Dealer to manipulate an Erratic Explosion and kill it off then played the game breaking Sparksmith. Seck cycled away cards looking for some form of answer and attempted to buy himself some time with an Essence Fracture on the Sage Aven and the Sparksmith, but Mages Guile prevented the Sparky from being returned to Harts hand. 
 

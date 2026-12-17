@@ -71,7 +71,7 @@ Tsuyoshi "Mr. Rolly" Fujita is having his usual good tournament weekend. His rec
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a920.jpg)
+![](https://i.ormos.uk/ee/16/ee16e78b21e1be3b7f11cf6be89b96872f205200976e68fe35578a0ed84c4b2d.jpg)
 
 Howa had to send back a hand of goblins and swamps, but his next was acceptable, if a little slow. Fujita made matters worse with a pair of Silver Knights, blunting Howa's Sledder, Warchief opening. However, Fujita sent one of the Knights in for damage, so Howa was able to make a turn four Siege-Gang Commander and swing in for six damage, saving the blocked Commander with the Sledder's ability. Fujita held back. 
 
@@ -81,7 +81,7 @@ Howa 1 – Fujita 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a921.jpg)
+![](https://i.ormos.uk/63/99/6399edb43694d53de23e60a4db6d7d6866703516cfe2b76b0cd470c0c0026ed7.jpg)
 
 Howa kept a hand short on early action, but Smothered Fujita's Silver Knight and started to beat with Clickslither. He followed up with Siege-Gang Commander, to which Fujita responded with a Starstorm. The following turn he tried a Clickslither, and again Starstorm shut him down. He kept the pressure up with a Goblin Warchief, but Fujita had the third Storm to clear them out.
 

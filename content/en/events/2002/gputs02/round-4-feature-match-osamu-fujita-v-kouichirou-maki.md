@@ -76,7 +76,7 @@ render_recovery:
   - Skirk Commando
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/985.jpg)
+![](https://i.ormos.uk/48/6a/486a2aa076afc3af76211546eac7ee99eed9b37aa1fd31be1d398d1c52e8094c.jpg)
 
 Sideboard Japan mainstay Kouichirou Maki hopes to be taking the whole weekend off, but with his current Sealed Deck, he fears he'll be back in the reporter's chair come Sunday. He won't have it easy this round, facing Osamu Fujita, ex of Anchans. Fujita always has the same things about him: Jean jacket, a grimace, and a winning record.
 
@@ -88,7 +88,7 @@ Unfortunately for Fujita, he found out that the new morph creature was, in fact,
 
 Maki 1 - Fujita 0
 
-![](https://www.wizards.com/sideboard/images/gputs02/986.jpg)
+![](https://i.ormos.uk/f8/90/f890709015c0d12270ae08f6418bdae412c35fd9928f8827159de6f4ab84f63a.jpg)
 
 Maki showed no mercy for Fujita's mulligan in the second game, opening with back-to-back Elvish Warriors. Fujita had Nantuko Husk and Frightshroud Courier, but decided to eat damage for a while. Sparksmith made things that much worse. Fujita decided to hold his mana open and pass it back.
 

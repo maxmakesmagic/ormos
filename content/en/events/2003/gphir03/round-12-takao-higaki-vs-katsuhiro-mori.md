@@ -78,7 +78,7 @@ render_recovery:
   - Planar Portal
   occurrences: 33
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a947.jpg)
+![](https://i.ormos.uk/81/ea/81eab779673026eec648fef084deb726441190f45d3d9a668cda54e6eb6ac2cd.jpg)
 
 Local Boy Takao Higaki is tearing up this Grand Prix with Tinker. If he keeps his current pace, he'll have a title of his own before the day is done. First he must best Katsuhiro "Blitzschlag" Mori, former Rookie of the Year and the fastest hands in the east. Mori is playing a Burning WishPsychatog deck that's packed with hate for creature decks. He's ill-equipped to handle Tinker. In fact, he drew with Akira Asahara in round 7 rather than risk his Day 2 against it.
 
@@ -92,7 +92,7 @@ Higaki 1 – Mori 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gphir03/a948.jpg)
+![](https://i.ormos.uk/47/ea/47ea7e2fa094a57a44ead960e17a2e926bd93befe686ce284e2e67f84e37eaba.jpg)
 
 Higaki practically fell out of his chair when Mori started Game 2 with just an Urborg Volcano. His Ancient Tomb and Defense Grid fell onto the table of their own accord. Mori had no follow-up, and Higaki was free to resolve Metalworker.
 

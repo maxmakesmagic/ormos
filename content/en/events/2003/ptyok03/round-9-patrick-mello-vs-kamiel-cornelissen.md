@@ -102,7 +102,7 @@ Dirge of Dread gave one of the morphs fear to get through for a little more dama
 
 One of Cornelissen's morphs attacked, and was blocked by Embalmed Brawler. It flipped over to reveal a 6/6 Primal Whisperer, and the Brawler headed to the graveyard. Nantuko Husk slowed down the attack a bit, but with Cornelissen gaining life every turn from Wellwisher, board parity was not what Mello needed. Cornelissen put himself further ahead, summoning a Wirewood Channeler, which allowed him to bring out Goblin Sharpshooter and an 11/11 Stag Beetle. Cruel Revival handled the Beetle, bringing back a Polluter that was cycled to make Cornelissen lose three life. Dive Bomber gave Mello some damage in the air, but Cornelissen was already gaining four life a turn.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a838.jpg)
+![](https://i.ormos.uk/9d/b2/9db298536c9fdb996ba79acadd088f0a251ca7f2ab5f0ee4940bae55cf292707.jpg)
 
 The Sharpshooter killed the Shepard, and Cornelissen played his own Husk, followed by Symbiotic Elf. Sacrificing the Elf let him shoot down Dive Bomber, but he decided not to sacrifice Insects to do more shooting, and sent the turn over. Mello played Festering Goblin, which could kill the Sharpshooter at will thanks to the Husk. This occurred when Cornelissen shot the Husk, but thanks to stack tricks, the Sharpshooter killed Mello's Husk before dying. He untapped, turned a Skinthinner face up to kill Mello's Sentinel, and attacked for the win.
 
@@ -116,7 +116,7 @@ Things seemed just about even, until Mello played Noxious Ghoul. This killed the
 
 Cornelissen wasn't done yet, as Nantuko Husk along with creatures to pump it were holding back Mello's attack. The German was waiting for a Zombie to clear a path, but in the meanwhile was content to gain five life with his Invoker when he had nothing better to do with his mana, Eventually a cycled Gempalm Polluter brought Cornelissen to a dangerous life total, and Embalmed Brawler hit the table to -2/-2 all non-zombies and finish the job.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a839.jpg)Mello- 1 Cornelissen- 1 
+![](https://i.ormos.uk/e7/0f/e70f40baf8eba6b3ff64968551d9bec4def3d71889642ae51be16d54a1d7e877.jpg)Mello- 1 Cornelissen- 1 
 
 ### Game 3
 

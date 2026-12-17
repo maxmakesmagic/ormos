@@ -130,7 +130,7 @@ render_recovery:
 
 ### Game One:
 
-![](https://www.wizards.com/sideboard/images/gpla02/942.jpg)
+![](https://i.ormos.uk/6b/ae/6baef68b20549c0193aa7a9f47758ab924d304eaf6597cc5939ab3f759b226f6.jpg)
 
 Ken started off the festivities by cycling Choking Tethers, which led him to a not quite strong turn three play of Goblin Sledder. Meanwhile, Trevor simply played swamp after swamp. On the fourth turn, Blackwell faced down Ascending Aven and the goblin, but his nearly mono-black deck Swatted away the Sledder. 
 
@@ -146,7 +146,7 @@ Ken Krouner 1 - Trevor Blackwell 0
 
 ### Game Two:
 
-![](https://www.wizards.com/sideboard/images/gpla02/941.jpg) Trevor decided to play first, as both players kept their hands. Ken’s hand consisted of multiple Islands and a bunch of red cards, which Trevor came out strong with a hand full of fast zombie beats. Blackwell went straight to the offense with Wretched Anurid and Severed Legion, and it looked bad for the bleached blonde Krouner.
+![](https://i.ormos.uk/e0/3b/e03b274a60aa98ed519739cd39a02e6fffe485d9273013910b817ea5ba41c368.jpg) Trevor decided to play first, as both players kept their hands. Ken’s hand consisted of multiple Islands and a bunch of red cards, which Trevor came out strong with a hand full of fast zombie beats. Blackwell went straight to the offense with Wretched Anurid and Severed Legion, and it looked bad for the bleached blonde Krouner.
 
 Fortunately for him, Ken finally drew a Mountain on his third turn, and was able to drop Thoughtbound Primoc onto the board. Unfortunately for him, Trevor had one of his several Swats in hand to clear the flyer off of the table. Even more unfortunate, his fourth turn play consisted of Ascending Aven.
 
@@ -159,7 +159,7 @@ On the next turn, Ken chump blocked, and Trevor passed the turn. Ken cast Flames
 
 Trevor thought for a mine, and then decided to cast Infest follow by Swat, killing the now 1/2 blue creature and allowing him to come through for one. Ken simply untapped and played Mistform Mutant, his second in a crusade of huge six casting cost blue critters. This finally stalled the game, with Trevor’s response only being a morph guy, while Ken summoned Mistform Dreamer and Cloned his own Mutant, giving him two 3/4 creatures and a 2/1 flyer to Trevor’s 3/3 zombie and mystery morpher, with the life totals now a much more even 7-4. 
 
-![](https://www.wizards.com/sideboard/images/gpla02/938.jpg) Trevor decided he’d had enough, and swung with both of his guys. Ken sat long and hard deciding how to block, since he was aware of Trevor’s second Swat. He couldn’t afford to let any damage through (since Trevor might have Solar Blast), and he was afraid that Trevor’s last card in hand might be the second Infest. Wisely, he chose to block the 3/3 with one of his Mutants and the morph creature with his flyer. Trevor indeed had Infest number two, but it only killed one of the large and in charge blue guys. 
+![](https://i.ormos.uk/dc/2e/dc2e5d3fc5b6e6713552ff8d16a8deaed08abab6c90344beb5bb248266e9e347.jpg) Trevor decided he’d had enough, and swung with both of his guys. Ken sat long and hard deciding how to block, since he was aware of Trevor’s second Swat. He couldn’t afford to let any damage through (since Trevor might have Solar Blast), and he was afraid that Trevor’s last card in hand might be the second Infest. Wisely, he chose to block the 3/3 with one of his Mutants and the morph creature with his flyer. Trevor indeed had Infest number two, but it only killed one of the large and in charge blue guys. 
 
 Ken, facing an empty board against an opponent with an empty hand, had no hard times winning with his remaining Mutant combined with a freshly drawn Charging Slateback.
 

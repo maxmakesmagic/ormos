@@ -78,7 +78,7 @@ render_recovery:
   - Infernal Caretaker
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a973.jpg)
+![](https://i.ormos.uk/ef/ca/efcaae968f7b22fd429961a162bd70808c833a514761077c7eb4f7a728904cef.jpg)
 
 Everyone loves a grudge match. These two last tangled indirectly, as their teams (Morita's PS2 and Nakamura's S.S.D.) fought at Grand Prix – Nagoya with the Championship title and an invitation to the Team Masters on the line. Morita and his teammates Masashiro Kuroda and Katsuhiro Mori emerged victorious. They made the most of their invitation, winning the Team Masters last weekend at Venice. Now Nakamura has a chance at revenge. If only they weren't such good friends, and hadn't shown each other their decks while they sat out their byes.
 
@@ -98,7 +98,7 @@ Morita pulled land number three just in time, and traded morphs with Nakamura. H
 
 Nakamura's sixth land didn't arrive on time, so he had to content himself with Spectral Sliver. Morita answered with a morph. Nakamura found his sixth for his Murkdiver, but Morita got rid of it with Shock and Sparksmith. Morita was meanwhile desperate for a second swamp. It would allow not only his own Murkdiver, but also enable his face-down Silent Specter. He sent his Craghorn, and traded it for the Brawler in a double-block. Frenetic Raptor hit the table. Nakamura tried to stabilize, dropping Crypt Sliver and a morph, leaving two mana open. Morita shot the Crypt Sliver, and Nakamura pumped to save it. The life totals were seventeen to eight in Nakamura's favor.
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a974.jpg)
+![](https://i.ormos.uk/b8/d2/b8d27ba443e270fc26a1c80384b4436e0f5168102f64403a821319ec49c6639c.jpg)
 
 Morita ripped a swamp and sent in his Raptor and Flock. Fallen Cleric and Spectral Sliver blocked, the Spectral Sliver regenerated, and Sparksmith finished the Crypt Sliver. Morita followed up with Anurid Murkdiver. Things were looking up. He was forced to throw away his morphed Silent Specter to the Spectral Sliver. Nakamura flipped up his Infernal Caretaker before damage resolved just in case, getting back Cleric, Murkdiver and Brawler to Morita's Cleric. He needed more time.
 

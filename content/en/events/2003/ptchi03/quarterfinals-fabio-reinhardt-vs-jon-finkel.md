@@ -123,7 +123,7 @@ render_recovery:
   - Wirewood Elf
   occurrences: 150
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a698.jpg)
+![](https://i.ormos.uk/f9/ab/f9ab2f7c92f0cdcc2519a61e04c01b8936c850bd519b9c2483f8f66d3f637ef1.jpg)
 
 In a Top 8 filled with accomplished players, Fabio Reinhardt is the odd man out. His only real accomplishment is winning a few PTQs, but considering the players surrounding him today, his skill can't be questioned.**Jon Finkel used to be considered the best player in the world, until Kai convincingly took that title away from him.**
 

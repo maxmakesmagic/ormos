@@ -124,7 +124,7 @@ render_recovery:
   - Spark Spray
   occurrences: 85
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a878.jpg)
+![](https://i.ormos.uk/9d/cc/9dcc2eda808938a9c644234c86d8c471452fbe7fcdcc257c97d5046803d84baf.jpg)
 
 The second day of Nationals kicked off with a bang. The top table of undefeated and 5-1 players were all playing nicely until Dave Humpherys took an unexpected Slice and Dice in the sixth *Onslaught* pack with two red drafters downstream of him. It had little effect on Adam Horvath but it left teammate Paul Rietzl without a real card for his blue-red deck. One pack later, Paul was thinking about switching into blue-white and took an Aven Brigadier while seven stunned faces looked on. Brian Kibler had practically licked the Brigadier to mark it as his and he seemed completely baffled by the pick. Interestingly, Humpherys, Kibler and Rietzl had extensively playtested this format together as part of the YMG squad.
 
@@ -134,7 +134,7 @@ By the time *Scourge* was ready to wrap up things had settled back to a relative
 
 Paul was sitting at 5-1 after Day one, which is really a record of 16-2 after losing in the last round of one Grinder and winning the next. "My deck is great—it's absolutely fantastic! It's so good I'm thinking of cutting one of the Rushes." Paul had to settle on the final seven cards or so in his deck. "My cards are not terribly synergistic but they are all SO good!"
 
-![](http://www.wizards.com/sideboard/images/natus03/a818.jpg)
+![](https://i.ormos.uk/67/fd/67fd1af95bf641855850813009025ea30dc37fffdf70e6b59706652684b6a6c5.jpg)
 
 He was trying to decide if Covert Operative was going to make the deck, "I HATE this guy. The Hump LOVES this guy. I can't believe Humpherys cut my Slice and Dice. I had no cards after that—just some blue cards and a Skill. I know I took the Brigadier but at the time it wasn't a cut—I thought I was going to switch into blue-white.
 
@@ -148,7 +148,7 @@ While Paul was bitter about Dave's Slice and Dice, Dave did it for Paul's own go
 
 "Of course, him taking the Brigadier made things crazy. Kibler kept going back and forth between black and blue and I couldn't gauge which one would be the under drafted color. I probably could be the guy with three Rush of Knowledge in my deck—I would have a better deck I think.
 
-![](http://www.wizards.com/sideboard/images/natus03/a865.jpg)
+![](https://i.ormos.uk/9f/ab/9fabd5863be36c0bcb5ae4449d559c8e9e493a91cdc912b9ac34a132e822ad92.jpg)
 
 "It was no fun having my white bombs opened on either side of me—the Brigadier and Dragon to the right and Akroma to the left. My deck is fine—its just not one of the best at the table. I would be amazed to 3-0 but the card quality is definitely there to go 2-1."
 

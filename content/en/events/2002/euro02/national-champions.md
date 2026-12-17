@@ -53,7 +53,7 @@ archive_source:
   sha256: 1aba429070066fc0df2ad7695eb5f6f0cf7b54f54337b70bd51eef0de9650140
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a848.jpg)
+![](https://i.ormos.uk/94/37/9437106d32ab9e8a3abaed05d85a0b11a51b43d3bc398771ded7118ff569e3d7.jpg)
 
 We all know there are a lot of ways to qualify for a European Championship. Some people get here through the golden road: Pro Tour points. They had a great year on the Tour and this is just another part of their reward. Some get here on ranking. They have worked hard, some of them in the last few possible weeks, to win a place in the top places of the European ranking.
 

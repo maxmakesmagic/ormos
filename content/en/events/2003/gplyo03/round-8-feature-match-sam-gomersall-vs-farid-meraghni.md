@@ -76,7 +76,7 @@ render_recovery:
   - Stalking Stones
   occurrences: 23
 ---
-![Sam Gomersall vs Farid Meraghni](https://www.wizards.com/sideboard/images/gplyo03/926.jpg "Sam Gomersall vs Farid Meraghni")
+![Sam Gomersall vs Farid Meraghni](https://i.ormos.uk/d7/f9/d7f946c4ed782afde27d0ddeb406b01858f62b0cb3a43a5e8b847fed648fa6d2.jpg "Sam Gomersall vs Farid Meraghni")
 
 Sam won his local 8 player booster draft last week and netted a very nice set of boosters by it: 2 *Mirrodin* and 1 *Scourge* booster. Farid has also won some booster drafts in his life... 
 
@@ -84,7 +84,7 @@ Sam won his local 8 player booster draft last week and netted a very nice set of
 
 Sam won the toss and choose to play.
 
-![Farid Meraghni](https://www.wizards.com/sideboard/images/gplyo03/927.jpg "Farid Meraghni")
+![Farid Meraghni](https://i.ormos.uk/4c/f1/4cf15e7b69df2e230cfe34493efef87301f829bb9eabd0620236d5912a1e3926.jpg "Farid Meraghni")
 
 Sam played a Gold Myr on turn two to which Farid responded with a Silver Myr. Sam's Myr gets Electrostatic Bolted and Farid leads a Skyhunter Cub equipped with Mask of Memory into the zone. Bottle Gnomes on Sam's side of the table tried to hold Farid off a little.
 
@@ -96,7 +96,7 @@ Farid 1 - Sam 0
 
 Sam decided to go first again.
 
-![Sam Gomersall](https://www.wizards.com/sideboard/images/gplyo03/928.jpg "Sam Gomersall") Leonin Den-Guard for Sam opened this game while Farid played a Gold Myr. Auriok Bladewarden and Neurok Spy were played by Sam on the next couple of turns, while Farid equipped a Hematite Golem with a Mask of Memory. A little later, Farid followed that up with Spikeshot Goblin and Silver Myr.
+![Sam Gomersall](https://i.ormos.uk/36/6a/366a48b482596988b9b7e8441b4c7dab9232eb3f383f9bc25bf4745ae4f08010.jpg "Sam Gomersall") Leonin Den-Guard for Sam opened this game while Farid played a Gold Myr. Auriok Bladewarden and Neurok Spy were played by Sam on the next couple of turns, while Farid equipped a Hematite Golem with a Mask of Memory. A little later, Farid followed that up with Spikeshot Goblin and Silver Myr.
 
 The Den-Guard and Spy got to attack for 3 and are joined by a Auriok Transfixer. That died instantly to a Bolt. Sam's Auriok Bladewarden got Arrested by Farid and the Masked Golem struck again.
 

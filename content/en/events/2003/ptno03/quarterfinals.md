@@ -215,7 +215,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptno03/817.jpg)
+![](https://i.ormos.uk/72/ee/72ee09f54795df9dfb247b9498b26d99c5f06fca06217fd244ed272e3d44df2a.jpg)
 
 Hans Joachim Höh has been the wild-haired, wild-eyed surprise of this weekend. Coming into this, his fourth Pro Tour, he had yet to make a Day 2. He's been picking up speed on the Grand Prix circuit, and all that work finally paid off. He 7-1'd the first day but found himself needing a win to Top 8 by the end of Saturday. He did, and now he's got his eyes on the prize. Unsurprisingly, he is playing Tinker.
 
@@ -227,7 +227,7 @@ Höh took a long hard look at his opening hand- it contained mana accelerating l
 
 Interestingly, he could have played Bosh followed by Tangle Wire instead, but this play put him in a position where he could gain some massive card advantage, and if he drew a land that produces two mana, he could follow up with the Tangle Wire anyway. Indeed, City of Traitors was in the seven cards, and Tangle Wire was played to slow down Oiso a bit. All of his lands were tapped on upkeep but Metalworker was able to do its thing, and Mindslaver hit play. Höh had two Stroke of Genius in hand, and didn't want Oiso using them to target himself.
 
-![](http://www.wizards.com/sideboard/images/ptno03/805.jpg)
+![](https://i.ormos.uk/08/a5/08a571288ef7017c0e3649c7111a57b4b97c835892fe502f55005ab5cfe54822.jpg)
 
 After some thought, on upkeep he produced a ton of mana before Tangle Wire went on the stack, and cast a Stroke to draw sixteen cards. After some more thinking, he played Ancient Tomb, used Voltaic Key to untap Metalworker, and produced only six mana, playing two more Tangle Wires. He then moved to discard step, getting rid of quite a few cards, including the Stroke of Genius that would have been a major problem under Mindslaver. It wouldn't be a stretch to estimate that this whole turn took around twenty minutes.
 
@@ -243,7 +243,7 @@ Höh explained that he made a mistake by tapping out on upkeep to Stroke himself
 
 Höh mulliganed down to six. He missed his third land drop, and had no artifact sources of mana to play. Oiso played Grim Monolith and Voltaic Key, along with Welding Jar. On the following turn he played Thran Dynamo, but didn't play a threat to go along with all that mana. Höh finally found a third land, and played a Key of his own- it was soon Tinkered into Gilded Lotus, and tapped to bring out Metalworker. On end step, Oiso cast Stroke of Genius to draw four cards. He then untapped, played another Welding Jar along with a Metalworker, and ended his turn. On upkeep, Höh cast Mystical Tutor to get Upheaval. Before he was able to draw it, Oiso used Rishadan Port to tap down Höh's island, and Höh used his own Port to tap Oiso's remaining untapped blue mana source. In response, Oiso cast Stroke of Genius, drawing three cards. Now, Höh got his Upheaval, and cast it with one mana floating. After everything bounced, he was able to play City of Traitors, along with Metalworker. Oiso couldn't do more than playing a land, a Key and his two Jars on his first post-Upheaval turn. 
 
-![](http://www.wizards.com/sideboard/images/ptno03/816.jpg)
+![](https://i.ormos.uk/f6/e8/f6e83c1f761fed7a07f4dcfbdb48e2811337bde3f8f6200130c3664e8a45ce7d.jpg)
 
 Höh's Metalworker now became active, and let him draw six cards off Stroke of Genius. Interestingly, Höh had a Key and could have produced more mana to draw more cards, but was perhaps hesitant to use too much mana on the Stroke, showing that last game's mistake was fresh in his mind and he wanted to make sure he left resources available. After the Stroke resolved, he played the Key and untapped the Metalworker, which produced fourteen mana. Gilded Lotus and another Key provided even more, letting him cast another Stroke for thirteen, leaving two blue and two colorless floating. Now a third Key came down and untapped the Metalworker with the colorless mana floating, allowing it to activate again- this time producing twelve mana. This led to Tinker for Mindslaver, and another Tinker for Bosh. As soon as Höh activated the Mindslaver, Oiso conceded.
 

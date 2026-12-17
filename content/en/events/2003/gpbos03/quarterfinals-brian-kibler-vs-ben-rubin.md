@@ -82,7 +82,7 @@ render_recovery:
   - Cruel Revival
   occurrences: 48
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a888.jpg)
+![](https://i.ormos.uk/b7/31/b7316550c95147cdc3c7d710125bb8577c098f22629c9e3451b78645188c1f5f.jpg)
 
 This is a situation most unfortunate. Prior to this event, these two teammates have never played each other at a Grand Prix or Pro Tour level event. They even managed to make their way to the top of the Day One standings avoiding one another on the way. Boy did that change on Day Two. Since the rise of today’s sun, these two players have already met twice in the Swiss rounds, in two different drafts. Rubin holds the match score at 2-0, defeating Kibler in an ironic turn of events with a “\<Name>, the \<Something>” legend in their first encounter, and losing by the skin of his teeth when a last ditch Erratic Explosion hit Vitality Charm instead of the Treespring Lorian or Krosan Tusker that lay directly beneath.
 
@@ -98,7 +98,7 @@ Kibler could just about taste sweet revenge.
 
 Fortunately, Rubin held the answer to Kibler’s shenanigans with a morph (Skinthinner). All that was needed was the opportune moment to go for the kill. Eventually contenting himself by just attacking for two with the Warrior, Kibler passed. Skinthinner took out the Stinger. Now it looked like this might just be a 3-0 lifetime record for Superman. Taunting Elf was played for extra insurance, but Rubin swung anyway. His attacking force consisted of the Nantuko Husk, the Krosan Groundshaker, the Skinthinner and his three special secret agents. Catapult Squad and Whipcorder made an attempt to kill the first morph, which Rubin sacrificed to the Husk. Kibler flipped over his morph to reveal his own Skinthinner. Said Skinthinner then stood in front of a huge Husk.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a887.jpg)
+![](https://i.ormos.uk/99/97/99972ee83c4c749f3300128a192a072c144ed59dfae3d811a11ecad3c401e83f.jpg)
 
 With the immediate problem out of the way, Kibler went to mass his troops with Gustcloak Sentinel and Glory Seeker. Rubin just made his fourth morph of the game. The game had reached a standstill, and neither player wanted to move, despite the fact that Kibler held the air superiority by a count of two to none with a Dive Bomber still in his hand. Instead, Kibler went to lock up both of Rubin’s major threats with a second Whipcorder. It was now or never. Rubin declared war. Kibler’s Whipcorder put the stops on the Husk, and now it was Rubin’s turn to lapse into deep thought.
 

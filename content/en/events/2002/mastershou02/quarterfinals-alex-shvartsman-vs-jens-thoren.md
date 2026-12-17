@@ -82,7 +82,7 @@ render_recovery:
   - Skittish Valesk
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a929.jpg)
+![](https://i.ormos.uk/a6/2c/a62c474037805c25a56bd297f5d21282ace722c1f00b9aa2a6b1c0250f0f9d58.jpg)
 
 These two have been around the block before. They're well-versed in high-pressure competition, and fully aware of the stakes their playing for. They kept a friendly attitude, but very little was said as they shuffled up for their first game.
 
@@ -104,7 +104,7 @@ Shvartsman was not in a bidding mood. He responded to its comes-into-play effect
 
 He finally got something going with Elvish Warrior, despite having ten or so lands. His next draw was a little better. He announced "And now, for MY rares." before dropping Gigapede. Thoren bought time with a Starstorm for three.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a934.jpg)
+![](https://i.ormos.uk/8c/3b/8c3bcac78ec1b5c05c81f3cbae2b08b299e8f998f936248e49de6fc6e5f793c4.jpg)
 
 But all those lands in Shvartsman's hand were finally doing something. Shvartsman would return the Gigapede, and then run it into some dork Thoren would summon. That game stopped when Thoren tapped out for Butcher Orgg. Right on its tail was Cover of Darkness, naturally naming Orgg. Thoren managed to pull that one out.
 

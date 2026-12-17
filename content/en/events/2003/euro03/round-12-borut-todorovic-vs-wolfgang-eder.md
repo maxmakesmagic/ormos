@@ -79,7 +79,7 @@ render_recovery:
   - Wrath
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a887.jpg)
+![](https://i.ormos.uk/6e/f2/6ef2585334944a3e6edf5994a06759cc1cf43e75fc16576982f3e484ab0b909e.jpg)
 
 It's nice to see that Magic players don't forget their loved ones in their moments of success. As Borut sat down for his first Featured Match ever he didn't forget to send a "Hello" to his mum.
 
@@ -103,7 +103,7 @@ A second Forest meant the Slovenian could now activate both his Monasteries. The
 
 Bu that gave Wolfgang Eder the opening he needed. He played a second Patriarch's Bidding and the Warchief powered in just enough damage to finish the game before the Angel could help the stunned Todorovic out.
 
-![](http://www.wizards.com/sideboard/images/euro03/a888.jpg)
+![](https://i.ormos.uk/fa/35/fa350e16ea1ea4846d0bb1bef058124a285692a0360f15e95120925550f5245d.jpg)
 
 Maybe he was nervous about his first Featured Match but Borut forgot to name Beast when Eder played Bidding. That would have returned his cycled Tusker to help block the incoming horde.
 

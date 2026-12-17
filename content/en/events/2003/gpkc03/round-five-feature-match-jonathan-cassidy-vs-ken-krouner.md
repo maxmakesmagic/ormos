@@ -170,7 +170,7 @@ render_recovery:
   - Wall of Blood
   occurrences: 133
 ---
-![](http://www.wizards.com/sideboard/images/gpkc03/a955.jpg)
+![](https://i.ormos.uk/ee/c2/eec27864454e75e85e5dcd0bcfeadc9adaaf0e1e177936013ab9f8e13fbf8616.jpg)
 
 Jon is a relative newcomer to the pro tour after a highly successful career at the JSS level. Jon played at PT Chicago and finished in the money at Nationals.
 
@@ -184,7 +184,7 @@ Ken was unable to find any threats and just kept playing land until his fifth on
 
 Jon did make sure the Slug wouldn’t be used as an attacker or blocker though, slowing it down with Arrest. Ken played a Tel-Jilad Archers to keep his Slug company, as Jon’s quick start appeared to have run out.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a960.jpg)
+![](https://i.ormos.uk/b2/cd/b2cde8a8430a5c0332b64ef255c049e9e13d6dfc3ef8b8821c08558fad7b8154.jpg)
 
 Ken followed his Archers with a Fangren Hunter, and the 4/4 trampler set out to do what he does best, dominate games. The game appeared to have swung completely in Ken’s favor as he put the Hunter back in the red zone. Serum Tank, Leaden Myr and Clockwork Condor all hit the table for Ken, with him using first the Myr then the Condor to protect the Tank from the ability of his own Slug.
 
@@ -198,7 +198,7 @@ Jonathan Cassidy 1 – Ken Krouner 0
 
 Ken elected to play to start game two and kept his initial hand of seven cards. Jon seemed displeased with his seven cards and elected to treat them as he would a small trout, he threw them back.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a958.jpg)
+![](https://i.ormos.uk/10/67/1067c7d2bbce2b7a4dc2765be0fcc47f04e56b0d9cc314fd8b6af20143542a46.jpg)
 
 The six cards seemed to please him a little more and he led things off with a Golem-Skin Gauntlets. He followed it up with a Hematite Golem.
 

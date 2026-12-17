@@ -266,7 +266,7 @@ render_recovery:
   - Spiritualize
   occurrences: 363
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a898.jpg)
+![](https://i.ormos.uk/cf/4e/cf4e2ffeed3dadfa7ff1eb9d4a5c20328bf90060c1246b1febb10cac13bf15b7.jpg)
 
 As reported yesterday, Courtney's Boys spent the last ten days preparing for this event at Bob's house in Wisconsin. When pushed for details about their testing methods, Gary revealed that it largely consisted of Neil and Bob watching over Gary's shoulder while he played Magic Online. Gary felt that his famed limited skillz had atrophied during his time in England and needed to have Bob and Neil mocking his misplays in order to sharpen his game.
 
@@ -332,7 +332,7 @@ Jon took a Chainer's Edict over Possessed Nomad which went to Bob with the next 
 
 Courtney's Boys go three solid picks here with Bob taking Hypochondria, Neil landing a Fiery Temper and Gary grabbing a Cabal Torturer. Scott reeled in his second Petravark and Gerard and Jon picked up Hydromorph Guardian and Gravegouger.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a897.jpg) ***Torment* pack six: Neil Reeves** 
+![](https://i.ormos.uk/23/02/2302ac50a1d097ff887e862bee0001aa5075f2d988f37fd2d9a60871096783b5.jpg) ***Torment* pack six: Neil Reeves** 
 
 Neil opened a Centaur Chieftain and seemed happy to pick it first. Gary took a Soul Scourge and when the cards swung around to his side, Scott picked up a Fiery Temper.
 

@@ -115,7 +115,7 @@ render_recovery:
   - Flash of Defiance
   occurrences: 72
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a935.jpg) 
+![](https://i.ormos.uk/32/de/32de59e43c09f2b7341f74f667d69383cb18c8383266702f30410a3c7621f4de.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td> Team Bjorksele </td>&#10;      <td>Magic Mushrooms</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mattias Kettil</td>&#10;      <td>Franck Canu</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Anton Jonsson</td>&#10;      <td>Raphael Levy</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Thomas Rosholm</td>&#10;      <td>Christophe Haim</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -141,7 +141,7 @@ In Game 2, Rolsholm's Psionic Gifted Patrol Hound was staring down Rabid Elephan
 
 Canu started the second game with Phantom Nomad and Patrol Hound, and expressed his relief that Kettil didn't have a turn two Mongrel. Nullmage Advocate held back the attack, and Canu made his side better with Blessed Orator. Springing Tiger added to the stalemate, but Canu went to the air with Aven Fisher. Kettil played Grizzly Fate to provide more of a presence on the ground, but he didn't have an answer to the Fisher dealing two points a turn. Kettil sensed the game slipping away and played Krosan Avenger, made it hit the ground running with Reckless Charge, and sent his team into the Red Zone to force through damage. This wasn't enough, and Canu's strong defense proved to be too hard to overcome.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a937.jpg)
+![](https://i.ormos.uk/86/26/86265e4db18ec56e6b1d9516b446ea01429a5aaaa5867de8ad4e5426d3f6bcb6.jpg)
 
 After a few turns in Game 3 had elapsed, Haim's Windreader, Fisher and Disciple were up against Rolsholm's Aquamoeba, Teroh's Faithful and Windreader. Haim had sacrificed Timberland Ruins to get the blue he needed to summon the Windreader, so Rolsholm bounced it back with Aether Burst. Haim answered back with Nantuko Cultivator, discarding two lands to make him 4/4. The Windreader came back out soon after, and Haim's favorable position was made a little less comfortable when Rolsholm used Prismatic Strands to take down the Cultivator and leave his team without a scratch. Regardless, Nantuko Disciple allowed Haim to punch through Rolsholm's defense, and Beast Attack simply added insult to injury. 
 

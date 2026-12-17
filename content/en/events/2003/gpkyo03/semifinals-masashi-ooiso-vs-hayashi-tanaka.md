@@ -138,7 +138,7 @@ render_recovery:
   - Words of Waste
   occurrences: 122
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a901.jpg)
+![](https://i.ormos.uk/59/5b/595bbb6d976ec1a2ecbc0d54b14c885eba16ced8fa4d8ba07f449e9b372ef69f.jpg)
 
 Masashi Ooiso always seems to be in a bit of a fog. It might just be his own success getting to him. He recently edged ahead of Craig Krempels in the Rookie of the Year Race, and now he's poised to extend his lead. Facing him is Hayashi Tanaka, one of Japan's top-ranked players. Ooiso was one of only two white drafters at the table, and ended up with a near-mono deck. Tanaka went for the safe road, drafting red-green.
 
@@ -156,7 +156,7 @@ Tanaka 1 – Ooiso 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a900.jpg)
+![](https://i.ormos.uk/6b/4e/6b4ee58e193ee76b18ab7f06fdc1e383e9c3dbf221de2b82f31cac4f1089764a.jpg)
 
 Game 2 opened in a very similar vein. Tanaka had Goblin Sledder and Wellwisher, then the two made morphs. Oosio was happy to take to the air with Dive Bomber, but Tanaka's next play was Timberwatch Elf, sending Ooiso back into his chair. His deck was short on ways to handle the green Sparksmith. He played his fifth land and thought. He decided on Improvised Armor for his Dive Bomber. Tanaka tapped his five for something much more impressive: Menacing Ogre. He won the bid five to zero and swung in for seven. Daru Healer made it six.
 

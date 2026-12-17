@@ -65,7 +65,7 @@ A Crippling Fatigue on the Soul Scourge left Zink just the Flock and a Springing
 
 Cornelissen cast Skeletal Scrying in response to Zink's Mesmeric Fiend but it didn't reveal anything more exciting than a Moment's Peace and Gravegouger.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a951.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kamiel Cornelissen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/98/3b/983bae44f996a721a9e683431600e205f8f6ef43a462a6d637d890097d38051a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kamiel Cornelissen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Frustratingly, Zink couldn't find a sixth land, even with a Looter, but it did allow him to discard an otherwise useless Llawan, Cephalid Empress.
 
@@ -89,7 +89,7 @@ Cornelissen 1-1 Zink
 
 Game 3 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a950.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Daniel Zink</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f0/2f/f02f2f1414db023f511ca4c295a8b5abed07b2dcdd7ddae8f3cb112a69a4cc08.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Daniel Zink</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This one was over far more quickly. Like Zink, Cornelissen chose to draw first only to regret it as Zink came racing out of the blocks. A turn 3 Skywing Aven was followed by turn 4 Whispering Shade and then a turn 5 Aven Windreader.
 

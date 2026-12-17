@@ -94,7 +94,7 @@ render_recovery:
   - 'Circle of Protection: Red'
   occurrences: 140
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a481.jpg)
+![](https://i.ormos.uk/80/26/80261d2d589661e01f6ff631e93d391dba270159983031a41cd31be10294d720.jpg)
 
 Today, Nieminen is looking to accomplish something that has only been done once, by Jon Finkel in 2000- winning the team event and the individual competition at Worlds. This would put him up $45,000, which isn't bad for a week of playing Magic. In his way, however, is "The Last Emperor", Jin Okamoto. Okamoto has long been considered one of Japan's top players, and after two near misses on tiebreakers, he finally made the Top 8 of a Pro Tour event this weekend.
 
@@ -118,7 +118,7 @@ Nieminen wished to "send greetings to Olkku and 'PV'"
 
 Nieminen mulliganed down to six, and both players opened with a Verge. When Nieminen activated his, Okamoto cast Cunning Wish to get a Ray. Unfortunately for Nieminen, he was lacking a fifth land (or a second blue source), and had to cycle Decree of Justice for one, looking to not miss a land drop. One didn't arrive, although Flooded Strand showed up a turn later to put Nieminen back in the game. Okamoto tapped out to sacrifice his Verge, and Nieminen used the opportunity to cast his own Wish, getting a Ray to put things at about even. The one Soldier Nieminen made was attacking for one point of damage a turn, and when he tried to cast Concentrate.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a500.jpg)
+![](https://i.ormos.uk/52/d5/52d5e6b374ff3463870149fb1578788cb83e1728b8fb9fa89288f26aa6d7cf78.jpg)
 
 Okamoto had Mana Leak. Nieminen was on five lands, and Okamoto hadn't missed a drop. He was able to get Compulsion down without a problem, and even though Nieminen had Ray of Revelation, Okamoto was able to get a few activations out of the enchantment before it was destroyed, and then sacrificed it to gain another card. Deep Analysis put him a little further ahead, and Nieminen drew a Verge to put the lands at about even on each side. 
 
@@ -140,7 +140,7 @@ Okamoto played first, and got Compulsion into play on turn two. Nieminen summone
 
 Thanks to Compulsion, Okamoto's cards kept getting better, but he'd need to find an answer to the Angel fast. Mirari's Wake looked to do the trick, since it would make the 4/4 big enough to block Exalted Angel and survive, not to mention the Mana Flare effect. The resulting counterwar was won by Okamoto, and he now had Compulsion and Wake, with plenty of lands to abuse them. Getting them into play and fending off countermagic left him with only one plains untapped, so Nieminen had a tremendous window of opportunity. He played his own Wake, followed by Concentrate. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a499.jpg) Exalted Angel attacked for five, bringing Okamoto down to three. A cycled Decree of Justice would have been more bad news, but Okamoto had Stifle. He then cast Cunning Wish to get Ray of Revelation, and destroyed Nieminen's Wake. Nieminen played his own Cunning Wish, and the resulting counterwar was won by Okamoto. Nieminen wasn't out of the game though, and started gaining more ground with card drawing spells. He flashed back Deep Analysis, and played a face down Angel. On end step, Okamoto cycled a Decree, making fifteen 2/2 creatures. Nieminen cast Hunting Pack to get three Beasts, which put Okamoto into a tough spot.
+![](https://i.ormos.uk/64/ae/64ae5235ab0ee549137c81eda8ae43a3ccaf006a2a2408fabb1f1b76a1492526.jpg) Exalted Angel attacked for five, bringing Okamoto down to three. A cycled Decree of Justice would have been more bad news, but Okamoto had Stifle. He then cast Cunning Wish to get Ray of Revelation, and destroyed Nieminen's Wake. Nieminen played his own Cunning Wish, and the resulting counterwar was won by Okamoto. Nieminen wasn't out of the game though, and started gaining more ground with card drawing spells. He flashed back Deep Analysis, and played a face down Angel. On end step, Okamoto cycled a Decree, making fifteen 2/2 creatures. Nieminen cast Hunting Pack to get three Beasts, which put Okamoto into a tough spot.
 
 He was at two life while Nieminen was at 28, and had enough blockers to survive an attack. Additionally, Nieminen had a second Exalted Angel ready to unmorph, while Okamoto only had one flier to block with. This represented lethal damage, so Okamoto needed Mirari's Wake to make his Soldiers 3/3- big enough to squeeze through enough to win. He cast card drawing spells and used Compulsion to try to find it, but it didn't show up. Instead, he attacked with all his creatures, bringing Nieminen down to eight after Exalted Angel triggered. Wrath of God followed, and while Okamoto would survive the next turn, he only had two mana available, leaving Nieminen free rein on his turn.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 024f97e4d3e748d324e228f837ea7bb3d78126a91078e987ff180187ca069c8a
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a910.jpg)
+![](https://i.ormos.uk/da/6c/da6c604b931641d91b7687576753ae75be55303f66ae877ab6ed9c286d0b4a12.jpg)
 
 Boyd Hardie came into Nationals with his eyes on the prize, but his outgoing personality kept his attitude light through the first day of play. Not so today. The boisterous bar-hopping behavior of yesterday has been replaced with grim determination. There are no ribald anecdotes, no jokes about his plus-size wardrobe. There is only this match, and then the Top 8. His opponent, Jason Howden, seems dressed with the express purpose of forcing out a chuckle, what with his jaunty chapeau and "Canadian National Drinking Team T-Shirt". However, he's no less thirsty for the win.
 
@@ -61,7 +61,7 @@ Hardie started with Anurid Barkripper and Phantom Nomad, trading damage with How
 
 Hardie swung in with Calmer and Nomad. Howden doubled up. Hardie showed him Spirit Flare. Howden's mood darkened. He thought, but had no response. Hardie targetted the Judge. Prismatic Strands for green made the save. Howden counterattacked for four and made a Vigilant Sentry. Hardy returned the favor and made a Militant Monk.
 
-![](http://www.wizards.com/sideboard/images/canat02/a909.jpg)
+![](https://i.ormos.uk/4a/b5/4ab56659b366d21a90839f2fc8cf3bbf00fdf070c5bc3d432a69d10ebac6296f.jpg)
 
 Hardie turned his men sideways, keeping the Monk out of harms way. The Sentry and Judge hit the Calmer, and the Tracer stepped up to the Barkripper. Spirit Flare let the Monk shoot the Sentry. Howden used a Flare of his own to make sure the Calmer died. He reused it to try and kill the Barkripper. Hardie played Sylvan Might. Flashed back Prismatic Strands against green kept Howden alive.
 
@@ -73,7 +73,7 @@ The silver flames on Hardie's hundred-dollar shirt reflected the fire in his eye
 
 "Pretty proud of that, aren't you?" - Jason Howden
 
-![](http://www.wizards.com/sideboard/images/canat02/a908.jpg)
+![](https://i.ormos.uk/77/d4/77d44f50cb49e6cd7250c85aeb3b43eea3c7151891dc222f0f1f9f7eef0bd849.jpg)
 
 It was flashed back and the beatings began. Hallowed Healer showed up in time to watch Hardie forget to play Mirari's Wake before attacking. His ebullience at his opponent's manascrew was clouding his *Judgment*.
 

@@ -100,7 +100,7 @@ render_recovery:
   - Nantuko Calmer
   occurrences: 41
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a140d1kibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a7/82/a7828b4ce215f2a40a49b4cd2f6b22cc9924cb35fe31382045ec4ea435ac92d5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Oh, what could have been.
 
@@ -121,7 +121,7 @@ Kibler did fairly well in the rest of pack 1, picking up Second Thoughts and a p
 *   Fifth pick: Hallowed Healer
 *   Etc (including 11th pick Patrol Hound)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gptam02/a141d1kibler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/30/fb30cbba7ed99e527962a07881e782077686a62138ecf773cd55c7e53d5d4540.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brian Kibler</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 All those cards could have been Kibler's if he'd had the courage to go with his convictions in the very first pack. But he didn't. Instead he wound up picking up green in the second *Odyssey* pack for Roar of the Wurm, Springing Tiger, Krosan Beast, and Krosan Archer. Needless to say his green-white deck didn't do all that well in Torment. He did have six non-white drafters in a row feeding him, so the Militant Monks and Spirit Flares never dried up. With neither of his neighbors drafting black, that never dried up either. Nonetheless, Kibler wound up forced to play a three color W-g-u deck once he sat down for deck construction.
 

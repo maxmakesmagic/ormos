@@ -105,7 +105,7 @@ render_recovery:
   - Wonder
   occurrences: 52
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a927.jpg)
+![](https://i.ormos.uk/04/33/04332dba3acf0ed8dbd2e301c8114c75e13a451e85b5c18bcb9c8aec13888db8.jpg)
 
 Alexander Witt won the Masters in Nice last May after going completely undefeated. Wessel played Top 8 in the very first Grand Prix ever held, which was in his hometown in Amsterdam, and he keeps on putting up great records.
 
@@ -117,7 +117,7 @@ Alexander cast Suntail Hawk on turn one, next turn he enchanted it with Skywing 
 
 Both players started taking a little more time, as the situation demanded more careful studying. However both players played a similar deck, Alexander's was more focused on flyers. And they proved very a troublesome factor for Wessel. Alexander continued 'abusing' spells like Ghostly Wings enchanting his Militant Monk. At one time both players had a Monk with a Wings and when Wessel's Monk blocked Alexander's, it was Wessel who got forced to bounce his, since Alexander could play Guided Strike. The fact that Ironshell beetle had made Wessel a 4/3 Monk did not make a difference. 
 
-![](http://www.wizards.com/sideboard/images/euro02/a929.jpg)
+![](https://i.ormos.uk/ab/a7/aba778ba1322cf325bb7846fd49080de4c17227867768892cc066ab1b0fb43d3.jpg)
 
 Wessel took a fresh breath casting Nomad Decoy. Still he went down to 9 life from all flyers he could not stop. Next turn the activated Decoy denied Hydromorph Gull from entering battle. Yet Wessel kept getting severe beatings lowering down to 1 life. In a final attempt to draw a lifesaving card he hit the top of his deck. It didn't help him out though.
 
@@ -135,7 +135,7 @@ Still, a few turns later Wessel created a monstrous Basking Rootwalla, as it rec
 
 The fact that Wessel only kept seeing one plains made the choice tougher between keeping his mana available to activate the Decoy, or cast spells. This loss of tempo was one of the reasons Wessel had difficulty taking control of the game. Alexander cast Tattoo Ward on his Guardian resulting in Wessel to take a good look at the enchantment.
 
-![](http://www.wizards.com/sideboard/images/euro02/a928.jpg)
+![](https://i.ormos.uk/e9/d8/e9d8e0a707f92ff115210067b03d9d9bc0c30086bd7413a6e0e1209c88874a3a.jpg)
 
 Unable to use the Decoy this turn in order to slow down Alexander's attacks Wessel got down at four life. It now became more challenging for Wessel to plan his attacks. He chose Rootwalla, changed his mind, and started rethinking his options. Next turn Decoy could be insufficient to survive the second game, and the match. He sent the Rootwalla to attack. Alexander responded by disenchanting the Elephant Guide sacking his Ward and diminishing the impact of Wessel's attack. A Nantuko Cultivator then appeared on his side leaving open his plains.
 

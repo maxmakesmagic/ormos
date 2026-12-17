@@ -137,7 +137,7 @@ render_recovery:
   - 'Circle of Protection: Black'
   occurrences: 135
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/936.jpg)
+![](https://i.ormos.uk/5d/e2/5de27bb6e19587261fa002ad997e729921e6ed312aa2f9c09b0243a7011687b4.jpg)
 
 For the first round of day two, two stellar competitors sat down, and one of them had 244 cards in his deck. It is true, Baby Huey is playing Battle of Wits, and he is doing well, as he and Your Move Games owner Rob Dougherty both have six wins, a loss, and a draw. Huey apparently knew what Rob was playing, which turned out to be Squirrel/Opposition, proclaiming "my worst match up" as he readied for the fight.
 
@@ -147,7 +147,7 @@ The Addle took a Call of the Herd, leaving Rob with a hand of Beast Attack and F
 
 This gave Jensen the time he needed to cast a Wild Research, probably the most powerful card in the Battle of Wits deck. Rob responded with a Fact or Fiction, but is tapped out and the red enchantment resolved. While splitting the Fact or Fiction, Huey consulted the list he made form the Addle several turns earlier, to make sure he knew exactly what was in Dougherty's hand. The FOF netted Dougherty two much-needed land, and sent a Squirrel Nest and two Call of the Herds to the graveyard for latter use. 
 
-![](http://www.wizards.com/sideboard/images/gpmil02/938.jpg)
+![](https://i.ormos.uk/cd/5e/cd5ee21b8ea81806f86b3afc9510253b7b17d17eb6434a1e21ba3486f8630677.jpg)
 
 Dougherty's turn was very strong, playing an Opposition to help control Huey's ability to play his many colored spells, and creating the potential of a hard lock with the Squirrel Nest in play. On Huey's next upkeep, Rob tapped a Cave of Coilos, Huey's only white source at the time, to prevent the Research from getting Battle of Wits. Jensen floated colorless and went for his draw step, and after drawing, activated Wild Research and sent for Recoil. After a quick search for the blue/black instant, which was fortunately in the first pile Jensen chose to look through, the random discard ability of Wild Research was resolved. The card sent to the graveyard? RECOIL.
 
@@ -157,7 +157,7 @@ Dougherty continued trying to overrun his opponent with tokens, playing a Desert
 
 Dougherty continued, casting main phase Beast Attack, but Jensen's Research netted him a Repulse to bounce the beast, which tapped the Kavu, letting Dougherty get a swing in with his elephant. Rob made another Beast token, and passed the turn. Huey searched again for Repulse, but hits that very same Repulse with the random discard. Undeterred, Jensen researched again, and gets Fire/Ice, pitching Absorb, and killed off Rob's last Squirrel, then trades the FTK with the beast token in combat, leaving Dougherty with a lone Call token. 
 
-![](http://www.wizards.com/sideboard/images/gpmil02/937.jpg)
+![](https://i.ormos.uk/4c/dd/4cdd5f9d8e6f0b9af9fb6a613a4e9cbac1b4930cd3aa671b9c9a8733c1065ff0.jpg)
 
 Rob roared back with double flash back Call of the Herds, and swung to bring Huey down to 11. Huey continued trying to cantrip away Dougherty's tokens, searching for yet another Repulse! For a guy with 244 cards in his deck he only seems to use two! But the card is not called Wild Research for nothing and the Repulse ends up in the bin. Jensen had some mana from a land tapped by Opposition, so he searched again, leaving two mana up to get a Repulse, which managed to stay in the hand. The third land however, the one Jensen needed to actually cast the Repulse, went to the graveyard and Jensen had nothing to do but say "GO."
 

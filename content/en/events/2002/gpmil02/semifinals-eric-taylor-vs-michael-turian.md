@@ -365,7 +365,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpmil02/872.jpg)
+![](https://i.ormos.uk/1e/b5/1eb5c0ab286d9d5956386e0c2d0aacd4560f552cc563b1395d0cdc43314e18af.jpg)
 
 With only four players left standing in GP Milwakee, a battle of titans was about to begin. The match pitted the always-friendly Team CMU Captain Mike Turian against the man most commonly known as edt. Turian came wielding a deck based around Opposition and Squirrels Nest with a touch of red for Fire/Ice and Flametongue Kavu which he calls "Schlomo's Pickup Truck", while Eric Taylor was piloting the more traditional Goblin Trenches control deck. 
 
@@ -373,7 +373,7 @@ The match began with some banter between the two about how amazing Turian's Drag
 
 Taylor won the die roll and proceeded to mulligan before going first. He played an Island before passing the turn and Turian used his first turn to play out a Birds of Paradise. Taylor again played land go, and lapsed Turian's attempt at a Wild Mongrel on his turn. Turian played a Llanowar Elf, further expending his mana capabilities. But this was short lived as Eric untapped and fired the Bird and Elf leaving Mike with just two lands for permanents. Turian drew and played another Mongrel which resolved and then attacked after Taylor passed another uneventful turn. Eric iced one of Turian's lands on his end step and again passed his turn. Turian untapped and attacked with the mongrel taking edt to 15 and then resolved a Call of the Herd. However, this gave Taylor a chance to resolve the potentially game-breaking Fact or Fiction on Mike's end step. The piles presented were Memory Lapse, Island, Skycloud Expanse or Absorb and Repulse which Taylor took. Taylor untapped and continued to proceed in the usual control deck manner by passing the turn. Mike then attacked with the mongrel and elephant taking edt to 10 before attempting to cast Deep Analysis which was Absorbed by Taylor, taking him back to 13. On Turian's next turn, he flashed back Deep Analysis taking himself to 16 and then attacked with both of his creatures only to have his Call token repulsed and the mongrel took edt back to 10. 
 
-![](http://www.wizards.com/sideboard/images/gpmil02/873.jpg)
+![](https://i.ormos.uk/60/e3/60e35578c655bb66ef8e40d982c42e47e020c54b0db6bdfd5089015693d11eda.jpg)
 
 After his attack, Mike attempted to cast a Squirrel's Nest but it was met with a timely Counterspell. During the past two turns, Taylor had missed land drops, and he continued this on his next turn finding nothing to do. The mongrel swung again and took him to 8. Turian tried for an Opposition, but it was met with another Absorb taking Taylor back to 11. Another uneventful turn for edt let to yet another charge by Turian's Wild Mongrel taking edt back to 9. Turian attempted to flashback the call, but it was thwarted with a Memory Lapse. On Mike's next turn, the board consisted of only his Wild Mongrel against Taylor's seven lands. The Mongrel smashed again taking Taylor to 7 before Turian attempted a Merfolk Looter which was again Absorbed taking Taylor back to 10. Turian then cast a Flametongue Kavu crushing his own Birds of Paradise before passing the turn. Edt untapped and busted out his bomb: Goblin Trenches. The mongrel and FTK went in, with the FTK being taken down by two Goblin Tokens and the mongrel taking Taylor to 8. 
 
@@ -394,7 +394,7 @@ Edt iced one of Turian's Islands in his upkeep in another effort to find land, b
 
 Neither player altered their deck for the final game.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/874.jpg)
+![](https://i.ormos.uk/9e/c2/9ec24c01ed164bfb87a31b1267576250f28d6adc7365bb1d4edf82d2632d7d85.jpg)
 
 Game 3 began with talk of how edt "Almost Won" the last game due to Turian's painlands and Deep Analysis taking him all the way down to 11. Soon, however, both players kept their hands and edt kicked off with two lands. Turian attempted a Wild Mongrel on his second turn only to see it Syncopated for one. Taylor passed an uneventful turn and Turian again tried for a Wild Mongrel which resolved this time. Edt missed his land drop on turn 4 and the mongrel swung taking him to 18. Taylor managed to find a Battlefield Forge on his turn though and after being attacked again by the mongrel and letting Turian resolve a Bird of Paradise, he cast a Fact or Fiction on Turian's end step. The piles presented were Fact or Fiction, Goblin Trenches or Island, Mountain, Fire/Ice. Taylor gladly scooped up the two lands and Fire/Ice and tapped low to cast a Lightning Angel and swing on his turn. 
 

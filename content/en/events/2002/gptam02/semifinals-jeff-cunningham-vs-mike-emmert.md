@@ -142,7 +142,7 @@ render_recovery:
   - Pardic Lancer
   occurrences: 88
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a204sfcunnemm.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert vs. Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4d/3c/4d3c9a357dab83864bdd9e95ddb4e32c7f26a6133e4865361fc119aed7ec5331.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert vs. Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 In the semi-file match of Mike Emmert vs. Jeff Cunningham, it was a match of blue/white vs. red/green. Typically this match favors blue white because the defense in blue/white is good enough to withstand the early rush of red/green, and later on in the game, the card advantage and fliers of blue/white typically take over. However, this was not a typical matchup because Emmert found himself facing a terrible threat in the bomb squad. Without Psionic gift, blue/white has a very difficult time getting rid of this threat. The bomb squad can single-handedly mow down the entire white/blue army. If you don't have the Psionic gift there are some ways to still pray for a win, such as bouncing the creature and then counterspelling it, or relying on protection from red creatures. In Emmert's case only the two resilient wanderers would be able to gain protection from red.
 
@@ -156,7 +156,7 @@ The smile on Mike's face was all gone, this was business now.
 
 When on turn 4 Mike played his resilient wanderer, it looked pretty bad for Jeff. Jeff attacked into it and refreshed the blocked creature, dealing 2 points with a Leaf Dancer. A few turns later, Jeff still hadn't drawn the spells he needed, and the board showed a Dreamwinder, Resilient Wanderer and Teroh's Faithful staring at a Leaf Dancer and a Seton's Scout. Mike licked his lips and began attacking for two with his wanderer. Jeff's life total went down by two's until it stood at 16 life to 8 in Mike's favor, as Jeff had still not been able to break through at all, while the creature count stood in Mike's favor 5 to 3. A turn before Mike would kill Jeff, Jeff tapped all his creatures to attack, and then quickly scooped when Mike remembered to block.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a203sfcunningham.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bd/00/bd00ba9dc8e5577ba177576f0f1c85d7d8745673901b8df182465ce8eec3fffd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Just then an announcement came over the loudspeaker "While they last, hot dogs are $1 at the concession stand." A thundering herd of gamers stomped over to the concession stand and I noticed that the Malka-Kennison match had lost half of its spectators.
 
@@ -172,7 +172,7 @@ Mike took a turn, let Jeff untap and then couldn't take it anymore, as he scoope
 
 Strategically this might have been a mistake because it gave Jeff the information that Mike had no answer to bomb squad, in particular he's practically admitting to Jeff that Mike has no Psionic gift. On the other hand, there is nothing quite so demoralizing as playing out a game in which you have absolutely no hope of winning, and being demoralized or in a bad mood is a good way to make mistakes.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a206sfemmert.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ca/4d/ca4d113738a2ba83006a92dd3bc78c55c23fb7aa678136f0fc749b1a035a5953.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Emmert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mike led off with tireless tribe, and once again Jeff came out of the gates slow doing nothing on turn 3, however when Mike peeked, he found an unpleasant surprise as bomb squad was in Jeff's hand.
 

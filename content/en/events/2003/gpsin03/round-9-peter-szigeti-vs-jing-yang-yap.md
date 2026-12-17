@@ -86,7 +86,7 @@ Having had just one day at home after a disappointing PT result, Szigeti has flo
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a960.jpg)
+![](https://i.ormos.uk/a9/78/a978a64a4d8ba02b49ccc8b04a50ba92515a8f9aedd3cca0f3d694d35ec9e740.jpg)
 
 Despite the fast nature of his deck, a lack of a Plains forced Szigeti to wait till turn 3 to play out a morph, which was matched by a turn 3 Mistform Dreamer from Yap. Another morph hits the table for Szigeti, as the Dreamer crunches in for 2 damage, with Yap playing a morph of his own. The morphs slide in for 4 damage as Szigeti finally draws a Plains and drops a Glory Seeker and a third morph. Yaps attack phase puts Szigeti down to 14 life equaling the scores, and a Wirewood Elf and yet another morph join the table, this time on Yap's side. All of Szigeti's creatures enter the red zone giving yap a tough choice what to block, having absolutely no idea what could be what due to the three morphs. The freshly summoned Morph blocks the Seeker and Szigeti cycles a Gempalm Avenger to take it down, dropping a Crown of Suspicion on the Dreamer when he returns to his main phase. A morph joins the table on Yaps side but with his life now on 8 he's looking in lots of trouble.
 
@@ -104,7 +104,7 @@ Match tied 1-1.
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a959.jpg)
+![](https://i.ormos.uk/17/da/17da06526934592b71a31d8b807696de0399d87a638492d7a954f55254f91e7a.jpg)
 
 Szigeti starts first in the final and deciding game and leads off with a turn 2 Glory Seeker. Yap's reply of a turn 2 Wirewood Elf is met by yet another Glory Seeker from Szigeti. Once again Timberwatch Elf makes its way into play threatening to shut down the attack of Szigeti. Szigeti's freshly summoned morph is shocked at the end of turn and Yap plays down a morph of his own. With the Timberwatch Elf now active Szigeti is forced to sit back and plays out a Stoic Champion and a morph. Yap flips over his morph, a Skirk Marauder, and kills off the Stoic Champion, bringing another morph into play before sending the turn to Szigeti.
 

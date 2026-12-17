@@ -93,7 +93,7 @@ render_recovery:
 ---
 ### • King of the Grinder
 
-![](http://www.wizards.com/sideboard/images/natjp03/a958.jpg)
+![](https://i.ormos.uk/c9/72/c9726ad12a9223437dd139301245ccdab4c86b09f6bdd455390e0d7a7c79662c.jpg)
 
 As the names of the Top 8 began to fall into place during the last round of Swiss, spectators and players began looking over the standings to see if their favorite player made it in. Around the room, the same question could be heard repeated over and over.
 

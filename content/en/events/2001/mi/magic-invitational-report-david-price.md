@@ -137,7 +137,7 @@ When the dust settled, I failed to win another Invitational, ending up 6-9. I ha
 
 The weekend ended with a great dinner at Mark Rosewater’s house, where we got to enjoy the company of many of the Wizards folk who make **Magic** and the Pro Tour what it is.
 
-![](http://www.wizards.com/sideboard/images/mi02/873.jpg)
+![](https://i.ormos.uk/d0/1b/d01b1c6887ad5e7caf1a03efb99ff63e9167e632bc21e204638f44f866bb231a.jpg)
 
 I suspect this might be my last Invitational and it’s been quite a fun ride. I’ve been playing professional **Magic** for seven years now and, as much as I’d like to go out with a bang, I think I’ll be going out with a whimper. I’m qualified for Pro Tour-Chicago, which is *Onslaught* Rochester Draft and maybe if I do okay there, I’ll end up qualifying for Venice. But, I’ve run out of steam. Many new players have a lot more heart than I do. They eat, drink, and breathe **Magic**. It’s just a snack for me now, a tasty one which probably isn’t very healthy for me. Early on, after I won Pro Tour-Los Angeles in 1998, I thought that maybe I could do this for a living. Four years and a few dollars later, I realize that I was mistaken. I stuck with it for so long because of love of the game, the companionship of certain **Magic** players, and eventually because I forgot how NOT to play professional **Magic**. Many of my good friends are leaving the game, like Chris Pikula, and others have already gone. Recently, I’ve remembered what to do with myself when I’m not playing **Magic** and I like that.
 

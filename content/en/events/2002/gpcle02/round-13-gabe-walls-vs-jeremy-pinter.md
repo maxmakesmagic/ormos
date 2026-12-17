@@ -101,7 +101,7 @@ render_recovery:
   - Skeletal Scrying
   occurrences: 61
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a907.jpg)
+![](https://i.ormos.uk/37/35/3735a12b34411663d51457bec8fca62972ad3c6cd37dd10325da9345f43c66ac.jpg)
 
 Jeremy Pinter has been enjoying this field. He made day two and has been playing a sea of mono black and zombie Upheaval decks with his white/green madness deck. Indiana's very own Gabe Walls unfortunately was playing one of the decks Pinter was gunning for, Zombie-Upheaval. Walls is hard at work cementing himself as Indiana's #1 Magic player. Walls mentioned he would like to thank The Sports Bench and Don Willis for his success.
 

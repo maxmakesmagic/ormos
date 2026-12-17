@@ -85,7 +85,7 @@ render_recovery:
   - Oath of Druids
   occurrences: 44
 ---
-![Feature Match: Tom Guevin vs. Jon Finkel](http://www.wizards.com/sideboard/images/ptno03/949.jpg "Feature Match: Tom Guevin vs. Jon Finkel")
+![Feature Match: Tom Guevin vs. Jon Finkel](https://i.ormos.uk/6c/6e/6c6ed0ed6bccdec035d48a709db6eec15620c196415b7cddb251ea02f9c684bc.jpg "Feature Match: Tom Guevin vs. Jon Finkel")
 
 For the past several years the biggest weakness in Jon Finkel's **Magic** game has been Constructed formats. Jon would often find himself flailing for a deck hours before the tournament with little practice and no understanding of the metagame. 
 
@@ -99,7 +99,7 @@ Both players were already saddled with two losses and Jon seemed cheered by the 
 
 ### Game 1
 
-![A pensive Jon Finkel](http://www.wizards.com/sideboard/images/ptno03/947.jpg "A pensive Jon Finkel")
+![A pensive Jon Finkel](https://i.ormos.uk/d2/26/d226cc16d42a6aa046292b90fb0878f4fb4b2a7152c1730ef5e46c4f39c424c6.jpg "A pensive Jon Finkel")
 
 Jon rolled a die and then Tom went through his dramatic die roll, which involves tossing the die twenty feet in the air catching it and tossing it onto the table. After all that work he was understandably disappointed to lose the roll. "Very huge."
 
@@ -119,7 +119,7 @@ Finkel 0 - Tom 1
 
 ### Game 2
 
-![Stone-Faced Tom Guevin](http://www.wizards.com/sideboard/images/ptno03/948.jpg "Stone-Faced Tom Guevin")
+![Stone-Faced Tom Guevin](https://i.ormos.uk/8a/77/8a77fc73a049f7256f564dae613e153f69c19897598c50c6683c6d99672be022.jpg "Stone-Faced Tom Guevin")
 
 While they shuffled Tom teased Jon about getting Magic through the Dark Ages before it had any other superstars, "Johnny was like the Magic Johnson/Larry Bird of Magic. If you are the Larry-I'm sorry. You were Magic Johnson-who was Larry Bird?"
 

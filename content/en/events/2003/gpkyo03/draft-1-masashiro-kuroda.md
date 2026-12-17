@@ -105,7 +105,7 @@ render_recovery:
   - Wirewood Hivemaster
   occurrences: 77
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a949.jpg)
+![](https://i.ormos.uk/99/d1/99d1901ecdc7899ead1c48f27cfbd1e1f112dcc7870b97a5ada6df688ad1949a.jpg)
 
 No-one could dispute that the seating of Pod 1 looked like a fix. In a row you have Masahiko Morita, Masashiro Kuroda, Nobuaki Shikata and Osamu Fujita, all from the Osaka area, and good buddies to boot. There was bound to be some decidedly atypical (for Japan, anyway) co-operative drafting. Kuroda himself has enjoyed tremendous success in teams competition, but is still looking for that standout singles performance. This table seems tailor-made to help that happen, never mind that he finished Day 1 at 8-0.
 

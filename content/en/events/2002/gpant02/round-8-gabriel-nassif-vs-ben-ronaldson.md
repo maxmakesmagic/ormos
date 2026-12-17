@@ -69,7 +69,7 @@ Nassif meanwhile was prepared to race with a Hydromorph Gull and Aven Windreader
 
 Nassif then got rid of the Bloodsucker with Waste Away only for Ronaldson to show him why his 'crap' deck had done so well by bringing it straight back into play with Zombify.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a937.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Ronaldson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ab/cf/abcf0f2acb10ead7dc19985c7fa85dd903007d9ac09b2f8b2325b14984480f6c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ben Ronaldson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Missing the land for a turn had been costly for Ronaldson though as Nassif Repelled the Bloodsucker and then loaded up his graveyard with Breakthrough so that his Organ Grinder could finish Ronaldson off over two turns.
 
@@ -85,7 +85,7 @@ A Mesmeric Fiend was pronounced "savage" as Ronaldson was forced to drop his Str
 
 The enchanted Imp and Hybrid brought the game into a creature standoff but with a Looter in play and after drawing four cards off Deep Analysis the Frenchman looked favorite to draw a breaker first.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a938.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/69/75/697525a022111b4c3091e1dbb1da7b7b97217ee5523d8acbee6d77d07c359312.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ronaldson's Cabal Torturer started to pick through Nassif's smaller guys, starting with the Looter.
 

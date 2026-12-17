@@ -57,7 +57,7 @@ These two players are both from Argentina, and are playing virtually the same go
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gplon03/a856.jpg)
+![](https://i.ormos.uk/fa/a5/faa571a6d00a8664309574ba51a4dce3b56792c5e60a75bafc56fbf88932d056.jpg)
 
 “Let’s roll to see who goes through to the semi-final”, joked Jose, as the dice roll is very important in the mirror match. Diego was the winner and both players made first turn Goblin Sledder, second turn Goblin Piledriver. Diego didn’t attack on his turn 3, instead just making Goblin Sharpshooter. Unfortunately Jose didn’t have any way of killing it, meaning that all of his guys were about to die.
 

@@ -79,7 +79,7 @@ render_recovery:
   - Krosan Tusker
   occurrences: 33
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/959.jpg)
+![](https://i.ormos.uk/8b/2c/8b2c656365ecc562e9f28ca581f49ad20ea20b57027f08c09cb4f28c0a6c4e8a.jpg)
 
 Two giants of Japanese Magic faced each other early today, but it was inevitable. Tsuyoshi Fujita was also in their pod, so there was bound to be some fireworks. At Pro Tour - Boston they played together as www.shop-fireball.com and finished eighth, but today it was every man for himself. The vacant grin of Jun Nobushita, their third wheel, could be seen circling the Feature Match area. He didn't care who won, he just wanted to watch and laugh. 
 
@@ -93,7 +93,7 @@ Ikeda forced the chump blocker and then tapped all his white for Aurification. O
 
 Okamoto 1 - Ikeda 0
 
-![](https://www.wizards.com/sideboard/images/gputs02/960.jpg)
+![](https://i.ormos.uk/a9/da/a9dae1a6f49476461104dcbf6701901e628bc9b4876dd16660414fe32616aa7e.jpg)
 
 Game two started the same way. Okamoto led with Wretched Anurid, and Ikeda answered with a morph. This time, though, Okamoto had a third land, and after hitting for three he made a Nantuko Husk. Again, the Anurid forced it into a race. Ikeda swung back and made Dive Bomber. Okamoto hit back and made a morph. Ikeda returned the favor and made Sparksmith.
 

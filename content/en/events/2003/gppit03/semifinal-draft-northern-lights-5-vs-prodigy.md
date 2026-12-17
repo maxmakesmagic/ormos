@@ -178,7 +178,7 @@ The semifinals of Grand Prix - Pittsburgh featured a matchup between the grizzle
 
 Gindy opened the first back and the draft began.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a940.jpg) ***Onslaught* Pack 1** 
+![](https://i.ormos.uk/87/ab/87ab1e2fd633fa1e2fb5ffe4f0f7437b034d2e541d17cab17df92e67de35deb9.jpg) ***Onslaught* Pack 1** 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Charles Gindy</td>&#10;      <td>&#10;        <a>Barkhide Mauler</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Manny Orellana</td>&#10;      <td>&#10;        <a>Swat</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Justin Schneider</td>&#10;      <td>&#10;        <a>Elvish Warrior</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike Krzywicki</td>&#10;      <td>&#10;        <a>Goblin Sledder</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike Long</td>&#10;      <td>&#10;        <a>Festering Goblin</a>&#10;      </td>&#10;      <td> </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jamie Duguid</td>&#10;      <td>&#10;        <a>Stag Beetle</a>&#10;      </td>&#10;      <td>&#10;        <a>Soulless One</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -224,7 +224,7 @@ This was one of the more contested packs for Northern Lights. Justin rolled his 
 
 When Long opened the pack he was disappointed that there was no pick for him. He dramatically slammed down the Timberwatch while he was laying out the pack to get the attention of a distracted Schneider. Justin snapped to attention and when he saw that was nothing in the pack for Long indicated that he should cut off the Needleshot that would lumber around the table to Duguid otherwise.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a939.jpg) ***Legions* Pack 3** 
+![](https://i.ormos.uk/28/b0/28b00f8f437c41810e0f94180374cd9801a91f07057ac252c5db0f00e3e97ad8.jpg) ***Legions* Pack 3** 
 
 <table>&#10;    <tbody><tr>&#10;      <td>Mike Krzywicki</td>&#10;      <td>&#10;        <a>Goblin Clearcutter</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Justin Schneider</td>&#10;      <td>&#10;        <a>Stonewood Invoker</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Manny Orellana</td>&#10;      <td>&#10;        <a>Skinthinner</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Charles Gindy</td>&#10;      <td>&#10;        <a>Daru Sanctifier</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jamie Duguid</td>&#10;      <td>&#10;        <a>Hollow Specter</a>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike Long</td>&#10;      <td>&#10;        <a>Covert Operative</a>&#10;      </td>&#10;      <td>&#10;        <a>Cresting Craghorn</a>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

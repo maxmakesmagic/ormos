@@ -135,7 +135,7 @@ Two Magic Online superstars faced off in round 10. Nick Eisel AKA “ThatsGameBo
 
 ### Game 1:
 
-![](https://www.wizards.com/sideboard/images/gpla02/940.jpg)
+![](https://i.ormos.uk/52/71/527159b3fdac6b7173d4ea6f939fdf3c4862ce2d81c5a6a126c099eaf568bfdf.jpg)
 
 Eisel came out blazing with turn one Festering Goblin and turn two Wretched Anurid. Hegstad simply laid islands for his first three turns. Eisel cycled Forgotten Cave and attempted a Shephard of Rot, but was met by Hegstad’s cycled Complicate. 
 
@@ -153,7 +153,7 @@ Brian traded a Mistform Dreamer for a Mage's Guile. Nick made no changes.
 
 Nick, playing first mulliganed his first hand and after a lot of deliberation, kept the double cycler, 1 land draw. Hegstad kept his grip.
 
-![](https://www.wizards.com/sideboard/images/gpla02/939.jpg) Eisel did rip the second swamp for turn two and cycled Swat at Hegstad’s end step and again on his main phase. No third land appeared. Hegstad on the other hand started very strong with turn two Sparksmith, turn three Mistform Dreamer. Eisel did draw his third land on turn four, a Bloodstained Mire, and played nothing. Hegstad, wary of Infest or Slice and Dice, played no more creatures but continued attacking Eisel for three. Eisel attempted a Wretched Anurid on the next turn, but it was Discombobulified. Hegstad continued to attack, bringing Eisel to nine and laid a Mistform Wall, with Sparksmith available for 3 if needed. Next attack saw all three creatures attacking, with Eisel expressing scorn for Hegstad making the Wall a Goblin instead of an Albatross. 
+![](https://i.ormos.uk/48/b6/48b6dc0910d22a9d38f56ad3bcac64eaaa958e0dc26e5c27f2a320132a1fd83a.jpg) Eisel did rip the second swamp for turn two and cycled Swat at Hegstad’s end step and again on his main phase. No third land appeared. Hegstad on the other hand started very strong with turn two Sparksmith, turn three Mistform Dreamer. Eisel did draw his third land on turn four, a Bloodstained Mire, and played nothing. Hegstad, wary of Infest or Slice and Dice, played no more creatures but continued attacking Eisel for three. Eisel attempted a Wretched Anurid on the next turn, but it was Discombobulified. Hegstad continued to attack, bringing Eisel to nine and laid a Mistform Wall, with Sparksmith available for 3 if needed. Next attack saw all three creatures attacking, with Eisel expressing scorn for Hegstad making the Wall a Goblin instead of an Albatross. 
 
 Eisel was forced to Infest, but continued to miss land drops. Hegstad continued to lay beats, with Ascending Aven followed by Screaming Seahawk. Nick was staring at all tree Cruel Revivals in his hand and the four lands on the table. Nick slowly untapped, plucked Slice and Dice off the top, and extended the hand.
 

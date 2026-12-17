@@ -53,7 +53,7 @@ archive_source:
   sha256: 6a0153fe8b4d8ab396d141bda816b7c73ea812829e820c6c3f5576d9d6450645
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a867.jpg)
+![](https://i.ormos.uk/32/e2/32e2564a13d04b801d91e06d2e2ac02305ab3b640485d3afaa7a64f955904123.jpg)
 
 Pierre Malherbaud is the Champion of Grand Prix Naples! 296 players arrived at the Cittá della Scienza in Naples, Italy for the last European Grand Prix of the *Odyssey*-*Torment* Limited season. After two days of hard fought competition the local nation was squeezed out completely as four Germans, three Frenchman and one Dutchman took the coveted Top 8 places.
 

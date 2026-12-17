@@ -53,7 +53,7 @@ archive_source:
   sha256: 945a674328dc0d764114cd2d2d05b1713d06522e1f631ccb87678d15c7f16de7
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a589.jpg)
+![](https://i.ormos.uk/52/a4/52a4ac1738824985353fcece4d01d0dc26eeb121d079f3897c6903a3de5dc14b.jpg)
 
 Splitting the prize money is the time-honored tradition on the Pro Tour. Evening out the odds a bit when a single match could mean a difference between getting thousands of dollars or nothing relieves some of the pressure from both players and insures that everyone walks away from the table a winner. Usually the winner of the match pays loser a set amount of cash, or a percentage of the difference between their total winnings. Two players do not have to face off in a tournament in order to have a split. Teammates will occasionally pool their winnings together, or organize the system where teammates who did not make it into the top 64 get a small percentage of their more fortunate comrades' winnings. 
 

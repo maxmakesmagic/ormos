@@ -63,7 +63,7 @@ Ho led with a Forgotten Cave.
 
 Ho followed up with a Bloodstained Mire, earning a “What the hell is going on?” from Shvartsman. He got a mountain and played a Lightning Rift. Shvartsman cycled a Spark Spray, then untapped, cycled another and a Forgotten Cave, getting it out of the way. Ho swampcycled a Twisted Abomination and was done. Shvartsman played a Rift of his own. Ho played a Temple of the False God, needing one more land. Shvartsman set him back with Lay Waste on his swamp.
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a980.jpg)
+![](https://i.ormos.uk/b1/07/b107f2bdbbfddcfd9b10bdbc56e1159c5e10cee29c6efacc41ded3cdf79f77a6.jpg)
 
 Now on just three lands, Ho crossed his fingers and cycled Gempalm Incinerator. It served up a mountain. Shvartsman dropped another Lay Waste. Ho kept ripping lands, though, and the two played opposing Rifts. Finally Ho dropped land number five and busted in with Rorix, moving to dock Shvartsman six life. Shvartsman paused him, and with four untapped mountains sent Shock and a cycled Forgotten Cave to the dragon’s head.
 
@@ -77,7 +77,7 @@ Ho hit for another six and played another Temple. Shvartsman cycled a Lay Waste 
 
 Shvartsman 1 – Ho 1 
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a981.jpg)
+![](https://i.ormos.uk/6c/d2/6cd28dbfd58bcb3a0a6de1f3ee47df761402ea12a5543d987147e787a7891cc7.jpg)
 
 Again there were no plays until turn three, when Shvartsman triumphantly tapped three for Misguided Rage. Ho was visibly dismayed.
 

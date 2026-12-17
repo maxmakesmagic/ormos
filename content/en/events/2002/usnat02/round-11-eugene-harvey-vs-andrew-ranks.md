@@ -53,7 +53,7 @@ archive_source:
   sha256: 2e9fbed62d240497d99a30fabf2888d1c2c75d6b128a196985059f316f3e6ebc
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a802.jpg)
+![](https://i.ormos.uk/b7/54/b754949a1e079d78be4f6bcee7dd7908ec925d02490f0a4e6abccc7ef01f05ca.jpg)
 
 At this time last year, people were asking the same thing about Eugene Harvey that is bound to be asked about Andrew Ranks: "Who is this guy?" Approximately 365 days ago, Eugene Harvey exploded on the competitive Magic scene, grinding into Nationals and taking a spot on the National team. Between then and now, Harvey has proven himself to be one of the game's top players. If Andrew Ranks' performance this weekend is any indication, he may also turn out to be the next big thing. Going into this match, he was 10-0, a feat only matched by Mike Long. A win against Harvey here would give him the biggest undefeated streak in the history of United States Nationals at 11-0. 
 

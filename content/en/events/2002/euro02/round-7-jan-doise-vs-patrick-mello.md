@@ -53,7 +53,7 @@ archive_source:
   sha256: f180759771da840ace8697cf5418276330920ce642812c7efad299537dee31e3
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a908.jpg)
+![](https://i.ormos.uk/58/8f/588ff03eb40399d653e372456edaf76595ed693312313cf35f55ca177e2f6b40.jpg)
 
 As Jan went 2-2 in the first rounds of draft, he decided he might as well draft for fun. He was hoping to draft a cool blue-red deck but plans turned out the wrong way as the players to his right completely cut him off of blue. 
 
@@ -79,7 +79,7 @@ Jan could not respond to the attack of the black creature for the next two turns
 Jan finally found an answer to the Grinder, eliminating it with a Sonic Seizure. This gave him some time to get back in the game. A Cephalid Sage told him otherwise and the Pardic Firecat Jan played disappeared with a Faceless Butcher coming into play.  
  Jan had taken a beating and was low on life as he cast a Wild Dog. In spite of Ember Beast now being able to block, Patrick attacked with his Faceless Butcher and the Sage. Jan took the obvious choice double-blocking Butcher. As both Butcher and Mad Dog died Jan got back his Pardic Firecat. 
 
-![](http://www.wizards.com/sideboard/images/euro02/a907.jpg)
+![](https://i.ormos.uk/bd/5a/bd5a78c4e5315029e865d97ed4ffd0d6cea12473d84540366eb50b1eaeddabee.jpg)
 
 Deep Analysis and Hapless Researcher were Patrick's next spells and Jan seemed to get back in the game casting a Nullmage Advocate. Patrick cast Stupefying Touch and Coral Net on the Advocate. A flashbacked Deep Analysis got Patrick a Morgue Theft returning the Faceless Butcher. Gorilla Titan joined Jan's defenses but then something strange happened. Patrick played Faceless Butcher on a creature of his own rather than on one of Jan's, then cast Aven Fogbringer.
 

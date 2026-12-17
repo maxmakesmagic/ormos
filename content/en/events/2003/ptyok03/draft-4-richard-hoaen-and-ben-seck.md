@@ -98,7 +98,7 @@ render_recovery:
   - Keeneye Aven
   occurrences: 61
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a802.jpg)
+![](https://i.ormos.uk/8e/7b/8e7b7ef454e8f5962750798744e56494466b52797438b6574c93c3ebd150734a.jpg)
 
 The buzz tribe this weekend has been clerics. Unassuming Richard Hoaen rode on the shoulders of Battlefield Medics and Daunting Defenders all day yesterday to a perfect 7-0 record—the only player to do so. He did not draft clerics in the first draft today and went a disappointing 1-3 with a so-so R/G deck. He has vowed to go back to the well one more time.
 
@@ -114,7 +114,7 @@ Ben's deck looked all right at the end of pack one. He still had the potential t
 
 Rich took the maximum amount of time with his first pick from pack two. There was one card that could make his deck—a Gravel Slinger—and a Starstorm, Sparksmith, and a Lavamancer's Skills. He cut the Starstorm and passed two good red cards to Ben. Ben meanwhile had his choice of Shock or Slice and Dice. He took the latter. A second pick Cruel Revival was a pleasant surprise for Haoen. Ben decided to take the Lavamancer's Skills over the Sparksmith—an unpopular decision among the peanut gallery.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a798.jpg)
+![](https://i.ormos.uk/69/cd/69cd06d4d76c975c77a4876c3543adba6975cde4d025246083fc204222779c87.jpg)
 
 The rest of the pack was so-so for Hoaen and he picked up Buzzard, 'Double D', a Dredging and a Profane Prayers or three along the way. Ben was in heaven with no red drafters two players to the left of him and he got a couple of Skirk Commandos and a late Pinpoint Avalanche. Hoaen cut a 13th pick Battering Craghorn from meandering around the table into TBS's pile.
 

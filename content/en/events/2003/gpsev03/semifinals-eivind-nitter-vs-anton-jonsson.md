@@ -73,7 +73,7 @@ render_recovery:
 ---
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a890.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sweden against Norway.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8d/6d/8d6d108ac8d567bc864d99db1289a07231d431c257cf0b3c723056b12d6f07ec.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sweden against Norway.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nitter started things with second turn Goblin Drill Sergeant and a morph while Jonsson played Cloudreach Cavalry. A Gustcloak Harrier helped Anton power up his Cavalry and they started trading blows like madman.
 

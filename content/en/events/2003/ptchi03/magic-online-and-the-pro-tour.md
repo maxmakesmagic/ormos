@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The release of **Magic Online** last year brought with it the requisite predictions of **Magic**'s imminent demise. It also brought a common ground for professionals and amateurs to game against one another. Sign up for a draft and you might find yourself sitting next to Anton Jonsson, Bob Maher, or Rob Dougherty. A lot of pros go on once in a while because they like to game and it's a convenient alternative, but there are others who see it as a way to get in more practice and test for upcoming events. I talked to a few pros that play online often and asked them how much influence **Magic Online** has had on their preparations for this Tour. 
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a863.jpg) **Nick Eisel** 
+![](https://i.ormos.uk/c8/9c/c89ca4dcd4b6a2a0a74cba384e69e261663e0ffafde00f97b7cf0f43f3ad6fcc.jpg) **Nick Eisel** 
 
 You can't really talk about pros and **Magic Online** without talking about Nick Eisel. The top-ranked Limited player online, Eisel has become the poster boy for the new generation of professional **Magic** players. Surprisingly, Eisel downplays his testing on **Magic Online**. He says it's important to keep playing **Magic**, just to keep your skills sharp, but that **Magic Online** is a lesser alternative to getting together with the big shots at CMU-TOGIT.
 
@@ -71,7 +71,7 @@ The Silent Assassin says that how much **Magic Online** he plays depends very mu
 
 Stark has a reputation as a bit of a **Magic Online** fiend. He doesn't deny that he loves to play, and says **Magic Online** is a great way to game. He mostly spends his time playing formats that he needs to test. For instance, to get ready for the Masters Gateway he ran his deck through ten Standard Constructed 8-mans. However, his motivation doesn't come from testing, but gaming. It's just that since he's going to play, he might as well get whatever advantage out of it he can.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a886.jpg) **Tsuyoshi Fujita** 
+![](https://i.ormos.uk/ae/ff/aeff9e26124280391f40c98332b8e39589dff2cd27fe9246e952108e0e7f4c36.jpg) **Tsuyoshi Fujita** 
 
 The ordinarily flamboyant Fujita was not keen to discuss the value of Online testing, having missed Day 2 the day before and been relegated to the money-draft tables. After a little prodding, though, he admitted that he feels the gains to be had from it are minor. He (like many Japanese pros) plays quite a bit, both Constructed and Limited, but doesn't see it as more helpful than paper **Magic**. Mostly, it's just fun.
 

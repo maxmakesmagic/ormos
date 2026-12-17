@@ -553,7 +553,7 @@ Justin opened with Deftblade Elite, and Rob had the perfect answer in Festering 
 
 Meanwhile, Darwin had a great opening, curving out with Deftblade Elite, Silver Knight, and a morph. Zvi had Stonewood Invoker, Wellwisher and a morph, but Darwin put plenty of pressure in the air thanks to Ascending Aven and Gustcloak Harrier. A morph did flip over to reveal Spitting Gourna but it was too late, as Darwin was able to force through enough damage to take the first game.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a925.jpg)
+![](https://i.ormos.uk/dd/46/dd46a7f41be944b2c739cced50d8665364e227471e22560f2ba02bda93463fd6.jpg)
 
 Alex struggled to withstand and nullify Dave's Beasts and was able to bring the game to parity, and put Clutch of Undeath on his Shepard of Rot to get a 4/4. Dave unmorphed Hystrodon, and used Accelerated Mutation to bust through.
 

@@ -73,7 +73,7 @@ render_recovery:
   - Silent Specter
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a876.jpg)
+![](https://i.ormos.uk/e2/da/e2da68e2ecf68188cd1441868a39131f53e4934bdb0fb4082f2b3ff54c4d2590.jpg)
 
 This matchup features Canberra's Tristan Gall and Sydney's Sam Kissajukian – the winner would progressing to the top 8 final. Both players are nervous and a deck check deal of 8 minutes doesn't help. The judges come back and inform Tristan that he has failed to de-sideboard and has received a game loss. A tough way to win the right to go first.
 
@@ -86,7 +86,7 @@ Tristan opens, his red green deck racing out of the blocks with A Goblin Sledder
 Sam thinks he can out-race by enchanting his Glory Seeker with Improvised Armor making it a 4/7. They trade beats as a goblin raider is enhanced by a second Goblin Burrows. Sam continued to push with a Severed Legion, a morph creature, a Nightglove Courier and a Nantuko Husk. .Down to only 5 life, with the 5/2 goblin flier swinging, Sam morphed the healer into play leaving himself at 1 life.  
  With Tristan on 11 life he made his play....
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a874.jpg)
+![](https://i.ormos.uk/1b/6c/1b6c39bc889f5272f5e23ef9aec5aeb7c4a87c18a5e8b7e80cecb6693683ae90.jpg)
 
 He cast a Festering goblin, which Tristan asked to responded to with the Wellwisher putting him on 13 life. He then activated the courier (targeting the husk) and declared an alpha strike, doing 12 points of damage. The Wellwisher responding to the goblin proved to be the game as the goblin swung for lethal next turn.
 

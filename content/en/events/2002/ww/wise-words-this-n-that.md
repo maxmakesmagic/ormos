@@ -238,7 +238,7 @@ render_recovery:
 
 ### CMU
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/902.jpg)
+![](https://i.ormos.uk/bf/08/bf08868c17bb55aa5c21ca83a1c5d49fa0c4ad7cbd06d804a6cf6a1547c39d4c.jpg)
 
 Mike Turian has been one of the top five Limited players on the planet for almost half a decade now and in case anyone had forgotten it, he went out and won himself a Limited Grand Prix not too long ago. Mike has long gotten the credit for his success and for that of others, but it is starting to look like Mike isn't so much the teacher as part of the core.
 
@@ -296,7 +296,7 @@ Basically, I think the idea of getting rid of Extended severs ties with the past
 
 ### Trey Van Cleave
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/822.jpg)
+![](https://i.ormos.uk/a3/b5/a3b50c148ae13b31b2054f57338859e091772ac5513d0639d67711833fc9a75c.jpg)
 
 Just before his disqualification was announced at PT-NO, Trey van Cleave and I sat down and had a talk about his sordid past. I've been pretty hard on Van Cleave, giving him more guff for his indiscretions than most, so I figured I'd give him a chance to fess up. Unfortunately, what I got instead was a series of denials on incidents I know to have happened, leaving me feeling pretty much the same about the Dane from the Ohio Valley.
 

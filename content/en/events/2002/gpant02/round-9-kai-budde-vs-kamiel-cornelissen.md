@@ -53,7 +53,7 @@ archive_source:
   sha256: 7d83c16ff5109f387a56a6db9e6d6f672a81ff6b25671cbb75e25e5be9c92219
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a927.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Kamiel Cornelissen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/02/83/02832ac0b1caa461b37d3a864485a4ba775683f6bc85119c37a8e5dcd3001617.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Kamiel Cornelissen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This promised to be a real clash of the titans. Kai Budde is the five times Pro Tour winning, five times Grand Prix winning German Juggernaut. His opponent, Kamiel Cornelissen, is one of the few players who can consider themselves a serious contender for his crown. The Dutchman managed back-to-back second place finishes at Pro Tour Chicago and Pro Tour Los Angeles but only recently managed his first title at Grand Prix Heidelburg.
 

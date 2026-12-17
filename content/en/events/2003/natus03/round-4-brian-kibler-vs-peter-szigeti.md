@@ -88,7 +88,7 @@ render_recovery:
   - Shade's Breath
   occurrences: 35
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a900.jpg)
+![](https://i.ormos.uk/12/17/1217517c63d16deae9a0299ac848beb0e9796f9ccbd309ea129bbe563968b601.jpg)
 
 You might remember Peter "PTR" Szigeti as "that jerk" or "the guy in the pimp coat at last year's Nationals". Going into this year's event he promised his wardrobe would feature something even better. Not more outrageous, that might not be possible, but better. He didn't disappoint. Having smashed the Southern California Regionals with Elves, he came into the room today with his plaque on a chain around his neck. It was truly something to behold.
 
@@ -110,7 +110,7 @@ Finally Szigeti found a real threat: Corpse Harvester. Kibler heedlessly swung i
 
 "Ooh, my Dirge is awesome!" – Peter Szigeti
 
-![](http://www.wizards.com/sideboard/images/natus03/a898.jpg)
+![](https://i.ormos.uk/9a/83/9a8372517739eb2eace6a95da6fc88dd128872b31c9bb51b9f37c018e5786ca3.jpg)
 
 Kibler decided to bash through, suiting up his Husk with Clutch of Undeath to hit for five. Szigeti fell to nine. He hit back for three with his Templar, then dropped Goblin Turncoat, Reaped the Graves for Goo and Polluter, and played his Goo. His attention was momentarily caught by his nameplate.
 
@@ -136,7 +136,7 @@ Kibler spent his fifth turn on a discounted Aphetto Vulture. Szigeti gamely ramm
 
 "You're gonna love this." – Brian Kibler
 
-![](http://www.wizards.com/sideboard/images/natus03/a899.jpg)
+![](https://i.ormos.uk/6d/0d/6d0d64cfd58cabe2d6aa1aa3e35ca8cb72d9e289f8a7de95d60ccf57e7b46559.jpg)
 
 Kibler untapped and put Crown of Awe on his Warchief.
 

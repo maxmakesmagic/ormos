@@ -88,7 +88,7 @@ render_recovery:
   - Psionic Gift
   occurrences: 84
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a913.jpg)
+![](https://i.ormos.uk/77/f0/77f0ea7873dd836804b59a398ae8e0f96534de97ecfdefcbbbb44ac42d92cf3f.jpg)
 
 Two relatively unknown players were at the top of the standings, both playing blue/green. The winner would certainly have a good chance at the Top 8 today. Adam Prosak's best tournament finish so far has been top 8 at the Ohio Regional's and 22nd at Nationals, and while Josh Shroll learned the game a while ago, he has only been playing competitively for six months. 
 
@@ -98,7 +98,7 @@ In the blue/green vs. blue/green matchup, if one player gets Wonder and the othe
 
 Josh played his first basic land, a forest, Aether Burst the Wurm, and attacked. 11 to 15 life points in Josh's favor. Josh also made a Basking Rootwalla. On Adam's turn was forced to hard cast Wonder, having no way to pitch it into the grave, and Josh had yet another Aether Burst. It looked like Josh would be able to win this race now. Josh attacked and on Adam's turn he hard cast Wonder yet again, and then made another Wurm token from the graveyard.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a916.jpg)
+![](https://i.ormos.uk/81/48/81483221512d3a287df5cbce737a0afaf7523174ecdb05974913f71d1c499e4a.jpg)
 
 The next turn would be the critical turn. Josh attacked with Aquamoeba and Basking Rootwalla. Adam blocked the Basking Rootwalla with Wonder. Josh flipped the power and toughness of the Aquamoeba by pitching a Arrogant Wurm with madness. After this attack the life score would be 13-4 and the only way for Adam to possibly win would be to somehow get his Wonder to die. Josh pumped his Basking Rootwalla before damage to save it. If only he had assigned 1 damage to Wonder, then pumped the Basking Rootwalla after damage leaving Wonder alive and not in the graveyard, he could have kept nearly all of Adam's men on the ground.
 
@@ -110,7 +110,7 @@ Game 2 was brutal. Let me tell you Josh's game: Turn 2 Aquameoba. Turn 3 madness
 
 1-1
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a917.jpg)
+![](https://i.ormos.uk/7e/56/7e563028c96ccb62e5d2d78e4cc1c620c1cb2bcbd78e8e17c8c65736f294c78f.jpg)
 
 "I like Cephalid Coliseum, Cephalid Coliseum better," Adam said.
 

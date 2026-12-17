@@ -73,7 +73,7 @@ render_recovery:
   - Afflict
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a877.jpg)
+![](https://i.ormos.uk/30/c5/30c560f98b5948dea734be13ac4d275a05dc73f92c7e8eccca17632a1dfb232e.jpg)
 
 Pierre Malherbaud is the two-time French National Champion and no stranger to Grand Prix Top 8's. He made the quarterfinals of Grand Prix-London 2001. Patrick Mello is part of the same international super-team Godzilla that Kai Budde belongs to and is on a bit of a purple patch at the moment after finishing runner-up in Grand Prix-Lisbon and reaching the Top 8 of Grand Prix-Heidelberg.
 
@@ -101,7 +101,7 @@ Malherbaud 1-0 Mello
 
 Mello had awful luck in the second game. He mulliganed his first hand and then drew six Swamps. He had to mulligan this and then went down to five cards.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a875.jpg)
+![](https://i.ormos.uk/24/3b/243bdf810821ff8862b7deaef39ba8079e92d7726b96632f90fa7dc3f71bc783.jpg)
 
 Malherbaud had a good curve again as a turn 3 Torturer followed a turn 2 Crypt Creeper. The hapless German was beginning to feel tortured himself as his deck refused to cough up a third swamp.
 

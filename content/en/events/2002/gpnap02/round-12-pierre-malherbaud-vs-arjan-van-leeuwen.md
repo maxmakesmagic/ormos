@@ -94,7 +94,7 @@ render_recovery:
   - Shadowmage Infiltrator
   occurrences: 58
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a902.jpg)
+![](https://i.ormos.uk/91/51/9151ae7ee4e73d53ea2fb54e86c8cdc1c5604fb59ddccc5b8a3e45ce88a209f5.jpg)
 
 Pierre Malherbaud has twice been French National Champion and recently made top 8 at Grand Prix-London. Van Leeuwen is yet another of the good players that seem to be coming out of the Netherlands at the moment and has been enjoying a good run of form in the current Grand Prix season with a Top 8 appearance at Grand Prix-Antwerp to his credit
 
@@ -120,7 +120,7 @@ Malherbaud chose to go first again and this time had a much better start with a 
 
 An Ember Beast came out to give the remaining Squirrel company but van Leeuwen threatened to break up that relationship pretty quickly when he brought a Cabal Torturer onto the table.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a907.jpg)
+![](https://i.ormos.uk/71/10/71105b3cef6ffae8cb39b3e6bb38b22ed1307b3e3a969f944507c29754c921c5.jpg)
 
 Malherbaud thought for a long time before throwing a Blazing Salvo out in its direction. Van Leeuwen chose to take five damage instead. A result that was very good for Malherbaud as he also had a Crackling Club to brain the annoying Minion and in came the Squirrel with Beast in tow for four damage.
 
@@ -144,7 +144,7 @@ The hasty Firecat got double-teamed by Whelp and Gravedigger.
 
 Van Leeuwen dropped a Coral Net on the Elephant and brought in a Zombie Assassin. Malherbaud decided the Elephant wasn't good enough for the upkeep of a Masticore and sacrificed it in his upkeep. He thought for a while and played nothing in his turn.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a901.jpg)
+![](https://i.ormos.uk/7d/a8/7da83685ddae027f91251c1ced27496be3909fd57726f6f55e243faf01a2978e.jpg)
 
 Van Leeuwen brought in an Escape Artist to start nibbling at Malherbaud's life total. Malherbaud brought in an Ember Beast so van Leeuwen started on the Squirrels, Afflicting one.
 

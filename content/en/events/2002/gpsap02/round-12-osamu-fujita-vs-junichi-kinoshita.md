@@ -53,7 +53,7 @@ archive_source:
   sha256: a2be4aecdb4e0d102520025b2ddb77e43a56ce77b8c49ee192205703856a4954
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a951.jpg)
+![](https://i.ormos.uk/48/ee/48ee3a636e8c8bdce932f5e66c8125fd305e956187ba4fd1bfb474c8656110ed.jpg)
 
 Osamu Fujita's glower is a familiar one. He's best known for grimacing at cards during team competitions, but this weekend he's been frowning in singles competition. His opponent, Junichi Kinoshita, is a solid player from Osaka who has yet to earn himself a star finish.
 
@@ -69,7 +69,7 @@ Kinoshita dropped Mongrel. Fujita wrecked him with Mind Sludge and Mutilate. He 
 
 Kinoshita 1 - Fujita 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a952.jpg)
+![](https://i.ormos.uk/b8/b7/b8b7f43c59e87050f6f29a70c221eeaa080861d94e80cc3964c62326ce6b5658.jpg)
 
 Kinoshita had a slow start for the second game, with no pressure on the board after turn two. A Rootwalla showed up late to the party, but was joined by Standstill. Fujita refused to wait, Tutoring up Mirari. Kinoshita drew three and then threw down Wild Mongrel, Studying away Phantom Centaur and land.
 

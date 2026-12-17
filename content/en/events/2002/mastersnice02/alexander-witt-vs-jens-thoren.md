@@ -53,7 +53,7 @@ archive_source:
   sha256: 66935bd79e055518d75807b687c969a1f6fecadde69044b999b6ca86659fc2d2
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a859.jpg)
+![](https://i.ormos.uk/c3/aa/c3aaa24eac2266673981fb00b2505c9dc2a8665ce72334b0f640053882edcf15.jpg)
 
 While the staff finished setting up the Masters area the took the time to discuss the match up and their first day at the Pro Tour. Thoren, also known as Jens "Broken" Thoren is one of the best Europeans players around, with a rapidly increasing resume and a stellar reputation. Yesterday he played the incredibly long match against Chris Benafel.
 
@@ -95,7 +95,7 @@ The arrival of Thoren´s support crew worked some evil voodoo on Witt´s deck fo
 
 Tired of all this one-sided action Witt used Brainstorm and Flooded Plains to get rid of some useless cards before dropping Quirion Dryad. Since Thoren didn´t seem interested in stopping him he got into card drawing mode with Gush and Sleight of Hand.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a862.jpg)
+![](https://i.ormos.uk/0b/c3/0bc30fd4c0110e88f7dafbf4296a36249e6835529140bd02b280dccb8a6678d9.jpg)
 
 On the following turn he played another Sleight before attacking for four. On the end step Thoren fetched out Accumulated Knowledge with Intuition. He casted the third one and then used Merchant Scroll to fetch out the fourth.
 
@@ -111,7 +111,7 @@ Still the best he felt brave enough to try was a fully charged Werebear. The fir
 
 Things were looking very grim for the Dutch side as the Superman tag team promised a swift end to this game. Witt tried to fight back with Mystic Enforcer but Thoren had Counterspell to stop it.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a860.jpg)
+![](https://i.ormos.uk/ad/cd/adcdd4636a2c6c78ce781446bca55f0e5fe0699eca0d30004eb45a3c80745946.jpg)
 
 Despite Witt´s best efforts his two creatures were no match for the Morphlings. He even added a second Werebear to his army but Jens Thoren slowly and carefully mastered his Morphlings into victory.
 

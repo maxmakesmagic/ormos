@@ -198,7 +198,7 @@ render_recovery:
 ---
 If Illuminati is at an event, odds are they will make their presence known in a big way. So far, they've won a Grand Prix, come in second at another, and made a Pro Tour Top 4. With this kind of experience, everyone on the team knows exactly what to do when the sealed decks are handed out. With a 1-1 record, they're hoping the rest of the day will be a mere formality to an appearance tomorrow and another chance for a top finish.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a945.jpg)
+![](https://i.ormos.uk/33/28/3328e6aeece2e822602eed271460458ffc4be5999cd4f458ecee827e8a4d7326.jpg)
 
 As soon as the cards were opened, everyone's eyes lit up at Akroma, Angel of Wrath. The **Onslaught** cards provided another bomb in the form of Gustcloak Savior, in addition to a pair of Crowd Favorites, to give the white even more game breakers. Justin took the white cards and started to sort them, while Zvi took the green and Alex took the black. Now it was time to try to figure out the support colors. Alex pointed out that they had Riptide Shapeshifter to go with white and Akroma. Justin made an interesting choice, pointing out green-white as a possible build, since the deck could use Wirewood Elf and Wirewood Channeler to accelerate into the white game-breaking bombs, but that idea was shot down. The red had its share of impressive cards such as Siege-Gang Commander, Shock, Sparksmith, Pinpoint Avalanche, and Chain of Plasma, and it got paired with the green. Right away, Zvi noticed that the red-green deck needed more focus -- it couldn't run the Beasts, Elves, and Goblins strategy all at once and maximize the effectiveness of cards like Timberwatch Elf, Wirewood Channeler, Canopy Crawler, and Wirewood Savage. 
 

@@ -57,7 +57,7 @@ Both of these players were eager to get the decks they wanted. Davis bid aggress
 
 Davis mulliganed in the first game, and kept a painful two-lander. Ostrovich led with Disruptive Pitmage, and Davis had to take four from Tarnished Citadel and Grand Coliseum to Counterspell it. Ostrovich followed up with Possessed Aven.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/ostrovichdavis1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aostrovichdavis1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/22/b5/22b57280f179679beb0276c95c0dd7950ea2abbfb0797440b8c3b5d4421a34bb.jpg">&#10;            <img src="https://i.ormos.uk/5b/4f/5b4f90f2638b4d8126821fd0d2ebc4ef880ef6a49dad5166a096c74abf96f412.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 All Davis wanted was a land, preferably one that didn't sting. Phantom Warrior added to the beats. It didn't take long for Davis to pack them up.
 
@@ -71,7 +71,7 @@ Ostrovich again got a curvaceous start of Disruptive Pitmage, Phantom Warrior an
 
 He tapped four and then played a Dragon Lair, busting out the Empress. Ostrovich's whole board went back to his hand. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/ostrovichdavis2.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/aostrovichdavis2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/c5/c9/c5c93dedc12b8f660f34c5da146fe01d922cb39667e864a0017a0af603a1bd44.jpg">&#10;            <img src="https://i.ormos.uk/32/d6/32d63ec8aa236184c353ab7a2bf3e01c3157fa5b4270865266dfbcbaec42c290.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Cunning Wish got Dromar's Charm, and then Davis got the beats going with Crosis, the Purger. Another bug reared its head here, with Llawan preventing Ostrovich from playing his blue morph creatures face-down. Fortunately, it had no effect on the game-state as Davis smashed in, stripped Ostrovich's hand, and then untapped and killed him.
 

@@ -99,7 +99,7 @@ render_recovery:
 ---
 "Hurry up and win, Osyp! I'm hungry," shouted Patrick Sullivan. "Whatever you do just play fast—don't think just play!"
 
-![](http://www.wizards.com/sideboard/images/ptven03/a818.jpg)
+![](https://i.ormos.uk/29/de/29debf555da93b8388d19a2d07f7ff559a5a718e2533aca68dcc9ad1c2384d9c.jpg)
 
 "Sounds good to me," Diego said under his breath.
 
@@ -121,7 +121,7 @@ If Osyp felt any of the pressure of being down a game in what is essentially an 
 
 Diego's turn two Lightning Rift made Osyp's life difficult while he cycled deep into his deck—including two Akroma's Vengeance. Diego—who had mulliganed his initial seven—stalled for a few turns on lands while Osyp went right to six lands and Exalted Angel. Diego found lands—including a Contested Cliffs—and played a Tephraderm. Osyp played another Angel and swung in with the first one.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a817.jpg)
+![](https://i.ormos.uk/f8/54/f85459685c39bbff05352d4886b525bf01d270f6ad73330e58b9c0b0cf2676cd.jpg)
 
 Diego cracked back with his 'Derm and used Cliffs to kill an Angel. Osyp kept the pressure on and played a Jareth, Leonine Titan with a white mana up. The Tephraderm could still kill it in response with only one white and it got to swing in for another attack before sniping the other Angel out of the sky—sending Osyp up to 22 in the process.
 

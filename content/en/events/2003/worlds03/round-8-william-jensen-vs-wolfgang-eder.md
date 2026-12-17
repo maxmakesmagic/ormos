@@ -255,7 +255,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a826.jpg)
+![](https://i.ormos.uk/9a/55/9a5535e563dd87ec04df6cdc5d178aa3684ee9335acf6711545e662223c81d82.jpg)
 
 William Jensen is considered one of the elite drafters in the world. Ask any Pro to make a short list of the drafters they would want by their side for a team draft and William Jensen is likely to be the most common selection.
 
@@ -287,7 +287,7 @@ Eder played the Smokespew but Jensen had a Shock and got in for three and played
 
 Eder regrouped with a Polluter—if he could get out ahead of Huey he had the Decree in hand—and Jensen frustrated him with Elvish Aberration. Jensen chose not to block and Eder added a grey Embalmed Brawler to the board. The elf mutant got in for four and a Treespring Lorian was assigned to watch the gate.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a825.jpg)
+![](https://i.ormos.uk/81/59/8159af18da6a1884c7a5e3006bfa6406aa930b9d7442995cef2b155b7a09f9df.jpg)
 
 Magma Sliver and Severed Legion came down around a null turn from Huey. Jensen played a Wirewood Symbiote and was able to attack with the mutant then bounced and replays it. 
 

@@ -77,7 +77,7 @@ render_recovery:
   - Cruel Revival
   occurrences: 40
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a377.jpg)
+![](https://i.ormos.uk/28/dc/28dc130aff9cffea57a5be6ec58f9c29c5044c3a64f4b6ee5272e328619344c9.jpg)
 
 Last year at Osaka, this was the final match. The previous year's Finalists, Panzer Hunters stared down the recently-crowned Pro Tour Champions Phoenix Foundation. The win cemented the Foundation's place as the kings of the Team Limited. Boston kicked off the next season, and Budde, Baberowski and Blume were still undefeated in sanctioned matches. Now it's just assumed they'll take this title too. Panzer Hunters are not about to go quietly.
 
@@ -89,7 +89,7 @@ Itaru Ishida meanwhile was matching pace with Marco Blume. Though Master of the 
 
 Andou had managed to stop Budde's beats with Gempalm Avenger enchanted with Improvised Armor. Budde needed to regroup his forces, and that gave Andou the opportunity to start laying some defenses of his own. The game stalemated. Not so between Momose and Baberowski. Baberowski was stuck on three land, and Momose was punishing him for it. Chain of Plasma removed his first morph, and then Skirk Marauder answered the next. Skirk Outrider was joined by Branchsnap Lorian. Momose didn't even need the Threaten he had in his hand. It was a massacre.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a378.jpg)
+![](https://i.ormos.uk/cf/65/cf65f26e4cd09c6a8bdeb72a7de1323eea5af4f814e0fe963b65a25fbf3eb17d.jpg)
 
 Ishida wasn't looking much better in Game 2 against Blume. He had been forced down to four cards by a series of landless hands. He almost made a game of it, but Blume was on the board with morph and Skirk Outrider before Ishida hit three land for a morph. Ridgetop Raptor powered up the Outrider, and the morphs traded. Crown of Suspicion took down the Raptor, but Blume was ready with Mistform Seaswift, so the Outrider was still large and in charge. Ishida turned his attentions to Game 3.
 

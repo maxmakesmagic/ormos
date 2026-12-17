@@ -94,7 +94,7 @@ render_recovery:
   - Sylvan Safekeeper
   occurrences: 79
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a964.jpg)
+![](https://i.ormos.uk/5c/18/5c18b630100ea034d31126c06d6dbb3c8257e4cf5210387ff031781ccff2268d.jpg)
 
 Katsuhiro "Silver Age Flash" Mori may have finally met his nemesis in fellow Worlds 2002 competitor Kentaro Yuasa. Where Mori's pace of play is blinding, Yuasa has an almost glacial deliberation of action. Will forcing Mori to take his time throw him off his game?
 
@@ -108,7 +108,7 @@ Mori pitched a Glory of his own as well as a second Centaur to his Mongrel, turn
 
 Mori 1 - Yuasa 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a963.jpg)
+![](https://i.ormos.uk/e7/a2/e7a2d9ab4cda3e02603c73c79890d93a24d1c506e35e662971a1934b9c436ccb.jpg)
 
 Yuasa opened Game 2 with a pair of Beloved Chaplains, blunting Mori's initial Rootwalla. They soon became a trio, and things were looking dire indeed for the former Rookie of the Year. He made a Phantom Centaur and handed it back. When Yuasa dropped Patrol Hound and not Divine Sacrament, a glimmer of hope flickered.
 

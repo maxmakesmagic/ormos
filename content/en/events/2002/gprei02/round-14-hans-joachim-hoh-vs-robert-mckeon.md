@@ -80,7 +80,7 @@ render_recovery:
   - Parallax Wave
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gprei02/a898.jpg)
+![](https://i.ormos.uk/cc/b8/ccb81a63470e987fa82f057a4e63e0d7e68971c799160b334e1a53de08eb8477.jpg)
 
 Hans-Joachim Höh is a German player with a previous best of a 32nd finish at GP Antwerp. He's also been on the tour a couple of times without much success. Rob McKeon is an experienced Irish player who's played on the tour a lot but without finding much success. With 31 pts each both are just two wins away from the top 8.
 
@@ -94,7 +94,7 @@ McKeon cast Living Wish for a City of Brass then tried to cast Cabal Therapy, fo
 
 "Maybe I should have looked at the new set" – McKeon.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a900.jpg)
+![](https://i.ormos.uk/f2/b7/f2b7a64a466a5ec02890721734cc96a9a57fea831a86e4d2d47fd09841a5bfb1.jpg)
 
 A bit fazed McKeon cast Cloud of Fairies to try and soak up the extra mana but tapped too many and mana-burned anyway.
 
@@ -108,7 +108,7 @@ McKeon went first and had to mulligan. He managed a quick turn 1 Birds of Paradi
 
 Höh opened with a Ramosian Sergeant and then a Seal of Cleansing to make things awkward for the Irishman. A Whipcorder was added to the assault.
 
-![](http://www.wizards.com/sideboard/images/gprei02/a899.jpg)
+![](https://i.ormos.uk/7a/db/7adb263d9f1827856cc59928520b819dd7bdb5dd1243cd6e4410a6fc1fcb24fc.jpg)
 
 McKeon Intuitioned end of turn, fetching a Cavern Harpy. He then complicated things for the German by casting a Pernicious Deed.
 

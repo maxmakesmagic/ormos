@@ -53,7 +53,7 @@ archive_source:
   sha256: 12dc8db6ff7b7d3f9eaeef8b56207389bdf48ed09e0fc1933be7b4e3fac83b01
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a973.jpg)
+![](https://i.ormos.uk/bb/93/bb930d1abc5242ffe803715a562acef7a3ccc06e98ec652b2748c7d9629c7024.jpg)
 
 Two-time Grand Prix Finalist Masahiko Morita finally earned his stripes at Grand Prix - Nagoya, taking the day with his teammates Katsuhiro "Fidget" Mori and Masashiro Kuroda. He's on a tear today and looking to extend his streak. He's running blue-green Quiet Speculation, and doing quite well for himself. His opponent, Tomohide Sasagawa is a less well-known player, looking for that breakout performance. Sasagawa is with blue-green Threshold.
 
@@ -65,7 +65,7 @@ That was Morita's cue to win. He Analyzed and smashed with his team. With four c
 
 Morita 1 - Sasagawa 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a974.jpg)
+![](https://i.ormos.uk/4e/bf/4ebf896c2475e39e40551dc49d56733a66ef6b39c7af6ef095e3e5fd268bb861.jpg)
 
 Morita opened Game 2 with Careful Study, pitching Moment's Peace and island. Sasagawa played Werebear. Morita matched him. Sasagawa made Rootwalla and passed it back. Morita Studied again, this time sending Wonder and Forest to the graveyard. He attacked and made a Sylvan Safekeeper. Aether Burst bounced the bear at end of turn.
 

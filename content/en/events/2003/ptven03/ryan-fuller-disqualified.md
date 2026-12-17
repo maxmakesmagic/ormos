@@ -47,7 +47,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptven03/a974.jpg)
+![](https://i.ormos.uk/6e/03/6e03e8e04610c8ea0454b8f7b127027874dc0468b7ef6d72378eac4895b732e9.jpg)
 
 Ryan Fuller has been disqualified from Pro Tour – Venice. Fresh off his year long ban for various infractions, Fuller came back to the game as eager as ever, posting a Day 2 finish at Grand Prix – Boston before returning to the Tour at Venice. 
 

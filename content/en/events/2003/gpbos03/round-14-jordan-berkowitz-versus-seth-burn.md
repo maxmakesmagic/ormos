@@ -71,7 +71,7 @@ render_recovery:
   - Aphetto Dredging
   occurrences: 19
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a916.jpg)
+![](https://i.ormos.uk/78/97/7897d9df1f3257f130baf53b5a9910d4df817e6f8913e245340fb14515d9c7f2.jpg)
 
 Jordan Berkowitz is a Philadelphia area student who has been making a huge splash on the Magic scene as of late. Having qualified for all five Pro Tours this season, Jordan is looking to earn his first major Top 8. The pro points would go a long way toward getting him on the train, as well.
 
@@ -83,7 +83,7 @@ Both players were very serious, contrasting with the relaxed attitude of the mat
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a917.jpg)
+![](https://i.ormos.uk/8e/1a/8e1ab39b9ca8e1ef23c7c6ee4af62f23221f370f1652a9d65e5a12994ce497ad.jpg)
 
 Seth won the die roll and chose to play. Jordan was forced to mulligan to six cards, but found that hand acceptable. Seth led with a turn two Skinthinner, forsaking the option to kill a creature for early damage. This was followed up with a turn three morph.
 
@@ -97,7 +97,7 @@ Burn – 1, Berkowitz – 0
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a920.jpg)
+![](https://i.ormos.uk/72/e1/72e1f519f3eb0da9d23eecd64d8306139efe111a294080c29c5ee1951d105cdc.jpg)
 
 Jordan again chose to play first, and neither chose to take a mulligan. Burn led off with a turn one Deftblade Elite turn two Catapult Squad, and turn three morph. Jordan, however, did nothing until turn four when he cast Death Match. At this point, all rules of normal Magic went out the window and chaos took over. 
 

@@ -90,7 +90,7 @@ render_recovery:
   - Glarecaster
   occurrences: 81
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a715.jpg)
+![](https://i.ormos.uk/4f/03/4f03ba13502061cdd81130b0cfa1005314b760eabe21797ffafd09970849381b.jpg)
 
 After years of coming to the Pro Tour, Ben Seck is finally playing on a Sunday. In fact, despite being a two-time Grand Prix champion and a true veteran, up until this tournament Seck had never won a cent on the Pro Tour. Ikeda is in a similar situation in the sense that he is also a veteran of the Pro Tour who is finally getting his moment in the spotlight. 
 
@@ -118,7 +118,7 @@ Seck- "It's not quite the same thing, it's like if I called you Finnish or somet
 
 Seck- "See!"
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a719.jpg)
+![](https://i.ormos.uk/9e/bf/9ebf05920b8a60509a9e5b98fabb3ed67b600f1a9e7119c942fe9ce7c5796f38.jpg)
 
 Seck played Cabal Archon, Ikeda summoned Hollow Specter, and Seck came back with a great answer in Windborn Muse.
 
@@ -144,7 +144,7 @@ Ikeda opened with Battlefield Medic, and Seck played Starlight Invoker. Ikeda ha
 
 Ikeda's Gustcloak Harrier provided a way to stop the Soulgazer beats thanks to Battlefield Medic, but Profane Prayers after a block and activation eliminated the Medic form the equation. Ikeda played his own Akroma's Devoted, and Seck flipped over his morph on end step to reveal Daru Healer. He attacked, and played an eighth land, making Starlight Invoker ready to start gaining life. Just when things seemed to be at their worst, Ikeda used Endemic Plague to wipe all the Clerics off the board, leaving Seck with zero creatures on the board and Ikeda with White Knight and the Harrier. They attacked for four, and Seck played Cabal Archon, which died right away to Misery Charm (it was sacrificed in response).
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a718.jpg)
+![](https://i.ormos.uk/16/d1/16d19fe082c2e2d462ad51ab239a1d2e2e8bec412d84249d2636add482f984f0.jpg)
 
 Ikeda played a key Whipcorder, stopping any chance of a comeback. Endemic Plague had been far too devastating, and Ikeda set it up perfectly. Seck found an answer to Whipcorder when it was likely too late, targeting it with Profane Prayers (with two Clerics out). Ikeda had the answer and removed one of them with Cruel Revival in response to force a fifth and final game.
 

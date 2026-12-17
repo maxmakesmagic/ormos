@@ -109,7 +109,7 @@ render_recovery:
   - Fiery Temper
   occurrences: 100
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a950.jpg)
+![](https://i.ormos.uk/12/7c/127c2e08fce36b35c366ae9783ea50ff75808cde121f8b95eb12d61ee8aac6d4.jpg)
 
 The Phoenix Foundation is probably the odds-on favorite to win this event. After all they are the reigning Pro Tour: New York and Master series winners in this format. Plus, their B player is the only player to ever win a Pro Tour, a Grand Prix, a Masters series, World Championships, and an Invitational! Add to that THREE Player of the Year titles and countless Top 8 performances and you can only come up with one sum...Kai Budde.
 
@@ -150,7 +150,7 @@ Things were also looking bad for Marco Blume. His opponent had been beating him 
 
 Kyle was leading off this game and both players kept their initial seven—although Kai's only contained one land. Neither player played anything but Islands for the first three turns. On the fourth turn, Kyle tried an Aven Fisher but Kai Syncopated it. Kai missed his fourth land drop in the bottom half of the turn and passed it back to Kyle.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a949.jpg)
+![](https://i.ormos.uk/d4/f5/d4f59df6383da33c9639bd5e55080066578e0c41023f0b26e95777dfa3dd4a9e.jpg)
 
 Kyle kept playing lands and made an Aven Windreader. Kai finally found a Swamp but cast two blue spells: Lost in Thought on the Windreader and a Thought Eater. A Cloudchaser Eagle removed the annoying enchantment and the Windreader drew first blood. Kai stalled on four land this time and made a Dusk Imp. He knew a land was coming next turn though, when Kyle's Windreader revealed and Island on top during EOT.
 
@@ -180,7 +180,7 @@ Kai elected to draw in Game 3 and both players kept their opening seven. The par
 
 Kyle's hand must have been land heavy because he started discarding land to pump his Aquadog and played a Hallowed Healer. Kai played an Inkshrouder and passed the turn.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a948.jpg)
+![](https://i.ormos.uk/69/b9/69b9c7b590cc822d284b66fd2224257c1e240843fd4f0ca589fa0705399365d6.jpg)
 
 Kyle continued to discard land to pump the Aquamoeba and took Kai to 14. Kyle's hand was dwindling and Kai played a Whispering Shade. 
 

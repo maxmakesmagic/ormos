@@ -143,7 +143,7 @@ render_recovery:
   - Unhinge
   occurrences: 129
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a862.jpg)
+![](https://i.ormos.uk/7f/cb/7fcb3d76b29b85c0df530a43a7060a473af8d6a6e0d715a981366b4a969fd9e7.jpg)
 
 The unfortunate truth is that every round, **someone** has to play Kai Budde. This round that someone was Øyvind Ødegaard of Norway, who last year helped his National Team to the finals, where they were defeated by the United States. This year he's on a tear to repeat that performance, alongside teammates Bjorn Jocumsen and Thomas Johansen. German National Champion Budde said that he expects to run into Ødegaard during the Team Rochester portion of the event.
 
@@ -163,7 +163,7 @@ And really, no one turns down Kai Budde, not even inanimate stacks of cards. He 
 
 Budde 1 - Ødegaard 0
 
-![](http://www.wizards.com/sideboard/images/worlds02/a872.jpg)
+![](https://i.ormos.uk/84/f5/84f5e25dd7b2f9e4611a6771b7481b7ada0f9893aded14d03442c2917fa31ba0.jpg)
 
 Ødegaard was happy to get to draw in Game 2, with his manabase even worse than Budde's. Both managed to have three colors of mana on turn three. This time Ødegaard opened with Benevolent Bodyguard.
 
@@ -183,7 +183,7 @@ Trained Pronghorn showed up for Ødegaard, whose beats had Budde at ten. Militan
 
 Empty-handed, Budde had plucked Psionic Gift. He put it on his Scalpelexis and offed the Organ Grinder that was threatening to kill him in three turns. The Fatigue took care of the Monk, and an attack left Budde at four.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a863.jpg)
+![](https://i.ormos.uk/7b/0c/7b0c6ddc554c0b547aaab15d0ec8c950c13a5cce06b96029f4de0894949e0fd1.jpg)
 
 Budde continued to rip, this time a second Monk. Ødegaard had Ray of Distortion to stop the Gift, but it didn't seem like enough. His best cards were being stolen by the Scalpelexis.
 

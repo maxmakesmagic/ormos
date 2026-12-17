@@ -99,7 +99,7 @@ render_recovery:
   - Chatter of the Squirrel
   occurrences: 117
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a960.jpg)
+![](https://i.ormos.uk/3b/60/3b60a2742dbb05d1e4ed560711f32160f56641fbd5e09c3467afd3f3b5476b40.jpg)
 
 This was a rematch of the GP Kuala Lumpur 2000 quarterfinals, in which two local favourites played each other. Back then, Ti Shen won and made it to the finals. Not to be outdone, Wei Ren has trained hard and has found success as a current member of this year's Australian national team. Both are fighting to 3-0 the table.
 
@@ -116,7 +116,7 @@ Wei Ren brought the first creature into play, a Phantom Whelp. With cheap burn i
 Tham: "This is CounterBurn"  
  Khoo: "This is CounterWhelp"
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a961.jpg)
+![](https://i.ormos.uk/4e/f3/4ef35b1ab3cdbe854c715c8df70fb8645c889a9b55db6127427620c0a32550f2.jpg)
 
 The Whelp did six damage before Tham had enough and Firebolted the Whelp. He then cast Acorn Harvest. Khoo called up an Aquamoeba to defend. When the squirrels attacked, Ti Shen flashed back the Firebolt to clear Wei Ren's board. He flashed back the Acorn Harvest and passed. Wei Ren answered with Hydromorph Guardian. Ti Shen was content to play another Acorn Harvest from his hand and wait for backup. On Khoo's turn he decided it would not do to have too many squirrel tokens in play and he used Firebolt and a flashed back Engulfing Flames to take away two more tokens. The Guardian came in, and Ti Shen chose not to block. He could start going on the offensive with the little army of squirrels he was building up. The Guardian brought him to nine.
 
@@ -133,7 +133,7 @@ Tham mulliganed and got back a much slower hand. Wei Ren did not have any Island
 
 Tham did not have any plays for the first three turns. Wei Ren got his Island on his third draw and made a turn-two Aquamoeba. When Ti Shen made Petravark it didn't matter as Wei Ren held Fiery Temper. He got his Island back, and cast Phantom Whelp. On his fourth turn Ti Shen held Acorn Harvest but it was useless and left mana up for Flame Burst instead. 
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a962.jpg)
+![](https://i.ormos.uk/af/f6/aff6ae7fb261aa21ebbb6abe1a0ca32599122ebcec5816a557e831a881a55eb0.jpg)
 
 He suspected right. On Wei Ren's fourth turn he discarded a card to Aquamoeba to make it 3/1, cast Reckless Charge on the Phantom Whelp and tried to flashback the charge on the Aquamoeba. Ti Shen responded with the Flame Burst - which was ill timed because he should have waited for the Charge to resolve. The Aquamoeba switched p/t again, and survived the Flame Burst. The Charge resolved and Ti Shen took nine damage that turn instead of six. This devastating attack brought Ti Shen from 17 to 8. At least the Whelp got sent back. 
 

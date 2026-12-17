@@ -69,7 +69,7 @@ The following turn was a huge one with tog hitting for three, evening the life s
 
 ### Sideboard action:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/931.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sideboarding is an art.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/70/e2/70e26837c694f0eb0d30d6781119ab1a7238db91c7f8f9f5cdea8f3d3a6ae733.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sideboarding is an art.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Caligaris:**  
  In: 4 Ghastly Demise, 2 Duress.  

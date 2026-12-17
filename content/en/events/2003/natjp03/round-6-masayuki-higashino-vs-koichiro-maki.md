@@ -57,7 +57,7 @@ Koichiro Maki is not only an old school player and someone who has played in an 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/natjp03/a972.jpg)
+![](https://i.ormos.uk/9a/d4/9ad49e425b487f0a79ad4cf4a51398d207247e0bf305302ead355742ab91a36d.jpg)
 
 Maki didn’t do anything on turn three, but was waiting to use Dispersal Shield to counter Higashino’s first morph, which was Titanic Bulvox. Higashino played Krosan Vorine, and Maki had Mistform Seaswift. Solar Blast was cycled to kill it, and the Vorine got through for three damage. Frozen Solid locked it down, and Higashino came right back with Needleshot Gourna. Maki played his own large toughness creature in Gempalm Avenger, and Higashino had Ancient Ooze, which was a 10/10. Thanks to an attack and Essence Fracture, that problem was taken care of, and Maki pulled far ahead with Rush of Knowledge, drawing six cards. This was followed by Battlefield Medic, while Higashino summoned Sparksmith, followed by Krosan Vorine. Maki started to play some of the cards he drew on the previous turn, bringing out Mistform Seaswift and a morph creature. Berserk Murlodont made Higashino’s Vorine much more effective, and it took down Maki’s morph creature (Disruptive Pitmage).
 

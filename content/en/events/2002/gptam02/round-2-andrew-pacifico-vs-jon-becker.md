@@ -178,7 +178,7 @@ render_recovery:
   - Terravore
   occurrences: 150
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a115FM2pacifico.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andrew Pacifico</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a3/e5/a3e5b62e7c52a003bf1bd348e4ad83348d8851e2eb3861676e764f2e6b0418bb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andrew Pacifico</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jon Becker, former council for Tongo Nation faced off against Floridian Andrew Pacifico, who, way back in 1998 won the JSS Championships and made Top 8 at the U.S. Nationals.
 
@@ -190,7 +190,7 @@ Regardless of how many colors Becker was playing, he certainly drew all the land
 The game was Becker's Aven; never leaving the table for more than a single turn, the Aven pounded relentlessly at Pacifico, and with the help of a Strength of Isolation (+1/+2 and pro: black) the Aven soared over Pacifico's ground force. While trying valiantly to keep up, Pacifico, the local, summoned Gravedigger, Carrion Wurm, Teroh's Faithful, and a Zealot.  
  Becker played patiently, letting the now three-power Aven do most of his work, as he sat accumulating cards for his Sickening Dreams.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a116fm2becker.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jon Becker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/14/55/145592a34a33eceec5d48e8617cb1681bf3a586e743566417fe1663eaae9fe8c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jon Becker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After casting the Dreams for four, the game was over quickly with Becker showing his bomb, Wayward Angel on his final turn.
 

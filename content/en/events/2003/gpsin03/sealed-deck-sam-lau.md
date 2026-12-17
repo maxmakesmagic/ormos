@@ -84,7 +84,7 @@ render_recovery:
   - Shoch
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a994.jpg)
+![](https://i.ormos.uk/2c/97/2c97bfef4ff7aa9c5c125cdd9cdc4304d9ebf6ef25701320d3095ea17dc82118.jpg)
 
 The first thing you notice when you speak to the Mild-mannered Sam Lau is that he is so easy going. The winner at the 2000 Singapore Grand Prix comes acroos as someone who is genuinely hap tobe here having fun.
 

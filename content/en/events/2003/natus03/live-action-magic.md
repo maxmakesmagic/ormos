@@ -81,7 +81,7 @@ render_recovery:
   - Giant Growth
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a739.jpg)
+![](https://i.ormos.uk/97/df/97dfd610f77fe93d8dc9c098eca4bc4f4ac29a498e1f13339d6c8dd8ef0c931a.jpg)
 
 With the fierce competition of Nationals as the backdrop, Richard Garfield introduced his own brand of Magic to the players in San Diego with his Game of the Year -- Live-Action Magic. Live-Action Magic is an actual game of Magic, with the added twist that people are used to represent the cards in the game. Two commentators (Mark Rosewater and Randy Buehler) hold the cards for the players while members of the audience are called to the playing field as the game is played. Props abound, with people adorned with clubs, wings and helmets to represent creatures. Nets, poppers and silly string represent spells such as Shock and Unsummon.
 
@@ -93,7 +93,7 @@ Since this is all about life-size magic, judge Sheldon Menery handed a foot-tall
 
 Before the game began, the judge announced the rules that were clearly meant to be broken: "Nothing sketchy, nothing underhanded, no sleight-of-hand, no bribing."
 
-![](http://www.wizards.com/sideboard/images/natus03/a742.jpg)
+![](https://i.ormos.uk/e7/fe/e7fe33232c62398fc550e346167535ab2d77c7257d0600bf0c14a269e447722a.jpg)
 
 Richard played a Forest, and Live-Action Magic had officially begun. He grabbed a green-shirted kid out of the audience. A lovely woman donned a crow's mask and starts flapping peacock feathers to represent Richard's newly-summoned Birds of Paradise. Michael's turn started with a lazy Mountain that immediately made himself comfortable by sitting on the ground. "You have to stand up until you're tapped," reminded Mark Rosewater. Michael's Mountain was feeling the effects of a long day of Magic and begged its controller to tap him. Michael obliged with a Firebolt: a grip of sponge balls was chucked at the poor Birds of Paradise.
 
@@ -107,7 +107,7 @@ A Spined Wurm finally came out to play on Richard's side, replete with a nice bl
 
 Spined Wurm was back, but Michael has the answer with Lavamancer followed up by Shock. The notorious Ed Fear made an appearance as Shock, and the Spined Wurm started cowering. "Everyone 'Fears' the Shock," noted Buehler, trying to infringe on Rosewater's punsterism.
 
-![](http://www.wizards.com/sideboard/images/natus03/a741.jpg)
+![](https://i.ormos.uk/1c/bf/1cbfab7a584fdfdb2bdc09bc29c6eca59c19eb09b091cc15ef15381e4baf5093.jpg)
 
 Although Richard was behind on board position, he knew how to win over the audience. He grabbed an adorable little kid to put on a stethoscope. Michael eyed the Lavamancer target hungrily. Would he become the enemy? We found out after Richard cast a Pincer Spider and passed the turn. The Lavamancer gave the Samite Healer a good dose of silly string. The spectators expressed disappointment, Michael already knew how to win them back. He cast everyone's favorite critter -- Tim the Prodigal Sorcerer. The lucky person was equipped with Harry Potter glasses and, yes, a water-filled squirt gun.
 
@@ -121,7 +121,7 @@ The Pincer Spider comes back to the board, this time with kicker. Actually, it w
 
 Richard played another Forest for the final land to cast Akroma, to everyone's amazement, but he passed the turn. What could he have up his sleeve? As Michael sent everyone to finish Richard, we saw what it is. A hammock got wrapped around Tim, Flametongue and the Happy Lavamancer. They'd been Tangled.
 
-![](http://www.wizards.com/sideboard/images/natus03/a738.jpg)
+![](https://i.ormos.uk/e5/97/e597d2d0c7f7e3372130323a922d49dca85351ed31c31e75da723b0bd3c62ed8.jpg)
 
 Akroma Van Tyne finally came out, did a polite curtsy, and charged after Michael to put him at 14. Michael tried desperately to finish Richard off with another volley sponge balls, but his aim was poor. "No damage!" ruled the judge. Michael wasn't too happy with the call, and aimed Tim at the judge. Unfortunately, the judge has 400 hit points (which don't heal). He was still at 387 and the ruling stood.
 

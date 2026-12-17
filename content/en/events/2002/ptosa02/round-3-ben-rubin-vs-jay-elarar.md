@@ -231,7 +231,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a910.jpg)
+![](https://i.ormos.uk/3f/28/3f289b1f1d1696c6ad7badc6c205172f7f1b77056f6d81e073767169e54b4e19.jpg)
 
 In a rematch of the Barcelona Block Constructed Masters Series Finals, Ben "Superman" Rubin played Jay Elarar of Vancouver, Canada. Ben was wielding the deck he co-designed with Brian Kibler, while Jay was playing a mono-black variant including a healthy complement of Caustic Tars, Morbid Hungers and Nantuko Shades.
 
@@ -243,7 +243,7 @@ Jay Elarar 1 – Ben Rubin 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a909.jpg)
+![](https://i.ormos.uk/a3/3e/a33efaef3a6333e4e5a2230e0e9ece74ca125c18a8533912a3139ff288d4e2b8.jpg)
 
 Rubin started out with a fourth turn Compulsion. Jay tried to cast Mirari, but Ben responded with a Circular Logic. The San Franciscan Diverted Elarar's Mind Sludge making him discard four cards. Rubin discarded his Violent Eruption to Compulsion and dealt four to Jay. Elarar once again attempted to Mind Sludge Rubin, but Ben had ample cards in his graveyard to fuel a Circular Logic. Jay cast Haunting Echoes targeting Ben, Rubin responded with a Circular Logic for 12, which Elarar paid, then the two-time Master's Champion responded with a Divert, and Elarar promptly scooped.
 

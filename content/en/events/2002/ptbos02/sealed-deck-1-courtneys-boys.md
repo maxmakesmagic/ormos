@@ -205,7 +205,7 @@ render_recovery:
   - Trained Pronghorn
   occurrences: 178
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a987.jpg)
+![](https://i.ormos.uk/fd/d9/fdd9a22f5434f0edb554cd9a6fd80d1c534707a3f960ef56fe1137d54eb6b841.jpg)
 
 If you've been keeping up with Gary Wise's "[Wise Words](/en/events/2002/ww/wise-words-boston-teams)" column here on the Sideboard, you're aware that he's playing in this event with Neil Reeves and Bob Maher.
 

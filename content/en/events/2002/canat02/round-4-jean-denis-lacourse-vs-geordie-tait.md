@@ -101,7 +101,7 @@ render_recovery:
   - Pyroclasm
   occurrences: 67
 ---
-![](http://www.wizards.com/sideboard/images/canat02/a970.jpg)
+![](https://i.ormos.uk/ac/f7/acf7ca04801742b89725a749d270262a8ec8d760dc27ca905d9d1bbd5263fb9b.jpg)
 
 Both these players qualified through yesterday's grinders, and at 2-1 are in shape to make the most out of their chance. Geordie "Little Man" Tait is the author of the internet's only daily Magic column, "The Daily Shot", an irreverent look at goings-on and your source for line after line of cold, hard text. His opponent is up-and-coming Quebec mage Jean-Denis Lacourse, whose appearance at Nationals is the cornerstone of what he hopes will be a prodigious Magic Career. He made the trip to Ontario with the powerhouse Quebec contingent, featuring such stars as David Rood and Louis Boileau. Tait is playing Brian Davis's Overmaster Black deck, jam-packed with sorceries and Recoups to re-use them. Unfortunately for him, Lacourse is with red-green beats, a terrible matchup.
 
@@ -109,7 +109,7 @@ Not much happened during the opening turns. Tait stopped a Yavimaya Barbarian wi
 
 Lacourse topdecked Grim Lavamancer and then Call of the Herd to press. Tait had three Innocent Bloods to put those creatures on ice. Haunting Echoes ripped most of the burn out of Lacourse's deck. Tait then kicked it retro-style with Jayemdae Tome. Disrupting Scepter added to the old-school feel.
 
-![](http://www.wizards.com/sideboard/images/canat02/a971.jpg)
+![](https://i.ormos.uk/51/41/5141ea959a686e667a9716d2c0e10562b8b27bb0a1ed4e0bed3552d292962c16.jpg)
 
 The only glimmer of hope was a Meteor Shower, but by the time it showed, Tait had a second Scepter ravaging Lacourse's hand. Lacourse held on, hoping for a ridiculous draw of Violent Eruptions, but it was not to be. Tait fetched Millstone, milled an Eruption, and Haunting Echoes sealed the deal.
 
@@ -123,7 +123,7 @@ Tait 1 - Lacourse 1
 
 Now it was Lacourse's turn to mulligan. After his Grim Lavamancer met Innocent Blood, he busted out Meteor Storm. He Raged Tait, while Tait got his Tutor on. Persecute only earned him another Rage in the face. Tait was on a clock.
 
-![](http://www.wizards.com/sideboard/images/canat02/a972.jpg)
+![](https://i.ormos.uk/bb/56/bb56bbd40035a26ece8135bbaf9aa8935b4e4e3dc93f87297d8059629ef1df84.jpg)
 
 Yavimaya Barbarian only forced out Pyroclasm, and Lacourse figured it was better to go straight for the face. Tait was struggling to find the tools he needed. A Persecute showed only land in Lacourse's hand. Magnivore hit the ground running for five. At ten life it seemed a pretty good race.
 

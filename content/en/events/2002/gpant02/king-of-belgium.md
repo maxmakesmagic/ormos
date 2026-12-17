@@ -101,7 +101,7 @@ render_recovery:
   - Thermal Blast
   occurrences: 42
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a980.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sinan Bolca</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/24/10/24108f247ec25a7e5182f4a2dd13dc294b0309d3ac69127c6475e7ee0f6db297.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sinan Bolca</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sinan Bolca, of Sint-Niklaas in Belgium, was recommended to me for my first deck interview because of his excellent performance as the reigning Belgian National Champ. He played to that title with a deck of his own creation, which he built specially with cards he admits "nobody ever plays" in order to beat the dominant deck of that time -- Fires. Sinan has also attended the World Championships and the European Championships, but described his achievements in those tournaments as "average".
 

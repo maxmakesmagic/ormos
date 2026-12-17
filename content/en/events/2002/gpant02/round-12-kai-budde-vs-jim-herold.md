@@ -53,7 +53,7 @@ archive_source:
   sha256: 0d2e1005578250d02abf72bd32785953094b646bfef12070a52e49a51fdfd0ab
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a898.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Jim Herold</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/32/a7/32a7309812396cb2ae16fc77f9fef310b83ff56e05bb08d823369bcd019204a7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kai Budde vs. Jim Herold</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After smashing one member of Team Godzilla in the last round Jim Herold found himself paired against another in round 12. Only that player happens to be multiple Pro Tour and Grand Prix champion Kai Budde. Herold is no slouch himself with three Grand Prix titles to his name.
 
@@ -87,7 +87,7 @@ Budde made Herold go first and lost his Farmhand to a Flame Burst before he had 
 
 This time Budde was in the beatdown seat as he sent Basking Rootwalla and Aven Fisher into the red zone.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a900.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jim Herold</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/3a/aa3ae581dfc4ec2de232fb4f7f090d33ba9d9aabc1884852a111684c7a9f8fa1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jim Herold</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A Deep Analysis was countered with a circular Logic but still netted some cards when Herold flashed it back. The extra cards fuelled a Devastating Dreams for two to clear the board and chop Budde down to two land.
 

@@ -86,13 +86,13 @@ render_recovery:
   - Treetop Village
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/pthou02/a550.jpg)
+![](https://i.ormos.uk/a7/f1/a7f1fc4e323255aa547827e6f4fb47ae218efb65e518121728f946ffce5baa96.jpg)
 
 The rumors of the demise of the Extended format appear to be greatly exaggerated. With Force of Will gone and a bunch of fast combo decks still legal, many competitors proclaimed "You'd better be able to win by turn 3 or don't bother showing up." However, what's actually happened over the course of the first three rounds is that the combo decks all seem vulnerable to an avalanche of "hate." Sure they *can* win on the second turn, but they aren't pulling it off very often now that they're playing against live opponents, especially opponents with sideboards. Aluren gets hosed by Engineered Plague, Reanimator gets hosed by Coffin Purge and Diabolic Edict, and permission was highly underrated by many players. Force Spike and Counterspell seem both good and flexible in this environment, as do Duress and Cabal Therapy.
 
 Two of the reactive decks that have been feasting on combo decks met in a round 4 feature match between Mike Turian and Jelger Wiegersma. Turian, along with something like 30 of his closest friends on the Team CMU mailing list, is running "The Rock." Popularized by Sol Malka back in the old Extended, The Rock lost very few cards in the rotation. Pernicious Deed and Spiritmonger are just as powerful as they ever were and Ravenous Baloth fits right in too. Cabal Therapy is an important addition to Duress, but if you've got both then the deck seems capable of beating up on combo decks. Turian brought a 3-0 record into this feature match.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a557.jpg)
+![](https://i.ormos.uk/6a/11/6a11aa4e4027552ce2cd4b4daf98d80120956e787822743c4ee039455460e73b.jpg)
 
 Wiegersma is running Psychatog. A full arsenal of permission spells plus Repulse and Diabolic Edict seems to slow down all the allegedly degenerate decks long enough for him to get Mr. Smiley into play and then Gush makes the 'Tog lethal a good bit faster than happens in Standard. Intuition for Accumulated Knowledge doesn't hurt either. Nor does Brainstorm plus fetch lands.
 
@@ -100,7 +100,7 @@ Game 1 saw Turian play out a steady stream of monsters, but Wiegersma had a coun
 
 But a funny thing happened on the way to game 2. Turian used Duress to take away a Mana Leak and leave Wiegersma with two Counterspells in hand. Then he fetched a Cabal Therapy with Vampiric Tutor. The first try at Therapy got Countered, but it resolved when Turian flashed it back and suddenly all the permission had been stripped out of Wiegersma's hand. Then it turned out the final card out of Turian was Living Death! Wiegersma played Read the Runes for 2 as a desperation response. He didn't come up with another counter and Living Death resolved! Wiegersma wound up with two Psychatogs, but Turian got multiple copies of Ravenous Baloth along with a Feeder, a Weaver, an Elder, and a Bird. Wiegersma had no answer and Turian grinned as only he can, having won a seemingly unwinnable game.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a549.jpg)
+![](https://i.ormos.uk/c6/b1/c6b157e04e6de4abac958249883a26180d3851089344e7a734e136fa84c744ed.jpg)
 
 Wiegersma shook his head as he scooped up his cards and Turian blasted him with "You probably should have countered that Vampiric Tutor, huh?" Yep ... that Cabal Therapy that Turian tutored for wound up nailing both the last two counters that were keeping Wiegersma safe from something crazy, like say a Living Death. Unbelievable game.
 

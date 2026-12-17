@@ -53,7 +53,7 @@ archive_source:
   sha256: 27648fd396119fb133b1e37dcc1ad71f375fecdc137a2a045f8d9731cc210229
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a927.jpg)
+![](https://i.ormos.uk/57/85/57852d77c7b036bb76075b1e63b6a5039c5067b631ca8bdb3e3b4286e5d3a0b8.jpg)
 
 Christoph Lippert is another solid German player with multiple Pro Tour Top 32's. The *Odyssey*-*Torment* Limited season has been good for him so far with two Grand Prix top 8's, including runner-up at Grand Prix Barcelona. Raffaele Lo Moro is one of the more famous Italian players with a semi-final appearance at World's 1999.
 
@@ -78,7 +78,7 @@ Lippert 1-0 Lo Moro
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a928.jpg)
+![](https://i.ormos.uk/a0/f8/a0f8b70db49eddd4b5df00a0140c0f2416536aad5c44dca5bec2855b8cfe74fd.jpg)
 
 Lo Moro chose to go first and had to mulligan again. Lippert also decided his no-land hand wasn't a keeper.
 

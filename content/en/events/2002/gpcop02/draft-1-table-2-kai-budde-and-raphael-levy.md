@@ -74,7 +74,7 @@ render_recovery:
   - Catapult Master
   occurrences: 17
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a926.jpg)
+![](https://i.ormos.uk/fc/8e/fc8e996318612c3b379e2b344ec69f9868373ffca9f646b0b12888200c9667dd.jpg)
 
 Before the draft started Budde admitted he had no practice in *Onslaught* limited other than two sealed decks. His strategy was simple, the gold cards in the set looked pretty good. He is right about that, there has been some complaining from the players that some rares in this set are just too dominating. Budde needed to crack the first pack and he could follow his intended strategy, when Rorix Bladewing was revealed, which he put slightly aside while he finished laying out his pack. During the review period it was obvious that the cards are still new to most players, everybody was reading the cards instead of thinking about their strategy. Budde picked the Rorix and Levy who was sitting to his left took Gravel Slinger.
 

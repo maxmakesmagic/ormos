@@ -53,7 +53,7 @@ archive_source:
   sha256: bc60c297efa7768e924c688f0a460124d18dd340f06c146fdf027c3414620d59
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpdet03/a908.jpg)
+![](https://i.ormos.uk/44/4e/444e653865f1c0d6032c9cb516cbe3686dc209838e032a5a449663e34113272e.jpg)
 
 There’s not much more you could ask for from a Grand Prix Top 8 than to see two goliaths such as these slugging it out. Eugene Harvey, former US Champion, Grand Prix – Atlanta Champion, and earlier this year a runner-up at Grand Prix – New Orleans. Maher’s credentials are even more impressive, but both of these guys have been lauded enough for a lifetime. Suffice it to say it’s no fluke they got this far. Harvey is with Slide, and Maher is with Red-White Control. It’s not quite a mirror, but it’s close.
 
@@ -71,7 +71,7 @@ Maher got the first rip. Neither drew a land off the top, but then they each fou
 
 “A little late.” – Bob Maher, Jr.
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a910.jpg)
+![](https://i.ormos.uk/e9/11/e911bd151635b89f1b03b2ea5972f9ab1450c146e1944e49db06ac29f3259276.jpg)
 
 Maher got land number four and shot Harvey with his Rift. Harvey made one of his own while at ten life, and got another two to the face in response. Harvey bashed him to nine. Another hit brought him to four, and Maher gained six life at the end of Harvey’s turn. He untapped with only one white mana in play. He tapped four and cycled Vengeance, docking them both two life points. The plains off the top gave him just enough mana for a Wing Shards. Harvey drew and thought. The life totals were eight to six in Maher’s favor.
 
@@ -89,7 +89,7 @@ He played an Astral Slide. Maher Plainscycled his Eternal Dragon, and then a Ste
 
 He played a second Silver Knight. Maher tapped seven to put up a big Dragon Wall. Harvey declined to attack. Maher made no play and passed it back to him. Harvey brought out his Exalted Angel. Maher cycled Decree of Justice and made four soldiers. Then he played his eighth land and sent Akroma, Angel of Wrath into the Red Zone. Harvey fell to fourteen. On his endstep, Harvey cycled a Forgotten Cave and made sure the legend would be out of play on his turn. That meant that he could play one of his own and bring the beats. The crowd gasped. Maher fell to twelve. His legend died as soon as it came back into play.
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a909.jpg)
+![](https://i.ormos.uk/b8/9c/b89c0480189e606928fee449cf29f22aa702af76fa45aeca45d72a4c73f0e1ff.jpg)
 
 Maher untapped and played Wipe Clean on the Astral Slide. That meant that his Vengeance would catch all of Harvey’s creatures. Maher was suddenly at a huge advantage. Harvey made a Silver Knight and gave it back to him. He had just two cards in hand. Maher regrew his Dragon and was done. Harvey swung into Wing Shards, and then replaced his Knight. Maher dropped Rift and Dragon.
 

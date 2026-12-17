@@ -139,7 +139,7 @@ render_recovery:
   - Woodland Druid
   occurrences: 140
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a939.jpg)
+![](https://i.ormos.uk/f9/ff/f9ffd715d3b7154e63c96505f835c4766ed0b9260d478c53a6519c854434bfb6.jpg)
 
 Consistent French performer Pierre Malherbaud is fresh from success in this format after winning Grand Prix Naples. His opponent, Albertus Law, is also no stranger to Grand Prix success and has Top 8 appearance from Pro Tour Barcelona on top.
 
@@ -165,7 +165,7 @@ Law didn't really get any quick offence. A Sonic Seizure ensured a Pardic Collab
 
 The Tiger came in regardless and Law chose to let it through, choosing instead to race as a hasty Pardic Firecat sprung into the red zone on the heels of the Elephant. Malherbaud blocked the Firecat with a Twigwalker and Afflicted it.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a938.jpg)
+![](https://i.ormos.uk/ca/66/ca6625fdb5354a9e4ec56c21489fb22a8610ff485cf36ad12394563b05497f14.jpg)
 
 Law looked on the receiving end. His lone Elephant had just a Rootwalla for support while Malherbaud had Tiger, Werebear, Twigwalker and Fledgling Imp. The Fenchman cast Vivify for more beats and then turned the screw with a second Fledgling Imp.
 
@@ -179,7 +179,7 @@ Malherbaud looked to take advantage as an Ambush brought out an Elephant in Law'
 
 Any thoughts of aggression were quickly put aside as Law summoned a Dwarven Strike Force to act as discouragement. Law finally found enough forests to cast an Elephant Ambush but his own attempts to get aggressive were thwarted as an Afflict made an Elephant trade in the red zone uneven. Law had to flashback the Firebolt in his graveyard to finish the other Elephant off.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a940.jpg)
+![](https://i.ormos.uk/df/5f/df5f1da703a8442761f17275c6220ee779e84f16a9968f529a92f126b0451837.jpg)
 
 Malherbaud replaced the Elephant with a Dirty Wererat and Law chose this moment to switch the Strike Force from defence to offence. Acorn Harvest provided some sacrificial Squirrels to get in the way as Law fished out a Swamp with Far Wanderings.
 

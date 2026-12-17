@@ -139,7 +139,7 @@ render_recovery:
   - Zombie Infestation
   occurrences: 118
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a773.jpg)
+![](https://i.ormos.uk/eb/41/eb416c5b8bdc35bb7ea180c043f27551a8e6db0050205fdc86c5eea3fd531797.jpg)
 
 These two bad boys were once members of the Magic Colony, and they are both poised to make the Top 8 going into the round. I expect a fast and furious game as both are playing green/red (Szigeti is splashing black), and these two have played each other enough time to alleviate the need for mind games. Banter, however, will be plentiful. Szigeti is a little worried, claiming that his deck isn't very good. (You can read about his draft [here.](/en/events/2002/ptnice02/draft-4)
 
@@ -163,7 +163,7 @@ Fung tried to play a few cards, but Szigeti had things like Ghastly Demise, Fire
 
 Fung 1 – Szigeti 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a822.jpg)Szigeti: "You know, if you go second you have a better chance of drawing land."  
+![](https://i.ormos.uk/9b/a5/9ba54a4b7a65b6480e6b1c896e8a0780e2edf5e8584b8c8d37c1f12e63f54367.jpg)Szigeti: "You know, if you go second you have a better chance of drawing land."  
  Fung: "Does your mouth ever shut?"
 
 Szigeti started off with a turn-2 Rites of Spring, and he managed to ask Fung the number of cards in his hand twice in five seconds.

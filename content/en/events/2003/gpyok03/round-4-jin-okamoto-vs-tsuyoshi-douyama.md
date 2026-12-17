@@ -82,7 +82,7 @@ Jin Okamoto came back to Japan amidst bittersweet celebrations. On the one hand,
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a982.jpg)
+![](https://i.ormos.uk/db/92/db92a04c77c58c139dedc93d40f6b47d4eeb3cd7d8310516e79395a938b108ba.jpg)
 
 Douyama won the flip, delaying Okamoto's first-turn Festering Goblin. He made a Lightning Rift on his second turn, and passed it back to Okamoto. Okamoto hit for one, and then, in complete defiance of Douyama's Rift, played out two more Festering Goblins. They swung in, but Douyama had Eternal Dragon to send them all packing. Rotlung Reanimator stepped up to bat in their stead. Douyama made an Astral Slide and accepted two damage.
 
@@ -102,7 +102,7 @@ Okamoto 1 – Douyama 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a981.jpg)
+![](https://i.ormos.uk/13/14/1314d5a120d033ed97f3b6bff417bc9c70a7c1fa93501cf05ae2699ed9eb16e5.jpg)
 
 The pace was significantly less frantic in the deciding game. Okamoto kept a low-action hand and had to sit on his Complicate mana on his third turn. When Douyama did nothing, he morphed a Putrid Raptor. Douyama still made no play, so he swung in and added a Withered Wretch. Douyama Shocked the morph at end of turn, taking it down as Okamoto had no zombies in hand. The Wretch ate Douyama's Eternal Dragon, but Astral Slide followed on the other side of the table, slowing the beats. After that came Exalted Angel, and now Okamoto needed answers.
 

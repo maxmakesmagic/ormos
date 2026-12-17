@@ -133,7 +133,7 @@ render_recovery:
   - Rapid Elephant
   occurrences: 99
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/924.jpg)
+![](https://i.ormos.uk/5e/b6/5eb64d2341d704dae58b7601b1dfae5925c2c72afe5eca1dd1524b68f393635b.jpg)
 
 ### Pod
 

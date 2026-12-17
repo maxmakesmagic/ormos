@@ -93,7 +93,7 @@ render_recovery:
   - Corrupt
   occurrences: 80
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a884.jpg)
+![](https://i.ormos.uk/2a/12/2a12d3a5a1b304c5bb18f3537898ff153ba3172895027ac37343c52afb642deb.jpg)
 
 This is where going gets really tough. The last few rounds decide who comes back tomorrow to play under the spotlights and who will wander around London for a while before showing up to get some headphones to follow the Top 8.
 
@@ -123,7 +123,7 @@ That opened the way for Nantuko Shade. A two turns later Nicolas found his third
 
 Shaw decided to wait a bit and instead play Graveborn Muse. Nicolas answered with the potentially unstoppable Phantom Centaur. The Muse started pumping out cards – acting as a one-sided Howling Mine – and Shaw cycled Undead Gladiator.
 
-![](http://www.wizards.com/sideboard/images/euro03/a886.jpg)
+![](https://i.ormos.uk/5d/c3/5dc3fa8eef7324c3d276eab4badbc1ea20ad59c28ae86bcaa0a74fdf21fd15be.jpg)
 
 The Centaur entered the Red Zone, Labarre played Call of the Herd and a Volcanic Hammer got rid of the Muse.
 
@@ -147,7 +147,7 @@ Thomas: "Nicolas, what kind of hand is that? Are you playing Burning Bridge?! Yo
 
 He settled for a Volcanic Hammer hoping Labarre would be locked on his two lands. It certainly worked for a while. But two turns later, Nicolas blew up the Wooded Foothills to play the second Hammer. Meanwhile Shaw was going anywhere as well. He was locked at three lands despite continuously cycling Undead Gladiator.
 
-![](http://www.wizards.com/sideboard/images/euro03/a885.jpg)
+![](https://i.ormos.uk/35/48/35487ce90159ffb84a62eb2a777934b96432c1a0752e5a1edd44f71bf91abcfa.jpg)
 
 Labarre played Wild Mongrel but Thomas had Innocent Blood. Then he found extra help: Twisted Abomination. That gave him the fourth Swamp. Fourth Swamp meant he could play Graveborn Muse.
 

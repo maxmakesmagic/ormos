@@ -167,7 +167,7 @@ render_recovery:
 ---
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a972.jpg)
+![](https://i.ormos.uk/35/1f/351fdd3dff0dc7652274a0e45acb79f8a5e2cabf2fa90ffef6ba68af495efbed.jpg)
 
 Diego decided to keep his cards right from the get go and Taer was in complete agreement.
 
@@ -177,7 +177,7 @@ Diego had creatures of his own for the match as well, playing first a Krark-Clan
 
 “I have you at 12,” Taer asked. After Diego confirmed that number Taer sent both the Hoverguard and the Skyhunter back into the red zone.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a976.jpg)
+![](https://i.ormos.uk/7f/c0/7fc07a912172888aaf470434ac8955caacdc8a42d6c4075577d7a7985414ff93.jpg)
 
 Diego was happy to see Taer with only one blocker, a lowly Iron Myr, as he tapped his Fangren Hunter, Duskworker and Krark-Clan Grunt and sent them into the red zone.
 
@@ -193,7 +193,7 @@ Taer dropped a turn two Steelshaper before Diego played a turn three Viridian Sh
 
 The tables turned the following turn though as Taer found what he was looking for, a fifth land, which he used to play Skyhunter Patrol. The Skyhunter Patrol was joined a turn later by a Leonin Skyhunter, bringing the board firmly back into Taer’s control.
 
-![](http://www.wizards.com/sideboard/images/gpkc03/a975.jpg)
+![](https://i.ormos.uk/bf/30/bf30fad87805778ef6674d00167252733f3db9cc9127e8f17d2b08d698833652.jpg)
 
 “I attacked with the wrong one,” Taer exclaimed as Diego sent his creatures into the red zone. His first striking Skyhunter Patrol was still tapped from a trip into the red zone and he was forced to take the four damage instead of losing his Leonine Skyhunter to an ill-advised block.
 

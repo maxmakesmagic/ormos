@@ -53,7 +53,7 @@ archive_source:
   sha256: 14ecef9e4596e863a26bd2e3b5055914f43420fb6dc1d1a6783df8a84814cc98
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a847.jpg)
+![](https://i.ormos.uk/fb/b5/fbb5fc11258aadb967f7fbcb2d91392ac559e74f42a1d81b797c5ff058dec82d.jpg)
 
 Alex sat down and mentioned that he's 3-0 against Team TOGIT this weekend. Osyp is the most notable member of the team, having a breakout year with a Top 8 finish at Pro Tour Osaka. Both players live in the same area, with Alex living in New York, and Osyp hailing from New Jersey. To be fair, Alex is more of a global citizen than a New Yorker, since he is by far the most well traveled Magic player in history.
 
@@ -61,7 +61,7 @@ Alex sat down and mentioned that he's 3-0 against Team TOGIT this weekend. Osyp 
 
 Osyp cast Mental Note, milling off Crippling Fatigue. A few turns later he cast Peek, looking at Alex's un-curved hand of Innocent Blood, Morgue Theft, Balshan Collaborator, Pardic Collaborator, Churning Eddy and Dirty Wererat. Osyp played four islands and had nothing to cast, while Alex brought out the Wererat. Osyp then summoned Aven Fogbringer, bouncing one of Alex's lands. Alex now had to think hard about what to play, since Osyp had Crippling Fatigue waiting in his graveyard to kill a creature. Still, Osyp had all islands on the table. Alex brought out Balshan Collaborator, and Osyp played a swamp, and used Fatigue to kill it. "I knew you had the swamp. There was no doubt in my mind."
 
-![](http://www.wizards.com/sideboard/images/usnat02/a854.jpg)
+![](https://i.ormos.uk/d0/9f/d09f007e8eabe1c38dcec77f4f5f582780bded83ead4028bb6de2874a7e49e77.jpg)
 
 Osyp summoned Wormfang Drake, hiding the Fogbringer. Alex answered back with Escape Artist and Innocent Blood, killing off Osyp's Drake and bringing back the Fogbringer. Morgue Theft also brought back the Collaborator. Osyp came back, playing Psychatog and enchanting it with Ghostly Wings. Alex had Churning Eddy to make the 'Tog lose its wings, and Osyp summoned Zombie Assassin. The Collaborator was cast, and Osyp brought Psychatog back out along with Hapless Researcher. Balshan Collaborator attacked and was chump blocked by the Fogbringer. Wormfang Turtle built up Alex's defenses a bit more. Osyp did not attack back, leaving his team ready to block. The Collaborator attacked, and was killed off by Zombie Assassin. Morgue Theft was flashed back, but Osyp responded with Grip of Amnesia, which countered the would-be Raise Dead. 
 
@@ -71,7 +71,7 @@ Shvartsman- 0 Lebedowicz- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/usnat02/a853.jpg)
+![](https://i.ormos.uk/00/fb/00fb0e29ad866071f9707ceecf99af78084d49271b0ad62c5ec8473799977513.jpg)
 
 Osyp mulliganed his opening hand. Alex summoned Treacherous Werewolf, while Osyp kept up with his own Gray Ogre in Gravegouger. The Werewolf attacked and traded, and Alex built up his air force with Balshan Collaborator and Aven Fisher. A Zombie Assassin improved Alex's board position, and Osyp summoned an unimpressive Mirror Wall. Alex applied even more pressure with Wormfang Behemoth. Osyp finally brought out a flyer to slow things down in Aven Fogbringer, but it wasn't enough.
 

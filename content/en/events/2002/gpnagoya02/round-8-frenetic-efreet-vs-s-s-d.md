@@ -53,7 +53,7 @@ archive_source:
   sha256: c55125e964580c592d1bf240fb9e15562757249080f2654a715e52e06bfbafe4
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a961.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frenetic Efreet</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bd/02/bd0253c28acfe1599a58cce1ee3d9bae4b6a56aaf7043fa9ca8e0fed9dd3ae40.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frenetic Efreet</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Frenetic Efreet are feeling great after demolishing the competition on Day 1, emerging as the sole undefeated team. The powerful mix of Osamu Fujita (ex of Anchans) and two former National Champs Tadayoshi Komiya and Tsuyoshi Douyama just need two wins to put a lock on a Top 4 berth.
 
@@ -77,7 +77,7 @@ S.S.D. 1 - Frenetic Efreet 1
 
 Kabouchi had all the right tools against Fujita's green-red. Despite a lucky Sonic Seizure that caught Violent eruption to take down both Mystic Zealot and Aven Flock, Kabouchi was entirely on the offensive. His Dwarven Strike Force backed by Embolden and Moment's Peace were too much for Fujita to handle. His twin Savage Firecats were nowhere to be found.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a962.jpg">&#10;        </div>&#10;        <div>&#10;          <i>S.S.D.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/fb/57fb3091b04489c9ea51ec5e61886edda93c9489b16d1a392e3cb7ef89523fbd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>S.S.D.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 But then came a reprieve. After forcing Embolden twice with Muscle Burst and lands sacrificed to Lithatog, he was forced to try and kill the Strike Force one more time. Here, Imai forgot the Moment's Peace in his graveyard, and so traded his Strike Force for the pumped-up Lithatog.
 

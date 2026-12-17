@@ -84,7 +84,7 @@ render_recovery:
   - Aven Fateshaper
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpkyo03/a959.jpg)
+![](https://i.ormos.uk/f1/c2/f1c22919328e1cdfe34c2daa5d04db1d2b35e2eaa380c172b4072e2b9bc82e28.jpg)
 
 Bookish and earnest, Nobuaki Shikata was quite a contrast to the worldly and relaxed Satoshi "Hatman" Nakamura. Nakamura is one of Japan's graybeards, a player who's been pro from the very beginning. Recently he's been too busy designing games to play them, but he's been known to show up at Grand Prix when they're convenient. Shikata is new blood, but he's already got himself a pair of GP Top 8's.
 

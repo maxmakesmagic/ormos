@@ -202,7 +202,7 @@ render_recovery:
   - Unifying Theory
   occurrences: 195
 ---
-![](https://www.wizards.com/sideboard/images/gpnj02/933.jpg)
+![](https://i.ormos.uk/1d/93/1d938b63524054333aeed15a2b5cbc20ffc77adfee2dbc6affb2868d5a38a608.jpg)
 
 Illuminati consists of Grand Prix aficionado and store owner Alex Shvartsman, former US National Champion Justin Gary, and PT Champion Zvi Mowshowitz.
 
@@ -252,7 +252,7 @@ ZM: My card pool isn't great (looking at blue/green deck). Red and white are ove
 
 This time Alex moves to the black/green deck, Zvi back to the red/white, and Justin to the white/blue.
 
-![](https://www.wizards.com/sideboard/images/gpnj02/934.jpg)JG: Chamber is cute with the (Wormfang) Drake, but I'm not a big fan of it.  
+![](https://i.ormos.uk/36/35/36353387d82e86d600a4696e731a4f652d4bc8dab7c425796757a16cee815079.jpg)JG: Chamber is cute with the (Wormfang) Drake, but I'm not a big fan of it.  
  AS: My deck isn't taking advantage of the Werebears. None of my four drops are going to get cast on turn four.  
  JG: I want Auramancers.  
  AS: If you do, run Wings.  

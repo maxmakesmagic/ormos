@@ -74,7 +74,7 @@ render_recovery:
   - Zombie Infestation
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a973.jpg)
+![](https://i.ormos.uk/0a/b9/0ab9a1f780df223ec96d89999e8858a148a0977096a159c907ebfa342fbac2ca.jpg)
 
 When the featured matches for this round were announced, Aaron Forsthye took a great deal of pleasure of calling Matt Rubin Ben Rubin's son. The room burst into laughter, and soon both spell casters had met up at the feature match area. New York player, Matt Rubin, is fresh off a top eight at United States Nationals, and was playing the standard bearer of the format, Mono Black Control. 
 
@@ -100,7 +100,7 @@ Matt Rubin leads the series 1-0.
 
 Both players side boarded in the standard Braids, Mesmeric Fiend sideboard plan, and after some more shuffling, the second game was on. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a975.jpg)
+![](https://i.ormos.uk/81/67/81678f0fc5be63464ea1c2d42b536dd95d9c2c46fc8cf6331e87ec8d24c330d4.jpg)
 
 After taking a quick trip to Paris, Ben Rubin kept his six, and played a land. Matt came back with a swamp of his own and passed. Looking to go for the throat as quickly as possible, Ben swung out with a Nantuko shade, and passed back to Matt. Matt made a simple Mesmeric Fiend which took away the only non land in Ben's hand, Tainted Pact. Ben however, ripped Rancid Earth off the top, attacked for two and gained tempo over the other Rubin when he destroyed a swamp of Matt's. Matt drew, made a land and attacked back for one. He followed this up with a Shade of his own, and it was off to the races. Going to the dome Ben attacked for six points of damage, and passed back. MattR swung back for three, played a land, and Rancid Earthed a swamp away from Ben. Ben attacked back for three, and played another earth, which left Matt at a mere three lands. A Tainted Pact from Matt Rubin revealed an Innocent blood, and after he attacked for another three, the blood of the innocent came down, and killed off a Mesmeric Fiend of Matt's and a Shade from Ben. Ben played his fourth land, Pacted and cleared the board with a Chainer's Edict. 
 

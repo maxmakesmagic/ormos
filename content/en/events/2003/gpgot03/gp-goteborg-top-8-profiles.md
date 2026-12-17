@@ -105,7 +105,7 @@ render_recovery:
 
 ### Sam Gomersall
 
-![](http://www.wizards.com/sideboard/images/gpgot03-gomersall.jpg)
+![](https://i.ormos.uk/41/9c/419c74b0a47e3c9205c1cb18a019618d51b069bb7a0d612e2972b7ef9a50a964.jpg)
 
 Finally Sam “The Brit” gets his breakout Top 8 finish. For the past two years Gomersall has worked incredibly hard at the game, using an inheritance to support him while he played the game full-time. This past year he has attended every European Grand Prix apart from Genova as well as two in the States. Up until now he’d been quietly finishing in the money (6 top 32 finishes in GP’s, 5th at the last Team Pro Tour) but that one breakout finish in the top 8 had continued to elude him. When I asked him what it felt like to finally get that major top 8 under his belt he said it was a huge relief.
 
@@ -115,7 +115,7 @@ When I asked him about his strategy he said he’d intended to try and go for re
 
 ### Daniel Bertelsen
 
-![](http://www.wizards.com/sideboard/images/gpgot03-bertelsen.jpg)
+![](https://i.ormos.uk/47/2c/472c167ad372054c88a97cab062eacf5d40f07394b5b605a9b4aca5d23966c58.jpg)
 
 Daniel is a student studying Business and Marketing from Randers in the middle of Jutland, Denmark. The Dane went to the World Championships in 2001 as the alternate for the Danish team but has not had much success in the bigger events. He and few friends meet up to play about a three times a month. There is a group of around 4-8 and they play at each other’s apartments. Bertelsen had two byes and felt he made it this far because he had a pretty good sealed deck and didn’t make many mistakes.
 
@@ -123,7 +123,7 @@ He didn’t like the *Mirrodin* format at first, especially the new card face, b
 
 ### Tommi Hovi
 
-![](http://www.wizards.com/sideboard/images/gpgot03-hovi.jpg)
+![](https://i.ormos.uk/37/56/3756ddc3c606f2a54f75b76097df55f9aecb975cde117403117f3f0bdc84c24a.jpg)
 
 Tommi Hovi was the first player to win two Pro Tours when he took PT Rome back in ’99. Since then he’s had a World’s top 8 and some top 16’s and 32’s but has dropped off the radar somewhat. He’s missed a few Pro Tours of late and actually needed this top 8 to qualify for Amsterdam, which he intends to attend. His reason for not playing as much is he doesn’t have enough time, especially for constructed, and he thinks that to compete you have to put in a lot of time playtesting.
 
@@ -131,7 +131,7 @@ Back in Finland he tends to watch the odd draft but doesn’t really play. He do
 
 ### David Linder
 
-![](http://www.wizards.com/sideboard/images/gpgot03-linder.jpg)
+![](https://i.ormos.uk/5a/39/5a394d16b18f3ddef15d292cba9777886de2ff3fe34701995d8aa1e75f697973.jpg)
 
 David Linder is one of two players from the home nation in the top 8. Linder is 23 and is currently a student at KTH, Stockholm. Linder has a strange record in Grand Prix. This is his fourth top 8 and third in a row, yet he only ever seems to show up for one a year. He doesn’t really play that often, only 4-5 tournaments a year and the occasional draft with friends. He doesn’t even own many cards, choosing to proxy them for constructed when testing and borrowing them from friends when he needs them.
 
@@ -141,7 +141,7 @@ He plans to play in Pro Tour Amsterdam because it’s a nice city and close. If 
 
 ### Daniel Zink
 
-![](http://www.wizards.com/sideboard/images/gpgot03-zink.jpg)
+![](https://i.ormos.uk/41/f5/41f5c640877f5d38e699304c89bd6af6efed053362d67e05c27d14e142e31ea0.jpg)
 
 Daniel Zink first burst onto the scene when he won the German Nationals and then went on to make the Semi-finals at the European Championships back in 2001. Then he seemed to vanish for a while. Now, after winning the World Championship’s in Berlin this year, Zink is most emphatically back on the scene. He’s 18 and still at school. He lives in Bochum, also home to recent New Orleans top 8’er Hans Joachim Höh. He doesn’t actually play that much in real life but does like playing online.
 
@@ -151,7 +151,7 @@ He thinks the *Mirrodin* format is a big improvement on Onslaught. There are ple
 
 ### Kai Budde
 
-![](http://www.wizards.com/sideboard/images/gpgot03-budde.jpg)
+![](https://i.ormos.uk/d0/ab/d0ab5617e94d7a87bf4aa08cb40aeb9eaf4f6756668df42f5cb1227f00e47a15.jpg)
 
 Not much really needs to be said about Kai. The German has a record in major tournaments that will take a long time to be surpassed, if ever. The 24-year-old from Hamburg is currently studying Computer Science and Economics.
 
@@ -165,7 +165,7 @@ When it comes to Europe he thinks France and Germany are close. The Dutch would 
 
 ### Jelger Wiegersma
 
-![](http://www.wizards.com/sideboard/images/gpgot03-wiegersma.jpg)
+![](https://i.ormos.uk/e6/d1/e6d1a859d0d5cd438148322b5cbb093e176053563c14602e2e6652f82e7fd72e.jpg)
 
 Jelger Wiegersma making the top 8 of a Grand Prix is becoming a regular occurance now. He was top 8 in Lyon last month and this is his seventh appearance. Unfortunately the final draft always seemed to be a stumbling block and he still lacks that title to round of his resume. He lives in Eindhoven and is a student of Computer Science.
 
@@ -175,6 +175,6 @@ I asked him what he thought the chances of a Dutch player taking the title in Pr
 
 ### Benjamin Lindqvist
 
-![](http://www.wizards.com/sideboard/images/gpgot03-lindqvist.jpg)
+![](https://i.ormos.uk/17/05/170547557211e53650e2c454894d9d55524c1f2029bbb1bec8a0f9df76074d96.jpg)
 
 Benjamin Lindqvist is the only amateur in a very strong Top 8. The 19-year-old student lives in Gothenburg. Unfortunately his Quarter-final was rather brutal and he left before I had a chance to interview him.

@@ -95,7 +95,7 @@ Jiang leads 1-0
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/671.jpg)
+![](https://i.ormos.uk/cd/b4/cdb45bf582434151ee6a6dd31a27d76c6a85074cf2da0c2fa657eaddb52b3a8f.jpg)
 
 Jiang takes another mulligan in game two and starts play on turn three with a Journey of Discovery. After some thought Serum Tank is Gordon's answer and he passes the turn to Jiang. Leaden Myr comes down for Jiang giving Serum Tank a counter and Gordon is forced to activate it in his main phase as he searches for a land. Unfortunately for him he doesn't find anything and is forced to enter his discard phase, pitching a Battlegrowth. Jiang brings down Oblivion Stone but Gordon has the only out in his deck to remove it in his hand, Viridian Shaman.
 
@@ -109,7 +109,7 @@ Tied 1-1
 
 ### Game Three
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/670.jpg)
+![](https://i.ormos.uk/7e/41/7e41f26f0b5972eb14e07f23c68d84bc70db693a96b2bc16d5ca8ab1b29c110e.jpg)
 
 Gordon gets proceedings underway with a turn two Copper Myr and then follows it up by sending it into the Red zone and casting a Viridian Longbow. Jiang brings down a Yotian Soldier to stop the little Myr from applying anymore beats. A Myr Enforcer comes into play from Gordon's hand thanks to the affinity for artifacts. Stuck on three land Jiang plays a Deconstruct on the Enforcer and then uses the extra mana to play out Oblivion Stone.
 

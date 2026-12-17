@@ -101,7 +101,7 @@ render_recovery:
   - Rancid Earth
   occurrences: 104
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a675.jpg)
+![](https://i.ormos.uk/62/d3/62d3dbcfdbf6a302655b58cf182a061bc235bd6bc975e3bd8a6a6480d3ae2c28.jpg)
 
 Svend Geertsen burst onto the Pro Tour scene six years ago with his top 8 finish at the World Championships. Since then, he's made two other top 8s, but the last one was at PTLA '99. Since then, he's come back sporadically, making a number of impressive runs at Pro Tours only to fall just short of the top 8, but yesterday the frustration ended as he finally made it back to the Sunday stage.
 
@@ -131,7 +131,7 @@ Eivind's creatures took the score to 19-14 before he cast both Diligent Farmhand
 
 Eivind's next attack saw the Dane almost make a mistake, going to block the Centaur with the Sage and Scout before realizing that the Skyshooter would create a 2 for 1, with the pre-emptive realization sending Eivind into hysterics. Svend took the three then untapped and Wasted the Centaur Away, but Muscle Burst saved it, leaving Eivind with no cards in hand. The Norwegian sacrificed the Farmand to thin out his deck and drew, with the ensuing attack taking Geertsen to eight before ending his turn without a spell being cast.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a676.jpg)
+![](https://i.ormos.uk/d4/72/d4723c1d8254fbaab71b0b3fdbe39827c51a34a130cad15be84cd7205c870cc6.jpg)
 
 Svend's turn was the antithesis, casting one of the best spells in the format. Laquata's Champion entered play and immediately changed the complexion of the game, with Svend leaving one swamp untapped to potentially regenerate it. The Centaur attacked with the Champion blocking, but much to Svend's displeasure, Eivind had top decked Sonic Seizure, killing the champion. Unfortunately that was the only good news. 
 
@@ -169,7 +169,7 @@ Svend elected to draw first, causing Eivind to fist pump and do a little dance. 
 
 The two, chatting away while waiting for the go ahead, lowered the volume until Eivind began moaning with a smile about not playing a Mongrel 'not even in this game', finally playing Cartographer on turn three. Svend played a third land and thought for some time before playing Coral Net on the 2/2. This time, Eivind let it go and went to draw.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a669.jpg)
+![](https://i.ormos.uk/eb/b0/ebb04c7b23a8614ca4319d0d846930164adcbd08c5f4f731556fc42988c01bf6.jpg)
 
 Playing his first Mountain, Eivind cast Krosan Constrictor, and when Svend looked up from his concentration, he found Nitter playing and growling with a Beast token. Svend failed to play a fourth land, while Eivind had no problems with number five, and the youngster cast Squirrel's Nest, leaving Geertsen only to shake his head. 
 

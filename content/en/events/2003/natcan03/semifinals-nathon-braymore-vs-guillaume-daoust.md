@@ -95,7 +95,7 @@ Nathon made the first play of the game. He cast Chainer's Edict with an empty bo
 
 Guillaume cast another Tutor and found a Mind Sludge, which was going to devastate Nathon on his next turn. Nathon ripped Duress off the top and cast it and used Mirari. He saw Mind Sludge, Smother, 2 Mutilates and an Undead Gladiator. He took the Smother and the Sludge. Guillaume cycled his Gladiator.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a899.jpg)
+![](https://i.ormos.uk/14/61/1461fa40796d553ceb955717b7ed1c6f03b15b50e20494249c3dcf6f755af212.jpg)
 
 Guillaume 'cycled' away a Mutilate and returned the Gladiator. Guillaume played a second Coffers and was close to being able to rip through huge chunks of his deck during his upkeep with a Gladiator fueled by two Coffers. Nathon attempted a Haunting Echoes but Guillaume had the Skeletal Scrying and the only card he could look for was the Skeletal Scrying when it resolved—there weren't any left. Guillaume played a third Coffers and began crafting his hand with the cycling zombie. 
 
@@ -119,7 +119,7 @@ As they shuffled for the third game, Nathon could not account for his 15th Sideb
 
 Both players thought long and hard about mulliganing their opening hands. They were both faced with nearly identical hands of 6 lands and a spell and they both decided to keep. Nothing happened until the end of the sixth turn when Guillaume used Tainted Pact to find a Diabolic Tutor. He untapped and tutored for Persecute. He cast the powerful discard spell and named black. There was a roar from the crowd as Nathon slowly revealed his hand...
 
-![](http://www.wizards.com/sideboard/images/natcan03/a900.jpg) Swamp  
+![](https://i.ormos.uk/78/d2/78d2aa63deae4cb87eef12e6b183124c74e9700522459e4f2fb3a35c75d751e4.jpg) Swamp  
  Swamp  
  Swamp  
  Swamp  

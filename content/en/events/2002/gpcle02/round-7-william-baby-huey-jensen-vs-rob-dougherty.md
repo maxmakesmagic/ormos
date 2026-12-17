@@ -117,7 +117,7 @@ Dougherty drew a Mental Note, which was not particularly helpful unless he felt 
 
 Jensen wasn't impressed. He cast Tainted Pact, blitzing past Earth Rift, Innocent Blood, Tainted Peak, and Shadowblood Ridge... And finally picked a Burning Wish, with which he snagged a Recoup and then Recouped his Chainer's Edict with no mana to spare.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a952.jpg)
+![](https://i.ormos.uk/5b/38/5b38154cb5ddee32d78a96ce2c9ae562242e2fa54c7417611aea0a6f36844bcd.jpg)
 
 Rob picked up Recoup and read it very carefully, for which no one in the room had the heart to blame him.
 
@@ -141,7 +141,7 @@ Dougherty, stuck on three land, used the turn to Quietly Speculate all the uncas
 
 Jensen would have loved to cast a huge Magnivore right then, but unfortunately he only had one red mana. Instead, he simply Recouped the Innocent Blood in his graveyard and offed the Mongrel. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a953.jpg)
+![](https://i.ormos.uk/90/b3/90b3ae8d60817842236d93b9355fdedfdc09837678a74c2e6b9b6437201950e4.jpg)
 
 Rob drew a fourth mana source - a Centaur Garden - and paid the three life for the Harvest, taking one from the Garden. "A bargain," he said, throwing two 1/1 chumpers into play; unfortunately, Jensen had Mirari out, and after a small squeak for two damage, a double-Edict the next sent the tokens to squirrel heaven. 
 

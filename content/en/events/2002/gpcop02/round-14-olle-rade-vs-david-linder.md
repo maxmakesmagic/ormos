@@ -76,7 +76,7 @@ render_recovery:
   - Shepherd of Rot
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a863.jpg)These two Swedish players have to duke it out in the last round for a coveted top 8 spot. Olle Rade has made his comeback after retiring from the Pro Tour a couple of years ago. He hasn't enjoyed the level of success he had back in his glory days but he has steadily been putting up good finishes at Grand Prix's and Pro Tours.  
+![](https://i.ormos.uk/e3/3a/e33a2ca27eedcb24359e0b830cde68f4a343db0d84dc82081c126da0a66ef238.jpg)These two Swedish players have to duke it out in the last round for a coveted top 8 spot. Olle Rade has made his comeback after retiring from the Pro Tour a couple of years ago. He hasn't enjoyed the level of success he had back in his glory days but he has steadily been putting up good finishes at Grand Prix's and Pro Tours.  
  David is a good Swedish player that hasn't made a stir internationally yet. This Grand Prix could be as fine a start as any though.
 
 ### Game 1
@@ -95,7 +95,7 @@ They started trash talking each other in Swedish, a language this reporter unfor
 
 When I woke up 10 minutes later the two players finally decided on a number: 2. They both lost two life and the ensuing attack brought Olle down to 2.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a864.jpg)
+![](https://i.ormos.uk/80/6b/806b0d683e8ddf76849ad3e6cbab7808cb93b60a3a4848371487f0e3f025d9eb.jpg)
 
 A Wave of Indifference later the game was David's.
 
@@ -114,7 +114,7 @@ The downside of the large Anurid really came into play this game though with Oll
 
 David played first hoping to get yet another explosive start playing his trdemark turn one Goblin. He wasn't able to follow it up with a two drop though and his inability to find a third land after cycling twice only compounded on his difficulties.
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a865.jpg)
+![](https://i.ormos.uk/f1/05/f105f907247969fef0696062795d919d595cadc13c6593f1cd4a1024fa59f787.jpg)
 
 Olle's draw wasn't stellar either as he just played some facedown guys that traded with some of David's dorks. The turning point came when Olle started playing face up creatures... a Severed Legion and a Wretched Anurid gave the manascrewed David a lot of trouble.
 

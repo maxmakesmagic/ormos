@@ -53,7 +53,7 @@ archive_source:
   sha256: 103ad69a607e3e014f8b82df6fdabc17dcda69a5a546c5e59085340875323a4a
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a849.jpg)
+![](https://i.ormos.uk/f4/05/f40598847bab9755fac3b7ed4d4098e773fddd1b50231f08b9f33994fc619ecc.jpg)
 
 You all know the German. Dirk Baberowski may have a Pro Tour Championship and a Masters victory with his team, Phoenix Foundation, but what few people remembered is that he had already won a Pro Tour before semi-retiring from the game. 
 
@@ -130,7 +130,7 @@ Dirk flashbacked the Analysis to go down to five and tried to play Flametongue K
 
 Dirk: "I was afraid of that."
 
-![](http://www.wizards.com/sideboard/images/euro02/a850.jpg)
+![](https://i.ormos.uk/41/81/4181467e04ce9893df52e51a585648135185aeb70910e2b4917450117e1fdf8f.jpg)
 
 All the German could do was drop another Looter and let the Italian have his way. Santin thought for a moment before flashbacking Deep Analysis and sending everyone in. Again a Familiar traded with Basking Rootwalla.
 

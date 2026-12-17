@@ -185,7 +185,7 @@ render_recovery:
 
 318 players came to New Orleans today to compete in an Extended format that was entirely unexplored. Since Worlds, Goblin Lackey, Frantic Search and Entomb were banned in an effort to slow the game down. 
 
-![](http://www.wizards.com/sideboard/images/ptno03/996.jpg)
+![](https://i.ormos.uk/f6/de/f6de7a1a0f14c4d7bf24ac54bd0ac852b5b6dcbf61170555e62c5b0ce43de29f.jpg)
 
 On the other hand, *Mirrodin* was printed.
 

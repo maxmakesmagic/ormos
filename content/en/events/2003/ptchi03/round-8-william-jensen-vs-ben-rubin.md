@@ -131,7 +131,7 @@ render_recovery:
   - Unholy Grotto
   occurrences: 136
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a828.jpg) Read about their draft [here](/en/events/2003/ptchi03/draft-3-rubin-thoren-and-jensen).
+![](https://i.ormos.uk/4f/85/4f85e6c3c99364993204288ed219bc414251055f8fdbb19b42013a4599a95f86.jpg) Read about their draft [here](/en/events/2003/ptchi03/draft-3-rubin-thoren-and-jensen).
 
 Jensen and Rubin are young but experienced veterans of the Pro Tour who grew up with the game. Jensen is best known as a limited expert, and Rubin has had two Pro Tour finals appearances many years back, and also has two Masters championships under his belt. Both players arrived at today's rounds with 6-1 records, and are looking to start their day with a win.
 
@@ -145,13 +145,13 @@ Jensen- 0 Rubin- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a829.jpg)
+![](https://i.ormos.uk/dd/ad/ddade6049386ad1767a2cca9866552eef5791721858962cc0b6ad8955c0fe88a.jpg)
 
 Jensen started off with a second turn Biologist. It was joined by Mistform Dreamer, and Rubin summoned Wirewood Savage. Jensen played Lightning Rift and cycled a land to kill the Savage, so Rubin played another one. The Dreamer continued to attack through the air, and Ascending Aven showed up to increase the clock to five damage. Wellwisher and Leery Fogbeast gave Rubin a bit more to work with, but Jensen had a significant amount of pressure in the air, and played two morph creatures after an attack. Rubin cycled Solar Blast to kill the Dreamer, and Shock brought down the Aven. Both of Jensen's morphs attacked, and Leery Fogbeast and Wirewood Savage teamed up to block one. It was morphed to reveal Skittish Valesk, and Rubin was left with Wellwisher as his only creature. 
 
 Symbiotic Elf was played, and Jensen attacked with his morph, which was unblocked and morphed before combat to reveal Battering Craghorn. A Dreamer made the board a little better. The Elf attacked back, and Rubin played a morph. Jensen's Craghorn and Dreamer attacked, and Rubin blocked the first striker with his morph, which was revealed to be a Craghorn as well. Damage was put on the stack, and Chain of Vapor bounced back Jensen's Craghorn; Vitality Charm saved Rubin's. At this point in the game, the ground was even and Wellwisher was gaining two life a turn to nullify Mistform Dreamer's attacks. Clone gave Jensen a second Dreamer, and he was now able to get through for two damage per turn. Sparksmith made Jensen's position even better, but Threaten stole the Sparksmith, and Rubin used it to kill a Dreamer. It was then sacrificed to Rubin's Goblin Sledder before it went back to Jensen's side.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a830.jpg)
+![](https://i.ormos.uk/6e/f4/6ef43269dd8cffa414a05497fd07a06095e3e4f0a9d6757fddee50e616cfebab.jpg)
 
 Things were now back to even, with the Wellwisher and Dreamer keeping each other in check. Wave of Indifference was used to let Skirk Commando get through, and it killed the Dreamer. Jensen finally found a cycling card, and used it to target Wellwisher, but Rubin sacrificed two Goblins with the Sledder to keep it alive. A second Wellwisher came out the turn after, and Jensen used Choking Tethers to clear the way for an attack, bringing Rubin to three life points and killing a Wellwisher thanks to Rift. Morphs butted heads, and the battle turned out to be Riptide Biologist to Snarling Undorak. Another cycling card killed the remaining Wellwisher, and both Biologists attacked to bring Rubin back to three. This cleared the way for a big Undorak attack, but Rubin was far enough behind to allow the Biologists were able to win the race.
 

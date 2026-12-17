@@ -55,7 +55,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a587.jpg)
+![](https://i.ormos.uk/6b/b9/6bb9845753a3b7233fcaedd6c07eb8f11861426fa1172cff747a5fd2a1b9ae62.jpg)
 
 World Championships 2002 has had a number of strong stories come from its annals, but the most important in years to come may be Latin America's maturation as a Pro Tour force to be reckoned with. Never before has a Latin American made it to the Sunday of a Pro Tour, usually fighting amongst themselves for the scraps that are their continental Grand Prix' while the rest of the world has dined on steak. Now, like Carlos Romao, Ostrovich is just three small steps away from the ultimate prize.
 

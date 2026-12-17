@@ -343,7 +343,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a781.jpg)
+![](https://i.ormos.uk/f7/21/f7210a9ba0f66735ea2d5172d778f995fcfa216d2f89dfeac2c320bb0e73da8d.jpg)
 
 Pro rivalries happen for a number of reasons, whether a clash of personalities or a sincere respect for a worthy opponent. At this Worlds competition, a friendly rivalry has sprung up entirely by chance. Malaysian National Champ Sim Han How and Raphael Levy of France have been hanging out at the top of the standings since the close of Day 1. They faced each other in Standard, and How won. Then they wound up in the same draft pod twice, and split a match apiece. Now they have to do battle in OBC, and Levy's eager to even the score at 2-2.
 
@@ -357,7 +357,7 @@ Levy's only play was Werebear. How dropped a second Coffers, Edicted from the gr
 
 How 1 - Levy 0
 
-![](http://www.wizards.com/sideboard/images/worlds02/a783.jpg)
+![](https://i.ormos.uk/19/f3/19f34c4377bee652fa2d09ef62119896b45982052d54e6d19d2978bf73dbe4e4.jpg)
 
 Levy was unexcited about a hand of Wonder, Werebear and five lands, but kept all the same. His Werebear met an Innocent Blood. Mental Note powered up his graveyard, and he lost a forest to How's Rancid Earth. Seton's Scout survived only long enough to be Edicted away.
 

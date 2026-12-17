@@ -287,7 +287,7 @@ Wolfman was in fact planning to draft green, and did so in *Judgment*, taking ma
 
 At one point Pollock had to D-draft a black card, and his teammates opted for him to take Masked Gorgon instead of Filth, handing Dirk a Filth for the second draft in a row.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a755.jpg)
+![](https://i.ormos.uk/3a/24/3a2417124c0b2a5436ea7aecd1d5c4dc1111eff41d6909d39a88eed0037c8275.jpg)
 
 As the dust settled, Marco didn't get any decent damage removal from *Judgment*, making his deck very vulnerable to the one Flash of Defiance in Pollock's deck. Pollock also got a seventh-pick Worldgorger Dragon that could be trouble for Blume.
 

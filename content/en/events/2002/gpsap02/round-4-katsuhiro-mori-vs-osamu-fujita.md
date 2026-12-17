@@ -53,7 +53,7 @@ archive_source:
   sha256: ea797ab561b8d595e4480ccf1791f9afda1faf69bbfb44738d34f2f6599ca15f
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a983.jpg)Katsuhiro "Flickering" Mori is always a spectator favorite in the Feature Match area. His blinding play speed combined with prodigious  
+![](https://i.ormos.uk/3f/ad/3faddce40f172efa49040c493216390b53bc14b2a4bee0bdfa1971f4326ffd1f.jpg)Katsuhiro "Flickering" Mori is always a spectator favorite in the Feature Match area. His blinding play speed combined with prodigious  
  skill and good humor make him a treat to watch. Last year's Rookie of the Year, he recently added another notch in his belt with a Grand Prix win at Nagoya alongside P.S.2 teammates Masashiro Kuroda and Masahiko Morita.
 
 His opponent, Osamu Fujita was instrumental in getting him that Rookie of the Year title. Together with Itaru Ishida they were Anchans, and ripped up the Team Grand Prix circuit to help Mori get the pro points he needed. Now they face each other in single combat. Mori is playing green-white madness, while Fujita is running mono-black control.
@@ -66,7 +66,7 @@ Mori "rallied" with Tireless Tribe and then another Mongrel after Fujita readied
 
 Fujita 1 - Mori 0
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a982.jpg)
+![](https://i.ormos.uk/06/8a/068a1f31bb03ba976b5668d09ecb87bdd98b33448d41a4d185df16c0eb11dce0.jpg)
 
 Mori came to his senses for Game 2 and mulliganed an awful hand. His reward was more of the same. He kept six with just Sungrass Prairie. He ripped two forests off the top and was off to the races. First came Tireless Tribe, then Arrogant Wurm, then Anurid Brushhopper.
 

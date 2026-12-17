@@ -67,7 +67,7 @@ render_recovery:
   - Moment's Peace
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gprei02/a913.jpg)
+![](https://i.ormos.uk/4d/6d/4d6d11c7d8e65cefbe04ccf122cab86c092f372f69bf40747167a75bb1f98e3e.jpg)
 
 This match-up sees two control decks facing off. Marco has a Psychatog deck and Sam has the Awakening deck which was used by some members of Team Punisher at the Pro Tour in Houston. It's an incredibly favorable match for the German.
 
@@ -81,7 +81,7 @@ Marco Blume 1 – Sam Gomersall
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gprei02/a915.jpg)
+![](https://i.ormos.uk/7c/02/7c0262b048f1e0bc9e067d9da759bc482698b768805406bf32393b41f6642c73.jpg)
 
 Sam had to take a mulligan going first, and stalled on two lands for a turn. Although he then managed to Intuition for Accumulated Knowledge, Blume had a Counterspell. Meanwhile the German was applying the one point beatdown with a Psychatog.
 

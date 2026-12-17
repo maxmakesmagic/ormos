@@ -86,7 +86,7 @@ render_recovery:
 ---
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/646.jpg)
+![](https://i.ormos.uk/11/76/1176613d171558f35ac370f515cdbc84171a2751c3c18b1990eee8a2a2b6f39d.jpg)
 
 Lightfoot chose to play first and was the first to summon with a Cathodion on turn three. Grain was more than happy to make it his end of turn Shatter target, dealing Lightfoot 3 damage in the process. Grain then untapped and brought out a Nim Replica, which was matched by a Lightfoot Frogmite. The Frogmite declined to block the replica and Grain brought down a Nim Shrieker.
 
@@ -94,7 +94,7 @@ The frog summoned up all its courage and attacked back, with a Myr Enforcer summ
 
 Lightfoot decides that he should stay on the defensive and passes the turn with all three dudes coming in for the kill. Enforcer blocks the Golem and when it's pumped twice the Replica is Regressed, with the Enforcer gaining Predator's Strike to keep it alive.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/642.jpg)
+![](https://i.ormos.uk/e1/1d/e11d998e4af97a76fd48e36ace58544e9bbfc1a9ea69e051c7476da32e143f9f.jpg)
 
 After all the defensive work the Enforcer goes on the attack, with a Fangren Hunter joining it.. Before combat Grain summons the Replica and a Leaden Myr, using the Shrieker to knock Lightfoot down to 1 life point. The Hunter and the Enforcer charge into the redzone and are met by a double block on the Hunter by the Replica and the little Leaden Myr. Goblin Replica comes into play for Lightfoot but he is unable to do anything when Grain uses Scavenger to dig back his Myr and summons it, giving the Shrieker the one power it needs to deal the final point of damage.
 

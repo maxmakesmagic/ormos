@@ -187,7 +187,7 @@ render_recovery:
   - Pardic Arsonist
   occurrences: 150
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a127fm5cunnngham.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/54/7a/547aa37e1a7a795b594e3a04ee865aed615e7af949b6b2b092bdccc6a1d9aff5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jeff Cunningham</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jeff Cunningham is fresh off his Top 8 at Pro Tour-San Diego, but perhaps is more known for his current participation is "Magic Colony." Ed Fear is recently off of a one-year suspension from the DCI but has already qualified for PT-Nice with a PTQ win just a couple of weeks ago.
 
@@ -205,7 +205,7 @@ Fear once again chose to play first, and was under early pressure from an Escape
 
 On Fear's 5th turn he went for an Aven Windreader, looking to fly over Cunningham's team, but the Canadian had Syncopate. Cunningham was forced to discard a Springing Tiger and a Seton's Desire the following turn when Fear cast Last Rites, slyly discarding an Obsessive Search, negating the card loss.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a126fm5fear.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ed Fear</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4f/2b/4f2b7c2832fc89b52eabae29241ca191e07ebf44f597e94ec1bb9897c090d328.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ed Fear</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Fear tapped out to cast Organ Grinder and Escape Artist on his next turn, however Cunningham had the answer with Engulfing Flames; first on the OG at the EOT (remind you of the PTR-EDT match?) and then, on his turn for the Escape Artist.
 

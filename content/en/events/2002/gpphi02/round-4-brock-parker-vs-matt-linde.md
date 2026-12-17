@@ -188,7 +188,7 @@ Matt Linde is a former US National Champion, and also has a Worlds top 8 to his 
 
 Brock won the die roll and elected to play. He took the dreaded trip to Paris while Matt kept his hand. Despite the mulligan, Brock led with a turn 2 Elvish Warrior. Matt countered with a turn 2 Sparksmith. The Sparksmith did little to hold off the Warrior, and Brock continued with a Wellwisher and a Goblin Sledder. Matt shot the Goblin Sledder and summoned a Morphed creature. Brock untapped and cast Solar Blast targeting the Sparksmith, frustrated that he didn't have the second Mountain to cycle it.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a961.jpg)
+![](https://i.ormos.uk/73/b1/73b1ca489b7c4d636cd5af945bade61cb1d78f9ad9f7afae3fefea04055e59ed.jpg)
 
 Linde's Morphed creature was revealed to be a Daru Healer, but it could not save the Sparksmith on its own. All the while, Wellwisher continued gaining Brock life and Elvish Warrior kept working, bringing Matt to 11 and Brock to 21. The shenanigans seemed to end when Matt summoned Exalted Angel. 
 
@@ -205,7 +205,7 @@ Linde - 0, Parker - 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a962.jpg)
+![](https://i.ormos.uk/2f/59/2f5900dfeddadbfcedb7d05274e624186397902aa8a452f9af0db7cc8fa2bf5b.jpg)
 
 Linde chose to play first, and no one took a mulligan. Both players had good starts: Brock had turn 2 Voidmage Prodigy, but that was met by Linde's turn 3 Sparksmith, slipped in while Brock was tapped out. Kai met his end at the hands of the goblin, and Linde played a Morphed creature. It was revealed to be Exalted Angel turn 5.
 

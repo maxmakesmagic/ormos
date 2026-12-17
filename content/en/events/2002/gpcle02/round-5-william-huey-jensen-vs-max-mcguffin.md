@@ -81,7 +81,7 @@ render_recovery:
   - Mind Sludge
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a970.jpg)
+![](https://i.ormos.uk/96/c2/96c201ef493a193319632fdb2ae2ddf8d4645b45cbc2682387091922bd22c8c3.jpg)
 
 Round Five paired William "Huey" Jensen, one of the Pro Tour's most entertaining regulars against Max McGuffin, a local player and Junior Super Series Champion. Huey immediately announced his distaste for the format to me.
 
@@ -93,7 +93,7 @@ Max chose to play a version of Green/Blue Madness. His deck looked fairly standa
 
 Max won the die roll and started things up with the popular turn one Careful Study. The Study got him a Rootwalla in play and a Deep Analysis in his graveyard. He followed it up with a turn two Quiet Speculation for 3 Roar of the Wurms. Huey wasn't bothered by any of this. He played Tainted Pact, found a Burning Wish and Wished for Tombfire to clean out Max's graveyard. Max didn't let this stop the beats. He played an Elephant Guide on the Rootwalla and started beating him down with the Rootwalla and a Mongrel.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a966.jpg)
+![](https://i.ormos.uk/2d/3e/2d3e21692407dc78a09cb58c8432c36ce1533c9965b4180a790ea24e74e3e146.jpg)
 
 Huey was in trouble. He was down to 12 and could only answer with a Diabolic Tutor. Max attacked and pumped putting Huey on 4 life. Huey brought the Mutilate he tutored for down on Max's team. Max still had an Elephant and knocked Huey down to one life. Huey had a long way to go to turn the game around. He played Edict on Max's next creature and Tutored again. He tried ending the game early with a huge Magnivore, but Max had the Circular Logic to end that plan. Neither of them did much for the next three turns. Huey played and then flashed an Earth Rift trying to knock out Max's green mana. Max had a nearly endless supply of forests from his hand though. Max made an Arrogant Wurm, then a Rootwalla, then a Mongrel, but Huey made him sack each of them one at a time. Finally Huey found a Recoup and began to go to work on Max. He Recouped a Tutor, Tutored for Mirari, drew into a Tainted Pact. Copied the Tainted Pact. Then copied a Burning Wish and Morbid Hungered his life back up to 7. Max gave up after this and conceded.
 
@@ -103,7 +103,7 @@ Game 2 was another close one. Max started off with a Careful Study that didn't t
 
 Max played a Squirret Nest to get back into the game and Huey just laughed at him. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a965.jpg)
+![](https://i.ormos.uk/a3/5f/a35fcb75a62edc69557b99bd58df066019eb840cc15b222cbb79e867462a0459.jpg)
 
 "That's pretty good against the land destruction deck!"
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: a5daca6a52ccb3b29ad7cca14315bbd1955cba96d0492f1fed3b813db6d15852
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a824.jpg)
+![](https://i.ormos.uk/1e/9f/1e9f754362c56d708d8da58e74784b5f9261b11e0f795631cd8d5b2ece92d4b3.jpg)
 
 In the quarterfinals, Anton Jonsson from Sweden was paired up against David Brucker from Germany. Unfortunately for Jonsson, who played Mr. Finland, he had encountered the only really bad match-up of the whole playoff—Brucker's Psychatog deck.
 

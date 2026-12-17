@@ -82,7 +82,7 @@ render_recovery:
   - Timberwatch Elf
   occurrences: 28
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a806.jpg)
+![](https://i.ormos.uk/0d/85/0d85a06feac2730ae93eaf19afed8b803fe661ec21bca899136bc8dc3b97d1a8.jpg)
 
 Don't call it a comeback? At this point, the story practically writes itself anyway. Thanks to Kai Budde's unbelievable accomplishments, Jon Finkel is firmly connected to his "Second best player of all time" label. Finkel even lost to Kai in the Semifinals of Pro Tour Chicago, but to be fair Kai had a much better deck.
 
@@ -94,7 +94,7 @@ He abandoned the white plan immediately, picking up a pair of Mistform Dreamers 
 
 In the second pack, Finkel took Skirk Commando over Choking Tethers, and then Ascending Aven over Skirk Commando. Mistform Wall came third, then Threaten, and a nice gift in a fifth pick Skirk Commando. Searing Flesh and Complicate rounded out the rest of *Onslaught*. Finkel's *Legions* pack was hardly impressive. He first picked Covert Operative, passing Flamewave Invoker. He drafted Riptide Director second and Flamewave Invoker third, as green cards kept coming his way.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a801.jpg)
+![](https://i.ormos.uk/9d/c6/9dc60e7ddb132e9e61ce1eaedd22d7e2079989cea8ebd74285c6f5af94a5600a.jpg)
 
 This was interesting, because Barbero to his right was green/red, and Jorstedt to his left was green/black. Because the green in *Legions* was so deep at this table, the green cards would go right through Finkel and to Jorstedt. For example, Barbero took Feral Throwback over Timberwatch Elf, which went right through Finkel and over to Jorstedt fifth. This is not to say that Finkel did poorly, since he got the lion's share of blue. He drafted Walls of Deceit fifth and sixth, which will combo very well with his two Skirk Commandos- his opponents would practically need to take a 50/50 chance to lose card advantage when deciding whether or not to block. 
 

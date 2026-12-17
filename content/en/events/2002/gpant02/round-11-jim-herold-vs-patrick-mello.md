@@ -53,7 +53,7 @@ archive_source:
   sha256: 1f53cfea5c98f594e7690ef83e9c1d56983e6f3693ecb3293bb628c8c7ebc12b
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpant02/a914.jpg)
+![](https://i.ormos.uk/cc/52/cc52e2a2ec041da224c878e4fe46234f4adddafa497b618e4f98a75384e3f97b.jpg)
 
 This round pits two strong Germans against each other. Patrick Mello is a member of Team Godzilla and has both Pro Tour and Grand Prix top 8's to his credit. Jim Herold has won three Grand Prix, one as part of team Three Heroes and two individual titles.
 

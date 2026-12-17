@@ -86,7 +86,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a819.jpg)
+![](https://i.ormos.uk/42/0c/420c32143e797c8947b665979461d42ed3d36564fa3d9f0eec29d7953b198856.jpg)
 
 Tashiro played Wirewood Elf and a morph, and Finkel brought out Severed Legion. Berserk Murlodont gave Tashiro a bigger beatdown creature, and his morph attacked for two damage. The Legion attacked back, and Finkel summoned Ascending Aven. The race was on, and Tashiro seemed to be ahead after playing Treespring Lorian. The Aven and Legion attacked for five, and Finkel only had Mistform Dreamer and Withered Wretch to hold down the fort.
 
@@ -96,7 +96,7 @@ Finkel- 0 Tashiro- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a821.jpg)
+![](https://i.ormos.uk/84/59/84591cf02e229e48ca700948dcb9de534f97129e723dc9b6d57b705148b3c9a8.jpg)
 
 Finkel played a two-drop in Withered Wretch, and Tashiro played a Wirewood Herald that chump blocked right away, searching out Patron of the Wild. Embalmed Brawler came out as a 4/4, and Tashiro played a morph creature. Finkel's team attacked, and the morph (Nantuko Vigilante) traded with the Wretch. Festering Goblin and Nantuko Husk made Finkel's board look even better.
 
@@ -108,7 +108,7 @@ Finkel- 1 Tashiro- 1
 
 Once again Tashiro had a second turn Wirewood Elf, and brought out Goblin Sledder along with a morph creature on turn three. Finkel summoned Severed Legion, and took three on the chin when Tashiro attacked. Another morph joined Tashiro's side, and Finkel went for the evasion plan, attacking with the Legion and summoning Mistform Dreamer. Tashiro kept pounding the ground, attacking and bringing out another morph creature. Finkel would need something to hold back Tashiro's attack if he wanted to win, and got it, playing Crypt Sliver and Festering Goblin. Wave of Indifference stopped all blockers, and Tashiro attacked with his team, bringing Finkel down to four life points. On the following turn he attacked with all his creatures once again.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a820.jpg)
+![](https://i.ormos.uk/ce/48/ce48231c48f9dc30a2ddcf20b4e6fed9676d2b2174fdf4cd9264fefa9795260e.jpg)
 
 Thanks to Mistform/Sliver tricks, combat didn't quite work in Tashiro's favor, as he lost three creatures to Finkel's two. Tashiro followed up by playing Symbiotic Elf\- he had Chain of Plasma in hand, and was trying to force through the extra point of damage so that he could finish Finkel off. It is very likely that Tashiro should have waited to use Wave of Indifference until he had enough damage on the table, since Finkel did not have a significant clock putting pressure on Tashiro.
 

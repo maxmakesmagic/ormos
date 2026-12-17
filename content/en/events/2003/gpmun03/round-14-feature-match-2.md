@@ -80,7 +80,7 @@ render_recovery:
   - Neurok Spy
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm14.jpg) Dirk Hein, former German national champion (1998) started into the tournament with 3 Byes. He got those byes due to his high rating, which he got mainly at worlds. He didn't play in the main event, but played very many Side-events instead, winning all of them. Efkan Yueksel also started with 3 Byes, which he got in a Grand Prix Trial tournament. Even though he's been active since 1995 he is still an amateur without much experience in big tournaments, although he competed at German Nationals this year.
+![](https://i.ormos.uk/7f/c8/7fc8ce63372553136bc40ea1a5fa1ade034657384bf02ee14614bafb7253c8db.jpg) Dirk Hein, former German national champion (1998) started into the tournament with 3 Byes. He got those byes due to his high rating, which he got mainly at worlds. He didn't play in the main event, but played very many Side-events instead, winning all of them. Efkan Yueksel also started with 3 Byes, which he got in a Grand Prix Trial tournament. Even though he's been active since 1995 he is still an amateur without much experience in big tournaments, although he competed at German Nationals this year.
 
 ### Game 1
 

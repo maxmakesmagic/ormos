@@ -106,7 +106,7 @@ render_recovery:
   - Violent Eruption
   occurrences: 48
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a930.jpg)
+![](https://i.ormos.uk/10/31/1031617ba78270ac2f44c73982833f75c5bfbbc77fa273ad3fdd7b760915a433.jpg)
 
 If there is one expression you often hear in European **Magic** it's certainly "good Dutch player". It somehow comes with the territory. If you are Dutch, and you play in premier events in Europe, you will play well. Victor is another of those players.
 
@@ -117,7 +117,7 @@ Across the table Gabriel Nassif is also a member of a larger portion of the Euro
 
 Nassif probably wasn't too happy when he saw the cards in Victor's hands with his second turn Fiend: Phantom Centaur, Arrogant Wurm, Violent Eruption and Barbarian Bully. His eyebrows arched as he understood how hard this round would be. After some notes he took the Eruption.
 
-![](http://www.wizards.com/sideboard/images/euro02/a931.jpg)
+![](https://i.ormos.uk/62/d1/62d1a620ef82dcf472d85afb92588d8c25ecfbbe11f10ce66c967fbb04dd22f9.jpg)
 
 In came the Bully, followed by the Centaur as Gabriel dropped Whispering Shade and used Grizzly Fate. One of the bears jumped in front of Centaur. In came the Wurm.
 
@@ -141,7 +141,7 @@ After a mulligan, Nassif again had a second turn Fiend and again had reason to w
 
 Meanwhile the Dutch was busy setting shop: Krosan Archer, Narcissism and Arrogant Wurm. The best that Gabriel could do was play a second Torturer and Earsplitting Rats (losing Morbid Hunger while his opponent discarded a Forest).
 
-![](http://www.wizards.com/sideboard/images/euro02/a932.jpg)
+![](https://i.ormos.uk/be/30/be30101319f161bf7514f635081250ab3e1160dd52856c3c410f6ca4518c5d99.jpg)
 
 The green duo took trips to the red zone dropping Nassif to eight before he resigned himself to chump blocking. Seeing his opponent with five mana open Victor only sent the Archer, hoping to draw a potential Second Thoughts to this creature and not the Wurm.
 

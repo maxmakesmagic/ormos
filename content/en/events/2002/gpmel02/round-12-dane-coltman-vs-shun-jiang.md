@@ -82,7 +82,7 @@ render_recovery:
   - Crown of Suspicion
   occurrences: 40
 ---
-![](http://www.wizards.com/sideboard/images/gpmel02/a898.jpg)
+![](https://i.ormos.uk/3b/9d/3b9ddb30c7c12a99bd2b83e99107074d132795b7d97afd330e94a231117207c5.jpg)
 
 This is a match between the local lad Jiang (Kangar within Team Heaven) and the near-north invader, Dane from Canberra. It would be a close match-up between BW beats and RG (elves and goblins), with the loser being knocked out of contention for the top 8.
 
@@ -108,7 +108,7 @@ From this point it was simply a matter of Jiang casting chump blockers for the a
 
 Jiang wins – 1 game all.
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a899.jpg)
+![](https://i.ormos.uk/d2/76/d276722f820d2944792a07e9667a562d4900381cb81d972095bc4aab105f8274.jpg)
 
 Jiang added his second Naturalize for Explosive Vegetation; Dane makes no changes.
 

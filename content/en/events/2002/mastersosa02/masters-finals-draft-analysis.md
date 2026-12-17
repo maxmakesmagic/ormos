@@ -53,7 +53,7 @@ archive_source:
   sha256: fbf054e812a57068dde52d2dea2fb71f8db388954e996f7473b2f3f2a8cfda5e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/mastersosa02/a442.jpg)
+![](https://i.ormos.uk/85/23/85231ff90aa98b4cdd36e9092135ad0ba29fdfa48b6a9a56888e2d147b159ea5.jpg)
 
 German Team Phoenix Foundation faced off against Japanese Team Panzer Hunters in the finals of the Masters series in Osaka. The winning team stood to win $60,000, while the second place team would take home a cool $30,000. The Hunters consisted of members Reiji Andou in the "A" seat, Kazuyaki Momose in the "B" seat, and Itaru Ishida in the "C" seat. The Foundation included Marco Blume in the "A" position, followed by Kai Budde in the "B" and Dirk Baberowski in the last seat. The Japanese team won the die roll and choose to have the Germans begin with the first pick. 
 
@@ -69,7 +69,7 @@ In the fourth pack, Kazayuki took Chainflinger, a card capable of dismantling an
 
 The Phoenix rose from the dead in the next set of packs, easily opening higher quality cards than their opponents. Dirk added an Overrun to his Blue/Green deck, while Marco picked up two Whispering Shades, which would surely be crucial in his matchup against Reiji's Blue/Black deck. Itaru began to put together a really interesting White Weenie deck, adding a Pianna to his Divine Sacrament and host of other white creatures. 
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a443.jpg)
+![](https://i.ormos.uk/07/cd/07cd9c3afb8ee10806cac958f7a1b0742e2cce39921078ce0f803a12431ed0b1.jpg)
 
 One of the crucial moments in the draft came when the Japanese team decided that Itaru should draft a Deluge to counteract Baberowski's Overrun, leaving the very powerful Caustic Tar in the draft for Blume to take. This enchantment usually causes all sorts of problems for a Blue/Back deck to battle. 
 

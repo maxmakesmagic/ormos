@@ -84,7 +84,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/630.jpg)
+![](https://i.ormos.uk/85/b3/85b3ac558291cd20cf080a576b05ffab839b8d74b035510ca6e57d5522d55be2.jpg)
 
 Both players begin the game with Spellbombs, Copeman with a Pyric and Bow with an AEther. The two then match Leaden Myrs but Copeman decides to Spellblast Bows, summoning a Slith Firewalker and sending it and the Myr into the red zone. Bow stalls on two mana but has another Leaden Myr, praying that it'll stay alive long enough to become active. It gets Electrostatic Bolted before the attack phase and Copeman drops down a Vulshok Gauntlets to go with his beat force.
 
@@ -100,7 +100,7 @@ Copeman thought long and hard about his hand in game 2 before deciding that it w
 
 Bow decided to Domineer the little Leaden Myr, depriving Copeman of his black mana. Copeman had no need for his splash color and dropped down a Krark-Clan Grunt. Wanderguard Sentry was summoned by Bow revealing a hand of Electrostatic Bolt, Shrapnel Blast and Island.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/629.jpg)
+![](https://i.ormos.uk/97/4d/974d95679a1e5ce7ddc9055add8cc07e210014437808347346b4c2d5f84be975.jpg)
 
 With no evasion ability thanks to the stolen Myr the Grunt and the Spy traded off in Combat and Bow ended his turn. Copeman sent in his own spy and wore 4 damage back on his chin for his troubles. Ogre Leadfoot looked to give Bow some edge on the field and combined with the Sentry it set about reducing Copeman to 0 life. Bow continued to develop his board dropping down a Cobalt Golem.
 

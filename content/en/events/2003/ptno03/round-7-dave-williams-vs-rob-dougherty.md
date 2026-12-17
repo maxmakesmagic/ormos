@@ -75,7 +75,7 @@ render_recovery:
   - Cabal Therapy
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/ptno03/930.jpg) Entomb or no, Rob Dougherty can't be pried away from Reanimator in Extended. You can't fault him for it, seeing as how the deck has brought plenty of success, including a finalist appearance at last year's Extended Pro Tour in Houston. In lieu of the banned Entomb, Dougherty is playing Putrid Imp. Laughable, yes, but it allows for second turn Akromas. Williams is playing the Food Chain Goblin deck, that has plenty of pure aggression and an ability to "go off" as well. 
+![](https://i.ormos.uk/59/66/596690a6e6d1e380db24e47d8a675e9b6863c6517f72ebd3347d0fb3b3aa115b.jpg) Entomb or no, Rob Dougherty can't be pried away from Reanimator in Extended. You can't fault him for it, seeing as how the deck has brought plenty of success, including a finalist appearance at last year's Extended Pro Tour in Houston. In lieu of the banned Entomb, Dougherty is playing Putrid Imp. Laughable, yes, but it allows for second turn Akromas. Williams is playing the Food Chain Goblin deck, that has plenty of pure aggression and an ability to "go off" as well. 
 
 ### Game 1
 
@@ -86,7 +86,7 @@ Williams- "What in the...?!?!"
 
 Williams played Mox Diamond and a Chrome Mox, then a Goblin Piledriver. Dougherty discarded Akroma to the Imp and Reanimated it, then attacked with the Angel and the Imp for seven damage. Williams couldn't find the Food Chain he needed to go off, and conceded.
 
-![](http://www.wizards.com/sideboard/images/ptno03/929.jpg)Williams- 0 Dougherty- 1
+![](https://i.ormos.uk/f7/e1/f7e11da3ecb948a5e8bb7804e6e2f1906f2c1e2bb862d24c40734bf14f0b0520.jpg)Williams- 0 Dougherty- 1
 
 ### Game 2
 
@@ -98,7 +98,7 @@ Williams- 1 Dougherty- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptno03/931.jpg)
+![](https://i.ormos.uk/41/a9/41a9882c69ccfc1509e25ee56d7040c12b1e33a859d96799136c87a22066342d.jpg)
 
 Dougherty had a first turn Tarnished Citadel, and Williams played Mogg Fanatic, then a Piledriver on turn two. Vampiric Tutor on end step was followed by Engineered Plague on Goblins, and Williams played a Ringleader, which got him a Prospector and a Recruiter. Despite the Plague, the two Goblins still dealt three damage when they attacked. Cabal Therapy took the Recruiter out of Williams' hand, leaving the Prospector, Mogg Fanatic and a Warchief.
 

@@ -78,7 +78,7 @@ Spain's Omar Sagol is well known in his country for his good results in local ev
 
 Omar wins the toss and chooses to play first. Despite his mulligan he offers Jeudon a strong start with turn two Sparkmith turn three Morph Creature. Indeed morph is really dangerous in red/green as green monsters ar big and red are tricky. Florent had a good start too with his three colors on turn three, plus a Wirewood Elf and a morph creature.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a983.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Getting ready for the first Feature Match of the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/85/88/8588b8fdc06916a9585e51b08a4476d18cd7d9cc75eff61fefbcc9f322fc39eb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Getting ready for the first Feature Match of the day.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He chooses not to block Omar's morph first attack and to keep all his mana opened for the next one, but Omar prefers to avoid the fight. He plays Symbiotic Elf and passes his turn, at the end of which Florent reveals his mysterious creature, a Skirk Marauder that kills Sparksmith. A Crown of suspicion and two turns later, a Timberwatch Elf joined each side and Omar is up 17-14. As he always does, Florent chooses defence better than attack, and as he always does, he plays slooooooowly. He adds a clone (a third Timberwatch Elf) but he goes down to six before he can use it. At this time, he also plays Wellwisher and Misform Dreamer but they die at the end of his turn as Omar plays Starstorm for one.
 
@@ -95,7 +95,7 @@ The elf-clone received help from Misform seashift, Goblin Sledder and Ridgetop
 
 At this point, Frenetic Raptor just reached the table and Omar enjoys the fact the annoying double strike creature can't block to attack with the Basher who kills Sledder. Florent needs to counter attack very fast, for he doesn't loose the game of course but also because there are only 15 minutes left on the round. He attacks with ridgetop Raptor, kills Symbiotic Elf, play a morph creature and enchant his 3/1 illusion with Lavamancer's Skill.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a982.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Omar Sagol studying the table while Jeudon lounges.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/43/d5/43d5704bc18861bca2b5bafae13c03f13f2a36d256875297c826672715f6ee89.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Omar Sagol studying the table while Jeudon lounges.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The problem with slow players often come from attack phases. One minute to decide who attacks, two to choose the blocks, three more to think about how to pump...
 

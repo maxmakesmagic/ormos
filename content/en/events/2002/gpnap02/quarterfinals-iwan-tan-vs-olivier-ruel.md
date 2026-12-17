@@ -80,7 +80,7 @@ render_recovery:
   - Mystic Zealot
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a883.jpg)
+![](https://i.ormos.uk/11/bc/11bcb5a279649c822da17851069428271eb91627b474969a7c73c3164b7a571e.jpg)
 
 Olivier Ruel needs no introduction, coming out fresh from his second place in Osaka recently. He brought his Winnie the Pooh as usual, and that definitely brought him luck so far.
 
@@ -104,7 +104,7 @@ Tan made the first play by a turn two Patrol Hound; which got killed directly by
 
 Tan kept his pressure up playing Hydromorph Gull, backed up by Balshan Collaborator. Olivier had a Barbarian Lunatic on his side, which dealt the first two damage to Tan. He made then another Lunatic. Ruel then killed the Balshan by saccrifying his tapped Lunatic. Faded not Tan played out Aquamoeba and Teroh Faithful. Ruel played a Crackling Club and passed the turn. Tan slowed down after drawing, for the first time in this match, to re-exam the situation. Tan then sended his Gull into combat, which was killed by the Club and the Lunatic direct damage power. Tan then played a decisive Chamber of Manipulation.
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a882.jpg)
+![](https://i.ormos.uk/86/6a/866a2f95234994a185500a724e16c517e9f97296a3633f1b39c3f702808a418a.jpg)
 
 Ruel just laughed and replied with his tiny Mystic Visionary. Tan sent in his creatures like nothing had happened. Ruel blocked the Aquamoeba with the Visionary, played the Gallantry on it. Tan replied by Chambering it. 
 
@@ -126,7 +126,7 @@ The Chamber came out and joined the party. With four cards in hand Tan had thing
 
 Zealot came out to help Ruel on his quest. He then used his sideboard tech, Earth Rift on the Chambered land. The match was turned again. 
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a881.jpg)
+![](https://i.ormos.uk/60/99/609961e3d53f96e785ed65efe5bf1588ea075d4c82d9712431d265f0f8797479.jpg)
 
 Not many seconds went by before Tan played his good card, Cultural Exchange, giving away the Phantom Whelp and Patrol Hound for Pardic Arsonist and Mystic Zealot, with threshold. The table was turned once again. 
 

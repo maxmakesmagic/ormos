@@ -76,7 +76,7 @@ Despite a game loss for his noisy behaviour in the previous round, Collins manag
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/651.jpg)
+![](https://i.ormos.uk/ff/41/ff41de9a40cc816c08026e4e8d18638e1031cd0dc65dc51a7cb43c11bf94b480.jpg)
 
 A second turn Tel-Jilad Chosen is the first play for Collins and it moves in for 2 points of damage. Gordon drops down a Tel-Jilad Chosen of his own and the two trade in the red zone. Collins has no turn four play and Gordon brings out a Clockwork Condor on his. Collins plays another land and passes the turn across, again with nothing to summon. The little Condor comes in to the red zone for 3 damage, putting Gordon ahead in the race 18-17. Gordon Shatters one of Collins artifact lands in an effort to keep him from making a play and drops down an Iron Myr. The plan proves effective as a land and a useless Leonin Scimitar enter play.
 
@@ -88,10 +88,10 @@ Gordon leads 1-0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/652.jpg)
+![](https://i.ormos.uk/70/2a/702a34eb69bf7569b32f70d61a32e8ac02363cc9aba4534e147231ea41bdaabd.jpg)
 
 Gordon once again has an early Tel-Jilad Chosen and Collins turn two response is a Bonesplitter. The Chosen moves in for two damage and both players fail to play anything on their third turns. The attack minded Chosen is paired up with a Clockwork Condor on turn 4 and they take Collins down to 11 life during the next attack phase. Collins' artifact land gets Deconstructed by Gordon and he uses the mana to jam down an Ogre Leadfoot. A Myr Enforcer is Collins last hope but it is met by a Shatter topping off an almost perfect draw for Gordon and handing Collins his first loss of the tournament.
 
 Gordon defeated Collins 2-0
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/653.jpg)
+![](https://i.ormos.uk/21/7b/217b53dfb8792dd42d500041e80945f194b3d7df0f66e2026ff1e3dbe06e014d.jpg)

@@ -138,14 +138,14 @@ Oops.
 
 Okay, that prognostication may not end up entirely accurate, but you never know. The following are the guys who are the most likely to make news at this year’s Championships, along with expert commentary from Pete and Steve!
 
-![](http://www.wizards.com/sideboard/images/gpphi02/845.jpg)
+![](https://i.ormos.uk/bc/42/bc4272ab9d30d5efbb7878a01345cfe74c1a4b3a1f556b2aabb415b8babb45b0.jpg)
 
 **Jeff Cunningham** –It’s possible that “ffeJ”, who recently took over Alex Shvartsman’s post over at Week in Review, is presently Canada’s best player, though the competition between 1-11 is ridiculously close. Jeff’s been hinting at a strong Nationals showing for a few years now. This may be his time.
 
 Pete: I think he’s running Trickery Charm in Standard  
  Steve: He’s a lot better than he was when he was 12.
 
-![](http://www.wizards.com/sideboard/images/gppra01/865.jpg)
+![](https://i.ormos.uk/12/7d/127d219190b6e2bfa4717c932d48f93b45ef83e8faeea45a6242d703abdc0895.jpg)
 
 **Ryan Fuller** – The Masters’ master, despite his disqualification in Venice and no show for Yokohama, is apparently making the trip to Montreal, and obviously has to be considered a favorite. Rust may be a factor.
 
@@ -157,7 +157,7 @@ Pete: If he makes it through the first deck check, he could be dangerous
 Pete: He won last year, right?  
  Steve: Yeah Pete, he won a decade after you did.
 
-![](http://www.wizards.com/sideboard/images/natcan03/999.jpg)
+![](https://i.ormos.uk/c8/c9/c8c99adce721690af600a4b305213e8d9c1fbd1f435ec1de7e3730aa122a3cce.jpg)
 
 **Rich Hoaen** – Canada’s newest member of the Top 8 club, Hoaen lost in the Quarters a year ago and is playing the best **Magic** of his life. He still has some work to do on his mental game, but his play has been very strong of late, thanks in large part to ***Magic** Online*.
 
@@ -169,7 +169,7 @@ Pete: He was a wee babe when I was considered good.
 Pete: Watch for the Ace up his sleeve.  
  Steve: Has very strong PT teammates.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/732.jpg)
+![](https://i.ormos.uk/f7/70/f77077ea03c1bb37ad4c6c8af81a1070583582104a526b7d011b8ad1c2b26253.jpg)
 
 **Dave Rood** – French Canada’s strongest player, Rood has been putting up results all year. Armed with a fierce sense of justice, look for fireworks if he and Fuller get paired up in the Feature Match area.
 
@@ -181,7 +181,7 @@ Pete: Hopefully, Quebec will separate soon so he can play in his own Nationals.
 Pete: I love his radio show  
  Steve: Go away. 
 
-![](http://www.wizards.com/sideboard/WORLDS2000/images/126.jpg)
+![](https://i.ormos.uk/cd/78/cd78888d0a3658396c96de378a0853d2952475d3ab08d4d34d9f0bedf046790a.jpg)
 
 **Gab Tsang** - Is Tsang the best player in Canadian history? He’s not at his peak any more, but he’s been so good for so long that it’s definitely debatable. Gab’s game has been put on the backburner for the last couple of months, and by his own admission, he’s not ready by his standards, but he’s made this team enough times that he can’t be dismissed.
 

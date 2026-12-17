@@ -53,7 +53,7 @@ archive_source:
   sha256: fbe1d3da88f335fd77f0e7cfcee706500bd38e1f966c7b6defc4fcde66fb60fe
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a104benafel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Benafel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/55/c3/55c3fa5781a74acbe02a504703381ff59f78678928c9a379fef4226d584f9392.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Benafel</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 All 8 members of the Magic Colony were let out of the madhouse to play today at GP Tampa. I got to sit down and ask a few questions to each of them throughout the course of the day, to find out how well they were doing today, and how their playtesting was going for PT Osaka next month. Here's what they had to say after round 6.
 

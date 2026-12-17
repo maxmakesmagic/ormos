@@ -112,7 +112,7 @@ render_recovery:
   - Kamahl's Sledge
   occurrences: 78
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a958.jpg)
+![](https://i.ormos.uk/29/07/2907584ca35b7e55e39fc8b15145e470c50b59511a83997f3bf40f78b0ab5d1b.jpg)
 
 Asian Grand Prix fixture Alex Shvartsman is in a bit of a bind. After dropping the unlosable match to teammate Nick Wong last round he has to draft himself a 3-0 deck in order to make Top 8. He summoned his concentration, and set about that task with a look of grim determination.
 
@@ -128,7 +128,7 @@ Shvartsman was visibly frustrated by his inability to open bombs. He had to take
 
 He also scored Hallowed Healer, Blessed Orator and a crucial Psionic Gift. He was also very happy to see Graceful Antelope come around twelfth. The goods in this pack really helped make up for his dodgy start.
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a956.jpg)
+![](https://i.ormos.uk/c5/ca/c5cad1ec35e5c04e4dabd695b883119f72dcd7b4f8c5d18ff7b7819ab6535f1e.jpg)
 
 Torment again let Shvartsman down in the bomb department. His first-pick options were Balshan Collaborator or Skywing Aven. Shvartsman took the Collaborator hoping for some good black, but in the worst case he could splash the Desire and run a couple of swamps. That aside, he brightened when he was passed Angel of Retribution. It didn't even sting that much to pass Hydromorph Gull.
 

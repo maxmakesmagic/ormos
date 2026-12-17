@@ -57,7 +57,7 @@ Masashi Ooiso is definitely the hottest player in Japan right now, and may very 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/natjp03/a976.jpg)
+![](https://i.ormos.uk/b1/91/b19102a62723d4f1899f3f99dd071e4598ead9b87a60fec73fa72310d5514196.jpg)
 
 Nakamura summoned Shepard of Rot, and Ooiso had Severed Legion. Nakamura’s Frightshroud Courier blocked and traded with the Legion, and Ooiso played a morph creature. Ooiso played Ghosthelm Courier and ended his turn. Nakamura flipped over his morph to reveal Sootfeather Flock, and attacked for three. Ooiso’s Courier blocked and traded with the Shepard, and he played two more morph creatures. Nakamura summoned Putrid Raptor, which was bounced right away thanks to Echo Tracer, allowing Ooiso to get through a significant sized attack. A few trades later, things seemed to he going well for Nakamura when he played a board dominating Frenetic Raptor, but Ooiso used Reaping the Graves to stay in the game. The Raptor attacked for six damage, and Deaths-Head Buzzard joined. Nakamura attacked with his flier on the following turn and Ooiso morphed up Mistform Seaswift, but Spark Spray killed it before blockers could be declared.
 

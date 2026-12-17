@@ -80,7 +80,7 @@ render_recovery:
   - Spikeshot Goblin
   occurrences: 23
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/d2hein.jpg)
+![](https://i.ormos.uk/3b/ab/3bab88d9e1e420c21b4c7cf70a0a75b99ccb5230c9c7c6d395a20c7d4a830051.jpg)
 
 With only two losses former German national champion (1998) Dirk Hein had the best chances to make top Eight. But first he had to draft once more, and the competition at the second table was tough: Yann Hamon and Antoine Ruel, to name just a few. 
 

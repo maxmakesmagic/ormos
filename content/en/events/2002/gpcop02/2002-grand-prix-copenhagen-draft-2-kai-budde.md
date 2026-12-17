@@ -84,7 +84,7 @@ render_recovery:
   - Pinpoint Avalanche
   occurrences: 27
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a894.jpg)
+![](https://i.ormos.uk/ef/6a/ef6ad40fc4d0d8472375cdf5abb10453fbe48e4e5b46283300e8c191a5861ca6.jpg)
 
 Kai was seated at the second pod for the final draft of the Swiss with his 9-2 record, and he was in a position between two very well-known players. The table was as follows from seat one Amiel Tenenbaum, Daniel Eriksson, Frederik Courtois, Jens Thoren, Mikael Polgary, Daniel Struik, Jelger Wiegersma and Kai Budde, so Kai was between Jelger and Amiel.
 

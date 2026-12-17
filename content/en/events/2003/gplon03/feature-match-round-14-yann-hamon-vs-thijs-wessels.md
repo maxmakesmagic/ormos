@@ -57,7 +57,7 @@ On 31 points, both of these players will be in with a win and out otherwise. Yan
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gplon03/a881.jpg)
+![](https://i.ormos.uk/5f/12/5f1290ab14777f2171143f958a7175a4477f4d58f056c6d86804e216ecdfe54f.jpg)
 
 Both players mulliganned and while Yann made a second turn Rift, Thijs played a pair of Silver Knights. They attacked for a while, but Hamon’s Silklash Spider soon stopped the beats. Thijs didn’t have anything else worthwhile in his hand, so he had to just keep saying go. Yann missed a land drop, but then found a Krosan Tusker. This allowed him to play Cabal Conditioning and destroy Thijs’ whole hand.
 

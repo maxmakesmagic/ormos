@@ -80,7 +80,7 @@ This was a rematch of round six, where they had played each other for the honor 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/natfra03/a944.jpg)
+![](https://i.ormos.uk/cb/8d/cb8d147726f51dc8017e30fdc7d9e2971881197bdef9446b101403017b53b51e.jpg)
 
 Olivier's version of Wake is a little different in that he has Angel's maindeck, which s becoming more standard, as well as more countermagic. Antoine played a second turn Wild Mongrel, which Olivier countered. Menard then played an Aquamoeba which resolved. He used it to drop a Basking Rootwalla into play.
 
@@ -92,7 +92,7 @@ Olivier Ruel 1 – Antoine Menard 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/natfra03/a943.jpg)
+![](https://i.ormos.uk/e5/c5/e5c5001a72a38659893b965afcd7b79622d39e7b0792580a9f09b4277ee9aaad.jpg)
 
 Olivier has an interesting sideboard with four Chastise. He brought all of these in and took out Mirari's Wakes and Miraris, which are next to useless in this matchup anyway.
 

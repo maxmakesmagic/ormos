@@ -108,7 +108,7 @@ render_recovery:
   - Stupefying Touch
   occurrences: 50
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a964.jpg)
+![](https://i.ormos.uk/2f/8c/2f8cae7435ab4acc2ee80dfbb9ac2b69659b830ed2387739b712a0fbe918644a.jpg)
 
 This year's European Championship seemed to be a fashion show as many of the player expressed their creativity with their hairstyles. Frederico for example had his hair dyed red.
 
@@ -141,7 +141,7 @@ Vollebregt 1 – 0 Bastos
 
 Frederico was a little bit upset for hawing drawn all but one of his lands but continued with his well known sympathy towards his opponents.
 
-![](http://www.wizards.com/sideboard/images/euro02/a966.jpg)
+![](https://i.ormos.uk/9c/9d/9c9d24f74982c0e75de83426e67fb3044f705f72643db5bbd0b30c2053a2a162.jpg)
 
 Joost played a Hydromorph Guardian on his third turn, which was met by a Halberdier. A Phantom Nomad with Cagemail teamed up with the Guardian. Then a Battlewise Aven entered play to start the hostilities as the Portuguese remained only with a Halberdier on his side. The Dutchmen was far ahead in terms of card advantage and went even more with Deep Analysis. Frederico found Arcane Teachings and cast it on his Barbarian. Joost had found a Churning Eddy to completely wreck all defences Bastos had created. The Portuguese found his Shower this time, and wiped the table clean. 
 

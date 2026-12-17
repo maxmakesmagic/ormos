@@ -67,7 +67,7 @@ A hasty Centaur Chieftain charged into the red zone from Jonsson's side but a Pe
 
 Both decks traded blows as Syncopate prevented a Dreamwinder from arriving and came back for more with a Scrivener. Thoren was able to nab the Gorilla Titan Jonsson had just drawn with a Mesmeric Fiend though.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a965.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/58/3f/583f6fe34a6aab2817f0a7ee5f20f58226feaa5f62348ceaf9b6775c75113b2d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jens Thoren</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Then Jonsson peeled a bomb in the form of Major Teroh. This wiped the black Creatures off the board and when Thoren tried to save the Butcher with an Aether Burst Jonsson used the Syncopate again.
 
@@ -85,7 +85,7 @@ A Peek revealed Jonsson had a strong hand of Syncopate, Liquefy, Turbulent Dream
 
 Thoren was still getting good card quality by pitching excess lands to the Looter. A Faceless Butcher drew the Sycopate but Thoren had a Zombie Assassin to follow it with. A Whispering Shade with five swamps in play looked particularly menacing on Thoren's side.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a964.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/50/9b/509b6bb1ac165f897e181619253f22834ec63df0824acac3974b7646754831ff.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Jonsson tried to reverse the tempo by pitching his hand to a Turbulent Dreams, simultaneously giving himself threshold for his Mystic Zealot. This was only temporary as the Zealot was assassinated and the Aven and Shade soon returned to play.
 

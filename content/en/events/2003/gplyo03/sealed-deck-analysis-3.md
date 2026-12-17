@@ -385,7 +385,7 @@ render_recovery:
 
 Ah... La France...
 
-![Jeroen Remie - Gangsta Style!](http://www.wizards.com/sideboard/images/gplyo03/jeroen_remie_200w.jpg)
+![Jeroen Remie - Gangsta Style!](https://i.ormos.uk/66/25/6625066b8cf3a0de276220247824e4815dedd3792eaa54ef6c1c7d8b182d9869.jpg)
 
 Getting up early. Well, not too early, since some of our travel companions knocked on our door this morning in an attempt to wake us up.
 

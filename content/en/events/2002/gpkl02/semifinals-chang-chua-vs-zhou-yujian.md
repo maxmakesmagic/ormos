@@ -96,7 +96,7 @@ In yet another control on control matchup, Chang was U/W and Yujian U/W/B.
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a926.jpg)
+![](https://i.ormos.uk/42/3e/423ed34edfc68039d9f9be7cd2294a96695fa485d26b8cd8e0d23d2ce253031b.jpg)
 
 Yujian played out Mystic Visionary, Frightcrawler and Aven Flock. Chua Chang made a Mystic Familiar, Skywing Aven, Mystic Zealot and Hydromorph Gull. It was pretty obvious at this point who had the better deck. In no time at all Yujian was at 13 and Chang at 16. Eventually Zhou got rid of the Gull with Waste Away. Chang then made Pilgrim of Justice, and Aven Archer! Blocking was very difficult for Zhou and what damage he managed to inflict on Chang was negated when Chua plaeyd Teroh's Faithful to ensure he was always ahead of the race.
 

@@ -128,7 +128,7 @@ render_recovery:
   - Words of Wind
   occurrences: 115
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a849.jpg)
+![](https://i.ormos.uk/0d/34/0d344a600ae2ee82829a227cb44c0728772854c7a848bca37e3bd8f1ca39f19a.jpg)
 
 Online Magic was brought to life in this quarterfinal matchup when #1 ranked Limited Magic Online player Nick Eisel (ThatsGameBoys) squared off against Magic Online's top ranked player in the Beta testing stage, Morgan Douglass (mdouglass). Eisel is a regular in the Team CMU crowd, and when he enters the room, the drafting usually begins. He was 11-0 earlier today and is one of the favored players in the top 8. Morgan is a DC area player who been doing most of his practicing online due to his school workload.
 
@@ -136,7 +136,7 @@ Nick wins the die roll and opts to play, starting things off with a Birchlore Ra
 
 Nick throws a Skirk Commando into the Sparksmith while watching the opposing army grow by a Severed Legion and a Screeching Buzzard on turns three and four. Nick attempts to combat the sligh-like draw by putting a Lightning Rift on the table, but all it gets him was a swing for 10 to the dome, followed by a Nantuko Husk. Nick rips a Symbiotic Beast that may buy him enough time to topdeck his way into a win, but Morgan counters with a Crown of Fury on the Severed Legion, and swinging into the Beast with a bunch of First Strike Zombies. The 3/2 Husk takes down the beast with aid from the Sparksmith and Nick goes down to three life, hoping to hide behind his insect tokens for a while.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a850.jpg)
+![](https://i.ormos.uk/6f/0d/6f0d199e87826256c3ec692429885c400d56710fc85f5d2ae26e88956ad7536b.jpg)
 
 Nick plays a morph creature (Treespring Lorian) and Cycles a land to Rift the Severed Legion. However, in the next turn Morgan Pinpoint Avalanches the Morph creature and sends in the team to put nick at one life – nick draws his next card and packs it in.
 
@@ -144,7 +144,7 @@ In Game 2, Nick starts off strong with a Lightning Rift, but Morgan has no fear 
 
 Nick tries to keep his tempo up by playing out a morph (Skirk Commando), but Douglass is off to the races with his newly played Prowling Pangolin. In a fascinating play, Nick morphs the Skirk at the end of the turn, then follows up with a threaten on the Pangolin and a big swing with the two creatures. The Skirk kills the Spitfire Handler and Nick plays a new morph (Treespring Lorian), but after that impressive turn, the Pangolin decides to go home to daddy, and Morgan is proud to have it back. 
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a844.jpg)
+![](https://i.ormos.uk/9b/2b/9b2b5bec9aca7cd314a5a26ed66556a6013398f09363fef9840ec2a8fccc92da.jpg)
 
 Morgan wastes no time and Pinpoint Avalanches the morph and swings. Nick draws and Pinpoint Avalanches the Pangolin, hoping to stabilize – at this point Nick is ahead on the life total count at seven to five. Unfortunately, he can only draw land as Morgan follows up with a Crown of Fury on a newly cast Wretched Anurid to hold of the Skirk. After a few more land draws from Nick and another Pinpoint Avalanche from Morgan, Eisel concedes while staring down the Anurid beats.
 

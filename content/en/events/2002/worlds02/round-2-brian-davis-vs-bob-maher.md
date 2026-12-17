@@ -519,7 +519,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds02/a960.jpg)
+![](https://i.ormos.uk/36/e9/36e9b50b6468a53084977db98026f899bcf9a1af29934ee307b49b4793395960.jpg)
 
 Where do you even begin here? For starters, this is Bob Maher's first major tournament since coming back from his six month suspension. Across the table from him is his Pro Tour Chicago 99 opponent, Brian Davis. For those of you who may not be familiar with Pro Tour history, Chicago 99 was Davis' first Pro Tour, while Maher was already an established veteran. Maher lived in the area and was a clear crowd favorite, and it seemed that almost everyone wanted to see "The Great One" win his first Pro Tour. Whether it was the pressure of being in a Pro Tour final or simply a matter of being outplayed, Davis threw away games he should have won (read the coverage of that match [here](https://web.archive.org/web/20160305194838/http://www.wizards.com/sideboard/article.asp?x=PTCHICAGO9900/finalsrecap)). In fact, Pro Tour historians often note that looking at both players' draws in each game, Davis should have won the match 5-0. However, some notorious play errors swung the match in Maher's favor. Due to this, many believed Davis' Finals accomplishment to be a fluke. However, thanks to a ninth place Worlds finish and a recent Top 8 at Nice, Davis has shown that he is a player capable of multiple top finishes. This week, Davis is looking to add to his list of accomplishments and kill off the ghosts of Chicago, while Maher wants to re-establish himself as one of the best players in the world.
 

@@ -92,7 +92,7 @@ Before the match started, Kibler declared that he would not lose to Dragons… i
 
 ### Game One:
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a878.jpg)
+![](https://i.ormos.uk/b2/5f/b25fe48959553c746a95a34b92cc19443f24b6ff19a047145185693f84fe82ce.jpg)
 
 Kibler went first, and both players kept their hands.
 
@@ -122,7 +122,7 @@ Flamewave Invoker put Brian on one life, but he showed his morph to be a Skinthi
 
 On the last turn of the game, Brian tapped two of Mark’s fliers, but had nothing to say about the Sage Aven.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a879.jpg)
+![](https://i.ormos.uk/00/88/0088f8a9f98d6910158e886017a1d57bfa5c2aedf8199df89d5443838e7e7ce0.jpg)
 
 “I WILL NOT lose to Dragons!” exclaimed Kibler.
 
@@ -166,7 +166,7 @@ Zajdner opened up game three with a Goblin Taskmaster.
 
 Kibler got a second turn Whipcorder, and was obviously unwilling to trade with Zajdner’s one-drop goblin.
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a884.jpg)
+![](https://i.ormos.uk/dc/59/dc5931634b1a537ee746fe10be871aa3b1c8f5480b38a85ca57226847424a512.jpg)
 
 Zajdner started to pull way ahead on the board with a morph, his Flamewave Invoker, and a Mistform Seaswift one after another.
 

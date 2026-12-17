@@ -83,7 +83,7 @@ render_recovery:
   - Aven Liberator
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/gpams03/a880.jpg)
+![](https://i.ormos.uk/f5/cb/f5cbbabf5e88bc76a8d3c147a0eefb2d4d201b0899c9628d1ce4fa93d536493a.jpg)
 
 The dust has settled. 198 teams are now 4 and those 4 teams are packed with experience. Ace Ten Off count Eric Froehlich, the legend Jon Finkel and twice PT runner-up Kamiel Cornelissen as their members. Ranged against them is the cream of Scandinavia. The members of Object of Affection – Anton Jonsson, Jens Thoren and Tomi Walamies – have many Pro Tour Top 8s between them.
 
@@ -121,7 +121,7 @@ Ouch.
 
 Ace Ten Off 1-0 Object of Affection
 
-![](http://www.wizards.com/sideboard/images/gpams03/a881.jpg)
+![](https://i.ormos.uk/08/3e/083e9a7b0c42f59406627940df957ecd4b16a63ca420845e0964bdd67a416e7e.jpg)
 
 In Seat B Finkel was facing down a Nantuko Husk, Noxious Ghoul and double Redeemer. A Windborn Muse was slowing Thoren down but eventually it had to chump the husk and it was time to a decider.
 

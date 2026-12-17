@@ -85,7 +85,7 @@ render_recovery:
   - Threaten
   occurrences: 22
 ---
-![](http://www.wizards.com/sideboard/images/natjp03/a947.jpg)
+![](https://i.ormos.uk/10/2a/102ae492ba4232f590502623a452050cb5999d793d531f8fb1c075486cc4d8bf.jpg)
 
 The 2002-2003 Pro Season is one Hisaya Tanaka is not likely to forget soon. After placing 13th at PT Chicago—the highest ranked Japanese player at that event—he went on to become the GP Kyoto Finalist, solidly establishing his credentials as one of Japan's best Limited players. Now, he hopes to add another title to his résumé: National Champion.
 

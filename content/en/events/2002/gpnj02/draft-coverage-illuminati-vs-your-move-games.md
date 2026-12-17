@@ -280,7 +280,7 @@ render_recovery:
 ---
 With over 40 years of competitive M:TG experience and nearly a dozen Top 8 appearances between them, Illuminati \[Justin Gary (A), Zvi Mowshowitz (B) and Alex Shvartsman (C)\] faced off against Your Move Games \[Darwin Kastle (A), Dave Humpherys (B) and Rob Dougherty(C)\] in the ninth round of GP New Jersey.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/887.jpg)
+![](https://i.ormos.uk/37/90/37902f8abd9a940c85245bbd37e322e5b66e1eaeb98b6db160ccbe263c959c0f.jpg)
 
 YMG won the flip and elected to open first, and Humpherys cracked a mid-level pack containing Painbringer, Werebear, Whispering Shade and Shelter. Hump declared a black preference immediately, selecting the powerful, but fragile, Painbringer. Dougherty picked up Werebear and Gary elected to move initially into green with a Chatter of the Squirrel, leaving the Whispering Shade to Zvi, who would seemingly be facing off against Humpherys' black deck. The pack was basically killed with Shvartsman's selection of Shelter, leaving Kastle to snap up a Leaf Dancer in response to Gary's Chatter. On the swing, Kastle snagged a Peek and Gary picked up a Last Rites.
 
@@ -294,7 +294,7 @@ On YMG's side, Humpherys drafted a Dirty Wererat and two more Fledging Imps, but
 
 The *Torment* packs were unusual, containing little burn (a single Fiery Temper and two Sonic Seizures), a lone Butcher (which ended up in Gary's deck) and only one strong black uncommon (Sickening Dreams). In the first pack, Kastle picked a Skywing Aven, and shipped a dangerous Arrogant Wurm to Shvartsman as well as an Edict, which Zvi shipped to Gary in favor or a Cabal Torturer. Shvartsman's deck really fell into place as he cracked a Narcissism and was shipped Centaur Chieftain and an Aquamoeba, which would facilitate a third turn Arrogant Wurm and allow him to take full advantage of a Basking Rootwalla and a pair of late Obsessive Searches.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/886.jpg)
+![](https://i.ormos.uk/6f/18/6f186f2adcd3933454b2992994c2375b4ddd0df5f1daa6fdf9d2f628d6b11e7a.jpg)
 
 A good example of experienced drafting arose in the middle of the *Torment* packs, where Gary, who was quietly assembling a solid blue/black deck, had the opportunity to pick an underrated Unhinge on the comeback, which would have fit well into his curve, but instead took a Rancid Earth. This allowed Zvi to shore up the three slot, in which he had only a Cabal Torturer and a Fiery Temper. The Unhinge would not only provide a little disruption for Humpherys but, Illuminati hoped, would help Zvi to hit his fourth (and later) land drops - the level at which the bulk of Zvi's few significant threats began. Four people drafting black, and a low concentration of red cards, led to Zvi packing a deck with an exceedingly low creature count (for red/black) - with only nine animals by the end of Torment, and ultimately, only twelve men in total (including Earsplitting Rats, Pardic Lancer and two Dwarven Grunts). 
 
@@ -308,7 +308,7 @@ In *Judgment*, the teams both looked to fill holes - Zvi needed a bunch of decen
 
 Dougherty's card power level continued to soar in *Judgment*, when he added not one, but TWO Treacherous Vampires and a Giant Warthog, but he was unable to add any two or three drops beyond a single Phantom Tiger.
 
-![](http://www.wizards.com/sideboard/images/gpnj02/893.jpg)
+![](https://i.ormos.uk/42/72/42729c0626a77dc3ecfc476a7e3a5e34fc45b35c67d434c4854814f951678162.jpg)
 
 Kastle's deck also came into its own in *Judgment*, where Darwin added Mirror Wall, Phantom Nomad, Valor and the powerful Wormfang Drake and Shieldmage Advocate. Darwin also drafted a terrific potential splash in Arcane Teachings. His opponent, Justin Gary, also picked up a Mirror Wall (though it was a purely defensive card in his deck) as well as two copies of Lost In Thought, in hopes of buying himself time to reach his Thought Devourer and Butcher, and minimize the effectiveness of Kastle's Possessed Aven and Wormfang Drake. However, Kastle had wisely picked up a late Floating Shield in *Torment*, which with two Auramancers, could spell real trouble for Gary in the air war.
 

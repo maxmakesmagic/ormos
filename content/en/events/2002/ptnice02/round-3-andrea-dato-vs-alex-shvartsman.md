@@ -142,7 +142,7 @@ render_recovery:
   - Volley of Boulders
   occurrences: 109
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a936.jpg)
+![](https://i.ormos.uk/f5/88/f588bd4d4df100e725ad312aca5cea79d4f9574f697b12e223238575b6719781.jpg)
 
 This Feature Match is the result of Mark Rosewater screwing up. He mistook Andrea Dato for his brother Federico, who made Top 4 at Pro Tour Rome, and was one of the main creators of the old High Tide deck. Shvartsman was not very happy with his deck, and mentioned how awful it was many times during shuffling.
 
@@ -158,7 +158,7 @@ Dato- 1 Shvartsman- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a935.jpg)
+![](https://i.ormos.uk/69/00/690027fcc1cd8583b2f4ae1d274f50c13a401cc9798b110eae5b2a158f518526.jpg)
 
 Shvartsman started off with a second turn Filthy Cur, and enchanted it up with Crackling Club, joking "Have you ever seen a better draw? Smash! I'll forget to play a land too!" Shvartsman did find a third land on the following turn. Dato summoned Pilgrim of Virtue to stop the beats, but Shvartsman used Sonic Seizure to take it out of the way, randomly discarding Skeletal Scrying. Aven Cloudchaser came into play and destroyed the Club, and Shvartsman brought out Longhorn Firebeast, which hit the graveyard as Dato took five points of damage. The Cloudchaser attacked for two, and Dato fortified the ground with a Beloved Chaplain, and enchanted it with Strength of Isolation. Shvartsman summoned another Firebeast, which hit play. Organ Grinder would have given Shvartsman a way to win around the Chaplain, but Dato was waiting with Syncopate. Cephalid Scout followed up, and was joined by Amugaba. Shvartsman simply responded with "Death is coming." Indeed, that was quite accurate.
 

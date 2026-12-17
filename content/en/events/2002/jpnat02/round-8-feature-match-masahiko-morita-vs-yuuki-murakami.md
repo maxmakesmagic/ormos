@@ -156,11 +156,11 @@ render_recovery:
 ---
 Both Murakami and Morita are undefeated, having fought their way to the top of the Swiss standings yesterday with Psychatog decks. 
 
-![](http://www.wizards.com/sideboard/images/jpnat02/946.jpg)
+![](https://i.ormos.uk/b3/df/b3df1ae4c955bb4f1f1fe46902f51fe33f31a17d7cb825cbb1a86371aafefeaa.jpg)
 
 The match began with both players taking a mulligan. That didn't help Murakami much, as his second hand still only had one land. However, it was enough, allowing him to make a Diligent Farmhand, followed the next turn by a Basking Rootwalla. On the other hand, Morita's draw was suboptimal, with only 2 lands and a bunch of 4CC spells. Fortunately, he was able to draw into land, and established control over the game with a Battlewise Aven and Phantom Flock. By the time Murakami was able to draw another land, Morita had already taken over the game, Murakami conceded when Morita showed him the two Morbid Hungers in his hand.
 
-![](http://www.wizards.com/sideboard/images/jpnat02/945.jpg)
+![](https://i.ormos.uk/5c/86/5c86c0506f1f451b179c1d6c3974cf5720502ae68a37e92c82d100cc94e67a64.jpg)
 
 The second game started with Murakami playing a Rootwalla on the first turn, which quickly began whittling away at Morita's life total. Morita tried to stabilize with a Gravegouger and a Battlewise Aven, but they were quickly removed with a Swelter. The game was over in three minutes, with Morita conceding when Murakami played an Anurid Scavenger.
 

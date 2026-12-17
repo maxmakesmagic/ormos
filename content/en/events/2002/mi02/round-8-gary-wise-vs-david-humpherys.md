@@ -86,7 +86,7 @@ Humpherys tried to bring back the Firebolt, but Wise was ready with Circular Log
 
 Wise 1 - Humpherys 0
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/wisehump1.jpg">&#10;            <img src="https://i.ormos.uk/af/6c/af6c7c833224869a3e8dcb7e80ceea83965646977dbd2549b8e56a707b2fc296.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/de/7d/de7de262e235656c93127fdde72c256602ea4fbd404d5622c52709898a156c0d.jpg">&#10;            <img src="https://i.ormos.uk/af/6c/af6c7c833224869a3e8dcb7e80ceea83965646977dbd2549b8e56a707b2fc296.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Wise's face fell as he took an inevitable mulligan to four. He did have two lands and Memory Lapse. Like the pro he is, he ripped Merfolk Looter off the top. Circular Logic Followed. Lapse shut down Stormscape Familiar for a turn, and after Grim Lavamancer got on the board things were looking pretty good.
 

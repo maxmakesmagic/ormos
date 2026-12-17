@@ -114,7 +114,7 @@ The three experienced players read the table pretty quickly and had settled into
 
 Both Osyp and Kamiel took Elvish Warrior with their first pick; Kibler took a Cruel Revival with enough authority that it turned heads. He deliberated for as much time as allowed between Battlefield Medic and Grinning Demon and ultimately took the rare. Kamiel took a Tusker and Osyp toyed with the idea of Voice of the Woods but shipped it in favor of a Skirk Commando. He took his second Commando over the larger Snapping Thrag. Behind him, Kamiel took a Wirewood Herald and Kibler decided to take a Daru Lancer over Crude Rampart. His next couple of picks included Blackmail, Crown of Suspicion and another Battlefield Medic. The Crude Rampart he passed early came all the way around. Kamiel got a Wellwisher on the second pass allowing Osyp to pick up the Voice of the Woods he thought about earlier.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a872.jpg)
+![](https://i.ormos.uk/39/e1/39e1bf4339c71b1c394f86f558f6e2b614f3ba8d53fa8c019e2bb87fa44c044d.jpg)
 
 Kibler's deck remained locked in after pack two with Cruel Revival, Daru Lancer and Grinning Demon being among the few non-cleric cards that would make his deck. Osyp's deck was R/G with few spells. He had multiple Skirk Commandos and Searing Flesh that he picked up this pack. Voice of the Woods was threatening to make the deck with 8 elves 2/3 of the way through. Kamiel picked up some fatties. The most important card he may have nabbed this time was Wellwisher, which could give him the time he needs to find his game-breaking Dirge of Dread.
 
@@ -122,7 +122,7 @@ Osyp had a no-brainer with a Timberwatch Elves on top of his final pack. He had 
 
 Brian was very happy with his deck and had his eye on B/W clerics coming into the draft, "Why else would I first pick Battlefield Medic!?! I was seriously considering taking another one over the Grinning Demon." Bob Maher who was smashed by the archetype yesterday nodded in agreement, "It's not unreasonable!"
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a871.jpg)
+![](https://i.ormos.uk/6e/3e/6e3e1892cf5cd3b265c86347c8df59d14d66334b3581585677e4a439a7d9b358.jpg)
 
 Osyp opted not to run the Voice of the Woods main deck. He held it up as he cut it from his deck, "Game 2 against U/W watch out though!" He only has two spells, his first pick Shock and a Searing Flesh. "My favorite cheap win!" Gempalm Incinerator is essentially a spell and his two Skirk Commandoes and a Krosine Vorine can wreak their fair share of havoc with a Timberwatch Elf and his eight or nine cousins.
 

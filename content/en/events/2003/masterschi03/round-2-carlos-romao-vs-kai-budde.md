@@ -101,7 +101,7 @@ render_recovery:
   - Possessed Aven
   occurrences: 126
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a238.jpg)
+![](https://i.ormos.uk/b3/a4/b3a4cf38183f0d65da7b20a0ceb745329d4cede96ae6bde3189c2c8281b7a4ff.jpg)
 
 This is the kind of battle of the titans that the Masters Series was designed for. At one end of the table, you have the current World Champion in Carlos Romao. Across from him is Kai Budde, the undisputed best Magic player in history. Needless to say, a match like this will gather a large crowd. Romao is playing what he carried to a World Championship- Psychatog. His version is running Shadowmage Infiltrator and Thieving Magpie to gain card advantage, as well as Deep Analysis. Playing these creatures also lets Romao use Cabal Therapy. Budde is playing Mirari's Wake.
 
@@ -115,7 +115,7 @@ Romao- 0 Budde- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a240.jpg)
+![](https://i.ormos.uk/a0/d4/a0d4fbd87a1e20bb8eb7f21a71d48157f0d36673b3b47fed6cb1b272e5df0258.jpg)
 
 A first turn Duress stripped Cunning Wish From Budde's hand, leaving the German with nothing but land. That got a smile of surprise and confidence out of the World Champion. Another Duress was played on turn three, and Budde had drawn Wrath of God, Deep Analysis and Chastise; Analysis was sent to the graveyard. Budde's draw was less than stellar, but Romao's wasn't much better as he missed his fourth land drop. Meanwhile, Budde sacrificed a Verge and flashed back Deep Analysis to get some more resources. Romao found a fourth land, and tapped out for his own Analysis, which gave Budde an opportunity to resolve Compulsion.
 
@@ -125,7 +125,7 @@ Romao- 1 Budde- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a239.jpg)
+![](https://i.ormos.uk/ef/69/ef691cbf9104b3fd6c6921c3dbf184ad6dea7a112a7059a3ef6ca932dba1b141.jpg)
 
 Romao mulliganed his opening hand, and had a first turn Duress. He saw two Compulsion, Forest, Mirari's Wake, Wrath of God and Deep Analysis. Budde jokingly pointed to Analysis, but Romao sent Wake to the graveyard. Budde's Compulsion resolved on turn two, and Cabal Therapy took care of Wrath of God. Once again, Romao had mana problems and was stuck at two lands. Budde cycled with Compulsion and drew cards with Analysis. Duress took away Mirari, leaving Budde with only lands in hand for the moment. Romao finally found a third land, and cast the third Duress of the game, taking Elephant Ambush. On the following turn Romao was desperate for lands and targeted himself with Cabal Therapy to discard and cast Deep Analysis. This left him tapped out, and Budde took full advantage, playing Mirari's Wake followed by Mirari. 
 

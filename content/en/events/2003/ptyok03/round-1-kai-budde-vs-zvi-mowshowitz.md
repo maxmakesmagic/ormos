@@ -83,7 +83,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 33
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a970.jpg)
+![](https://i.ormos.uk/c9/7f/c97ffc94b2f5c644296858a4f65703fbe3b24240de023accc9190aee4a13f500.jpg)
 
 Among men who don't need introductions, Budde and Mowshowitz are near the top of the list. Virtual household names, their résumés speak volumes about their skill. These two giants sat next to each other in the first draft, with Budde feeding Mowshowitz. Unfortunately for him, Mowshowitz cracked some hits and was give the hookup of two Cruel Revivals in the second pack. His black-red deck is very good. Budde is running a mostly-green elf deck, backed by some seriously big butts.
 
@@ -95,7 +95,7 @@ Budde's Rangers and Strider helped power out Spitting Gourna on turn four. Mowsh
 
 He smashed in with his two biggies, dropping Mowshowitz to nine. Mowshowitz hit back for two and sat on his mana. Budde brought the noise again. This time Mowshowitz chumped the Needleshot with the Sledder and doubled up on the Spitting Gourna with Withered Wretch and Prelate. Budde let damage go on the stack and rescued his Gourna with Primal Boost. Mowshowitz saved the Prelate with Sledder. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a968.jpg)
+![](https://i.ormos.uk/6e/e7/6ee74e92fbaf83eb6f048570c56b1874873dfef86d04a51045260b782335a9be.jpg)
 
 On his turn Mowshowitz assassinated the Needleshot with the Prelate. Budde sent the Gourna and earned a chump block from Sparksmith, who took down the Rangers on his way out. He added Wirewood Hivemaster and a morph to the table. Mowshowitz hit the Gourna with Pinpoint Avalanche and was done. Budde drew Treespring Lorian and put it into play. Mowshowitz dropped his seventh land and started tapping. Budde just shook his head.
 
@@ -111,7 +111,7 @@ Mowshowitz had a quick start in the second game, with Goblin Grappler and Wretch
 
 "That's gonna hurt." – Zvi Mowshowitz
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a969.jpg)"That's the plan." – Kai Budde
+![](https://i.ormos.uk/b4/d1/b4d19b3dce220b6d2ca3921f960abc726360250448e6d9385f75f14d22ee0390.jpg)"That's the plan." – Kai Budde
 
 Mowshowitz played out Goblin Burrows and sent his team, provoking the Savage and trading his Wretch for the Elf. The pain from the Anurid was keeping things close. Budde hit for one and dropped Totem Speaker. Mowshowitz was ready with Cruel Revival, bringing back his Wretch. Budde's insect spared him three damage. He tried again with Hystrodon, but Mowshowitz had Revival number two.
 

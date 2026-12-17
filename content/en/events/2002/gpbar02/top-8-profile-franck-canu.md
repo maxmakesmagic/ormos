@@ -53,7 +53,7 @@ archive_source:
   sha256: 08eb4aa3b5789b980b0f24e626d86bc35c9d7337aab17a8fb65c26150f3072e8
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a910.jpg) **Name:** Canu Franck
+![](https://i.ormos.uk/b0/74/b0741ca33b97c0c8044bd6a3e2edba6c2320fcd9e61c90b634504f84786aa4b9.jpg) **Name:** Canu Franck
 
 **Age:** 22
 

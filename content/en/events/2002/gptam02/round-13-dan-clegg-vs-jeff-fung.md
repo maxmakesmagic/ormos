@@ -139,7 +139,7 @@ render_recovery:
   - Unhinge
   occurrences: 83
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a180fm13cleggfung.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan Clegg vs. Jeff Fung</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/52/f7/52f7ae3e3101110f2c9aec67c7e67450f382ab17277386f50d927b15971fa8ab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan Clegg vs. Jeff Fung</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Round thirteen was a meeting between two top eight hopefuls in Jeff Fung and Magic Invitational Finalist Dan Clegg. Although a win was needed in order to take the coveted top eight spot home, neither player was guaranteed a spot with the win. Clegg was playing a powerful Black Blue deck that featured Sengir Vampire, Repentant Vampire and Balshan Collaborator as bombs. Looter and Think Tanks milled through his deck, and creatures like Dirty Wererat and Fright Crawler held the ground. Jeff was with a beating of a Red Green deck. Roar of the Wurm, Wild Mongrels, Mad Dogs, and more took to the offensive and made sure that the games would not last long. Add in Fiery Temper times two, Demoralize and a host of other removal spells, and you have a deck that is speedy and efficient.
 

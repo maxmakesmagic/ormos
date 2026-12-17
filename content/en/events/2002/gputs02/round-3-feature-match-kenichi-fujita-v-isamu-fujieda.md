@@ -87,7 +87,7 @@ render_recovery:
   - Butcher Orgg
   occurrences: 49
 ---
-![](https://www.wizards.com/sideboard/images/gputs02/989.jpg)
+![](https://i.ormos.uk/99/fb/99fb6f8ed20fd3f102416e4ad42e2eaa71e20f94770de8520f02700a667814ea.jpg)
 
 Ken'ichi Fujita has had his share of Master and Apprentice showdowns. After all, the big man has played mentor to many of the new crop of Japanese pros. This time, though, he faces his disciple from another arena: Sideboard Japan Coverage. Cub reporter Isamu Fujieda is taking a break from his regular position on the coverage side of things to return to being a player. Pride was on the line on both sides of the table.
 
@@ -97,7 +97,7 @@ Fujieda was just gearing up. He tapped out for Daru Lancer. Fujita tried to bluf
 
 Fujieda 1 - Fujita 0
 
-![](https://www.wizards.com/sideboard/images/gputs02/988.jpg)
+![](https://i.ormos.uk/01/5f/015f9af36bc2a7999f2d49cb544b4b368056d38f2abddb5e286e9e79f7001a7a.jpg)
 
 Fujieda had to take a mulligan for game two, earning a smile from Fujita. He brought the hammer down early with Sparksmith and a secret guy. Fujieda tried a surprise of his own. Fujita held back, playing coy. Fujieda made a Severed Legion to start the pain. Still Fujita didn't budge. Fujieda tried to make him pay with Commando Raid, but Fujita stopped that nonsense with Pinpoint Avalanche.
 

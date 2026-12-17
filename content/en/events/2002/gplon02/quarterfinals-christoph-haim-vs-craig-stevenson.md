@@ -83,7 +83,7 @@ Christoph is something of an expert with this block, having followed up a top ei
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gplon02/886.jpg)
+![](https://i.ormos.uk/a9/1f/a91f6f59807046d62090946404a5e09cdf60530b39410ad9316b51ad26cafb28.jpg)
 
 Christoph started with a double mulligan, while Craig had to go down to six cards.Each played a second turn creature, Aquamoeba for Christoph and Millikin for Craig. Craig used a Chainer's Edict to get rid of the Aquamoeba, whereas Haim used an Aether Burst to return Millikin and stop Craig from casting Braids, which would have been devastating.
 

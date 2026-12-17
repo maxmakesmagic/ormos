@@ -100,7 +100,7 @@ render_recovery:
   - Slith Firewalker
   occurrences: 53
 ---
-![](http://www.wizards.com/sideboard/images/gplyo03/a905.jpg) *Mirrodin* limited is an interesting new format with many possibilities. Draft strategies range from declaring a color right from the start and sticking to that color, to flexibly picking artifacts in the beginning and choosing colors later. The latter seems to be more applicable to booster draft, where there always is a risk of being pushed out of your colors and those artifacts you pick in the beginning will always make your deck. But the format here in Lyon today is Rochester draft. Knowledge of your neighbors picks means that it is safer to declare a color from the start, just like in other limited formats.
+![](https://i.ormos.uk/4a/d2/4ad222e77a28bb684d2a6e7ceeaa15fb06a1ebb943df12339eaf095e219a2bc4.jpg) *Mirrodin* limited is an interesting new format with many possibilities. Draft strategies range from declaring a color right from the start and sticking to that color, to flexibly picking artifacts in the beginning and choosing colors later. The latter seems to be more applicable to booster draft, where there always is a risk of being pushed out of your colors and those artifacts you pick in the beginning will always make your deck. But the format here in Lyon today is Rochester draft. Knowledge of your neighbors picks means that it is safer to declare a color from the start, just like in other limited formats.
 
 But we shall see what will happen today. Eight players have fought through nine grueling rounds of swiss yesterday to find themselves at the top draft table. Most notably are Farid Meraghni and Amiel Tenenbaum from the home country, Wolfgang Eder from Germany, and Thijs Wessels from the Netherlands. Rounding out the table are Steven Gouin, Julien Colomb, and Lionel Perin from France; and Daniel Madan from Switzerland. The players are seated in this order:
 
@@ -130,7 +130,7 @@ After the first three boosters, the colors seemed to be divided like this:
  7 Wolfgang Eder: white  
  8 Amiel Tenenbaum: white
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a906.jpg)
+![](https://i.ormos.uk/39/e8/39e84b5824ff5c3fa89ed8886956ed4bf90c2a5299d192ee6a9de836215015cb.jpg)
 
 White seemed to be a prime choice for many drafters, while red seemed to be underdrafted.
 
@@ -143,7 +143,7 @@ Wessels got many green fatties, including three Wormskin Forgers, which he seems
 Colomb must have thought that playing only two colors wasn't going to provide him with enough options. He seemed to be all over the place, picking red, black, and blue cards. He also picked a Solemn Simulacrum, which should smooth out his mana.  
  Meraghni continued to pick cheap fast cards: creatures like Vulshok Berserker and Krark-Clan Grunt, Arrest and Shatter as removal, and Blinding Beam number two.
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a907.jpg)After 16 boosters, the color distribution was like this:
+![](https://i.ormos.uk/f1/e6/f1e6b73633d3380524b679e38a9033f158353c0121d49d28a6ff9f441cf3dcbb.jpg)After 16 boosters, the color distribution was like this:
 
 1 Steven Gouin: red/green  
  2 Julien Colomb: blue/black/red  

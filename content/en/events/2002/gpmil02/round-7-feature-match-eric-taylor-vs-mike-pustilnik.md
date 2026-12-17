@@ -411,7 +411,7 @@ Taylor may have been taking pain, but the suffering was worth it as he tapped tw
 
 Eric Taylor - Michael Pustilnik 1-0
 
-![](http://www.wizards.com/sideboard/images/gpmil02/950.jpg)
+![](https://i.ormos.uk/6c/a3/6ca307eeaaf1ba7d3d582a48d75ebe2e70469129da5622f7a9bf640567e1537d.jpg)
 
 The second game looked bad for Taylor, as he drew two Lightning Angels and a Goblin Trenches, along with an Absorb, Skycloud Expanse, Island, and Coastal Tower. He could do nothing against Pustilnik's turn two Nightscape Familiar, and used Memory Lapse on Pustilnik's second Familiar. Pustilnik tapped two mana, seeing his Circular Logic in hand, but then realized he didn't have any cards in his graveyard. He mana burned for two. The jig was up; Taylor knew at least one Logic was up Pustilnik's sleeve. 
 

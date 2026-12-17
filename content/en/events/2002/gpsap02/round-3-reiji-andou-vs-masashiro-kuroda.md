@@ -53,7 +53,7 @@ archive_source:
   sha256: 8be5d3415fc35f013934dde293764996de7fa60772eeb2361f29634c341ac46e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpsap02/a985.jpg)
+![](https://i.ormos.uk/74/5c/745c59d9e3d98df8d1b3bebf53682f61edc06b7473c962b5b7f3944b2604e307.jpg)
 
 Two giants of Japanese Magic squared off in this, just the third round of competition. Reiji Andou, famous goofball member of Masters perenniels Panzer Hunters, with his Mono-Black Control deck in tow, against Masashiro Kuroda, lynchpin of both Poor Shark and Poor Shark 2. P.S.2 recently took the title at the 2002 Grand Prix - Nagoya, and will be looking to show their stuff at Pro Tour - Boston.
 
@@ -81,7 +81,7 @@ Andou 1 - Kuroda 1
 
 Andou pulled up another clunker for Game 3. This time it was swamp and Coffers as the only lands. A gambling man to the end, he kept. Kuroda kept his hand.
 
-![](http://www.wizards.com/sideboard/images/gpsap02/a984.jpg)
+![](https://i.ormos.uk/80/1b/801b808010daa40e2576a9d9762b9598a6678043899c6978669b36b4e66b5aa6.jpg)
 
 Innocent Blood took care of the first Werebear, and after missing one land drop, he pulled a swamp to enable Mesmeric Fiend. He saw Grizzly Fate, Quiet Speculation, Wild Mongrel and two Roars. He had a tough decision. He was holding Mutilate, Rancid Earth, Chainer's Edict, Screams of the Damned and Haunting Echoes. He chose the Mongrel.
 

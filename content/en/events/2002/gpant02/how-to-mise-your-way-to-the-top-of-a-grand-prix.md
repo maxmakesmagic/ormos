@@ -94,7 +94,7 @@ render_recovery:
   - Cabal Pit
   occurrences: 35
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a954.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jan Doise</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d8/04/d80407f3ad4973116f0a4f0a8824a7136ba54e67c605413fe936fc1c955a8690.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jan Doise</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The first step in any sealed deck victory is to open a decent deck. The next step is to defeat all of your opponents 2-0 in fifteen minutes or less. This is the road that Jan Doise of Herent, Belgium has chosen today.
 

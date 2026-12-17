@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a990.jpg)
+![](https://i.ormos.uk/f2/4d/f24de10ac15c1be5cc1c8d907e69c523e2abca60ce4f1706674ffed57e10b74d.jpg)
 
 The Grand Prix moves onto Naples, Italy and this is the last European stop for the *Odyssey*-Torment Limited season before the Pro Tour in Nice. For many players this is the last chance to qualify.
 

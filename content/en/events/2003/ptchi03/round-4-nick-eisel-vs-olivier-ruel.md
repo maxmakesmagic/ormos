@@ -53,7 +53,7 @@ archive_source:
   sha256: ad8bafae202949d74e892685b815c88b3dbed4828bbc9fc6d17d819dcb504251
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a928.jpg)
+![](https://i.ormos.uk/ba/bb/babbdac662d71f325157be250e2ff46be8cd8e6f50df534d6e7b694124009926.jpg)
 
 Nick Eisel is not just the #1 Limited player on Magic Online. He's also #2. When Eisel is gaming with his friends and he makes the winning play, he's catch phrase is "Soooooo, that's game boys." That's why he signed up for the nick "Thatsgameboys." He's been #1 in Magic Online for months now, and since the product launched he's also make Top 8 at two separate Limited Grand Prixs and turned himself into a popular Internet writer for Star City and the Sideboard.
 
@@ -65,7 +65,7 @@ Now he's #1 and #2 and a lot of people thought Pro Tour Chicago might be his com
 
 Ruel took a mulligan before the first game, but his 6-card draw was excellent: morph guy, Swat, Daunting Defender, and then Gluttonous Zombie. Eisel had trouble setting up the Infest that was in his hand since he had a morph guy of his own in play and Ruel had a pair of 3/3's. Eisel also had a Festering Goblin, which could finish off one of the 3/3's, but trading 3 of his own cards for 2 of Ruel's wasn't exactly an exciting use of Infest. Eisel eventually attacked with his face-down guy, hoping Ruel would block with his (freshly cast) Gluttonous Zombie. Ruel just took the damage. Now Eisel found himself facing so much damage that he had to Infest anyway. Maybe he was planning to burn the Infest whether Ruel blocked or not, but in that case he might have been better off playing defense, especially since his face-down creature was a Spined Basher, which would have been a surprise blocker for the Gluttonous Zombie. (When I talked to Eisel after the game he explained that his plan had been to save his face-down Spined Basher with Vitality Charm, so it would survive the Infest to later trade with the Gluttonous Zombie, but he forgot to play the Charm and that messed everything up.)
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a927.jpg)
+![](https://i.ormos.uk/87/b6/87b65398729e99c8cbfd121c6a1a34d7644d4a5822abe1df9c04a2fce49390fd.jpg)
 
 In any case Eisel looked a little rattled. Two turns later he killed Ruel's Festering Goblin with a Crown of Suspicion. Ruel had to give his own Daunting Defender –1/-1. Eisel then slapped a second Crown onto it only to realize a second later that the Defender wouldn't die. Once he realized that, he just started scooping his cards up with shaking hands, announcing "I lose."
 

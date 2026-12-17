@@ -74,7 +74,7 @@ render_recovery:
   - Strength of Lunacy
   occurrences: 18
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a982.jpg)
+![](https://i.ormos.uk/61/05/61053f0a887026c300f790a0d37950b29b146dc3021de8451710619973a04384.jpg)
 
 Sam Lau has a national championships, a GP and two Top 8 APAC finishes to his name. TBS needs no introduction. For those confused, he is the Grand Prix - Capetown Champion, and a Pro Tour regular. His friendly nature has earned him a fan following in the thousands. He is also a friend to children and adults alike.
 
@@ -94,7 +94,7 @@ Lau 1 Seck 0
  Seck: +1 Forest +1 Possessed Centaur +1 Rancid Earth +1 Earth Rift -1 Swamp -1 Sonic Seizure, -1 Strength of Lunacy -1 Diabolic Tutor  
  Lau: No changes
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a983.jpg)
+![](https://i.ormos.uk/cb/cc/cbcc26f240593493f5a3ce8ff0571ad30613ee2e78f7ec37ee7d3582b6242e04.jpg)
 
 It was at this point the question of whether not to ID was raised. Ben didn't feel very lucky, having bad feature match luck and just having lost the first game. Sam knew that he needs an above average hand to have a chance of beating Seck, and if both get similar hands Ben's cards quality will overpower him. Both were at 4-0, so if they ID'd then they each would need to win just one of two more matches to safely make it to Day Two.
 

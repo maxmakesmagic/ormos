@@ -131,7 +131,7 @@ Mike never drew the forest and the Krosan Archer got Mike to 4 when a Firebolt p
 
 Mike – 0 Lovre – 1
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a962.jpg)
+![](https://i.ormos.uk/bf/42/bf425754ce6ba1bdfe6ae768426cab5984dc0b4864758e6de03c334612363c75.jpg)
 
 Gary and Nicolai were playing U/W vs. U/B respectively. Nicolai double mulliganed in Game 1 and Gary was up a game fairly quickly.
 
@@ -159,7 +159,7 @@ Mike was out of his own rips for the time being and peeled an underwhelming Moun
 
 Mike got back to the business of ripping good cards and drew a Muscle Burst. The Dwarf pinged the Centaur down a notch and Lava Dart was flashed back to clear the way for Genesis which dined on another squirrel. Lovre drew his sixth land and cast Liquid Fire...
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a963.jpg)
+![](https://i.ormos.uk/d2/a9/d2a90ba27204309a5f99f7dda4df1772585de4ecdb5dab5a6c1b9493caf24dd3.jpg)
 
 There was some confusion about when targets were chosen for Liquid Fire at this point—upon announcement or resolution. Head Judge Nat Fairbanks explained that targets were chosen upon announcement but the damage was split up between the player and the creature upon resolution. Lovre turned his aim toward the Dwarf but Mike Muscle Burst it and Lovre sent all 5 points of damage at his opponent instead, reducing Mike's life to 8.
 

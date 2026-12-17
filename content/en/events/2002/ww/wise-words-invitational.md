@@ -221,7 +221,7 @@ When we got on **Magic** Online, I think we were all pretty much overwhelmed by 
 
 I think for the Invitationalists, the importance of this fact varied. I know Tomi Walamies was a little frustrated at the collected voices questioning his play during the Finals. The fact they could see our hands added a lot of pressure, at least for the other guys. I think I was the exception.
 
-![](http://www.wizards.com/sideboard/images/mi02/996.jpg)
+![](https://i.ormos.uk/28/80/28806f8bbb4bc246b509ee4df2fc9da090516d1cbfb3545e813c84877ef7fa9c.jpg)
 
 This goes back to the whole "not caring about winning" thing. I'm pretty sure my average time between actions was less than two seconds and I definitely wasn't being careful about avoiding misclicks, and here's why: more or less, Pro Tour regulars all know one another and despite the competition between us, with certain exceptions (hey Ryan!) we more or less provide a peer group for one another. The problem is that with the bunch of us fighting over so much money and only meeting up when we do, there aren't many opportunities to just hang out. Enter the Invitational.
 

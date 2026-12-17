@@ -246,7 +246,7 @@ render_recovery:
   - Enslaved Dwarf
   occurrences: 240
 ---
-![](http://www.wizards.com/sideboard/images/mastersosa02/a451.jpg)Rematch!
+![](https://i.ormos.uk/6a/7b/6a7b150bd5a3eb430df1ea2598123d62a1d7ea5929c23bd22e9fceac6edc62c3.jpg)Rematch!
 
 Kai Budde turned down numerous offers from top pros and chose to team up with a couple old friends for the Team Pro Tour in New York six months ago. (To be fair, Dirk Baberowksi is one of the most talented players who ever attacked for two, but he was retired until his buddy Kai pitched the idea of playing together.) Their opponents in the finals were three relatively unheralded players from France who were actually the beginning of a French invasion of Pro Tour Top 8's. Amiel Tenenbaum, Nicolai Olivieri, and Gabriel Nassif lost that final match, but the string of French second place finishes finally ended in San Diego when Farid Meraghni took home the title.
 
@@ -264,7 +264,7 @@ Tenenbaum used Firebolt and Thermal Blast to blast his way through Baberowski's 
 
 Budde and Nassif wound up in a damage race in their fist game, but Budde had Cephalid Broker in play, which allowed him to dig for the Dusk Imp he needed to chump block in the air and win the race. Budde's rainbow manabase hurt him in the second game when he played out Forest, Forest, and *Island* before he ran out of land. With Budde screwed for black mana, Nassif was able to get way out in front and Budde wasn't able to stabilize the board or to race Nassif's fliers. Their match was on to game 3.
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a448.jpg)
+![](https://i.ormos.uk/b6/e8/b6e8489d00c9cff630cf37418fb6c9ce28fda107bf9ce442bf7d7edcbd515df4.jpg)
 
 Blume and Olivieri had quite a drawn out battle in their first game. They took turns killing each other's creatures until Olivieri discarded his hand to sweep the board with Sickening Dreams. That freed his Gorilla Titan from the clutches of Blume's Faceless Butcher and the Titan only needed to attack twice to finish Blume off. Blume did have Malevolent Awakeing in play (though he didn't have enough black mana to activate it as a response to the Dreams). Blume had just one card in his hand, but it was Skeletal Scrying. That dug up a Crypt Creeper and a Flame Burst and suddenly Blume was right back in the game. Creeper plus Flame Burst took out the Titan and that gave Blue time to abuse Malevolent Awakening. 1-0 Blume.
 

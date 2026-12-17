@@ -72,7 +72,7 @@ See, the last time I ran a road trip like this one was when I came home from GP-
 
 All this road trip talk reminds me of a particular classic I took home from PT-NY 2 with Jeff Donais, who recently departed as head of the DCI.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptchi03/a856.jpg"><br><i>Jeff Donais and, well, someone.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/28/7a/287ac13673f3ec653b120d18693ef3d368345cf8f22d76ae62d15651a98c0fa7.jpg"><br><i>Jeff Donais and, well, someone.</i></td></tr></tbody></table>
 
 Jeff and I, with Windsorites Brian "Goat" Goethals and Tom "Jester" Byrne in tow were getting ready to leave Rye when Terry Borer, who'd just won the Pro Tour, approached us with his oversized novelty check in hand. Terry explained that he didn't want to take the check on the plane as he'd have to explain and declare, declare and explain, but nonetheless, he wanted the check as a souvenir and asked us to drive it home for him. Knowing full well this meant leaning the thing on our heads for the entire twelve-hour trip, Jeff eagerly accepted for reasons unbeknownst to me until about two hours later.
 

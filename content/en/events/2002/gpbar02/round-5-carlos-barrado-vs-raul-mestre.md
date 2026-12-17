@@ -83,7 +83,7 @@ render_recovery:
   - Firebolt
   occurrences: 37
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a963.jpg)Both players seemed to know each other as they spoke as old friends.  
+![](https://i.ormos.uk/ef/1d/ef1d58235696f8a0e91f1873464a2e9cdb3678e316c4e01b66576997d687673b.jpg)Both players seemed to know each other as they spoke as old friends.  
  Carlos Barrado won Grand Prix Madrid some time ago with a Necro-Donate deck, while Raul Mestre made Top 8 at Grand Prix Valencia. Both are Spanish top players meeting at the feature match table.
 
 ### Game 1
@@ -107,7 +107,7 @@ This time Mestre opted for the mulligan going down to six cards.
 
 He started by dropping a Forest and a Diligent Farmhand, that stroke next turn. Carlos on the other hand played an Aquamoeba to stop the little farmer only to see Raul sacrificing it to get the swamp he needed. After a Chainer's edict Raul played an Aven Windreader to start the hostilities. Without any better answer Carlos replayed his Aquamoeba after having played Morgue Theft. A Nantuko Disciple joined Mestre's forces but left not much later with a Crippling Fatigue.
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a964.jpg)When Mestre used his creature's ability his opponent wasted it away. In retaliation Mestre flashbacked a Chainer's Edict to clean up the board.  
+![](https://i.ormos.uk/26/28/2628262d887171432a1364b763fd30afcf66331f3451246d12d1de345a78883e.jpg)When Mestre used his creature's ability his opponent wasted it away. In retaliation Mestre flashbacked a Chainer's Edict to clean up the board.  
  An Anarchist on Carlos's side seemed to be unanswered since Raul kept drawing land.
 
 A freshly cast Lavamancer got hit by Patriarch's Desire leaving the Anarchist to continue beating Mestre. 

@@ -78,7 +78,7 @@ render_recovery:
   - Mindslaver
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/gpmun03/fm10_1.jpg) When people talk about the best French players in the Pro Tour right now, they invariably mention younger players like Gabriel Nassif. But there is a whole legion of older players who, despite not getting as large a spotlight as the young bloods, have been a constant force in the European circuit and the Pro Tour as well.
+![](https://i.ormos.uk/cf/c7/cfc744cdae1b333bc8acb07f9df5ab6ab3e9d1ce6325fc71920d1af851d21005.jpg) When people talk about the best French players in the Pro Tour right now, they invariably mention younger players like Gabriel Nassif. But there is a whole legion of older players who, despite not getting as large a spotlight as the young bloods, have been a constant force in the European circuit and the Pro Tour as well.
 
 Hamon's name is probably on everyone's mind right now. He is not only one of the players responsible for turning Mana Severance into a case rare, but also can take credit for turning the last Extended Pro Tour into a massive goldfish race. Courtois' name might not have the same recognition but he is widely respected as a deckbuilder. Anyone who kept an eye on the decklists that pop up at Grand Prix or Pro Tour events has probably seen a deck built by Frederic Courtois.
 
@@ -104,7 +104,7 @@ Frederic 1-0 Yann.
 
 With half the round's time gone, they shuffled in a hurry. Yann played second turn Myr, third turn Vulshok Beserker, fourth turn Hematite Golem. Courtois didn't seem too worried. He even took a few seconds to pose for the picture.
 
-![](http://www.wizards.com/sideboard/images/gpmun03/fm10_2.jpg)
+![](https://i.ormos.uk/ca/46/ca46d0722d95e30831ae57945d1dd4c8af65b9cc3d127846fd5f23dfd3df8955.jpg)
 
 He used Predator's Strike to ice the Beserker and set his Viridian Longbow to work. Still, Hamon was in no mood to slow down. Every single turn he sent his crew in and dropped an extra creature.
 

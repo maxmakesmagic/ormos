@@ -51,7 +51,7 @@ Chapter four of the Japanese Pro Tour story is in the books. We could wax poetic
 
 ### The Champ
 
-![](http://www.wizards.com/sideboard/images/ptyok03/672.jpg)
+![](https://i.ormos.uk/27/29/27293925944631ecff0f56ca4ea7159bd2a2c93a9d03e0f7d2143e5516404478.jpg)
 
 For years, Mattias Jorstedt has been attending Pro Tours, landing Top 16s and other solid finishes, but without the all-important Top 8 on his resume, he’d gone overlooked. Now, graduated from University and a card-carrying member of one of the planet’s better teams, Mattias has done something no other Punisher had done before this weekend: win a Pro Tour. Tomi Walamies had two finals, Jens Thoren one, and Anton Jonsson always seemed on the verge, but Mattias, after two near misses with Top 8 finishes in Houston and Venice, finally did it in Booster Draft, a format I’d guess he’d admit isn’t as close to his heart as the 60-card variants. 
 
@@ -61,7 +61,7 @@ The win leaves Mattias only twelve points behind Kai Budde in the Player of the 
 
 ### The Master
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/673.jpg"><br><i>Maher and Nassif</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b2/d2/b2d2ef1bb28aa7bb5e0a9e7d0b74fbf6af7a32f2b0b4ebb895545d0d894ca907.jpg"><br><i>Maher and Nassif</i></td></tr></tbody></table>
 
 The final Masters is in the books, and Bob Maher - whose major successes have all come with either Tinker or Extended - combined the two, Metalworking his way to $25,000. Bob, who is finally close to finishing school, has been contemplating a step back ever since the end of year payout announcement came down. Defeating Gabrial Nassif in the final, I have to admit, despite obviously being closer to Bob in light of our recent team up and seven-year friendship, a little part of me was definitely cheering for Nassif in that it would have just been so cool to have Enchantress win that big a tournament. Nassif’s deck was based off the only such deck to win a major tourney of note, played by Motokiyo Azuma to victory at Grand Prix-Hiroshima this past January.
 
@@ -111,7 +111,7 @@ Aside from the small inner circles of the other competitors, the Pro Tour seemed
 
 ### Bridging the Gap
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/714.jpg"><br><i>Potential Rookie of the Year, Ooiso</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/49/f5/49f5f947d14540c4ecca5e629509a3dc88f9baf642e040f7893716f416280a5a.jpg"><br><i>Potential Rookie of the Year, Ooiso</i></td></tr></tbody></table>
 
 One pattern making itself obvious in Yokohama was the way Japanese players are finally integrating themselves with the rest of the Pro Tour community and vice versa. Time and again, the Japanese were seen drafting with the French, drinking with Your Move Games or gaming with Mike Pustilnik, and with the Masters win by PS2 in Venice and the twin Top 8s by Ikeda and Ooiso, it appears Japan has finally grown from its one-time status of the beaten up little brother of the Pro Tour. I expect the recent success is a sign of things to come.
 
@@ -127,7 +127,7 @@ If it ended there, it would be merely crushing, but Krempals woes were heightene
 
 ### Oh Canada
 
-![](http://www.wizards.com/sideboard/images/ptyok03/753.jpg)
+![](https://i.ormos.uk/55/37/5537ed4455c5cefd419d66f76a4675e4c18eacc6c213418c5ecf51a0657dbcb9.jpg)
 
 Okay, okay, I’m biased, but it has to be said that my home country is enjoying a resurgence to heights unseen over the last half decade. Rich Hoaen’s Top 8 finish (which he arrived at by going undefeated in three drafts with black-white clerics, by the way. His record with other decks? 1-3) coincided with 2002 National Team member John Stern’s near-missing with his final round loss to Ooiso and Mark Zajdner’s Top 32 placing to follow his GP-Boston Top 4.
 

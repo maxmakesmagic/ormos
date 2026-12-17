@@ -85,7 +85,7 @@ With only one round to go it was win or sidegame for both Nadebaum and West. Bot
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a934.jpg)
+![](https://i.ormos.uk/e2/91/e291d5fb954a2ade1d5634201ac59a6df81d8eeacf59d9eaf1f940a763ebb79a.jpg)
 
 After losing the coin toss to choose the seating Nadebaum struck back with a call of tails, ensuring that he will be the one who plays first. Both players played lands until turn three where Nadebaums face down Towering Baloth traded with West's Nantuko Husk. Nadebaum played another morph on his fourth turn and was matched by a Taunting Elf and a morph from West. Nadebaum elected not to attack during his phase and simply cast a Words of War passing the turn back to West. West however was not quite so tentative to enter the redzone. He played another land, morphed up his Silent Specter and crashed it into Nadebaums hand, netting him a Blistering Firecat and a Tribal Golem, along with 4 life. 
 
@@ -112,7 +112,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a938.jpg)
+![](https://i.ormos.uk/c9/20/c9200dfbe38c9a6f03d8cd29c47128df753ea19943653d46367eac94d7905fdb.jpg)
 
 West elected to draw first in the deciding game and thought for a long time before deciding not to take a mulligan. Nadebaum got everything underway with a turn two Wellwisher, which he backed up with a turn four Wirewood Savage. West replied with a Morph and elected not to trade it with the Savage. Nadebaum brought down his Words of War but once again it looked like West was going to have all the answers, crushing it with Naturalize. West then attacked back electing to flip over his unblocked Cadaver and stripped Nadebaums hand of 3 cards, two forests and a Goblin Machinist. 
 

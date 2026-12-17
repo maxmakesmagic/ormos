@@ -105,7 +105,7 @@ render_recovery:
   - Blazing Salvo
   occurrences: 108
 ---
-![](http://www.wizards.com/sideboard/images/gpkl02/a969.jpg)
+![](https://i.ormos.uk/c2/24/c22472d49cb835c6cd53114286d3996b5c97e26e1b3fde3c18775d5bd47a5926.jpg)
 
 Magic Invitationalist Alex Shvartsman's Blue/Black deck has so much bounce it could suck the life out of a basketball. His deck contains FOUR Aether Bursts and a Churning Eddy. Other highlights include Cephalid Broker and a couple of Dreamwinders. He expects to go 2-1.
 
@@ -123,7 +123,7 @@ Now, Alex's Dusk Imp had done six points of damage to Kelvin, and that was six p
 
 It was unfortunate that Kelvin had no good response to the Rat. He passed the turn and his board was looking rather sad with only the elephant on his side, while Alex could potentially have eight power on the table, as Alex drew ever closer to achieving Threshold. 
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a967.jpg)
+![](https://i.ormos.uk/1d/89/1d89acd235b4e3f4ee75be5c1b1ef6fa2ea1ac8f38f669ad932c2e40c566232b.jpg)
 
 And so Threshold was achieved on Alex's turn, when he played Churning Eddy to clear the way for his attackers, sacrificing his last Island to drive the Dreamwinder and pump the Wererat. Hoon was down to one. Despite playing several chump blockers he eventually succumbed to the Wererat.
 
@@ -140,7 +140,7 @@ The Dog was still on the loose and had to be stopped. Alex played a Dreamwinder 
 
 Alex casually cast Cephalid Broker. Kelvin replied with Arrogant Wurm. The Broker made some trades, and gave Alex removal in Crippling Fatigue. An Island and a Dematerialise were discarded. He now had six cards in his graveyard. Alex had a cunning plan. His cunning plan was to play Dirty Wererat and win. He played the Dirty Wererat.
 
-![](http://www.wizards.com/sideboard/images/gpkl02/a968.jpg)Hoon swung with his Arrogant Wurm, not realising that Alex could achieve threshold after blocking with the Rat to overpower the stuck up animal. Perhaps the Wurm should have been more humble. This writer thinks that Kelvin should have enchanted the Wurm with Seton's Desire which he was holding, as two bounce spells had just been used/discarded. The Desire remained unused for the rest of the game.  
+![](https://i.ormos.uk/76/bd/76bdd447799561d1ea11a66b41343bcad849a2d70ba59e70daba709b582eb03e.jpg)Hoon swung with his Arrogant Wurm, not realising that Alex could achieve threshold after blocking with the Rat to overpower the stuck up animal. Perhaps the Wurm should have been more humble. This writer thinks that Kelvin should have enchanted the Wurm with Seton's Desire which he was holding, as two bounce spells had just been used/discarded. The Desire remained unused for the rest of the game.  
  After making this unfortunate error, Hoon Called for an elephant token. On Alex's turn he employed the Broker's services once again, and discarded the Fatigue and Innocent Blood. He held Dreamwinder and a second Aether Burst. The Wererat attacked, and Alex passed the turn. Hoon was holding Temporary Insanity, and did not cast anything on his turn in order to leave up mana to play it when Alex attacked with the Rat. This was a reasonable plan, but not as cunning as Alex's. Kelvin's attempt to be rid of the Broker was thwarted by Alex's second Aether Burst, sending away the elephant token and returning the Broker to the safety of Alex's hand. The Wererat made it through for some more damage. The Broker was replayed.
 
 Hoon cast Anarchist to chump the Wererat, and brought the Call back to his hand. It did its job, but Alex dropped the elbow by Brokering for the third time, and playing Organ Grinder! Meanwhile, the cunning plan progressed, and the Wererat had already smashed Hoon for twelve. Hoon tapped out for Chainflinger, but it was useless - Fatigue was flashed back. When Alex played Aven Fisher Hoon needed to draw Shower of Coals to survive for another turn. The Shower of Coals didn't show and Hoon conceded.

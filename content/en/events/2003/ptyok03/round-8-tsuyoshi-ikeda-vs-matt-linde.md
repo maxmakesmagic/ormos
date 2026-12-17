@@ -85,7 +85,7 @@ render_recovery:
   - Essence Sliver
   occurrences: 45
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a863.jpg)
+![](https://i.ormos.uk/8b/37/8b371e05643e78ec703b750aed4cb0841f4fca63c1d82b5c1afe4302bb912dbd.jpg)
 
 The Pacifico Yokohama must be a charmed building for Matt Linde. In 1999 he made his first Top 8 at the World Championships held here. Now he's moving into Day 2 at a comfortable 6-1. Graybeard Tsuyoshi Fujita was one of Japans first emissaries to the Pro Tour, and his consistent attendance speaks well of his skills, as does his single loss on the first day. He's wound up with what is probably the table's best deck, a blue-red monstrosity with Rift and two Lavamancer's Skills. Linde has a strong red-white deck with a few key cards.
 
@@ -93,7 +93,7 @@ The Pacifico Yokohama must be a charmed building for Matt Linde. In 1999 he made
 
 Linde got things started right away with Deftblade Elite. It got a hit in before it traded with Ikeda's Skirk Drill Sergeant. He replaced it with Flamewave Invoker. Ikeda was light on land, specifically islands, and cycled Keeneye Aven on his third turn. It gave him a mountain. Linde laughed as he tapped six to drop Goblin Goon. From the rail, pal William Jensen raised his eyebrows in appreciation. Ikeda made a morph and accepted the eight damage, falling to nine. Linde added an Aven Redeemer to the mix. It was not looking good for Ikeda.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a864.jpg)
+![](https://i.ormos.uk/45/26/4526a0286942717e5431d3bbccf097a3cb23a62b98fb452aaf83e49d9553b8fa.jpg)
 
 Ikeda's island showed up without a second to spare. He made a morph and passed it back with a single blue open. When Linde entered his attack step, Ikeda took a moment. Chain of Vapor sent the Redeemer home. Linde protected his Flamewave Invoker, and then chained it back at one of Ikeda's morphs. Ikeda sent it back at the Goon. Linde declined to chain it again. He bashed Ikeda to seven, and played a land and the Goon.
 
@@ -113,7 +113,7 @@ The hits just kept on coming for Ikeda, thanks to a facedown Wall of Deceit. He 
 
 That seemed to be the death knell for Linde. He played Slate of Ancestry and handed it back. Ikeda didn't have much pressure, but he did have some serious machinegun action, taking care of the Avarax. Linde made a morph and drew a card with the Slate. Ikeda untapped and axed it, sending for damage. Grassland Crusader did nothing when Ikeda unmorphed his Willbender to maximize his two Skills. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a865.jpg)
+![](https://i.ormos.uk/95/b2/95b283f9db06ecd4360a488dfc587026cc29f1c55a1ac4f2a18c706c54563515.jpg)
 
 The only thing keeping Linde in the game was that Ikeda was drawing no action. His time was running out, though, even the anemic beatdown was getting the better of him. Then, Slice and Dice jumped into his hand, aiming to clear the board. Ikeda showed a Chain of Vapor, saving his Willbender and Imagecrafter, and unmorphed his Wall. That looked like the end. 
 

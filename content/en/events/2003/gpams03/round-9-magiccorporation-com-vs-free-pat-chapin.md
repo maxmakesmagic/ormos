@@ -91,7 +91,7 @@ Both these Pro Teams scraped into day two with two losses. The pressure is on no
 
 <table>&#10;  <tbody><tr>&#10;    <td>A Mike Pustilnik</td>&#10;    <td>vs.</td>&#10;    <td>Franck Canu</td>&#10;  </tr>&#10;  <tr>&#10;    <td>B Ed Fear</td>&#10;    <td>vs.</td>&#10;    <td>Raphael Levy</td>&#10;  </tr>&#10;  <tr>&#10;    <td>C Andrew Stokinger</td>&#10;    <td>vs.</td>&#10;    <td>Christophe Haim</td>&#10;  </tr>&#10;</tbody></table>
 
-![](http://www.wizards.com/sideboard/images/gpams03/a919.jpg)
+![](https://i.ormos.uk/8f/60/8f60f8c6c571a785271cb8dced5215156ae8f4df354dbccc9d19cbc87134d4d7.jpg)
 
 Mikey P has an unwinnable matchup and Andy Stokinger shouldn't lose so the key match is the black-white mirror between Ed Fear and Raphael Levy. Last time these met was at World's 2000 where Levy came out the better.
 
@@ -117,7 +117,7 @@ Fear attacked with his morph anyway and Levy made it a little smaller and his Go
 
 Both Stokinger and Pustilnik went 1-0 up at this point to give Free Pat Chapin a lead across the board.
 
-![](http://www.wizards.com/sideboard/images/gpams03/a918.jpg)
+![](https://i.ormos.uk/7b/83/7b83e93292ac9cb51436401a2d1a9b66c2e57c7eeb720d3939cfa108d8f85fe9.jpg)
 
 Levy Gooed the Feeder and nailed the Wretch with a Misery Charm before bolstering his defenses with a Starlight Invoker.
 
@@ -133,7 +133,7 @@ Haim and Canu both leveled their matches to keep the overall match alive.
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpams03/a917.jpg)
+![](https://i.ormos.uk/4e/cc/4ecc6197c80d82e7f17a46e3d6e2a7cb3fe7688c1aa3f6b434c255c60e5b1062.jpg)
 
 Game 3 of the seat C match between Haim and Stokinger saw Haim's white-blue deck holding off Stokinger's Mistform Warchief, morph and a Callous Oppressor with a Noble Templar and Aven Redeemer. Haim was also playing red and when he found a mountain he was able to get rid of the Oppressor with Scattershot.
 

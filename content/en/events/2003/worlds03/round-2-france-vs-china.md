@@ -439,7 +439,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a566.jpg)
+![](https://i.ormos.uk/31/5e/315eb69903ba87167d916997e9336c73d879a434c388d14501be6470ca0578f9.jpg)
 
 Ruel opened with Carrion Feeder, and Gong had Goblin Sledder. Spark Spray dealt with the Feeder right away, and Ruel summoned Wellwisher. Gong's morph was matched by Ruel's Stonewood Invoker, and Gong's Snarling Undorak traded with a Serpentine Basilisk. The board remained about even, with Ruel's Wellwisher keeping him at a very comfortable life total. Gong's Patron of the Wild helped kill the Invoker and provide a free 1/1, as Ruel unmorphed Titanic Bulvox. This was enough to force another stalemate, as Ruel played a second Wellwisher to gain even more life as neither player was in a position to attack successfully. Timberwatch Elf followed, as Ruel slammed down the dominating creature.
 
@@ -450,7 +450,7 @@ From this position, Ruel was able to attack through with his Bulvox, while his W
 
 Ruel- "Do you really have to report what I just did?"
 
-![](http://www.wizards.com/sideboard/images/worlds03/a567.jpg)
+![](https://i.ormos.uk/5a/e4/5ae4cd56f790fd57f84e5e34a127eb8fc8e6bcb1ee3a332978d3612e0d55d062.jpg)
 
 Meraghni was easily able to take down Xu in Game 1, thanks to Skinthinner, Severed Legion, and Snapping Thragg. Xu tried to evade with Covert Operative and Keeneye Aven, but Meraghni's removal proved to be too much. A Cruel Revival to Shoreline Ranger cleared the way for a lethal attack. The second game was more of the same, as Skinthinner, Clutch of Undeath and Torrent of Fire cleared Xu's creatures out of the way. Siege-Gang Commander finished the job, putting France up a match.
 
@@ -458,7 +458,7 @@ Damizet was stuck at three lands against Li, who had a great tempo draw in the f
 
 In Game 3 between Ruel and Gong, Ruel got down Death Match, and Gong was stuck at three lands. He finally found a fourth, and was able to kill Ruel's Needleshot Gourna by playing Symbiotic Elf, giving it –3/-3, and having the insects target the 3/6. Reaping the Graves brought it back, and Ruel played a morph to kill Gong's, and Lingering Death would have killed Gong's Timberwatch Elf if not for Nantuko Vigilante. It didn't matter too much, as Gong had activated it in combat, so it fell to a Death Match activation.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a569.jpg)
+![](https://i.ormos.uk/86/bc/86bc8995326773fdf37bd072e039891435429cabbbd06a976b2c00f2bc41fb41.jpg)
 
 Ruel had the advantage as long as he had the Gourna, which was the only creature on the table with toughness greater than three. Gong made things a bit more even with Elvish Aberration, but Ruel came right back with Titanic Bulvox. Wave of Indifference prevented only the Needleshot Gourna from blocking, so the Bulvox blocked the Aberration. Gong cycled Decree of Savagery, and Meraghni was so angry (perhaps because Gong telegraphed the Decree by only Waving one blocker, and Ruel could have blocked differently) that he actually left the table in disgust. With the help of Accelerated Mutation and Goblin Warchief, which provided creature kill along with an immediate attacker, Gong forced through the final points of damage to win.
 

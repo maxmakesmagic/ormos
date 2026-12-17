@@ -84,7 +84,7 @@ Those of you who read all the coverage available will have seen the deck tech ar
 
 Game One
 
-![](https://www.wizards.com/sideboard/images/gplon02/902.jpg)
+![](https://i.ormos.uk/5a/ae/5aaec7badb47c447987b2c375526fca01dfa63837ff1f5c55fdd6923c47e81c6.jpg)
 
 Craig started with a Mesmeric Fiend, revealing land, two Quiet Speculations, Beloved Chaplain, Tireless Tribe, Battle Screech, and Spurnmage Advocate. Not such a bad draw, and Craig took the Chaplain. Peter got three Deep Analysis into his graveyard with Quiet Speculation.
 
@@ -94,7 +94,7 @@ His position was sufficiently precarious that Peter cast Quiet Speculation for P
 
 Game Two
 
-![](https://www.wizards.com/sideboard/images/gplon02/903.jpg)
+![](https://i.ormos.uk/79/9a/799acc8b9680d6ffe65381fdddb56a8562e8426bc6d0eaabaa34aa80cc065176.jpg)
 
 Peter had to take a mulligan, as he had drawn two Glory, four land, and a Confessor. His second draw was a lot better though. Peter played first turn Tribe, and second turn Beloved Chaplain. The Tribe was murdered by a Slithery Stalker, but Peter followed up with a second Chaplain and another Chaplain. There’s no doubt that these are the best creature for the match up. 
 

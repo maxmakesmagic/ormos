@@ -103,7 +103,7 @@ render_recovery:
   - Wrath of God
   occurrences: 49
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a869.jpg)
+![](https://i.ormos.uk/82/2f/822f799ab57abdb6edf8fcfba8b0b4dcdaeb21fbbcf0be1240e2ac4dcfc74876.jpg)
 
 After nine rounds of play, the only undefeated player of the tournament was Victor van den Broek from the Netherlands. He was paired up against a Team Punisher player, Anton Jonsson from Sweden, who was at 8-1. While the Dutchman had chosen to play an aggressive red and green deck, Jonsson had a weird red, white and blue deck with Meddling Mages, Goblin Trenches, Flametongue Kavus and countermagic.
 
@@ -141,7 +141,7 @@ While the second duel had been quite entertaining thanks to the unexpected, doub
 
 During the following turn, Jonsson dropped the bomb—a Circle of Protection: Green. He chose to take five damage from the Leech to keep two mana open in order to be able to counter, and when van den Broek played a Call of the Herd, it was Memory Lapsed.
 
-![](http://www.wizards.com/sideboard/images/euro02/a959.jpg)
+![](https://i.ormos.uk/9d/92/9d9229eaa92374b7a28f4554386fe4c591cceacb3a20eeb4783797617c7621da.jpg)
 
 With the CoP: Green safely in place, Jonsson figured it was time to let Victor have some creatures. The Dutchman played three Call of the Herds with flashback, and at one point, he attacked for 23 points of damage every turn, only to see it all being prevented by the CoP: Green. "My kingdom for a Shifting Sky!" he proclaimed. Then he ran out of Call of the Herds, and summoned a Wild Mongrel instead.
 

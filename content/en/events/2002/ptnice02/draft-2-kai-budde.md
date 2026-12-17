@@ -120,7 +120,7 @@ render_recovery:
 ---
 Kai is 4-0. Big deal.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a914.jpg)
+![](https://i.ormos.uk/87/f9/87f9d8273298d672f521e767f43ac8b8a22135623ef5dd0812be6cf425c8a245.jpg)
 
 Even were he to be 7-0, I'm sure no one would be surprised. But 7-0 is the best he can accomplish today, so that's what he's out to do.
 

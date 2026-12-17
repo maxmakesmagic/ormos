@@ -59,7 +59,7 @@ The other match - Fiore vs. Blech - might be more recognizable but these two des
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpgen03/a971.jpg)
+![](https://i.ormos.uk/71/20/7120f5013bbcae14435322f6c7c2e1a309d84a30794f75e2cb8859d3857b52bb.jpg)
 
 Vegna was wide awake from the start. First turn Prospector, followed by Sledder before Mueller could even lay out a Rift. When a Incinerator joined the table Andre paused to think. He finally decided he had enough time to play Astral Slide.
 

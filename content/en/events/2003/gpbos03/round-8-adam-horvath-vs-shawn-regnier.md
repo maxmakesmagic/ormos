@@ -86,7 +86,7 @@ render_recovery:
   - Centaur Glade
   occurrences: 37
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a957.jpg)
+![](https://i.ormos.uk/49/ed/49ed757ddf48ce8d72c457b8569ba2b289614339fc50d45e0a673a4693eb22bc.jpg)
 
 Shawn “Hammer” Regnier is a fan-favorite. That might be due to his menacing appearance. No-one mentions his name without talking about his history as a pro arm-wrestler, and he’s still got the guns to attest to the fact. He keeps insisting that he’s leaving the game for good, but time and again he shows up for one more run. This time it’s a good one. He’s 7-0 and looking like a lock for Day 2. Opposite him is one of the unsung members of TOGIT: Adam Horvath. The reigning New Jersey State Champion has some lettered supporters, and his performance thusfar corroborates their stories. Of course, Teammate Osyp Lebedowicz couldn’t let that praise go to Horvath’s head, so he spent the round mercilessly taunting him.
 
@@ -98,7 +98,7 @@ Enormous Baloth hit play, turning on Skirk Outrider in addition to providing a r
 
 Horvath 1 – Regnier 0
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a958.jpg)
+![](https://i.ormos.uk/02/f3/02f387fc76f0fe16b974f86fc8f64a43f7b451cb8fefad02e554002eb21ad267.jpg)
 
 As so often happens, the game didn’t really get going until the third turn, with Regnier’s morph staring down Horvath’s Smokespew Invoker. Crown of Suspicion cleared the path, and Horvath replaced it with a morph, showing that he was stuck on three lands. They traded hits. Regnier had no play on five mana. Horvath made another morph. Shock dispatched it. Finally Regnier had another morph.
 

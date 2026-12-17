@@ -272,7 +272,7 @@ render_recovery:
   - Thought Nibbler
   occurrences: 325
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a871.jpg)
+![](https://i.ormos.uk/4b/f8/4bf876fe5fbda0d4928a69d85318e1ce5958df9e6cc381eeec08f82a5b72af80.jpg)
 
 Norway and France are two of the top Magic-playing countries in Europe, and many of the teams from those countries are having success here in Boston. Two of those teams – Plan 9 from Outland and Magic Mushrooms – are facing off here in Round 8.
 
@@ -302,7 +302,7 @@ Levy continued to take red cards like Temporary Insanity, and he opened a Mutila
 
 *Judgment* began with Levy opening a pack containing Phantom Centaur and Anurid Brushhopper. Haim took the Centaur, and Outland wasn't sure what to do with the 'Hopper. Eventually Odegaard settled on it, and planned to play at least 3 colors.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a872.jpg)
+![](https://i.ormos.uk/e5/c8/e5c8f29cd23c0fb49ef87c811a42b2704c258bde8704b04509c7ca79e3109510.jpg)
 
 Eskeland's deck came together well in *Judgment* with two Wormfang Crabs, two Vigilant Sentries, a Chastise, and a Battlewise Aven. He must have forgotten about the Overrun in Haim's deck, however, as he never took an Envelop. He never opened a Prismatic Strands, either, which would have helped greatly. Also, he took the Battlewise Aven over a Shieldmage Advocate, which he later said was a mistake.
 

@@ -216,7 +216,7 @@ Strange how his is the only butt left unburned.
 
 Pro Tour-Chicago has come and gone and Kai once again reigns supreme. The new Sunday streak is up to 5-0, and, this time, he had to run as tough a gauntlet as ever, surviving the toughest draft table ever assembled on Saturday before toppling Jensen, Finkel and Herzog in succession to claim the title. Oh yeah, and the big check.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/647.jpg)
+![](https://i.ormos.uk/0a/c0/0ac095c2e1d2c1707bc21f6323bcc3c954e955d52c4c10bb1ffae9e5080d6d19.jpg)
 
 Ironically, Kai’s eventual victory likely can be attributed to the man he most wanted to avoid, Bram Snepvengers. The Dutchman, responsible for Kai’s lone Top 8 loss in Nice, had Kai openly cheering against him, as the German feared his unusual draft tendencies and what they could do, were the German seated beside him. Bram won his final round match against Bill Stead, placing himself to Kai’s right in the final draft, but worried about his first-round-opponent Herzog’s deck, he drafted the unconventional green-white in the hopes of extending his survival to the semis. This left the door open for Budde, who drafted a power-packed black-red deck with Rotlung Reanimator, Cabal Archon, multiple Phyrexian Husks, Sparksmith and more. Together, deck and player paraded to victory.
 
@@ -224,7 +224,7 @@ Enough about Kai though. *The Sideboard* told you he won days ago and it’s old
 
 ### The Biggest Match of All
 
-![](http://www.wizards.com/sideboard/images/ptchi03/655.jpg)
+![](https://i.ormos.uk/55/71/5571e956a8d99452182b579b5080e90f01c4bfe7915d81c0cc16b57bade578e7.jpg)
 
 With no offense to Nico intended, the biggest match of the tournament took place in the semis, and I’m not talking Herzog vs. Stern. Ever since his win at 1998 PT-NY, Jon Finkel‘s name is the only one aside from that of present king Budde to be mentioned in the ‘best of them all’ debates. The dethroned monarch, who’d fallen on hard times, in danger of falling off the gravy train and out of the **Magic** world for ever, earned himself one more shot at the brass ring in Chicago, defeating Fabio Reinhardt in the quarterfinals to earn himself a date with the German Juggernaut.
 
@@ -258,7 +258,7 @@ Woe is Gab Tsang. Sitting in seat three, his draft had started well, with Wirewo
 
 ### A New Day
 
-![](http://www.wizards.com/sideboard/images/ptchi03/card_bloodmoon.jpg)
+![](https://i.ormos.uk/df/73/df737012422e80c2f1f2f39c236f35e9037ade42aab9c9ddbafe752feccfaf13.jpg)
 
 In an unanticipated move, Wizards of the Coast announced this weekend that *Eighth Edition* would come with a redesign, one that has been met with a lot of negative response. For those of you who are complaining, I have one thing to say: get over yourselves.
 

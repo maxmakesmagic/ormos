@@ -150,7 +150,7 @@ render_recovery:
 ---
 Both players have proven their skills in *Onslaught-Legions* sealed deck in order to earn a seat on today’s draft tables. Crosby, fresh off a tenth place finish at Chicago has shown that he knows his stuff when it comes to this format, while Turian is most certainly one of the more established masters at limited formats. Today, both players find themselves sitting next to each other on Pod 5, Crosby to Turian’s left.
 
-![](http://www.wizards.com/sideboard/images/gpbos03/a945.jpg)
+![](https://i.ormos.uk/26/8c/268c84aa63ae2e42fb85fc869307da47f5148cc5aea52bea51fc7680067df117.jpg)
 
 The opening booster presented a rather simple decision for Crosby. The only two cards really worth considering were Sparksmith and Lavamancer's Skill. While it is widely accepted that it is the Skill that makes or breaks the U-R draft decks, something like this is definitely not a commitment you want to make on the very first pick, since the Skill’s value in R-(non-blue) decks drops dramatically. Sparksmith, on the other hand is simply ridiculous, to the point where some people have sworn to picking Sparksmith over some of the format’s other ludicrous bombs. It’s only problem is that it requires a decent commitment to red, but even alone, it functions pretty much like a Skill anyway.
 

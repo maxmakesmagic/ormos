@@ -52,7 +52,7 @@ render_recovery:
   - tjcollect@aol.com
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/nec02/001.jpg)
+![](https://i.ormos.uk/71/19/7119e0eaec75d066e68689c035b2b58d226a4b184948748b94f66f3cd7369829.jpg)
 
 Over the last several months, ten stores across several states in the Northeast held qualifiers for the second annual New England Challenge event. Fifty-two qualified players from across New England spent a day at TJ Collectibles in Milford, MA to compete for over $2500 in prizes. The tournament featured six rounds of Swiss play, with all but one player at a 4-1-1 record or better advancing to the Top 8. 
 

@@ -663,7 +663,7 @@ Reeves’s and Pustilnik’s builds were very similar to Humphreys’s. Neil wen
 
 In the end, I guess the point is this: there are a lot of things to worry about while building your sealed deck, from mana curve to having enough creatures to having good mana, but in the end we learn two things from this demonstration: one, sometimes there is no right way to construct your sealed deck, as evidenced by the players listed here and their inability to agree on a perfect build, and two, most of the top players in the world value power before synergy in building their sealed decks. Who am I to call them wrong?
 
-![](http://www.wizards.com/sideboard/images/gpmel02/853.jpg)
+![](https://i.ormos.uk/44/b4/44b44ed078bda70f51d32247839721069b7f19cb6b27e8d3930d4220c991c620.jpg)
 
 That’s about it for this week. Before I go, I want to throw out a congratulations to THE Ben Seck, winner of GP-Melbourne. With this second win, Ben, a long-time regular on Tour, shows his win last year in South Africa was no fluke, at the same time showing himself to be among the best players in the Southern Hemisphere. Good job, TBS!
 

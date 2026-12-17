@@ -131,7 +131,7 @@ render_recovery:
   - Unified Strike
   occurrences: 98
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a851.jpg)
+![](https://i.ormos.uk/40/44/404408167e719766c01d8dc53d37e4bd4cf3f78876607ed7448eca50cc91ca06.jpg)
 
 Table one on day two generally features quite a number of name players. Today was no different, with Kai Budde, Eugene Harvey, Osyp Lebedowicz, Joseph Crosby and Alexander Witt all finding themselves at the top table. Kai was in seat number one, with Eugene behind him in seat two, and followed by Osyp, Stefan Fries, Derek Bruneau, Joseph Crosby, Alexander Witt and Fabio Reinhardt in seat eight.
 

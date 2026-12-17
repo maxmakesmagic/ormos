@@ -429,7 +429,7 @@ render_recovery:
   - Inspirit
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a821.jpg)
+![](https://i.ormos.uk/10/a2/10a2a224daec4d3971bc77d5bbde2cc7ac4ac644f1d2493cb5c6a1389901fe73.jpg)
 
 Brian Kibler has been testing with YMG for this tournament and it seems to be paying off in spades for both sides in that deal. Brian and Dave were the only remaining undefeated players coming into this round—Brian was 7-0 while Dave had a draw (insert joke here). Both players were involved in a few controversial picks but each had extremely solid white decks. Apparently the preferred strategy for YMG was to try to go nearly mono-white and supplement the color from the most under drafted of the remaining colors.
 
@@ -465,7 +465,7 @@ Dave mulliganed his openers and didn't seem thrilled with his next six but decid
 
 Kibler opened with Deftblade Elite and neither player did anything else until Brian's turn four Screeching Buzzard. Lowland Tracker came down for Kibler against Dave's empty board with the Hump at fourteen. Humpherys played an Aven Warhawk revealing a Frontline Strategist, Noble Templar and Grassland Crusader.
 
-![](http://www.wizards.com/sideboard/images/natus03/a818.jpg)
+![](https://i.ormos.uk/67/fd/67fd1af95bf641855850813009025ea30dc37fffdf70e6b59706652684b6a6c5.jpg)
 
 Kibler provoked the flier with his Elite and banged Dave down to ten. Humpherys did not attack with his flier and played a Grassland Crusader. Brian continued to get in two in the air thanks to Deftblade Elite tying up the Warhawk. He added a Dive Bomber. Dave thought for a while before deciding to play his Noble Templar and a face-up Strategist while swinging for seven with his flier that was useless as a blocker.
 

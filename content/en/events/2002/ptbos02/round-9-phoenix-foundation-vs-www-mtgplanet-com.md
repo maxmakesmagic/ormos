@@ -149,7 +149,7 @@ Now it was Blume's turn to suffer mana problems. He stalled at two land, Firebol
 
 Phoenix Foundation 1 - www.mtgplanet.com 1
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a847.jpg)
+![](https://i.ormos.uk/95/00/9500c7805f01d29008d51c779cc89f6e0061d323d41d9eac5ce91b6013c4e1e3.jpg)
 
 Then it was just Budde vs. Sperling. Sperling had solidified his defenses with the Wall and Shieldmage, adding a Nomad Decoy and Cephalid Looter to the mix. Budde minimized the threat of Swirling Sandstorm with Ironshell Beetle Armoring up his Giant Warthog. Sure enough, Sperling Looted away the Storm the following turn.
 

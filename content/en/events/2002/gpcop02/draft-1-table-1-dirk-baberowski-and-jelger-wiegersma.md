@@ -71,7 +71,7 @@ render_recovery:
   - Lightning Rift
   occurrences: 14
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a925.jpg)
+![](https://i.ormos.uk/18/57/1857059ce1fc30271a93b97a20f6ecad080617a3da0d30b5e51a10ed4e9a78a7.jpg)
 
 The first draft at table one is always vey important for the rest of the tournament. While the 56 other players are playing to get closer to the top, one of these eight guys will be in Top 8 in three rounds while three other players will be 2-1 or 1-1-1 from being in the top 8.
 

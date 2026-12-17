@@ -85,7 +85,7 @@ Chris had drafted a strong RW (splash B) deck that was hoping to see Astral Slid
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a860.jpg)
+![](https://i.ormos.uk/9a/dd/9adde73860438fa3bc2e1ff8efea500d1e5cb0d851391f9ab105a41a7310f315.jpg)
 
 Jarron won the coin toss and decided to play, while Chris took a double mulligan based on two hands of a lone Mountain.
 
@@ -97,7 +97,7 @@ The sideboard was a story of opposites, with Chris taking out all of his non-cyc
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a861.jpg)
+![](https://i.ormos.uk/3e/f4/3ef42806094703c1d596adce0e08f89c8295f2f4075b21b17b617dc0a596a86c.jpg)
 
 Chris chose to play and cycled Disciple of Malice into a Plains to make his hand of white cards and Mountains look much safer, meanwhile Jarron made a Sparksmith. The Plains was good for an Astral Slide and Foothill Guide before Lay Waste was used again to strip the white mana.
 

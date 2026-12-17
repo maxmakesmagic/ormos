@@ -86,7 +86,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/pthou02/a456.jpg)
+![](https://i.ormos.uk/6c/1e/6c1eaa5db2e98b57a32a8e58a8d6754d2dbe0ccea5706e22908211d2156940a0.jpg)
 
 Kyle wins the flip and starts off with a mulligan. His first land of the game is a Polluted Delta, meaning he's either with Psychatog or with one of the Black-Blue reanimator decks. Rob's Duress reveals that Kyle is with Pyschatog. Kyle takes out an Intuition, leaving a Psychatog and an Engineered Plague. Kyle fetches an Island and plays another one. Rob plays another Duress taking the Plague, and then casts Cabal Therapy, which draws an "Oh great" from Kyle.
 
@@ -96,7 +96,7 @@ However, Rob targets himself and discards a Phantom Nishoba. Kyle plays another 
 
 Kyle plays an Island this time around, and again gets Duressed by Rob the next turn. This time however, things don't look as good as they did last time. Having to choose between Accumulated Knowledge, Intuition, Fact or Fiction and Counterspell along with some land Rob comments "That's a good hand". Kyle just replied, "That depends on how fast your hand is". The Counterspell hits the yard.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a458.jpg)
+![](https://i.ormos.uk/6c/89/6c899d46d8ca71db9e502e3a16ce6cd6155b4ca5c15a0c6e9092d18a315db744.jpg)
 
 On Rob's next turn another Duress hits Kyle, this time taking the Intuition. Kyle 'cycles' his Knowledge, plays a land and says go. Rob Entombs a Petradon, Tutors during his upkeep, plays a City of Traitors and Exhumes it. That however gets Mana Leaked. Rob's next turn goes without any action spells whatsoever. That gives Kyle the opportunity to cast that Fact or Fiction he's been holding and he's presented with the choice between Swamp, Diabolic Edict and Polluted Delta or Mana Leak and Accumulated Knowledge. He takes the latter, and then game enters Draw, Land, Go mode.
 
@@ -106,7 +106,7 @@ At 7 mana Rob casts an Urborg Shambler which gets countered, Kyle then gushes an
 
 Rob got to go first again this game, a huge advantage in this extended format. He doesn't have the Duress this time around, instead he Entombs at the end of Kyle's turn. It gets Force Spiked though. Rob gets even with a Duress taking an Accumulated Knowledge.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a457.jpg)
+![](https://i.ormos.uk/b7/39/b739d3b93364a9ccfc24ded65bb2a2483351490a27fc45bd505ccd30f248e12c.jpg)
 
 That left a Psychatog and a Wonder in Kyle's hand along with some land, so he looked like he was in great shape. Land, go is Kyle's next turn, and Rob Tutors, plays a City of Traitors and drops a Stronghold Taskmaster. Kyle doesn't play the Atog next turn and takes 4 from the Taskmaster. The Atog does hit play the next turn, but it gets Butchered and the Taskmaster comes in for more.
 

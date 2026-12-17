@@ -176,7 +176,7 @@ render_recovery:
   - Wellwisher
   occurrences: 175
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a977.jpg)
+![](https://i.ormos.uk/e0/88/e088b248a30a77f13f95214796662d599f125b7a824fffc61078322b82fb427f.jpg)
 
 Valentin Moskovich is the hot player of the match, coming off his GP Cleveland victory and looking to make it two American Grand Prix in a row. Rich Frangiosa is a local boy, growing up only 15 minutes from the tournament site. He has an impressive resume, including a 6th place finish at Pro Tour DC and several other high finishes. He doesn't play as often as he used to, now focusing on outside concerns. 
 
@@ -190,7 +190,7 @@ Frangiosa - 1, Moskovich - 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a978.jpg)
+![](https://i.ormos.uk/35/4c/354cadc790d0ea9ea96db25529899cb2ea689bbf25d5f519947f6e2e9693ac9a.jpg)
 
 Valentin elected to play and no one took a mulligan. His deck contained numerous cycling cards allowing him to play first despite the 3 color mana base. Playing only Swamps for the first 2 turns did, Valentin cycled another off color creature in response to Rich's Sparksmith. Unfortunately for Valentin, his 3rd turn land play came into play tapped, and Rich took advantage of this by summoning a 3/1 Spined Basher after attacking with the Sparksmith. Fortunately for Valentin, he drew a second red source, this time a mountain, to cycle Solar Blast and kill the Sparksmith.
 
@@ -200,7 +200,7 @@ Frangiosa - 1, Moskovich - 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a979.jpg)
+![](https://i.ormos.uk/58/45/5845335ef819c30b54646fd3ddf742e5a71d6edc96208d2807beb3acda3c24e5.jpg)
 
 Rich elected to play, and mulliganed down to 6. Valentin seemed happy with his 7. Rich again led off with a turn 2 Sparksmith, and that one play dominated the entire game. A turn 3 Goblin Sky Raider let Rich kill a Morph, and Embermage Goblin fell the next turn. It seemed like Valentin was trying to use the Sparksmith's drawback to kill Rich, and it did manage to get Rich down to 13. While keeping Valentin's side of the board clear, Rich was summoning evasion creatures in the form of Screeching Buzzard and Gluttonous Zombie.
 

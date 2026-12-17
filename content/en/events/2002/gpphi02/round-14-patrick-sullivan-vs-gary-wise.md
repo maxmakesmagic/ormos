@@ -131,7 +131,7 @@ render_recovery:
   - Walking Descration
   occurrences: 139
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a868.jpg)
+![](https://i.ormos.uk/61/58/615800b369bc81f767bd02c380468ca1ebde348f3298282da130054878ddc01a.jpg)
 
 Patrick Sullivan is one of the members of the hot up-and-coming Jersey team, TOGIT (The Only Game In Town). This group has produced both CMU'er Eugene Harvey and PT Top 8'er Osyp Lebedowicz, so Sullivan certainly runs with a good crowd, even if he isn't a big name himself.
 
@@ -199,7 +199,7 @@ Patrick started up and air force with Dive Bomber and Screeching Buzzard. Gary w
 
 The Bomber swung, bringing the life totals more in line for the first time this game, with Gary leading 12-11. Daru Lancer entered the board for Sullivan, as Gary Shocked the flyer on the board. Gary then cast another Cavalier to get his third Cavalier of the game.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a870.jpg)
+![](https://i.ormos.uk/02/3e/023e74412f3b607aa9394c433cd686adedf8eda2c3c1f9ec843b0276e5f7b6a4.jpg)
 
 Each player dropped morph creatures. Gary played Cavalier number three, but had not boarded in the fourth. Each player continued building up their forces, with Gary enchanting the Husk with Pacifism, and Patrick bringing out a Glory Seeker and unmorphing his Fallen Cleric.
 

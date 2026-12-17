@@ -53,7 +53,7 @@ archive_source:
   sha256: d98005afc9692c77144d639aff86f95884e7f02e8dbd87f392649a904f4b9788
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a911.jpg) **Name:** Raphaël Lévy
+![](https://i.ormos.uk/11/9c/119c9de6874da4119e3727fc70b672a20922d80c65d48c636f692eefda21d5d5.jpg) **Name:** Raphaël Lévy
 
 **Age:** 20 
 

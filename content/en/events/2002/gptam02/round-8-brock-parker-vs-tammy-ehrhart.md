@@ -141,7 +141,7 @@ render_recovery:
   - Sonic Seizure
   occurrences: 104
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a152fm8brocky.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brock Parker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9a/b5/9ab597b546f6910f66146d89b1184f7686ee6f171eac3245704b3e40fdc4478e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Brock Parker</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hi honey, want to go to the Grand Prix next weekend?
 
@@ -151,7 +151,7 @@ Ehrhart smiled when I asked if they had been forced to play in the past. They ha
 
 Parker opened with a Psychatog and a Skywing Aven in game 1, but then he stopped playing land. Far Wanderings fixed up Ehrhart's mana-base just fine: two islands, two forests, and two mountains. She sent Rabid Elephant into Psychatog and Parker decided to fight. He discarded two and lost his graveyard to take down the elephant. Firebolt cost him another card and then Flame Burst finally finished off the 'Tog. Unfortunately for Ehrhart, she was out of gas. With no creatures applying any pressure, Parker had time to draw land, play Gravedigger, and then play out a couple fliers. Skywing Aven and Soul Scourge whittled away at Ehrhart's life total in a hurry. She scooped up her twelve lands and moved on to game 2.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/a153fm8tammy.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Tammy Ehrhart </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d1/fc/d1fccc5fd93a697099be5cff95f87fb6c06d80f0424be2050a422a11471a8da2.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Tammy Ehrhart </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ehrhart used Acceptable Losses to remove a Puppeteer on turn 4 of game 2, clearing a path for her squirrel tokens. Parker randomly chose the Rabid Elephant from her hand and, as if that wasn't bad enough, he played Gravedigger to retrieve the Puppeteer. Parker continued the card advantage slaughter by playing out Concentrate and Laquatus's Creativity. Ehrhart wondered aloud why she had only drawn five spells. Their roommate "Baby Huey" wished her luck and just walked away rather than watch the rest of the carnage.
 

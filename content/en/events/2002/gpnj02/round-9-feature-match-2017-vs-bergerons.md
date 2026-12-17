@@ -363,7 +363,7 @@ render_recovery:
 ---
 ### Game One: Ken Ho (black/red) vs. David Rood (black/red)
 
-![](http://www.wizards.com/sideboard/images/gpnj02/906.jpg)
+![](https://i.ormos.uk/44/93/44935e6966605d46417699703a552e47c30b8306a8238c843b4f7913dfbfb12b.jpg)
 
 Ken struck first with a Crypt Creeper, and used Fiery Temper to clear out a third turn Cabal Torturer. The Creeper traded with a Gravegouger shortly thereafter, and Ken kept on the pressure by removing Rood's sole Mountain from the game with a Petravark. Creature removal traded back and forth, Ken casting Morbid Hunger (flashing it back) and Ember Shot to a Morbid Hunger of David's own, which was aided by a Fiery Temper. Ken ended up drawing more creatures, and eventually came on through with a bunch of two power guys for the win.
 
@@ -397,7 +397,7 @@ Ken 2-David 1 (2017 1-Bergerons 1)
 
 ### Game One: Ben Rubin (white/green/blue) vs. Guillaume Daoust (white/blue)
 
-![](http://www.wizards.com/sideboard/images/gpnj02/904.jpg)
+![](https://i.ormos.uk/fb/cf/fbcf495908dc72205d674036f7dc5b61cb8b6ef18e06b2901b34200f4b0b3d31.jpg)
 
 Guillaume started the game with a very devastating defense, playing out a second turn Mystic Familiar and enchanting it with a third turn Unquestioned Authority. Ben's draw of Anurid Brushhopper and Dreamwinder was half-stifled by this creature. It was joined by a Basking Rootwalla and Battlewise Aven, and his hefty hitters were matched by an all-star defense of the previously mentioned Familiar, Militant Monk, and a Hallowed Healer. The game stalled out as both players added to their forces: Daoust adding a Phantom Nomad and Hydromorph Gull, and Ben a Shieldmage Advocate. The Advocate controlled the entire game, making killing any of Ben's large creatures impossible for Guillaume's small defenders. Guillaume sought to stave off the inevitable but Ben finally reached threshold and cast a thresholded Aven Warcraft naming white, allowing him to swing his entire horde past Guillaume's defenses.
 

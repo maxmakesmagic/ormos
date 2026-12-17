@@ -85,7 +85,7 @@ render_recovery:
   - Afflict
   occurrences: 49
 ---
-![](http://www.wizards.com/sideboard/images/gpnap02/a924.jpg)
+![](https://i.ormos.uk/c2/23/c2234c8b835b6b5f2f937d69f82b0fdf8231e195ec767cdd4200b356d86e6421.jpg)
 
 As we already know, Thomas has a solid black-blue deck splashing white with bombs as Cabal Patriarch and Dusk Imp. Bram is playing green-white. He also has some nice cards like Pianna and Beast Attack.
 
@@ -117,7 +117,7 @@ Thomas 1 - Bram 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a923.jpg)
+![](https://i.ormos.uk/e2/0d/e20d74117374b914a22968aabc2eda7550a48e75d3efb46df54687dec65a9a7d.jpg)
 
 Thomas didn't sideboard but Bram put a Cease Fire in.
 

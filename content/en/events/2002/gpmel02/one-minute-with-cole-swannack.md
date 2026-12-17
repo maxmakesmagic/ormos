@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Always a popular player as soon as Swannack entered the tournament site on Friday afternoon he was swamped by people shaking his hand and checking to see how his flight was. Swannack is the reigning New Zealand Magic card champion and impressed the whole of the world with his finish at the recent World Championships in Sydney, Australia. There's not much to say about Swannack that hasn't already been said before. 
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a976.jpg)
+![](https://i.ormos.uk/60/f9/60f9d01cb91f57572753539108be34cfccebbf55952373d8503c10af271b1254.jpg)
 
 Swannack's main form of testing was Magic Online, which is becoming increasingly popular with the "Pros". Without leaving your home its possible to get a draft at any hour on just about any day of the year within about 5 minutes. Hailing from team 604, which is currently ranked 2nd on the server, Swannack gets a chance to discuss draft strategy and refine his pick list with some exceptional magic players giving him a distinct advantage.
 

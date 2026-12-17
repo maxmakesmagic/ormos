@@ -207,7 +207,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/a602.jpg"><br><i>Andrew Ranks vs. Mark Ziegner</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/3c/733cf7802d853cb7638f8379594fa7fd50cc4152ef399134a027574b1aea1654.jpg"><br><i>Andrew Ranks vs. Mark Ziegner</i></td></tr></tbody></table>
 
 After a three hour match against Dave Humphery to reach the final of the individual part of the 2002 World Championship, Ziegner wants his match to be fast in order to concentrate for the other final he will soon be entering. Despite the huge importance of the match, both players seem calm and relaxed. Will the US keep its title or can Mark become the new Jon Finkel by being both individual and team World Champion?
 
@@ -217,7 +217,7 @@ Ziegner is running a Black-Red deck stuffed with removal and some good creature,
 
 Ziegner, apparently continuing his lucky streak, wins the toss and chooses to go first. Nonetheless, Andrew plays the first creature – a Cabal Trainee – and starts to attack next turn despite the newly invoked Boneshard Slasher on Mark's side.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/a591.jpg"><br><i>Mark Ziegner</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/00/3c00a8107a1ccbef32691fec062556977d35ba33b33281aa251f8876f7f7791c.jpg"><br><i>Mark Ziegner</i></td></tr></tbody></table>
 
 Both player have a good land draw and continue to trade damage; Andrew with a Gravegouger, Mark with Filth. Mark is wining the race as his Boneshard Slasher is enchanted by a Crackling Club. At 12 to 14, Andrew plays his Scalpelexis. Mark sac his Club to the trainee and throw his Slasher at the Scalpelexis in order to fill his graveyard and get rid of the blue flyer with his Zombie Assassin. Andrew goes down to 10 thanks to Filth and must face a new threat, Masked Gorgon. He trades his Gouger with Filth with an Innocent blood and prevents the Gorgon from swampwalking by playing a Nantuko Tracer.
 

@@ -63,7 +63,7 @@ render_recovery:
   - Dirge of Dread
   occurrences: 5
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a899.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd is obviously on Rhoner's side.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0a/63/0a63c7effcadf77bd40d1303d45f91de21f41a0177e1db3ca39eff1232e2ac22.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The crowd is obviously on Rhoner's side.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This quarterfinal is an face-off between GP veteran and two-time winner Antoine Ruel and the unknown of the top 8, Adriano Rohner, a Swiss citizen living in Spain. His brother Omar, who has played in a few PTs, taught him how to play six months ago and now here he his, in the Top 8 and on top of the amateur standings for his first big tournament
 

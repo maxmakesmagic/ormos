@@ -72,7 +72,7 @@ render_recovery:
 ---
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a936.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Amiel's Graveborn Muse almost saved him on the first game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/68/e2/68e27db71d4c0ba554712d4c68cd3024bdf5a13cc1e5ad0b6b70c7590f386443.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Amiel's Graveborn Muse almost saved him on the first game.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Fernandez's first creature was Wretched Anurid, which he followed with the - you guess it - third turn morph. Amiel played Sheperd of Rot and - you guess it again - turn three morph. The Spanish used the Red Zone with glee bringing Tenenbaum to twelve before playing Snarling Undorak.
 
@@ -88,7 +88,7 @@ Antonio 1 - 0 Amiel.
 
 Fernandez's hand left him locked at two lands, even after he cycled a Swat. He played two Patrons of the Wild in a vain attempt to slow things down but Amiel was in mood for mercy. The French pounded on bringing his opponent to seven before Antonio drew his third land.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a939.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonio Fernandez knows all about Green-Black beats.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/43/4b/434bae9aad658b73533a1e12bf2152d019b709a13f0c6879044aaed98dd9720f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antonio Fernandez knows all about Green-Black beats.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It was too little, too late. A few seconds later they were shuffling up for the third game.
 

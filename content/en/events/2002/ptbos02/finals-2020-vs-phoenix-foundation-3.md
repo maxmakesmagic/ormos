@@ -137,7 +137,7 @@ render_recovery:
   - Venomous Vines
   occurrences: 106
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a745.jpg)
+![](https://i.ormos.uk/25/6c/256caaf02e80a0249e69e9e9dd05197647b6d2841ca016ef530e84f66ba07201.jpg)
 
 A victory here will give Baberowski his third Pro Tour Championship, which would put him above Tommi Hovi and Jon Finkel, who each won two. The only man ahead of him in that scenario would be Kai Budde, with an unreal six Pro Tour Championships. As a team Phoenix Foundation has been unstoppable, winning every major tournament they have played in. They have also yet to lose a single draft. 
 
@@ -153,7 +153,7 @@ Baberowski- 0 Wolfman- 1
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a744.jpg)
+![](https://i.ormos.uk/41/39/413914e50e865b545f71fee1aa1369cb53d009bff5939d4384c790816bac7408.jpg)
 
 Game 2 saw Baberowski summon Barbarian Outcast, and Wolfman once again had a turn three Phantom Tiger. Baberowski played Barbarian Bully, and Wolfman sacrificed his Wreckage to Earth Rift Baberowski's only swamp. This killed the Outcast and provided some surprising tempo advantage. Unhinge caused Wolfman to discard Krosan Constrictor. The Tiger and Bully exchanged attacks across the field, and Wolfman made his board more impressive with Dirty Wererat. Both attacked for five on the following turn, and were joined by Nullmage Advocate. After some thought, Baberowski summoned Wormfang Crab, and Wolfman made the German lose the Bully. He then attacked with everyone, and the Crab blocked the Advocate. It died, and Baberowski took five on the chin to go to four life points. Wolfman was stuck at four lands due in part to his earlier Earth Rift play, and had nothing else.
 

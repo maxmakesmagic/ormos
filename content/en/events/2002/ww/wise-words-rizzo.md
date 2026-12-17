@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Friday, April 19th, 2002 marked an interesting day in **Magic** history. For some members of our community, it will go down as the day the spirit of the game died, for some it will mark the passing through of one of our most memorable writers and for some it will only serve as marker for the first time they heard of John Rizzo.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPDET01/9.jpg"><br><i>One of the few surviving pictures of the wily and elusive John F. Rizzo.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b6/04/b6041f1b7fe450b9bd3d2ff87c5fafbd573943760812372dc8b207bc9fd68afe.jpg"><br><i>One of the few surviving pictures of the wily and elusive John F. Rizzo.</i></td></tr></tbody></table>
 
 Rizzo was as popular as any writer in our community. His 10,000-word rants full of tangents, incomplete sentences and lost thoughts were easy to relate to in a way that provided wide appeal, as evidenced by his win in last year's War of the Internet Writers at [CCGPrime.com](https://web.archive.org/web/20020424000000/http://www.wizards.com/leaving.asp?url=http://CCGPrime.com&origin=sideboard_ww_20020424), a contest he's likely to take again this year.
 

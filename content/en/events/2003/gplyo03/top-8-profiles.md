@@ -63,7 +63,7 @@ render_recovery:
 ---
 **Bruno Carvalho** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a846.jpg)
+![](https://i.ormos.uk/0c/f9/0cf91bb4b0383de36b26d063c9b8442f975a7eccfe9ccc02fc4627da77bf0adc.jpg)
 
 Bruno Carvalho is one of two Swiss players in the top 8. Both he and Daniel Madan hail from Lausanne and they test regularly at "La Guilde". This regular testing has paid dividends for the 21-year-old student of Geométre as this year has seen some good results for the Swiss player. He made the top 8 of the Swiss Nationals and also is in the fortunate position of actually being able to qualify for the amateur prize twice as he picked up money for finishing 37th at the last European Grand Prix in Genova. This time he does lose the amateur status and finally gets to go to the Pro Tour after coming close in a number of Qualifiers.
 
@@ -73,7 +73,7 @@ Carvalho ascribes his success to putting a lot of work in recently. For instance
 
 **Jeroen Remie** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a850.jpg)
+![](https://i.ormos.uk/ee/ff/eeff85f2bac7345115b9c588569adc2e85f2a06db3fad092d838a0eeb1ae4bc2.jpg)
 
 Remie brings perhaps the most impressive resume to the table. The Dutchman from Tilburg has had an explosive year. He top 8'ed at Pro Tour Houston and then followed that up with a top 8 finish at the 2003 World Championships. Remie hadn't exactly come out of nowhere as he'd managed 10th and 11th place finishes before then, but as he told me "nobody tends to remember the top 16 finishes". Up until then he'd been "flying under the radar". Despite this GP's had been less of a success story as he'd failed to make a Day two up until Atlanta this year. That has given him some confidence and he felt comfortable with the format. Lyon marks his first top 8.
 
@@ -87,7 +87,7 @@ And the chains...
 
 **Jelger Wiegersma** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a851.jpg)
+![](https://i.ormos.uk/88/f8/88f8ea29fccfa90c96df661a13ada5b8d6ddd09403b6821f32b5e2f97dde964c.jpg)
 
 Jelger Wiegersma is the other player, also from The Netherlands, to bring an impressive resume to the top 8. Always a strong Dutch player he broke out with a Semi-Final appearance at Pro Tour New Orleans and then went on a rampage through the Grand Prix circuit with Top 8 finishes all over the place. When I asked him about the new end of year payouts he said he preferred that as his 4-8 Masters record was less than stellar.
 
@@ -101,7 +101,7 @@ With *Mirrodin* Wiegersma is also another player who attaches much importance to
 
 **Kevin Desprez** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a849.jpg)
+![](https://i.ormos.uk/91/00/91007b56deaf09443a3e1aace1ee8de5c10409653c0e73a8d3fb67022c91a8ad.jpg)
 
 Kevin Desprez is one of four French players to make the Top 8. The 22-year-old English student is in the fourth year of study. One of the reasons he likes Grand Prix as it gives him an opportunity to practise English when he seldom gets a chance otherwise. He made Pro Tour Chicago earlier this year but had a horrible tournament. He still felt it was a good experience. He classes himself as more of a PTQ player. The Pro Tours are something different although he is looking forward to Amsterdam. He is glad to qualify as while he normally judges, he wanted to play the qualifiers this time round. Now he's qualified he can judge some of those tournaments instead.
 
@@ -111,7 +111,7 @@ He practises regularly with another Top 8 player: Loic Degrou. And the pair are 
 
 **Loic Degrou** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a848.jpg)
+![](https://i.ormos.uk/18/89/1889b2266b3719fb34a0f791dcf0b1a294c02bbd8ac0d76c65ba398265b13b01.jpg)
 
 Like Desprez, Loic Degrou also hails from Lille in the north of France. The 30-year-old train driver has 3 Pro Tour appearances to his name but unfortunately none of those saw him competing on day two. He's been playing for nine years, ever since Legends, and is kind of the gaming centre in Lille. He thinks the success of Lyon is mainly because it is easily accessible for most of the people in France and that is also the Children's holiday.
 
@@ -121,7 +121,7 @@ He thinks one of the reasons he's done well is that he'd played three PTQ's and 
 
 **Sebastien Bernaud** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a847.jpg)
+![](https://i.ormos.uk/72/59/7259694227b95f5f710aa3ae3b41de88e357918171213046ac400c01864e5c4f.jpg)
 
 Sebastien Bernaud is a 22-year-old History Student from St Ettiene. He's been playing for around 6 years. This is his best ever performance. Before that there was only a 50th place finish in this year's French Nationals. He tries to play regularly with friends every weekend.
 
@@ -131,7 +131,7 @@ His strategy was to mainly draft blue and support it with red.
 
 **Daniel Madan** 
 
-![](http://www.wizards.com/sideboard/images/gplyo03/a845.jpg)
+![](https://i.ormos.uk/e7/14/e714d6c84cb5b7575dde72a269a4d4f83bc2c36a8e434459100dfe80a41ac8bb.jpg)
 
 Daniel Madan turned out to be the revelation of the tournament. The 17-year-old, also from Lausanne, Switzerland, had only one bye, yet managed to rack up a fantastic 12-0 record before safely drawing in and then conceding to let his friend Carvalho in also. Like Carvalho he made his first mark with a day two appearance in GP Genova. He doesn't play Magic Online but does try to draft every couple of days.
 

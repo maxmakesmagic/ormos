@@ -78,7 +78,7 @@ render_recovery:
   - Goblin Sledder
   occurrences: 36
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a795.jpg)
+![](https://i.ormos.uk/a6/17/a617258173cf5880a33ecd674aba480855be93d3820dd99de3e8c9e879fbaf2f.jpg)
 
 Ikeda is one of Japan's Pro Tour veterans, and has been around for quite some time, playing at most Pro Tours. His opponent this round is Jon Finkel, who seems to be back to his old form. There is a lot riding on this match, since the winner can probably draw into Top 8. For Ikeda, it would be a chance to be in the Top 8 of a Pro Tour in his native country, while for Finkel it would be a second Limited Top 8 in a row, and an affirmation that he is still a major force to be reckoned with.
 
@@ -104,7 +104,7 @@ Once again, Ikeda had a first turn Imagecrafter, as well as a third turn Flamewa
 
 Both of Finkel's morphs attacked, and after damage went on the stack, an unblocked Skirk Commando flipped over and threatened to kill the Aven, which was blocking the other morph. Ikeda made the Commando into a Wizard and tried to kill it with Fever Charm, but Finkel countered that with Ixidor's Will, getting a few laughs and camera flashes from the crowd. Ikeda added Pinpoint Avalanche to the stack, sending the Commando to the graveyard. 
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a796.jpg)
+![](https://i.ormos.uk/2c/7a/2c7addc41d7b6c823374b40869c4eaefe7df733d8efdf46c709d066b4809ad98.jpg)
 
 Finkel's morph attacked into Ikeda's, and after damage went on the stack, it flipped over to reveal Riptide Biologist, and Imagecrafter turned Finkel's morph into a beast. At this point the game went into full race mode, with Finkel playing Ascending Aven and Mistform Dreamer. Ikeda's Operative continued to attack, while Finkel swung for five with his flyers, then added a second Dreamer and Mistform Wall to his team. It was too late, however, and Ikeda's unblockable creature was able to finish the job in time.
 

@@ -518,7 +518,7 @@ Both of these players were already qualified for the World Championship before t
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/natfra03/a920.jpg)
+![](https://i.ormos.uk/f0/c5/f0c56d9dbba7f7a72c264c595bcbc6c44ee0d92239ddbc38461992aa6d46bc58.jpg)
 
 Olivier played a second turn Compulsion, and Farid had yet another good draw with the Opposition deck, Speculating for Cabal Therapy, Deep Analysis, and Roar of the Wurm with a Bird of Paradise and a Llanowar Elf in play. The Cabal Therapy hit two Counterspells and left Olivier with just two Miraris in hand. Both players were in high spirits despite Ruel being in a horrible position in a horrible matchup already.
 

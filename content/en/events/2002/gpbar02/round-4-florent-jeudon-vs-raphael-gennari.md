@@ -89,7 +89,7 @@ render_recovery:
   - Blazing Salvo
   occurrences: 48
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a970.jpg)
+![](https://i.ormos.uk/b9/a5/b9a53e23f1c851c99afa6077acc08a8b8225bdc3ef6a3f3caa5943bdf104f56b.jpg)
 
 We had a different feature match for you - Olivier Ruel vs. Ferran Vila - but we were forced to change it. Ruel and Vila both made the Top 8 in Biarritz. Unfortunately for Ferran Vila, he decided to head back home today to truly enjoy his three byes and on the way back his car broke down.
 
@@ -134,7 +134,7 @@ Raphaël 1-1 Florent
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a971.jpg)
+![](https://i.ormos.uk/8a/de/8ade7cb4fac303ea23b1bbfce1e3ba4b367f8163ac773b483ac622c8f88a5cb6.jpg)
 
 With a mere nine minutes left on the clock they started the third game silently while the crowd murmured around the table. Gennari opened with a Wild Mongrel and Jeudon answered with an Organ Grinder. The Grinder left the game the following turn when a Chieftain steamrolled into the Red Zone. However, the Grinder was quickly replaced by a Faceless Butcher that put an end to Mongrel's plans to raise havoc.
 

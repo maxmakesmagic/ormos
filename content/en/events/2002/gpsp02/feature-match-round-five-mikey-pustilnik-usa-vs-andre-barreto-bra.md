@@ -86,7 +86,7 @@ We couldn't wait any longer. We had to get Pustilnik in here and check out what 
 
 ### Game one
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/970.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The always friendly Pustilnik trying hard to look tough.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8f/5c/8f5c99ce8e68c4a7ff418251e16f8562c0368ea9f8f571d66afd2d2c67d7766f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The always friendly Pustilnik trying hard to look tough.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The Brazilian came out with much suspense: Karplusan Forest and Basking Rootwalla clearly announced his deck. He missed his next land drop but still played a second Basking Rootwalla.
 
@@ -103,7 +103,7 @@ Pile one: Two Upheavals
 
 He took the two Blue spells and played Standstill. The Brazilian promptly blew it away to play Yavimaya Barbarian. Pustilnik now had a full hand and lots of life points to play with. The game was his for the taking.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/971.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Barreto beaming over his first Feature Match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/30/d6/30d60cd6d58158e710159d27da0c63604ce463010c44e0f18eb7bec4607c230d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Barreto beaming over his first Feature Match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He started with Cunnish Wish for Fact or Fiction. He played the broken Blue spell getting the following piles:
 
@@ -130,7 +130,7 @@ Andre threw Violent Eruption at the Psychatog but Pustilnik saved it by discardi
 
 To refill his hand he played Fact or Fiction:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/972.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The always amazing shuffling period.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/87/3a/873a55cb802deddbed45bbd6ade8f68444131c457fe74248e22ef66fb9cda89b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The always amazing shuffling period.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Pile one: Possessed Aven and Aether Burst.  
  Pile two: Circular Logic, Repulse and land.

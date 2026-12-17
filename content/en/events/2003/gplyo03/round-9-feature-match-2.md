@@ -79,7 +79,7 @@ render_recovery:
   - Scythe of the Wretched
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/gplyo03/919.jpg)
+![](https://i.ormos.uk/8b/d8/8bd8875a0335c4bd9aef8ad10fa4f0d8da7a0fdb040a65cd52978fc85e4bdead.jpg)
 
 Both Amiel and Daniel are unbeaten today and the winner of the match will have a lot less problems on day 2, that's for sure. Daniel has amateur status, probably for the last time in his life after this weekend and Amiel is what they call a money finisher and always makes his top-16 or 32 here and there. Quite a lot of spectators are joining me to watch this game and Amiel gets to demonstrate that he actually masters some dutch sentences: "Jouw kont is niet te breed.", is a well meant compliment for this writer and we are all looking forward to the end of this round for more than 1 reason. Will we end the 9th round before midnight ?
 
@@ -91,7 +91,7 @@ Sphere and Bonesplitter were the first plays for Amiel and Daniel.
 
 Although Amiel began the game, Daniel got to resolve the first real creature of the match; Neurok Familiar. 
 
-![](https://www.wizards.com/sideboard/images/gplyo03/921.jpg)
+![](https://i.ormos.uk/68/2e/682ebd00f598b139b5191ce0d18eec8333576cecb649b90264c3262284d42c36.jpg)
 
 Amiel could only build a Silver Myr.
 
@@ -133,7 +133,7 @@ Daniel 1 - Amiel 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/gplyo03/920.jpg)
+![](https://i.ormos.uk/4d/e3/4de31fdb1412b7bec97da9619d40f207c0145f502abfe8aefa5e9cd66bff471e.jpg)
 
 Daniel got to play first and added a Scimitar to the empty board. Spikeshot Goblin in combination with the Scimitar provided Amiel with a threath on turn 3. An early Silver Myr died, but Amiel replaced it with an Iron Myr. While Daniel added another Spikeshot Goblin, Amiel could only make a Neurok Spy. 
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: f1cab69c943f1aae1f77b3c5ccaa930997e2004f2b045b278f9d32e984dc5440
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpdet03/a946.jpg)
+![](https://i.ormos.uk/b6/b3/b6b34029023164707731a595a1ccd5987dd73c7f5e96ba23907eaa76fe442d90.jpg)
 
 Sporting his now-ubiquitous emokid glasses, Chris Benafel was the only one of the trio of Gabe Walls, PTR and himself to pilot their crazy Explosive Vegetation deck into Day 2. This round he squares off against that swingin’ editor of Brainburst, Adrian Sullivan. A vocal member of Cabal Rogue, Sullivan is lauded as one of the game’s great innovators. Today he is with an unorthodox Goblins build, that includes maindeck Sulfuric Vortex.
 
@@ -63,7 +63,7 @@ Sullivan rebuilt with Sparksmith and Piledriver, but then Benafel turned his War
 
 Sullivan 1 – Benafel 0
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a949.jpg)
+![](https://i.ormos.uk/b0/31/b031d1e203e80f0c1f99547de9b5d00ef0be8116a7fe31968bf94c50fff8b1ab.jpg)
 
 Dealing out their hands for the second game, Sullivan took a moment to decide on his hand. He looked up at Benafel.
 
@@ -75,7 +75,7 @@ Sullivan led with Taskmaster and Goblin Piledriver, and Benafel had no Gempalm I
 
 “Some killer draws I’m getting against you.” – Chris Benafel
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a948.jpg)
+![](https://i.ormos.uk/10/c8/10c826b2cc76f0498d949375fdce8e88f39213dd29414866a0e1f45c5a921e51.jpg)
 
 Sullivan dropped a Goblin Burrows and swung in. Benafel took four. Sullivan passed the turn with his mana open. Benafel fetched out a Mountain and cleared the board with Starstorm. He played a Grand Coliseum, and answered Sullivan’s Warchief with a Shock. He untapped and tapped out for Future Sight. A Wooded Foothills on top of his deck came into play, and he gave it back with Discombobulate waiting for him. Sullivan Shocked him, then untapped and threw down a Firecat, taking the game.
 

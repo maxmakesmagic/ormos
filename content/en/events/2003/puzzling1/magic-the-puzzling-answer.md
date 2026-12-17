@@ -49,7 +49,7 @@ render_recovery: []
 
 **From Issue #46:**
 
-![Magic The Puzzling](http://www.wizards.com/sideboard/images/MagicThePuzzLOGO.jpg)1) Pass your turn without doing anything at all. 
+![Magic The Puzzling](https://i.ormos.uk/f6/45/f645e87ee59921b0fbaa2055bc45e11ec492595c1c51135ef310e758b3e26db0.jpg)1) Pass your turn without doing anything at all. 
 
 2) Kevin begins the last turn of the game and draws Aphetto Vulture. 
 

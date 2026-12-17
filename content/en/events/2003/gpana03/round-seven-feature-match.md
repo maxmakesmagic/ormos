@@ -447,7 +447,7 @@ render_recovery:
 ---
 ### Michael Pustilnik vs. Eugene Harvey
 
-![](http://www.wizards.com/sideboard/images/gpana03/fm4_1.jpg)
+![](https://i.ormos.uk/d3/6d/d36d6e961fa365dd507aebdd98a3657df914045f29b7c10a3d279f2ebb0c2917.jpg)
 
 Michael Pustilnik has been traveling a lot of late. He was just at Grand Prix: Munich where he just missed making Day Two in a grueling round nine feature match. Mike is qualified for Pro Tour Amsterdam but will fall off the train before it pulls into the Kobe station unless he picks up an invitation here or five Pro Tour points between now and then. Mike was playing with a variant of the deck he last used to win a Grand Prix-The Rock.
 
@@ -503,7 +503,7 @@ Eugene forced Mike to blow his Deed by playing a Key and then using it to cast M
 
 *Turn two of five*
 
-![](http://www.wizards.com/sideboard/images/gpana03/fm4_2.jpg)
+![](https://i.ormos.uk/62/53/6253c8860fe018cd4e4f7f18fd681109d03e391ef0ed58d70680ef2520ae1858.jpg)
 
 Mike tapped his creatures and two lands. He played a Treetop and Naturalized the Metalworker. He could have taken a gamble and not tapped his guys and tried for the win but Mike did not want to allow Eugene to untap with an active Metalworker.
 

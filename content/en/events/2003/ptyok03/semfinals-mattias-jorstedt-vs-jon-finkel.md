@@ -78,7 +78,7 @@ render_recovery:
   - Vile Deacon
   occurrences: 38
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a692.jpg)
+![](https://i.ormos.uk/5b/0f/5b0f53e7a915de526c3b711d9d99fb57815bc01cab8f52bc65fa6dfd4b66e37c.jpg)
 
 Mattias has had his breakout season this year, making his third top eight in just four events. In the previous editions of Pro Tour Sundays he hadn't made it past the quarterfinals though. He did accomplish the quarterfinals win this time around but had to face Jonny Magic on his way to the Pro Tour Finals; Jonny Magic – arguably the best player the game has ever known. That title still goes to Kai Budde but the American wouldn't settle for second place and has started playing in Pro Tour Sundays again as well. 
 
@@ -88,7 +88,7 @@ Jorstedt won the flip and started off with a Goblin Taskmaster and a Goblin Sled
 
 Jorstedt unmorphed his unblocked Haunted Cadaver and tore apart Finkel's hand. Finkel kept his Elvish Warrior and Wirewood Elf after discarding a pair of Bronthotheriums. Those two came out next turn and the second Elvish Warrior traded with Jorstedt's Goblin Taskmaster. Jorstedt however hadn't drawn a single spell besides those three so far and Finkel's elves beat the Swede down to 8 before he drew his next spell – a Wretched Anurid.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a698.jpg)
+![](https://i.ormos.uk/91/b0/91b05bf77deceecadebb207c1f856a8427f31cfd695b5b28c85e0234f71f13fa.jpg)
 
 Finkel hadn't drawn any extra spells either until the Wretched Anurid went into the Red Zone. Finkel answered it with a morphed Skirk Commando. An Anurid Murkdiver came down for Jorstedt next turn, taking Jorstedt down to 6 life. The Wretched Anurid kept on beating and took Finkel down to 10 life. With a Crested Craghorn and Wave of Indifference in hand and a bunch of land on the table Jorstedt dodged Finkel's amazing deck in Game 1.
 
@@ -102,7 +102,7 @@ A morphed Shaleskin Plower was next and Finkel didn't play a spell on his fifth 
 
 On his sixth turn, Finkel finally cast an extra spell – a Brontotherium. It blocked Jorstedt's Shaleskin Plower and after damage was on the stack, Finkel tried to pump it with his Timberwatch Elf. The elf fell to a Shock however and Brontotherium died to the Plower. On top of that, Jorstedt unmorphed on of his Haunted Cadaver and it took Finkel's hand. Jorstedt added a Vile Deacon to his side of the board on the next turn and they took down Finkel in short order.
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a697.jpg)Jorstedt 2 – Finkel 0
+![](https://i.ormos.uk/05/4b/054baf8d30a4965e74626a82668ae9d10f3baaa6b08af5a236894adf2a34d5d0.jpg)Jorstedt 2 – Finkel 0
 
 ### Game 3
 

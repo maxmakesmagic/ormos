@@ -53,7 +53,7 @@ archive_source:
   sha256: 9e564621b9236fbd65450e785d73cc6993c86ad032609e4fa06197f431f678ba
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a967.jpg">&#10;        </div>&#10;        <div>&#10;          <i>No Yaburon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ab/a4/aba4974d9abcaea984dd71fa936f7ecfc0ea38b638bc2c1efa609ed783191fae.jpg">&#10;        </div>&#10;        <div>&#10;          <i>No Yaburon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Once the public face of Japanese Pro Magic, Satoshi Nakamura has been on an extended hiatus from the game. His work for Wizards and commitment to his own business enterprises has kept him from competing at the highest level. Well, he's back, with a vengeance. He and his team, No Yaburon, are one win away from reaching the bubble where tiebreakers will determine who makes the coveted Day 2. Also vying are relative unknowns Spirit of C.C., composed of Kosuke Goto, Ichiro Shimura and Katsunori Nakamura.
 
@@ -63,7 +63,7 @@ Niwa managed to stop Shimura's inoffensive beatdown with Second Thoughts for a L
 
 Satoshi Nakamura's beatdown, on the other hand, was downright ugly. Two Cephalid Aristocrats and a Nantuko Calmer was all he could muster for quite some time. These were easily blunted by the likes of Militant Monk, Aven Flock, Pilgrim of Virtue and Psychatog from Goto. Nantuko Disciple helped make it a little more interesting.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a968.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Spirit of C.C.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/95/69/95690008b927292a3e0a732813531cccb4f908fc0513930fd24c5fc93910ad89.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Spirit of C.C.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 If there's one thing that can take the edge off a land glut, it's Savage Firecat. Suzuki was swinging for seven and holding nothing of interest, while his Carrion Wurm looked on. Katsunori Nakamura spent his whole hand in a gang-block to take it down, but found himself unable to stop Carrion Wurm. Faceless Butcher provided an unneeded assist.
 

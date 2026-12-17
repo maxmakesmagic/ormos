@@ -108,7 +108,7 @@ render_recovery:
   - Teroh's Faithful
   occurrences: 102
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a903.jpg)
+![](https://i.ormos.uk/02/70/0270599b2290f33fa8802ce507d549fdc40ba088edd7648a87ba6e0aa71fff34.jpg)
 
 Two of the top players in the game, Invitational Competitor Brian Davis and National Champion Eugene Harvey faced off, with Eugene wanting a win to advance to the top 8 while Brian Davis would be happy with merely a draw.
 
@@ -122,7 +122,7 @@ Eugene then played Compulsion, and Wished for Major Teroh. Brian kept attacking 
 
 On the critical turn of the game, Eugene decided to play his Mirari's Wake leaving up enough mana to Syncopate one spell, and still having enough mana left over for one Moment's Peace. Brian tried to Circular Logic the Mirari's Wake, and it was Syncopated by Eugene. Brian made enough Zombie tokens to kill Eugene with one attack, and then untapped, and swung. Eugene with the last Forest untapped, made two green and cast Moment's Peace, but Brian had another Circular Logic. It's possible this could have been a bad judgement call by Eugene, as waiting for one or two more turns may have given him enough mana to play Mirari's Wake, protect it with Syncopate and then have enough mana to cast Moment's Peace twice in case one of them was countered, however, if Brian were only holding one Circular Logic (instead of the two he had) this approach would have given more time. A difficult decision, with Eugene wielding the most difficult to play deck in this block format.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a902.jpg)1-0 advantage Brian Davis
+![](https://i.ormos.uk/dd/04/dd04fc904d4ce34c09c5b850779500600d5b7f51aa640f88e7adfdb5b4cda001.jpg)1-0 advantage Brian Davis
 
 Eugene added Envelops and Ray of Revelation while Brian Davis added practically his entire sideboard in order to take out most of his creature elim. Brian mulliganed and then Eugene led with a Krosan Verge.
 
@@ -140,7 +140,7 @@ On turn 2 Brian made a Zombie Infestation which died to Ray of Revelation. On tu
 
 Despite Brian having a creature on the board, with a Standstill, Eugene was in a good position here. Brian could only top deck cards, while Eugene could Compulsion up cards to get the best possible hand until he decided to break the Standstill. Harvey Compulsioned a few times, letting the Psychatog hit him, until he decided it was the right time to break Standstill. Harvey made sure to break it at a time that Brian would have more than seven cards in hand, negating some of the card advantage Standstill would have given him.
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a905.jpg)
+![](https://i.ormos.uk/6a/e4/6ae463f5a0c5c576e2e2d6e6fc177cb4cb0b8134c41bba90d2eaeb2b68c596ba.jpg)
 
 However, time was running out and in a desperate move Eugene tapped all of his mana to hard cast Crush of Wurms tapping nine lands. If had only more time, Eugene would have been in a wonderful position.
 

@@ -79,7 +79,7 @@ Christophe has won every match he has played so far, and if he wins this he’ll
 
 ### Game One
 
-![](https://www.wizards.com/sideboard/images/gplon02/872.jpg)
+![](https://i.ormos.uk/3c/0c/3c0c65b49fab7f631fd95051d5803b4edeb6c6bff3650b50adba1427c48d8c7e.jpg)
 
 Jakub went first but he didn’t have a good draw by any means, and his first play was a Careful Study, although he just discarded a couple of lands. He then made a Werebear which was Edicted. Jakub played a Basking Rootwalla and a Wild Mongrel, but they both died to a Mutilate.
 
@@ -89,7 +89,7 @@ Christoph Tutored for a Nantuko Shade and won the game in two attacks as unsurpr
 
 ### Game Two
 
-![](https://www.wizards.com/sideboard/images/gplon02/871.jpg)
+![](https://i.ormos.uk/d4/7f/d47f1caf410381e38f986f4b803250cba5fe14d9e96fe7fd10916a2628d10482.jpg)
 
 Jakub summoned a turn two Wild Mongrel which was Edicted, and then a third turn Werebear, which met the same fate. After Enveloping an attempted Rancid Earth by Christoph, he played a Squirrel Nest and followed it up with a Standstill.
 
@@ -99,7 +99,7 @@ Hölzl had another Rancid Earth, though, so only one Squirrel was produced. Jaku
 
 The Czech player had a poor hand in game three. When he cast Careful Study on the first turn he discarded two Careful Studies. He then waited an extra turn before casting his Wild Mongrel, presumably so he had Envelop back up, although he didn’t use it when Christoph cast Innocent Blood. This was so that he could play Squirrel Nest with Envelop back up on his fourth turn.
 
-![](https://www.wizards.com/sideboard/images/gplon02/873.jpg)
+![](https://i.ormos.uk/0b/cc/0bcc1de177d73954279836605c230516c9fdf941417e934c436953ee1ddfa7c0.jpg)
 
 Hölzl played Diabolic Tutor and passed the turn. It looked as though he was in serious trouble when Jakub made a Werebear and a Standstill. Hölzl cast Mutilate, but it wasn’t important enough to bother Enveloping. Slemr made a second Standstill and when Christoph attempted Rancid Earth, that was Enveloped.
 

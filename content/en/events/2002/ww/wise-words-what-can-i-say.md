@@ -106,7 +106,7 @@ Right now, the Standard metagame is ridiculously broad with a good half dozen ti
 
 ### Miser
 
-![](http://www.wizards.com/sideboard/images/natcan03/898.jpg)
+![](https://i.ormos.uk/6c/97/6c974e6d72035d33d1157abb3a78d2e0dcc6d9b1b48ee629242cf97143c2424a.jpg)
 
 You all know by now that Richard Hoaen made the National Team, but you probably haven’t heard how unlikely he was to get there. Considered one of the favorites coming in thanks to his Top 8 in Yokohama, Hoaen started the tournament 1-2 before drafting what he called “a horrible deck”, with which he managed to muster a couple of victories before tragedy struck.
 

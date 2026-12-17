@@ -83,7 +83,7 @@ render_recovery:
   - Gloomdrifter
   occurrences: 40
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a953.jpg)
+![](https://i.ormos.uk/03/fd/03fd5d95d64a1cc71411b978d3e8532a92ffe51acfa9a8302dbcad28d267a237.jpg)
 
 These two are probably a point away from the second day. With 701 players and eight rounds, 6-1-1 should be enough, while 6-2 might not make it. Coming all the way to 6-0 and then losing the last two rounds would be terrible but it might happen.
 

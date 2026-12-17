@@ -135,7 +135,7 @@ render_recovery:
   - Swamp
   occurrences: 99
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a992.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sorting out the bombs from the cheerleaders.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/68/be/68be334de376501c207c0f44ba62ea325da2c7892af348812596d1d5bae69fad.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sorting out the bombs from the cheerleaders.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 We all know the guy won Worlds playing Psychatog. He played in both Constructed formats and in the Top 8. He breezed through those parts of the tournament. But... he compiled a somewhat very less impressive 3-3 in the Limited portion. That would seem to label him as a Constructed specialist.
 

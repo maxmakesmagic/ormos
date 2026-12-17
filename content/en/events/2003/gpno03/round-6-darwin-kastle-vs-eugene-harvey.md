@@ -106,7 +106,7 @@ render_recovery:
   - Stronghold Taskmaster
   occurrences: 138
 ---
-![](http://www.wizards.com/sideboard/images/gpno03/a968.jpg)
+![](https://i.ormos.uk/6b/03/6b03101c49b8d06a0479c0e935c2cc4d970ce0069fc53bce584d2c9d090437b0.jpg)
 
 Your Move Games' Darwin Kastle, fresh off his top four finish at PT Houston, came to play in New Orleans with the deck that did him well in November: The Rock. GP Atlanta Champion Eugene Harvey also went with The Rock in Houston, but his top 64 finish wasn't enough to satisfy his competitive urges for here he decided to change sides to Psychatog. While both players seemed calm and collected as the match began, I've been told on good authority by several players that Mr. Harvey has been living quite the life the past few days in the streets of the French Quarter. Would this affect his game?
 
@@ -124,7 +124,7 @@ Darwin Kastle 1 – Eugene Harvey 0.
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpno03/a967.jpg)
+![](https://i.ormos.uk/75/fa/75fa5544742d7a931129061f1e1a9911b55ec04ad51f3265c6bee2257e155d4f.jpg)
 
 Darwin (whose side of the table I was able to view more readily) kept a hand with double Deed, Diabolic Edict, Llanowar Wastes, Dust Bowl, Volrath's Stronghold, and Yavimaya Elder. Before he could even take his first turn, Eugene gigged the Edict via Duress. Darwin drew...and found a Duress of his own, taking out one of a pair of Counterspell from the CMU player's hand. A turn later, he lacked a second Forest, so Kastle attempted to Vampiric Tutor, but that was countered. Darwin drew his Forest anyhow (Darwin: "That's the card I would have tutored for anyway"), and attempted to cast a third turn Elder, but Eugene had drawn a Force Spike over the past turn, which caught Darwin unawares.
 
@@ -136,7 +136,7 @@ Eugene Harvey 1 – Darwin Kastle 1.
 
 By the start of Game 3, there were only fifteen minutes left on the clock. Darwin started out quickly with a pair of Birds of Paradise, but had nothing to go with them except a sole Yavimaya Elder. By contrast, Eugene cast back-to-back Fact or Fictions, first netting Counterspell + Counterspell (while sending Accumulated Knowledge and Deep Analysis to the grave), and then being given Polluted Delta/Island/Accumulated Knowledge (sending a second Knowledge to the graveyard along with a Psychatog). Unfortunately, Eugene missed a couple of turns of land drops, and Darwin had found his sole Volrath's Stronghold to begin drawing three cards a turn with his Elder. 
 
-![](http://www.wizards.com/sideboard/images/gpno03/a966.jpg)
+![](https://i.ormos.uk/a6/25/a625dab3f4018b84ede475f5878962eadba2e8d26a2a48580fd5a6159947c678.jpg)
 
 The game kept getting uglier and uglier. Harvey burned through his deck four cards at a time between Brainstorm, Polluted Delta, Accumulated Knowledge and Deep Analysis, but could not find a threat to kill Darwin. Darwin kept sacrificing his Elder, but amazingly drew land after land off his 'third' Elder card for many consecutive turns. On the tenth turn of the game, time ran out and the two men went into extra turns. On the first extra turn, Darwin's hand consisted of Duress, Haunting Echoes, Diabolic Edict, and a bajillion lands. He cast the Duress, and Eugene took a good ten minutes to decide how to respond. Eventually, he cast Cunning Wish to get Mana Short, cast Mana Short to tap Darwin out (except for two Birds of Paradise), sacrificed Polluted Delta to get a Swamp, used the Swamp to cast Vampiric Tutor, and put Upheaval on top of his deck. Duress finally resolved, showing Counterspell x2, Thwart (which was taken), Polluted Delta and Psychatog. 
 

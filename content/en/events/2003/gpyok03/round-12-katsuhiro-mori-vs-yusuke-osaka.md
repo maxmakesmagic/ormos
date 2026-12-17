@@ -79,7 +79,7 @@ Some have billed this match as a battle of the Grand Prix's best dressed, but th
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a934.jpg)
+![](https://i.ormos.uk/b9/bf/b9bf28688d45049200dc4b220fa1321101bafe245c826b54c261aaa343a047b4.jpg)
 
 Mori busted out a traditional red-white opening of cycling Eternal Dragon, playing a morph, and then flipping up Exalted Angel to start the race. He was without red mana, but seemed no worse for it. Meanwhile Osaka had a slow start of turn three morph and then missed his fourth land drop. He was forced to Read the Runes for just two in order to find the land he needed. Worse, he had no Bidding. He turned over his Putrid Raptor and played a Carrion Feeder. He was severely outclassed in the race.
 

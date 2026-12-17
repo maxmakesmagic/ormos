@@ -65,7 +65,7 @@ render_recovery:
   - Jareth
   occurrences: 6
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a918.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mestre and Ruel: a battle for Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a1/28/a1289b828a701bad90215d223e4032e3c4a9670a03e15ff0e586e2e3930f8ac8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mestre and Ruel: a battle for Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After two full days of Magic this is what it comes down to: one final round. Winner goes to the Top 8, loser gets his money and moves on to the side events. Raul Mestre was already denied a Grand Prix Top 8 (Valencia) by a Ruel brother (Olivier).
 

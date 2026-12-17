@@ -83,7 +83,7 @@ render_recovery:
   - Krosan Reclamation
   occurrences: 71
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a919.jpg)
+![](https://i.ormos.uk/b9/d2/b9d2746ca78cb1870ac44682a7d69c6d29729fab3f903628d0ded755e4bbbc4b.jpg)
 
 Justin Gary has always been a solid player, but in the past few seasons, he's really stepped up his game. Between Pro Tour and Masters titles he's been able to pad his bank account very well off Magic, and last month in San Diego, his career came full circle. Six years ago, Gary was the United States National Champion, and that team was the first American squad to not win at Worlds. Fast forward to 2003, and Gary is once again a member of the US team, and looking for redemption. A strong showing this week would go a long way towards the United States reclaiming the title, and would help lift the specter of 1997 off Justin Gary's otherwise stellar career.
 
@@ -93,7 +93,7 @@ Across the table from Justin Gary this round is "The Last Emperor" Jin Okamoto. 
 
 Both players started off extremely hesitant, without much happening until Gary cycled Decree of Justice on end step to make three 1/1 Soldier tokens. Wrath of God a few turns later took them out, and Gary cast Cabal Therapy, naming Mana Leak. It was there, along with two copies of Decree of Justice, and Moment's Peace. With the path clear, Gary cast Skeletal Scrying for four to go up on cards. Okamoto had Compulsion waiting on top of his library, and plenty of mana to go dig for what he wanted.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a918.jpg)
+![](https://i.ormos.uk/3c/c6/3cc6c694c7c6b378b497abd5a3a391c4b5ca21e2b1709e8d2e737314072658b9.jpg)
 
 Okamoto cycled one of his Decrees, getting four Soldier tokens. The resulting attack brought Gary down to twenty, since he had been gaining life off cycled Renewed Faiths. Gary cast Akroma's Vengeance, and Okamoto cycled many cards through Compulsion in response before finally sacrificing it. Gary untapped and cast Haunting Echoes, which Okamoto responded to with Cunning Wish. This fetched Circular Logic, and the Echoes was taken care of. Gary followed up by tapping out for Skeletal Scrying for four, but Okamoto had the answer in Mana Leak.
 
@@ -107,7 +107,7 @@ Okamoto- 1 Gary- 0
 
 Gary played Cabal Therapy naming Mana Leak, and saw a hand with two Decrees, Cunning Wish and Deep Analysis. On the following turn he played a second Therapy, getting the Wish out of Okamoto's hand and revealing a Circular Logic. Temple of the False God was his third land, but a fourth and fifth showed up in turn. Okamoto cast Deep Analysis and Gary summoned and sacrificed a face-down Exalted Angel to flash back Therapy on Decree of Justice, getting three copies out of Okamoto's hand. This left him with just Compulsion and a Logic.
 
-![](http://www.wizards.com/sideboard/images/worlds03/a917.jpg)
+![](https://i.ormos.uk/d0/01/d0014c401d7015f633215481be7e8582436cb8eb068a3006cfb02547e46e41e2.jpg)
 
 Another morphed Angel died to Wrath of God, and Mirari's Wake came out a turn later. Gary had been cycling multiple copies of Akroma's Vengeance to find a sixth land, and more importantly, a second white source. Needless to say, his face and tone showed that he wasn't too optimistic about his chances now that Okamoto's key enchantment was on the table, and he had cycled two answers. Okamoto continued to draw cards with Deep Analysis, and played Compulsion. Gary simply summoned Undead Gladiator, as Okamoto did what his deck was designed to do- broken things. He put a ton of cards through Compulsion on end step, drew even more with Deep Analysis, and played a second and third Wake. The Gladiator was sacrificed to flash back Cabal Therapy, and Okamoto put Circular Logic through Compulsion to counter it and draw a card. Gary's Mobilization was countered by yet another Logic, and Okamoto continued cycling, looking for a way to finish Gary off. He played Mirari, and ended his turn.
 

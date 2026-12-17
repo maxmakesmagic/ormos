@@ -82,7 +82,7 @@ render_recovery:
   - Putrid Raptor
   occurrences: 29
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a965.jpg)
+![](https://i.ormos.uk/9c/74/9c74f4e11952395ee04541279ba85d4c1f5417daa0e654ddf0e6a892e70114bf.jpg)
 
 This is what we have for you this round: a former Pro Tour champion who came out of nowhere against the three-time Dutch National champion and former World champion. Not bad. Not bad at all.
 
@@ -108,7 +108,7 @@ But Meraghni had a big trick up his sleeve. He revealed his morph... Bane of the
 
 With the score close (Tom thirteen, Farid twelve), the Dutch took his time, trying to work out a new battle plan. He attacked with the Templar, played one of his Prelates and sent the turn over to the French. The Farseer kept pecking away and the French played another morph.
 
-![](http://www.wizards.com/sideboard/images/euro03/a967.jpg)
+![](https://i.ormos.uk/c7/20/c72049db8bea32006e0fd01b0682ff16c9b5d1574b7ead37b65b9eb3ad5fb1a7.jpg)
 
 Meraghni unmorphed Gravel Slinger, and sent his pumped-up Farseer into the Red Zone. Tom played Decree of Justice to get himself a big Angel but the French didn't even blink. The Dutch reviewed his options over and over, and sent the Angel in.
 

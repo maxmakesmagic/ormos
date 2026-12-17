@@ -53,7 +53,7 @@ archive_source:
   sha256: 031a51de52458c62a5cc97142e1724a6c2d628d3fec5d78848ad9aa950893d9e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/mastersnice02/a357.jpg)
+![](https://i.ormos.uk/8f/92/8f923e5496c63fa3034f1c7c39c59beddc9bf31800dc9a41087f3210f13115d4.jpg)
 
 There is no love lost between these two big name competitors (reference Team ABU vs. Potato Nation at the last PTNY), and sparks were sure to fly when they had to face off against one another. Both were playing green/blue oath, but Benafel's deck is also running the Illusions/Donate combo.
 
@@ -80,7 +80,7 @@ GW: "Does that mean you'll keep?"
 
 The game dragged on, as control on control matches tend to do. At one point, Benafel sacrificed a Powder Keg to get rid of Gary's Phyrexian Furnace. Gary popped the furnace to draw a card, giving him eight, and then wanted to end his turn. "Discard?" he asked. Here's where it gets fuzzy. Some people say Benafel said, "Yeah," meaning "Go ahead and discard, I'm not going to use my Thawing Glaciers this turn." But Benafel still had his Powder Keg in his hand, which he claimed indicated that its ability had not resolved yet, even though the Keg should have been put in the graveyard upon announcement. Hence, Gary could not have entered his clean up step because the Keg had not resolved, or something. Gary called Horvik over, and the head judge started polling the audience about what happened. Gary kept pressing the issue, and finally Benafel asked Horvik, "Why does he keep getting to do this? Why are you going to believe him?"
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a339.jpg)GW: "Because you are a savage cheater."  
+![](https://i.ormos.uk/c5/98/c5988ef4024d6cb4cbf1d34a0c04996115ccd8d4800d43a6b49dc84cb5db33e8.jpg)GW: "Because you are a savage cheater."  
  CB: "How can he just say that about me?  
  GW: "Because it's true."  
  CB: "Well, I could call you a ..." Benafel then went on a little rampage, using some heavy language against Wise. Tournament Manager Jeff Donais was in the vicinity, and he was not happy with Benafel's outburst. "Watch it," he said, getting up in Benafel's grill, "You don't have any chances left. So you'd better cut it out."
@@ -104,7 +104,7 @@ Luckily for all involved, they played quietly for a while, and the game itself h
 
 Wise passed on his own turn, and Benafel decided to start a permission war. He cast his own AK and drew three. He then cast another AK, which would have been for four. Wise said, "That one's not so easy." Then the stack started growing.
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a335.jpg)
+![](https://i.ormos.uk/cb/4f/cb4f1c821f7206e189febf73584850ead35f0d40bd879254f05e03537f3f9bc9.jpg)
 
 Wise cast Counterspell targeting the AK. Benafel responded with a Brainstorm, which Wise let resolve. Benafel then added his own Counterspell to the stack. Wise cast another AK, which Chris let resolve, drew four, and then cast yet another Counterspell, this one targeting Benafel's Counter. Benafel pitched a card to Force of Will. Gary then cast ANOTHER AK, hoping to draw five more cards, but Benafel had another Force of Will. Wise, with a hand full of cards, Forced back. His AK finally resolved, he drew five, then Forced Benafel's original AK. Sure, Benafel didn't get to draw many cards, but he got Wise down to three untapped land.
 
@@ -114,7 +114,7 @@ Wise had one last chance. He untapped, drew, and played a Spike Feeder. But some
 
 Benafel 1 – Wise 0
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a355.jpg)
+![](https://i.ormos.uk/13/a4/13a4876a1a46a4dbd188dba4c88640ba1ef187381c7c9e95276f431ae3714556.jpg)
 
 Benafel sided out his combo and opted for counter-control with Roar of the Wurm, Spike Weaver, and Treetop Village as the win condition. Wise fell for it, siding out all of his creature control and tried to go beatdown with Call of the Herd.
 
@@ -124,7 +124,7 @@ Wise resolved a Call of the Herd, but Benafel had a Keg. Benafel had a slow star
 
 Benafel calmly untapped, played a land, and tapped five for Submerge, putting the Morphling back on top of Wise's library. The Thwart looked good initially, but it cost Wise major tempo.
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a356.jpg)
+![](https://i.ormos.uk/dd/5a/dd5a960e52be08bf7081de753679fe6ca8a43de50cfb06350494c2c1bd8c9fc3.jpg)
 
 Benafel Kegged away the elephant token, and resolved a Spike Weaver. Wise flashed back the Call, and the two 3/3's stared at each other for about ten turns. Eventually Benafel got up to eight cards in hand, and discarded a Roar of the Wurm. Wise grimaced, realizing that he had no good way of stopping 6/6 creatures.
 

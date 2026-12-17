@@ -55,7 +55,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/natjp03/a974.jpg)
+![](https://i.ormos.uk/4e/d0/4ed0b8bd557dce42f206bfcb9050ad4c9e1e5b5461088faeab4c52c5432e1ff1.jpg)
 
 Jin Okamoto is one of Japan’s most popular and successful players. He has been nicknamed “The Last Emperor” due to the fact that he won the last APAC Championship, but unfortunately didn’t have a great start today, and is only 2-2 so far. Kenji Sato is relatively unknown, but did make Top 20 of Kantou Regionals in order to get here, which was a tournament that had 700 players. 
 

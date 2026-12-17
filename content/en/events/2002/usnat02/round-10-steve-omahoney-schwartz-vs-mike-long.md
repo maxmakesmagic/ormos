@@ -53,7 +53,7 @@ archive_source:
   sha256: 5177e02d827cbe9663e04874865fb01e08bad384fb0e0826564d99fbcfce6e44
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a808.jpg)
+![](https://i.ormos.uk/3a/e3/3ae3475d7fbe9c737fca2b6ae1ecdf22522866c1f78ce87313b0e1e8b5a543bd.jpg)
 
 This match featured two of Magic's old school heroes who have fallen on hard times. Both are Pro Tour Champions that have had a string of bad finishes on the past year or two, and are looking for redemption today. This tournament must mean even more for Mike Long, who is a three time United States National team member, and also made Top 8 one year as well.
 
@@ -71,7 +71,7 @@ O'Mahoney-Schwartz- 0 Long- 1
 
 Steve opened with a first turn Careful Study. Mike joked, "If you drop two Rootwallas, I'm going to call shenanigans on you." Crypt Creeper came out on turn two, but died to Flame Burst. Centaur Chieftain was summoned on turn four, and dealt three to Steve. Concentrate got Steve ahead on cards, but left him tapped out as Mike attacked once again with the Chieftain, and followed up with Battlewise Aven. Steve's Faceless Butcher got back some tempo, taking out the Chieftain. The Aven attacked for two, bringing Steve down to twelve, and Mike played Border Patrol to hold down the fort. Steve untapped, and cast Rancid Earth on Abandoned Outpost. 
 
-![](http://www.wizards.com/sideboard/images/usnat02/a820.jpg)
+![](https://i.ormos.uk/df/fe/dffe78075ef06c4819857cf94183429a9d4c69e103d33c43507fda94826422f0.jpg)
 
 Mike attacked for another two damage, and his Firebolt was Liquified. Aether Burst bounced Border Patrol, clearing the way for the Butcher to deal two. Scrivener brought the Burst back to Steve's hand. The Patrol was replayed, but taken out with the help of Slithery Stalker. Cephalid Scout followed, and Steve had the game remarkably in his favor. Wormfang Behemoth swung the pendulum even further. Steve put Strength of Lunacy on the Behemoth and put all his chips on the table, attacking with all his creatures. Mike had his second Flame Burst to take down the Butcher. He blocked and killed the Stalker, getting back his Border Patrol. He then took his turn and enchanted the Patrol with Arcane Teachings and attacked for five, before dealing the final point of damage to take the game and match.
 

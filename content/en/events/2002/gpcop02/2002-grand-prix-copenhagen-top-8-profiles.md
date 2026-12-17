@@ -68,7 +68,7 @@ render_recovery:
   - Contested Cliffs
   occurrences: 12
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a859.jpg) **Name?**  
+![](https://i.ormos.uk/71/45/7145af1e3f8d90f9efd83684efd9391683e8a7249e54e5607267a472ee3bffe5.jpg) **Name?**  
  Jens Krause
 
 **Age?**  
@@ -100,7 +100,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a858.jpg) **Name?**  
+![](https://i.ormos.uk/05/59/0559a578fef04328e7b2364fb3da08ede0905830906e9f38474d06754b3c5727.jpg) **Name?**  
  Dirk Baberowski
 
 **Age?**  
@@ -132,7 +132,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a856.jpg) **Name?**  
+![](https://i.ormos.uk/a6/91/a6919345008af3c7aafa8e9f216b17180ba094a706fbdcf953eebd21afaacc16.jpg) **Name?**  
  Robert Maher
 
 **Age?**  
@@ -164,7 +164,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a857.jpg) **Name?**  
+![](https://i.ormos.uk/78/bc/78bc1493f2cb8a68762e7bf11a8ab4c9f8deee257d3c5efe7ec242464498dbfe.jpg) **Name?**  
  Kai Budde
 
 **Age?**  
@@ -198,7 +198,7 @@ I also mana-burned twice due to not knowing the cards.
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a855.jpg) **Name?**  
+![](https://i.ormos.uk/52/85/528585c9b779e72a0daa1fe9e6c61440d5f698c3334344a5aaef0e0bc14739b8.jpg) **Name?**  
  Jens Thorén
 
 **Age?**  
@@ -230,7 +230,7 @@ I also mana-burned twice due to not knowing the cards.
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a854.jpg) **Name?**  
+![](https://i.ormos.uk/98/6c/986c8fd8ef56b0f5ed345a76d74507efd676f11dd052ae7e1cf5784d7d373b94.jpg) **Name?**  
  David Linder
 
 **Age?**  
@@ -259,7 +259,7 @@ I also mana-burned twice due to not knowing the cards.
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a853.jpg) **Name?**  
+![](https://i.ormos.uk/5d/f3/5df3cf2637db1bc26c002245839bfe4ca7d79eaf5106bb2f754a66339196cd01.jpg) **Name?**  
  Fredrik Boberg
 
 **Age?**  
@@ -291,7 +291,7 @@ I also mana-burned twice due to not knowing the cards.
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a852.jpg) **Name?**  
+![](https://i.ormos.uk/c3/9c/c39c5fd65f20e45db93d5b45b89366c3f095a6788e2110c8b822773fd3de8ea5.jpg) **Name?**  
  Florent Jeudon
 
 **Age?**  

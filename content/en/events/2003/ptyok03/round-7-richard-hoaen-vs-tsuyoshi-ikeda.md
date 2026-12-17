@@ -74,7 +74,7 @@ render_recovery:
   - Withered Wretch
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a890.jpg)
+![](https://i.ormos.uk/48/13/481394c6f6ac6907c6b93671d55effba168cde69bab4dd98ee8f5430e7b304da.jpg)
 
 It's old school vs. new school even though neither player is very well known for their performances. It seems like Tsuyoshi has been playing since the dawn of time and Richard recently blipped onto people's radar with a Top 8 finish in the MODO World's Qualifier. Both players are 6-0 today and the winner will be the only undefeated player after a long day's work.
 
@@ -94,7 +94,7 @@ Hoaen – 1 Ikeda – 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a879.jpg)
+![](https://i.ormos.uk/e7/6d/e76d8aa1373fb08e33fc7c1b33b700691af9baf2b03cecbac99ef90c0a777de7.jpg)
 
 Both players had land and spells this game. Hoaen played Battlefield Medics on the second and third turns while Ikeda played morphs. Screeching Buzzard came out for the Canadian and the Japanese player made a Slateback straight up. Things got interesting when Hoaen played a Corpse Harvester and a Festering Goblin. When Hoaen tried to kill a Mistform Seaswift EOT, an unmorphed Master of the Veil saved it by turning it face down. "Better than Willbender," laughed Hoaen.
 

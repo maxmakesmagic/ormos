@@ -85,7 +85,7 @@ render_recovery:
   - Skirk Volcanist
   occurrences: 42
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a965.jpg)
+![](https://i.ormos.uk/dc/f4/dcf4c31142c1ed55cec1e36a36f6ad378c16c3c636ad2b7a8c7a27d512f5fa8d.jpg)
 
 Both Steve Cassell and Elijah Pollock make winning look easy. They breezed through the first three rounds of Standard with perfect records (though Pollock is quick to call his deck "terrible"), and are a little uneasy about switching to limited while on a roll. Cassell hit the public eye with his performance at Grand Prix - Milwaukee, where he fell in the quarters to eventual champion Eric "Danger" Taylor. Pollock has been drowning in success since teaming up with Steven Wolfman and David Rood to form 2020. Their finals appearances at Boston and the Venice Masters have earned him a lot of money.
 
@@ -97,7 +97,7 @@ Pollock didn't have a lot of action, and the reprieve of the Buzzard gave Cassel
 
 Cassell held the ground with Needleshot Gourna. Pollock used Riptide Survivor to turn two mountains into three cards, revealing his total manaflood. Cassell added a Toxin Sliver and a morph to the board and passed it back. Pollock made a Dragon Mage, but the Toxin Sliver was making trouble. Cassell tried another morph.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a967.jpg)
+![](https://i.ormos.uk/92/22/922288e7bf395536a8d7e727e1de2f9c09878ddbb32e3a2390ff159152e91830.jpg)
 
 "You haven't laid a land yet?" – Elijah Pollock
 
@@ -121,7 +121,7 @@ Cassell 1 – Pollock 1
 
 Cassell's draw for the final game was slow. Pollock was first on the board with a morph, and Cassell answered with Undead Warchief. Pollock swung in, and after he went unblocked, had to spend his mana to flip up his Marauder to get rid of the potential problem. Cassell's Noxious Ghoul briefly took over the board, only to be ousted by Crested Craghorn.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a968.jpg) Needleshot Gourna arrived on the scene and wasn't going anywhere. Pollock brought out a Mercurial Kite. Cassell hit for three and made Stonewood Invoker and morph with seven lands in play. Pollock thought at end of turn and then Shocked the morph, which turned out to be Towering Baloth. 
+![](https://i.ormos.uk/ac/71/ac7111f827407c309fa388715de4585addf971c9cd18a12e1f4c5056630f8327.jpg) Needleshot Gourna arrived on the scene and wasn't going anywhere. Pollock brought out a Mercurial Kite. Cassell hit for three and made Stonewood Invoker and morph with seven lands in play. Pollock thought at end of turn and then Shocked the morph, which turned out to be Towering Baloth. 
 
 Pollock tapped out to summon a Dragon Mage. Cassell simply played his eighth land and hit with the Invoker, pumping it up after it went unblocked. Pollock had Frozen Solid in hand to answer the problem on his next turn. He played a morph and gave it back to Cassell. He was out of gas.
 

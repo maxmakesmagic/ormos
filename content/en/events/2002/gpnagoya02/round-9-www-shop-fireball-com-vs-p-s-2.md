@@ -53,7 +53,7 @@ archive_source:
   sha256: 1e9760dbda8b6c223674b9cd448ea5a66ced327b1b51d911cc12c5240f68aaf4
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a977.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/74/7374a7c686a34876da1ba23a33ae00851fe8ff5b8ab8e90e98f3b006772008ab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>www.shop-fireball.com</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The Megapowers exploded in this round nine Feature Match. One one side was www.shop-fireball.com, the trio of Jun Nobushita, Tsuyoshi Ikeda, and Jin Okamoto. They tried their best not to be smug. They were facing underdog fan-favorite P.S.2, supercharged by the presence of Katsuhiro Mori alongside Masashiro Kuroda and Masahiko Morita.
 
@@ -71,7 +71,7 @@ Morita thought it was over when Okamoto dropped Laquatus's Champion to stop his 
 
 Nobushita and Kuroda were in a terrible situation. Both were manascrewed, Kuroda with two swamps, Nobushita with one. They drew and discarded for six straight turns. Kuroda found a third swamp and dropped Fledgling Imp, but it was stopped by Innocent Blood. Kuroda drew another swamp, and Nobushita's second swamp was right on time, stripping Dreamwinder and Mind Sludge before they could wreck him.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnagoya02/a998.jpg">&#10;        </div>&#10;        <div>&#10;          <i>PS2</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c2/d2/c2d23508e64c72037aa1870958d881b34b5ba81d5e8e7f16c0f65c1cc04b979f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>PS2</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Meanwhile Ikeda and Mori were completely bogged down. Mori's defences were as spectacular as Ikeda's creatures weren't. Still, Ikeda continued to add to the board in hopes of breaking through.
 

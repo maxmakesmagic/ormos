@@ -53,7 +53,7 @@ archive_source:
   sha256: d7d877b7c21bf19d54e83a0126c83cc67968aadf64b13840163d657500b70d6a
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a998.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Warehouse</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/08/0f/080f32103d6c9bc9d291f8d047d09316f7f5979c7b0413221b8359461b9aa7ea.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The Warehouse</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Off a cobblestone street in the dock-and-warehouse district of Antwerp squats the site of Grand Prix-Antwerp. The location alternates between scenic and run-down, with a glittering river view as a backdrop for ancient warehouse buildings and potholed streets. This area of Antwerp is currently undergoing an urban renewal -- buying up the old buildings and turning them into expensive loft apartments has become the trendy thing to do, with rents already going sky-high in the search for river-front property.
 

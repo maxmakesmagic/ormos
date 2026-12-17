@@ -79,7 +79,7 @@ render_recovery:
 
 Ishida won the die roll and elected to play first. Jiang got the game rolling on turn two with a Vulshok Gauntlets. Ishida sat back playing out a Stalking Stones and then a Nim Shrieker on his fourth turn. The turn three Bottle Gnomes from Jiang go through unblocked and Hematite Golem joins play on Jiang's side. Slith Bloodletter and a Krark-Clan Grunt help Ishida develop his ground force and with the help of an artifact land the Shrieker flys in for a damage. Jiang drops down a Goblin War Wagon and the Shrieker flys back over his head with the backing of yet another artifact land.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/912.jpg)
+![](https://i.ormos.uk/bb/55/bb55f01542c1d81418d6d97c7107a30b010a8e3b0063a82842d68bbd6dc2a35f.jpg)
 
 Loading up his War Wagon with the Gauntlets Jiang crashes in to the red zone with all his men. The Hematite Golem gets Electrostatic Bolted and the Grunt and Bloodletter square off against the Gnomes and Wagon respectively, with the Bloodletter regenerating. Ishida plays out a Leaden Myr and sends in the Grunt and the Shrieker for the attack, dealing 5 damage and dropping Jiang down to 12 life. Jiang untaps his War Wagon, which is always a nice trick with the Gauntlets attached but is forced to leave it back on defense. The Shrieker flys over the top for 3 damage and Ishida ends his turn. 
 
@@ -91,7 +91,7 @@ Ishida Leads 1-0
 
 Jiang decides to play first in the second game and lays out a turn two a Copper Myr that gets Bolted. A turn three Yotian Soldier is Jiangs answer, but it looks to be shut down by the Goblin Replica summoned by Ishida. Viridian Shaman clears the way for the Yotian to peck away at Ishidas life.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/913.jpg)
+![](https://i.ormos.uk/5d/aa/5daa4c335d5133dd6c22ed227cd6ff18bf645bcea57a985dc571e131922eba16.jpg)
 
 A Krark-Clan Grunt tries to hold down the fort for Ishida but its of little use when Jiang drops down his Vulshok Gauntlets and slams in with it on his Yotian Soldier. Ishida begins to establish his board with an Alpha Myr but Jiang is unphased, pushing both his men into the red zone. That's the point where the whole game turned sour for Jiang. The Grunt stepped in front of the little Myr and the Myr of Ishida jumped in front of the Yotian Soldier, pumped up by a Fists of the Anvil. Jiang lost his whole board in the attack phase and a Hematite Golem after the attack phase was bolted. Ishida then piled on the pressure with a Nim Shrieker and it finished off the job as Jiang was unable to draw anything to deal with it.
 

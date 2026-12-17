@@ -107,7 +107,7 @@ render_recovery:
 ---
 Folks, believe me when I tell you that we couldn't have planned this better. The two subjects of our day one Deck Tech features squared off for a feature match during round six. These two competitors were both undefeated, Gary having gone 4-0 and Rob 2-0 counting their byes. The tone of the match was very cordial, and both players started shuffling to begin.
 
-![](http://www.wizards.com/sideboard/images/gpmil02/956.jpg)Gary: I haven't won a die roll yet. I've only gotten to go first once, one game I lost.  
+![](https://i.ormos.uk/9c/bb/9cbbef71494aee3c1a7b61fc7957cf16e81bcad39db33ee863fe0d1eb949ab30.jpg)Gary: I haven't won a die roll yet. I've only gotten to go first once, one game I lost.  
  Rob: (Turns to me) I have to get him to win the die roll!  
  Gary: It seems that the two might be linked.
 
@@ -123,7 +123,7 @@ After the shuffling brouhaha concluded, Rob simply extended his hand and wished 
 
 Rob lead with a Forest, but failed to commence with one of his mana creatures. Gary began casting spells early and furiously, hitting a Squirrel Nest with a turn one Duress, killing a turn two Wild Mongrel with an Innocent Blood, and destroying a 3rd turn Bird of Paradise with his Death Grasp. Rob could only watch idly as Gary further stripped his hand of two cards via Gerrard's Verdict, and then watched as an Ensnaring Bridge hit the board, successfully holding at bay an end-of-turn Beast Attack (Gary's hand contained a scant two cards).
 
-![](http://www.wizards.com/sideboard/images/gpmil02/957.jpg)
+![](https://i.ormos.uk/85/cf/85cf49747eebd895d1b5fa484354fd67ad5da694fb2c2e76ff866a17ed9e1db1.jpg)
 
 The game looked to shift momentum as Rob drew and played an Opposition. Both players called a judge to see if the Bridge still worked while tapped (it does). Satisfied with the answer, Rob passed the turn to Gary and tapped the Canadian's sole source of white mana. Fortunately, Gary had a Tainted Field in hand, and calmly Vindicated the offending enchantment. 
 
@@ -137,7 +137,7 @@ Gary Krakower 1-Rob Dougherty 0
 
 Each player sideboarded in silence. Rob looked for solutions and Gary happily sideboarded in his enchantment removal. Once the shuffling period began, they very nicely discussed their thoughts on the previous game, agreeing that it could have gone either way. This game Rob decided to draw first. Neither player came out that quickly, with the first play being Gary's turn two Addle. This revealed an Alter Reality (which Gary needed to read), a Fact or Fiction, a Roar of the Wurm, a Beast Attack, 2 lands, and the Wild Mongrel Krakower made Dougherty discard. Rob summoned forth a third turn Llanowar Elves. It met a the horrible fate of Innocent Blood (Rob: But he's innocent!), but the Your Move Games player quickly rebounded with a Fact or Fiction for Birds of Paradise and two lands (putting a Disrupt and Call of the Herd in the Graveyard), followed by making a Squirrel Nest on a Forest. Gary quickly Ray of Distortioned the Nest, and followed it with a massively devastating Haunting Echoes. Although Rob tried not to appear visibly shaken, he lost almost all copies of Wild Mongrel, Call of the Herd, Fact or Fiction, Squirrel Nest, Llanowar Elves and Disrupt from his deck. This left him with very few ways to win in his deck. 
 
-![](http://www.wizards.com/sideboard/images/gpmil02/955.jpg)
+![](https://i.ormos.uk/ba/cd/bacdbafd7cd3f433c1aaef5867e77a808617f8c955f0f3193c90dbaea3297971.jpg)
 
 "This squirrel wishes to make you pay!", Rob cried out, attacking with the sole survivor of this one sided massacre. The rodent enjoyed the company of a freshly cast Compost and Birds of Paradise, hoping to make a comeback. Although Gary played a Bridge, Rob cast the sole remaining Fact or Fiction in his deck (he had been holding it at the time of the Echoes), netting the sole Upheaval in his deck along with a Bird of Paradise. Untapping, Rob dropped his second bird and an 8th land, setting up for a game-ending Upheaval the next turn (he would be able to play Upheaval, flash Roar of the Wurm back, and cast back a Birds of Paradise with this play), but it was not to be. Like a pro, Gary ripped Duress off the top of his deck, and didn't even bring it up to his empty hand before tapping a Swamp to wreck Rob's dreams. 
 

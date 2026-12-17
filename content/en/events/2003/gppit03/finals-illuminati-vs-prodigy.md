@@ -89,7 +89,7 @@ render_recovery:
 ---
 Charlie Gindy is a seventeen year old kid with three Pro Tour points to his name, and yet this weekend he has been an absolute mastermind at Team Rochester draft. Everyone who has watched him has been impressed by his knowledge of a format that even few Pro Tour players fully understand. In this finals matchup he was paired with Magic's mad scientist, Zvi Mowshowitz. Watching the draft and talking to the teams during deck construction, it looked like Zvi had managed to outmaneuver Charlie on this one, as Charlie would need a very fast flier draw with his U-R deck in order to kill Zvi before the *Onslaught* of Green and Red beasts took his life total to zero.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a933.jpg)
+![](https://i.ormos.uk/d8/f3/d8f32fecfc63e4cdc8681265b2c3cee33b80bdb6fafabc489bc233f76d96b7f6.jpg)
 
 Gindy wins the coin toss and chooses to play. Before the match he was a little concerned about his matchup with Zvi's R-G deck, and it was Zvi's intent that he should be. Illuminati's drafting strategy is reactive, so Zvi essentially picked his deck to matchup against Charlie's, and while the other two matchups were a bit more up in the air (or downright abysmal in the case of Alex Shvartsman's), the feeling was that this one should be difficult for Zvi to lose.
 
@@ -107,7 +107,7 @@ Rock Jockey entered the red zone along with the Keeneye Aven, but was blocked by
 
 Frenetic Raptor came into play on Charlie's side, while Zvi placed a Timberwatch Elf and a Krosan Tusker down on his own side, followed up by a second Snarling Undorak. Zvi then got busy on the attacking end, bringing the might of a Timberwatch-and-Snarling-Undorak-powered Krosan Tusker (that's not a moon, it's a space station!) to bear and dropping Charlie to 8. The next turn saw Gindy swing with his own 6-powered beast, while Zvi chose to block with the Cutthroat, a Morph, and an Invoker. Damage was assigned, and all the attack gained was one less Invoker on the board. It did manage to tap Zvi's Timberwatch though, which was subsequently Frozen Solid, thus simplifying the combat math a bit.
 
-![](http://www.wizards.com/sideboard/images/gppit03/a932.jpg)
+![](https://i.ormos.uk/79/38/7938e724a5bad4aafa9041066fa4258d88e73c196e5d17efc2596eff372ed83d.jpg)
 
 Zvi's turn saw him continue to apply the beatings, as both the Undorak and the Tusker entered the Red Zone. Three creatures blocked the Undorak, while the Initiate became a speed bump for the Tusker. While damage was on the stack, Charlie cast Chain of Vapor on his Echo Tracer and copied it to his Keeneye Aven as well, returning them both to his hand.
 

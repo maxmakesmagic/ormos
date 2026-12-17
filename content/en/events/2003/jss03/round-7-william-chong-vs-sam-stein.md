@@ -74,7 +74,7 @@ render_recovery:
   - Threaten
   occurrences: 35
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a771.jpg)
+![](https://i.ormos.uk/86/28/8628425afa20f187a2b64cff4e9d49450498db7a1dba18bc65a8114677264125.jpg)
 
 William is from Ontario, and qualified through a JSS tournament there. He qualified for Canadian Nationals, but he couldn't attend due to school commitments. "I want to say hello to Wensoi Wong, my girlfriend in Ontario," he commented.
 
@@ -88,7 +88,7 @@ It didn't stay long, as William hit the Elephant with a Volcanic Hammer. But Sam
 
 William played another land and attacked with his Rootwalla, walking right into Sam's Rootwalla. Both players opted to pump the Rootwalla to trade. William's next play was a Phantom Centaur, complete with the requisite "I've forgotten my counters" pieces of paper.
 
-![](http://www.wizards.com/sideboard/images/natus03/a772.jpg)
+![](https://i.ormos.uk/a2/b6/a2b6235c7aeea9952fe69e99fa97584f579b31eea0dae10f6d06c09a0ebb14cd.jpg)
 
 When William attacked again, Sam blocked the Llanowar Elf with his Elephant and let the Centaur through. William then flashed back the Firebolt to kill the Elephant. Sam threw a Volcanic Hammer at the Centaur, but William played a Call of the Herd of his own on his next turn. With enough land in play, he flashed it back immediately.
 

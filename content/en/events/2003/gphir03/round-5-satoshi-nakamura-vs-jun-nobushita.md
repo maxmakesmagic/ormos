@@ -82,7 +82,7 @@ render_recovery:
   - Treetop Village
   occurrences: 51
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a982.jpg)
+![](https://i.ormos.uk/0f/84/0f843f4dfb5e5a021e7d9cd21114fd2d0f76ae96835ba034424a36f9e9ca1873.jpg)
 
 Everyone's favorite man about town, Satoshi Nakamura, surprised no one by showing up today with TurboLand in tow. Not only is it one of his hallmarks, how could he play anything else after Zvi Mowshowitz used it to walk away with the title at New Orleans? His opponent, the consummate clown Jun Nobushita, is with a crazy black-green control deck, whose only creatures are Nether Spirits, aiming to establish a Contamination lock.
 
@@ -102,7 +102,7 @@ Nakamura 1 – Nobushita 0
 
 Nakamura had to mulligan a no-lander, but his next six were great. Nobushita tried to bust it up as best he could with a pair of Cabal Therapies, but Nobushita was left with Scroll Rack, and was able to manipulate his draws. Nobushita got Nether Spirit into play, gearing up to re-use his Therapies. The first fell to Counterspell, leaving Nakamura with just Counterspell and Gush. The next turn Nobushita tried again. This time, Nakamura hid the Counterspell with his Rack, showing just Gush and forest. Nobushita went for the Contamination anyway, and fell right into Nakamura's trap. 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a983.jpg)
+![](https://i.ormos.uk/26/65/26654a484b47ef5cc34f07e44bba063442f405ed61f2e354075e728db4c13804.jpg)
 
 From there, things stagnated. Nakamura found himself an Exploration and Horn of Greed, and then another. Nobushita had to wait for a green source to rid himself of Nakamura's Exploration with his Entombed Ray of Revelation. Nakamura meanwhile had to restock his deck with Counterpsells via Krosan Reclamation. He had taken too long, so Nobushita doubtless had Diabolic Edicts at the ready. Nobushita finally had some pressure thanks to Treetop Village, but neither was getting anywhere fast.
 

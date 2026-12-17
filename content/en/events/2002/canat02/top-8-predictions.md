@@ -59,7 +59,7 @@ Now that we know who is in the Top 8 and what decks they're playing, I figure it
 
 (1) David Rood vs. (8) Boyd Hardie
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/canat02/a962.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Rood</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/40/6e/406e28f0dd1bc11f359526941963e723bf98faa8946ffc09f4c5d4b823a0f5dd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>David Rood</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Rood went 6-0 in the Swiss portion of the tournament, the only person to do so. His red/green deck is solid against jus about anything. It doesn't sell out for speed with Reckless Charge, meaning it can handle other creature decks quite well. Boyd Hardie is running a slightly more eccentric concoction, red/green splashing blue for Ceta Sanctuaries.
 
@@ -73,7 +73,7 @@ Prediction: Rood advances 3-1.
 
 (5) Richard Hoaen vs. (4) Jon Stern
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/canat02/a913.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Hoaen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9c/9d/9c9d725bf4f427f20fec5468741266c637898cf0aff99bc168bc9ef8f8db56f4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Richard Hoaen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Neither of these players did superbly well in the constructed portion of this tournament. Hoaen went 4-2 with Eugene Harvey-like Squirrel/Opposition, and Jon Stern went a mediocre 3-3 with red/green. They can both draft, but what happens when they play constructed?
 
@@ -93,7 +93,7 @@ Prediction: Weiss 3-0, no problem
 
 (7) Jurgen Hahn vs. (2) Jeff Cunningham
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/canat02/a988.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jurgen Hahn</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d0/0d/d00d9637a752cdd23d63093160e625c1cd86983949a4c1e9c8b312e3778f6419.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jurgen Hahn</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This is a tough match to figure out – Cunningham's "JSS Red/Green" versus Hahn's U/G/R madness machine. Each player has a few things working against him.
 

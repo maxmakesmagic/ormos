@@ -107,7 +107,7 @@ render_recovery:
   - Darkwater Catacomb
   occurrences: 81
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a874.jpg)
+![](https://i.ormos.uk/d9/95/d9958ed7da695831dc49c4b9bc3426f30257d6b602f298dbc5505d53d8de6c31.jpg)
 
 Part of the fun of World Championships is watching the National Team standings. For too long, the United States has had a stranglehold on the Teams Competition, but this year, with powerhouse teams showing up from Germany, The Netherlands, France and Sweden, it's really anyone's game.
 

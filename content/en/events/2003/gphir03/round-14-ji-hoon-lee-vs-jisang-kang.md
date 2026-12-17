@@ -114,7 +114,7 @@ Both of these players, two of Korea's finest, are within a match win of a Top 8 
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gphir03/a937.jpg)
+![](https://i.ormos.uk/42/f7/42f767ea72ef4c501ce37c6339f726474574ca37580c6f686c96611838465824.jpg)
 
 Lee opened with Llanowar Wastes, readying Entomb. Kang dropped Yavimaya Coast and Birds of Paradise. Lee sent Visara the Dreadful to the graveyard. His next draw yielded no third land, but he had Vampiric Tutor to fetch Reanimate. Kang dropped a land and waited. Lee brought back the Gorgon Legend.
 
@@ -128,7 +128,7 @@ Again Lee had the Entomb for an Early Visara, but he waited on the Reanimate he 
 
 Next he tried Cabal Therapy for Aluren, missing and seeing a handful of goodies. He bashed Kang to twelve and gave it over to him. Kang Living Wished again, this time for Soul Warden, but did nothing further. Lee Tutored up a Cabal Therapy to strip his Cavern Harpy. He activated his Treetop to flash it back, stealing Raven Familiar after Kang Tutored up Faceless Butcher, and held Visara at the ready to shut down any Gilded Drakes. 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a938.jpg)
+![](https://i.ormos.uk/76/1e/761ed8b58acd17cdce0abbd70831256f4d6183489cb0f1451e4a09511664186f.jpg)
 
 The Butcher came down and Lee had nothing to say about it. Kang's anemic beatdown of Butcher and Cloud of Faeries brought them to seven all. Lee ripped Oath of Druids and put it down. Kang swung, and then Living Wished for Maggot Carrier, one mana short of the Monk Realist that would save him. Lee's Oath gave him Faceless Butcher, swinging things firmly in his favor. Kang had two draws to find an answer before Visara would cut down the Faeries and swing for the win. He drew nothing.
 

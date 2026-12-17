@@ -82,7 +82,7 @@ render_recovery:
   - Exalted Angel
   occurrences: 38
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a758.jpg)
+![](https://i.ormos.uk/e3/5b/e35b0a0cd0ab1db7135b0e1ef85ad35d219a3a553cad7babdb0f17c05ece94c7.jpg)
 
 Kyle and Brian are friends from around the Detroit area, so they think it sucks to be sitting here in the feature match area together. Kyle came to the event from Detroit, where he's been playing Magic about three years, or around the time of Mercadian Masques. He qualified at a JSS Challenge Qualifier in Grand Rapids, Michigan with only thirteen people in attendance.
 
@@ -96,7 +96,7 @@ Brian has shown quite clearly that he's playing with blue-green madness. The Mon
 
 Life total down to five, Kyle drew his card. He tapped his mana to play Wrath of God, and Brian responded by tapping one blue mana. Kyle held his breath in trepidation. If that single blue mana was for Circular Logic then this game was over. It wasn't, as Brian cast an Unsummon on his Mongrel. Kyle followed the Wrath with an Astral Slide and appeared to be taking control. A Slice and Dice was cast to kill the Arrogant Wurm that was played through the Mongrel. Mongrel and Wurm went to the graveyard, and a Roar of the Wurm token was killed through the judicious use of Astral Slide.
 
-![](http://www.wizards.com/sideboard/images/natus03/a760.jpg)
+![](https://i.ormos.uk/49/03/4903afe82f24f4d8a4ca8e061b5b608eeda1a6259f593c46da03a0eff9193f18.jpg)
 
 A second Slide cinched it. There appeared to be no way that Brian could play threats fast enough that they would matter. He placed a Rootwalla and a Merfolk Looter on the table as chump blockers, but they got removed by a cycled Slice and Dice. Game 1 ended with Kyle in complete control.
 
@@ -108,7 +108,7 @@ Kyle pulled two copies of Cartographer and one Teroh's Faithful. Two copies of B
 
 "I didn't do well here last year," Kyle commented. "I was playing that bad Wild Research deck. The kid who gave it to me was winning all the time with it, then he got banned for three years."
 
-![](http://www.wizards.com/sideboard/images/natus03/a759.jpg)
+![](https://i.ormos.uk/40/cf/40cf82a5b9bb1621c734e7d0a1f7bf7195ee667e5afdb011f685450c1a62a6c0.jpg)
 
 "Yeah, makes you wonder how it worked for him," Brian joked.
 

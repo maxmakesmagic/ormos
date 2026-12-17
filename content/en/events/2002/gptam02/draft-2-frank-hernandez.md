@@ -101,7 +101,7 @@ render_recovery:
   - Centaur Veteran
   occurrences: 42
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/161d2hernandez.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Hernandez</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2b/f4/2bf4153c23b0fbb87153158a57618ece21af4022095139f702b9b6c1b59f40dd.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Hernandez</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 rank Hernandez, former member of the United States National Team, and Former Team Worlds Champion sat down to the final draft of the day needing a 3-0 to make top eight, and a 2-1 to at least make money here at Grand Prix: Tampa. Heading into the draft he wanted to make a build that featured black as a predominant color. Knowing what solid bombs are in Torment for the black drafter, he was willing to chance three to four other drafters in order to build what he wanted.
 

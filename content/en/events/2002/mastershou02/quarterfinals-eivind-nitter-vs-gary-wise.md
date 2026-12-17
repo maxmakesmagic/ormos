@@ -255,7 +255,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/pthou02/a919.jpg)
+![](https://i.ormos.uk/8e/0a/8e0aa8fd524a9d3c51bf1a5c86c1a3cd71d709d63b3bc696c1c71f2a60651376.jpg)
 
 Eivind Nitter and Gary Wise, good friends, are two of the sillier members of the Pro community. Both of them are always good for a few laughs and a lot of controversial behavior, including oddball antics during matches. The two of them roomed together at the Invitational and came up with the Mystic Enforcer threshold deck they played in both constructed formats. Of course, they're both Pro Tour winners and are playing for a few thousand dollars, but that doesn't mean there won't be talk flying.
 
@@ -271,7 +271,7 @@ Eivind thought long and hard after dropping his fifth land. After several minute
 
 Gary opted against tapping out on his next turn, and it paid off. Eivind tapped five and cast Cruel Revival on the Cleric, but Meddle turned the tides, burying Eivind's morph, which was a Thrashing Mudspawn. Eivind glared at Gary for a moment.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a920.jpg)
+![](https://i.ormos.uk/4a/b8/4ab82382854a4a6947063e186f23d4113f53e9768b08837a0e05cdbf5dc44785.jpg)
 
 Gary Cloned the Defender on his next turn and swung in with the original. Eivind attempted what looked to be a desperation Erratic Explosion on the Clone, which needed to be for five in order to kill it. "Let's see how good you are," said Gary, and could only shrug when Nitter turned up some random one-mana Goblin.
 
@@ -287,7 +287,7 @@ In one of those weird twists of fate, neither player had a third land—or a cre
 
 Both players found the elusive third land on turn four; Eivind put out his Primoc, and Wise answered with Gustcloak Harrier. He was holding a Mistform Dreamer, and asked the head judge about its interaction with the Primoc before moving on.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a921.jpg)
+![](https://i.ormos.uk/44/97/449780a1b9fa49548ced15a788329b8230b233e5078e55adf230d2cd5e75ecf4.jpg)
 
 Eivind killed the Harrier with Erratic Explosion (revealing four land before hitting a spell, each one eliciting a groan) and attacked. Wise played his third Plains and an Ascending Aven. Eivind drew and attacked, then it was pointed out that Gary couldn't have played the Aven with WWWU. Head Judge Mike Donais consulted with his team before ruling that Gary had the option of taking a game loss or untapping his land and playing nothing on his turn. Gary argued briefly, but then picked up the Aven and moved on.
 

@@ -77,7 +77,7 @@ render_recovery:
 ---
 This was it, the last match. Neither player was confident, assuming the matchup between their auction decks would come down to a coinflip. Walamies was with the red-white beatdown "G" deck, at five cards and twenty life. Thoren was with the three-color "V" deck, at five cards and eighteen life. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsauction1.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsauction1.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/38/10/38106441a801d5999cf1ea8ddbf45cbb41405d8fa238ab45cb9b740c24cfd23e.jpg">&#10;            <img src="https://i.ormos.uk/19/3b/193bbdbd145e130d8d095d5ce9dc39f1b2a6b3beead62c54631133bd2f0680bb.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Things started off well for Thoren, with three land in his opening grip. At five cards, nothing is more prevalent than manascrew. He found a mountain before long, having Vindicated Walamies's lone plains. Walamies had another one, and was beating with Grim Lavamancer and Gustcloak Runner.
 
@@ -103,7 +103,7 @@ Walamies made an ambitious play. He swung in with his 3/3 Skirmisher, and Thoren
 
 Glory Seeker was answered by Vengeful Dreams, and while Walamies drew a land, Thoren topdecked a second Visara. He even had Vindicate ready for the one card he feared: Goblin Trenches. Gustcloak Savior was far from threatening. Thoren showed it up with Sengir Vampire. Walamies sent a second Legionnaire to the dome, leaving Thoren at three.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="http://www.wizards.com/sideboard/images/mi02/finalsauction2.jpg">&#10;            <img src="http://www.wizards.com/sideboard/images/mi02/afinalsauction2.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <a href="https://i.ormos.uk/f0/cd/f0cd6a7e01ada18ea60f121f7f670553bc63643d21c3bb4b70c8f0c751380a21.jpg">&#10;            <img src="https://i.ormos.uk/e6/9f/e69f575a829f4d441b0e65f145c823ccf2f7c2deaf1358232afee713496c45ad.jpg">&#10;          </a>&#10;        </div>&#10;        <div>&#10;          <i>(click to open full-size in a new window)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The next turn, he attacked. Walamies blinked, and blocked with his 4/5 Savior.
 

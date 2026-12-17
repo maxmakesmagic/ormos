@@ -92,7 +92,7 @@ Kai needs Top 8 for 500
  t8) **Rob Dougherty**: 202  
  t8) **Justin Gary**: 202
 
-![](http://www.wizards.com/sideboard/images/PTCHI00/967.jpg)
+![](https://i.ormos.uk/2f/54/2f54e1f75bcffdef3d34ff103246528af9dae3466b43fd21652daec6aa67329e.jpg)
 
 There would have been a 250 club had anyone managed to clear the mark without moving onwards, but instead the gap between Darwin and Steve OMS (who, combined with brother Dan has 315 points, beating out the Ruels at 278 for the best all-time brother combination), our first retired player, is enormous, showing what an accomplishment Darwin’s reaching 300 in Venice really was. Equally remarkable is the total dominance Your Move Games has on this list: nine players in, we have four lifetime members in Darwin, Humphreys, Dougherty and Justin Gary, as well as recent convert Zvi Mowshowitz. No wonder these guys win. Not only are they all great players, but they’re so comfortable with their testing environment that they don’t go through the rigors involved with less-familiar groups. They know their jobs and know they can trust their teammates; that has to lend to their success.
 
@@ -111,7 +111,7 @@ t10) **Ben Rubin**: 197
  t17) **Mike Long**: 181  
  19) **Dirk Baberowski** : 175
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat02/906.jpg"><br><i>He’s better than it seems.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/35/0d/350d2e483adde9ef7b975af0956221c198f376f340717fcfb408438eeb3c5adc.jpg"><br><i>He’s better than it seems.</i></td></tr></tbody></table>
 
 While only nine players have cleared 200, eleven others are within a Pro Tour win of that goal. Rubin recently passed Comer as the highest rated player on this list without a win in either individual or teams play, meaning his numbers haven’t benefited from the padding those achievements bring with them. In other words, he’s better than his numbers suggest and had he beaten Dave Price and Brian Selden in his two PT finals, he’d be fifth on the all-time list. Hovi is at least partially retired, a major part of the reason I passed him in Venice to become the top ranking non-American/non-Kai player on the list.
 
@@ -140,7 +140,7 @@ Rubin needs Top 128 for 200
  t28) **Chris Benafel**: 151  
  t28) **Dan Clegg**: 151
 
-![](http://www.wizards.com/sideboard/images/usnat02/877.jpg)
+![](https://i.ormos.uk/4a/a4/4aa4ce0d9c1ed2bc2ea2b03ef662ac846ac5378efb902e7e2f1e4e5f8afefc63.jpg)
 
 Turian leads off this group buoyed by his very strong 2000-01 season, where he won PT-NY and made the Quarterfinals at the World Championships. His spot in the Top 20 looks safe for the moment, if only because the next couple of guys on the list have been less active in recent years, but right behind Johns and Rose is Bill Jensen, who is looking likely to be a rapid climber over the next little while.
 
@@ -226,7 +226,7 @@ This list is where longevity really starts to play a role. Canu, Krakower, Leihe
 
 ### Other Notes
 
-![](http://www.wizards.com/sideboard/images/pthou02/a905.jpg)
+![](https://i.ormos.uk/d6/3f/d63fe9e1969fea5db91111602b2f531c41d220b5e2960824538be1616c0aff95.jpg)
 
 Just missing this list are John Larkin (who I sure hope will finally get this particular monkey off his back in Yokohama), Brock Parker (who will not be making the trip) and Toshiki Tsukamoto, the first Japanese player invited to the Invitational. After that though, there’s a major expanse: the next active player on the list is Pierre Malherbaud at 95 and he’s the only player attending this week’s Pro Tour aside from Larkin needing anything less than a Top 4 finish in Yokohama to reach 100.
 

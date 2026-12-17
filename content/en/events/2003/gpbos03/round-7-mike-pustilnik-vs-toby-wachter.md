@@ -80,7 +80,7 @@ render_recovery:
   - Tribal Forcemage
   occurrences: 40
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a963.jpg)
+![](https://i.ormos.uk/2d/12/2d12d571de8bc563a2965bfbe5851f90b40316c3462f7ae30db701eb8110b7e9.jpg)
 
 Mike Pustilnik is a consummate professional player, having played in almost every event. He is the only player to have won a Grand Prix (two), and Pro Tour (one), and a Masters event (one). He came into the event with three byes and stands at 5 – 1. He has a White/Green deck with a splash of Red for removal. It features Exalted Angel as its power card.
 
@@ -132,7 +132,7 @@ Mikey P – 1, Wachter – 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a964.jpg)
+![](https://i.ormos.uk/8d/f9/8df9fa517d1879a6c211a1e908ba65a983914cc9b6f5332546a35bb573976356.jpg)
 
 Knowing about the Exalted Angel, Toby chose to sideboard in black for a Cruel Revival, sacrificing mana consistency for some solution to the angel. Knowing he was going to draw first helped that option somewhat.
 

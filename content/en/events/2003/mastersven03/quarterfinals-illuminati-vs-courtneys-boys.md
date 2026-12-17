@@ -104,7 +104,7 @@ render_recovery:
   - Hundroog
   occurrences: 109
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a384.jpg)
+![](https://i.ormos.uk/5b/ee/5bee084a1a36dc7da31bffb51fc7eecbb7b5152b0e3f417afad0a01deb133e95.jpg)
 
 When Sideboard photographer Craig Cudnohufsky came over to photograph Courtney's Boys he sent Neil Reeves into a manic self-pat down. "Wait, wait, wait! I gotta find the toothpick, dagnabbit!" With toothpick in mouth and photo taken the two teams were still not ready to get down to the business of settling the pre-play trash talk.
 
@@ -177,7 +177,7 @@ As the peanut gallery swelled to see if Bob could come back from the brink of el
 
 Alex came roaring out of the gate with one of his many Elvish Warriors but Bob had last game's MVP the Starlight Invoker to slow him down. Perhaps wanting to get revenge for that game Alex cycled his Primal Boost to kill the 1/3 cleric. Bob played a face down guy and Alex played another Warrior and a Starlight Invoker. "We tested this deck," quipped Gary. Bob made the 3/3 Daru Stinger that Alex professed no fear for prior to the beginning of the match showing a Dive Bomber and a Gempalm Avenger. 
 
-![](http://www.wizards.com/sideboard/images/ptven03/a385.jpg)
+![](https://i.ormos.uk/a8/f1/a8f1bb993bc52e7e7aa2e9ca50b470d3fbed80d036a5fd80979a04855d289a27.jpg)
 
 Alex played a Krosan Vorine but he was stuck on four lands and had some expensive spells he wanted to cast including a Murlodont. Dive Bomber hit play on Bob's team and Alex went in search of a fifth land with a Sage Aven. There were none to be found in his next four draws and while he pondered the order to put them back in Bob offered a little bit of advice, "You really shouldn't wear glasses when you play Magic, Alex." Williams chimed in with, "They didn't call them Glasses of Urza for nothing." Alex took off his glasses but when he couldn't make out the cards in play clearly he put them back on.
 

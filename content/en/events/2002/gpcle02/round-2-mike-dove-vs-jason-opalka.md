@@ -73,7 +73,7 @@ render_recovery:
   - Arrogant Wurm
   occurrences: 21
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a988.jpg)
+![](https://i.ormos.uk/b0/c4/b0c417e60a89bf1a1c675a3d472049559f73330e4ebcab2ec0a73ffdb2023c84.jpg)
 
 Round two of GP Cleveland put Cleveland's very own Jason "T2King" Opalka vs. Mike Dove from Chicago, IL. Opalka probably made his name more for his IRC and online Poker shenanigans than his magic career. He was one of the minds behind the first High Tide deck at PT Rome. Mike Dove is an old school Chicago player from way back. He is well known in the Chicago area for the now-famous "play me again for $20" method of losing matches.
 
@@ -81,7 +81,7 @@ Opalka played the Zombie/Upheaval deck that originated at Worlds by the Japanese
 
 Opalka won the die roll, but got off to a slow start with only two lands for the first six or seven turns. Still his game did not look bad with a turn three Infestation and plenty of Aether Bursts for Dove's creatures. He played his third Aether Burst and sent Dove's Brushhopper and Phantom Centaur back to the hand. He followed this up on his turn with a Standstill. Opalka put the pressure on by discarding a Deep Analysis and a Cabal Therapy even though he knew Dove was holding two Centaurs thanks to an early Peek. 
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a989.jpg)
+![](https://i.ormos.uk/3f/93/3f9312c3aa125e1f234fcd06e0be35b9277966205672a303eeb8feea83098079.jpg)
 
 Dove broke the Standstill with a Brushhopper, which Opalka played Circular Logic on by making a Zombie. This gave him two attackers on the next turn that Dove used Vengeful Dreams to remove. Dove played a Centaur, but Opalka forced him to sack it and flashed back Deep Analysis in the hopes of finding a way out of losing. The second Centaur had no answer and Opalka was forced to go to 4 life. The next turn he Upheavaled to stay alive. This did not help him because Dove just played a Mongrel and activated Glory for the win.
 

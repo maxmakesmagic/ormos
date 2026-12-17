@@ -91,7 +91,7 @@ render_recovery:
 ---
 Going into the pod Szigeti had little idea what to expect, as he knew none of the players who were drafting at this table. He had spoken to a few locals who had told him to expect the unexpected when he sat down, but that really doesn't give you much of an idea about whos feeding you. Szigeti admitted after the draft that he was in fact looking to draft the colour combination that he ended up with, but unfortunately not quite this style of deck.
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a963.jpg)
+![](https://i.ormos.uk/3a/36/3a36c9ef2e51beac9f56cd27bc6d5b1a2ced821e4ce7308636124520482c6a8b.jpg)
 
 When you have no idea whats happening on either side of you one of the best ways to over come it is to just open a nice rare and that's exactly what happened. After tearing open his first pack Szigeti found Jareth, Leonine Titan staring back at him. He flipped through the rest of the pack to see if there was anything else of interest, finding a Shock and a Primal Boost but they weren't even close on his grand scale.
 

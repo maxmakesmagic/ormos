@@ -53,7 +53,7 @@ archive_source:
   sha256: 603f4f14021a5bb6900dce25cbe7a2b9a905ffed5807a57e39ca90a3b38c9611
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a793.jpg)
+![](https://i.ormos.uk/ea/93/ea93d0e84897438fb9d04c873765bcdd7884da58a6d75d3324f38671b950bfe5.jpg)
 
 Christophe had an amazing game in the quarterfinals against Amiel Tenenbaum, when he drew four Flametongue Kavus, four Circular Logics and was able to finish with an amazing two Violent Eruptions.
 

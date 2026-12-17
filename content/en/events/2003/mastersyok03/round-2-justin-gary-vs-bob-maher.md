@@ -87,7 +87,7 @@ render_recovery:
   - Treetop Village
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/ptyok03/a393.jpg)
+![](https://i.ormos.uk/4f/de/4fdee2f6a4f8d7ccfb9691269935bb66bc83c52ad703c1685bcd0142453f3e1f.jpg)
 
 "After I wasn't featured round one, I figured that was it. These are the first games of extended I've played since Grand Prix – New Orleans." – Bob Maher
 
@@ -119,7 +119,7 @@ Gary again had to put on his thinking cap. After a few minutes contemplation he 
 
 He showed Arcane Laboratory. Maher just laughed. "Good beats."
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a395.jpg)
+![](https://i.ormos.uk/44/d8/44d84731bc3e04215d64074fc53d9fe43a641792bdc38bc7568fedc85c8ec4d6.jpg)
 
 He tried Tangle Wire. Gary Forbade it with buyback. Maher's Ports restricted his mana. He let a Grim Monolith through. Then the Ports paved the way for Defense Grid. After that, it was Upheaval. Maher floated five colorless, and after Gary floated four blue mana he added two more, falling to four.
 

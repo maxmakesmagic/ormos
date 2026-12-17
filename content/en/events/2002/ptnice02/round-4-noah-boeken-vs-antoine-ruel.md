@@ -133,7 +133,7 @@ render_recovery:
   - Zombie Infestation
   occurrences: 117
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a921.jpg)
+![](https://i.ormos.uk/7d/a4/7da471c11e9ef05748ec71235c0d07e685195c7964a71eb41577bef5af3708f8.jpg)
 
 This round saw a clash of two top European players currently in leaner times. Antoine Ruel is a Frenchman with many solid Top 8 Grand Prix performances but since making the Semi's at World's last year as had a very quiet year by his standards. Noah Boeken is also a highly successful Dutch player, but only managed to break his drought with a recent win at Grand Prix Barcelona.
 
@@ -163,7 +163,7 @@ Ruel brought in some mountains so he could splash for a Savage Firecat and Rites
 
 Ruel had to mulligan and went further behind on card advantage as he needed to use a Waste Away to kill Boeken's Looter, thankfully having the Nantuko Elder to provide the acceleration.
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a920.jpg)
+![](https://i.ormos.uk/2c/f2/2cf2f6ebc552914dce6a8f29957fffb51bacb9c60c37787365b62229ece360f4.jpg)
 
 Boeken needed the Looter though as he missed a few land drops and didn't have a swamp. After his Rotting Giant was Liquefied Ruel couldn't really take advantage with his multiple land, Muscle Burst hand.
 

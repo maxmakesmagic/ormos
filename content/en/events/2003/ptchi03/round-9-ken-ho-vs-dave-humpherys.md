@@ -150,7 +150,7 @@ Ho- 1 Humpherys- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a807.jpg) Glory Seeker provided Ho with a good start on turn two, but Humpherys had Thoughtbound Primoc. Wretched Anurid gave Ho another solid creature, but he missed his third land drop. Humpherys followed with Goblin Sharpshooter. Ho was still stuck at two lands and shook his head, cycling Dirge of Dread to find one. He attacked with Glory Seeker and the Anurid, and Humpherys did not call Ho's bluff by blocking the Seeker, and took five damage. Humpherys wasn't doing much better in the land department, but at least he was stuck at three and could play a morph creature. Festering Goblin gave Ho a way to potentially handle the Sharpshooter, so Humpherys simply flew over with the Primoc for two damage. Ho played Cover of Darkness naming Zombies, attacked for four, and finally played a third land in Barren Moor. 
+![](https://i.ormos.uk/7a/41/7a413eaf953c9db1c5750a4cb4f4895fdfe23f4274069f717c39ed0700647e00.jpg) Glory Seeker provided Ho with a good start on turn two, but Humpherys had Thoughtbound Primoc. Wretched Anurid gave Ho another solid creature, but he missed his third land drop. Humpherys followed with Goblin Sharpshooter. Ho was still stuck at two lands and shook his head, cycling Dirge of Dread to find one. He attacked with Glory Seeker and the Anurid, and Humpherys did not call Ho's bluff by blocking the Seeker, and took five damage. Humpherys wasn't doing much better in the land department, but at least he was stuck at three and could play a morph creature. Festering Goblin gave Ho a way to potentially handle the Sharpshooter, so Humpherys simply flew over with the Primoc for two damage. Ho played Cover of Darkness naming Zombies, attacked for four, and finally played a third land in Barren Moor. 
 
 Humpherys cycled Solar Blast to deal one point of damage to Glory Seeker, and the Sharpshooter pitched in to take it down. The Anurid and Goblin attacked for another four damage, and Ho played a morph creature. Humpherys used Threaten to steal the Anurid, and Ho was forced to block to stay alive. Sharpshooter's untap ability went on the stack twice, and Humpherys was able to shoot Ho for the win.
 
@@ -158,7 +158,7 @@ Ho- 1 Humpherys- 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a809.jpg)
+![](https://i.ormos.uk/e7/22/e722d470c47cb34e9aabd690df33f0115747ab73491c871cf4dda66d711e6ba2.jpg)
 
 Ho curved up to start with a first turn Festering Goblin and a second turn Glory Seeker. The Seeker died to Shock, and Ho played Gustcloak Harrier on turn three. Humpherys cast a morph, and Ho attacked with his team for three damage. Ho played his own morph, and missed his fourth land drop. Humpherys' morph was not blocked, and flipped over to reveal Skirk Commando. It took down Ho's morph as Humpherys was probably hoping to hit Exalted Angel, but it was a Daru Healer. Ho swung back for three, and played Shepard of Rot and Disciple of Grace. Humpherys summoned Goblin Sharpshooter, and ended his turn. Ho got through for two more damage, bringing Humpherys to nine life points. He then tapped out for Doubtless One, which was 3/3. The Sharpshooter took out the Shepard, which was activated before it headed to the graveyard. Leery Fogbeast and a morph added to Humpherys' side, and Ho got through the air with his Harrier for an attack.
 

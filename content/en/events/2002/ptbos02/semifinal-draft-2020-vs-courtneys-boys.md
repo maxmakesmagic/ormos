@@ -253,7 +253,7 @@ render_recovery:
   - Web of Inertia
   occurrences: 354
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a793.jpg) 
+![](https://i.ormos.uk/89/3a/893a3abf213a7d0d1d9c8f13335a0f4030f688e12728f0b99bcf0ae401b9a8e2.jpg) 
 
 <table>&#10;    <tbody><tr>&#10;      <td>2020</td>&#10;      <td>Courtney's Boys</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Steven Wolfman</td>&#10;      <td>Gary Wise</td>&#10;    </tr>&#10;    <tr>&#10;      <td>David Rood</td>&#10;      <td>Neil Reeves</td>&#10;    </tr>&#10;    <tr>&#10;      <td>Elijah Pollock</td>&#10;      <td>Bob Maher, Jr.</td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -271,7 +271,7 @@ Rood opened the next pack, and it was a good one. He had to counterdraft Violent
 
 Reeves' *Judgment* pack gave him Mirror Wall, and Maher Shieldmage Advocate. This left the potentially devastating Filth in the pack, but it went to Rood who would need to splash black in order to wreck Reeves with it. Maher opened and gladly took Unquestioned Authority, giving Wolfman Giant Warthog, Rood Lost in Thought, Pollock Brawn, Reeves a second Mirror Wall, and Wise Harvest Druid along with Ironshell Beetle. 2020 opened the next pack, and it contained Glory. The huge bomb went to Rood, and the rest of the pack contained more goodies. Wolfman got Toxic Stench, and Pollock drafted Grizzly Fate. In the same pack, Wise took Nullmage Advocate over Brawn since his mana curve was already packed with four casting cost creatures. Rood's pack provided another bomb in Phantom Nishoba, which was passed to Pollock. Wise got Lava Dart, and Maher took Prismatic Strands and Border Patrol got through Wolfman to come back to "The Great One". As the draft finished up, Pollock got Arcane Teachings, Phantom Tiger and Genesis added a great deal of power to Wise's deck, and Maher drafted Phantom Flock.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a794.jpg)Maher: I've never been so out-opened in my life. It was ridiculous.  
+![](https://i.ormos.uk/f2/1c/f21c9484ffb867641421fbe7e84fc2f7e379cbdbd6dc7c636c2e06983e13a9b2.jpg)Maher: I've never been so out-opened in my life. It was ridiculous.  
 **Reeves:** We put them into the perfect colors and they just sat there and took it. I'm like "Here, I'm gonna play blue/black against your blue/white" and they're like "Okay!" And then, blue/white versus their red/green, and red/green versus their black deck!  
 **Maher:** And he didn't even take the Flaring Pain. I don't even know what...he just figured "I've opened such good cards that I don't need it."  
 **Reeves:** And they still might beat us because they opened *so* well!  

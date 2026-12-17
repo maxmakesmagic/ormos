@@ -53,7 +53,7 @@ archive_source:
   sha256: 09abcc208a4385d1a2a9a24ea4d044dab2b218a46f9666cb7c1a24193756e210
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gplon03/a899.jpg)
+![](https://i.ormos.uk/43/d3/43d3559c1e763c08fe324af225e305fcfe3b085d57c94575272e72339193e2f8.jpg)
 
 Jose Barbero and Diego Ostrovich are amongst the best that South America has to offer, both from Argentina, Barbero is the current National Champion and both have had a good year, but Ostrovivch hasn’t done as well as his Worlds performance a year ago. Both players are playing Goblins so it promises to be a short match whoever wins.
 
@@ -61,7 +61,7 @@ Jose won the toss and chose to play and both players kept their opening hands. J
 
 Jose took his turn in the driving seat with a Warchief of his own, but Diego had his own Shock. Jose cast a Clickslither next turn and swung in, taking Diego to a massive 17. Diego drew but could only add a Warchief to his side of the table and attack for two. Jose was drawing better, played a commander and attacked with his Clickslither, sacrificing all his tokens to knock Diego down to eight.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a900.jpg)
+![](https://i.ormos.uk/f7/ed/f7ed0be2223cfd42089a8e59bb0ef7f511b2bd848c7db738060a022b35f444ad.jpg)
 
 Diego found a Commander of his own, but had to tap out to play it and pass, and Jose had a second Commander and a Sledder to pump his Clickslither for the win.
 
@@ -71,7 +71,7 @@ Jose started casting spells first with a turn two Piledriver, but Diego cast a t
 
 Next turn things started looking up for Diego with a second Warchief and a Goblin Prospector both played and sent in to attack. Jose had a good come back: A Goblin Sharpshooter. Keeping the pressure up, Diego added a Goblin Goon to his side and attacked again, knocking Jose to 12 but Jose’s turn was better, shooting the Prospector and Warchief, sacrificing the Sledder and shooting the Warchief again.
 
-![](http://www.wizards.com/sideboard/images/gplon03/a901.jpg)
+![](https://i.ormos.uk/7a/71/7a718b8fb75a683f23cea704cb8debd0deec502ad897b5ce4a77308104b1dfd5.jpg)
 
 Diego cast Starstorm, leaving him with the only creature and attacked with his Goon, dropping Jose to a fragile six life. Jose found a Clickslither but Diego came right back with a Siege Gange Commander, swung with the Goon and Jose conceded the game.
 

@@ -94,7 +94,7 @@ Amiel 1 Jens 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a891.jpg)
+![](https://i.ormos.uk/b2/a5/b2a5740bec635996954c437c2d81cbf8840f999b55b62db8cb7d7a6dbfa6c5c5.jpg)
 
 At the end of the game, as the two players looked hungily at their boards the crowd dispersed, and the setting once again was tranquil and unspectated. Not a word was said until Thorén decided to play as Amiel tried to convince him to let him start – "but you need to draw first - how else are you going to get your 2 blue, 2 green mana...?" Thorén mulliganed to 6, Amiel shaking his fist with a yes.
 
@@ -104,7 +104,7 @@ Amiel 1 Jens 1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpcop02/a892.jpg)
+![](https://i.ormos.uk/02/0c/020ce68cd3760385c5991e716c964869632fde3f874091d7459a892942c0fd69.jpg)
 
 During sideboarding before the final game, Amiel looked at me and nodded. I smiled, whereupon he nodded again. "My deck is good" Amiel offered Jens wishes of good luck before the last game Jens smiled and then grinned as Amiel then retracted the offer. "No. I'm not wishing you good luck." The atmosphere remained untense as Sledder again opened the action, this time with a crown of Fury in place. Thorén exploded his vegetation, Amiel failed to draw a land in round 4, thus failing to make his Reckless One (which would have made things look grimmer than they already were for Thorén. Amiel, upon seeing the Leery Fogbeast that had come out to play, checked again exactly how much his morph creature would cost.
 

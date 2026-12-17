@@ -85,7 +85,7 @@ render_recovery:
   - Frenetic Raptor
   occurrences: 44
 ---
-![](https://www.wizards.com/sideboard/images/gpbos03/a987.jpg)
+![](https://i.ormos.uk/d5/35/d53547eb8e9fe6992ab6c3dc53fa4907db870fd76bd05644d6945fcbf937b3fe.jpg)
 
 Mike Flores is a showman first and a **Magic** player second. While he waited for his opponent, sometimes-writer and curmudgeon Alan Webster, his loud lamentations about the quality of his sealed deck drew a crowd of listeners. When Webster did finally show up, he insisted that he had the worse deck of the two. Flores would have none of it. The only solution was to fight for it.
 
@@ -97,7 +97,7 @@ Of course, he missed his next land drop and tried to bluff like his morph was a 
 
 *“You are AWFUL. I thought I was bad, you have a Pyknite theme deck.”* – Mike Flores
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a988.jpg)
+![](https://i.ormos.uk/94/ce/94ce51858bced2507bd2d4448872e468b06ca76a8354208a5b53dc9373cd5227.jpg)
 
 Webster took his barbs with a smile, threatening to bring out Supreme Inquisitor. Flores found another mountain and still couldn’t act, so he just waited while Webster played some more wizards. A fifth mountain hit the top of Flores’s deck, and Crested Craghorn tackled the Mangler. Information Dealer worked to get Webster to something that would affect the board. Flores obliged by playing nothing more than a morph.
 
@@ -105,7 +105,7 @@ Down came the Lavamancer’s Skill. Webster shot the recent morph, but it was ju
 
 Webster 1 – Flores 0
 
-![](https://www.wizards.com/sideboard/images/gpbos03/a986.jpg)
+![](https://i.ormos.uk/26/32/26326d1e88bc4fc9146306b99018c16ed2328730536634388bca3535889e700f.jpg)
 
 Flores swapped to his “B” deck, taking out his black and blue cards for a more streamlined red-white build. He shut down Webster’s early plays of Riptide Mangler and Keeper of the Nine Gales with Chain of Plasma and Shock. His morph was momentarily stopped by Mistform Wall before being joined by a friend. Merchant of Secrets wasn’t really earning his keep.
 

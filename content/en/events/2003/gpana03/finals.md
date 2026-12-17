@@ -561,7 +561,7 @@ He was right. It was a good story.
 
 Nathan kept a no Mountain hand this game and played Chrome Mox and Wasteland. He used the Mox to play Jackal Pup. Ben played a Flooded Strand and cast a Seal of Cleansing and killed the Mox. When Ben tapped two on the next turn he announced, "Tasbo's Web would be good." When Ben played a Chill he sighed, "That is good too."
 
-![](http://www.wizards.com/sideboard/images/gpana03/fin_2.jpg)
+![](https://i.ormos.uk/5f/08/5f088debbdf3746c8f32c4e6553054651eb731f00a5e52bd2fdc110cd582524e.jpg)
 
 Nathan had only a Wasteland and a Port in play and he was tapping them keep Ben from white mana but the Californian Brainstormed into a Caves of Koilos. He also played a Chrome Mox with a Shadowmage imprinted on it and used it to Smother the Jackal Pup during Nathan's next attack. 
 

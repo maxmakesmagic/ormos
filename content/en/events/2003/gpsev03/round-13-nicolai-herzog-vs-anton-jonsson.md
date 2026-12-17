@@ -84,7 +84,7 @@ This match has a special twist. Although we're two rounds away from the end of t
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a919.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Double Wellwisher can slow any game down.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/73/4c/734c81f41acb2e39b6ce63bfedb2d93754e30d4dbabad4e7ab7a2748d5309654.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Double Wellwisher can slow any game down.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Both: "It's a keeper!"
 
@@ -101,7 +101,7 @@ Nicolai: "Very agressive?"
 
 The Norwegian unmorphed a Hystrodon and started drawing extra cards. Again Anton Jonsson pushed everyone. Five creatures totalling eighteen points of damage. A huge token (with the help of Wirewood Pride) took out Krosan Tusker and Herzog set himself up for the alpha strike.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsev03/a921.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson gets ready to send the troops in.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/47/ec/47ec4cdc38110dbfafc31ea470d9cd8e36fa44f3d6aabd8b3e39b20b4e162fc9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson gets ready to send the troops in.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 After a few minutes of deep thought Herzog sent four creatures in. A Soulgazer jumped in the way of Hystrodon and Jonsson went down to three. A draw phase later Jonsson shook his head and scooped.
 
@@ -119,7 +119,7 @@ Anton: "Yes! Come on deck, just one more time!"
 
 The decisive game didn't start well for Herzog. He had to take a mulligan. Still his six-card hand provided Taunting Elf and Wirewood Herald. Anton couldn't capitalize on the mulligan because his draw wasn't fast either. They both sat back and played creatures for a while.
 
-![](http://www.wizards.com/sideboard/images/gpsev03/a922.jpg)
+![](https://i.ormos.uk/76/62/7662bc7d79ab3b47d54965a315231fc5388b974be2de9ed4e557ffcce79eff15.jpg)
 
 Herzog dropped Wellwisher, lapsing Jonsson into deep thought. The Swede finally shook his head and played another creature. On the following turn - and after smiling at the play he was about to do - he dropped Pacifismon the Herald and sent two creatures in. As if the Wellwisher wasn't enough the Norwegian found his Glade.
 

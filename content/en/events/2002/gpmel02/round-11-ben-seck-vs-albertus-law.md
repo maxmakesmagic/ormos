@@ -82,7 +82,7 @@ With the winner of this game assured of a berth in the Top 8 due to an ID in one
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a900.jpg)
+![](https://i.ormos.uk/9c/31/9c31e2fc09d86a04ec7d8e513fd9a92f164a3743b183eaf9819922f3c00a26d5.jpg)
 
 Law got out of the blocks with a flying start casting a turn 2 Wretched Anurid and then a turn 3 Gustcloak Harrier. Seck went straight onto the defensive, swatting the Harrier and then netting a Krosan Colossus off an Erratic Explosion aimed at the Anurid. Law continued to lay creatures though dropping down two morph creatures one turn after the other. When Seck attempted to block one with his freshly cast Symbiotic Elf Law let the damage stack then flipped over a Gravel Slinger and a Haunted Cadaver, stripping Seck's hand down to a single card. The lone card in Seck's hand came out at the end of the turn when he cycled a Tusker and then played two morph creatures.
 
@@ -104,7 +104,7 @@ Tied 1-1
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a903.jpg)
+![](https://i.ormos.uk/cf/66/cf66e401de42e9ec728102b7319756af58c2fef2fef1fad3b7ed52868905de3b.jpg)
 
 Law began game 3 with a turn 2 seeker but his turn three land drop of a Plains, giving him 2 plains and a swamp failed to yield any creatures, not even a morph. Seck was a little confused and played a morph of his own, trading it for the Glory Seeker. Law played a Dive bomber and passed the turn back to Seck who played down a Symbiotic Elf. Law finally played his second swamp but again he refused to play any spells, which tipped Seck off to an Infest. Seck squashed any chance of that spell clearing his board, playing out a Silklash Spider which Law was forced to Pacify. Seck was unphased and simply used the ability on the Spider to kill the Dive bomber, playing out an Elven Rider as well.
 

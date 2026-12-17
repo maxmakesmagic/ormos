@@ -391,7 +391,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/worlds03/a544.jpg)
+![](https://i.ormos.uk/f2/c0/f2c03f0a8b7f765ed3526936d8773192001ac9df57a506d2226885ae0c0bf5cc.jpg)
 
 Yesterday, Carlos Romao assumed that he was a lock for Top 8, only to find out that Tuomo Nieminen refused to draw. Nieminen was already guaranteed a spot on Sunday, and wanted to play out the match to get the Finnish team another match win. Nieminen won, denying Romao the chance to play for back-to-back world championships.
 
@@ -427,7 +427,7 @@ Motta had a great draw with a ton of fliers- Aven Warhawk, two Mercurial Kites, 
 
 In Game 2, Walamies had a great start, with Coast Watcher, Embalmed Brawler, Mistform Seaswift and Crypt Sliver. Vieira didn't have much going, and it seemed that the match would go to a third and deciding game. Walamies turned to Romao, and told him that if he wanted a concession, he should look to see how England and Norway were doing. If both of those teams lost, Finland's win wouldn't do anything to help them, and they would concede. Romao left the table to go find them, and Vieira lost the second game. He came back as Walamies and Vieira were shuffling up for Game 3, and told them that neither team was close to finishing. 
 
-![](http://www.wizards.com/sideboard/images/worlds03/a546.jpg)
+![](https://i.ormos.uk/ee/5b/ee5beed16853f59b2895b75cc3967eb7e7c369eac2874641c3d32733a6e05cdc.jpg)
 
 Walamies wanted to send greetings to Norway and Poland. In particular, Poland let the Finns borrow many of their cards for the tournament this weekend.
 

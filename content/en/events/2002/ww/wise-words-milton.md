@@ -92,7 +92,7 @@ It’s frustrating that people who don’t know the game don’t understand what
 
 However, as flaccid as our angst towards them was, when the conversation turned to back-biting gamers who try to tear the Pro Tour down, fury permeated from the car. A couple of weeks ago, in the wake of his Semifinals finish in Venice, I wrote that Bill Jensen may well be the next challenger to the throne. One site that I usually respect as funny and intelligent despite being a frequent target of their barbs posted an article obviously meant as a joke that contained the following:
 
-![](http://www.wizards.com/sideboard/images/usnat02/876.jpg)
+![](https://i.ormos.uk/d7/6e/d76e0749f33ae897d3d121a092922ae3bfaac85c888abe2254a3599f2d4d2ec7.jpg)
 
 “Billy used to come down and play basketball with us every Friday, and we’d go to parties and stuff together, but now he just sits at his computer,” said friend Ryan Johnson. “A couple weeks ago, the neighbors called the cops to his room because they thought they could smell a rotting corpse, but it turned out that Will just hadn’t showered for a week because he was too busy ‘testing Slide’ or some (expletive deleted) like that, it’s really sad.”
 

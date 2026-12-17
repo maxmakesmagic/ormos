@@ -53,7 +53,7 @@ archive_source:
   sha256: 797e5a747739311ccffc3a88e9b320ac19f4a3491a976a010041ad2c14ca4c13
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a725.jpg)
+![](https://i.ormos.uk/0f/ee/0feeaa2e0b0d3f0d8e5c23e315f13e0f189bbbe204425747d475ddf72f9105b5.jpg)
 
 It's been a long time since Brian Davis lost to Bob Maher in the finals of his first Pro Tour, at Chicago 99. Since then, Davis has been a mainstay on the Pro Tour, but this is his first time back on the stage since he first arrived there three years ago. "I didn't really have a strategy at all (for this Pro Tour). I just took whatever cards came to me. A lot of people wanted blue/black or green, and they didn't want to touch red or white cards, but I was open to any color combination." Indeed, Davis switched around a lot with his drafting strategy, and didn't use the same color combination twice. "I played blue/white the first draft, blue/green splash red the second, blue/black the third and green/black splash red. I had a pretty good variety of what I drafted."
 

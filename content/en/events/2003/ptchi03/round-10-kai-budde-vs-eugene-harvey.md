@@ -157,7 +157,7 @@ Kai 1 – Eugene 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a794.jpg)
+![](https://i.ormos.uk/06/aa/06aa3f9322a2ddb0454a64728c52083881335bfd6763608cc0c9d9f34dc3bf10.jpg)
 
 Eugene played a third turn Wirewood Savage this time around, only to have it burned down by a Chain of Plasma. Kai only made a morph on his turn and Eugene answered it with a Dive Bomber. A Choking Tethers tapped it down though and Kai turned his Disruptive Pitmage face up so Eugene's morph cost 4 instead of 3. The Pitmage was enchanted by a Lavamancer's Skill next. Eugene played Improvised Armor on his Dive Bomber with one green mana open. Kai shot it with the Pitmage but the Dive Bomber recieved a Vitality Charm.
 
@@ -169,7 +169,7 @@ Kai 1 – Eugene 1
 
 Two Birchlore Rangers for Eugene started the beats early on in this game. Kai's Mistform Wall stopped that, but a third turn Dive Bomber got Eugene some evasion. Lavamancer's Skill ended those again. The Skill got Piety Charmed and Mobilization gave Eugene a way to make many 1/1's. A Battering Craghorn and Callous Oppressor were summoned by Kai to complicate the situation a bit. One of the soldiers received Improvsed armor and a Primal Boost on top of that made sure Kai's Mistform Wall didn't survive combat.
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a792.jpg)
+![](https://i.ormos.uk/ea/66/ea668420c9e1772d2981685aca2130fd9229f2bbb0ed53d6e96564eab3d60d2e.jpg)
 
 He stole one of the Birchlore Rangers during Eugene's upkeep. Gustcloak Harrier came down to beat down through the sky. Kai's Craghorn came in once again and Kai's Snapping Thragg got Skilled up. He also played Chain of Plasma on the Gustcloak Harrier. With both players at 14 life, the game looked under control for Kai. He stole the Rangers and attacked with the Craghorn again. Eugene made some more tokens and the two tokens along with the Armored token killed it. Kai attempted an Erratic Explosion on it. Eugene pumped its toughness by one because of a Vitality Charm, but the Explosion hit for 4. Butcher Orgg hit play on Kai's next turn and that was game. Kai's long distance squad kept on slaughtering all of Eugene's soldiers and his creatures came through unhindered. 
 

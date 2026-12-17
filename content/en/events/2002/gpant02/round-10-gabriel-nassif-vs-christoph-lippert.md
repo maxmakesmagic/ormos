@@ -85,7 +85,7 @@ Lippert 1-1 Nassif
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a919.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Lippert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/60/d8/60d86bd44832ca97cc69053aa88c5eb58a5744e64e2b9120a97c1477e32a0fa1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Lippert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Two early Peeks ensured there would be no surprises. Lippert revealed he only had two land again but an Obsessive Search found enough land for him to lay a Dirty Wererat on turn 4. Nassif kept it under control with a Kirtar's Desire.
 

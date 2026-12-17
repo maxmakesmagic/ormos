@@ -53,7 +53,7 @@ archive_source:
   sha256: 894441895e891e4a8caa54c785db28884baca3f976af74a80e52bf9e45c370f4
 render_recovery: []
 ---
-### <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a887.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Karsten vs. Christoph Lippert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+### <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d1/8f/d18fea8eb874525c6f4d59e707842ff35e446ac8bd7a2c922514ede2ad4ebb9f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Frank Karsten vs. Christoph Lippert</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Game 1
 

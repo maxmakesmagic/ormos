@@ -82,7 +82,7 @@ Both these players are accomplished pro’s looking to add another GP top 8 in t
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/gplon02/905.jpg)
+![](https://i.ormos.uk/8d/8e/8d8ee8cad5007b2842f16c98d16a83c70212906a2ff07e497367d5b82e14288c.jpg)
 
 Bram won the die roll and played first and kept. Wilfried mulliganed twice but got a Careful Study, an Aquamoeba and an Arrogant Wurm with a Forest and an Island which he played in the first three turns. Bram had a Patrol Hound and a Chaplain to go with his Sacrament while Wilfried’s double mulligan started to show as he couldn’t get his creatures through.
 
@@ -93,12 +93,12 @@ Bram brought in Vengeful Dreams and some additional Prismatic Strands. Ranque si
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gplon02/906.jpg) Ranque played first in the second game and kept a hand with two Careful Studies and not much else. He played both on the first two turns and failed to find a single creature while Snepvangers skillfully drew a Plains and an Expanse to go with his all island draw to enable a turn 2 Spurnmage Advocate and a Divine Sacrament.  
+![](https://i.ormos.uk/1e/cd/1ecd3ee43c0a73b2b1166fcce0a98bcbbd78aa124ccbc5365fe403145929def2.jpg) Ranque played first in the second game and kept a hand with two Careful Studies and not much else. He played both on the first two turns and failed to find a single creature while Snepvangers skillfully drew a Plains and an Expanse to go with his all island draw to enable a turn 2 Spurnmage Advocate and a Divine Sacrament.  
  Ranque showed off some of his sideboard tech, an Alter Reality rendering a Sacrament useless and a Howling Gale taking out 4 Bird tokens.
 
 Wilfried then drew a Mongrel and stabilized a little as Bram continued to drew nothing much but a bunch of 1/1s. One of them was another Spurnmage Advocate however and a Glory showed up soon after to protect them, making it very hard for Wilfired to actually win. Two Coliseums give Wilfried an Arrogant Wurm and two Roars to give him some creatures to work with. More importantly though, it gave him 3 Aether Bursts and a Psionic Gift to help him get the Advocates off the table despite the Glory in Snepvangers’ graveyard.
 
-![](https://www.wizards.com/sideboard/images/gplon02/907.jpg) When Ranque activated his Gifted creature Bram activated his Glory so Wilfried untapped and Aether Bursted Bram’s board. Bram played Prismatic Strands. Next turn Bram caught Wilfried off guard with a Vengeful Dreams for 4 decimating his board.
+![](https://i.ormos.uk/6a/1b/6a1bb81a1bd6f29fa0dbd4c152bdf96d25f594ab11f5ce542f870885a44bed89.jpg) When Ranque activated his Gifted creature Bram activated his Glory so Wilfried untapped and Aether Bursted Bram’s board. Bram played Prismatic Strands. Next turn Bram caught Wilfried off guard with a Vengeful Dreams for 4 decimating his board.
 
 Nevertheless Bram conceded as the Alter Reality in Wilfried’s graveyard prevented him from getting his creatures large enough to protect them from Psionic Gift.
 

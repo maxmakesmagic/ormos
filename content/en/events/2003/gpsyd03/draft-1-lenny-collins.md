@@ -325,7 +325,7 @@ The draft continued on its merry way with Collins picking up an Alpha Myr and a 
 
 Collins dabbled around over the next few picks, netting himself a Wall of the Nim, a Hematite Golem and a Leonin Scimitar, when Smith took a Tel-Jihad Chosen. It was going to be a choice from Smith that would plague Collins throughout the draft, especially when Smith grabbed a Tel-Jihad Archers in the next pack. To be fair the move from Smith was 100% correct, as he was getting several shots at green from his right hand side, and it was still early in the draft, Collins could have changed out and left the Slug in his board, even though its an incredible card. Rounding out the last pack Collins picked up a Myr Enforcer and prepared to get some healthy shots at green coming in to the reversed direction packs.
 
-![](http://www.wizards.com/sideboard/images/gpsyd03/656.jpg)
+![](https://i.ormos.uk/26/b2/26b25fe4c84083797ea0148642e5299cd44d8c5180b2b1a6a3462c4ee2b08e9b.jpg)
 
 The second packs started at pick three for Collins when he got himself a Goblin War Wagon and another Tree of Tales, bringing his tally to three. He snatched a Goblin Replicator, explaining later that he had no artifact removal and that he thought he could get some nice picks at red, and a Bonesplitter. He got a Tel-Jilad Chosen and a Predator's Strike and made an interesting decision when his final pack contained a Looming Hoverguard. "I didn't want to have to play against that", explained Collins, "then I managed to get some Chromatic Spheres and a Somber Hoverguard anyway so I think the Hoverguard will end up being my MVP."
 

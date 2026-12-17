@@ -234,7 +234,7 @@ render_recovery:
   - Spellgorger Barbarian
   occurrences: 334
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a779.jpg)
+![](https://i.ormos.uk/10/c8/10c8dc88f3a26a24f467425e0f644e1183e0585388543de532d030a439b53ef2.jpg)
 
 If Gerard Fabiano was nervous at the start of the match it did not show on his face or in his demeanor as he bantered back and forth with the leader of the team that has never lost a match in sanctioned Team Rochester Draft...
 
@@ -405,7 +405,7 @@ Kai attacked with his Rabid Elephant and Gerard tried to figure his options.
 
 Gerard: "I'm on 5? No blocks."
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a780.jpg)
+![](https://i.ormos.uk/ec/3f/ec3fdd8e52c14fb04447a1090f3f26199954dd7f7f93e50cb9efdc7f9e0e7cc5.jpg)
 
 Kai added a Stone Tongue Basilisk to his ever-growing army.
 

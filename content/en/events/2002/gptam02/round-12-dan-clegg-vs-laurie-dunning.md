@@ -138,7 +138,7 @@ render_recovery:
   - Unhinge
   occurrences: 87
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/175fm12clegg.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan Clegg</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/45/00/45006b5192b368ba66a59a06cc9e2360d5bdd04fc97d138e3af3dddfbbe40a71.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan Clegg</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Laurie Dunning is part-owner of a store named Magic Jungle here in Tampa where Team Goodfellas plays. She's also one of the more successful members of Team Goodfellas with several Pro Tour appearances and some Grand Prix money under her belt. She took on Dan Clegg in round 12 which each needing just two more wins to advance to the Top 8.
 
@@ -146,7 +146,7 @@ Clegg busted out a turn 5 Sengir Vampire in game 1. After Clegg's Mesmeric Fiend
 
 Game 2 wasn't much more exciting, but it did have a different result. Clegg had to discard multiple times before he played a spell and once he finally did draw a third land (a Seafloor Debris), Dunning bounced it with Dematerialize and then Churning Eddy and then Dematerialize again. Clegg actually did manage to stabilize the board while at five life, but Dunning was digging for a kill card with Compulsion. Clegg played Concentrate, saw three land, and promptly conceded so they would have 20 minutes left for the final game.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gptam02/176fm12dunning.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Laurie Dunning</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2f/16/2f165037775d753ffa6e9a444bb09f5d8c6038b3acd5d785dab68ba4eba5fa01.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Laurie Dunning</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Both players were about equally screwed in game 3. Dunning kept a draw with three Plains and fur blue cards while Clegg decided to cash his draw in for a new one. Clegg's decision worked out much better. Dunning drew a swamp and a fourth plains, but never did draw the island she needed. Clegg busted out fourth turn Sengir Vampire (thanks to Millikin) and then looked over at his seemingly helpless opponent and asked "Second Thoughts or no?" Dunning giggled and answered "I'm having a lot of second thoughts today."
 

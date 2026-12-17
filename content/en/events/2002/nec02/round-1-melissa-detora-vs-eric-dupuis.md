@@ -57,7 +57,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/nec02/004.jpg)
+![](https://i.ormos.uk/2c/a2/2ca21c3fdd79b7c414d81e39eda1a406851aed212c35b20d110170ae92b4c1f2.jpg)
 
 Detora summoned a Merfolk Looter on the second turn, only to have it immediately Edicted away. She countered Pernicious Deed, but had no answer to a turn 5 Spiritmonger, other then to cast Fact or Fiction. Dupuis offered her the choice of Counterspell and three lands, or Opposition. Although the other pile was certainly attractive, Detora needed the answer to a giant monster already in play, and settled for getting only one card out of her FoF. 
 

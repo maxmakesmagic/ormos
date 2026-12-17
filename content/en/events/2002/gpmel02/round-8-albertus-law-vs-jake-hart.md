@@ -79,7 +79,7 @@ After both players piloted excellent sealed decks to an undefeated finish one of
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a924.jpg)
+![](https://i.ormos.uk/f8/2e/f82ee932e1d86f5e01f6e288664795a35c25128301f971e5a90cef5445d8c6cb.jpg)
 
 After winning the die roll Hart elected to draw, as he felt that his deck needed that extra card to make his first few turns run a little smoother. Unfortunately for Hart he also took a mulligan in game 1, putting both players back onto level terms, not really the start he was looking for. Law played a turn 2 Wellwisher which was met by a turn 2 Wirewood Elf from Hart. Law played down a morph creature and when Hart dropped a Lavamancers Skill onto his Elf it put an end to the extra life that Law was looking to obtain.
 
@@ -93,7 +93,7 @@ Hart Leads 1-0
 
 During the deck construction I had spoken to Hart and he'd told me that the only way he could win with his deck was to mise and that's exactly what hed done in game 1, but could he do it one more time to take him to an 8-0 record?
 
-![](http://www.wizards.com/sideboard/images/gpmel02/a923.jpg)
+![](https://i.ormos.uk/34/bf/34bfc567c1e300c873d3c54234511ef8106b13ed3e72d17375c1fbaf0f598e24.jpg)
 
 Law chose to play first and thought long and hard about his opening hand. It contained two Forgotten Caves and in the end he decided to keep it. The gambit payed off as he drew a Forest and was able to play it plus a face down creature for his third turn. On the other side of the board Hart was off to an explosive start with a turn two elf and a turn 3 Riptide Biologist plus a Wall of Mulch. Law got stuck on 3 lands and had no choice but to drop another face down creature into play. 
 

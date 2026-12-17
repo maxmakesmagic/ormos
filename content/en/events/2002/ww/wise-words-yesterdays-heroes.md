@@ -172,7 +172,7 @@ Weissman is the father of card advantage. He didn't give birth to the concept, t
 
 **Innovation: Beatdown**
 
-![](http://www.wizards.com/sideboard/GPSD99/images/gpsd12.jpg)
+![](https://i.ormos.uk/31/0a/310aae4f4e197fd74ca09139a0faedd6b1582f3329c90871ff9c83c7f56fbccb.jpg)
 
 Originally known by a much less appropriate name, DKLA adopted this one when Justice began his representation practices. These four Californians, later joined by the likes of Gab Tsang, Igor Frayman, Gabe Higa and Sigurd Eskeland in their escapades, brought to the table everything that was fun about the game while at the same time understanding that there was more to **Magic** than just controlling your opponent with card advantage.
 
@@ -182,7 +182,7 @@ These guys beat down. Hard. If it cost more than one, Bui likely wouldn't play i
 
 **Innovation: Trash talk** 
 
-![](http://www.wizards.com/sideboard/images/USNAT01/929.jpg)
+![](https://i.ormos.uk/56/85/5685d705786a3bbcf83b0f12d584c080bcca8f0b1cfe6e5437cafb66bebfea57.jpg)
 
 Okay, Hammer didn't introduce trash talk to the game of **Magic**. He wasn't the first to use it, certainly won't be the last, but as for best… well, its hard to argue against him. 
 
@@ -200,7 +200,7 @@ As good as he was, Baxter's play will not be what he's remembered for in this ga
 
 **Innovation: Rules lawyering**
 
-![](http://www.wizards.com/sideboard/images/GPdal00/fm3place.jpg)
+![](https://i.ormos.uk/c3/d5/c3d5391fc51ab5cd170ad734d5fb2ea56c7a9b4f00cf223398d854a8ed51eedb.jpg)
 
 Of course Place didn't invent this stuff. PCL and Tongo were doing it since the dawn of time, but Matt, he was the master. A fresh-faced kid out of the Midwest, Place was dominating the tourney scene in that area way before the PT came about. When it finally did, the man won Mainz despite a grand total of three practice drafts, testimony to the talent he possessed.
 
@@ -222,7 +222,7 @@ Alan's creations included Godzilla, and Turbo Xerox. While he popularized Miracl
 
 **Innovation: European strength**
 
-![](http://www.wizards.com/sideboard/images/gppra01/867.jpg)
+![](https://i.ormos.uk/a1/5e/a15e314febbfaa0e0bd2a10568e6d071275426cb33d3141d6657445e35b5515d.jpg)
 
 Another guy who had a lot of fun with the game, Jakub Slemr was around since the early days. Yes, other non-Americans like Olle Rade and Frank Adler had grabbed big titles, but when Jakub won World Championships, it was a wake up call to America: There's going to be competition from all over the world. 
 
@@ -232,7 +232,7 @@ Jakub really does have to share credit here. The Top 8 at 1997 Worlds was a stud
 
 **Innovation - The team**
 
-![](http://www.wizards.com/sideboard/PTNY0001/images/528.jpg)
+![](https://i.ormos.uk/78/b8/78b8d597977f65880606bb389d3f1871710513cd9d41ed921756ed7968ed6157.jpg)
 
 Before YMG and Jumble and Godzilla and Mogg Squad and Deadguy and Punisher and all the rest, there was PCL. The first truly great team of the Pro Tour era, PCL dominated early on, both in the main events and side events. They understood before everyone else the importance of strength in numbers, and provided an example that is followed by the Tour's best teams today and will continue to be for the foreseeable future.
 
@@ -242,7 +242,7 @@ PCL placed Justice and Poulter in the Top 8 of PT-NY, and set the tone for their
 
 **Innovation: Internet utilization**
 
-![](http://www.wizards.com/sideboard/images/PTCHI00/921.jpg)
+![](https://i.ormos.uk/22/c3/22c3990a8a08e6150c986a552604396f39ad2ecc42e2409cb6e372de96a0707e.jpg)
 
 While not a pro player in his own right, Frank Kusomoto may have made the most important innovation on this list. A naval officer and **Magic** enthusiast, Frank noticed a trend towards the game's intellectualization in newsgroups cropping from the likes of Hacker and Weissman and began organizing the better thought out posts on his website, www.thedojo.com. What started as a little hobby started consuming most of the man's time as more and more gamers, hungry for information, started flocking as word spread.
 

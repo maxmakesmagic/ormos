@@ -96,7 +96,7 @@ render_recovery:
   - Spitting Gourna
   occurrences: 54
 ---
-![](http://www.wizards.com/sideboard/images/gputs02/967.jpg)
+![](https://i.ormos.uk/84/5d/845d61fa9b6408d2326501f19f7ac15dbbbe4668f76783487ef86e0650bf917c.jpg)
 
 This was easily the most high-powered table of the first draft. Ikeda, Fujita and Okamoto would be a safe bet to run an average table, and now they had to contend with each other. Rochester Draft is easily derailed, and there were bound to be some shenanigans what with Onslaught being so new. At least Okamoto could rely on Tsuyoshi Fujita on his right to co-operate. Jin Okamoto, the last APAC Champion, is one of Japan's hot commodities and an odds-on favorite to be the next Japanese player to crack a Pro Tour Top 8. It's his draft that I'll focus on.
 

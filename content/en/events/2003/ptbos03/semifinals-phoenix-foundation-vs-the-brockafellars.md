@@ -144,7 +144,7 @@ render_recovery:
 ---
 This pair of Magic titans last played each other on a Sunday at the Chicago stop of last year's Pro Tour. Kai smashed Jensen in four games and went on to take yet another title. Is it fair to call William Jensen the best player to never win a Pro Tour? Since Dirk and Bob Maher both taken home giant checks there isn't even a need to engage in debate. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a795.jpg)
+![](https://i.ormos.uk/09/69/09694bce831c974389a68d1226b9c0252e06d2e6d39cd20cef5be45586f5b74f.jpg)
 
 Jensen was hoping to shed that title and build on a terrific year that saw him make Top 8's at both Venice and Chicago. He had a formidable barrier standing in his way today though. To make matters more complicated Phoenix Foundation has been preparing relentlessly in Atlanta for the past several weeks with the same training regimen they used last year. 
 
@@ -170,7 +170,7 @@ Kai – 0 Huey – 1
 
 Kai opened the game with a Daru Spiritualist and followed with a morph. Huey played his own morph and Kai attempted to kill it on his next turn with an unmorphed Exterminator but it turned out to be Putrid Raptor which Huey turned face up with the help of a discarded Brawler. Kai was able to get in for four points of damage since Jensen was not about to block with his momentarily 1/1 zombie. The Raptor crashed acroos the red zone for four points of damage on the next turn and he played a Death-Head's Buzzard.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a788.jpg)
+![](https://i.ormos.uk/76/d8/76d89e6d04327ff3f251da3263fd222c343fbb1e184fd78e45ae8a2a46b0d395.jpg)
 
 Kai cast Lingering Death on the Raptor but he had to absorb another four points from it and he fell to 12. He evened up the life race and tried to stabilize with an Aven Warhawk amplified once with Wingbeat Warrior. Jensen had the Infest once again and wiped out the board. He drew a collective intake of breath from the spectators who were unused to seeing Kai on the ropes on a Sunday morning. He played a morph and sent it back to the German.
 

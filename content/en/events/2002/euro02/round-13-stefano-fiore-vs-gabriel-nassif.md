@@ -53,7 +53,7 @@ archive_source:
   sha256: 6233193fa37416219590847fbae65ace5d86125b00cd187435c8021c676f0f54
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a840.jpg)
+![](https://i.ormos.uk/37/25/3725f671879f08567ebdfb525e50d7bb5c61870c9b271ededc9436285282f216.jpg)
 
 Stefano Fiore has been having a great year. He had a Top 8 at Grand Prix-Lisbon and recently became the Italian National Champion. Across the table sits Gabriel Nassif, one the good young French players in the Pro Tour circuit (and a Team Pro Tour finalist this year). They are both 3-2 in this moment and a win here could push them further up for some extra cash.
 
@@ -95,7 +95,7 @@ Stefano 1-1 Gabriel
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/euro02/a841.jpg)
+![](https://i.ormos.uk/e4/cb/e4cbf2581090c73630628210818f92d0e6d26c454c74f9da1823d5b2102ddac9.jpg)
 
 This time Fiore was the one playing Merfolk Looter on the second turn and this time the Looter survived. All Gabriel Nassif could do was play Wild Mongrel. On the next turn Arrogant Wurm came in but Fiore was ready for it, with Flametongue Kavu.
 

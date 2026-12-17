@@ -53,7 +53,7 @@ archive_source:
   sha256: 727a4945406e281d1b927d6e098883d5f532fa76d67ba611e3dcf6005a022d9f
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a937.jpg)
+![](https://i.ormos.uk/2b/1c/2b1c875c686f0b4341d386ad5858d7b16cf76f2c2632c1f4e78b94fdae1345da.jpg)
 
 Danny Mandel sat down for his round 4 feature match against Chris Pikula excited, as he explained, because "I've heard you're good times." He was right ... Pikula is definitely good times. It's hard to capture his energy and his timing in print, though, so this match may not be as much fun for you as it was for me. Sorry 'bout that.
 

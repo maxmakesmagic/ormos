@@ -87,7 +87,7 @@ render_recovery:
 Round 2 Feature Match: Jeff Fung vs. Pete Radonjic  
  by Josh Bennett
 
-![](http://www.wizards.com/sideboard/images/canat02/a986.jpg)
+![](https://i.ormos.uk/cc/f6/ccf6c2048a0be3aa750328a7c14e9dbff7a39b78df2b33a384afeeedb513e3e5.jpg)
 
 Old-school west-coast sensation Pete Radonjic faced one of his many arch-nemeses this round: Jeff Fung. Fung has been making the most of his career resurgence, posting top finishes after his win at Grand Prix - Hong Kong gave him a shot in the arm. Radonjic, by contrast, has been taking an extended vacation. He hopes Nationals will be his Welcome Home. The two were both played red-white-blue decks shockingly similar to "Miss America" as designed by Brian Kibler.
 

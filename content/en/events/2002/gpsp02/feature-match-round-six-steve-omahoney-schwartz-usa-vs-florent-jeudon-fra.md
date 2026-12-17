@@ -75,7 +75,7 @@ render_recovery:
   - Force Spike
   occurrences: 25
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/964.jpg">&#10;        </div>&#10;        <div>&#10;          <i>All the way from France, with only one bye... Florent Jeudon!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5a/e8/5ae881d165fe616cf491072d78bde9d865bd2b968dd322a57bbc1251fcb05e3c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>All the way from France, with only one bye... Florent Jeudon!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Florent decided to come along to Brazil with the Ruel brothers after their search for a cheap ticket to Grand Prix New Jersey got them a great deal for São Paulo instead. He only had one bye but he calmly, as ever, showed his ability reaching this round with four straight wins.
 
@@ -91,7 +91,7 @@ Finally the Looter made it into play and for once Steve was the one doing the co
 
 He finally found a Flametongue Kavu and played killing his own Birds just to speed things along. Throughout all this Florent Jeudon kept drawing cards, playing lands and saying "Go".
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/965.jpg">&#10;        </div>&#10;        <div>&#10;          <i>One of the two Americans present.... Steve OMS!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2c/d4/2cd4fead7f2ceba93bd618d8a789ce293f189d53469acb48b61886695f0a4889.jpg">&#10;        </div>&#10;        <div>&#10;          <i>One of the two Americans present.... Steve OMS!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Until he was one swing away from losing the first game. He tried to Repulse the Kavu. Four counters later he got what he wanted. Still the swing brought him down to three, more than enough for Steve OMS to finish him on the next turn if the French couldn't come up with something.
 
@@ -105,7 +105,7 @@ Steve 1-0 Florent.
 
 ### Game two
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/967.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's all about the concentration.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cd/94/cd949df11d3baef45ea105a9646c804377f120a5a4facf757b9d4ee7ac7ca298.jpg">&#10;        </div>&#10;        <div>&#10;          <i>It's all about the concentration.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Things didn't start well for the French, he had to take a mulligan. Apart from that the game had almost the same first tuns. Jeudon played Nightscape Familiar while Steve dropped mana creatures and played Deep Analysis for some serious card advantage.
 

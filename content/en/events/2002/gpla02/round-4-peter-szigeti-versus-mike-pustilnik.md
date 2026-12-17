@@ -178,13 +178,13 @@ Mikey P won the die roll and chose to play first. Neither player mulliganed as t
 
 ### Game one:
 
-![](https://www.wizards.com/sideboard/images/gpla02/984.jpg)
+![](https://i.ormos.uk/e7/3b/e73b2b7b517bc21170956c0477d756dcb0aa9522cdb41f1e269353bcc877b633.jpg)
 
 Doctor Mikey P started things off with a face-down Battering Craghorn, which got molested by PTR's Shock. PTR dropped a morph of his own (Goblin Taskmaster), which died to Mikey P's blocking Festering Goblin.
 
 PTR beat down with Screeching Buzzard, and followed it up with a second morph creature, which was revealed to be Skittish Valesk as it died to Pinpoint Avalanche. Mikey P meticulously drew and kept life totals, marking each of PTR's morph creatures with a die. In contrast, PTR fidgeted with his whole body, stared at the board, and rushed through his turns, even as he played down two more morph guys. 
 
-![](https://www.wizards.com/sideboard/images/gpla02/980.jpg) Mikey P couldn't get things rolling with a hand full of blue cards and only Mountains and Swamps on the board. His trademark lack of poker face came through as he rested his lip on his chin, dismayed at his lack of options. Dropping a pair of morph creatures of his own, he blocked a Goblin Taskmaster (which was unmorphed) with his Thrashing Mudspawn (which was also unmorphed), taking seven damage to reduce himself to a precarious three life. The life totals stood at 18-3 in the favor of PTR, as Mikey P scooped in the face not drawing an Island. When the game ended, PTR revealed a third Goblin Taskmaster to be his last remaining morph creature, which Mikey P showed, with a flip of defeat, a Quicksilver Dragon.
+![](https://i.ormos.uk/f9/40/f9403593bd9f33f16fcc123139c0441bb1b7e3fd1ac7d8f8e644f0a87565c28a.jpg) Mikey P couldn't get things rolling with a hand full of blue cards and only Mountains and Swamps on the board. His trademark lack of poker face came through as he rested his lip on his chin, dismayed at his lack of options. Dropping a pair of morph creatures of his own, he blocked a Goblin Taskmaster (which was unmorphed) with his Thrashing Mudspawn (which was also unmorphed), taking seven damage to reduce himself to a precarious three life. The life totals stood at 18-3 in the favor of PTR, as Mikey P scooped in the face not drawing an Island. When the game ended, PTR revealed a third Goblin Taskmaster to be his last remaining morph creature, which Mikey P showed, with a flip of defeat, a Quicksilver Dragon.
 
 Peter Szigeti 1 - Mike Pustilnik 0
 
@@ -203,7 +203,7 @@ PTR: "That's not good."
  Mikey P (on the next turn, facing an empty board): "I'll choose not to activate my Words on the draw."  
  PTR: "You think?"
 
-![](https://www.wizards.com/sideboard/images/gpla02/981.jpg) Both players traded Screeching Buzzards, as the good doctor laid a face-down Battering Craghorn. This enabled PTR to BlackmailSolar Blast from Mikey's hand, though Mike continued by playing more face down creatures. PTR dropped Wretched Anrid on the board, and followed it up with Skittish Valesk. Mikey P summoned forth a Shepherd of Rot.
+![](https://i.ormos.uk/fc/c0/fcc010e60d744b01a312d3031b96e4ae6092321a29f5f6fd3d817f506ddaffe2.jpg) Both players traded Screeching Buzzards, as the good doctor laid a face-down Battering Craghorn. This enabled PTR to BlackmailSolar Blast from Mikey's hand, though Mike continued by playing more face down creatures. PTR dropped Wretched Anrid on the board, and followed it up with Skittish Valesk. Mikey P summoned forth a Shepherd of Rot.
 
 On the following upkeep:
 

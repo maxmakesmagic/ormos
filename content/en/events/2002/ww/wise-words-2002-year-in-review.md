@@ -74,7 +74,7 @@ In that article, dubbed *Wise Words – Goodbye 2001*!, I made the following pre
 *   Pro Tour-San Diego will make players realize the Boat (The Queen Mary) was an overpriced, over-romanticized novelty and the game will create its own institutions.
 *   We'll all have great years, regardless of Pro Tour finishes.
 
-![](http://www.wizards.com/sideboard/images/Worlds2001/669.jpg)
+![](https://i.ormos.uk/42/71/4271caff0dc4f816dae34700f9a66170d79486f832dda10fdc4458d9abaebcbd.jpg)
 
 Well, Kai won Boston, Johns had a son (though we’ll have to wait on 2016), Kamiel’s streak ended in San Diego, Rizzo did indeed retire from writing (pretty proud of that one), while the War he won became a contest to see who could pander for votes better than the rest and I had a good time in San Diego. On the bad side, Mori not only didn’t make a Top 8, but skipped a couple of Pro Tours near the end of the year while Chris Ronaldson ended up playing **Magic** once. ONCE! Chris, who makes me look that bad? His decision to go for a Masters degree instead of the Masters series seems like a case of poor prioritizing to me…
 
@@ -84,7 +84,7 @@ Enough of then though, let’s look at now, or, at least the events that transpi
 
 ### The Continental Drift
 
-![](http://www.wizards.com/sideboard/images/mi02/986.jpg)
+![](https://i.ormos.uk/a3/99/a399412da5621f6fe1442e3aef56b2fd9397737a78b0ce8e3e72d6e09b09ed0d.jpg)
 
 For years, South America had provided the Pro Tour a service, giving the pro that needed one an easy win, just by sitting down at the table. Latin America’s finest, lagging behind the rest of the world in the technology department, would travel far and wide to Pro Tour after Pro Tour only to get their faces smashed in before returning home with tucked tail and battling internally for the scraps that were Latin American Grand Prix. 2002, though, is the year that will be remembered for these guys getting their act together. 
 
@@ -92,7 +92,7 @@ With players from five countries working together for the first time, South Amer
 
 ### Best Downtime Transition
 
-![](http://www.wizards.com/sideboard/images/ptnor01/a719.jpg)
+![](https://i.ormos.uk/fd/0d/fd0df85a839c213e98eafe3b38a4086e6e141106fc7fc8b8a1730cd02f8dc92f.jpg)
 
 Sometimes a suspension will end a man’s career, other times, it’ll take him to heights previously unreached. Bob Maher had won a Pro Tour, a Player of the Year title and finished second at World Championships, but he’d never played **Magic** like he has since returning from his suspension. Yes, his first event back (Worlds in Sydney) was a disappointment, but ever since then, there’s been no player on the Tour that one doesn’t want to be paired against.
 
@@ -114,7 +114,7 @@ Despite all of the above, the Pro Tour’s most significant development of the y
 
 ### Best One Night Stand
 
-![](http://www.wizards.com/sideboard/images/worlds02/574.jpg)
+![](https://i.ormos.uk/17/26/17269330ba7bbb65ed9e249ae6f22a9852802d08fd2b6d8e805bc5a2b47aa313.jpg)
 
 Malaysia’s Sim Han How, playing his first premiere event, ran the World Championships gauntlet with ease before losing in the quarterfinals to Mark Ziegner. After that, he didn’t show up at an event for the rest of the year. He was last seen in a Sydney Night club dancing to the Steve Miller Band’s *Take the Money and Run*.
 

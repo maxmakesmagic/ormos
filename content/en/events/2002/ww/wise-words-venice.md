@@ -128,7 +128,7 @@ For me, the city was awesome, while the event proved equal. A disappointing Mast
 
 “The first time I played Osyp Lebidowitz”, Dirk Baberowski reminded me Sunday night amid a frozen feast of lasagne and spaghetti “I said he would win a Pro Tour some day”. Baberowski is a confident man and doesn’t make comments like these with reckless abandon. That quote means he saw something special in the man they call Joe Black.
 
-![](http://www.wizards.com/sideboard/images/ptven03/763.jpg)
+![](https://i.ormos.uk/d6/92/d692cf86432d8e73dca3253b7e419627b4f39beb9aded5182f86a624d03920dd.jpg)
 
 Osyp burst onto the scene a year and a half ago at Pro Tour-San Diego, where a Top 16 finish and Top 8 near miss put the world on notice before he took it a step further at Osaka where he made his first Top 8. Since then, the African-American-looking-guy-who-isn’t-an-African-American (he’s Ukranian) had quieted down some, even inspiring his team mates to believe that he might be quitting the game any day leading up to Venice.
 
@@ -138,7 +138,7 @@ Osyp’s win is especially remarkable in light of the internal problems Team TOG
 
 ### Fuller Disqualified
 
-![](http://www.wizards.com/sideboard/images/ptven03/974.jpg)
+![](https://i.ormos.uk/77/78/7778d7021ede84c44205e4dbca38d86dd5a2c5bcf39da57e62f397a5033a438b.jpg)
 
 Between round one and round two, the news swept through the room like wildfire: Ryan Fuller had been disqualified. I almost always pump the fist when the judges catch someone on the cheat, especially when it’s someone like Ryan with whom I have a more than slightly checkered past, but the jury’s still out on whether the intent to cheat was there. Fuller purchased 100 sleeves of Japanese design that came in packs of fifty before the beginning of the tournament and sleeved his deck prior to the first match. Round one saw him get a random deck check, to which PT scorekeeper Gord Culp said “Fuller’s never going to believe this was random”, and the judges found that Ryan had fifty spells in sleeves marked one way (including sideboard), one spell and twenty four lands in sleeves marked differently. At the end of the weekend, the jury was still out on whether there was intent here.
 
@@ -146,7 +146,7 @@ Coming in the wake of the Trey Van Cleave (who made an appearance in Venice wher
 
 ### Return of the Finn
 
-![](http://www.wizards.com/sideboard/images/ptven03/811.jpg)
+![](https://i.ormos.uk/21/c9/21c93d09b1bdf24355d4af03d34233db07752f2169e3890ea6fedd939f8a5714.jpg)
 
 The biggest smiles of the event were being worn by one man: Tomi Walamies. A finalist at this year’s Invitational, “Jelly” (pronounced yee-leh) hadn’t shown up on PT since. Tomi, normally stoic and somewhat expressionless, knew from the eleventh round on that he was Top 8 bound and the man enjoyed it as much as anyone could. His mother was even in attendance to watch her son succeed, a la Mrs. Kibler (mom, you’re going to Yokohama!) and she got to see him survive a mirror match with team mate Mattias Jorstedt (who after such a long wait now has two consecutive Constructed Top 8s. How good is Punisher?) and administer a fast and furious beating to Jordan Berkowitz (who has wanted to see his name in this column for some time now. With an 8-0 start, how can I say no?), before finally losing to Osyp in the finals. Walamies joins Mark Justice, David Mills and Kamiel Cornelissen as the only players with two losses and no wins in PT finals. The heart and soul of Punisher is back and he even told me he should be around for the foreseeable future.
 
@@ -154,7 +154,7 @@ The biggest smiles of the event were being worn by one man: Tomi Walamies. A fin
 
 I’ve been saying for a long time that Bill Jensen has as much talent as just about anyone in the game. For years, he’s been playing a fast and clean game reminiscent of Kai Budde’s, but that had always been tempered by a set of priorities that left Pro Tour success a little too far down the list to be easily grabbed.
 
-![](http://www.wizards.com/sideboard/images/ptven03/803.jpg)
+![](https://i.ormos.uk/28/6e/286ef3cbb39d4f270bbdcf5128b2cc4859616aa830e4e43664688486be8a54f7.jpg)
 
 Now, a little older and a little wiser than he was in his first PT Top 8 in London ’99, Jensen has gone from an occasional player to a ***Magic** Online* fanatic, doing three-on-three booster drafts a good ten times a week, thanks to the new Limited Games area in Casual Play and that has led to his game reaching a sharpness it’s never seen before. Coming off a Top 8 finish in Chicago, where he lost to the German Juggernaut, Jensen made it back-to-back Sundays with his Semifinals appearance in Venice, making him the first player since Jens Thoren to post consecutive Top 8s in Limited and Constructed.
 
@@ -170,7 +170,7 @@ With Slice and Dice being uncounterable in an environment that would otherwise h
 
 ### Japanese Champions
 
-![](http://www.wizards.com/sideboard/images/ptven03/349.jpg)
+![](https://i.ormos.uk/0d/eb/0debb3422e9b9db0d4ff7d987056b6f31b18e884bea9da9689cbf8ee0287c6fa.jpg)
 
 Japan has long been **Magic’s** second largest market after the United States, but until this weekend, no Japanese team or individual had managed to capture a Premiere Event title. PS2, with last year’s Rookie of the Year Katsuhiro Mori, Masahiko Morita and Masahiro Kuroda finally put an end to that in Venice with their win in a Masters final with a pair of surprise competitors.
 
@@ -180,7 +180,7 @@ The Japanese have shown signs of integration of late, joining the ranks of Sunda
 
 ### Teams
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/877.jpg"><br><i>Looking for a third.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/53/31/533131a4b23f5a03e276d9f1ac1c6d2882857e8f92b8761b8d31feda9c3073b2.jpg"><br><i>Looking for a third.</i></td></tr></tbody></table>
 
 A few Boston teams solidified their standing this weekend, leaving relatively few free agents among gravy train types. Ken Ho finally confirmed he’d be teaming with Brian Kibler and Ben Rubin, leaving Jeff Cunningham and Brett Shears looking for a third. Potentially, it could be highly sought-after Ben Stark, who is also considering an offer from Brian Hegstad and Peter Szigeti. A couple of weeks ago, Jon Finkel confirmed he’d be teaming with Eric Froehlich and Kamiel Cornelissen, the unlikely tandem that teamed with Noah Boeken last year and Kyle Rose the year before that. Boeken, who’s been considering retirement for a time, is still teamless, as are is Gab Tsang and Chris Benafel, who’d been rumoured to be searching for a third for he and Fuller, who’s status is now up in the air. I’ll take a closer look at the team situation as it’s shaping up in the next few weeks.
 

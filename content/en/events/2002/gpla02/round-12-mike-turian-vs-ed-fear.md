@@ -136,7 +136,7 @@ Ed Fear sat down at the table, very unhappy about the way the draft went. “Ale
 
 ### Game One:
 
-![](http://www.wizards.com/sideboard/images/gpla02/923.jpg) “Yup”, chirped Turian, keeping his opening hand. Ed, very dejected and somber, seemed completely intent on not even playing the game, as Mike dropped turn one Goblin Sledder, turn two Lightning Rift, and turn three morph guy. Ed stopped the beats with a Mistform Wall, and all Turian could muster was a Nosy Goblin. Ed, by contrast, cast Sage Aven, setting up Future Sight on the top of his deck in an attempt to go absolutely berserk with card advantage.
+![](https://i.ormos.uk/8f/21/8f21fdfd7dca231fe70a62705410443cdb24e5ebf86eb0aeb4b53b64e0c9af65.jpg) “Yup”, chirped Turian, keeping his opening hand. Ed, very dejected and somber, seemed completely intent on not even playing the game, as Mike dropped turn one Goblin Sledder, turn two Lightning Rift, and turn three morph guy. Ed stopped the beats with a Mistform Wall, and all Turian could muster was a Nosy Goblin. Ed, by contrast, cast Sage Aven, setting up Future Sight on the top of his deck in an attempt to go absolutely berserk with card advantage.
 
 Mike attacked with his Nosy Goblin and morph creature , prompting Ed to double block the morph creature. This allowed Turian to deal two to the wall, cast Commando Raid on his goblin to deal two more to the illusion, and morph his double blocked creature to keep his now-revealed Gravel Slinger alive.
 
@@ -154,7 +154,7 @@ Ed: “Lightning Rift wasn’t stellar that game. You cast it and twenty-two tur
 
 ### Game Two:
 
-![](http://www.wizards.com/sideboard/images/gpla02/920.jpg) Ed began the fun with a first turn Imagecrafter, which Mike met with a first turn Weathered Wayfarer. Mike’s second turn Sparksmith looked relatively neutered given the Imagecrafter on the board, but powered up the shooter with a third turn Nosy Goblin. Ed turned the Wayfarer into a goblin so that Mike would take an extra damage, and then dropped Mistform Wall followed by a morph creature. Both players were stuck on three lands however, and the next turn Mike traded his Nosy Goblin for the Mistform creature (backed by Sparksmith) to bring the life totals down to 19-9 in favor of Ed, even though he lacked a board presence. 
+![](https://i.ormos.uk/b9/91/b991d7d5d800ae0c9e38db4e70761bdf927d05b2aee743f3b169e24a7fcbb884.jpg) Ed began the fun with a first turn Imagecrafter, which Mike met with a first turn Weathered Wayfarer. Mike’s second turn Sparksmith looked relatively neutered given the Imagecrafter on the board, but powered up the shooter with a third turn Nosy Goblin. Ed turned the Wayfarer into a goblin so that Mike would take an extra damage, and then dropped Mistform Wall followed by a morph creature. Both players were stuck on three lands however, and the next turn Mike traded his Nosy Goblin for the Mistform creature (backed by Sparksmith) to bring the life totals down to 19-9 in favor of Ed, even though he lacked a board presence. 
 
 Mike’s next turn brought down Goblin Taskmaster and Glory Seeker, and Ed found time to play a fourth land and Mistform Dreamer. The Dreamer died to Sparksmith, but not before making Mike take significant damage with his own shooter. Turian attacked with his horde, bringing Ed down to fourteen while being stuck at four himself. 
 

@@ -153,7 +153,7 @@ render_recovery:
 ---
 Gary Wise and Mike Turian—teammates on the Pro Tour winning Potato Nation—both need to go 3-0 in order to make the Top 8. Only one player form their pod can advance and the former teammates found themselves in seat one and eight as the draft got underway.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a895.jpg)
+![](https://i.ormos.uk/6c/43/6c43253c6b6a07c1377eb8042215bd5ee3b0265d4fba1ff8764fd50e50c197b2.jpg)
 
 *   Gary Wise
 *   Dan Rodemann
@@ -176,7 +176,7 @@ Sonmez opened a Sparksmith that Gary looked at longingly but it was not to be as
 
 The next set of packs reversed directions and Turian scooped up a Swat. Manning took a Jareth with the second pick over a Wirewood Savage. With two Undoraks and a Voice of the Woods already under his belt the Savage seemed like a sure bet for the YMGer. Foothill Guide and a random Complicate comprised Gary's wheel. The Savage ended up going seventh. Severa chose a Mauler over it for his deck.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a894.jpg)
+![](https://i.ormos.uk/b0/0d/b00d8dcd1db48741866e318fa36ba2c0c004e49c4bf0516ed276b53fd9a0c325.jpg)
 
 The ninth pack yielded a Unified Strike for Gary and a Mistform Stalker and Fallen Cleric for Turian on the wheel. Gary took a Pearlspear Courier in the next pack while Turian took Read the Runes with a bounced Mistform Wall. Gary got another Daru Cavalier on the way back. Sullivan took a Dive Bomber out of his pack but there was still an Improvised Armor for Gary. Turian took a Festering Goblin and got a Frightshroud Courier on the bounce. Gary happily took a Daru Healer the long way back.
 
@@ -194,7 +194,7 @@ Turian: "The only guy that could possibly open a Callous Oppressor and have it n
 
 He seemed pretty happy with his Read the Runes as he examined the possibilities of using the card with his multiple Festering Goblins. "This card is a bomb", he nodded seeing its potential more clearly with his cards out in front of him. Apparently he regretted one pick, which might come as a surprise to most readers. He tried to bounce an Imagecrafter over a Severed Legion but the 1/1 wizard did not come back to him. Had he to do it all over again, Turian claims he would pick the wizard.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a893.jpg)
+![](https://i.ormos.uk/69/04/690458c3f942a04dd05c3f18440cebd602d49309caa4c99c4fe821d460681b70.jpg)
 
 I asked him bout his chances to 3-0 the table and he seemed confident that he had the best deck. He conceded that Wise's deck was also quite good, "We cooperated really well together."
 

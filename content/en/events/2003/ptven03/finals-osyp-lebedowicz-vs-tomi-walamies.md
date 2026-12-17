@@ -92,7 +92,7 @@ render_recovery:
   - Skirk Fire Marshal
   occurrences: 78
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a763.jpg)
+![](https://i.ormos.uk/fa/24/fa24b354111afb40f4203fc104516ce8fe6e461878c3437cf8ac4f4e14ee5ecb.jpg)
 
 This is a tale of two impossible dreams come true.
 
@@ -156,7 +156,7 @@ Walamies had to mulligan, and as he pile shuffled, Osyp regaled him with stories
 
 Osyp also mulliganed to make things fair, and they were off.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a761.jpg)
+![](https://i.ormos.uk/50/b6/50b65c94051dbc37287fc4b77cac9f650f56962f31aa9633230cfc5b172d8031.jpg)
 
 Walamies put out a Skirk Prospector on turn 1, and attacked with it for the first few turns, often enhancing it with Goblin Burrows. Osyp played a morph on turn three, but Walamies had the Shock. Osyp put out a Slide on turn 4 and passed.
 

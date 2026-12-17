@@ -281,7 +281,7 @@ render_recovery:
 
 A table full of Magic's stars sat down late Friday night—after many of them had played seven rounds of Extended in the Pro Tour—to booster draft *Onslaught*. Whichever of them manages to go 3-0 will walk away with $25,000.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a936.jpg)The table:  
+![](https://i.ormos.uk/71/d9/71d9951ee45a902e05e83b324dd0d5eb813ed967894fb100be4081a8a1655386.jpg)The table:  
  Eric Froehlich (USA)  
  Anton Jonsson (Sweden)  
  Jens Thoren (Sweden)  
@@ -309,7 +309,7 @@ Jonsson also took a Barren Moor over a second Profane Prayers at the very end of
 
 After the draft, the clear winners looked to be Thoren, Wise, and Shvartsman. Thoren had the amazing luck of having all the rares in his packs be both red and amazing; he first-picked Starstorm, Menacing Ogre, and Butcher Orgg. He was also passed a Tephraderm that Froehlich took Slice and Dice over.
 
-![](http://www.wizards.com/sideboard/images/pthou02/a933.jpg)
+![](https://i.ormos.uk/22/4a/224a58c40dae30240306ddb64cb92b4477a448eebc156587dbcefb0b152c2c9f.jpg)
 
 Wise was the only blue drafted at the table, which is much easier to accomplish in booster draft than in Rochester. There was just the right amount of blue cards in the card pool—enough to make his deck great, but not so many that someone got suspicious that it was underdrafted and switched into it. Wise ended up with two Mistform Shriekers, Blatant Thievery, two Meddles, and a Clone, among other goodies.
 

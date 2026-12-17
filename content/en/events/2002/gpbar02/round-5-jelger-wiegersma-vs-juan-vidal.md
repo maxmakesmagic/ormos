@@ -83,7 +83,7 @@ render_recovery:
   - Dirty Wererat
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpbar02/a961.jpg)
+![](https://i.ormos.uk/98/3f/983f04106b026518364191bd22459610ab75c9d8d1712398b24044bd3e7fab6b.jpg)
 
 It's what the Dutch seem to do for a living these days: making a killing at tournaments. Jelger is no exception, and he's hoping to add another Grand Prix Top 8, at least, to his already bulged curriculum. Juan is another example of people who go to Grand Prix and have to work their way through with little, or none at all, byes.
 
@@ -115,7 +115,7 @@ Jelger 1-0 Juan
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpbar02/a962.jpg)
+![](https://i.ormos.uk/f9/7e/f97e50ef46500b907d9894da8ff9e7476f84b8018e6f32914bcaad637b4ac70c.jpg)
 
 Again the Farmhand showed up on the first turn but Jelger has a first turn play of his won as well: Basking Rootwalla. He even followed that with Chatter of Squirrels to show everyone he could play a fast game as well.
 

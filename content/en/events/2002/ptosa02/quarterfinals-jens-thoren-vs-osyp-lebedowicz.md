@@ -265,7 +265,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a703.jpg)
+![](https://i.ormos.uk/be/cf/becfcea72dcd4bea83a681bc710833227975f46cf27317b7671d3078fe81ac11.jpg)
 
 Lebedowicz kept a hand of double Psychatog, Concentrate and four lands – a mediocre hand in the matchup where you never really want to cast the 'Tog till after Upheaval has resolved, but not bad enough to be thrown away. Thoren's hand consisted of six lands and Innocent Blood, so he was forced to mulligan. The new hand was acceptable, featuring a pair of Swamps, Innocent Blood, Chainer's Edict, Haunting Echoes and Rancid Earth. 
 
@@ -293,7 +293,7 @@ Thoren got a turn 2 Shade into play and proceeded to cast Last Rites. As he was 
 
 Lebedowicz chump-blocked with the Zombie token next turn and cast Skeletal Scrying for three. Thoren cast another Last Rites, presenting the same dilemma to his opponent as the turn before. This time Lebedowicz had two spells and two lands. He discarded both spells. Thoren pitched a Swamp but was unable to take anything from his opponent's hand. 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a704.jpg)
+![](https://i.ormos.uk/95/4e/954ecafd5ebc165149d33aaa1ca4a7c03626098f6bb9e590636091708d509fd4.jpg)
 
 The next few turns had a distinct feeling of déjà vu to them. Once again, Lebedowicz chump blocked and drew three cards via Scrying. Innocent Blood finally took out the shade, but Toren drew another one, and Lebedowicz cast another Edict. Thoren finally used his Diabolic Tutor. At the end of his turn, Lebedowicz cast Peek to learn that the card the Swede went after was Laquatus' Champion. Down to six life, Lebedowicz would need to find countermagic before his opponent drew his sixth land. To make matters worse for the American, the other card in Thoren's hand was Haunting Echoes. 
 
@@ -333,7 +333,7 @@ After taking one mulligan (throwing away a 1 land hand), Lebedowicz chose to kee
 
 Lebedowicz peeled a Zombie Infestation off the top, dropping it into play on turn 2 in order to protect it from opponent's discard effects. Thoren cast a turn 3 Mesmeric Fiend but Lebedowicz chose to make a Zombie, pitching a land and his only spell – a Chainer's Edict. Thoren tutored for Nantuko Shade, which would be very good with Cabal Coffers he played next turn. Another Tutor net Thoren a second Nantuko Shade, as the Swede decided to go for an all-out aggressive strategy in this game.
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a689.jpg)
+![](https://i.ormos.uk/15/62/15620abb487b7de92771a5818df7c1bfb91a672ec73da7718c36f7ebd2ed373b.jpg)
 
 Lebedowicz cast Concentrate and found Chainer's Edict. He cast it, killing a Mesmeric Fiend, with 2 Edicts in the graveyard and enough mana to cast one of them on the following turn. Meanwhile, the Zombie token he made was dealing damage, slowly chipping away at Thoren's life total. 
 

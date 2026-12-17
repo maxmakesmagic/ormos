@@ -167,19 +167,19 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptven03/a936.jpg)
+![](https://i.ormos.uk/90/f7/90f732424ba0b961a85edd9094b77fea8c3cdf3cba89c7d047d47a389524ee9f.jpg)
 
 They don't come much bigger than this one. Zvi Mowshowitz is the best block constructed player in the world and he's playing against the best overall player in the world. Zvi is #4 on the all-time career earnings list and most of his money has come from block tournaments. Zvi's one career Pro Tour win was the Invasion block constructed PT, he has never finished out of the money in 5 block constructed Pro Tours, and he's only finished outside the Top 12 once. Meanwhile, block constructed is the only format used on the Tour that Kai has never won.
 
 Kai raised one finger in celebration when Zvi cycled a card on turn 1. Before then, Kai wasn't positive he knew which deck Zvi was playing, but that cycled Akroma's Blessing confirmed that Zvi was running Slide and that matchup is Kai's favorite. Budde is running a four-color Explosive Vegetation deck full of enormous monsters that Slide isn't good at dealing with. Budde's turn 4 Vegetation enabled him to play a turn 5 Silvos and still have a green source untapped so he could regenerate. Assuming the guy with the Silvos remembers that you can regenerate from Akroma's Vengeance, there's not a single card in Slide that can permanently deal with the green pit fighter legend. To add insult to injury, Budde played Biorhythm on his sixth turn and won the game immediately. Those two cards – Biorhythm and Silvos – are what give Budde such an amazing game against Slide and if he keeps running into Slide decks he could be looking at PT win #8 come Sunday.
 
-![](http://www.wizards.com/sideboard/images/ptven03/a934.jpg)
+![](https://i.ormos.uk/6d/8d/6d8d951add13be660c68386bb34b5857e2e39c399d0403184b851c3881d1d123.jpg)
 
 Zvi got to flip over a turn 4 Exalted Angel in game 2 and Kai just took the beats while he built up his mana. He cycled two Tuskers and then played Explosive Vegetation. Zvi then added Rorix to his board and that dropped Budde down to 1. Budde had Starstorm to sweep away the Angel and the Dragon after he untapped, but Zvi showed him an Avarax and that was that. "I hate Exalted Angel" was all Budde could say as he shook his head and started shuffling for game 3.
 
 Zvi baited out Kai's Shock with a turn 2 Stoic Champion in game 3 and that meant Kai couldn't do anything about Zvi's turn 3 morph creature. Kai cycled a Tusker during his fourth main phase, leaving up a mountain and commented "I could mise here ... cut me to a Shock please." Zvi cut to a non-Shock card and then flipped over his Angel on turn 4 and started attacking. Kai played Vegetation followed on his next turn by Silvos, but by then Zvi had a Lightning Rift and the race was not looking good for Budde. He was forced to play out a pair of Ravenous Baloths just to sacrifice them for life. However, Zvi had plenty of cycling cards and the game was all over except for the whining:
 
-> ![](http://www.wizards.com/sideboard/images/ptven03/a935.jpg)KB: God ... you can only win with turn 3 Angel!  
+> ![](https://i.ormos.uk/b2/dc/b2dce292ac4549688acc9c1f7d08d938351b46323ba8a103f9ee0b4033bb022d.jpg)KB: God ... you can only win with turn 3 Angel!  
 >  ZM: Well then why'd you Shock the Stoic Champion?  
 >  KB: I had to ... my hand had no early defense.  
 >  ZM: That's why I sideboarded them in.

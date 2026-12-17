@@ -99,7 +99,7 @@ render_recovery:
   - Threaten
   occurrences: 107
 ---
-![](http://www.wizards.com/sideboard/images/natus03/a721.jpg)
+![](https://i.ormos.uk/b5/9f/b59fd52263482687f1c6d645bbf756735c9f968c623d91f05e483e80faef8e98.jpg)
 
 Josh is no stranger to the Feature Match tables, but neither player has seen Feature Match tables like this. There are lights and cameras everywhere, and both players comment on the theme music that played before the match. But if they're nervous, it sure isn't showing as the players shuffle their cards.
 
@@ -119,7 +119,7 @@ Kyle played a face-down morph, which promptly was forced to block an attacking W
 
 Kyle attacked with his Exalted Angel, then cast a Cartographer to return a Forgotten Cave to his hand. He then cycled away the Cave, removing Cartographer and Exalted Angel from the game. And, when the Cartographer came back, Kyle returned a Secluded Steppe to his hand. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a723.jpg)
+![](https://i.ormos.uk/00/17/0017e118e88b96e00c3dbf91b01fc9311ab48b880927012ab08d9480eef924bb.jpg)
 
 Josh attacked with all his creatures – 2 Wild Mongrels, Llanowar Elf, and an Elephant token from Call of the Herd. Kyle blocked the Elephant with the Angel and the Wild Mongrel with the Cartographer, then cycled away the Steppe and removed the Angel and the Cartographer from the game. Kyle's life total fell to 7.
 
@@ -135,7 +135,7 @@ Josh Tabak 0 – Kyle Goodman 1
 
 Josh led this game with a Mountain and a Grim Lavamancer. He attacked on his second turn, but did not follow it up with a second-turn play (such as a Wild Mongrel). Kyle, meanwhile, was simply playing more lands – he ended his second turn with a plains, a mountain, and a Lightning Rift in play. 
 
-![](http://www.wizards.com/sideboard/images/natus03/a708.jpg)
+![](https://i.ormos.uk/1b/50/1b50e920d2c81dd9a91393e5f21fbe54b3434c67ba27685626df83b90a78e8b6.jpg)
 
 Josh attacked with the Lavamancer again and then cast a Volcanic Hammer at Kyle, who went down to 14. Kyle then cycled away a Slice and Dice to slay the Lavamancer. Josh kept the offense going, though, with a Violent Eruption at Kyle's head, taking him to 10 life.
 

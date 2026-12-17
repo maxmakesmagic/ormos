@@ -113,7 +113,7 @@ render_recovery:
   - Gorilla Titan
   occurrences: 85
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a820.jpg)
+![](https://i.ormos.uk/ec/54/ec54e6dc67cba84c118ece7461c1ce45478366988db73aa217c2f23c0ae4e41c.jpg)
 
 The King of Beatdown sits down at his seven person table between Alex Shvartsman and Frederic Courtois. With a 4-2-1 record, he needs a good deck to remain in contention for top 8. Price drafted R/G in both drafts yesterday, and shows a high inclination towards the beatdown. 
 

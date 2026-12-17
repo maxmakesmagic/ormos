@@ -68,13 +68,13 @@ This year’s World Championships is going to go down as one of the more importa
 
 For years, the pros of the world have wanted to be paired up against as many Latin American players as is humanly possible. Their countries haven’t been as developed, fighting among themselves for minor tournaments with that competition standing in the way of the unity they’d need to advance beyond their own borders. I have to admit that over the years, the moment I saw a Latin American name, I couldn’t help but think that I’d be in good shape for the match to come. They just weren’t up to standard.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/507.jpg"><br><i>First the World Cup, now the World Championships. 2002 is Brazil’s year.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ab/e4/abe4ab13e7c0b2bca6747b5dd2d37dad9f2cf64585a68de9bcd4610430b78633.jpg"><br><i>First the World Cup, now the World Championships. 2002 is Brazil’s year.</i></td></tr></tbody></table>
 
 Everything’s different now. Now, when you sit down across from a Latin American, they could be the World Champion, or perhaps a future one. Carlos Romao’s victory is a huge step for his continent, but if he had succeeded alone, it could have been dismissed as fluke. Diego Ostrovich’s prescience in the Top 8 proves that it wasn’t. Bandana is here to stay folks.
 
 Bandana, in case you don’t know, is the amalgamation of the Chilean, Brazilian, Argentinean, Uruguayan and Venezuelan National teams. Individually, players like Romao, Ostrovich and Raphael Le Saux haven’t been up to the task of taking on the Budde’s, Thoren’s and even Wise’s of the world. Finally, though they came to their senses and put it all together for Worlds, using numbers, will, an intensive two-month testing period and that natural talent that is latent everywhere.
 
-![](http://www.wizards.com/sideboard/images/worlds02/574.jpg)
+![](https://i.ormos.uk/17/26/17269330ba7bbb65ed9e249ae6f22a9852802d08fd2b6d8e805bc5a2b47aa313.jpg)
 
 So what does this mean? Well, coupled with Sim Han How’s unbelievable Swiss, nationality can never be a determining factor for the player looking to discern an easy match. How’s tournament was unbelievable, with his first thirteen rounds producing an 11-2 record, with both losses coming to Raphael Levy, who he also defeated twice in that time. Going into Day 3, it was Raphael whose name stood out as the experienced Pro at the top of the standings, but while he faded, the usurpers stayed true and strong all the way to the Top 8. Got to give respect where it’s due folks: There is no **Magic** third world any more.
 
@@ -104,7 +104,7 @@ I’m wrecked and it’s only 6:50 PM, so I’m going to sign off soon, but befo
 
 **Mark Zeigner** – What a weekend: Team victory, singles finals. Not bad for a guy who closed his eyes and ran monored at German Nationals.
 
-![](http://www.wizards.com/sideboard/images/worlds02/728.jpg)
+![](https://i.ormos.uk/d2/fe/d2feea38b765d016315b50e8b0ecae3f9a4e8c7ff548a748676e40dfedbb465a.jpg)
 
 **Cole Swanack** – The little man beat Anton Jonsson, Jens Thoren, Dan Clegg, Albertus Law and yours truly in a great first Pro Tour that left him in 17th place when the dust settled. Cole proved some things to some doubters (me included) and it’s generally agreed he’s going to be a force in years to come. 
 
@@ -112,7 +112,7 @@ I’m wrecked and it’s only 6:50 PM, so I’m going to sign off soon, but befo
 
 **Sim Han How** – Malaysia’s first Top 8 finisher, How was masterful all week with the exception of his quarterfinal loss to Zeigner. Seems like a really nice kid too.
 
-![](http://www.wizards.com/sideboard/images/worlds02/588.jpg)
+![](https://i.ormos.uk/1a/d3/1ad3ee88565efa139216d4ea53eceafbbec2e9aeac4954b3a81db3fa0c3bb60c.jpg)
 
 **Good Man of the Week** – Ken Krouner started 0-3 and looked to be out of the tournament before it even started, but he made a monster comeback, reeling off twelve wins in a row from the doldrums en route to the quarterfinals.
 
@@ -124,7 +124,7 @@ I’m wrecked and it’s only 6:50 PM, so I’m going to sign off soon, but befo
 
 ### Losers
 
-![](http://www.wizards.com/sideboard/images/worlds02/729.jpg)
+![](https://i.ormos.uk/21/7f/217f9938324772b0dadf0e4100e91813971ec1e71ce0cc6e3df0eabf2006bd3c.jpg)
 
 **France** – Amiel Tenenbaum and Raphael Levy faced off for what they thought was a Top 8 slot in the final round of the tourney, with Amiel knocking off the two-time Top 8 finisher only to come ninth. Had he made 8th, he likely would have taken the Rookie of the Year title, but his 6-0 day three wasn’t enough, leaving him, and France, out of Day 5.
 

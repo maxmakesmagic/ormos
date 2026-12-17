@@ -136,7 +136,7 @@ render_recovery:
 ---
 After a 46th place finish at PT Venice De Rosa headed home to Florida for an 8 hour stop over, which was enough time for him to grab something to eat, do his laundry and then pack and head off to catch another flight to Singapore for the GP. Oh the life of a PT player! He added that the officer that cleared his passport on the way back into the country was the same guy that cleared it again on the way out, and was laughing when he saw him coming up to the desk. Time off from school coupled with nothing to do and cheap airline tickets due to the war meant that De Rosa and his friend, John Laggis who De Rosa confesses is a very high quality magic player, could make the trip over together. 
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a993.jpg)
+![](https://i.ormos.uk/c8/a2/c8a293e0833b018c1c7f023adbbf9a4538cd2752d89dfbe6c0b5df4811927b64.jpg)
 
 Always the opportunist as we were sitting down to begin the interview De Rosa was talking to other players milling around the land table, trying to hook him and his squad up with a money draft to keep them entertained while they waited for the byes to dissipate.
 

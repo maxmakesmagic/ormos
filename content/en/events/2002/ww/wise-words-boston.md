@@ -58,7 +58,7 @@ Boston was a bit of a whirlwind for me, with emotional extremities likely blindi
 
 ### PHEONIX FOUNDATION
 
-![](http://www.wizards.com/sideboard/images/ptbos02/727.jpg)
+![](https://i.ormos.uk/c4/2a/c42a868532bac8801d2a8b32cdb80cde63897b3f732b3ab7c54fb62496b67061.jpg)
 
 17-0 lifetime in Team Rochester at Pro level events. Is there any doubt now that this is the greatest team of all time? Marco Blume has never cracked a Top 8 as an individual, but he's tied for third all time in PT wins, trailing only his Foundation teammates while tied with luminaries like Jon Finkel and Tommi Hovi.
 
@@ -66,7 +66,7 @@ The real question posed by the Foundation's remarkable run is whether this is th
 
 ### The Best Format Ever?
 
-![](http://www.wizards.com/sideboard/images/ptbos02/755.jpg)
+![](https://i.ormos.uk/bb/71/bb7199bbd97179372fed26f8dac3e6e8189ce6e5267b3c574f5c833ede996671.jpg)
 
 The Germans and their 17-0 record have found the proof that in Team Rochester, where not only are there so many opportunities to outdraft your opponent, but outplay them as well (if you know every card in the opposing deck, you know what to play around), the fact that mana screw can be beaten by your teammates covering your back makes this the ultimate skill-based format in a game fighting for respectability while its own legions continually bemoan the luck of the game. Right?
 
@@ -80,7 +80,7 @@ Anyone notice that the same teams keep doing well? Not right at the top well, mi
 
 ### J.T. Money
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos02/987.jpg"><br><i>Reeves, Maher, Wise</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2b/2e/2b2eb10f39b57196f9cbd3bb2da61dfdb76aa135bc5424f629769df50fb7e0f8.jpg"><br><i>Reeves, Maher, Wise</i></td></tr></tbody></table>
 
 Last week, I wrote about how a number of players had told me Neil Reeves is the best Limited player in the States, and after having watched him all weekend, I'm pretty much convinced. How's this for dominance? He starts the weekend playing with Bob Maher and Nick Little in the last chance qualifier, with their sole purpose in the tournament being to block for Dave Williams's team. Neil played and won all five of his matches. Then, he entered the PT with Bob and I where he went 6-0 on Day 1 and 4-0 to start day 2. 15-0 runs do some pretty sick things to your Limited rating.
 
@@ -104,7 +104,7 @@ While this paints a rather comical picture, there are two things about Neil you 
 
 Who???
 
-![](http://www.wizards.com/sideboard/images/ptbos02/728.jpg)
+![](https://i.ormos.uk/d0/c1/d0c18ef363067c72fc67e5d57721413c90f34041a32e1cd4daf457b39529bc9b.jpg)
 
 Okay, okay, we all know their names, but really, this may be the story of the tournament. 20/20, a.k.a. Elijah Pollock, Dave Rood and Steve Wolfman, came out of nowhere to finish second in Boston, toppling what I think is a pretty solid team in the semis, much the same way they did in the Swiss until they offered us a draw while sitting on victory's doorstep with the realization the draw put them into Sunday.
 

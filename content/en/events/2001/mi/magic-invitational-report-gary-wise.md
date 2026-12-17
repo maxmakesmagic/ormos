@@ -219,7 +219,7 @@ It’s a tough life, this Pro Tour thing. You get invited to all the tournaments
 
 Seattle was my fourth Invitational and after more than five years of Pro Tour travel, it almost didn’t come about. Even before I found out I would be rejected at the English border, the notion of traveling 10,000 miles for a no-profit tournament wasn’t the most exciting one. Think about it: I travel every three weeks or so. Gone are the days where I cling to the window watching take off. Those days have been replaced by the reading of whatever book I happen to be perusing until an off-handed appraisal of the cabin suggests we’re off the ground. Traveling is no longer a vacation for me. Vacation is when I’m at home. Woe is me.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPFLO00/176.jpg"><br><i>Kai in absentia</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8d/0a/8d0a422d72437c7eb716f2e7f4d4318ddd0ec1a8b954e81ec75fb1541a7e3418.jpg"><br><i>Kai in absentia</i></td></tr></tbody></table>
 
 In addition to the rigors of travel, there were other negatives. My constant Invitational travel companion Kai Budde wouldn’t be attending, for one. Kai and I had made a habit of heading to the more exotic Invitational locations about five days ahead of time every year for a little practice, a little gaming and a lot of good times. Throw in the fact that having my picture on a card means a lot less to me than it does to most of my competitors and you had a trip, now shortened to the length of the Invitational festivities, that wasn’t looking too exciting.
 
@@ -233,7 +233,7 @@ Slowly, I started bumping into assorted staff, going out to the famous mana pool
 
 Everyone else but Tomi Walamies showed up over the next few hours and drafts were plentiful, especially when WotC started supplying the product, courtesy of Mark Rosewater. The days and nights turned mostly into a drafting blur but, needless to say, I learned a lot from drafting with fifteen of the world’s finest. At some point, we took a break for WotC-funded meals, where this non-drinker wasn’t hindered by either the two drink maximum or any angst against those trying to stretch it, thanks to the grandiose performance put on by Matt Vienneau in 2001. By the way, I’m partly responsible for Matt’s showing, as he, Rosewater (who also doesn’t drink), Dave Price and I shared tables for both of last year’s wine tastings, with Mark and I feeding our ‘dates’. Needless to say, Dave is a far more tranquil lush than my Canadian counterpart.
 
-![](http://www.wizards.com/sideboard/images/mi02/980.jpg)
+![](https://i.ormos.uk/e8/74/e874d784b99fe448cb1185f802a22c77ad215359a98889e5786dcfb2d66c7501.jpg)
 
 Eventually, my roommate Eivind Nitter showed up and joined the drafting festivities. Eivind is one of those lovable, somewhat spacey guys that are always good for a few laughs and a few more good times and he didn’t disappoint. During our first draft, he leaned over, showed me a Boneknitter, covers the “Bonek” with his thumb and chortles “heh… heh… Nitter… hehe”. To this day, I can’t look at the card without having to stifle a laugh. 
 

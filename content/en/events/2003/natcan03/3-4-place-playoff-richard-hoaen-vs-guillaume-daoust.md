@@ -92,7 +92,7 @@ As the players shuffled for this match that would determine the final roster spo
 
 Guillaume was philosophical about it, "I was lucky all weekend."
 
-![](http://www.wizards.com/sideboard/images/natcan03/a892.jpg)
+![](https://i.ormos.uk/3c/8f/3c8f4a1fa95926d93244bae0301ecffca5e7adb143c416f60b3b2593ab2c2728.jpg)
 
 Rich took a moment to reflect and nodded, "I don't think anyone can beat me in the luck department this weekend—the whole drop and undrop fiasco!"
 
@@ -128,7 +128,7 @@ Rich cast Deep Analysis and flashed it back but he seemed to have nothing. Guill
 
 "Not yet."
 
-![](http://www.wizards.com/sideboard/images/natcan03/a893.jpg)
+![](https://i.ormos.uk/97/28/972803d782abd2526eedf3fd98304b1c6dda6b0c2cf1d9a4336548d4453d3942.jpg)
 
 Slowly but surely, Guillaume began to whittle away Rich's hand while performing stupid Gladiator tricks during his upkeep. When Guillaume played Mirari, Rich knew it was time to make his move. "Cast Upheaval floating a blue and a black." As they picked everything up, Head Judge Marc Hernandez went adjust the game totals in the feature match area. Rich stopped him, "No, no. Not yet." He played and Island and cast Engineered Plague naming zombies. This got almost as big a laugh as the six land Persecute.
 
@@ -146,7 +146,7 @@ Rich – 2 Guillaume – 0
 
 Guillaume was faced with another hand of six lands and a spell—this time it was a Smother. He kept it and drew into a third turn Nantuko Shade that was countered. Rich had no early plays and Guillaume seemed startled when his Diabolic Tutor resolved for a Mind Sludge. He ripped a Cabal Therapy to force it through. He took away Rich's only Counterspell and Mind Sludge took care of everything else.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a894.jpg)
+![](https://i.ormos.uk/c9/93/c99375a38dc65e3428c7d8600bfb82c61bf13ade7ab600c09f35d669f4545a4e.jpg)
 
 One of the cards Rich lost was Deep Analysis and he began to recoup his lost cards. When Guillaume attempted another Tutor on the next turn it was countered. A fresh Deep Analysis found Rich four more cards and a Duress, which revealed a hand of Innocent Blood and Smother—he took the Smother. 
 

@@ -73,7 +73,7 @@ Shvartsman powered through his deck, cycling two Spark Sprays and a Forgotten Ca
 
 “Yeah, right off the top, baby!” – Alex Shvartsman
 
-![](https://www.wizards.com/sideboard/images/gpdet03/a912.jpg)
+![](https://i.ormos.uk/1d/de/1dde12d0cf6017595c6aefe0ca6405e02a66a768420f782d8df87dce689e5799.jpg)
 
 Maher played a mountain and a Lightning Rift. Shvartsman crippled him further with Lay Waste while Maher cycled Renewed Faith, then started the beats with Thoughtbound Primoc. Maher played a third land and a second Rift. Shvartsman had a Temple of the Flase God to bring in Rorix.
 

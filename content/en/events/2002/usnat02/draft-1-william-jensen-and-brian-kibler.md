@@ -53,7 +53,7 @@ archive_source:
   sha256: 2ba0bcb21a72c1e8a297c700c5335705a38606fe46bd64f8f7f978a8b4acffd9
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/usnat02/a897.jpg)Last night, after seeing that they might be at the same pod, Billy Jensen and Brian Kibler discussed their preferences in *Odyssey*-*Torment*-Judgment, and the discussion paid off 'I know Billy likes to draft white' said Kibler, sitting behind Jensen in the pod 'So I guess that means I'm going for green'
+![](https://i.ormos.uk/7e/ba/7eba61ea8b29772285888b4553b7fe119bdc6c501d5597cec268ae66cd010fff.jpg)Last night, after seeing that they might be at the same pod, Billy Jensen and Brian Kibler discussed their preferences in *Odyssey*-*Torment*-Judgment, and the discussion paid off 'I know Billy likes to draft white' said Kibler, sitting behind Jensen in the pod 'So I guess that means I'm going for green'
 
 Kibler opened a bomb of a booster, with Overrun, Mystic Enforcer and Psychatog, taking the Overrun in light of Billy's likelihood of going white, while Jensen agonized over his pick, eventually settling on Ember Beast over Flame Burst and Ivy Elemental. He'd stated before the draft that he didn't want to draft green, and this pick backed this claim. Jensen then took Embolden over Aven Fisher with his second pick, while the Elemental went into Kibler's deck.
 

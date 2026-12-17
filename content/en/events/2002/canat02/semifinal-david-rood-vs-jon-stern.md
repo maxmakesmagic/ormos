@@ -77,7 +77,7 @@ render_recovery:
 ---
 One of these two players is rude, and the other is stern. Get it?
 
-![](http://www.wizards.com/sideboard/images/canat02/a879.jpg)
+![](https://i.ormos.uk/45/c6/45c6812c427d32ffa5f4d20b8617f1d0ce1e1b0bc897f42e882d81cae4a89056.jpg)
 
 Both of these players are from Quebec (Stern is not from PEI as his name card indicates), and draft together regularly. Now they must face one another in a red/green mirror to see who gets the sure-fire seat on the National team, and who'll have to earn it in the 3rd/4th playoff.
 
@@ -108,7 +108,7 @@ But there was no Shivan Wurm to be found. All Stern could cast was a Lavamancer.
 
 Rood 2 – Stern 0
 
-![](http://www.wizards.com/sideboard/images/canat02/a880.jpg)
+![](https://i.ormos.uk/1a/e2/1ae21f8f2e349c5408edcfa13ab03ab7d345a17c2b9e1a092d36b74b3521606c.jpg)
 
 Game 3 started out similarly – Bird/Call for Stern, and turn-2 Mongrel (the four hundredth game in a row) for Rood. Then Stern dropped the big hitter, Gorilla Warrior, um, I mean, Spellbane Centaur.
 
@@ -140,7 +140,7 @@ Had Rood made the right play with his Mongrel and Lavamncer, he would have been 
 
 Rood 2 – Stern 2
 
-![](http://www.wizards.com/sideboard/images/canat02/a881.jpg)
+![](https://i.ormos.uk/43/55/4355dc680cd3ded35c222c3b4d51037d2fb2eb108c218ab6faa8f64e52cba800.jpg)
 
 Rood had enough of Shivan Wurm and sided the four bridges back in for the final game.
 

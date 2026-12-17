@@ -53,7 +53,7 @@ archive_source:
   sha256: be773ea0ced03168441ecb2a8589d99a38d1f3ba64168e15bdb1f7c700cd134a
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/natjp03/a970.jpg)
+![](https://i.ormos.uk/e5/a2/e5a275e21512468157df05985dcb53c3f4f60ebf41899c7162cd10a119c59c0f.jpg)
 
 Katsuhiro Mori is one of Japan’s most well known players, especially due to his playstyle. Mori will often take only a few seconds per turn, at a blinding speed that mesmerizes both opponents and spectators. However, he’s much more than a flashy player. The former Rookie of the Year has had a great deal of success, including a ninth place finish at Worlds in 2001, and a recent Masters victory at Venice with his PS2 team. Mori’s success has continued this weekend, as he finished yesterday with a 5-1 record. With a good solid performance today, “Morikatsu” will play tomorrow for a chance to be on the Japanese National Team at Worlds- an honor he has yet to achieve in his career.
 

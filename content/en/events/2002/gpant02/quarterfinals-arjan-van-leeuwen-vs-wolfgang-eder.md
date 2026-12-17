@@ -53,7 +53,7 @@ archive_source:
   sha256: 292845f00d0131b27c383e019a4d003496c877d8448e0ce4f66da53db990ab88
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a856.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Arjan van Leeuwen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/27/36/27364861755c2aa3e1875902568056583baf7aef8cefbb378b350f4c8a4d61f8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Arjan van Leeuwen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This quarterfinal pits two fairly unknown players against each other. Arjan is famous amongst his Dutch peers for his amazing ability to come in second at Pro Tour Qualifiers and he´s been to a couple of Pro Tours as well. Wolfgang is known for making top 8 at the last two European Championships and his innovative deck-building.
 
@@ -73,7 +73,7 @@ Game 1 to Wolgang Eder.
 
 Game 2 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a855.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wolfgang Eder</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/94/ee/94ee01b793aa84ef1cab165d423e48f092680129bca2522812f3c3134cf63b6f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wolfgang Eder</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Eder was the aggressive player this time as he came out strong with a Patrol Hound and a Mystic Visionary. His start didn't do much good though as Arjan played a Pilgrim of Virtue and a Treetop Sentinel to stop the beatdown. Eder tried to push some more damage through with a Spirit Flare but a Hydromorph Guardian from Arjan put an end to that too. It looked like this game would be decided on card advantage once again.
 

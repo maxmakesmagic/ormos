@@ -112,7 +112,7 @@ Game 2 was not close. Eivind kept a hand of 5 land, Firebolt, and Rites of Initi
 
 Nitter 1 – Talim 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a696.jpg)
+![](https://i.ormos.uk/0d/98/0d986bbcd51ec14a0658382c1ef7b1a6bd190537d84f4420d6f8934d17e178ca.jpg)
 
 Eivind's poor luck continued into the start of game 3; he had to mulligan a 0-land draw. Talim started quickly with a turn-1 Rootwalla, a Firebolt for Eivind's Krosan Avenger, then a Spark Mage.
 
@@ -128,7 +128,7 @@ Talim had the Rites in hand and claimed he would have won on the next turn, but 
 
 Nitter 2 – Talim 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a701.jpg)
+![](https://i.ormos.uk/be/f4/bef4e52661316f7c51e4627a7780ac8541eaae4eded0d970cd5e54b3f48dd4b9.jpg)
 
 This was best-of-five, so there was still more Magic to be played. Nitter sided in two Nantuko Calmers for a Cartographer and a Krosan Archer; he was clearly getting tired of dealing with Talim's Squirrel Nest.
 

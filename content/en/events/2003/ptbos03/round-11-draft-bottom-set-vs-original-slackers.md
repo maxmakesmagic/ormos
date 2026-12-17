@@ -174,7 +174,7 @@ render_recovery:
 ---
 The final round of the Swiss, and the Nordics from Original Slackers are facing down Bottom Set--or Bob Maher, Neil Reeves, and Dave Williams, as most people know them. Maher and Reeves are looking for a repeat Top 4, while their former teammate Gary Wise was battling it out at the other feature match table. 
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a828.jpg) **Bottom Set:**  
+![](https://i.ormos.uk/12/fa/12facdb7fda4ca7a2f28e06d02b0152536a53140df1f76bd9c215d387944ab89.jpg) **Bottom Set:**  
  A: Bob Maher  
  B: Neil Reeves  
  C: Dave Williams
@@ -202,7 +202,7 @@ Williams opened a Daru Stinger in his next pack and a flurry of hand signals mad
 
 The *Scourge* booster Reeves opened, however, was packed with goodies. A Putrid Raptor for him and a Daru Warchief for Williams made nice additions to their decks, but they had to ship an Accelerated Mutation to Maher's opponent Crnobori, a Clutch of the Undead to Smith and an Aven Farseer to Osterberg. Maher picked up a wheel of Temple of the False God and Shoreline Ranger, and had to send a Carrion Feeder back to Smith. Williams opened up the next *Scourge* booster and took a Zombie Cutthroat from there as there were no better white or blue cards. Crnobori received a Dragon Mage as a solid win condition, and Smith picked up a Frozen Solid. Extra Arms made it to Osterberg's deck, and Maher wheeled a Titanic Bulvox and Riptide Survivor. Goblin Brigand made it to Reeves, and that went straight into the main deck.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a829.jpg)
+![](https://i.ormos.uk/5d/30/5d300497ceb1f6238a9a9f45e79ba931d3e599b21f1cb9a2bfce5a9411740869.jpg)
 
 Original Slacker's first *Scourge* pack had some powerful cards for them. A Carbonize for Crnobori, Zombie Cutthroat for Smith and Dawn Elemental for Osterberg. Maher received an Aphetto Runecaster from the pack, while Reeves picked up another Goblin Brigand along with Death's Head Buzzard. Williams received a Frozen Solid from there, giving him a way to deal with the Elemental should it ever attack. Smith opened up the next booster, and the cards were divided rather quickly. A Rush of Knowledge for the blue-black mage, and an Eternal Dragon for the white-red mage that had the Lightning Rift. After that it was time for Bottom Set to salvage whatever there was left in the pack. Alpha Status made it to Maher, Lingering Death to Reeves, and Zealous Inquisitor to Williams.
 

@@ -99,7 +99,7 @@ Mark opened with a Leonin Scimitar, following with a Bonesplitter. No player rea
 
 Lee opens to the red zone with the new Uktabi Orangutan (Viridian Shaman, which destroyed the Bonesplitter) and picks up a couple of cards with a Thoughtcast (for 4 mana).
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/991.jpg)
+![](https://i.ormos.uk/7e/03/7e03c03d48e114334494efc26102ef9a42af904909237827d61f23c01fdac43e.jpg)
 
 Mark was finally able to defend with the Goblin War Wagon - Which was trumped by Lee's Fangren Hunter.
 
@@ -131,7 +131,7 @@ Lee dropped more big guns, with the MVP of game #1, the Fangren Hunter, but Mark
 
 More land came for Lee, but so did a Soldier Replica and a Gold Myr. The War Wagon was shattered as the Duskworker went in for another 3, this time being pumped putting Mark down to 14.
 
-![](https://www.wizards.com/sideboard/images/gpsyd03/990.jpg)
+![](https://i.ormos.uk/1e/80/1e806c6d72710ed635f0fcd9633d59d7048df1bc0560b41e45e6b457d58f9a4a.jpg)
 
 Had Lee drawn too much land? Obviously not, as he was able to play both the Quicksilver Elemental and a Loxodon Warhammer.
 

@@ -76,7 +76,7 @@ render_recovery:
   - Grotesque Hybrid
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/gpcle02/a954.jpg)
+![](https://i.ormos.uk/af/ab/afab70ccbcf40215e1df47a0d4887bc238d26c9f252d1c8071bb19ad40340558.jpg)
 
 Eugene Harvey showed up for the match as I was sitting down getting ready to cover the match. Suddenly a kid showed up.
 
@@ -106,7 +106,7 @@ Eugene had a slow and deliberate play style with this deck. He went to work on t
 
 Harvey 1, Froehlich 0
 
-![](http://www.wizards.com/sideboard/images/gpcle02/a950.jpg)
+![](https://i.ormos.uk/f3/71/f3717b0a8735d0ce28c94da7a46dd724757e781982d6b42abc25e53acc95b140.jpg)
 
 The next game Froehlich made the first play with a turn two Standstill. This did not seem to bother Harvey. He played a Krosan Verge on turns 2 and 3 and didn't miss a land drop to have 7 lands at the end of his fifth turn. He then broke the Standstill with a Flash of Insight. On his turn he played a Mirari's Wake and played a Living Wish for a Skyshroud Expanse because he was low on blue mana. On his next turn he played a Compulsion, activated it twice, played a Deep Analysis and dropped a Hollistic Wisdom. All was for not on the next turn though when Eric forced an Upheaval through Eugene's Syncopate.
 

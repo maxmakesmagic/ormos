@@ -72,7 +72,7 @@ render_recovery:
   - Patron of the Wild
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/gpsin03/a945.jpg)
+![](https://i.ormos.uk/b9/76/b976e276cd5bcc79dad0d30fd90f9dc6acccf4fa75eba959c9585c4c229a58d5.jpg)
 
 Its round eleven and both players are really outside shots for the Top 8. Having left their run so late it's only the winner of the pod, and he alone, who will stand a chance to make it. Even though this is the case the two are still a live match, playing off for places, and of course he who finishes higher makes more money! A dice roll decided that Ng would play first and the two players dealt out their opening hands.
 
@@ -87,13 +87,13 @@ Nadebaum leads 1-0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a944.jpg)
+![](https://i.ormos.uk/e7/dd/e7dd9f622b111a51833e48cd61a334fca014db5f7ca562446eec627e4d7c8716.jpg)
 
 Ng choose to play first again in game 2 and kicked things off with a turn two Wirewood Elf. He sent it into the red zone on the next turn, rather than use it to accelerate to 4 mana, and cast a morph. Nadebaum dropped a morph of his own and Ng played down a Channeler, missing his 4th land drop, but with mana elves like these who needs land!? Nadebaum dropped a bomb in Krosan Vorine, threatening to put a stop to the mana games on his next attack step. 
 
 Like a pro Ng ripped a swamp off the top, sending his morph into the red zone on its own, and making Nadebaum think twice about playing around with his mana base. When Nadebaum declined to block, Ng thought for a long while before allowing him to just take the damage. He then dropped a Wirewood Herald and tapped out to drop down a Glowering Rogon flashing a Krosan Tusker to amplify it. 
 
-![](http://www.wizards.com/sideboard/images/gpsin03/a943.jpg)
+![](https://i.ormos.uk/7a/d4/7ad40c1784ceccaa24153f8624d3a86e81d2562a36f40090bb9d3664eccba0e6.jpg)
 
 Nadebaum provoked the morph and flipped over the morph of his own, a Daru Healer to keep the Vorine alive. Ng once again tapped all his mana again, slamming down the Tusker that he had flashed the turn before and set the Rogon and the Herald into the zone dealing 6 damage. Pacifism on the Tusker stopped it dead in its tracks, and during the attack phase Nadebaum provoked the Rogon, flipping over Patron of the Wild to give his Vorine giant growth and then kept it alive with his Healer. 
 

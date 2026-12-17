@@ -96,7 +96,7 @@ render_recovery:
   - Arrogant Wurm
   occurrences: 46
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a918.jpg)
+![](https://i.ormos.uk/a9/ed/a9ed0db6d6c74619089aa224252ada4f73e9b42b29092de80f0bfb977d353c9f.jpg)
 
 Advancing to day 2 requires a 4-2 record at this event, and both of the illustrious teams decided to pick up their two losses early just to make things interesting, and are now playing for their lives.
 
@@ -108,7 +108,7 @@ The middle match was over the quickest. Kibler's deck was not at all built to ha
 
 Things went poorly for Kibler when Kamiel Syncopated his turn-3 Cephalid Looter. Kamiel then untapped and played a Think Tank, sort of a poor man's Looter, but card filtering nonetheless. The filtering made all the difference; as the game progressed, Kamiel had out three fliers and a Gifted Shieldmage Advocate to Kibler's random ground creatures. Kibler fell quickly.
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a920.jpg)
+![](https://i.ormos.uk/8d/22/8d22521cbb8a6183bb0a78cb7eed318d282de22cc9a03330d6ef849df0551411.jpg)
 
 Kibler had a good defensive opening in the second game, with a Kirtar's Desire for Kamiel's Dreamwinder, a Syncopate for his Aven Cloudchaser, and a Fervent Denial (from the sideboard) for his Skywing Aven. But when it came time to put out his own creatures, he had nothing left. Kamiel eventually drew a couple little guys, two Psionic Gifts, and a Battle Screech, and Kibler was left holding a bunch of tricks like Embolden and Aven Warcraft. It wasn't even close.
 
@@ -132,7 +132,7 @@ Back in the black/blue match, Froehlich started off with a bomb – Possessed Av
 
 Froehlich 1 – Ho 1
 
-![](http://www.wizards.com/sideboard/images/ptbos02/a919.jpg)
+![](https://i.ormos.uk/1f/56/1f5660edc7207206621048679a23689157f86f3b3d86e4f920cba3e05f7318d0.jpg)
 
 Game 2 in the red green match came down to one player drawing good cards and the other not. Rubin put out a Krosan Archer, Brawn, and a Dwarven Strike Force and got a free one-for-zero when Noah bluffed and attacked with a Nantuko Tracer into the Archer and didn't have a combat trick to back it up.
 

@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/MI01/791.jpg)
+![](https://i.ormos.uk/c9/e4/c9e45377c36aea306123aaf59400909c14a487584324ce383e947809ebc4b88a.jpg)
 
 The **Magic** Invitational in Cape Town this year was my fifth one. That puts me in some poor company - only Mike Long has as many invites. On the upside, however, it does put me in a unique position to compare this year's tournaments to the Invitationals of the past. I'll be sizing things up tourney by tourney, pointing out where this year's event surpassed others, and where it fell short.
 
@@ -55,7 +55,7 @@ Before I really get going, I'd like to thank everyone who once again voted for m
 
 ### Hong Kong: 1997
 
-![](http://www.wizards.com/sideboard/images/MI01/973.jpg)
+![](https://i.ormos.uk/6d/32/6d324aaf6df48699b3db407b788b640b9acc9bd3e4a9c738dba9e83530913282.jpg)
 
 This was clearly a pretty crappy tournament. I was not even invited. I'm not even sure that I'm unhappy about that. A week of hanging out with the likes of Hammer, Mike Loconto and Amiel Feldman doesn't exactly appeal to me. Scott Johns is the only link between Hong Kong and Cape Town, so you'll have to ask him if you want an in-depth comparison. Cape Town definitely wins on the food end. Thursday night, we had a fairly amazing meal of African cuisine that featured a wide array of vegetarian dishes (myself, Dave Price, and Scott Richards are vegetarians, for more info see [www.goveg.com](https://web.archive.org/web/20050201004925/http://www.wizards.com/leaving.asp?url=http://www.goveg.com&origin=sideboard_mi_2001pikula)) and some serious booty shaking by Tsuyoshi Fujita. I've never seen a gamer move that quickly. I'm told the food was absolutely horrendous in Hong Kong, but the tourney was in a restaurant and you could actually have food delivered straight to your match. 
 
@@ -75,7 +75,7 @@ This was a great tournament, and not only because I won it. Cool city, nice hote
 
 ### Sydney: 2000
 
-<table><tbody><tr><td><img src="http://www.wizards.com/Sideboard/images/prawn.jpg"><br><i>Does South Africa suffer from a lack of prawns?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/56/6c/566c6472a7541ab8b7fb697d6700e089d48bfa2a45ce6f2de8388ae12d970e9c.jpg"><br><i>Does South Africa suffer from a lack of prawns?</i></td></tr></tbody></table>
 
 Holy Ben Seck! I would say that the one thing that prevents Cape Town from having any hope of matching up to Sydney is a lack of Ben Seck, but I'd be lying because Ben Seck was actually there. I can't think of a bad thing to say about Sydney. In fact, if you might just want to read my [report from last year](https://web.archive.org/web/20050201004925/http://www.wizards.com/sideboard/article.asp?x=sb20010108a). It's much funnier that this one.
 
@@ -89,7 +89,7 @@ We played some **Magic** this year. I did okay. If Kai hadn't won, I might have 
  2. Rather than vomit near this woman, he actually vomited onto her.  
  3. Despite it costing only a small fee, a crew of topless women did not staff our boat tour.  
  4. The bartenders on the boats were nice to look at, regardless of their tops.  
-![](http://www.wizards.com/sideboard/images/MI00/996.jpg)5. Mark Rosewater did not wear this hat:  
+![](https://i.ormos.uk/fb/c7/fbc72983c1e7d29058657de57a0158ec2ccf41d5dc84f09d5463ce4185d08000.jpg)5. Mark Rosewater did not wear this hat:  
  6. Kamiel stole six hours of my life.  
  7. I did not see a single prawn all week.  
  8. The bartender at the casino had trouble making change for $2 USD.  

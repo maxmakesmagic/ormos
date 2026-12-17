@@ -76,7 +76,7 @@ render_recovery:
   - Loxodon Warhammer
   occurrences: 22
 ---
-![](https://www.wizards.com/sideboard/images/gplyo03/930.jpg)
+![](https://i.ormos.uk/32/3e/323e09913192586b39c412972169b848c62026a5d4240b970d7ce2de4ca2ec72.jpg)
 
 It's just getting to nine and this is the only the start of round seven. Surviving to day two will take endurance as well as luck and skill. French pro Franck Canu was fought to a draw in the last round while his opponent, the relatively unknown Damien Lacroix is on a precarious 5-1. With only one bye another loss will probably put Lacroix out of the tournament.
 
@@ -86,7 +86,7 @@ Lacroix won the coin toss and chose to make Canu go first. He got what he hoped 
 
 With five mane available Canu dropped a Skyhunter Cub and another piece of equipment - a Mask of Memory. Lacroix smashed with the Ascetic and added an Enforcer.
 
-![](https://www.wizards.com/sideboard/images/gplyo03/931.jpg)
+![](https://i.ormos.uk/d6/1b/d61b75f889be6cd6c5e1c5abbb0f33750658c3b0102ff0f6fe964af8d6a3f4c7.jpg)
 
 Canu tried to equib his cub, but Lacroix had an Aether Spellbomb sitting around for that eventuality and used it to effectively time walk his opponent. Lacroix started to seize control of the game, swinging for seven and then bringing out Tel-Jilad Archers to hold the fort.
 
@@ -102,7 +102,7 @@ Canu 1-0 Lacroix
 
 Lacroix chose to go first this time. In a surprise move mountains and swamps started hitting the table rather than the forests and plains of last game. Otherwise it was relatively unchanged as both players found Myrs. Unfortunately Lacroix didn't have anything to ramp up to and got smashed by a Vulshok Berserker.
 
-![](https://www.wizards.com/sideboard/images/gplyo03/932.jpg) Mask of Memory exacerbated the situation as Lacroix dropped some fatties to try and rescue the situation. Bonesplitter made the Berserker trade with an Enforcer and Canu turned the screw as he summoned a scary Loxodon Punisher.
+![](https://i.ormos.uk/85/1f/851f4ccaa4f46005ca19a4d6aaac3cade75008e3e075a5b9882edaa4a52b96c3.jpg) Mask of Memory exacerbated the situation as Lacroix dropped some fatties to try and rescue the situation. Bonesplitter made the Berserker trade with an Enforcer and Canu turned the screw as he summoned a scary Loxodon Punisher.
 
 Then Canu made a horrible blunder. He equipped the Punisher with a Bonesplitter and sent it straight into Lacroix's freshly summoned Rustmouth Ogre. Canu had the Mask on the table and a Warhammer in hand but sent the Punisher in first. He could only shake his head as he put the Punisher into the bin.
 

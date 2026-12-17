@@ -121,7 +121,7 @@ render_recovery:
   - Words of Wind
   occurrences: 88
 ---
-![](http://www.wizards.com/sideboard/images/gpphi02/a925.jpg)
+![](https://i.ormos.uk/2d/4e/2d4e80d98a465c6abf70e91daabbd3bc4b252c0c3598e3d00d660fb4bdf5a3ad.jpg)
 
 Pittsburgh's Nick Eisel, known in Magic Online as #1 rated "ThatsGameBoys," ran the table in sealed deck yesterday, ending up as the top seed going into today's draft rounds. And what does he get for his troubles? The "Pro Tour Squeeze": a seat between GP Copenhagen champ Bob Maher and feared drafter William "Baby Huey" Jensen.
 
@@ -149,7 +149,7 @@ The rest of his picks from the second batch of packs were white and blue, includ
 
 Huey felt the need to be vindictive, and snatched a Whipcorder from Eisel out of spite in pack 18. But when he opened Wirewood Savage and Aven Brigadier two packs later, he had to give Nick the big flier, as the Savage is too important in red/green. In the next pack, Eisel's best in-color choice was Glory Seeker, but he balked on the bear and took Solar Blast, much to the chagrin of Maher. The rest of his picks were all blue and white, and it looked like he had to be three colors.
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a922.jpg)
+![](https://i.ormos.uk/56/e3/56e313a27e28e6d18c98a14e3d7df4bae34bd74520289b8558ebda788bb7299a.jpg)
 
 After the draft, Eisel defended most of his choices. The True Believer was the right pick over the Daunting Defender, he said, because you need a curve. As for Slice and Dice? "I don't believe in playing the format without removal. I just won't do it; you lose to too many dumb things. So I had to take it." The Archon pick, however, was undefendable. "I'm angry about one," Eisel lamented.
 

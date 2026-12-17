@@ -53,7 +53,7 @@ archive_source:
   sha256: 489f30ba54a6744e6ce73a93a86b2f6707ba3e5e1b7f7f4d514095851a00f92a
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a826.jpg)
+![](https://i.ormos.uk/0b/84/0b84e9d89c9b0d84722533d249d5807e4b7be538ed73d0ae1a7d7fa9c2f6e61d.jpg)
 
 Victor has the home court advantage today, and is certainly the crowd favourite being the only Dutch in the Top 8. This is his first under the blazing lights of the cameras. Across the table he is facing a veteran of the center stage. Svend Geertsen knows all about the big spotlights, having played in a Worlds Top 8 while still in his early teens.
 
@@ -129,7 +129,7 @@ Victor 2-0 Svend.
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/euro02/a823.jpg)
+![](https://i.ormos.uk/8e/b6/8eb6497ab2250861c69ad400cecb6b65767000ae46b6409c601ad188bef94a39.jpg)
 
 The Danish now had his back against the wall, needing to win the three next games to win this quarterfinals. The Dutch were a very loud supporting crowd now further incensed by Gary Wise. Despite being up 2-0 Victor was visibly shaking as he pour himself a second glass of water.
 

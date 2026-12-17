@@ -138,7 +138,7 @@ Although somewhat in the shadow of the Jon vs. Kai match on the other table, thi
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a660.jpg)
+![](https://i.ormos.uk/b8/17/b81703cbd510cb199114fc1eab869f0742fd21f4dc1d777fbd917cf1b4a3575e.jpg)
 
 Stern was the first to summon a creature though—Festering Goblin. Herzog made a Leery Fogbeast and must've been happy to see Stern's third turn go by without him playing a morph. Herzog made a Symbiotic Elf and a Barkhide Mauler on his next turns. In the meanwhile Stern took it to the air with a Screeching Buzzard and he still had a Dive Bomber and Aphetto Vulture in his hand. His attempt to stop Herzog's beatings a bit, a Daunting Defender, looked rather puny compared to the Kamahl, Fist of Krosa Herzog summoned on his turn. The Buzzard came in once again and Stern made a True Believer and Dive Bomber. Herzog charged with his Symbiotic Elf and Mauler. True Believer threw itself in front of the Symbiotic Elf. One Overrun later and the True Believer was dead—and Stern was on 9 life. 
 
@@ -148,7 +148,7 @@ Herzog 1 – Stern 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a659.jpg)
+![](https://i.ormos.uk/ab/0e/ab0efbcfbbd65cb5f9083a34677dffb83094a65f9baaa4aee774bc52c8a58b50.jpg)
 
 Again the first play of the game was a Festering Goblin by Stern, but it didn't survive its first attack due to a Vitality Charm. Stern started making his air force again with his Gustcloak Harrier and Screeching Buzzard. Herzog had to play a cycle land on his third turn, and then cycled a Krosan Tusker on his fourth turn, leaving him. Herzog's fifth turn Spitting Gourna was targeted by Oblation and Stern served for 6 – the two fliers and a morph he had summoned last turn. The Norwegian cycles a Dirge of the Dead and plays out a Screeching Buzzard of his own. Stern's forces hit the Red Zone again and the two Buzzards traded. Aven Soulgazer made its first appearance and that supplied Stern with enough flying power to seal this game.
 
@@ -162,7 +162,7 @@ Herzog 2 – Stern 1
 
 ### Game 4
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a657.jpg)
+![](https://i.ormos.uk/a2/39/a23988e049ec00e34a58d20579efa3ea646f05fed094bde7b651feb5ff7854e3.jpg)
 
 Stern's hand for this game was mediocre at best, containing 5 Plains, a Swamp and a Dive Bomber, but Herzog had to trade in his hand. His next hand was good enough apparently, as he played out his Elvish Warrior on his second turn. Stern summons a Gustcloak Harrier, the Dive Bomber and morphs his Whipcorder on his 3rd through 5th turn. Elven Riders made its first appearance on Herzog's fifth turn, after he added a Disciple of Malice to his side of the board. Stern morphed his Haunted Cadaver and tapped down Herzog's Elven Riders. While the beatings in the air still went unstopped, Herzog put on the pressure by summoning Kamahl, Fist of Krosa. Stern slumped in his chair a bit and summoned a Festering Goblin. With life totals at 10 and 12 respectively it was time for some math – in the end Stern's two fliers hit the Red Zone to bring the Norwegian down to 6. Herzog did have a seventh land, screwing up Stern's math ad Herzog's Kamahl was tapped by the Whipcorder so he turned one of his lands into a 1/1 creature and Overrunned (Overran?), taking the game and the slot in the finals, where he will have to face one of the two best players Magic has ever seen.
 

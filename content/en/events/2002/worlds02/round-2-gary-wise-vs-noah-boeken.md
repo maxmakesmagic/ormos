@@ -106,7 +106,7 @@ render_recovery:
   - Unnatural Selection
   occurrences: 95
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a957.jpg)
+![](https://i.ormos.uk/4f/f7/4ff79511516c2ac81524c852d72c0c434e7468ad70f8e0977bffde48e1658db4.jpg)
 
 It could be said that England's Gary Wise has more personality than he knows what to do with. Outgoing and outspoken, his love of the game is matched only by his fierce competitiveness. That intensity combines with a talent that has given him strong finishes this season.
 
@@ -122,7 +122,7 @@ Boeken tapped three on his third turn for Fact or Fiction, not having played a l
 
 Wise smashed in and made an Arrogant Wurm. Flametongue took it down. Boeken had the mana left over for Psychatog. All Wise could manage was Merfolk Looter.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a958.jpg)
+![](https://i.ormos.uk/c4/ff/c4ff0c1d2219d7bd089798c33471eed1a491cea7a568c32c036c65b3e23dcec7.jpg)
 
 Boeken's next turn was brutal. The Flametongue walked in and traded with the Mongrel. Deep Analysis gassed him up twice, leaving just enough left over for Fire to wreck the Looter.
 
@@ -150,7 +150,7 @@ His stuck with his next six. Wise also frowned at his opening draw, five lands, 
 
 While Boeken dropped a pair of Urborg Volcanoes, Wise was getting busy with Basking Rootwalla and Aquamoeba. However, he didn't have a third land. He made a Mongrel and passed it back. Boeken, having found an island, was able to Repulse at end of turn. He then dropped Flametongue to dispatch the Mongrel.
 
-![](http://www.wizards.com/sideboard/images/worlds02/a959.jpg)
+![](https://i.ormos.uk/a9/60/a9609178a0707d0025b375b9579edb9aa27b95823c18110daa18a32de98f8efd.jpg)
 
 Wise tried Careful Study, but still didn't find lands, putting Looter and Wonder in the graveyard. Boeken brought out Familiar. Circular Logic stopped the Aquamoeba.
 
