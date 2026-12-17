@@ -8,8 +8,11 @@ published: '2021-09-09'
 column_slug: feature
 column: Feature
 authors:
-- slug: doug-beyer-and-ari-zirulnik-8a85ab39
-  name: Doug Beyer and Ari Zirulnik
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+display_byline: Doug Beyer and Ari Zirulnik
 detected_lang: en
 metadata_evidence:
   title:

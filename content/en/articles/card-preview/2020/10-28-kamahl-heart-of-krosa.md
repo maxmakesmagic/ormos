@@ -8,8 +8,11 @@ published: '2020-10-28'
 column_slug: card-preview
 column: Card Preview
 authors:
-- slug: ari-zirulnik-and-ethan-fleischer-8c671e1e
-  name: Ari Zirulnik and Ethan Fleischer
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: ethan-fleischer-9ff0be68
+  name: Ethan Fleischer
+display_byline: Ari Zirulnik and Ethan Fleischer
 detected_lang: en
 metadata_evidence:
   title:

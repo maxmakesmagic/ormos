@@ -8,8 +8,13 @@ published: '2013-02-15'
 column_slug: feature
 column: Feature
 authors:
-- slug: blake-rasmussen-nate-price-and-josh-bennett-53888626
-  name: Blake Rasmussen, Nate Price, and Josh Bennett
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
+- slug: nate-price-0a72a9e2
+  name: Nate Price
+- slug: joshbennett
+  name: Josh Bennett
+display_byline: Blake Rasmussen, Nate Price, and Josh Bennett
 detected_lang: en
 metadata_evidence:
   title:

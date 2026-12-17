@@ -8,8 +8,11 @@ published: '2013-02-16'
 column_slug: feature
 column: Feature
 authors:
-- slug: marshall-sutcliffe-and-brian-david-marshall-59779817
-  name: Marshall Sutcliffe and Brian David-Marshall
+- slug: marshall-sutcliffe-2971aa66
+  name: Marshall Sutcliffe
+- slug: briandavidmarshall
+  name: Brian David-Marshall
+display_byline: Marshall Sutcliffe and Brian David-Marshall
 detected_lang: en
 metadata_evidence:
   title:

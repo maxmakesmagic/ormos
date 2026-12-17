@@ -8,8 +8,11 @@ published: '2016-08-17'
 column_slug: magic-story
 column: Magic Story
 authors:
-- slug: shawn-main-and-mel-li-c2498093
-  name: Shawn Main and Mel Li
+- slug: shawn-main-ef65c5d3
+  name: Shawn Main
+- slug: mel-li-38cde99a
+  name: Mel Li
+display_byline: Shawn Main and Mel Li
 detected_lang: en
 metadata_evidence:
   title:

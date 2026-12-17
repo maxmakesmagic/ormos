@@ -8,8 +8,11 @@ published: '2007-11-12'
 column_slug: feature
 column: Feature
 authors:
-- slug: sheldon-menery-and-toby-elliott-dc1129b6
-  name: Sheldon Menery and Toby Elliott
+- slug: sheldonmenery
+  name: Sheldon Menery
+- slug: tobyelliott
+  name: Toby Elliott
+display_byline: Sheldon Menery and Toby Elliott
 detected_lang: en
 metadata_evidence:
   title:

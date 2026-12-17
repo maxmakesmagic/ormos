@@ -8,8 +8,11 @@ published: '2016-05-29'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: melissa-detora-and-jacob-van-lunen-5c9a301b
-  name: Melissa DeTora and Jacob Van Lunen
+- slug: melissa-detora-b431380a
+  name: Melissa DeTora
+- slug: jacobvanlunen
+  name: Jacob Van Lunen
+display_byline: Melissa DeTora and Jacob Van Lunen
 detected_lang: en
 metadata_evidence:
   column_correction:

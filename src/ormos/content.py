@@ -21,6 +21,8 @@ from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
 
 if TYPE_CHECKING:
+    from collections.abc import Iterator
+
     from .card_links import CardLinks
     from .flash import FlashItem, FlashReferences
 
@@ -288,6 +290,8 @@ class Document:
     display_title: str = ""
     source_urls: tuple[str, ...] = ()
     presentation_date: date | None = None
+    display_byline: str = ""
+    byline_prefix: str = "By"
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -330,6 +334,8 @@ class Document:
             if original_publication
             else None,
             display_title=display_title if display_title != title else "",
+            display_byline=str(metadata.get("display_byline") or ""),
+            byline_prefix=str(metadata.get("byline_prefix") or "By"),
             source_urls=tuple(
                 dict.fromkeys(
                     url
@@ -343,6 +349,28 @@ class Document:
             if presentation_date
             else None,
         )
+
+    @property
+    def byline(self) -> str:
+        """Keep the original wording when a joint credit names several authors."""
+        return self.display_byline or ", ".join(
+            person.credited_name for person in self.authors
+        )
+
+    def byline_parts(self) -> Iterator[tuple[str, str]]:
+        """Link names in credit order and leave the text between them intact."""
+        remaining = self.byline
+        for author in self.authors:
+            prefix, name, suffix = remaining.partition(author.credited_name)
+            if not name:
+                # A collective byline can omit names listed in the article itself.
+                continue
+            if prefix:
+                yield prefix, ""
+            yield name, author.slug
+            remaining = suffix
+        if remaining:
+            yield remaining, ""
 
     @property
     def rendered_title(self) -> Markup:
@@ -451,9 +479,7 @@ class ArticleSource:
         )
         description = self.description
         if not description and document.authors:
-            description = "By " + ", ".join(
-                person.credited_name for person in document.authors
-            )
+            description = f"{document.byline_prefix} {document.byline}"
         if body is None:
             body = render_body(self.markdown)
         body, extra = _place_flash(body, embeds)

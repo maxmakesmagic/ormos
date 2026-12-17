@@ -8,8 +8,12 @@ published: '2021-09-16'
 column_slug: feature
 column: Feature
 authors:
-- slug: ari-zirulnik-and-grace-fong-e072570f
-  name: Ari Zirulnik and Grace Fong
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
+display_byline: Ari Zirulnik and Grace Fong
 detected_lang: en
 metadata_evidence:
   title:

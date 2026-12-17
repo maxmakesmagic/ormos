@@ -8,8 +8,12 @@ published: '2017-08-09'
 column_slug: feature
 column: Feature
 authors:
-- slug: blake-rasmussen-and-alison-luhrs-4113abd4
-  name: Blake Rasmussen and Alison Luhrs
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
+- slug: alison-luhrs
+  name: Alison Lührs
+  byline: Alison Luhrs
+display_byline: Blake Rasmussen and Alison Luhrs
 detected_lang: en
 metadata_evidence:
   title:

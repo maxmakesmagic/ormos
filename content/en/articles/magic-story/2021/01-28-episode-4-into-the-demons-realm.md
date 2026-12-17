@@ -8,8 +8,11 @@ published: '2021-01-28'
 column_slug: magic-story
 column: Magic Story
 authors:
-- slug: roy-graham-with-contributions-from-jenna-helland-6e8799af
-  name: Roy Graham, with contributions from Jenna Helland
+- slug: roy-graham-77ddacee
+  name: Roy Graham
+- slug: jennahelland
+  name: Jenna Helland
+display_byline: Roy Graham, with contributions from Jenna Helland
 detected_lang: en
 metadata_evidence:
   title:

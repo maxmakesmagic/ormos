@@ -8,8 +8,11 @@ published: '2022-05-17'
 column_slug: feature
 column: Feature
 authors:
-- slug: adam-styborski-and-billie-kaplan-31cd8f34
-  name: Adam Styborski and Billie Kaplan
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
+- slug: billie-kaplan-e1334128
+  name: Billie Kaplan
+display_byline: Adam Styborski and Billie Kaplan
 detected_lang: en
 metadata_evidence:
   title:

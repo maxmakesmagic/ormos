@@ -8,8 +8,12 @@ published: '2021-05-27'
 column_slug: feature
 column: Feature
 authors:
-- slug: adam-styborski-and-clay-kroh-0eb1a5e0
-  name: Adam Styborski and Clay Kroh
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
+- slug: clayton-kroh-bb6a9cb0
+  name: Clayton Kroh
+  byline: Clay Kroh
+display_byline: Adam Styborski and Clay Kroh
 detected_lang: en
 metadata_evidence:
   title:

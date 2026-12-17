@@ -8,8 +8,11 @@ published: '2015-12-31'
 column_slug: magic-story
 column: Magic Story
 authors:
-- slug: kimberly-j-kreines-nik-davidson-0dd1b376
-  name: Kimberly J. Kreines & Nik Davidson
+- slug: kimberly-j-kreines-4fcbe5eb
+  name: Kimberly J. Kreines
+- slug: nikdavidson
+  name: Nik Davidson
+display_byline: Kimberly J. Kreines & Nik Davidson
 detected_lang: en
 metadata_evidence:
   title:

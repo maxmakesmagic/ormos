@@ -8,8 +8,11 @@ published: '2022-01-25'
 column_slug: feature
 column: Feature
 authors:
-- slug: ian-duke-and-jay-parker-43cae4b0
-  name: Ian Duke and Jay Parker
+- slug: ian-duke-4e99a22e
+  name: Ian Duke
+- slug: jay-parker-5e47c994
+  name: Jay Parker
+display_byline: Ian Duke and Jay Parker
 detected_lang: en
 metadata_evidence:
   title:

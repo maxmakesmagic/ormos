@@ -8,8 +8,11 @@ published: '2020-09-28'
 column_slug: feature
 column: Feature
 authors:
-- slug: scott-larabee-toby-elliott-5438c4a2
-  name: Scott Larabee & Toby Elliott
+- slug: scott-larabee-3338dd15
+  name: Scott Larabee
+- slug: tobyelliott
+  name: Toby Elliott
+display_byline: Scott Larabee & Toby Elliott
 detected_lang: en
 metadata_evidence:
   title:

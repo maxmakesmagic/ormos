@@ -8,8 +8,11 @@ published: '2022-09-20'
 column_slug: feature
 column: Feature
 authors:
-- slug: mike-turian-and-adam-styborski-63f68791
-  name: Mike Turian and Adam Styborski
+- slug: miketurian
+  name: Mike Turian
+- slug: adam-styborski-0fc03aad
+  name: Adam Styborski
+display_byline: Mike Turian and Adam Styborski
 detected_lang: en
 metadata_evidence:
   title:

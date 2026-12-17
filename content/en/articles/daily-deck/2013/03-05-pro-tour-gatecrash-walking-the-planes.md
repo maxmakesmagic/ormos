@@ -8,8 +8,11 @@ published: '2013-03-05'
 column_slug: daily-deck
 column: Daily Deck
 authors:
-- slug: nathan-holt-and-shawn-kornhauser-dd1de073
-  name: Nathan Holt and Shawn Kornhauser
+- slug: nathan-holt-d7fdc914
+  name: Nathan Holt
+- slug: shawn-kornhauser-deb96a85
+  name: Shawn Kornhauser
+display_byline: Nathan Holt and Shawn Kornhauser
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2017-06-07'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: lee-sharpe-and-chris-kiritz-0a569397
-  name: Lee Sharpe and Chris Kiritz
+- slug: lee-sharpe-29bdd696
+  name: Lee Sharpe
+- slug: chris-kiritz-55019ce1
+  name: Chris Kiritz
+display_byline: Lee Sharpe and Chris Kiritz
 detected_lang: en
 metadata_evidence:
   title:

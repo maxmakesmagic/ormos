@@ -7,10 +7,16 @@ title: Judgment Frequently Asked Questions
 published: '2003-05-21'
 column_slug: faq
 column: FAQ
-authors: []
+authors:
+- slug: paulbarclay
+  name: Paul Barclay
+- slug: david-delaney-28960bc1
+  name: David DeLaney
+- slug: jeff-jordan-68131a01
+  name: Jeff Jordan
+byline_prefix: Compiled by
+display_byline: Paul Barclay, David DeLaney, and Jeff Jordan
 detected_lang: en
-unresolved_authors:
-- Compiled by Paul Barclay, David DeLaney, and Jeff Jordan
 metadata_evidence:
   title:
     page_key: wizards.com/magic/aconly.asp?x=magic/faq/judgment,0

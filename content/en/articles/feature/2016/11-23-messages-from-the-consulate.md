@@ -8,8 +8,14 @@ published: '2016-11-23'
 column_slug: feature
 column: Feature
 authors:
-- slug: kimberly-j-kreines-alison-luhrs-and-chris-peeler-be77f9b5
-  name: Kimberly J. Kreines, Alison Luhrs, and Chris Peeler
+- slug: kimberly-j-kreines-4fcbe5eb
+  name: Kimberly J. Kreines
+- slug: alison-luhrs
+  name: Alison Lührs
+  byline: Alison Luhrs
+- slug: chris-peeler-78d65835
+  name: Chris Peeler
+display_byline: Kimberly J. Kreines, Alison Luhrs, and Chris Peeler
 detected_lang: en
 metadata_evidence:
   title:

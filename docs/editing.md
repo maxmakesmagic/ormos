@@ -6,6 +6,10 @@ The archive stores article and event pages as Markdown files in [`content/`](../
 
 List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
 
+For a joint credit, list each author separately in the original order. To keep wording such as “Blake Rasmussen and Alison Luhrs”, set `display_byline` on the article to that text. Ormos links each name it finds in the credit. If the original uses a label such as “Compiled by”, set `byline_prefix` to that label.
+
+If a team credit names the writers only in the article body, include them in `authors` so the article appears on their profiles too.
+
 A profile lists translations separately from articles the person wrote. Each translation links to the original writer's profile. The author search filter only includes writers.
 
 Use `published` for the actual publication date. Set `presentation_date` if the article uses a different date as part of its premise.

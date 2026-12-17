@@ -8,8 +8,16 @@ published: '2022-02-11'
 column_slug: feature
 column: Feature
 authors:
-- slug: ari-zirulnik-grace-fong-emily-teng-and-gerritt-turner-5a55ce65
-  name: Ari Zirulnik, Grace Fong, Emily Teng, and Gerritt Turner
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
+- slug: emily-teng-27b87b08
+  name: Emily Teng
+- slug: gerritt-turner-22d18728
+  name: Gerritt Turner
+display_byline: Ari Zirulnik, Grace Fong, Emily Teng, and Gerritt Turner
 detected_lang: en
 metadata_evidence:
   title:

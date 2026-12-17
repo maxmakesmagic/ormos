@@ -8,8 +8,11 @@ published: '2021-10-13'
 column_slug: feature
 column: Feature
 authors:
-- slug: jay-parker-donald-smith-09fec2c9
-  name: Jay Parker & Donald Smith
+- slug: jay-parker-5e47c994
+  name: Jay Parker
+- slug: donald-smith-1c368cc4
+  name: Donald Smith
+display_byline: Jay Parker & Donald Smith
 detected_lang: en
 metadata_evidence:
   title:

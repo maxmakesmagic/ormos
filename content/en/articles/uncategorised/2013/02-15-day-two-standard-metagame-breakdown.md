@@ -8,8 +8,11 @@ published: '2013-02-15'
 column_slug: uncategorised
 column: uncategorised
 authors:
-- slug: nate-price-and-nick-fang-ac47eb94
-  name: Nate Price and Nick Fang
+- slug: nate-price-0a72a9e2
+  name: Nate Price
+- slug: nick-fang-4b912a19
+  name: Nick Fang
+display_byline: Nate Price and Nick Fang
 detected_lang: en
 metadata_evidence:
   title:

@@ -8,8 +8,11 @@ published: '2019-01-31'
 column_slug: feature
 column: Feature
 authors:
-- slug: aaron-forsythe-and-chris-clay-2592bc27
-  name: Aaron Forsythe and Chris Clay
+- slug: aaronforsythe
+  name: Aaron Forsythe
+- slug: chris-clay-a545e3d4
+  name: Chris Clay
+display_byline: Aaron Forsythe and Chris Clay
 detected_lang: en
 metadata_evidence:
   title:

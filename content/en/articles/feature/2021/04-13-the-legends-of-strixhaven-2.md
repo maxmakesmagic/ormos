@@ -8,8 +8,13 @@ published: '2021-04-13'
 column_slug: feature
 column: Feature
 authors:
-- slug: fox-allison-doug-beyer-and-ari-zirulnik-d453ccfc
-  name: Fox Allison, Doug Beyer, and Ari Zirulnik
+- slug: fox-allison-586fe73a
+  name: Fox Allison
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+display_byline: Fox Allison, Doug Beyer, and Ari Zirulnik
 detected_lang: en
 metadata_evidence:
   title:

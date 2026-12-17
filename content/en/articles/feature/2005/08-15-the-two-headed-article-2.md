@@ -8,8 +8,11 @@ published: '2005-08-15'
 column_slug: feature
 column: Feature
 authors:
-- slug: laura-mills-and-anthony-alongi-a33cda2c
-  name: Laura Mills and Anthony Alongi
+- slug: lauramills
+  name: Laura Mills
+- slug: anthonyalongi
+  name: Anthony Alongi
+display_byline: Laura Mills and Anthony Alongi
 detected_lang: en
 metadata_evidence:
   title:

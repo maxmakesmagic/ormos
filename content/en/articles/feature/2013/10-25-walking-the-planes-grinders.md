@@ -8,8 +8,11 @@ published: '2013-10-25'
 column_slug: feature
 column: Feature
 authors:
-- slug: nathan-holt-and-shawn-kornhauser-dd1de073
-  name: Nathan Holt and Shawn Kornhauser
+- slug: nathan-holt-d7fdc914
+  name: Nathan Holt
+- slug: shawn-kornhauser-deb96a85
+  name: Shawn Kornhauser
+display_byline: Nathan Holt and Shawn Kornhauser
 detected_lang: en
 metadata_evidence:
   title:

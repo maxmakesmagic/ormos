@@ -8,8 +8,9 @@ published: '2023-01-31'
 column_slug: feature
 column: Feature
 authors:
-- slug: grace-fong-11706c67
-  name: Grace Fong
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
 detected_lang: en
 metadata_evidence:
   title:

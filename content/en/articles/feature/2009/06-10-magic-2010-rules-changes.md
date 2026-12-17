@@ -8,8 +8,12 @@ published: '2009-06-10'
 column_slug: feature
 column: Feature
 authors:
-- slug: aaron-forsythe-and-mark-l-gottlieb-69a97630
-  name: Aaron Forsythe and Mark L. Gottlieb
+- slug: aaronforsythe
+  name: Aaron Forsythe
+- slug: markgottlieb
+  name: Mark Gottlieb
+  byline: Mark L. Gottlieb
+display_byline: Aaron Forsythe and Mark L. Gottlieb
 detected_lang: en
 metadata_evidence:
   title:

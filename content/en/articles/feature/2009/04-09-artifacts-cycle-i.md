@@ -8,8 +8,10 @@ published: '2009-04-09'
 column_slug: feature
 column: Feature
 authors:
-- slug: j-robert-king-jeff-grubb-80601ff8
-  name: J. Robert King, Jeff Grubb
+- slug: j-robert-king-02b1b839
+  name: J. Robert King
+- slug: jeff-grubb-5dee03db
+  name: Jeff Grubb
 detected_lang: en
 metadata_evidence:
   title:

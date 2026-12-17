@@ -8,8 +8,11 @@ published: '2021-04-16'
 column_slug: feature
 column: Feature
 authors:
-- slug: jess-dunks-and-matt-tabak-8a3a17e3
-  name: Jess Dunks and Matt Tabak
+- slug: jess-dunks-ac6aaab2
+  name: Jess Dunks
+- slug: matt-tabak-25905907
+  name: Matt Tabak
+display_byline: Jess Dunks and Matt Tabak
 detected_lang: en
 metadata_evidence:
   title:

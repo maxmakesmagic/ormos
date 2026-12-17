@@ -8,8 +8,14 @@ published: '2022-04-22'
 column_slug: feature
 column: Feature
 authors:
-- slug: miguel-lopez-ari-zirulnik-and-grace-fong-122cd013
-  name: Miguel Lopez, Ari Zirulnik, and Grace Fong
+- slug: miguel-lopez-cdda9761
+  name: Miguel Lopez
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
+display_byline: Miguel Lopez, Ari Zirulnik, and Grace Fong
 detected_lang: en
 metadata_evidence:
   title:

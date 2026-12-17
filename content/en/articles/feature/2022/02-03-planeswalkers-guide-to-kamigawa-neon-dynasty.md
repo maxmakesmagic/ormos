@@ -8,8 +8,15 @@ published: '2022-02-03'
 column_slug: feature
 column: Feature
 authors:
-- slug: grace-fong-emily-mei-and-ari-zirulnik-f985b47b
-  name: Grace Fong, Emily Mei, and Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
+- slug: emily-teng-27b87b08
+  name: Emily Teng
+  byline: Emily Mei
+- slug: ari-zirulnik-541669b6
+  name: Ari Zirulnik
+display_byline: Grace Fong, Emily Mei, and Ari Zirulnik
 detected_lang: en
 metadata_evidence:
   title:

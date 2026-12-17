@@ -8,8 +8,11 @@ published: '2022-08-31'
 column_slug: mtg-arena
 column: MTG Arena
 authors:
-- slug: megan-omalley-and-jay-parker-1a7c4da8
-  name: Megan O'Malley and Jay Parker
+- slug: megan-omalley-4e4bf3c2
+  name: Megan O'Malley
+- slug: jay-parker-5e47c994
+  name: Jay Parker
+display_byline: Megan O'Malley and Jay Parker
 detected_lang: en
 metadata_evidence:
   title:

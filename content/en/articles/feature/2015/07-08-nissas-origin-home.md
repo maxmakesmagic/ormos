@@ -8,8 +8,11 @@ published: '2015-07-08'
 column_slug: feature
 column: Feature
 authors:
-- slug: kimberly-j-kreines-adam-lee-a2f83d26
-  name: Kimberly J. Kreines & Adam Lee
+- slug: kimberly-j-kreines-4fcbe5eb
+  name: Kimberly J. Kreines
+- slug: adam-lee-2ab4f5a8
+  name: Adam Lee
+display_byline: Kimberly J. Kreines & Adam Lee
 detected_lang: en
 metadata_evidence:
   title:

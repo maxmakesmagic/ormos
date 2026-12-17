@@ -8,8 +8,10 @@ published: '2009-02-12'
 column_slug: feature
 column: Feature
 authors:
-- slug: doug-beyer-jenna-helland-fb9fe41e
-  name: Doug Beyer, Jenna Helland
+- slug: dougbeyer
+  name: Doug Beyer
+- slug: jennahelland
+  name: Jenna Helland
 detected_lang: en
 metadata_evidence:
   title:

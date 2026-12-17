@@ -8,8 +8,12 @@ published: '2006-10-30'
 column_slug: feature
 column: Feature
 authors:
-- slug: mark-gottlieb-and-the-cult-of-mago-a5886799
-  name: Mark Gottlieb and the Cult of MaGo
+- slug: markgottlieb
+  name: Mark Gottlieb
+- slug: cult-of-mago-30f460fe
+  name: Cult of MaGo
+  byline: the Cult of MaGo
+display_byline: Mark Gottlieb and the Cult of MaGo
 detected_lang: en
 metadata_evidence:
   title:

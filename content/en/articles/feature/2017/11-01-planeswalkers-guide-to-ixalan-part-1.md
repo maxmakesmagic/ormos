@@ -8,8 +8,13 @@ published: '2017-11-01'
 column_slug: feature
 column: Feature
 authors:
-- slug: nik-davidson-kelly-digges-and-kimberly-j-kreines-25c33a0c
-  name: Nik Davidson, Kelly Digges, and Kimberly J. Kreines
+- slug: nikdavidson
+  name: Nik Davidson
+- slug: kellydigges
+  name: Kelly Digges
+- slug: kimberly-j-kreines-4fcbe5eb
+  name: Kimberly J. Kreines
+display_byline: Nik Davidson, Kelly Digges, and Kimberly J. Kreines
 detected_lang: en
 metadata_evidence:
   title:
