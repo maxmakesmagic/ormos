@@ -87,7 +87,7 @@ render_recovery:
   - Temporal Eddy
   occurrences: 63
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R9_Hron_Osawa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Takuya Osawa are both undefeated heading into this round.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/79/1179f49e47267a50bfe14081cece9d5f7291e0eb727e8c648d4a212693eab594.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Takuya Osawa are both undefeated heading into this round.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Coming into this round, Takuya Osawa is the last player with a perfect record (9-0), but two other players are undefeated with a draw at 8-0-1. Sebastian Thaler is one of those players, and Osawa's opponent Mike Hron of the U.S. is the other. Depending on how things play out, either of these players could potentially lead the standings as king of the hill after this match.
 
@@ -103,7 +103,7 @@ Osawa's troubles continued with this one as he had to take a mulligan. Though he
 
 Having his opponent down to 13 life, Osawa was now only able to swing in with his Knight of the Holy Nimbus. From here the game began to swing back a bit as Hron started flooding the table with Slivers. A few turns later he had Pulmonic, Vampiric, Sinew, and Spitting Sliver in play, a 14-power flying first strike armada, and a table position that finally meant he could start getting some attacks in as well, threatening a lethal alpha strike perhaps just a turn later. Facing an Ivory Giant about to come in, he decided to just swing in with the non-white Slivers, dropping Osawa to 8 and adding an Aven Riftwatcher to his formidable air force.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R9_Hron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron sits tight.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/09/b3/09b3f47f8ba54dd04f42f6b4baa70a8472a5a779b377dac769b3b1131a9ca2df.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron sits tight.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In came the Ivory Giant, followed by a badly needed Ixidron for Osawa. Hron had a Tendrils in response to wipe a Fathom Seer out before it would get to flip back down and threaten drawing even more cards, but trading all his slivers for bad morphs meant the board was back to even.
 
@@ -119,7 +119,7 @@ Throughout this, Hron had been taking damage in 2-point shots from Benalish Cava
 
 Needing to get something going, Hron went on offense, and a couple turns later we were down to a morph and the Ovinomancer for Osawa vs. a sheep token and Doomsayer for Hron (plus a Riftwatcher with one counter left). It was Hron 13, Osawa 16, but the position was worse than the life totals might indicate, as Osawa had more than enough land in play to easily keep using and replaying Ovinomancer. A few turns later it was Hron 10, Osawa 11 and the table was Pulmonic and Mindlash Sliver for Hron (plus a sheep) against Watcher Sliver, Saltfield Recluse, and a morph for Osawa. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R9_Osawa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>*shrug*.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/84/91/8491ba57f927c08afb615e541e94411f76527cfc2d04d724f53be04ef11d9eea.jpg">&#10;      </div>&#10;      <div>&#10;        <i>*shrug*.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Weighing his options a bit, Osawa decided to send in his Watcher Sliver, morph, *and* the Saltfield Recluse, which looked pretty fishy (for a human). Mindlash and Pulmonic ganged up on the Saltfield, but Osawa had an Ovinize to shut the block down. Pulmonic was sacrificed to the top of the library using the Mindlash Sliver's ability to sac it in response to Ovinize, but then an Erratic Mutation hit the Mindlash Sliver, revealing a Temporal Eddy and clearing off the rest of Hron's board minus a lonely sheep token. 
 

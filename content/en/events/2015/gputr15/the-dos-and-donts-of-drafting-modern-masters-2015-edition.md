@@ -69,7 +69,7 @@ Carvalho also mentioned that the games in this format tended to be long and grin
 Another proven Limited expert is Czech Platinum pro Martin Jůza. With 22 Grand Prix Top 8s, including four wins, he could be considered one of the most experienced Limited players in the world. And he didn't mind sharing his opinions on the format. He claimed he had drafted the best deck he's ever had in the first draft of the day, and with a résumé as long as his, that's saying a lot.  
  “It was Green/White Tokens, with *four* copies of [Scion of the Wild](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild). People don't realize how insane that card is. It used to be a rare, and for a very good reason,” Jůza said.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+the+Wild)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)
+[![](https://i.ormos.uk/81/75/8175df5326bd5e41beaf95de7c5d48760bb8b4d6a454600ec24693923b66ae09.jpg)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+the+Wild)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Axe)](https://web.archive.org/web/20150531000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Axe)
 

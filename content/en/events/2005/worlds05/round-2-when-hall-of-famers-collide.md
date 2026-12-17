@@ -535,7 +535,7 @@ I'm going to spare you the lengthy introductions and simply direct you to the [H
 
 As the competitors shuffled up, Darwin asked about Alan's first round. It was an unorthodox tale involving Early Harvest-fueled shenanigans culminating in a giant Maga, Traitor to Mortals that ended Alan's life in one fell swoop. At the end of the story, he shrugged. "The problem was I didn't know it was combo, so I tapped out," he added with a sheepish grin.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r2_rings.jpg"><br><i>Rings, my precious….</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7d/d3/7dd33cdf99f292768693ba0d60a6f57e9a0e76ffdf86e2a18821113b1b155936.jpg"><br><i>Rings, my precious….</i></td></tr></tbody></table>
 
 Meanwhile, Alex Schvartsman wandered over, his eyes drawn by a pair of gleaming objects on the side of the table. "Are those actually Hall of Fame rings?" he asked, envious. They handed him one and he looked it over, clearly impressed.
 
@@ -551,7 +551,7 @@ However, Darwin still had no lands, even after digging with his Top. "Wow, we su
 
 Eventually he found a third land, but Darwin had now found a fourth, and was able to play a Sakura-Tribe Elder into Remand and then replay him immediately. Alan, even with the extra card, was still stalled on three and had to discard yet again. From the bridge (the spectators were standing on a Japanese-themed bridge), Scott Johns called down "I told you 17 lands wasn't enough!"(This was, of course, a reference to Alan's long history of playing constructed decks with only that many lands.)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm2_comer.jpg"><br><i>Alan clearly was enjoying himself Wednesday.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/7d/e47d1bfcd729597169f8e3f14f00a40eee7ede49c76bcc253ad6d55310e6024d.jpg"><br><i>Alan clearly was enjoying himself Wednesday.</i></td></tr></tbody></table>
 
 Alan discarded Eye of the Storm and quickly handed it to Darwin, who paused, eventually admitting, "Wow, okay, I don't…really want to know." He clearly wasn't used to seeing that card in an opponent's deck (and honestly, who is?).
 
@@ -591,7 +591,7 @@ Unfortunately, he couldn't find a way to deal with the Naturalize in Darwin's ha
 
 Alan Comer 1, Darwin Kastle 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm2_kastle2.jpg"><br><i>Darwin battled back for a Game 2 win.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6c/90/6c90cf93ff6a80bfaa6873f67040d7ed93f7548a9e96f995dbcb141e76f02aed.jpg"><br><i>Darwin battled back for a Game 2 win.</i></td></tr></tbody></table>
 
 ### Game 3
 

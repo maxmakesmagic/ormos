@@ -479,7 +479,7 @@ Both Japanese standout Akira Asahara and Brazilian poster boy Paulo Vitor Damo d
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r4_asahara_da%20rosa.jpg"><br><i>Akira Asahara and Paulo Vitor Damo da Rosa: Sixteen syllables of undefeated Magic mastery.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c5/44/c5443c42afb25e460ec13650eb95b10c058fb76fe2688de22c485597516d51ad.jpg"><br><i>Akira Asahara and Paulo Vitor Damo da Rosa: Sixteen syllables of undefeated Magic mastery.</i></td></tr></tbody></table>
 
 Asahara quickly revealed a five-color strategy with a rather unique blend of cards. His turn-two Saffi Eriksdotter enabled his turn-three Fulminator Mage to destroy two of his opponent’s lands in one fell swoop. While that left the Brazilian behind on lands, his tribal enchantment was quickly putting him far ahead on creatures. The life totals stood 19-12 in Asahara’s favor after a flurry of attacks with Faerie Rogue tokens for Paulo and a Kitchen Finks for Asahara.
 

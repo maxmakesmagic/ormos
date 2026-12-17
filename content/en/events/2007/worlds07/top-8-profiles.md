@@ -65,7 +65,7 @@ render_recovery:
   - Dread
   occurrences: 6
 ---
-![](https://www.wizards.com/sideboard/images/worlds07/top8_otsuka.jpg) 
+![](https://i.ormos.uk/11/2a/112abc7776aaf45fe2ffbe4295a600d59e6bf498d2ebe1ceca4930fd78d8abdb.jpg) 
 
 ### Kotaro Otsuka
 
@@ -92,7 +92,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  Practiced on **Magic Online** and with many friends who live in Kobuchi
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_chapin.jpg) 
+![](https://i.ormos.uk/78/29/78291c65419082cdeb0bcd5090255a9e1625da582aae9d930962bace467a671a.jpg) 
 
 ### Patrick Chapin
 
@@ -146,7 +146,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  Playtested some standard with Eviatar Olpiner, Elisha Amivr and Orr Bildner (from my nats top 8). Also tested Legacy with them but when I got Nassif's list I switched. 
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_mori.jpg) 
+![](https://i.ormos.uk/15/86/1586ec91257bd2f08dacd958773bc10b402a418c07a4297f8a4ef11f9db17910.jpg) 
 
 ### Katsuhiro Mori
 
@@ -173,7 +173,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  **Magic: Online** and with Osawa Takuya, Masahiko Morita, and Kenji Tsumura
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_nakano.jpg) 
+![](https://i.ormos.uk/6c/98/6c981110a3f47ec552c9f424d4c47b2e92139ded180d1a85484b1ef3ba1f0d66.jpg) 
 
 ### Yoshitaka Nakano
 
@@ -201,7 +201,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  Masahiko Morita, Tsuyoshi Fujita, Kenji Tsumura, Takuya Osawa, and more.
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_nassif.jpg) 
+![](https://i.ormos.uk/62/46/6246dc6dba31d435e378258ee4954e5faa1ea952505aa677c5d3aacbe4f362b7.jpg) 
 
 ### Gabriel Nassif
 
@@ -228,7 +228,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  Going to East Lansing, Michigan to hang out with Herberheezy, go out drinking, learning *Kingpin* punch lines and mising decklists from random GP side events.
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_vanheeswijk.jpg) 
+![](https://i.ormos.uk/a0/5a/a05a5528d05215d9e173f4aa3654076ac7592d165e529366a12b1f62fe43580a.jpg) 
 
 ### Roel van Heeswijk
 
@@ -255,7 +255,7 @@ render_recovery:
 **How did you prepare for the event? Who did you prepare with?**  
  Draft a lot for manamaze.com and played Grand Prix-Krakow for Standard. Got a good deck from Wessel Oomens for Legacy.
 
-![](https://www.wizards.com/sideboard/images/worlds07/top8_huber.jpg) 
+![](https://i.ormos.uk/d7/5c/d75c961a0e86448c1bae6353700e7ada1d21d53269902df04f6c0e3e6bd9f5aa.jpg) 
 
 ### Christoph Huber
 

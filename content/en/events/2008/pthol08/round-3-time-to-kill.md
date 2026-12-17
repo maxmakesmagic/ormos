@@ -427,7 +427,7 @@ Watanabe 1, Nassif 0
 
 ### Game 2
 
-<table><tbody><tr><td><img alt="Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark." src="http://www.wizards.com/sideboard/images/pthol08/r3_nassif_watanabe.jpg" title="Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark."><br><i>Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark." src="https://i.ormos.uk/2e/ef/2eef488516c43285a1b1811ec37e18291904face4b4b74090696bba40e2d96ea.jpg" title="Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark."><br><i>Gabriel Nassif commands a gang of goblins, while Yuuya Watanabe goes off on a Lark.</i></td></tr></tbody></table>
 
 Nassif opened a one-lander for Game 2 and immediately pitched it back, knowing he needed more than luck to have a chance. Watanabe saw all mana sources in his hand and also pitched it back, bringing the total shuffling time between Games 1 and 2 to around 7 minutes, no foolin’. Play finally started, and Nassif used Thoughtseize to get rid of Kitchen Finks. Mogg War Marshal and Greater Gargadon put Nassif in a better position than last game, but Watanabe was busy building his mana base so that he could handle whatever might be thrown his way. Venser flashed to the board at the end of Nassif’s fourth turn, while Watanabe evoked a Mulldrifter to find his fifth mana source and Nassif completely stalled on action.
 

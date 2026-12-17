@@ -2068,7 +2068,7 @@ Dark Confidant did what he did best, as he started drawing Edel some cards. Pard
 
 Edel Dismembered the Viscera Seer, and an attack send Pardee to 5. Another turn and a Treetop Village activation later, and Pardee offered the handshake.
 
-![](http://www.wizards.com/mtg/images/daily/events/gptor12/willy_edel_champion620.JPG)  
+![](https://i.ormos.uk/4f/b1/4fb139104f583421b5e5acca268d89ef4e236fdfe61ece9bce9bf13ff0436e8b.jpg)  
 *Congratulations to Willy Edel, Grand Prix Toronto 2012 champion!*
 
    

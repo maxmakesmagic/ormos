@@ -95,7 +95,7 @@ Quentin Martin loves *Planar Chaos* more than most. He has a natural penchant fo
 
 Quentin won the roll and led with an Island. It was Scott-Vargas who had the first play of the game, though, with a Gemhide Sliver on turn two. Quentin replied with Spiketail Drakeling, while Luis was building up with a suspended Nantuko Shaman.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R4_Banner.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas and Quentin Martin snarl at each other across the red zone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f9/b7/f9b71bdca66d71d16fc6c24955154054f0ac66f163f68b01b0b615aed012b0c3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas and Quentin Martin snarl at each other across the red zone.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 
@@ -125,7 +125,7 @@ Luis began with a Spinneret Sliver, following up with a Hedge Troll (without a P
 
 When Scott-Vargas swung in, Quentin blocked each Sliver, one with Fathom Seer and one with a morph, which survived thanks to Aether Web. Luis suspended a Duskrider Peregrine and passed. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R4_Scott-Vargas_Martin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Right in the kisser.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/c3/ccc34ee8583a5879301e7f1d0e3de56c20238d4faa2221246b5816d490b51786.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Right in the kisser.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 There was one turn left before the Ephemeron hit play, and all Quentin had was a face-up Fledgling Mawcor. This game didn't seem as big as the Gaea's Anthem-powered swing from his opponent. After a little thought, Quentin blocked only the Hedge Troll, using Fathom Seer. Strength in Numbers was enough to cause the Englishman to scoop it up.
 

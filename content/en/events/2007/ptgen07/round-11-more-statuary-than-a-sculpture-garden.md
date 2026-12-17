@@ -69,7 +69,7 @@ render_recovery:
   - Slipstream Serpent
   occurrences: 22
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R11_Osawa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Takuya Osawa is undefeated heading into this round.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/94/0e/940e48220cd127d23590aba20b64096a9ec20c62f4700f73c1e585fd76dbfbeb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Takuya Osawa is undefeated heading into this round.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Are you still undefeated?" asked the 30-year-old German. "Oh, we have to end that."
 
@@ -89,7 +89,7 @@ Osawa 1, Herold 1
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R11_Herold.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stealth GP powerhouse Jim Herold was looking to take Osawa down a peg.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5d/45/5d4580bc8d7f4263ea728cd350669625ca11ec4af5627890b650aeea6b091c31.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stealth GP powerhouse Jim Herold was looking to take Osawa down a peg.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This game started with an face-up Coral Trickster for Osawa vs. Herold's suspended Errant Ephemeron. Osawa tossed down an Urborg Syphon-Mage for turn three and then used Erratic Mutation to smash Herold's morph, but not before Herold unmorphed it, returning two Islands to his hand and drawing two cards at the cost of all his tempo. Osawa pressed his advantage, bringing the beats with two-power weenies. Gossamer Phantasm gave Herold a blocker, but Melancholy made the German infinitely sad by blowing the Gossamer to the graveyard, while the resulting attack dropped Herold to 10.
 

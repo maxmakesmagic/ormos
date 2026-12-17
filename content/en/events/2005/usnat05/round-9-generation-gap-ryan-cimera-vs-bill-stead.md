@@ -363,7 +363,7 @@ Ryan chose to draw this game, and Bill opened with just a Plains.
 
 Ryan had a Frostling to begin with, stealing the initiative for a point. On his second turn, Cimera put Dripping-Tongue Zubera on the stack and asked coyly "Hisoka's Defiance?"
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat05/fm9_cimera2.jpg"><br><i>The youngster Cimera couldn't outwit the wily veteran.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/bc/acbc81ac8693c10c611f94eba7a296d5c48b97baf3ebb900c8c279a7c4ae3314.jpg"><br><i>The youngster Cimera couldn't outwit the wily veteran.</i></td></tr></tbody></table>
 
 "Thumbs up," said his opponent, and surprisingly countered the Zubera of ill repute.
 
@@ -407,7 +407,7 @@ Ryan opened with yet another one-drop, but Bill held off Orochi Leafcaller withâ
 
 Ryan played his famous Kashi-Tribe Warriors, but Bill had him one better: *another* 0/2 Inner-Chamber Guard.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat05/fm9_cimerastead.jpg"><br><i>Stead, left, and Cimera went to Game 3.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b8/bf/b8bf5555e29fa51988064879ddf7f2af1d8a3da0ae461186d65e2d8d86acb89b.jpg"><br><i>Stead, left, and Cimera went to Game 3.</i></td></tr></tbody></table>
 
 The Guards did their work guarding quite well. None of Cimera's creatures wanted to tangle. Finally, Ryan played Ronin Cavekeeper. *I've got a way to bust through, finally,* he thought.
 

@@ -368,7 +368,7 @@ You should also look for a video feature on a group of gamers that decided to ma
 
 They have been living with a video camera provided by Wizards to capture the experience. Assuming there is any usable footage, you can expect to see their experiments with *Guildpact* Standard – experiments which have apparently been quite fruitful. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/usnat04/fm9_2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Walls says his group has Standard all figured out.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/39/85/39859593e5b413b0d4b01500728e84cdfaf286b434bab7f89a7a72db8af5f48f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Walls says his group has Standard all figured out.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 “We broke it, BDM,” declared Gabe Walls. “Let the world know we broke Standard.”
 

@@ -89,7 +89,7 @@ render_recovery:
   - Mountain
   occurrences: 59
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/QF_Hron_Lybaert.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Marijn Lybaert are both competing in their first Pro Tour Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/2f/6b2fb6c11e12ae87079f91d2c063e0cd4b7949a814e058f9be3d27ded520541d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Marijn Lybaert are both competing in their first Pro Tour Top 8.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For many players, the first round of Sunday can be particularly tough. Already exhausted from two long days of play and then trying to sleep through Top 8 nerves, players now have to deal with jitters over big money and a potentially life-changing opportunity, all under bright lights and the weight of scrutiny brought by thousands of spectators. Given all that, the first game of the day is often crucial, because it offers a chance to calm those nerves with the comfort and confidence that comes from starting things off right. That goes double given that each of these players is competing in their first ever Pro Tour Top 8.
 
@@ -115,7 +115,7 @@ Hron 2, Lybaert 0
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/QF_Lybaert.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hmm… Maybe it's 'Phthises?'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/53/07/53074805758aa65143a50919f8304652b4ed00a23b6fc241a5e8d4c70165d7cf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hmm… Maybe it's 'Phthises?'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This time it was the Belgian's turn to smash the opponent up right from the start. Suspended Phthisis followed by a Trespasser *il*-Vec, Reckless Wurm the following turn off madness threatened to run right over Hron's slow start of nothing but a suspended Corpulent Corpse so far. Hron tried to rally, firing off a Search for Tomorrow with the first Forest he'd just drawn, quickly getting another and dropping out an Essence Warden, but a Foriysian Totem plus Grapeshot put an end to the life-gain plan for now. 
 
@@ -137,7 +137,7 @@ Shivan Meteor *really* wiped out the Germinator in upkeep, and Coal Stoker helpe
 
 Ticking his Phthisis down to one, Lybaert had just a Foriysian Totem and passed the turn back. Untapping and drawing his card, Hron completed his plan by pinging his opponent and then saccing the Guildmage to his Gargadon, putting the opponent at 8 and sending the turn back, having cleverly cleared his side of the table of any creatures to target with the Phthisis. Unfortunately for Lybaert, that particular card is a must when on the stack, so he was forced to off his own Coal Stoker, losing a 3/3 and dropping himself to 2 life at the hands of his own spell that he'd waited so long to cast. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/QF_Hron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron hrits hrard.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5f/1a/5f1a1ed5c02d364855c9027a8d4ca04ca93bcb504d1fbcd2adc27190acb0bc43.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron hrits hrard.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Passing the turn back, Hron was ready with the finisher. Doing some math and tapping all the mana into his pool needed thanks to the Gauntlet of Power, he sacrificed three lands to bring out the Gargadon, then used the floating mana to drop the dreaded Tromp the Domains on the already enormous hasty mountain of power. The massive beater was way too much for Lybaert to handle, and he conceded as soon as it tapped to attack, smiling at the size of the monster pointed his way. Asked when he had picked the Gargadon, Hron pointed out that he had actually sideboarded it in for this match. Lybaert was stunned. "You're not playing it main?"
 

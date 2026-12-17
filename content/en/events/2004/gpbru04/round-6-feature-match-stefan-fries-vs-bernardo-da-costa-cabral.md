@@ -74,7 +74,7 @@ render_recovery:
   - Shatter
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm5_1.jpg) Bernardo da Costa Cabral is currently Belgium's top player and came the closest to providing them a title when he made the final of GP Madrid at the start of the year. The host nation's finest on display warranted a visit from a roving TV camera. Unfortunately someone appeared to have fed him some defective information as he's bravely turned up with blue-white control today. His opponent, Stefan Fries of Germany, is running the dreaded Affinity deck and will provide a stern challenge.
+![](https://i.ormos.uk/99/58/9958539a38128883f5411742a1a0b7bed7acf2dbcab253d83ff38ac50c94e5be.jpg) Bernardo da Costa Cabral is currently Belgium's top player and came the closest to providing them a title when he made the final of GP Madrid at the start of the year. The host nation's finest on display warranted a visit from a roving TV camera. Unfortunately someone appeared to have fed him some defective information as he's bravely turned up with blue-white control today. His opponent, Stefan Fries of Germany, is running the dreaded Affinity deck and will provide a stern challenge.
 
 Da Costa Cabral had to mulligan and after Fries started with a familiar artefact land Da Costa Cabral played an Island. Yes an island, you might remember them. They're like Seat of the Synod but they're not an artefact. Fries continued with the ever popular Arcbound Ravager while Da Costa slammed the brakes on with Damping Matrix. Unfortunately this doesn't stop creatures from attacking and Fries added a chunky Myr Enforcer to the assault.
 
@@ -104,7 +104,7 @@ A second Matrix turned up just in case Fries felt like drawing a Shatter. He did
 
 Fries wasn't done as he made another Frogmite and charged in. One Matrix traded and the second Frogmite jumped up to 3/3 from a dying Worker. Another Worker appeared. If the German could just force those last points of damage through.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm5_2.jpg)
+![](https://i.ormos.uk/46/c6/46c63ac2b2a11bc7aede9df37f06b221112a092d95c7f24a09acb14b9780c767.jpg)
 
 It was an uphill battle though and a hard cast Eternal Dragon didn't make things any easier. Fries couldn't find the steam he needed and the dragon brought his life total down to terminal with a couple of swift hits.
 

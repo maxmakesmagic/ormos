@@ -77,7 +77,7 @@ render_recovery:
   - Welding Jar
   occurrences: 56
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/qf4_1.jpg) This quarterfinal is a matchup between 2 lesser-known Germans. Tobias brought a version of Ravager-Affinity to the table and Xuan-Phi is playing a standard Goblin deck. Before they could start playing, the table judge checked their sleeves and noticed that Tobias's had color differences. He had to resleeve. After putting thirty-or-so cards in new orange sleeves, he realized that he didn't have 60 sleeves of that color. A new pack of sleeves was found that actually held a sufficient amount, and after resleeving again the players were finally ready to go.
+![](https://i.ormos.uk/a9/6c/a96ccb1cc820b875e77834645425d032093aae916586e2e7833d26c534184b23.jpg) This quarterfinal is a matchup between 2 lesser-known Germans. Tobias brought a version of Ravager-Affinity to the table and Xuan-Phi is playing a standard Goblin deck. Before they could start playing, the table judge checked their sleeves and noticed that Tobias's had color differences. He had to resleeve. After putting thirty-or-so cards in new orange sleeves, he realized that he didn't have 60 sleeves of that color. A new pack of sleeves was found that actually held a sufficient amount, and after resleeving again the players were finally ready to go.
 
 ### Game 1
 
@@ -117,7 +117,7 @@ Tobias played first and had Arcbound Ravager on turn 2. Xuan-Phi had Goblin Sled
 
 Xuan-Phi now had to play around Pyroclasm, because had Tobias already drawn lots of cards and there was a good chance he held it. He decided to attack with his creatures and played Goblin Sharpshooter. Tobias drew more cards with Thoughtcast and played Pyroclasm to get rid of all those damage-shooting men. Xuan-Phi saved Sparksmith with Goblin Sledder, and played a new Sharpshooter on his next turn. Thoughtcast number 3 gave Tobias more options, and another Pyroclasm got rid of Xuan-Phi's board. Arcbound Worker was up next, and it quickly got Clamped for more cards.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/qf4_2.jpg)
+![](https://i.ormos.uk/16/57/1657d53e180f373a3416ce27fb35d4fefb829ce941862b7d16e74c643f03e630.jpg)
 
 Xuan-Phi played Siege-gang Commander and leaned back into his seat as he passed the turn. Being tapped out, there was nothing he could do about whatever Tobias would come up with.
 

@@ -112,7 +112,7 @@ The Witness chumped the Pendant, and Bucher used another Witness to fetch back A
 
 The Swiss tried the Mindslaver again but this time the French had Annul. But when Manuel tried Oblivion Stone there was no answer. Standing behind his indestructibule artifacts-turned-creatures Bertrand tried desperately to find a way to regain total control of the table.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/qf1_2.jpg)
+![](https://i.ormos.uk/d3/60/d360d770244dcd62e08ed78f2474d1559084107fc570f6343c2dcc222e01fba2.jpg)
 
 Accross the table Manuel Bucher was having the time of his life. Next he resolved Plated Slagwurm. Now that's something a Blue-Red can't really do much about. Still the French hardly blinked.
 

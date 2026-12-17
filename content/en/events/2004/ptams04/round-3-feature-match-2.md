@@ -87,7 +87,7 @@ render_recovery:
   - Predator's Strike
   occurrences: 40
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm4_1.jpg) This is Boeken's first Pro Tour since Yokohama, when he failed to place high enough to stay on the gravy train. The good news is that he won the last chance qualifier to get back on the Pro Tour in his own country, but the bad news is that the tournament ended early this morning, and he's only had about an hour of sleep. With the new format of eight rounds and three drafts, endurance is sure to become a factor. So far, that's proven to be the case as he's 0-2, and looking to salvage this draft with a win. He didn't even get an easy loser's bracket match either, as his opponent is Bob Maher.
+![](https://i.ormos.uk/ee/64/ee64e7c1162624712fa68b69586cc2986faedae1c720e0e9e841e8b72525eba6.jpg) This is Boeken's first Pro Tour since Yokohama, when he failed to place high enough to stay on the gravy train. The good news is that he won the last chance qualifier to get back on the Pro Tour in his own country, but the bad news is that the tournament ended early this morning, and he's only had about an hour of sleep. With the new format of eight rounds and three drafts, endurance is sure to become a factor. So far, that's proven to be the case as he's 0-2, and looking to salvage this draft with a win. He didn't even get an easy loser's bracket match either, as his opponent is Bob Maher.
 
 Game 1-
 

@@ -65,7 +65,7 @@ render_recovery:
 ---
 These two players know each other very well. They are both French, and have played a lot of Pro Tours and Grand Prix together.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/fm4_3.jpg"></div><div><i>Magic: Bringing the world closer together at 10 a.m. on a Saturday</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/0b/0b/0b0b44f3d06c3fb18b4bd38352fd2436ba5ea22a3f3b64fab71c03db3005434d.jpg"></div><div><i>Magic: Bringing the world closer together at 10 a.m. on a Saturday</i></div></td></tr></tbody></table>
 
 The game started as it often does in this format: Forest-go, Forest-go. Levy then used a Dimir Signet to play a turn three Moroii and a turn four Mortipede, showing all kinds of lands except Mountains. Hamon was forced to take a few hits, but could trade the insect for one of his own. However, his black-green-white deck couldn't provide an answer to the vampire in time, and he had to concede in turn seven. 
 

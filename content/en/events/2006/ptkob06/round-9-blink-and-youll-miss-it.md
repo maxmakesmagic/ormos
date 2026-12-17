@@ -76,7 +76,7 @@ render_recovery:
 ---
 If you are a long-time Pro Tour coverage reader, you will recall the name of France's Amiel Tenenbaum from Pro Tour - New York 2001 when he, Nicolas Oliveri, and a fresh-faced Gabriel Nassif finished second to the Germans. Amiel has posted some modest finishes in the intervening years but has never returned to the Sunday stage. Recently, he made the German National team (although French, he lives in Berlin) along with his sworn enemy, Max Bracht. It could easily be the most dysfunctional National team in history.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round9_Tenenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Amiel Tenenbaum blames Rogier Maaten for his draft deck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b1/4f/b14f75b326ee0a53f7a62c9c129b768ca46110cbfece767bda13d48129975a58.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Amiel Tenenbaum blames Rogier Maaten for his draft deck.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Perhaps to offset this dysfunction, Amiel has been practicing and playing **Magic** with more intensity than he has brought to the game in years. Geoffrey Siron, who watched Amiel play in Athens, claimed, "I thought Amiel would win the tournament before we started. He plays faster than anyone I have seen other than Mori."
 
@@ -96,7 +96,7 @@ Neither player did anything on the first two turns, and Felske played a card fac
 
 "I hate morphs," frowned Amiel. If he thought he hated morphs, he was really going to hate the next play of Plague Sliver. Amiel's deck planned to clog up the ground with Watcher Slivers, Bonesplitter Slivers, and Venser's Slivers while his Avengers poked away in the air. Plague Sliver put a pretty big hole in that plan.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round9_Felske.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A light bulb went off over David Felske's head…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/84/3b/843b7814568a26d53b592437ec2cb533bb989d34c1b5d03405c68581c074598f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A light bulb went off over David Felske's head…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Pretty good," sighed Tenenbaum as he played a Watcher Sliver, which he assessed as: "Pretty bad."
 
@@ -116,7 +116,7 @@ Felske continued to attack, and Amiel decided to block the morph with his Avenge
 
 Felske's Corpulent Corpse made an appearance and was promptly Arrowed down to 2/2. Gorgon Recluse came down and traded with the Bonesplitter. Amiel followed up with Venser's Sliver. Felske played Viscid Lemures, but Amiel's deck had not delivered any Swamps this game. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round9_Felske_Tenenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A crowd gathers as Felske and Tenenbaum battle it out.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/47/02/4702dc71c7249f4aebb102d3e812ad2cd71ea601430e573e34a033fd856f6122.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A crowd gathers as Felske and Tenenbaum battle it out.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Felske banged both creatures into red zone. Amiel killed the Corpse by blocking with a freshly cast Venser's Sliver. When David tried to finish it off with Funeral Charm, Amiel had a positive interaction with his Momentary Blink. Felske piled on with Pit Keeper, getting back Plague Sliver. Amiel was not happy about it but had to play Watcher Sliver to hold the board.
 

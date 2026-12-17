@@ -74,7 +74,7 @@ It all started about a year prior to the release of Worldwake. Carrie's roommate
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/featurecar1.jpg"></div>&#10;&#10;			<div><i>Carrie Oliver, Duels player and PTQ winner.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/14/4a/144a55b8ff2cbfb9772d1b8046e12545c24bb4e8b952e2723770a281e948f5f5.jpg"></div>&#10;&#10;			<div><i>Carrie Oliver, Duels player and PTQ winner.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -96,7 +96,7 @@ I asked Carrie what her goals were for the Pro Tour itself.
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/featurecar2.jpg"></div>&#10;&#10;			<div><i>Carrie Oliver faces off against Robert Jurkovic in the first round of the second draft here in Nagoya.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/d5/ef/d5ef64bbaeefd739b608a961d3227640e96116274bc129714e93b3e14d0467aa.jpg"></div>&#10;&#10;			<div><i>Carrie Oliver faces off against Robert Jurkovic in the first round of the second draft here in Nagoya.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

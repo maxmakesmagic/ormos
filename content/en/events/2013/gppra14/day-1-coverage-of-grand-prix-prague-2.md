@@ -993,7 +993,7 @@ So, here is the only encyclopedia you will need this weekend. The A to Z of Mode
 
 **S** – [Splinter Twin](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) – An enchantment that is based for another \*drumroll\* exciting combo deck. Whether enchanting a [Deceiver Exarch](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch), [Pestermite](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestermite) or a [Restoration Angel](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) with it, it allows for an infinite amount of token creatures, a scenario only really losable on **Magic Online** where you might run out of time clicking through the triggers.
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 **T** – [Tarmogoyf](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) – whether a meager 2/3, a decent 3/4 or a huge 5/6, the two mana creature from *Future Sight* is one of the most iconic cards in Modern, and it's reprint in *Modern Masters* only added to it's popularity. Whether a green mage to start with, or just splashing for it, this [Lhurgoyf](https://web.archive.org/web/20140111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lhurgoyf) is one of, if not the best creature in the format.
 

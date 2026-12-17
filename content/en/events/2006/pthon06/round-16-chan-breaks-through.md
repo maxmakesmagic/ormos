@@ -243,7 +243,7 @@ Chan deployed two Mines and a Kami of the Crescent Moon and was desperately tryi
 
 Diezel eventually got everything into play, then treated Chan to a bit of his own "exhausting" medicine by dropping Hokori, Dust Drinker. Chan nodded gravely and untapped a lone Steam Vents.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm16_chan.jpg"><br><i>Chan advanced to his first Top 8 after a few close calls</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/53/e45376fc7d20f3482a7b13d6cbcbc9c8a1c1999bd53f91355f9ac92f6c12a510.jpg"><br><i>Chan advanced to his first Top 8 after a few close calls</i></td></tr></tbody></table>
 
 He needed to draw a basic Island in his four cards to allow him to Boomerang the 2/2 legend, and he did so with the last card. Diezel sent the team-four tokens, a Hound, a Husk, and Dusty-and Tiago made the only play that would keep him alive: block the Husk with the 1/3 and Boomerang Dusty. Chan hung on at one life, untapped all his lands and drew two Sudden Impacts to go with the two Owls in his hand. He pumped the fist, tasting his first Pro Tour Top 8, then paused because he remembered that Shining Shoal could wreck his day.
 

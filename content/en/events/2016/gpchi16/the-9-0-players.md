@@ -102,7 +102,7 @@ Skipping past Tables 4 and 5, we arrive at Table 6 where Kageyama Koki won with 
 
 "I am playing [Food Chain](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) today and it is a very fun deck. Using [Food Chain](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) and [Misthollow Griffin](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin) or [Eternal Scourge](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Scourge), I can get infinite mana to cast any creature I like, even [Tidespout Tyrant](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidespout+Tyrant) or [Emrakul, the Aeons Torn](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)!"
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
+[![](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Scourge)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Scourge)
 

@@ -77,7 +77,7 @@ render_recovery:
   - Stalking Stones
   occurrences: 28
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r5fm2_2.jpg) There was a time when Katsuhiro Mori swore he was done with Magic. Having collected his big Masters paycheck and faced with the mounting costs of travel he decided to make the smart fiscal move and give up the game. That lasted about six months. Then he was back on the Japanese Grand Prix circuit with the same lightning-fast play style. His affinity deck had already helped him to 4-0. His opponent, French oldschooler Raphael Levy was also there, and 8-0 games. He's playing the crazy Tooth and Nail deck dubbed "TwelvePost". Between Reap and Sow and Sylvan Scrying the deck has easy access to a virtual twelve Cloudposts, which means some serious mana.
+![](https://i.ormos.uk/13/cd/13cdca7bcfdcd9757967b86746f184de3b0e05e35a062a7dc54e0886983e34fa.jpg) There was a time when Katsuhiro Mori swore he was done with Magic. Having collected his big Masters paycheck and faced with the mounting costs of travel he decided to make the smart fiscal move and give up the game. That lasted about six months. Then he was back on the Japanese Grand Prix circuit with the same lightning-fast play style. His affinity deck had already helped him to 4-0. His opponent, French oldschooler Raphael Levy was also there, and 8-0 games. He's playing the crazy Tooth and Nail deck dubbed "TwelvePost". Between Reap and Sow and Sylvan Scrying the deck has easy access to a virtual twelve Cloudposts, which means some serious mana.
 
 Mori didn't like the look of his opening hand. Four land, an Arcbound Worker, a Frogmite and Echoing Decay. He shipped it back and drew six. This time, they were all land. He didn't hesitate to go to five.
 

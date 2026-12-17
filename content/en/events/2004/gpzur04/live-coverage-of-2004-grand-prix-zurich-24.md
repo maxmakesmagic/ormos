@@ -76,7 +76,7 @@ render_recovery:
   - Mindslaver
   occurrences: 26
 ---
-![](https://www.wizards.com/sideboard/images/gpzur04/sf1_1.jpg) The lone Swiss keeping the dream alive. He doesn't have a lot of public right now but that doesn't stop him from feeling happy about this matchup. Before the Top 8, Sebastien said he wasn't afraid of any of the decks... except Bucher's. Bucher said he would rather play with Roux than Roux's quarterfinals' opponent, Timo Groth. So things are not looking good for the French.
+![](https://i.ormos.uk/b1/be/b1be2bbe34425b7ebbf0a8a9fcb8bf1f6a1ffe3173ab7ca05d8c87b78c85a4d9.jpg) The lone Swiss keeping the dream alive. He doesn't have a lot of public right now but that doesn't stop him from feeling happy about this matchup. Before the Top 8, Sebastien said he wasn't afraid of any of the decks... except Bucher's. Bucher said he would rather play with Roux than Roux's quarterfinals' opponent, Timo Groth. So things are not looking good for the French.
 
 ### Game 1
 
@@ -121,7 +121,7 @@ He settled on Troll Astetic. Another Reap and Sow with entwine took away his thi
 Manuel: "I think you will hate this card after this game."  
  Sebastien: "This is worst than a circus."
 
-![](https://www.wizards.com/sideboard/images/gpzur04/sf1_2.jpg)
+![](https://i.ormos.uk/62/94/6294cd0c0c4883752fd3a45aeef925b8036484e6d708162afb6d5a0b693558ed.jpg)
 
 The French dropped Eternal Witness returning a Forest. Again Bucher gave him no room to work with: he dropped and used Mindslaver. When the dust cleared Roux had lost his whole team and missed another land drop.
 

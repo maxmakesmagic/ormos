@@ -278,7 +278,7 @@ Greater Good/Yosei lockdown, with a Hana Kami engine in the sideboard. I played 
 
 ### Shuhei Nakamura
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/top8_nakamura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei Nakamura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/ba/70babc87d8a58848b5b2f20fac19ec6ee3fa0a2bca1e0d7faf1cf6e957c0fede.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei Nakamura</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Japan's Shuhei Nakamura started his year out with a Top 8 in Columbus and could easily be playing in his third Top 8 at Worlds if not for a narrow miss in Philadelphia on tiebreakers, when he finished 9th. Shuhei was just happy to be in the Top 8 after his miss in Philly and was hoping to improve on his finish from Columbus. 
 
@@ -322,7 +322,7 @@ Japan's Shuhei Nakamura started his year out with a Top 8 in Columbus and could 
 
 ### Andre Coimbra
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/top8_coimbra.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Andre Coimbra</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/66/8a/668a6b0e860ab5ec245f523555814b6c802e0e903dcd1818f2487efe4a5261d9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Andre Coimbra</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Andre Coimbra was also a member of the Portuguese National team like Marcio. The two players would be getting a little less practice than their Top 8 counterparts. He had to like his chances for teams as he was one of the players to go 6-0 on Day Two after getting off to a weak 3-3 start on Day One. Andre was playing in his very first Pro Tour. His best finish before this event was last weekend in Beijing when he ended up in 17th place. 
 
@@ -368,7 +368,7 @@ Andre Coimbra was also a member of the Portuguese National team like Marcio. The
 
 ### Akira Asahara
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/top8_asahara.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Akira Asahara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/80/f880eb61d9dfca9888aad9d5f75b35af676cb2e4ac074b391daaae9b9cf1a1c3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Akira Asahara</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Akira Asahara is a greatly respected player and deck designer in Japan who has always seemed to be on the cusp of breaking through to his first Top 8. His unorthodox deck approach to deck design served him well this weekend when he went 5-1 with an Enduring Ideal deck during the Standard portion. He was overjoyed that he finally reached the elimination rounds but was nervous about his chances to advance against a counterspell-based deck in the first round. 
 

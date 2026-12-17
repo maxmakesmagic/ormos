@@ -88,7 +88,7 @@ render_recovery:
   - Looming Hoverguard
   occurrences: 36
 ---
-![Alex Shvartsman](http://www.wizards.com/sideboard/images/usnat04/fm9_1.jpg "Alex Shvartsman") Shvartsman should be the only undefeated player, but he got a match loss for improper deck registration. He was quick to point out with a laugh that it's happened to him about twice per season throughout the years. Apparently, it's not something that will keep him up tonight, as everyone at his pod is envious of the deck he ended up with. It contains two Trinket Mages with Leonin Bola and Skullclamp, in addition to plenty of efficient fliers and Blinding Beam.
+![Alex Shvartsman](https://i.ormos.uk/c8/97/c897c12336c472a0995f220c29f23929603479cbaa450741ac515c889964c607.jpg "Alex Shvartsman") Shvartsman should be the only undefeated player, but he got a match loss for improper deck registration. He was quick to point out with a laugh that it's happened to him about twice per season throughout the years. Apparently, it's not something that will keep him up tonight, as everyone at his pod is envious of the deck he ended up with. It contains two Trinket Mages with Leonin Bola and Skullclamp, in addition to plenty of efficient fliers and Blinding Beam.
 
 Bill Stead- "Alex's deck is the best one I've ever passed. Seriously, the best deck I've *ever* passed."
 
@@ -114,7 +114,7 @@ Bill Stead (in another feature match)-"Thanks for the Sword of Light and Shadow.
  Shvartsman- "Sorry, I had to take a Skullclamp." (plays it)  
  Walls- "I knew that was coming as soon as he said that!"
 
-![Gabe Walls](http://www.wizards.com/sideboard/images/usnat04/fm9_2.jpg "Gabe Walls")
+![Gabe Walls](https://i.ormos.uk/39/85/39859593e5b413b0d4b01500728e84cdfaf286b434bab7f89a7a72db8af5f48f.jpg "Gabe Walls")
 
 It went on a Leonin Den-Guard, but Walls had the right answer in Engineered Explosives. The Boar still got through for five, but Alex counterattacked for four before playing Silver Myr and a Windwalker. Walls played a Headdress, and the Myr blocked the Boar. Shvartsman played a Looming Hoverguard, and Walls responded by sacrificing the Headdress, the only artifact on the table. Shvartsman's flying team attacked for five, giving him a lethal attack on the following turn. Walls drew and conceded, and Shvartsman showed the Blinding Beam in his hand that would have been pure overkill.
 

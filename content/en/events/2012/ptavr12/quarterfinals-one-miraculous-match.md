@@ -68,7 +68,7 @@ archive_source:
   sha256: 0f0a558dcfb122dc92e355104805545ab125ec0fa16f9abd89eecd40419902b8
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf1)
 
   
 [Joshua Cho  
@@ -83,7 +83,7 @@ Jon Finkel
 Alexander Hayne  
 (White-Blue Miracle)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf3)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf3)
 
   
 [Naoki Shimizu  
@@ -97,7 +97,7 @@ Wait...it isn't 1999. Let me double check...nope, definitely 2012. Then I must h
 
 I know what you're thinking, that it's going to take some sort of divine intervention for Canadian Alexander Hayne to beat Finkel, right? Some sort of miracle. Well fortunately for him, Hayne came prepared. Of all the decks in the Top 8, Hayne's White-Blue Miracle deck, named Hallelujah, has just enough stalling power in [Devastation Tide](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastation+Tide) and [Terminus](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) that it might prove to be the biggest challenge for Finkel's UGw Tempo Geists deck. It was Finkel and his Geists of Pro Tours past versus Hayne and his divine miracles in an epic spiritual showdown. May the best Unsolved Mysteries episode win.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_finkel_vs_haynes.jpg)
+![](https://i.ormos.uk/11/d4/11d498f26d43a148eba6a8bc92080864566a7394b3a0ef5b80b7be101ad97b6e.jpg)
 
 *Jon Finkel and Alexander Hayne get started in a battle of Geists versus Miracles.*
 
@@ -107,7 +107,7 @@ I know what you're thinking, that it's going to take some sort of divine interve
 
 Finkel won the die roll and chose to go first. He opened with an [Invisible Stalker](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invisible+Stalker) that quickly suited up for a [Spectral Flight](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Flight). Hayne dropped to 17. Then to 14. After that, Hayne managed to miracle a [Devastation Tide](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastation+Tide), returning Finkel's Stalker and his pants to his hand. Despite the temporary setback, Finkel merely replayed them both on his next turn. Hayne didn't have anything to answer them on the following turn, and took a hefty beating when Finkel used an [Increasing Savagery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Increasing+Savagery) to make it 8 points of damage, reducing Hayne to 6.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_finkel1.jpg)
+![](https://i.ormos.uk/8b/f8/8bf8be9c978283075c07753201bb25207177597b062b5b66f175afa2ce480087.jpg)
 
 *Finkel crashes in with his ghostly army.*
 
@@ -139,7 +139,7 @@ Finkel's five-card hand held an aggressive start. [Avacyn's Pilgrim](https://web
 
 Finkel untapped and then used a [Geist of Saint Traft](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) of his own to clear away Hayne's, opening the way for his [Strangleroot Geist](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) to drop Hayne to 13. Hayne tried to [Think Twice](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) into a miracle but found nothing, taking the damage. On his turn, Hayne made a Tamiyo, the Moon Sage, on his turn, using it to lock down Finkel's lone [Island](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island), leaving him with only two [Forest](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s and an [Avacyn's Pilgrim](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) for mana sources. Finkel attacked Tamiyo down to three loyalty and passed the turn with three mana up. Hayne wisely used Tamiyo to lock up one of Finkel's lands before using Terminus to clear the board.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_haynes1.jpg)
+![](https://i.ormos.uk/34/66/346651428a9cdb55b2fc8ff1897b88821dcf55fd5e982971f75001b4061ffae2.jpg)
 
 *Hayne puts the game on lock-down courtesy of [Tamiyo, the Moon Sage](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tamiyo%2C+the+Moon+Sage).*
 
@@ -169,7 +169,7 @@ Finkel started with a first-turn [Avacyn's Pilgrim](https://web.archive.org/web/
 
 Finkel swung for 6, dropping Hayne to 13. With a handful of cards, he had no other play, content to skirt Hayne's mass removal with the single-threat approach. For his part, Hayne appeared to have nothing to do. He drew his card and thought for only a minute before passing the turn back. Finkel decided to add another creature to his side, a [Strangleroot Geist](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), before attacking. Hayne used a [Snapcaster Mage](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) to chump block the large Pilgrim, keeping himself above 10. No miracles awaited him on top of his deck this time either. He had a full seven cards in his hand, but all he could do was make a [Geist of Saint Traft](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft). Finkel confirmed that Hayne couldn't play a sixth land before choosing to [Dissipate](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate) it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_finkel2.jpg)
+![](https://i.ormos.uk/af/f4/aff49ad0df95c14609219f11fcded1505f667cd053e0e756e381bd971b10ddbe.jpg)
 
 *Over the many years of becoming familiar with the Pro Tour Sunday stage, Finkel remains stone cold when playing his matches.*
 
@@ -203,7 +203,7 @@ Uncharacteristically, Finkel had no play for turns one, two, *or* three, which p
 
 Hayne untapped and killed Garruk with his Angel. He then used a [Feeling of Dread](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) in Finkel's upkeep to tap down the soulbonded creatures. When Finkel tried to make another Wolfir/Wolf pair with his second Wolf, Hayne stopped them once again with his [Feeling of Dread](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread). Hayne attacked for 4, dropping Finkel to 16. He then used [Temporal Mastery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) to set up another turn, and another draw step.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_haynes2.jpg)
+![](https://i.ormos.uk/2a/77/2a7736c44fe94fe057c1914abeb761247ee4ec19cd0ba9b3a64502ca972e95ab.jpg)
 
 *Miracles come to those who wait, and in Hayne's case, he doesn't ever have to wait too long.*
 
@@ -247,7 +247,7 @@ For his part, Hayne was just playing lands and saying go as well. The first cont
 
 Finkel used an [Abundant Growth](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundant+Growth) to dig a little deeper, but still didn't have a play. Hayne attacked him down to 8. Finkel took one more crack at what was probably zero outs before conceding to Hayne.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/qf_hayneswins.jpg)
+![](https://i.ormos.uk/0a/25/0a25f7c205a77ab1d00fcfb8fd9c84daa37f51e8c21e0230881577f8852a5347.jpg)
 
 *Hayne's countrymen congratulate him on his victory against Jonny Magic.* 
 

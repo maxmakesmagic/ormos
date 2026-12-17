@@ -64,7 +64,7 @@ Tan was the higher seeded player and naturally opted to play first. Duke was for
 
 Tan opened with the nuts draw of [Blinkmoth Nexus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus), [Mox Opal](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), [Ornithopter](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), Memnite and [Cranial Plating](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus)
+[![](https://i.ormos.uk/a6/01/a6011d2000c44b2e2f792489988bebae16e0c4c3674bfc76f51e447d5c65adee.jpg)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Opal)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal)
 
@@ -72,7 +72,7 @@ Tan opened with the nuts draw of [Blinkmoth Nexus](https://web.archive.org/web/2
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnite)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 Duke's [Thoughtseize](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) forced Tan to ditch his last non-land card, [Etched Champion](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), but that did not stop Tan from attacking for 7 the next turn.
 
@@ -88,7 +88,7 @@ Duke was cursed with a mulligan once again but was momentarily relieved that Tan
 
 However, the reason why Tan had kept the slow draw had become apparent when he dropped [Ornithopter](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and a second [Inkmoth Nexus](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) to cast the dreaded [Blood Moon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
   
 *Reid Duke is somewhat locked under [Blood Moon](https://web.archive.org/web/20150628000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).*

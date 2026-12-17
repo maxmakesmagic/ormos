@@ -647,7 +647,7 @@ Drafting veterans, Chris Lachmann and Tim Aten knew exactly what they were looki
 
 Aten, passing to Lachmann, picked up black early-a first-pick Kulrath Knight into River's Grasp. Staying mainly with the darkness throughout pack one, Aten picked up some stray blue and red cards that fell his way, waiting to see what Lachmann would hand him in pack two. Lachmann, after taking a first-pick Silkbind Faerie, wasted little time deciphering that Aten was staying away from white, and he gobbled it up whole with a Safehold Elite leading the gobbling festivities (not to be confused with a Goblin Festival).  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/draft1_atenlachmangadiel.jpg"><br><i>Left to right, Tim Aten, Chris Lachmann, Gadiel Szleifer</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/76/25/76252e932e156b03341a0dabf5920d4e7930af578e4f4462a3fc06473feb3da1.jpg"><br><i>Left to right, Tim Aten, Chris Lachmann, Gadiel Szleifer</i></td></tr></tbody></table>
 
 With blue as a possible splash for both of the combatants, pack two was more interesting, offering Lachmann a third-pick Mistmeadow Witch over a Safehold Elite he was hoping would table (it didn't). However, other than that slight blue departure, Lachmann stuck to his white guns, nabbing a Prison Term and Turn to Mist, with an interesting pick of Niveous Wisps over a Safehold Duo that would have fit perfectly in his mostly absent four-drop slot. Aten couldn't have been happier with Lachmann's color choice. This allowed him to pick up some great blue grabbing three Briarberry Cohorts, a Faerie Swarm, a Cemetery Puca, and two Consign to Dreams.
 
@@ -692,7 +692,7 @@ Deckbuilding went quickly as he favored the removal of Burn Trail and Puncture B
 
 Gerard Fabiano did just about the smartest thing anyone can do when drafting: He listened to Jon Finkel.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/draft1_fabheezy.jpg"><br><i>Gerard Fabiano, left, and Mark Herberholz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/51/42/5142ec2b820ad9819b24bf5b781764a0aa60c58f8bc98ea527058113ef60bd6f.jpg"><br><i>Gerard Fabiano, left, and Mark Herberholz</i></td></tr></tbody></table>
 
 "I asked Finkel the other day and he told me to draft red," said Fabiano. "He said he had been drafting blue and having trouble. So I passed the blue control magic for a red 2/1." 
 
@@ -708,7 +708,7 @@ Demigod of Revenge was the quick first pick for the second *Shadowmoor* pack, ce
 
 Meanwhile on table 5 three more stars of the game sat down to do battle. Michael Jacobs, a member of the 2008 U.S. National team, sat across from the other Pro Tour-San Diego champion in Jacob Van Lunen and Starcitygames.com columnist and Grand Prix finalist Zac Hill. All three players appeared to focus on a mono-colored strategy. Hill quickly went red after opening a Burn Trail and getting a Power of Fire second pick. The color would stay strong for him throughout the three drafts and he would add a Jaws of Stone, Grief Tyrant, and Flame Jab to his pile. Of the three names, he was the one most indebted to a second color relying on green to provide fat in the form of two Crabapple Cohorts and a pair of Wickerbough Elders as well. To shore up a weak point in his curve at the two-slot, Hill went so far as to draft Rustrazor Butchers as early as fifth. With Power of Fire he can afford to do that, knowing he could eventually use the 1/2's wither to wear his opponent's blockers down.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/draft1_jacobs.jpg"><br><i>Michael Jacobs</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8f/31/8f3176d8006d457e67bbb00fbfe53e1e9a5075f1a51d08d74382c9f14a734c40.jpg"><br><i>Michael Jacobs</i></td></tr></tbody></table>
 
   
  Jake Van Lunen on the other hand could be seen shaking his head during his portion of the draft. He seemed very disappointed after his first pack with a deck that looked all over the place and included two Manamorphose, Giantbaiting, Ballynock Cohort, and even some mid-level blue cards. His goal, however, was to try to go mono-color and stay flexible through the third pack so the train wasn't necessarily derailed. He got things on track in the second pack picking up some Burn Trails and additional Giantbaitings and making it appear he could assemble a monored deck, perhaps splashing for some additional powerful cards. *Eventide* changed that giving him an early Ashling, the Extinguisher. By the time he moved to deckbuilding he was looking at an almost entirely red deck "splashing" Ashling. That meant he'd have to play a few weak cards, however, in the form of a Traitor's Roar and two copies of Poison the Well. When he realized that he began reconsidering and looked for a way to fit in Fists of the Demigod and a Smoldering Butcher.

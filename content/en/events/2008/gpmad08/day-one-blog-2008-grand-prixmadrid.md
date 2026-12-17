@@ -250,7 +250,7 @@ Still, 1466 is not too shabby either. In fact, it is still the third-largest GP 
 
 That means there will be nine rounds of Sealed Deck play today, split into two tournaments, with the top 64 from each advancing to tomorrow’s draft rounds.
 
-![](http://www.wizards.com/sideboard/images/gpmad08/crowd.jpg) 
+![](https://i.ormos.uk/17/1a/171a17a1abd61a6cfba840de731dcb25d69a229db87a9c773694254277894842.jpg) 
 
   
   
@@ -265,13 +265,13 @@ And indeed, temperatures in the Spanish capital of Madrid on this weekend rise t
 
 The convention center (featuring a highly esteemed air-conditioning system itself) is located in the middle of the Casa de Campo, a park with a lake, a zoo, and other recreational amenities. Usually, there are lush green gardens reminiscient of *Lorwyn*, but at this time of year the vegetation is suffering considerably...
 
-![](http://www.wizards.com/sideboard/images/gpmad08/vegetation.jpg) 
+![](https://i.ormos.uk/03/62/036260fe1cbdb9ddf8042e169ac7e637a324d259efe99d07434abf8b46f5013b.jpg) 
 
 Supposedly, this *is* grass, but neither is it green, nor growing, instead opting to turn into straw while still rooted.
 
 However, some refuse to show signs of weakness. Tomoharu Saitou, road warrior par excellence, made the trip from Japan and despite the heat, he is *of course* wearing what has become his trademark attire, or possibly, lucky charm.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/saitou.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saitou</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/af/57af398cb46737ca310e538ebe918480369e564aaddcd7588dc5f9ec4ce4c66a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saitou</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
@@ -295,13 +295,13 @@ During the first three rounds the pros don’t have to play thanks to the byes t
 
 Tomoharu Saitou sure is determined to make his pool work. “The best thing about it,” he says, “are the two Snakeform, the best common from *Eventide*. The worst is, no good rares.” He shows his Woodfall Primus which might be a little too expensive and his Spawnwrithe which is not exactly a gamebreaker in and of itself. If you mix it with Snakeform, however, the small trampler might be starting to sprout some cousins. Overall, Saitou likes his chances.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="http://www.wizards.com/sideboard/images/gpmad08/qq1_saitou.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Some say licking cards makes them extra lucky</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="http://www.wizards.com/sideboard/images/gpmad08/qq2_ruess.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Jan Ruess lays down the law with Prison Term</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="https://i.ormos.uk/6e/b4/6eb45f2a2d1516cd98690de46279aa710aadcbbbf9cb9d3626ad6626efa7d140.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Some say licking cards makes them extra lucky</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="https://i.ormos.uk/00/9c/009cab28741b42270c6b107d236b4923e4723c9c2d2d74fd65c6567bda1700c4.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Jan Ruess lays down the law with Prison Term</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Jan Ruess from Germany is running with a (mostly) red and white deck. He is quite happy with the removal he got: Prison Term, Puncture Blast, Burn Trail, and the deadly combination of Jaws of Stone and Elsewhere Flask. “Oh, and Silkbind Faerie probably counts as well,” he adds. On the other hand he is not so well endowed in the rare department and he’s worried about his mana base. “Some cards really are a bit too difficult to cast.”
 
 Frank Karsten is here today and ready to give some insight into the workings of the brand-new format: “I’m not sure I build my pool correctly. That’s why I gave it to him.” On cue fellow Dutch Robert van Medevoort comes over, and adds: “And he’s building my pool. Especially now with *Eventide* there are so many options, it’s really interesting to just shuffle up all the cards and pass them to someone else.”
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="http://www.wizards.com/sideboard/images/gpmad08/qq3_karsten.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Frank Karsten</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="http://www.wizards.com/sideboard/images/gpmad08/qq4_meedevort.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Robert van Medevoort</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="https://i.ormos.uk/70/19/701967ed0274ac117c1b551fb3e467b527b09e304f72856c8831a679939258f9.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Frank Karsten</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;            <div>&#10;              <img src="https://i.ormos.uk/51/22/5122e3076ec00ce1341ef271c0098547144a50d92c1bbeb93b1444b98fcc333f.jpg">&#10;            </div>&#10;            <div>&#10;              <i>Robert van Medevoort</i>&#10;            </div>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 “It may be difficult, but I really like the format, because it’s so skill-intensive,” Karsten says. Meedevort agrees while he’s pondering over Karsten’s pool: “You certainly have to think more. With all these hybrid cards one can realistically play any color. Unlike other formats, here you cannot easily eliminate one of them.”
 
@@ -320,7 +320,7 @@ First of all, for all of you at home who might be interested in seeing for yours
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>Ballynock Cohort</a>&#10;      <br>&#10;      <a>Barrenton Medic</a>&#10;      <br>&#10;      <a>Goldenglow Moth</a>&#10;      <br>&#10;      <a>Inqisitor’s Snare</a>&#10;      <br>&#10;      <a>Kithkin Rabble</a>&#10;      <br>&#10;      <a>Kithkin Shielddare</a>&#10;      <br>&#10;      <a>Rune-Cervin Rider</a>&#10;      <br>&#10;      <a>Kithkin Spellduster</a>&#10;      <br>&#10;      <a>Silkbind Faerie</a>&#10;      <br>&#10;      <a>Thoughtweft Gambit</a>&#10;      <br>&#10;      <a>Zealous Guardian</a>&#10;      <br>&#10;      <a>Edge of the Divinity</a>&#10;      <br>&#10;      <a>Nip Gwyllion</a>&#10;      <br>&#10;      <a>Unmake</a>&#10;    </td>&#10;    <td>&#10;      <a>Consign to Dream</a>&#10;      <br>&#10;      <a>Merrow Wavebreaker</a>&#10;      <br>&#10;      <a>Prismwake Merrow</a>&#10;      <br>&#10;      <a>Banishing Knack</a>&#10;      <br>&#10;      <a>Indigo Faerie</a>&#10;      <br>&#10;      <a>Inundate</a>&#10;      <br>&#10;      <a>Merrow Levitator</a>&#10;      <br>&#10;      <a>Gravelgill Duo</a>&#10;      <br>&#10;      <a>Memory Sluice</a>&#10;      <br>&#10;      <a>Oona’s Gatewarden</a>&#10;      <br>&#10;      <a>Crag Puca</a>&#10;      <br>&#10;      <a>Inside Out</a>&#10;      <br>&#10;      <a>Noggle Bandit</a>&#10;      <br>&#10;      <a>Noggle Bridgebreaker</a>&#10;    </td>&#10;    <td>&#10;      <a>Crowd of Cinders</a>&#10;      <br>&#10;      <a>Plague of Vermin</a>&#10;      <br>&#10;      <a>Crumbling Ashes</a>&#10;      <br>&#10;      <a>Merrow Bonegnawer</a>&#10;      <br>&#10;      <a>Talara’s Bane</a>&#10;      <br>&#10;      <a>Splitting Headache</a>&#10;      <br>&#10;      <a>Torture</a>&#10;      <br>&#10;      <a>Ashenmoor Liege</a>&#10;      <br>&#10;      <a>Fists of the Demigod</a>&#10;      <br>&#10;      <a>Manaforge Cinder</a>&#10;      <br>&#10;      <a>Scar</a>&#10;      <br>&#10;      <a>Torrent of Souls</a>&#10;      <br>&#10;      <a>Traitor’s Roar</a>&#10;      <br>&#10;      <a>Gift of the Deity</a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="3">&#10;      <br>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a>Blistering Dieflyn</a>&#10;      <br>&#10;      <a>Bloodmark Mentor</a>&#10;      <br>&#10;      <a>Inescapable Brute</a>&#10;      <br>&#10;      <a>Mudbrawler Cohort</a>&#10;      <br>&#10;      <a>Chaotic Backlash</a>&#10;      <br>&#10;      <a>Fiery Bombardment</a>&#10;      <br>&#10;      <a>Hatchet Bully</a>&#10;      <br>&#10;      <a>Heartlash Cinder</a>&#10;      <br>&#10;      <a>Scuzzback Scrapper</a>&#10;      <br>&#10;      <a>Belligerent Hatchling</a>&#10;      <br>&#10;      <a>Tattermunge Witch</a>&#10;    </td>&#10;    <td>&#10;      <a>Woodlurker Mimic</a>&#10;      <br>&#10;      <a>Crabapple Cohort</a>&#10;      <br>&#10;      <a>Gloomwidow’s Feast</a>&#10;      <br>&#10;      <a>Tower Above</a>&#10;      <br>&#10;      <a>Tilling Treefolk</a>&#10;      <br>&#10;      <a>Elvish Hexhunter</a>&#10;      <br>&#10;      <a>Raven’s Run Dragoon</a>&#10;      <br>&#10;      <a>Safewright Quest</a>&#10;      <br>&#10;      <a>Favor of the Overbeing</a>&#10;      <br>&#10;      <a>Grazing Kelpie</a>&#10;      <br>&#10;      <a>Shorecrasher Mimic</a>&#10;    </td>&#10;    <td>&#10;      <a>Madblind Mountain</a>&#10;      <br>&#10;      <a>Blight Sickle</a>&#10;      <br>&#10;      <a>Chainbreaker</a>&#10;      <br>&#10;      <a>Lurebound Scarecrow</a>&#10;      <br>&#10;      <a>Fang Skulkin</a>&#10;      <br>&#10;      <a>Puncture Blast</a>&#10;      <br>&#10;      <a>Boggart Ram-Gang</a>&#10;      <br>&#10;      <a>Deus of Calamity</a>&#10;      <br>&#10;      <a>Runes of the Deus</a>&#10;      <br>&#10;      <a>Rendclaw Trow</a>&#10;      <br>&#10;      <a>Double Cleave</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/bucher.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Manuel Bucher</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f9/7e/f97e9a194a55043b4a239fde898fc6aeb08f7b7f6bdc5bd7e104be876dc2b6ef.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Manuel Bucher</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 “In other formats I usually start out on deck construction by sorting the pool by color,” Bucher said. “But in this one first of all I just take look through the whole pile to see if anything sticks out. Any bombs, any color with an unusually high number of solid cards. More often than not, that already yields an answer.”
 
@@ -401,7 +401,7 @@ The pool might be strong but it takes a good player to work out all the small --
 
   
 
-![](http://www.wizards.com/sideboard/images/gpmad08/bucher_deck.jpg) 
+![](https://i.ormos.uk/e4/e4/e4e4a11f1d937483e4c9e8256cd0a518c834d6547313cbeea1dfb3bacbd9cf7d.jpg) 
 
   
   
@@ -421,7 +421,7 @@ Eighteen Rounds from now somebody will be crowned champion. That final matchup w
 
     *by Tobias Henke*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/sergio_hernandez.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sergio Hernandez</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c5/57/c557e226cdd6bea7f6dc525282a628bec22e724a202216eec81ca2c1580fabd8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sergio Hernandez</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sadin made the long trip from the US and is determined to get some use out of his free 3-0 start. His opponent from Spain had three byes as well from winning a GP trial. So we might not be seeing 3-0 decks in action, afterall.
 
@@ -435,7 +435,7 @@ Hernandez’ Outrage Shaman and Flame Jab could slow down the bleeding, but coul
 
 Hernandez had the first play once again, this time in the form of Scuzzback Scrapper, followed by Tatterkite, while Sadin had Trip Noose, followed by Hoof Skulkin. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/steve_sadin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve Sadin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a9/c9/a9c939e50d1276985264638aaaf6028a10b869c4d52eb59f0f3861124615dfad.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steve Sadin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Turn four saw Hernandez without a play and he opted to block Sadin’s Skulkin with his Scrapper. That finally allowed Sadin to drop the bomb, a potentially very big Wakethresher, which otherwise might have died to the lowly Scuzzback Scrapper. Hernandez chose to clear the board (excepting his Tatterkite) by means of Firespout.
 
@@ -452,7 +452,7 @@ Soon after this quick match was over.
 
     *by Tobias Henke*
 
-![](http://www.wizards.com/sideboard/images/gpmad08/traders.jpg) Despite not being a Constructed format GP, the traders at the venue are very happy with sales so far. Apparently, quite a lot of Spanish players use the opportunity to get their hands on some of the new cards and on many older ones as well.
+![](https://i.ormos.uk/c1/8c/c18c359acecb4f6f784de6ae42a64c9df16832afbb3e43178538f20114a2a9ba.jpg) Despite not being a Constructed format GP, the traders at the venue are very happy with sales so far. Apparently, quite a lot of Spanish players use the opportunity to get their hands on some of the new cards and on many older ones as well.
 
 When asked about the best-selling card from Eventide, all the dealers unanimously answered: “Talara’s Battalion!” Apparently, the new hybrid lands are selling well too, and one dealer’s best-selling list included Wake Thrasher...
 
@@ -462,9 +462,9 @@ But nothing’s even close to the green 4/3. Even his smaller cousin Nettle Sent
 
 Also high in demand are cards signed by their respective artists. Mark Tedin and Rob Alexander have done so today hour after hour and still the line of waiting players, holding their favorite cards, is densely populated. In case you’re interested, Rob Alexander narrowly beats Mark Tedin with a line of 31 people to 28.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/mark_tedin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Tedin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/71/b2/71b292e0631b1033051145cd60a9329be15070a5a53534b45ec918e166731803.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mark Tedin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmad08/rob_alexander.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Alexander</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a9/a4/a9a4085476acd6d0a0c00206a472b9a55c899d7851edbfc68465c99e203b472b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rob Alexander</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
@@ -477,7 +477,7 @@ Because of a delay in the blue bracket of the tournament the players had to wait
 
 But no, in fact Bucher started with Noggle Bandit and Hatchet Bully, while Wiegersma only had Umbral Mantle on turn three followed by an immediately equipped Harvester Gwyllion. The Swiss played Lurebound Scarecrow and Woodlurker Mimic and again attacked with his Bandit.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpmad08/manuel_bucher_antoine_ruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Manuel Bucher &amp; Antione Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/77/de/77de4addcd2c4a2138e1f08c90f29d2d4214f6d623081dd66ce8d7b774bfbabb.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Manuel Bucher &amp; Antione Ruel</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Barrenton Medic came down from Wiegersma, but when the 4/4 scarecrow and the Bandit attacked he still couldn’t block and went to ten. Bucher furthered his offense with Belligerent Hatchling. Wiegersma got his Medic to carry the equipment and passed the turn. This did not only stop all of Bucher’s creatures except for the Noggle from attacking, but also allowed Wiegersma to prevent those two damage. However, Bucher added Deus of Calamity to his side of the board.
 
@@ -489,7 +489,7 @@ This time Bucher had Tattermunge Witch on turn two, Wiegersma Battlegate Mimic -
 
 But this time it was to slow. Wiegersma had already taken too much damage in this game and succumbed to Puncture Blast.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpmad08/jelger_wiegersma.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jegler Wiegersma</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/22/22/22222b2db75f7fef7063ace5c61cd77417d44fb32e70efa680d53b9e9bc43fc8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jegler Wiegersma</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Manuel Bucher 1-1 Jelger Wiegersma** 
 
@@ -543,7 +543,7 @@ Cenn’s Enlistment did some recruiting on Leeuwen’s side of the board, while 
 
 **Joel Calafell 1-0 Arjan van Leeuwen** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpmad08/arjan_van_leeuwen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Arjan van Leeuwen takes it all in stride</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6b/a6/6ba667534841b931bfe104669e6a036dd8b10797398caaff7dc2b101be820935.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Arjan van Leeuwen takes it all in stride</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Calafell had to take mulligan for Game 2 and Arjan started with Restless Apparition, while Calafell had Riverfall Mimic. Next up Puncture Blast killed the Apparition, Torture tortured the Mimic. Once again the board was bereft of creatures. Leeuwen’s Blowfly Infestation didn’t change this, but his DuergarAssailant and his second Restless Apparition did.
 
@@ -555,7 +555,7 @@ Restless Apparition was recast and Leeuwen expanded his offense with Ballynock C
 
 **Joel Calafell 1-1 Arjan van Leeuwen** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpmad08/joel_calafell.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joel Calafell makes his move</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2b/a3/2ba3869deb5d1bfd97d0fa85afa8d8fcfd74bc973a3ab09113f2710ccea7e7d9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joel Calafell makes his move</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In this game a very interesting, high-power stalemate developed: On one side there was Calafell who had Furystoke Giant, a token from Call the Skybreaker (revealing his fourth rare of the match), Dominus of Fealty, Oona, among some smaller creatures, on the other side Leeuwen had Trip Noose, Blowfly Infestation, Souls Snuffers (a deadly combo with the Infestation), some minor creatures, and Mercy Killing to get rid of Oona.
 

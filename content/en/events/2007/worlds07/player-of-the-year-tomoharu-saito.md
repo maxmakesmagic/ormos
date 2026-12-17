@@ -53,7 +53,7 @@ archive_source:
   sha256: 31c71dbd318a380d557eec65f72a705d982ee1ca8a9175fd754c248984e05a74
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/poy_saito.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saito claims the 2007 Player of the Year race.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cf/2f/cf2fb85164981c23f22a0d6ad8b1a5f2b18e6f17024a0e595b1bb3dcfd647725.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tomoharu Saito claims the 2007 Player of the Year race.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tomoharu Saito is one of the strong Japanese players who has made that country such a dominating force over the past few years on the Pro Tour, but one thing he hadn’t done was follow countrymen Kenji Tsumura and Shouta Yasooka into the elite club of players who have called themselves “Player of the Year.” That all changed this season as the Pro Tour–Charleston champion capped a strong 2007 season at the World Championships held in New York City.
 

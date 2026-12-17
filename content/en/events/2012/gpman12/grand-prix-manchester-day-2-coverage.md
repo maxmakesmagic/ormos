@@ -771,7 +771,7 @@ Sveinung remarked that his draft went well. "It's a synergistic Black-White huma
 
 In round 11, however, Sveinung immediately fell at the hands of Belgium's Marijn Lybaert and his 15/5 trampler. Wait ... a 15/5 trampling creature? How? Well, Marijn had a big turn with [Charmbreaker Devils](https://web.archive.org/web/20120421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmbreaker+Devils): he first used Traiterous Blood to turn it into an 8/4, and topped it off with [Wild Hunger](https://web.archive.org/web/20120421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Hunger) for an impressive +7/+1. Astonishing!
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpman12/Marijn%20Lybaert%27s%20dreams%20of%20a%20big%20Charmbreaker%20Devil%20came%20true.jpg)
+![](https://i.ormos.uk/cc/05/cc055d1aba2c8b014ab0fd12364410b11503d873ad9240205789fa7ea8b8d857.jpg)
 
 *Marijn Lybaert's dreams of a big [Charmbreaker Devil](https://web.archive.org/web/20120421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charmbreaker+Devil) came true* 
 

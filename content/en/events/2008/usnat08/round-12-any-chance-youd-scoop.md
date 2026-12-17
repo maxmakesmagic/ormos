@@ -149,7 +149,7 @@ With David Sharfman the only remaining undefeated a whopping eleven rounds in, I
  After both decks came back clean, the two potential future national teammates shuffled up.  
 **Game 1**  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r12cheon.jpg"><br><i>Will Paul Cheon be the one to knock David Sharfman off his pedestal?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/eb/ae/ebaeda8b0df5c0e89f1c4c139472b49e7694cd2f39566e8ff2913ec2da36c249.jpg"><br><i>Will Paul Cheon be the one to knock David Sharfman off his pedestal?</i></td></tr></tbody></table>
 
 For two players angling to represent their country, Cheon and Sharfman were awfully chatty about their deck choices and card selections prior to the game.  
  Cheon led with Ancestral Visions while Sharfman was content to simply build his mana with Vivid and storage lands. An attempted Shadowmage Infiltrator from Cheon was Rune Snagged.  
@@ -181,7 +181,7 @@ Cheon, on the play, mulliganed down to six while Sharfman kept his initial hand.
  "Yeah, I think so."  
  After that disheartening revelation for Sharfman, he kept his seven. Cheon stayed put as well.  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r12sharfman.jpg"><br><i>David Sharfman took off his hat.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/54/15/5415526a8c1342482011ad655e992767211ebe2f454d40b3a6ab9b322252b207.jpg"><br><i>David Sharfman took off his hat.</i></td></tr></tbody></table>
 
 Sharfman's keep turned questionable, however, as he missed his third land drop. Cheon, noting that a keep like that had to indicated Rune Snag, simply suspended Visions and got aggressive again with Mutavault.  
  Sharfman found his third land on his fourth turn, but nothing else and passed back. Cheon, trying to dictate the tempo, tapped out to make a Bitterblossom and attack with Mutavault again.  

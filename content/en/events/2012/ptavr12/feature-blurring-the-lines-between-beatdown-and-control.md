@@ -86,7 +86,7 @@ When asked if he looks to draft aggressive strategies, Paul explained that he is
 
 "I don't have enough experience drafting the format to say for sure, but my teammates seem pretty confident that White-Red Humans, Blue-Green Soulbond, and nearly Mono-Black Control are the best decks to draft. So it's not that I have a preference for aggressive or controlling decks in this format, but rather that I'm trying to draft one of several color pairs that happen to have a bunch of inherent synergies."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/rietzl.jpg)
+![](https://i.ormos.uk/b4/f0/b4f0430e4f2bd4dd50a470595a676feb71e49f1148900155ab03a9c827e3f424.jpg)
 
 *Paul Rietzl doesn't specifically draft beatdown or control decks in *Avacyn Restored*. He favors drafting color combinations instead.* 
 

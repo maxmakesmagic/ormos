@@ -441,7 +441,7 @@ Grand Prix Denver is the second stop on the North American Grand Prix circuit in
 
 Turn the time machine knobs back all the way to 2001. The month is August, and 402 players have shown up to Colorado to battle using the *Invasion* Block Constructed format. Future Hall of Famer Darwin Kastle manages to sneak into the Top 8 as well as his Your Move Games teammate Danny Mandel. The day will be ruled, however, by a young Brett Shears. At the age of 17 and after a 24 hour bus ride from Los Angeles, Shears managed to take the event down using a blue, black, and green tempo style deck inspired by legendary deckbuilder Brian Kowal.
 
-![](http://shadow.wizards.com/sideboard/images/GPDEN01/192winnerpicA.jpg) 
+![](https://i.ormos.uk/6d/17/6d17d289448e8cdd14c01a9932b8e71cbdb1e7586b6992db1fa9d54c9f7b642d.jpg) 
 
 ([Read full coverage of the event here](https://web.archive.org/web/20110219000000/http://www.wizards.com/sideboard/event.asp?event=GPDEN01).)
 

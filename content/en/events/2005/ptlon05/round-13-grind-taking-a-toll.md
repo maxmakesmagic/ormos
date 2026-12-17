@@ -70,7 +70,7 @@ render_recovery:
   - Teller of Tales
   occurrences: 28
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/fm13_aten_cunningham.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Two of North America's finest Magic writers battled it out.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7b/ff/7bff0e31756856b2b6635e8d47c51a9837325ac7cd2d88a1c18f8bd07521c14d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Two of North America's finest Magic writers battled it out.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tim Aten is coming off an appearance at the **Magic** Invitational and has an impressive 9-3 record here in London. His other accomplishments include a self-deprecating personality and winning Grand Prix-Chicago as a member of the team :B. Jeff Cunningham, or "Ffej" as he's known to his friends, has been a solid player on the Tour for a good number of years. He has one Pro Tour and three Grand Prix Top 8s to his name.
 
@@ -92,7 +92,7 @@ Between games Tim brought in Psychic Spear for Kaijin of Vanishing Touch.
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm13_aten.jpg"></div><div><i>Tim Aten, coming straight at you.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ae/20/ae2043d9c9e8c72593ce3f2ccdade12923cd30bc344de4d9bc7583e66fa7d6e0.jpg"></div><div><i>Tim Aten, coming straight at you.</i></div></td></tr></tbody></table>
 
 Cunningham mulliganed to start the game, then led with Island and a Dreamcatcher. Tim compounded his problems by Psyching Spearing him for Spiraling Embers, leaving him with Eye of Nowhere and lands. His only option was to run the turn two Eye of Nowhere on Tim's Swamp, cashing in the Dreamcatcher for a card. He found Blademane Baku.
 

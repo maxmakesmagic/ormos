@@ -58,7 +58,7 @@ What were the biggest cards of the weekend? Then read on to learn more about Gra
 
 **#5 Blood Moon**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 The last few weeks have witnessed the ascent of the big-mana decks in Red-Green Tron and Amulet Bloom, and that gave way to a [Blood Moon](https://web.archive.org/web/20150614000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) rising.
 

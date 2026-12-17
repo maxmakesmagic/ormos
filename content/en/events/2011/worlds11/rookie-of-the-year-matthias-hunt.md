@@ -86,6 +86,6 @@ Hunt was not shy about thinking big.
 
 "I mean, Rookie of the Year isn't the only title they were giving out this weekend. I know it's a big goal, but you gotta dream big, right?"
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/rookie.jpg)
+![](https://i.ormos.uk/b1/9e/b19eb6ed743379860a23321b011e480e3599c7a9d82d4dff6f8465b34de26ce7.jpg)
 
 *Congratulations to Matthias Hunt, your 2011 Rookie of the Year!* 

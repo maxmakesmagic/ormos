@@ -104,7 +104,7 @@ Oiso made a Greater Good and sent his Hierarch in for a tangle. Walls threw his 
 
 Oiso made another Elephant, and Walls came back with a Faith's Fetters on the Greater Good. Oiso put his head down to have a good wee think about eating another elephant in response, and this got both players thinking about cake again. Eventually, it is decided that the elephant should get a reprieve, probably because it's generally not as tasty as you know, cake. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm13_oisowalls.jpg"></div><div><i>The combatants battle while waiting for cake</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/79/d7/79d746d7a8571cd17714361e8cffada6665403738a2cbfc7bea4c4e7e4be70b3.jpg"></div><div><i>The combatants battle while waiting for cake</i></div></td></tr></tbody></table>
 
 Oiso then attacked with the elephant and backed it up with a Kokusho, which didn't seem to make Walls especially happy, but the Wrath of God off the top of his deck soon cheered him up. A Castigate revealed a Reclaim, a Recollect and a Goryo's Vengeance, which joined the four Yosei, the Morning Stars in the removed from the game pile. Oiso untapped and again activated his Divining Top, slyly sliding the third card down to the top of his deck, and flipping the Top to get a new Greater Good into play.
 
@@ -158,7 +158,7 @@ At Walls' request, Oiso mulliganed again, this time to five, to give Walls time 
 
 "No food in the playing area, guys" he admonished the players. Oiso looked heartbroken. "You can have it when you're done playing."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm13_walls.jpg"></div><div><i>Many hats stemmed Walls' hunger for birthday cake</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/73/f8/73f88bfd1bdb0415c5090ecff01b44e50a52cd03cf846417111721d165e2affe.jpg"></div><div><i>Many hats stemmed Walls' hunger for birthday cake</i></div></td></tr></tbody></table>
 
 Game 2 kicked off with Walls once again throwing a Cranial Extraction at Oiso. Despite Oiso having mana to play it and not doing so, Walls named Gifts Ungiven and once again his aim was true. While searching for the additional copies, Walls' jaw hit the floor.
 

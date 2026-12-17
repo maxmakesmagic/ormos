@@ -72,7 +72,7 @@ render_recovery:
   - Remove Soul
   occurrences: 21
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round6_Shuuhei_Takuya.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya Oosawa and Shuuhei Nakamura are neck and neck in the Player of the Year race.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e1/42/e14225c5282c1f13222a563fe43c3104dfa6f87cf2930579c31ec47b3f3a3ca8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya Oosawa and Shuuhei Nakamura are neck and neck in the Player of the Year race.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both of these Japanese players come into this round at 3-2 with hopes of ending the day at a reasonable 4-2. However, this match goes much farther than "just" Worlds. As Worlds begins, Shuuhei is second in the Player of the Year race with 52 points, just 6 points behind Yasooka Shouta. With Shouta sitting at a 2-3 record on the day with one round to go, every match point is critical in the tight race to take the title. And that's not just on the mind of Shuuhei. Takuya is right there too at a tie for fourth place, so this match has huge implications for the Player of the Year race depending on how things play out both here and over the rest of this week's event. 
 
@@ -80,7 +80,7 @@ For this match both players are running blue-white 'tron decks splashing black f
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round6_Takuya.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya plays a tight game while his deck box looks sweetly on.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c0/66/c066305de37eb53e121ba040c5720c053f2cf1d54e1aad7cfacedebc3456fcba.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Takuya plays a tight game while his deck box looks sweetly on.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This was a tough, complicated battle. It threatened to be a blowout early as Shuuhei took a mulligan, then got stuck on two lands while his opponent had a full set of 'tron lands on turn four and a Signet to boot. However, Shuuhei soon found a blue-producing land and began firing off a heavy stream of card-drawing spells, steadily increasing his mana while powering up his hand in the process. During all this, Takuya slipped a Teferi into play, but seemed to have a hand gummed up with creature removal. Stuck on several useless cards and more mana than he could use, he was falling behind as Shuuhei screamed through his deck and prepared for his battle to get through Teferi. A few turns later Shuuhei was able to complete his own Urza set, followed by a very menacing Urza's Factory.
 
@@ -90,7 +90,7 @@ Shuuhei 1 - 0 Takuya
 
 **Game 2** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round6_Shuuhei.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuuhei looks either tired or merciless, and possibly both.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ff/38/ff3834569b0e60be44b4bcd5d87efc67dbb65e24b44097adfbc2eaa3be346d27.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuuhei looks either tired or merciless, and possibly both.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Shuuhei had a very powerful start for this one, getting three Signets into play three turns in a row, but Takuya was able to mitigate that somewhat with an Annex on a 'tron piece. Both players kept developing their mana and drawing their cards, with no clear leader as each side raced to develop. Early on, Takuya looked to have the advantage, resolving Mystical Teachings, Compulsive Research, and a Remand on a flashed-back Think Twice, but when Shuuhei forced through a main-phase Careful Consideration, both players had full grips and lots of mana. Takuya had his own Careful Consideration while his opponent was tapped out, but Shuuhei was able to maneuver a Jester's Scepter into play, which nabbed 2 Compulsive Research, two different counterspells, and a land. Shuuhei struck again next turn, getting the 'tron set first. Passing the turn, he went for a Teferi at the end of Takuya's turn, but Takuya had Remove Soul to stop the Teferi without interference from the Jester's Scepter. 
 

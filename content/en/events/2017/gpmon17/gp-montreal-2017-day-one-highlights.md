@@ -72,7 +72,7 @@ Aetherworks players weren’t immune to the need to combat their own deck when f
 
 *   [![Dispossess](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispossess)](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispossess)
 *   [![Dissenter's Deliverance](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissenter%27s+Deliverance)](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissenter%27s+Deliverance)
-*   [![Negate](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+*   [![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 *   [![Transgress the Mind](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Transgress+the+Mind)](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transgress+the+Mind)
 
 Caupolican Lopez Yapor, the Dominican Republic’s 2016 World Cup captain – who is on track to retain that title – is playing Mono-Black Zombies. Game one, his strategy is to swarm the board and hope that his opponent stumbles, but in game two, he’s less at the mercy of [Aetherworks Marvel](https://web.archive.org/web/20170520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aetherworks+Marvel).

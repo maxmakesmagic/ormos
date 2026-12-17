@@ -84,7 +84,7 @@ Ben Stark was hoping that he’d left his quarterfinal bad luck behind him in 20
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf4_martell_stark.jpg"></div>&#10;&#10;			<div><i>Teammates Ben Stark and Tom Martell play the intricate Caw-Go mirror match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/cb/fb/cbfb8ee470a5b656ef904b5259769570cf26dd2d360f3d27185a67679cb83d76.jpg"></div>&#10;&#10;			<div><i>Teammates Ben Stark and Tom Martell play the intricate Caw-Go mirror match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -112,7 +112,7 @@ They traded [Squadron Hawk](https://web.archive.org/web/20110213000000/https://g
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf4_stark.jpg"></div>&#10;&#10;			<div><i>He doesn’t have his customary hat, but Ben Stark is definitely thinking.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/07/f2/07f2a0e205ca446b6709eac85ddac6a77635c3cb6bcb5780aa1b37587e402e9f.jpg"></div>&#10;&#10;			<div><i>He doesn’t have his customary hat, but Ben Stark is definitely thinking.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -144,7 +144,7 @@ Stark didn’t like his way. He [Preordain](https://web.archive.org/web/20110213
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf4_martell.jpg"></div>&#10;&#10;			<div><i>The step past ‘head-scratcher’ is ‘sleeve-eater.’ True story.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/31/70/3170285a9d53e2b379e77e45afabd22a44eb44e776f59e16f49a8f360740e395.jpg"></div>&#10;&#10;			<div><i>The step past ‘head-scratcher’ is ‘sleeve-eater.’ True story.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -172,7 +172,7 @@ But Martell wasn’t nearly done. He tapped five for [Baneslayer Angel](https://
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf4_stark3.jpg"></div>&#10;&#10;			<div><i>The step past ‘sleeve-eater’ is ‘brain-melter.’ Stark looks about halfway there.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/83/cc/83ccf79e12b22a53b595c54a428547807f94f9afc6d980a78f1d9bd54cd2512e.jpg"></div>&#10;&#10;			<div><i>The step past ‘sleeve-eater’ is ‘brain-melter.’ Stark looks about halfway there.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -214,7 +214,7 @@ Unfortunately for him, Stark had a Gideon of his own, wiping both off the table,
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf4_stark2.jpg"></div>&#10;&#10;			<div><i>What are you building, Stark?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fc/bf/fcbfd65170d0b028dcb56752c0ce5533113947616210fc47b433e3dde58e2997.jpg"></div>&#10;&#10;			<div><i>What are you building, Stark?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

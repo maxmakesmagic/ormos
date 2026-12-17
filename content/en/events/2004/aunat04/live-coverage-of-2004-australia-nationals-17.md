@@ -77,7 +77,7 @@ render_recovery:
   - Goblin Brawler
   occurrences: 32
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fm6_1.jpg) Tim He is a young player who many have tipped to go all the way at this years nationals. He plays a lot of modo and is recognized as one of the best drafters in the whole of the country. Patty Robertson is one of the easiest people to spot in the whole room as he is sporting a large 5 spike Mohawk. Both players are coming into this game with 5-0 records.
+![](https://i.ormos.uk/4a/f9/4af9550f97a001d58c092a712a31ed265d5c7af28b9c783fea1d7b33565992a6.jpg) Tim He is a young player who many have tipped to go all the way at this years nationals. He plays a lot of modo and is recognized as one of the best drafters in the whole of the country. Patty Robertson is one of the easiest people to spot in the whole room as he is sporting a large 5 spike Mohawk. Both players are coming into this game with 5-0 records.
 
 ### Game 1
 
@@ -95,7 +95,7 @@ Robertson elects to play first for Game 2 and gets things underway with a turn o
 
 Robertson thinks for a while and casts a Vulshok Berserker, sending all three of his creatures into the red zone. He animates his Idol and uses the Bladewarden to block the Berserker, the idol to block a golem and the witness to block the other golem, the blade warden pumps itself up and the board is cleared with Robertson passing the turn. Making a good start to the clean board He plays out a Loxodon Mystic.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm6_2.jpg)
+![](https://i.ormos.uk/26/21/2621513e1ce6d78d16ce12de908781ea82980e552908f0e94c075e24fdcc3c81.jpg)
 
 Robertson plays out the Spikeshot Goblin and passes the turn back. He plays out a Tangle Golem and passes the turn. The third Oxidda Golem comes into play for Robertson and at the end of the turn He taps it down with his Cleric. Both He's men come into the red zone and casts two Ouphe Vandals to cover his defenses.
 

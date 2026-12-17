@@ -81,7 +81,7 @@ render_recovery:
 ---
 Nebraskan Ben Zoz is on an 8-0-1 run at US Nationals. His *Coldsnap* draft deck is an Illusion-packed evasion-fest, sporting five Krovikan Mists and a Phobian Phantasm for the illusionary beatdown, and a not-to-be-forgotten pair of Blizzard Specters and other evasive men.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round10_FM.jpg"></div><div><i>Moreno, left, and Zoz drafted very different decks.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/5c/4f5c7797443cf04ca53193eca69eb521ff39b5ff8a3a69257dbb34c811cd7cb4.jpg"></div><div><i>Moreno, left, and Zoz drafted very different decks.</i></div></td></tr></tbody></table>
 
 In his way is Billy Moreno, the Austin-Texas-by-way-of-New-York contender who's at 7-2 right now. Moreno wields a green-red-black concoction full of XXL ground-pounders such as Aurochs Herds and Deepfire Elemental, with a set of Martyr of Ashes working overtime to clear the way.
 
@@ -109,7 +109,7 @@ Moreno started with a mulligan on the play, and then flatly declared a mulligan 
 
 Moreno opened with good mana in Tresserhorn Sinks and three basic lands in his colors, but his turn-four Simian Brawler met Flashfreeze. Zoz got the illusion party started and began plinking away with another early Krovikan Mist.
 
-![](https://www.wizards.com/sideboard/images/usnat06/Round10_Zoz.jpg)
+![](https://i.ormos.uk/40/a5/40a59aa569959b40206d24c986b5b6cefb581b5b4ce499e893cb9053bd4e0d28.jpg)
 
 Moreno only had Martyr of Spores, which one swing later saw the business end of Zoz's Disciple of Tevesh Szat while Moreno tapped out for Thermopod. The Thermopod came down with no haste, and just felt slow as Zoz made another Krovikan Mist and swung for 2. Moreno crashed in with the Thermopod, and tried for Ohran Yeti, but Zoz used Disciple of Tevesh Szat's second ability to blow it away. 
 

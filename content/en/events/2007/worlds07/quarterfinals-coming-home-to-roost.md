@@ -93,7 +93,7 @@ render_recovery:
 ---
 Gabriel Nassif is home. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf2_nassif_vanheeswijk.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Roel van Heeswijk and Gabriel Nassif vie for a shot at the title.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/27/52/2752fb945256894a0e4f9bb7c520cd8cff9d8baec1c9fb89ceed3ce23cc09e72.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Roel van Heeswijk and Gabriel Nassif vie for a shot at the title.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 For the second year running he found himself in the Top 8 of the **Magic** World Championships, adding credence to the idea that he is legitimately contending for the third place slot after Budde and Finkel as “the best player in the game.” Looking past his presence here, though, his deck choice for Standard is a study in contrasts. Last year Nassif stumbled in the Semifinals against eventual champion Makihito Mihara, who snuck out a Dragonstorm when it looked that Nassif had got the game all locked up. This year, it is Gabriel himself who is looking to play the biggest of the storm spells, with the radical redesign of the deck that turns it into more of a burn deck, with explosive potential coming from Spinerock Knoll.
 
@@ -123,7 +123,7 @@ van Heeswijk: “The only games I lost with this deck was when I had to mulligan
 
 Nassif: “The only match I lost was to black-green.”
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf2_vanheeswijk.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Roel van Heeswijk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/23/7d/237d9a93226df448f12757521c04c0b937a5ecf810c423201f3ff3be8f16bb7d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Roel van Heeswijk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nassif was pretty upbeat about his hand, though. While Roel accelerated with Llanowar Elves into a Troll Ascetic, Nassif had a Spinerock Knoll for turn one, along with a Lotus Bloom and Fungal Reaches for turn two. Barring silly Rite of Flame draws, everything was going to plan.
 
@@ -151,7 +151,7 @@ Nassif 2, van Heeswijk 1
 
 ### Game 4
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf2_nassif.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a1/6b/a16b6d5329a5eda06027034731bc996d90b2f0205b4bdac7295adff0e5076498.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Both players kept, and on the play, Nassif led with Spinerock Knoll, a card that went from random rare to sold out powerhouse in the space of a day here in New York. He followed up with a suspended Wheel of Fate, watching on as Roel got a turn-two Ohran Viper thanks to Llanowar Elves. Nassif had a second Wheel of Fate to suspend the following turn.
 
@@ -171,6 +171,6 @@ On just 8 life, Nassif was in a tricky spot. If he attacked he’d leave himself
 
 Nassif looked at the 15-point hill he needed to climb. He attacked with both Bogardan Hellkites before playing Rift Bolt and finally Grapeshot for exactly enough.
 
-![](https://www.wizards.com/sideboard/images/worlds07/qf2_shake.jpg) 
+![](https://i.ormos.uk/10/f5/10f5f612292a47b10a5328c628a9980e5607fbe7d4c81dc1507d8070ac644ea7.jpg) 
 
 Gabriel Nassif wins 3–1 and advances to the Semifinals, where he will face Patrick Chapin and the Dragonstorm Update mirror match.

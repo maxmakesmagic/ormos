@@ -69,7 +69,7 @@ render_recovery:
   - Kor Dirge
   occurrences: 29
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R6_Olivier_Sibast.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel and Rasmus Sibast both came into Round 6 on the brink of elimination.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/d9/57d995e51b7fe21115a0b38fc3def859498bf1a8c90327a0432a7aff94d4bdaa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Olivier Ruel and Rasmus Sibast both came into Round 6 on the brink of elimination.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This is the final round before the first set of cuts. With 12 points needed to advance to the next draft, I confirmed with both players that it was an elimination round for them. Olivier laughed, "This is my *fourth* elimination match today!" … "I lost my first two matches, and then lost the first game of the next match, and the second game I missed my land drops on second and third turn!"
 
@@ -93,7 +93,7 @@ Sibast 1, Ruel 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R6_Sibast.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rasmus smirks…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b7/98/b79814503ee829a6baf15cf8f323f81ef3130d36eb1c60ed50e549b0644939fe.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rasmus smirks…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Olivier took good advantage of being on the play, leading with suspended Ephemeron and Trespasser il-Vec. Rasmus had a suspended Riftwing Cloudskate followed by Skulking Knight, but the Knight went down to a mighty Midnight Charm. Spiketail Drakeling joined the French team to Rasmus's Mana Skimmer, but the Drakeling got bounced next turn when the Cloudskate joined the party. Passing the turn with plenty of mana up, Rasmus looked like he was pulling away when he had Cancel for the Errant Ephemeron coming in. His Skimmer fell to Assassinate, but Pit Keeper and his own Trespasser were there for reinforcements. However, through all this Olivier had been shepherding in what damage he could, mostly with his Trespasser. Mirri the Cursed came down and charged in with her Trespasser friend, making it Olivier 14, Rasmus 5. Rasmus sent right back, putting it at Oliver 7, Rasmus 5. 
 
@@ -105,7 +105,7 @@ That left the final game to decide who was staying and was getting eliminated. R
 
 This game developed into a nail-biter that went considerably longer than the previous two. Rasmus was a bit slow out of the gate, laying out just land his first couple turns. That worked perfectly for Olivier's hand, which started with a Dreamscape Artist that played all-star for much of the game. Bumping Olivier's mana turn after turn, somehow the activation always allowed just the right mana for a powerful play like suspending Ephemeron or discarding out instant-speed madness monsters like Muck Drubb. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R6_Olivier.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Olivier has reason to smile.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/90/d8/90d82dd30ebdd8e4321de8aa727a232c2e9f9cc1c41a81fe50b33264fca69d9c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Olivier has reason to smile.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 As the game progressed, it turned into a face-off between the tricky, spell-driven version of blue-black and the blunt implement approach of big or hard to block beaters. As the game swung back and forth, both players began to get low on cards. Olivier was down to just 7 life to his opponent's 17, but he had the slightly better board - if he could just get a good answer for a Trespasser that kept hammering in, and a Rathi Trapper that kept making defense problematic.
 

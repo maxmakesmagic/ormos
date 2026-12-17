@@ -56,7 +56,7 @@ render_recovery: []
 
 Going in to Round 8, there were but three players left with unblemished records. Brian Kibler is among a select group of people to have won a Pro Tour after a perfect day one. Interestingly, of the other three players to have achieved such a feat, one of them, Pierre Canali, also currently sits undefeated.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r8_jaklovsky_kibler.jpg)  
+![](https://i.ormos.uk/05/e6/05e634c54243e789294ca2e50d79a229f885bab4bba19868138c8ba123265a88.jpg)  
 *Lukas Jaklovsky, Brian Kibler, and dramatic lighting.​*
 
 Any epic match-up between Kibler and Canali would have to wait, though. Before that, Kibler was up against Lukas Jaklovsky, who had a strong green-black deck—something that Kibler knew about, having passed him a [Putrefax](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefax).
@@ -65,7 +65,7 @@ Any epic match-up between Kibler and Canali would have to wait, though. Before t
 
 Jaklovsky led with a [Carapace Forger](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carapace+Forger) and [Bladed Pinions](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladed+Pinions), while Kibler had [Gold Myr](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr) to accelerate into a turn-three [Chrome Steed](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed). A Grasp of [Darkness](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkness) offed the steed, but it was soon replaced, first with a [Perilous Myr](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr), then [Riddlesmith](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddlesmith) and [Vedalken Certarch](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Certarch).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r8_jaklovsky.jpg)  
+![](https://i.ormos.uk/8e/4c/8e4cf6098891753a5608c0c3e2e8d322bfb992da0cf7c34528816ed195b4226f.jpg)  
 *Skin: rent.*
 
 Kibler made a big swing with his team, and while Jaklovsky was valiant in his attempts to defend, the combination of Myr, blue mana and [Grand Architect](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) made it hard for him to effectively stop the assault. It was only a matter of time before Jaklovsky scooped up his cards and went to the sideboard for Game 2.
@@ -78,7 +78,7 @@ Both players tweaked their land base for Game 2, appealing to this reporter for 
 
 Jaklovsky's start of turn-three [Cystbearer](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cystbearer) seemed fine, but it paled in comparison to turn-two [Riddlesmith](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddlesmith), turn-three [Grand Architect](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Architect) plus [Chrome Steed](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) from Kibler. Jaklovsky passed on turn four having only played a land and attacked for two poison counters.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r8_kibler.jpg)  
+![](https://i.ormos.uk/a8/1c/a81c4a44735dd588af10491a4cca15b51f7745f7fccdcaefb363957492260414.jpg)  
 *Dragon: mastered.*
 
 When Skithiryx attacked alone, Kibler jumped his [Chrome Steed](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Steed) in the way with [Golem Artisan](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Artisan), and pumped it to the point that Jaklovsky would be forced to pay mana to regenerate. The swings back from a big [Golem Artisan](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Artisan) were enough to end things.

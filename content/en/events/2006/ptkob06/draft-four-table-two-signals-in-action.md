@@ -95,7 +95,7 @@ For this draft we tried something different. We watched four players sitting rig
 
 André Coimbra would be passing to Nick Eisel who was passing to Marijin, who was passing to Geoffrey Siron. Before the draft started, Nick mentioned to Scott Johns how much he loved to draft blue-red. His first three drafts had been U/R, U/R, and R/G/W Slivers. It was only the Sliver deck that didn't 3-0. While Nick was open to playing black or white, he definitely had a preference going into the draft. The person passing to Nick, André, helped beautifully with this plan by opening and drafting the underrated Sudden Spoiling.
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Draft4_Coimbra_Eisel.jpg)
+![](https://i.ormos.uk/5e/3a/5e3a04de5a1b45abcadf57184f2270639898da9eeb748e887897f681ecc46f90.jpg)
 
 Meanwhile, Nick had his choice of Tendrils of Corruption or Lightning Axe as the first pick. Staying on target, Nick took the red card and passed the Tendrils to Marijin. Marijin was a fan of this, as he had taken a first pick Nightshade Assassin over Griffin Guide, Watcher Sliver, Grapeshot, and Arena. Clearly showing a preference for black, he loved seeing both Nick and André pass Tendrils of Corruption for picks two and three. What did André take over the Tendrils? The bombastic Verdant Embrace, thrusting him into green-black and giving Nick full rein to enact his red-blue plan. So far so good.
 
@@ -111,7 +111,7 @@ Meanwhile, Geoffrey got a nice fourth-pick Undying Rage and fifth-pick Cloudchas
 
 The second pack had more of the same goodness for Nick and André. André had no Green drafter three to his left, and Nick had no blue drafter the same distance. André did lose out a bit on black when Marijin received some excellent black in Sudden Death, Phyrexian Totem, and a fourth-pick Liege of the Pit. After that, with Geoffrey drafting white on his immediate left, things dried up a little. It seemed everyone at the table was playing with white, probably from the busted first booster way back when. As such, Marijin hate-drafted a Stonewood Invocation that would probably have made it to André for his seventh pick. Nick was doing great with the dearth of blue players, adding Careful Consideration and Fledgling Mawcor to his deck early on. There was so little for Geoffrey to take in this round that he flirted with the idea of drafting green, although this was abandoned after he passed the Invocation.
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Draft4_Laebert_Siron.jpg)
+![](https://i.ormos.uk/08/b1/08b1f74790ea2863b558bf98a0de0b544b95e4f22368889ef1adf04c4b64d5a4.jpg)
 
 The final booster had more of the same. André and Nick continued to completely stay out of each other's way, leading to extremely strong decks for both. Marijin started with two Strangling Soot, giving another sorely needed Griffin Guide to Geoffrey. After that and a welcome sixth-pick Fortify, Geoffrey was consistently stuck with the dregs. Marijin's deck added another Temporal Isolation and an Amrou Scout. At this point his deck was basically made, so he started doing more hate-drafting, removing from the table a Grapeshot (sorry, Geoff) and a bizarre seventh-pick Errant Ephemeron.
 

@@ -74,7 +74,7 @@ While shuffling up, De Rosa decided to lend some encouragement to Neil Reeves si
 
 De Rosa led off Game 2 with Blinding Powder and Kabuto Moth, while Krempels played Nikko-Onna and Mothrider Samurai. Kitsune Loreweaver from De Rosa further gummed up the board and it looked like the two white decks would once again stalemate. Just like last game though, Krempels eventually stopped playing spells while he kept laying lands.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm8_derosa.jpg"></div><div><i>De Rosa continued his undefeated ways.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/75/c6/75c697992196f4318b4dabbc41ccd5c1f58efed7b1ebc1066024de16b5d088db.jpg"></div><div><i>De Rosa continued his undefeated ways.</i></div></td></tr></tbody></table>
 
 "Just wait for that dragon to show up..." said Krempels. 
 

@@ -60,7 +60,7 @@ Here is a quick summary of ten classic Legacy archetypes which you'll likely enc
 
 **1\. Miracles**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterbalance)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)
 
@@ -88,7 +88,7 @@ Aside from [Delver of Secrets](https://web.archive.org/web/20161126000000/http:/
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought-Knot+Seer)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 When Oath of the Gatewatch unleashed a horde of Eldrazis, it wrecked havoc in Modern because of the ability to summon them cheaply with [Eldrazi Temple](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple) and [Eye of Ugin](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+Ugin). The latter received the banhammer in Modern, putting a stop to its dominance.
 
@@ -98,7 +98,7 @@ Aside from the ability to play both above-mentioned lands, Legacy Eldrazi enthus
 
 **4\. Sneak and Show / Omnitell**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sneak+Attack)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
+[![](https://i.ormos.uk/6e/eb/6eeb503d3a34b4947174e9b93c0c01df5d95222dd5963295a098edbf172d0770.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Show+and+Tell)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)
 
@@ -146,7 +146,7 @@ The winner of [Grand Prix Prague 2016](/en/articles/event-coverage/undated/grand
 
 **8\. Lands**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+[![](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration)
 
@@ -164,7 +164,7 @@ Well, for starters you can always ruin your opponent's day by destroying all the
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shardless+Agent)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shardless+Agent)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 Shardless Sultai is a midrange deck that seeks to out-grind the opponent and it is built around extracting value. The deck is able to trade resources pretty well because it has a lot of tools to get back an edge. For example, [Shardless Agent](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shardless+Agent) is almost always a two-for-one and if you manage to cascade into [Ancestral Vision](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision) that's pretty much the jackpot.
 

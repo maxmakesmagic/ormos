@@ -76,7 +76,7 @@ render_recovery:
   - Thirst for Knowledge
   occurrences: 35
 ---
-![](https://www.wizards.com/sideboard/images/gpzur04/fm8_1.jpg) This is what it's all about. The only two remaining players with a perfect record Jan and Matteo face of for the right to book a place in the top 8 right here and now.
+![](https://i.ormos.uk/78/85/788590dcb79a49320853fb2b4a4989dbe51d662f0fa4524539cbe2af4ea70267.jpg) This is what it's all about. The only two remaining players with a perfect record Jan and Matteo face of for the right to book a place in the top 8 right here and now.
 
 Brodzak is packing Affinity while Cirigliano is using a very peculiar controllish Green-Blue deck with stuff like Crystal Shard. It might strange but it got him here.
 
@@ -112,7 +112,7 @@ Again the first turns were absolutely crucial. By the end of turn two Jan had on
 
 The Czech tried to push things with Ornithopter and Somber Hoverguard (also known as "problem for Green removal decks"). Cirigliano ignored for a while and used a second Witness to work the Oxidize again.
 
-![](https://www.wizards.com/sideboard/images/gpzur04/fm8_2.jpg)
+![](https://i.ormos.uk/15/e8/15e8bde2077deed9182eb3648b5fc1cbc2711518263cd042ad5edb6549bd4e02.jpg)
 
 Crystal Shard showed up and the Hoverguard bounced back to Brodzak's hand. With only two lands the Czech would have a hard time keeping it on the table. He opted for Ravager but two Oxidizes later he was down to two lands and a Welding Jar.
 

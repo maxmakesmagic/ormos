@@ -99,7 +99,7 @@ Around this time last year in Paris, Gabriel Nassif and Makihito Mihara squared 
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r11_nassif_mihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif was looking for revenge from last year's Worlds.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/22/13/22135f80dc1a111af8974ae8d29745472b63302ed9f12ed3ac9b4b7c7cb21f98.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif was looking for revenge from last year's Worlds.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mihara led out with Spiderwig Boggart, off a Forest, Plains and Swamp. 
 
@@ -113,7 +113,7 @@ Gab had a strong reply to Mihara's strong turn, in Silvergill Adept and Silvergi
 
 The tempo of the game was with Mihara when a second Nameless Inversion took down Fallowsage, and attacks knocked Nassif to 14. Harpoon Sniper made attacking back look unattractive. However, Gabriel had an upgrade for his Judge of Currents with Changeling Hero, who was soon followed by Wellgabber Apothecary. One swing from the Changeling took the life totals to 16-18 in the Frenchman's favour, and Mihara let out a sigh before dropping Doran, the Siege Tower. Nassif liked the look of a legendary tribal monster, and showed off his own—Sygg, River Guide. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r11_mihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The defending World Champ had no answers to multiple Planeswalkers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5c/d5/5cd5e7f17fd3449247309e42b7c654b54ca08ba04e2180b56b3464160f42d248.jpg">&#10;        </div>&#10;        <div>&#10;          <i>The defending World Champ had no answers to multiple Planeswalkers.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 As good as Doran is, Sygg looked a lot better with Nassif's board of Wellgabber Apothecary, Changeling Hero, Deeptread Merrow and Avian Changeling. When Ajani Goldmane joined the team, things got thoroughly out of hand.
 
@@ -135,7 +135,7 @@ The Frenchman played Drowner of Secrets, and sat back, happy to take things slow
 
 Attacks took Nassif to 8, and at the end of turn he chose to mill Mihara for 6 rather than fetching back Summon the School. Aquitect's Will drew Nassif a card, and he counted 13 cards left in Mihara's deck. Another Merfolk came out from him, and Mihara started calculating if he could kill his opponent before losing to decking. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r11_nassif.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif's an old hat when it comes to playing under the spotlights.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/15/5f/155f55beb5c2a5a3d000bc15fcb583c7836e937563f1e8ed0d10baf406ee7216.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nassif's an old hat when it comes to playing under the spotlights.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 At the end of Nassif's turn, Mihara cast Nameless Inversion targeting Sygg, using Dreamspoiler Witches' triggered ability targeting Silvergill Douser. This put Nassif to a decision. He used Sygg's ability to protect itself, and then thought long and hard before using Streambed Aquitects to save the Douser.
 

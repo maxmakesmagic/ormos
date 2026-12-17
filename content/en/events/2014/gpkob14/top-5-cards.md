@@ -61,7 +61,7 @@ These were the cards that shaped the tournament, that sparked discussions and we
 Surprisingly there were zero copies of [Thoughtseize](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in the top eight of Grand Prix Kobe. Though Black-Green decks--The Rock, Jund, and White Rock--were popular this weekend, none of them made it through to the final stage. Robin Dolar showed the world the power of such decks, defeating everyone at Grand Prix Boston just four weeks prior. Perhaps because of his result, Affinity, Burn, and White-Blue-Red decks came out in force this weekend to keep down the menace. Interestingly, Pro Player Shota Yasooka, opted to play zero copies of [Thoughtseize](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) in his Blue-Black Control deck, playing the safer and more apt [Inquisition of Kozilek](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) instead.
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scapeshift)
+![](https://i.ormos.uk/3c/36/3c3680a7c74c6b84ad97376259db4055eb52aeaf5522e33d9e297fe6aafb609d.jpg)
 
 ### 4\. [Scapeshift](https://web.archive.org/web/20140824000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift)
 

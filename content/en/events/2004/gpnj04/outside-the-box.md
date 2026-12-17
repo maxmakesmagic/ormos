@@ -79,7 +79,7 @@ There is also an unsanctioned Vintage (Type 1) tournament going on for a Mox. Th
 
 Erik Wenokor has been coming to Gray Matter events for as long as they have been run going all the way back to the very first one in November, 1994. For him it an opportunity to break out his beloved jewelry and play the same deck he has been using for years and years. 
 
-![Aaron Rubenstein, no relation to Josh Bennett.](http://www.wizards.com/sideboard/images/gpnj04/feat1_1.jpg "Aaron Rubenstein, no relation to Josh Bennett.")
+![Aaron Rubenstein, no relation to Josh Bennett.](https://i.ormos.uk/e8/00/e800a624a6bba436f550e4b077d6701af5294165574c67a8f040659959d62ca6.jpg "Aaron Rubenstein, no relation to Josh Bennett.")
 
 For others it is a chance to tune up for the Type 1 Championships that are being held next week at GenCon. Young Aaron Rubenstein is using the event as a tune-up and hopefully filling in the last couple of cards he needs to play in the championships. He was playing GroAtog and was still proxying his Sapphire and Ruby. He hoped to win one of those this weekend.
 

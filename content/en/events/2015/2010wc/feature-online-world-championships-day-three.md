@@ -81,7 +81,7 @@ An [Inquisition of Kozilek](https://web.archive.org/web/20101211000000/https://g
 
 Two attacks later, and Carlos Romão was advancing to the *Magic Online* World Championship Finals to face Akira Asahara.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/asahara_romao2.jpg)
+![](https://i.ormos.uk/27/86/2786d408291296fcc044c9c1ea7576f0c95e233a4690da5ac835417d0823002e.jpg)
 
 <section class="archive-deck" data-deck id="jabs_-">
 <h2>Jabs (4-0)</h2>

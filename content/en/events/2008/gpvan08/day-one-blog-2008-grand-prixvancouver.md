@@ -2204,49 +2204,49 @@ Nine lucky players managed to score themselves a triple-set of zero-hour byes to
 
     *by Bill Stark*
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_Levy.jpg)
+![](https://i.ormos.uk/14/06/1406091473bb6bb81c783011743658fcbf95b21fc1f4d0cba23d172363fd7ed4.jpg)
 
   
  Raphael Levy: "Hopefully the deck I'm playing!"
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_OliRuel.jpg)
+![](https://i.ormos.uk/8b/8c/8b8cf397e3850b385d4f4a2f5ab6e3336786357fbc5987a2177058970633af06.jpg)
 
   
  Olivier Ruel: "Cephalid Breakfast? I haven't played a game in the format..."
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_VanLunen.jpg)
+![](https://i.ormos.uk/d8/6d/d86de43758665e1a6e57e9420ef27b1c8781da873706b951899162b29052051d.jpg)
 
   
  Jacob Van Lunen: "Dredge. It's definitely the most powerful."
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_Sadin.jpg)
+![](https://i.ormos.uk/f6/98/f6986de156bf708d5fc8483fed2ef6c531d741de2512129bed92ae19f6886ec7.jpg)
 
   
  Steve Sadin: "Next Level Blue."
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_Cheon.jpg)
+![](https://i.ormos.uk/c6/c4/c6c4587a78a22c0e7d00063b5b2a8f335fc7d6816b1e7affa2840197b220c9a3.jpg)
 
   
  Paul Cheon: "I haven't the slightest. The most powerful is Dredge."
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_LSV.jpg)
+![](https://i.ormos.uk/b1/b3/b1b3566511295cf0f7eb6d2a8c90936e743bef1edeb91b38f84ae6d01cfa823c.jpg)
 
   
  Luis Scot-Vargas: "Previous Level Blue."
 
   
 
-![](http://www.wizards.com/sideboard/images/gpvan08/QA_Antonino.jpg)
+![](https://i.ormos.uk/cc/09/cc0961459b55a6ded6850b4101fa50a87102def30a42955f3d1f0a74fc019651.jpg)
 
   
  Antonino De Rosa: "Dredge."
@@ -2257,7 +2257,7 @@ Nine lucky players managed to score themselves a triple-set of zero-hour byes to
 
     *by Bill Stark*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM3_Szleifer.jpg"><br><i> Pro Tour-Philadelphia Champion Gadiel Szleifer is in the house for Grand Prix-Vancouver.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/86/c6/86c6a96fa96f639e035a818f1cff8440d87df18c9eeac4fb359819a118a675e7.jpg"><br><i> Pro Tour-Philadelphia Champion Gadiel Szleifer is in the house for Grand Prix-Vancouver.</i></td></tr></tbody></table>
 
 Pro Tour-Philadelphia champion (and with enough career pro points to be Hall of Fame eligible already) Gadiel Szleifer sat down to face Portland, Oregon native Gabriel Carleton-Barnes for their round 3 feature match. Szleifer, who hails from Chicago, Illinois, found himself at the Grand Prix due to its proximity to his college which is in California. Gabriel, who does work as a documentarian, didn't have quite as far to travel.
 
@@ -2283,7 +2283,7 @@ Carleton-Barnes, clearly with his eye on the dwindling clock in the round (the o
 
 The Portland resident opened with a one-drop and two-drop for game 2 in the form of Sensei's Divining Top and Sakura-Tribe Elder. Both paled in comparison to Gadiel's opener which was a suspended Ancestral Visions into two more copies of Ancestral Visions on his second turn.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM3_Carleton-Barnes.jpg"><br><i>Gabriel Carleton-Barnes' Death Clouds and Kokushos struggled against his opponent's countermagic.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/a7/43a7a0d88d21855b487b4ef0ee9017688f78c98d1e6c810d25192dfe9ff65598.jpg"><br><i>Gabriel Carleton-Barnes' Death Clouds and Kokushos struggled against his opponent's countermagic.</i></td></tr></tbody></table>
 
 "Sick!" Said Carleton-Barnes.
 
@@ -2305,7 +2305,7 @@ Gadiel Szleifer defeats Gabriel Carleton-Barnes 1-0-1.
 
 Every high level Magic event is inevitably filled with interesting stories about how players from all over the world converged on the tournament site to compete for top dollar at their favorite game. Grand Prix-Vancouver is no different and in between feature matches and other coverage responsibilities a few players shared their tales of arriving to the event.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/TRVL_Seck.jpg"><br><i> Australian transplant THE Ben Seck </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/96/41963cc043577d7a0bb509ac87552a9bb6a71e795900089b2ee7280d54167bb0.jpg"><br><i> Australian transplant THE Ben Seck </i></td></tr></tbody></table>
 
 One name readers might recognize being quit a bit of distance from his original home base is none other than "The" Ben Seck. TBS, as he's known amongst many professional circles, originally hails from Sydney, Australia. But was he willing to hop a plane for the mammoth excursion to Canadian soil for a shot at earning some Grand Prix dollars? Not quite.
 
@@ -2325,7 +2325,7 @@ A red-eye flight later and Van Lunen found himself trying to find a place to sle
 
 "Dude, you're an idiot."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/TRVL_Fung-Thoren.jpg"><br><i> Canadian Jeff Fung and Swede Jens Thoren enjoying their time together in Vancouver.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/28/5c28245ba35a5bc7bcaec687f11e0ee84cacd42184aaf5d91c2ae3d7f002ec18.jpg"><br><i> Canadian Jeff Fung and Swede Jens Thoren enjoying their time together in Vancouver.</i></td></tr></tbody></table>
 
 Perhaps the most surprising name to see registered for competition this weekend is saddest robot Jens Thoren, whose Solemn Simulacrum Invitational winnings was seeing renewed interest in a number of the Death Cloud decks being played. When asked what he was doing in Vancouver and whether or not he was re-focusing on Magic more seriously Thoren explained "I'm here visiting my friend Jeff Fung." Fung, a former Canadian pro, piped up from the background "This whole week has been a party at my place!"
 
@@ -2343,7 +2343,7 @@ Let no one say Magic isn't a dangerous sport.
 
 When the Los Angeles native did manage to find his way to the table he was mum about what had happened. Jens won the die roll and led with a Grim Lavamancer. His opponent opened on Irrigation Ditch indicating a potential bad matchup for Jens' aggro deck in the form of Enduring Ideal. Jens didn't seem fazed as he calmly untapped and played Gaddock Teeg. The legendary 2/2 could be a potential game-ender for Zoell, but Otto surveyed his hand and calmly nodded. A Burning Wish for Pyroclasm readily made apparent why Zoell wasn't concerned with the Teeg and for a four-mana investment he managed to reset the board to just lands for both players with the life totals tied at 14 thanks to Thoren's painful manabase.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/RD5_Thoren.jpg"><br><i>Former Invitational winner Jens Thoren finds himself back in the feature match area.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7a/ac/7aac696d770386bc22b476c08805ea20048ff4c7285cbdbf7f477471e8d2aad5.jpg"><br><i>Former Invitational winner Jens Thoren finds himself back in the feature match area.</i></td></tr></tbody></table>
 
 Jens missed playing a creature for a few turns while his opponent made land drops and artifact mana in the form of a Lotus Bloom and Pentad Prism. It was a countdown to see if Thoren could find pressure before Zoell found either an Enduring Ideal or Burning Wish to tutor for said epic sorcery. Both players made it interesting by playing card-drawing permanents, Jens in the form of Dark Confidant and Zoell a Honden of the Seeing Winds. The totals stood 10-7 in favor of the Swedish player and Zoell did not have many turns left to find one of his outs.
 
@@ -2365,7 +2365,7 @@ Otto Zoell: 1, Jens Thoren: 1
 
 "Good luck!" Zoell offered to his opponent before beginning the deciding game of their match. Though Thoren offered the same, it didn't seem to pay off for Otto who was forced to send his opening grip back for a new set of six cards. The American could only look to the heavens for help when he saw his second hand was no better than the first and somewhat exasperatedly sent it back for five, which he kept. His opponent was happy with seven.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/RD5_Zoell.jpg"><br><i>Otto Zoell considers his plan of action </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/10/9e/109e143967a28ca909fa9df27b0216a18984d5678a3a643b565b6954d251e105.jpg"><br><i>Otto Zoell considers his plan of action </i></td></tr></tbody></table>
 
 Otto came out of the gates with a surprising turn 1 play as he suspended a Greater Gargadon. Could he possibly be playing or have transitioned into some type of Balancing Act combo deck for the sideboarded games of his matches? A Cabal Therapy from Jens didn't make help to answer that question as Zoell revealed a Pentad Prism, Dovescape, and Flooded Strand.
 
@@ -2385,7 +2385,7 @@ Nakamura led with an Irrigation Ditch indicating he was playing combo of some so
 
 A Ravenous Baloth from the Canadian helped the cause, but before it could go on the offensive Shuhei started doing calculations. With access to seven mana from three Invasion era sac-lands and an Archaeological Dig Nakamura flicked through the cards in his hand crunching some numbers. With his right hand he played a series of imaginary spells adding and subtracting mana before nodding his head, playing a Tinder Farm, and passing the turn back to his opponent. William, glad to get a momentary reprieve from the gallows, was happy to attack Shuhei to 6 and play a second Ravenous Baloth. Dead the following turn, it was all down to whether the Japanese pro could put together what he needed to finish off his opponent.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM6_Shuhei.jpg"><br><i>Shuhei brought yet another innovative deck to battle </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/54/4b/544bdedc20904302a34a21e0eac681de04f4704e3a31a10f378a9cade8f80196.jpg"><br><i>Shuhei brought yet another innovative deck to battle </i></td></tr></tbody></table>
 
 An Insidious Dreams during Dooley's end of turn set up the top four cards of Nakamura's library, though he discarded a Draco to do so. If he was going to try to burn his opponent out, he needed a second copy of the over-costed artifact in his deck to Erratically Explode AND a way to re-cast the sorcery. During his mainphase Shuhei used a Fire//Ice to tap his opponent's already tapped land, drawing a second card. A Balancing Act followed, wiping out Dooley's entire board as Nakamura sacced all of his lands to play the sorcery, then summoned a suddenly ominous Terravore to enter the endgame.
 
@@ -2395,7 +2395,7 @@ Shuhei Nakamura: 1, William Dooley: 0
 
 Dooley came right out of the gates in the second game leading with a second turn Doran, the Siege Tower thanks to a Birds of Paradise before following it up with a Ravenous Baloth. Shuhei had a quick start as well with a suspended Lotus Bloom on the first turn as well as a pair of Invasion sac-lands. That meant his fourth turn had the potential to be very explosive, but Dooley threw a wrench in those plans with a turn four Thoughtseize.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM6_Dooley.jpg"><br><i>Local boy William Dooley tries to make good against a superstar </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c0/13/c0136a052d572c80200df682a4ede55701de617c653b9d6bf46218dbf8967b78.jpg"><br><i>Local boy William Dooley tries to make good against a superstar </i></td></tr></tbody></table>
 
 After thinking for a moment Nakamura made an Insidious Dreams for five, costing him two Terravores in the process as he discarded his hand to pay for the casting cost of his black instant. Dooley attacked his opponent to 5, then was forced to bin all his permanents as Shuhei managed to Balancing Act with zero permanents in play and no cards in hand. The two players quickly moved into a game of draw-go with the caveat of Nakamura having stacked the top three cards of his library. They quickly revealed two lands that allowed him a Terravore which was very large thanks to two graveyards teeming with lands. When Dooley failed to draw anything useful from the top of his deck he was forced to concede to the pro.
 
@@ -2417,7 +2417,7 @@ Certainly no one in the Vancouver Convention and Exhibition Centre. If they had,
 
 Never fear! A quick phone call to none other than DCI Program Manager Scott Larabee and the problem was resolved. Larabee grabbed a different box of shirts and trucked his way up to the tournament site just in time for the beginning of competition Saturday. Nary a player seemed aware of the disaster that had been narrowly averted thanks to Larabee's efforts. Judges dressed in REGULAR attire? The mind can barely comprehend...
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/SHRT_Larabee.jpg"><br><i>Some quick thinking from Scott Larabee manages to save the day!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/a2/38a223d347e36ad402c64a3e6bc65e7df8641c95efbb91b187acb12f693179ca.jpg"><br><i>Some quick thinking from Scott Larabee manages to save the day!</i></td></tr></tbody></table>
 
   
   
@@ -2426,7 +2426,7 @@ Never fear! A quick phone call to none other than DCI Program Manager Scott Lara
 
     *by Bill Stark*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM7_Cheon.jpg"><br><i> Paul 'Neon' Cheon squares off in the feature match arena </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/85/2085db9124bd9938dcba23749d713ce72e4809b02d22e299ef2bb2def4b3cb35.jpg"><br><i> Paul 'Neon' Cheon squares off in the feature match arena </i></td></tr></tbody></table>
 
 "Neon Cheon!" Said Jacob Van Lunen as he sat down to square off against former U.S. National Champion and level 8 mage Paul Cheon.
 
@@ -2456,7 +2456,7 @@ Jacob played a main phase Higure, the Still Wind before passing the turn. Cheon 
 
 "Man I played that badly."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM7_Van-Lunen.jpg"><br><i> Jacob Van Lunen double mind tricks...HIMSELF!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ed/56/ed56db5223d091e126df49b84911e85fc4662498a475545afa9477c617c3514d.jpg"><br><i> Jacob Van Lunen double mind tricks...HIMSELF!</i></td></tr></tbody></table>
 
 The game stale mated with neither player getting a clear advantage. Paul repeatedly tried to resolve a second Vedalken Shackles which Van Lunen contained with countermagic. Unfortunately for him, an Academy Ruins from Cheon meant eventually the creature-burgling artifact WOULD resolve whether the East Coaster wanted it to or not. Van Lunen decided to make an all-out attack and hope for the best. He activated two Mutavaults and prepared to send his team into the red zone. Paul halted him, revealing a second Cryptic Command. Jacob did some math to determine how much damage PAUL could attack for, then quickly extended the hand.
 
@@ -2475,7 +2475,7 @@ American Adam Yurchick sat down to square off against French player Olivier Ruel
 
 The American managed to win the roll but started on a mulligan. His opponent followed suit while Hall of Famer Raphael Levy watched from the peanut gallery. The two French players made up two-thirds of the European players in attendance with the road tripping Jens Thoren the final member of the group. Yurchick opened on a Sacred Foundry into Sensei's Divining Top, a solid start for his Enduring Ideals deck. The Ohio player had plenty of experience with the deck using it to earn a money finish at Pro Tour-Valencia.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM8_OliRuel.jpg"><br><i>Olivier Ruel figures out the best way to go off with his Cephalid Breakfast deck </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/64/b9/64b99b94ccc2e1b47437762d153449a20f0a16cddaf26877eeb835df8cc31a9e.jpg"><br><i>Olivier Ruel figures out the best way to go off with his Cephalid Breakfast deck </i></td></tr></tbody></table>
 
 Ruel was also playing a lightning fast deck in the form of Cephalid Breakfast and used a Chrome Mox to end-of-turn an Eladamri's Call to search up Cephalid Illusionist. He promptly played the 1/1, then made a Steelshaper's Gift searching up Shuko and threatening to win on the following turn if Yurchick didn't do something to stop him.
 
@@ -2511,7 +2511,7 @@ Adam Yurchick: 1, Olivier Ruel: 1
 
 The players moved into the final game with just 12 minutes on the clock. Yurchick had to send his first hand back and the competitors were entering awkward territory. A draw did neither of them any good but they were running low on time. Adam wasn't happy with his six cards and sent those back for five.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpvan08/FM8_Yurchick.jpg"><br><i>Adam Yurchick had to get creative to find a way around his opponent's arbitrarily large life </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e6/3b/e63bdd779dd73ff9504c5d2fd4c03bff11b2cd7aa8f81ae8a0df12ac23586bd2.jpg"><br><i>Adam Yurchick had to get creative to find a way around his opponent's arbitrarily large life </i></td></tr></tbody></table>
 
 A Leyline of the Void from the American kicked things off, making it hard for Ruel to actually kill the Ideals player. He would need to find a Living Wish or his maindeck Wispmare in order to deal with the enchantment before he could go off. The Daru Spritualist/Starlit Sanctum combo was still an option, however.
 

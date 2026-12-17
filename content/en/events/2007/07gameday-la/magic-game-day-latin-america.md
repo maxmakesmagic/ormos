@@ -75,7 +75,7 @@ Worldwide **Magic: The Gathering**® Game Day offers players of all levels ways 
 **Mini Master Flights** (Not Sanctioned)  
  Eight players who register each receive a single *Tenth Edition* booster and three of each basic land. Players shuffle all cards together. Next, players are randomly paired up against their first opponents. After the first round ends, the losers are out. The four winners each receive one new booster and shuffle recycled land into the new booster. Players are randomly paired up again for Round Two. Repeat the process until there is a single winner. First place wins one booster.
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/gameday_deckbox.jpg)
+![](https://i.ormos.uk/e9/44/e944e77fde4068de08aa6708d8ff3a9890dd9df47a98a32c1e881e2e9893352a.jpg)
 
 ### Release Tournament Prizes
 

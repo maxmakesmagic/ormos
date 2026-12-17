@@ -84,7 +84,7 @@ Michael Jacob earned his way to the semifinals by rallying to beat Conrad Kolos 
 
 Before the match, the players talked about their earlier games, and the testing they did into the wee hours. When Michael presented his deck, Thomas admitted he received a warning in the quarterfinals for accidentally flipping up a card while shuffling his opponent's deck. He didn't want to have it happen again and lose a semifinal game because of that. Thomas was mollified by the table judge, though he did avert his eyes when shuffling Michael's deck. He would do this the entire match.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/sf_drakejacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The pair of Regionals invitees were living the dream at U.S. Nationals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b2/38/b238cc25ba3c5e8e914fb5b89364405ef1d8311d590622426e596b1717da380b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The pair of Regionals invitees were living the dream at U.S. Nationals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -102,7 +102,7 @@ While considering their sideboard decisions, the players talked about the first 
 
 Drake kicked things off with a Hallowed Fountain, while Jacob had a first-turn Llanowar Elves. Drake ramped up his mana with Boros Signet, and Jacob used the Elves to play Silhana Ledgewalker, then laid Treetop Village. Thomas laid Urza's Factory and made a Lightning Angel, which flung itself headlong into combat right away. Michael answered with a Scryb Ranger, which can block the Angel all day long, and made it beefier with Moldervine Cloak. Drake had another Signet to help his mana, along with a tapped Steam Vents. The 4/4 Scryb Ranger knocked him to 16, but a pair of Aven Riftwatchers brought him back up to 20.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/sf_jacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob's mono-green deck brought quick beats game after game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b2/d3/b2d307e9848a6bb009e870f91b4a5be2485264c0c4fa333475be5028f919c82c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob's mono-green deck brought quick beats game after game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Michael further accessorized his Scryb Ranger with a second Moldervine Cloak, and the subsequent bash for 7 sent Thomas to 13. Drake only dropped a Boros Garrison on his turn, and quickly found himself under attack from the Scryb Ranger and a newly-summoned Giant Solifuge. Each Aven took on an attacker, both birds died in the exchange, and since only 1 damage tramped over, Drake ended the combat at 16. 
 
@@ -142,7 +142,7 @@ Drake 2, Jacob 2
 
 Michael pondered his seven cards before shipping them back for six that he liked better. Thomas kept his opening seven. Jacob's only turn-one play was Pendelhaven, but he had Scryb Ranger on turn two. Drake laid his second land and Helixed the Ranger. Jacob had no more gas forthcoming, allowing Drake a respite to drop Boros Garrison. Michael did find a Boreal Druid on his next turn, though. He swung with it a turn later, sending Thomas to 22. Jacob then played Loxodon Warhammer. Drake started to put a card into play in response, but looked at his lands-Steam Vents, Nimbus Maze, and Boros Garrison-and realized they didn't add up to the ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) required for Venser. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/sf_drake.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake made a new friend in ightning Helix.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f5/fe/f5fe4008aa4f7a735e19bb53323f6c03fb0a11b3aeb73780d92ff588ba946d1e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake made a new friend in ightning Helix.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Those lands were fine for Court Hussar, though. After passing the turn, Drake realized he still had eight cards in his hand. He had to discard down to seven and received a warning. Jacob boosted his Druid with Pendelhaven and equipped the Warhammer to it, sending the 5/3 elf into the red zone. Life totals stood at 25-16 Jacob after that 10-point swing. Drake swung with his Hussar, played an Azorius Signet, and killed the Druid with Lighting Helix. Jacob played a Scryb Ranger and used it to bounce a land, giving him the mana necessary for Giant Solifuge. Court Hussar was there to block, leaving Drake at 18.
 

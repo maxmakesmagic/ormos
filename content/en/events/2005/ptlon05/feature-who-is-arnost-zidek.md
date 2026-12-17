@@ -59,7 +59,7 @@ render_recovery:
 ---
 Arnost Zidek of the Czech Republic started the day at the bottom of [the list of players](/nl/events/2005/ptlon05/day-2-player-list), but that's only because it was sorted alphabetically. One of only three undefeated players coming into Day Two, he went on to 3-0 his third table as well, putting him at a commanding 27 points of 27 points possible after Round 9. The thing is, nobody seems to know who this guys is. So, after the fourth draft, I pulled him aside for a few minutes to find out for myself.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/feat10_zidek.jpg"></div><div><i>Zidek powered his way to an undefeated start into Saturday.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/81/dc/81dc4dd3b665975aced238f01f7f1c6c5d4d5680e31305269b6192c30b4df18a.jpg"></div><div><i>Zidek powered his way to an undefeated start into Saturday.</i></div></td></tr></tbody></table>
 
 First off, this isn't his first Pro Tour appearance. He qualified for the World Championships in 2002 through Czech Nationals. Though he didn't make money on his first shot at the tour, he certainly wasn't done. Zidek can claim the impressive feat of having finished in the Top 8 at Grand Prix Paris in '04, the event that broke the record for largest GP ever, with a staggering 1,592 players! Also a *Kamigawa* Block draft event, this one was back when *Champions* was new. 
 
@@ -71,7 +71,7 @@ When I asked what he learned from all that practice he laughed, saying that asid
 
 When I asked how Draft 4 had gone, he said the toughest pick had been the very first. His opening pack had contained Hanabi Blast, Ronin Houndmaster, and another strong red card that he couldn't remember. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/feat10_zidek2.jpg"></div><div><i>Zidek was pleased with his double Waxmanes.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/3b/59/3b59ab9734a2aa6e0b04e87b8069782e8274005b8ae31cad17e75f957a8256d4.jpg"></div><div><i>Zidek was pleased with his double Waxmanes.</i></div></td></tr></tbody></table>
 
 "I hated thinking about passing Hanabi Blast, but there was no way I wanted to take a red card and then pass two more strong red cards left, so I took Mystic Restraints instead, as it was the only reasonable blue card. I think the decision was a good one, as I was able to cut off my colors \[blue-white\] from those on my left, and got rewarded with many good cards in *Betrayers*, including double Waxmane Baku."
 

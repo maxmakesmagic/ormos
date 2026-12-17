@@ -72,7 +72,7 @@ render_recovery: []
 
 As such, his knowledge of the Cube format and his design pedigree helped him to get the monumental task of helping to design and develop the Cube used on *Magic Online*, the same Cube being used at the Players Championship this weekend.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/tom_lapille.jpg)
+![](https://i.ormos.uk/91/95/9195f932f73b45f8b1b0056925b2dcca4fc44783e8aa467a65513304c2526b9e.jpg)
 
 *You've be hard-pressed to find someone who loves to Cube Draft more than R&D member Tom LaPille.* 
 

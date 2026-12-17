@@ -84,7 +84,7 @@ Here he stopped for a moment, thinking. "That's the other thing. The bad commons
 
 For another view I sought out Michael Jacob. "Is the format fast? Well, I'm playing three one-mana 1/1s in my deck, and I never do that, so you tell me. Alright, this deck's something of an anomaly. But yes, the format is pretty fast."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/mj.jpg)
+![](https://i.ormos.uk/b1/1e/b11e7c9d879f424fd93b72dfef7c399bf58523d05753ae001647549642e2bf95.jpg)
 
 *When a deck has three one-mana creatures, it becomes clear that the format may be a little faster than initially anticipated. Don't underestimate the speed of *Avacyn Restored* Limited.* 
 

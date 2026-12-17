@@ -79,7 +79,7 @@ render_recovery:
   - Frogmite
   occurrences: 33
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm14_1.jpg) Both players need four points at the beginning of the round to enter top 8, meaning while the looser will compete for top 16 the winner is almost in.
+![](https://i.ormos.uk/9d/65/9d650a78dbc41d17c8d4d410058ab106487640f1b285d6dea9ae05957a8ebaf4.jpg) Both players need four points at the beginning of the round to enter top 8, meaning while the looser will compete for top 16 the winner is almost in.
 
 Palumbo chooses to play first, and kept a not too good opening hand featuring Talisman, Pulse of the forge, Furnace Dragon and four lands (two mountains two Citadels). When I ask them if they know what each other are playing Rocco answers with an enigmatic "I think I do", and he'd better be right as affinity is probably the only deck he can beat with this hand.
 
@@ -114,7 +114,7 @@ At least, he was probably glad to have it in hand when Andrea laid Moriok Rigger
 
 But magic can be a very surprising game sometimes.
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm14_2.jpg)
+![](https://i.ormos.uk/09/5f/095f4382b70e55495a22cd586c85f77e15cd3cbb4640ea459398cc668c32f4e9.jpg)
 
 Paselli drew the Dragon from the top and cleaned the table, facing only three nexus.  
  When the judge announced the end of the round the game was very likely to finish a draw, except if Palumbo drew Slogger really fast. He eventually drew it on the fifth turn, one turn to late for the win.

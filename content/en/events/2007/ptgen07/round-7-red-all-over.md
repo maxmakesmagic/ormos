@@ -90,7 +90,7 @@ render_recovery:
   - Dream Stalker
   occurrences: 53
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/R7_Sonne_Kenji.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jon Sonne and Kenji Tsumura think hard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3d/17/3d17cab019a49e58515d6acb91e53ad6a9cdf23469337d63ead80cd434e043b8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jon Sonne and Kenji Tsumura think hard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kenji Tsumura spent last season as Player of the Year "working on his Limited game." Looking at the impressive array of Grand Prix that he dominated, it would be fair to say that the work paid off. Here in Geneva, he sat down in Round 7 at the top of the standings with an undefeated record. Kenji even won a slap battle earlier in the day against Shuhei Nakamura, who deemed the diminutive Tsumura 'too strong' even to engage in battle with.
 
@@ -112,7 +112,7 @@ Tsumura 1, Sonne 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R7_Sonne.jpg">&#10;      </div>&#10;      <div>&#10;        <i>You could say he has a Sonne disposition… but only if you're pronouncing his name correctly.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ad/8b/ad8b033ebcb883c501344c0246139c32e38f656a266e169911299df45929580e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>You could say he has a Sonne disposition… but only if you're pronouncing his name correctly.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 On the play in Game 2, Jon kept, having drastically sideboarded for the second game. Each player had a two-drop, with Sonne's Thallid Shell-Dweller happily keeping Thick-Skinned Goblin at bay. A Yavimaya Dryad accelerated things for Sonne, while Kenji chose to play his Simian Sprit Guide as a creature rather than a piece of acceleration. After Sonne's 2/1 forestwalker traded with Kenji's **Magic**al monkey, Sonne followed up with a Might Sliver.
 
@@ -128,7 +128,7 @@ His first creature was a Bonesplitter Sliver, which Kenji Enslaved, only for it 
 
 A Thallid Shell-Dweller met with a thumbs up from Tsumura, with Yavimaya Dryad further improving things for Sonne. These both shrank back a little though when Flamecore Elemental came out, likely safe from echoing thanks to Kenji's little 2/1 that could. The 2/1 for Sonne was a Goblin Skycutter, which by comparison seemed a little weaker. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R7_Kenji.jpg">&#10;      </div>&#10;      <div>&#10;        <i>In addition to his better-known titles, Kenji is the reigning world champion of looking nonplussed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a7/19/a7198515845ba5badeafa30b0553dc955bf7e0a642a31c2b95579b35bf0f7b63.jpg">&#10;      </div>&#10;      <div>&#10;        <i>In addition to his better-known titles, Kenji is the reigning world champion of looking nonplussed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Kenji activated his Totem and swung with the team, causing Jon to hold his head in his hands as he contemplated the best blocks. In the end, he went with his Dryad against Thick-Skinned Goblin and a double block of Goblin Skycutter and Thallid Shell Dweller on Foriysian Totem. A Might of Old Krosa looked likely to make this block a good one, but Kenji had Dead (of Dead/Gone fame) with which to take Goblin Skycutter out of the equation and force through damage without losing much board position. He even had a Rift Bolt to suspend to make life even tougher for Sonne. 
 

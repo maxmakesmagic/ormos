@@ -1524,7 +1524,7 @@ For once, Lau kept his hand. Both players wished each other luck as Lau again pl
 
 He followed it up with a Thoughtseize, taking a Swans from Nicastri's hand, who then Gaea's Blessinged it back in on his second turn. Lau had a Husk as the Mogg continued to chew lightly on Nicastri. Another Blessing from Nicastri shuffled in the first one as he waited for his Lotus Bloom to spin down. Lau dropped his opponent to 15 and played a Marsh Flitter, a potent combo with Nantuko Husk, only to see Nicastri play a Firespout with both Red and Green mana, thanks to his potent combination of Vivid lands, Reflecting Pool and Gemstone Mine. The Husk ate up large to survive, but at least wasn't going to be hitting for ten on the following turn. The Husk came in for two only, and Lau passed back the turn with 5 mana up. A Telling Time in Nicastri's upkeep helped him filter through his options before playing a Seismic Assault. Rather than waiting for Lau to maybe draw and play a Kher Keep, he threw a Vivid Marsh at the Husk to be rid of it. Lau untapped and passed the turn back without play.
 
-![](http://www.wizards.com/sideboard/images/aunat08/finals03.jpg)
+![](https://i.ormos.uk/04/6d/046da353dcbc0352e05de84eb514ea8082e1540104c4952bcea3269ed2db1eef.jpg)
 
 Nicastri dropped a Swans in play, and threw a Gemstone Mine at it. Lau didn't budge. Nicastri then threw a Dakmor Salvage at it, and Lau pointed an Extirpate at the Dredge land, an integral part of the Swans engine. Nicastri stopped in his tracks for a moment, and judge Rob Stuart intoned in his now well-known dulcet tones 
 

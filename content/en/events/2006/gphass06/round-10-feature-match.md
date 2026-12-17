@@ -217,7 +217,7 @@ render_recovery:
 
 As is customary for the first round of day two I feature the battle between the players with perfect records at the top of the rankings. Today it is Thomas Preyer and Tiago Chan. Thomas Preyer's glory days were back around 2000-2002 when the Austrian player managed three Grand Prix top 8's and finished runner-up at Pro Tour London. Tiago Chan is from Portugal and is a regular fixture on the Grand Prix circuit although as of yet he is still to make a big splash.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphass06/fm10_1.jpg"><br><i>Tiago Chan's hands are TOO FAST for the camera</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/c9/0fc9947c29ad8ae3f474dca7c0245fd2c424aef25add6f46f70185cb7aec906a.jpg"><br><i>Tiago Chan's hands are TOO FAST for the camera</i></td></tr></tbody></table>
 
 Chan drafted a Golgari deck with lots of nice stuff like multiple Shambling Shells, but also a bit of stinky filler. Unfortunately for him the dredge on his Shells is a fairly big disadvantage in this matchup as Preyer has a milling Dimir deck.
 
@@ -243,7 +243,7 @@ It seemed like the Portuguese player had found the rubbish part of his deck. Shr
 
 A second threat, Root-kin Ally finally showed up for Chan just as his Howler was leaving courtesy of a transmuted for Last Gasp. Both players traded discard as a Strands of Undeath from Chan was followed by a Consult the Necrosages from Preyer. Unfortunately for Chan, Preyer responded with Peel from Reality and the Root-Kin Ally went to the graveyard via a brief stint return to Chan's hand.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphass06/fm10_2.jpg"><br><i>Thomas Preyer has an undefeated poker face</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dd/6d/dd6defe3af63482dab1b9fa62dc9a5f5367fb51577c14dc4739da99f6ae93596.jpg"><br><i>Thomas Preyer has an undefeated poker face</i></td></tr></tbody></table>
 
 Chan had nothing in hand and nothing in play other than lands, while Preyer had an Entrancer. Chan topped a Strands and dropped in on Preyer's Entrancer just to keep the Austrian's hand down.
 

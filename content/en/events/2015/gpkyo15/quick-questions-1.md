@@ -64,7 +64,7 @@ render_recovery: []
 ![](http://media.wizards.com/2015/events/gpkyo15/QQ-Tomoharu-Saito.jpg)  
 **Five-Time Pro Tour Top 8 Competitor and Pro Tour Champion, Tomoharu Saito:** [Ninja of the Deep Hours](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), I love it!
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
+[![](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)](https://web.archive.org/web/20150417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours)
 
 * * *
 

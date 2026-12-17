@@ -68,7 +68,7 @@ render_recovery:
 
 ### Mark Herberholz
 
-![](http://www.wizards.com/sideboard/images/usnat08/top8_herberholz.jpg)  
+![](https://i.ormos.uk/bd/26/bd262fba7fb03ca5746ac7daa57f68ca73a77f18cf23bed64bcaf15c20c050b5.jpg)  
 
 **Age:** 24  
 **Hometown:** Redford, MI  
@@ -98,7 +98,7 @@ render_recovery:
 ### Shaheen Soorani
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_soorani.jpg)  
+ ![](https://i.ormos.uk/0d/d4/0dd4a844371adf4385316200582503c1d4811aeb23ce710c793bed28f9168b68.jpg)  
 
 **Age:** 25  
 **Hometown:** Virginia Beach, VA  
@@ -128,7 +128,7 @@ render_recovery:
 ### Sam Black
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_black.jpg)  
+ ![](https://i.ormos.uk/b4/3b/b43b8e9fb2d876ae4a11d8139a6d423286458ba95117848967364d759afef0ca.jpg)  
 
 **Age:** 26  
 **Hometown:** Madison, WI
@@ -156,7 +156,7 @@ render_recovery:
 
 ### Michael Jacob
 
-![](http://www.wizards.com/sideboard/images/usnat08/top8_jacob.jpg)  
+![](https://i.ormos.uk/ca/df/cadfeb0105de94b13fae33a7de79ad0bcc2b1cd9647d17a28c604aa8ec7f7b17.jpg)  
 
 **Age:** 24  
 **Hometown:** Farmington Hills, MI  
@@ -186,7 +186,7 @@ render_recovery:
 ### David Sharfman
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_sharfman.jpg)  
+ ![](https://i.ormos.uk/cc/63/cc6376736704eb0ecca82991a95831f6dced170b8a997a4ce13aa4cd1382ead7.jpg)  
 
 **Age:** 18  
 **Hometown:** O-Town, Florida  
@@ -213,7 +213,7 @@ render_recovery:
 ### Paul Cheon
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_cheon.jpg)  
+ ![](https://i.ormos.uk/d9/4c/d94c68c5215b03698978cc665c642509a5135933ba4540c2cbeff729cc27fd02.jpg)  
 
 **Age:** 23  
 **Hometown:** Highlands Ranch, Colorado  
@@ -243,7 +243,7 @@ render_recovery:
 ### Marsh Usary
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_usary.jpg)  
+ ![](https://i.ormos.uk/69/b5/69b54943a93c2335ce0661d6e71eb74438633969bdc1a085f76e0e3da9089a05.jpg)  
 
 **Age:** 30  
 **Hometown:** Newport, Tennessee  
@@ -273,7 +273,7 @@ render_recovery:
 ### Carl Dillahay
 
   
- ![](http://www.wizards.com/sideboard/images/usnat08/top8_dillahay.jpg)  
+ ![](https://i.ormos.uk/02/bd/02bd211982f8645caa50ca3fd837edceeba54ba5d8e12387b5894830c3e8a548.jpg)  
 
 **Age:** 26  
 **Hometown:** Syracuse, NY  

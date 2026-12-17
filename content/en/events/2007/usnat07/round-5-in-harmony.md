@@ -86,7 +86,7 @@ render_recovery:
 ---
 The match looked to be entertaining as cut-ups Craig Krempels and Gerard Fabiano (from the adjacent Feature Match) were sitting next to each other, harassing everyone within earshot. Alex Majlaton, the name from the pairing most readers are less likely to recognize, even had a following in the peanut gallery.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R5_Majlaton.jpg">&#10;      </div>&#10;      <div>&#10;        <i>THE Alex Majlaton</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ea/73/ea73d45ae4be5e4e6a7f5366816e9a3eb49b74ed15ebbd76281b67bf2310279b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>THE Alex Majlaton</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Are you THE Alex Majlaton?" -Onlooker from sidelines
 
@@ -132,7 +132,7 @@ Alex added a morph then passed the turn to Craig who went into the tank for a wh
 
 "Okay. It dies." -Krempels
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R5_Krempels.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d6/59/d6597725d0aac5efbce6f46249d6d3c74ee2a8c7105e6e015e00a38d4f059ada.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Krempels</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Alex glanced at the card, then grimaced as he realized his mistake, but placed the creature in the graveyard. A combat phase Sulfurous Blast from Krempels cleared Alex's board, and at the end of the turn things stood 9-3 in favor of Krempels.
 

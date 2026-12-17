@@ -75,7 +75,7 @@ render_recovery:
 ---
 There are times when it is difficult to do feature matches and be impartial, and there are other times as a **Magic** fan, when you would really rather both players could win the match. This is one of those times.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm18_krempels.jpg"></div><div><i>Craig faced a brutal matchup standing between him and the Top 8.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e3/a7/e3a7994c341c4028f9b59c87a72504bd06d8fb6ebbcca867cb22f0de9b67ce68.jpg"></div><div><i>Craig faced a brutal matchup standing between him and the Top 8.</i></div></td></tr></tbody></table>
 
 Fans across Japan love the man they call A. A. for his creative, rogue deck designs and his Limited mastery. Reporters who cover Japan have been picking him as the next breakout star from the Land of the Rising Sun for some time, but he has yet to translate his success at home to success on the Pro Tour. He now has his chance to do so on **Magic**'s biggest stage, but he'll have to win here and do a little praying in order to get his shot at Sunday.
 
@@ -91,7 +91,7 @@ Maindeck Mana Short smashed Krempels in the face on his turn, tapping him out an
 
 Asahara 1, Krempels 0
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm18_asahara.jpg"></div><div><i>Asahara didn't worry at all about Astral Slide.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/9d/11/9d115af2604fae172d84d67df02aa5ec57426141f6b00c9b2a65c072f669d1e6.jpg"></div><div><i>Asahara didn't worry at all about Astral Slide.</i></div></td></tr></tbody></table>
 
 ### Game 2
 

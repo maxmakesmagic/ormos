@@ -63,7 +63,7 @@ render_recovery:
 ---
 There was a considerable level of energy in the coverage headquarters Friday night when Kai peeled off six straight victories to sit atop the standings for the first time in what seemed like ages. In fact, to find the last event where Kai was on top at the end of Day One, you have to go all the way back to the very start of last season when Phoenix Foundation was in first place of Boston '03. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/feat_budde1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The day opened with much optimism for Kai's performance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cd/11/cd117140959d700f6d8b22bea082b1bd4adc53205675a948c2c2a9f324ecd28b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The day opened with much optimism for Kai's performance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 A combination of bad matchups and some very unfortunate mulligans found him standing along the rail after three rounds of Day Two action here in Philadelphia, an almost unthinkable scenario as we wrapped up the coverage the night previous. Winner of the Player of the Year race a staggering four times in his career, the tale of a revitalized Kai make a run at Level 6 for the next two seasons was the lead we all hoped to be writing Saturday night.
 
@@ -91,7 +91,7 @@ Stefan Heumann built the deck. Dennis Johannsen and I live close together and we
 
 **Kai:** I think it is really good for me right now because if you have 20-40 Pro Tour Points, it is very good. If it was implemented two or three years ago I probably would have been annoyed. It is probably still good for the people in second through fifth place but the guy who would have won the Player of the Year race is probably down $8000 a season because you only get $2000 for each of the Pro Tours where you show up since you would get the hotel and airfare from Player of the Year anyway. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/feat_budde2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai worked on his deck with two other players, Stefan Heumann and Dennis Johannsen.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/aa/09/aa09bb1ffb1fcfbcbdec46b09144d19b6a796dde6487dbcc05c7bc35ca4657e5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kai worked on his deck with two other players, Stefan Heumann and Dennis Johannsen.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The people who are second through fifth in the race - it is the same for them. They make $12,000 in appearance fees and with the flight and hotel it is just like the End of Year payout. I think it comes too late. There would be a lot of people who would still be playing if the system came around earlier. People like Nicolai Herzog, Tomi Walamies, and \[Jon\] Finkel would all play in the PTs that were close to them if they were getting paid to show up. I'm pretty sure Finkel would be playing here in Philadelphia - it's not too far for him. 
 
@@ -131,7 +131,7 @@ Even if all the MTGO players were totally awful - and I don't think they are…I
 
 **Kai:** The green-white-X decks with *Judgment* and Yosei is just like a bye. I haven't lost a game the entire tournament and it is fairly easy. The Gifts Ungiven deck is another really good matchup. I just lost to Herberholz with that deck but he was playing two Extractions and two Wear Away maindeck. That is what you have to do to have a chance at all. Usually they only have one of each but his deck was fairly well set-up to beat mine. If they only have one Wear Away, which most players I this tournament had - I think - then the matchup is like 60 percent. White Weenie is just about 30 percent. We weren't expecting so much White Weenie and we didn't have Hideous Laughter in the sideboard and I am pretty sure it should have three or four between the main deck and sideboard. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/feat_budde4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>I'll take PT champs who start with the letter K for $100, please.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5b/8d/5b8d8e661dfadfe6a20a4a80ae29ff1107150aa6a92c029182a0c11038a435e8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>I'll take PT champs who start with the letter K for $100, please.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
  ***BDM:** Is that the primary change you would make to the deck?* 
 

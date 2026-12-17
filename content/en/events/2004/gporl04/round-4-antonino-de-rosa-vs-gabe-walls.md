@@ -71,7 +71,7 @@ render_recovery:
 ---
 This match was characterized as the buffoon mirror match, but in reality it features two of Magic's funniest big men. Walls is running mono-green Tooth and Nail with some sick Oblivion Stone tech he got from U.S. National Team alternate, Billy Postlethwaite. De Rosa had been waffling between decks before the tournament, but the sheer power of the deck finally convinced Antonino that Affinity was the right choice, and he would prove that in our first Feature Match of the day.
 
-![Gabe Walls.](https://www.wizards.com/sideboard/images/gporl04/fm1_1.jpg "Gabe Walls.")
+![Gabe Walls.](https://i.ormos.uk/c4/56/c456d54290b12070be5b36e823ae301d05a31dd874d52d1b904f9d4605444b14.jpg "Gabe Walls.")
 
 The first game swayed back and forth between De Rosa's explosive start and Wall's Oblivion Stone resetting the board. Unfortunately for Gabe, De Rosa drew a bunch of cards prior to the Stone activation, dropped an Atog and an Arcbound Worker on the recovery turn, and killed Walls from fifteen on the next attack step.
 
@@ -85,7 +85,7 @@ Game 2 started out with Walls casting Oxidize, Oxidize, Eternal Witness, Viridia
 
 De Rosa 2 - Walls 1
 
-![Antonino De Rosa.](https://www.wizards.com/sideboard/images/gporl04/fm1_2.jpg "Antonino De Rosa.")
+![Antonino De Rosa.](https://i.ormos.uk/16/80/168039989ca149ff3e84bd1a50aa4ed15dc85617749705db86354d994098e376.jpg "Antonino De Rosa.")
 
 Gabe: "That's the only way he can win games 2 and 3. I can't beat an Atog… all I can do is chump it. I really like our deck though, I think it will do well today."
 

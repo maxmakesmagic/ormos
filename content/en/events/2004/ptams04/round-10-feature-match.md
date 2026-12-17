@@ -663,7 +663,7 @@ render_recovery:
 ---
 ### Mark Zajdner vs Andrew Cuneo
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm21_1.jpg)
+![](https://i.ormos.uk/ea/57/ea57dc4074266c81e72346fe9caf2911ff2e5f9dc9933c3090b2c09b672eb49b.jpg)
 
 Mark Zajdner proclaimed himself a casualty of the CMU/TOGIT themed round of features. While Andrew Cuneo is not the most well known member of the powerhouse American team but he is one of the original core members going back to the days of Alpha. He is also one of the most highly regarded deck builders by Pros in the know.
 
@@ -695,7 +695,7 @@ Despite playing a Skelton Shard Mark just scooped two turns later when Andrew pl
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm21_2.jpg)
+![](https://i.ormos.uk/16/08/160837dfac539decd9d84c2efe6dbd81575985de39b98fbf228a7f0e09233cbb.jpg)
 
 Mark was still complaining to everyone who would listen-and even a few who wouldn't-about his misfortune at being featured this round. Andrew tried to mollify him by explaining that his deck was not as good as Mark was making it out to be, "Seriously, when I laid out my deck I had only eighteen cards i wanted to play."
 
@@ -719,7 +719,7 @@ Andrew tapped out to equip the Spikeshot and sent the turn back. He had no block
 
 Mark untapped his Wagon but had no attacks. When Andrew attepted to smoke the Grunts EOT, Mark shattered the equipment and the Grunt took only one. "I hurt its feelings at least."
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm21_3.jpg)
+![](https://i.ormos.uk/1c/08/1c08a55b148e60bf8cea749a0f92013061bdb4d95bc6da0c03129172fe0eecd3.jpg)
 
 Andrew played a Fangren Hunter and passed the turn back. Mark realized he had missed a point with his Disciple when the Scythe was shattered and shook his head, "I hate this sour deck!" He played out the remaining cards in his hand-a Nim Shambler and a Mindstorm Crown. Andrew shot the Disciple EOT and untapped with a Creeping Mold for the Crown.
 

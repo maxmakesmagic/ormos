@@ -87,7 +87,7 @@ render_recovery:
   - Betrayal of Flesh
   occurrences: 62
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm11_1.jpg)
+![](https://i.ormos.uk/d0/25/d025b3627961e984fce95b1b67a714a66d0ce8cf58a18f53e4352e891d88d046.jpg)
 
 ### Game 1
 
@@ -129,7 +129,7 @@ Frank elected to draw first, and Mattias led with a turn two Alpha Myr. Frank ma
 
 Mattias continued to chip away at Frank's life total with his skimmer, and dropped a Dross Golem and Goblin Replica on his next turn. Frank's Echoing Decay removed Mattias' Goblin Replica while Mattias was still tapped out, and Alpha Myr rejoined Frank's troops. Mattias nipped in for another two with the Skimmer and passed the turn.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm11_2.jpg)
+![](https://i.ormos.uk/ae/d2/aed2488308a46c045ed37aa8fb88a493aa48d31478ab63bf2e71ae17f4f1dee1.jpg)
 
 The player's pace had quickened considerably up to this point due to the time constraint, but again slowed a now as each gave some serious consideration to each of their turns, reflecting both player's slow natural paces. Frank had no plays. Mattias played out a Spikeshot Goblin and swung with the Skimmer, taking Frank to 10. Frank thought for a while, and unhappily played a Barter in Blood, leaving him with naught but a 6/6 Vorrac, which died to Echoing Ruin. Mattas' team was still three-strong and took Frank down to four. Frank's next draw yielded nothing and he conceded - Mattias' hand still contained Mirror Golem, and Betrayal of Flesh.
 

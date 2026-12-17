@@ -77,7 +77,7 @@ For this one Nick had his favored blue-red again (which you can read about in a 
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round10_Eisel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nick Eisel can kill you with his brain…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/47/38/4738454ecae2d7b1b9f4c528cab490709472c511426074f06bc8ac0bc57569e8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nick Eisel can kill you with his brain…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Amiel was on the play for the opening game and had the first creature with Thallid Shell-Dweller, but missed his third land for one turn. Taking advantage of that, Nick opened with Looter-il Kor, followed by a morph, and then Coal Stoker plus a second morph on the free turn he got from Amiel's stalled draw. Amiel did what he could, getting out a Basalt Gargoyle next turn, but that just made things worse because of the echo. Once the echo was paid, Eisel was able to snapback the defender (which made a thallid in response), then Grapeshot the Gargoyle, swinging with the team. Suddenly Amiel had zero creatures in play to Eisel's four, and had just 10 life left for a race he wasn't even running yet. Plus, his opponent had been looting since turn three, discarding some frighteningly strong cards and signaling a powerhouse hand.
 
@@ -87,7 +87,7 @@ Eisel 1 - Tenenbaum 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round10_Tenenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Amiel Tenenbaum glares right back.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/08/e4/08e4f74dbed0b1b4c1388c3d69ba6933aa5f37cb8732ed40b68948e4ba26dccf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>…but Amiel Tenenbaum glares right back.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Again on the play, Amiel opened with Gemhide Sliver for this one, powering into a turn three Sporesower Thallid. Eisel had an Orcish Buzzardier, then used a Lightning Axe to take out the 4/4 next turn. Eisel did his best to burn out the creatures he could reach, but Amiel flooded the table with too much, dropping Scarwood Treefolk, a suspended Nantuko Shaman, and then a double turn of Blazing Blade Askari plus Basalt Gargoyle. 
 
@@ -101,7 +101,7 @@ On the draw for the first time in the match, Amiel again had a 4/4 on turn three
 
 Eisel, desperately flooded, had nearly stabilized the board with an Axe on the 4/4 and then Empty the Warrens for four tokens to hold the ground a bit, but he was out of gas and his opponent had five more cards to work with. Amiel continued making guys, and soon had an Arena to start picking off tokens as well. On the next attack a Strength in Numbers made yet another favorable attack for Amiel. This was followed by a devastating Firemaw Kavu on Eisel's morph, which was painfully revealed to be Fathom Seer. Despite the mana flood, Eisel hadn't have a second Island to draw up the extra cards, an effect he desperately needed as he scrambled to live. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round10_Eisel_Tanenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Grapeshot hits hard.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b0/25/b025e73cf4ee1aa85d6f9addcdb7536cb33d4298293ee161c8a56e1083ac5bd9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Grapeshot hits hard.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Things got even worse for him when a Pardic Dragon hit next, once the Firemaw had been paid off. Eisel still managed to fight it out, working around the Arena and smartly sneaking a surprise morphed Mawcor into a fight with the dragon to take it down with the help of a Spiketail Drakeling. Out of cards in hand, with nothing in play but land, and facing only the Kavu, Nick needed an answer quick. He rapped his deck and pulled a card, but it was land, which allowed the Kavu to drop him to 5. Amiel was done casting spells too, at least for now, but again Eisel pulled land, dropping to 1. With one more chance, Eisel whiffed a final time by pulling a third land, falling before the raging Kavu and taking his first loss with blue-red the entire weekend.
 

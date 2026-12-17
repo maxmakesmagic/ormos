@@ -70,7 +70,7 @@ We'll know by the end of the weekend.
 
 # Still on Top?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
 Before everyone was talking about Leovold, they were still busy rehashing [Sensei's Divining Top](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), and more broadly Miracles. The Top-[Terminus](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus)-[Counterbalance](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)-[Entreat the Angels](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) control deck has been considered the top dog in Legacy for a while, and while it's far from unbeatable every player in the room knows the pain of suffering under a Top-[Counterbalance](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) lock while they wait helplessly for an opponent to unleash an army of angels or slow tick up a [Jace, the Mind Sculptor](https://web.archive.org/web/20170107000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).
 

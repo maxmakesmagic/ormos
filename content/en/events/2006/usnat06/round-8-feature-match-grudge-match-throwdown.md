@@ -102,7 +102,7 @@ Billy laughed, "Show me your hand and I will go to four."
 
 Rich Hoaen sat down behind Gabe to check on his status. Rich had been recording Gabe Wall's draft picks for the draft viewer. No one is ever happy having to justify their draft picks, so you can only imagine what is like to justify them to Rich Hoaen - even if you are Gabe Walls.
 
-![](https://www.wizards.com/sideboard/images/usnat06/Draft1Pod1.jpg)
+![](https://i.ormos.uk/71/0b/710ba6d1b10d923b54d25a3bb48890d2c913982194d6e49f287502594eaf7eaa.jpg)
 
 "If you looked at my opening hand you would think I have a good deck."
 
@@ -178,7 +178,7 @@ Deepfire Elemental landed with an impressive thud on Billy's side but Gabe just 
 
 ### Game 3
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round8_Walls.jpg"></div><div><i>Feeegaro, feegaro, feeeeeegaaro!</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/42/25/422518dbe0aed840f4047fd18f99c20753980908065d91a8e198752c20cbdf40.jpg"></div><div><i>Feeegaro, feegaro, feeeeeegaaro!</i></div></td></tr></tbody></table>
 
 Rich wandered back over and was suitably impressesd, "We didn't manage to toss that one."
 

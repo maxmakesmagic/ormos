@@ -92,7 +92,7 @@ render_recovery:
 ---
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/frnat04/fm4_1.jpg)
+![](https://i.ormos.uk/50/e0/50e025df0900451984f3399b96a974989447659b0717600975026db2eaf44377.jpg)
 
 Olivier's opening hand had a Razor Golem and no Plains, but he kept as he had at least got some castable cards. Caumes had the games first play, a Myr Servitor, and Olivier found a Plains for his Pteron Ghost, then a Krark-clan Stoker. He had to stop attacking when Ben played a Fatespinner. Both players built up, Olivier with the Razor Golem and an Auriok Windwalker, Benjamin with a Spire Golem, a Thermal Navigator and then a Quicksliver Behemoth.
 
@@ -110,7 +110,7 @@ Olivier Ruel 1 - Benjamin Caumes 0
 
 Ben had to mulligan at the start of Game 2, and then missed his second land drop despite casting a Serum Visions. Olivier played a Spikeshot Goblin, a Viridian Longbow and a Healers Headdress while Caumes struggled to find enough land to play anything. Caumes' second land allowed him to play an Empyrial Plate, and then a third allowed him to play Fleshgrafter.
 
-![](https://www.wizards.com/sideboard/images/frnat04/fm4_2.jpg)
+![](https://i.ormos.uk/d0/90/d09093b1fa9ad6dfe22d5f78a549eac7d36de3dd14a7df3d22ccc909af537187.jpg)
 
 Olivier had an Electrostatic Bolt in hand, but figured it wasnt worth trying to kill the Fleshgrafter as Ben almost certainly had an artifact in hand. Instead he cast a Razor Golem and they began to race.
 

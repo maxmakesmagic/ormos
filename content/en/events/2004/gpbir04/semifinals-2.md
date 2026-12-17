@@ -80,7 +80,7 @@ render_recovery:
   - Looming Hoverguard
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/sf1_1.jpg) Jedlicka disposed of his kid brother in the Quarter's and now faces the host nation's last chance to take the title in David Grant.
+![](https://i.ormos.uk/e5/f6/e5f640885d50cf1a40df9b6497ff8cf02c31b997bedf7ec5c6dd1653e0948cf8.jpg) Jedlicka disposed of his kid brother in the Quarter's and now faces the host nation's last chance to take the title in David Grant.
 
 ### Game 1
 
@@ -116,7 +116,7 @@ Jedlicka sent in the Spy and Exile. Grant had to block this time with the Patrol
 
 His damage limitation wasn't too bad. A Blinding Beam meant Jedlicka couldn't attack him while he was defenceless the following turn. It was still pretty bad though as Jedlicka made sure he had a Steel Wall on the table to render the Neurok Spy unblockable. A freshly drawn Test of Faith was cast frivalously on the Mystic and then his mana was tapped out to ensure the Shard would bounce the Elephant tapper.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/sf1_2.jpg)
+![](https://i.ormos.uk/2b/2f/2b2f3e9629018e1578a394e87bf38e2ae1575707cbe4ba142bee0fd4445f6fb0.jpg)
 
 Grant held on. Jedlicka couldn't attack while Grant was defenceless as his creatures couldn't untap because of the Beam. It was fingernails stuff though. A Forger turned the Spy into a 5/5 and Grant was down to five. The next turn the Mystic was active and able to hold that at bay. Grant couldn't attack with his fliers past Jedlicka's Spider.
 

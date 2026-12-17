@@ -120,7 +120,7 @@ Rich's lands kept floating to the top of his deck and a Krosan Berserker joined 
 
 Rich bashed back to drop him to eleven and played a Skirmisher. Filip Consumed its Spirit for four and climbed to fifteen but had no attack. He had no blocks either when the Berserker grabbed a Morningstar and charged headlong into battle. Filip fell to ten and untapped to equip his Myr with Horned Helm and brace for combat on the next turn with Ferocious Charge. 
 
-![](http://www.wizards.com/sideboard/images/canat04/fm6_2.jpg)
+![](https://i.ormos.uk/58/e4/58e4e520ed7ff52f99213f3f385521391416dbb5c48393e4fa923258866ea273.jpg)
 
 He killed the Berserkers but fell to eight from the Squire. Rich had a Loxodon Mystic but it was also Consumed for four and the Alpha Myr bashed in for three. It was twelve to eleven in favor of the rookie.  
  Rich found a Den-Guard and when it picked up the Morningstar the Abyss was online. Filip had to resort to chumping every turn. Rich found a Horned Helm to give his Den-Guard as a bonus but he apparently did not know it gave the creature trample since the game went on three turns longer than necessary because he didn't assign lethal trample damage.

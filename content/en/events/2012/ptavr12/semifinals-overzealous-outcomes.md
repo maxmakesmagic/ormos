@@ -68,7 +68,7 @@ archive_source:
   sha256: 7d66f3a9147f590ea228b040fe351c2d4013c0dfdb1e2c429ccf49fa1b765c14
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf1)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf1)
 
   
 [Gaudenis Vidugiris  
@@ -83,7 +83,7 @@ Joshua Cho
 Alexander Hayne  
 (White-Blue Miracle)
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/final)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/final)
 
   
 [Alexander Hayne  
@@ -98,7 +98,7 @@ Even though this is Hayne's first year playing professional *Magic*, he still ha
 
 Cho is playing in his first Pro Tour this weekend, and was "hoping" to Top 25 this event so he could earn an invitation to Pro Tour *Return to Ravnica* later this year. Well, Cho has accomplished his goal and then some as he now finds himself in the semifinals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/sf_cho_vs_hayne.jpg)
+![](https://i.ormos.uk/6b/8c/6b8c6a4dec43fc213d060e975e357e5ecf5d693d9c58812a9cac905fe150cc98.jpg)
 
 *Joshua Cho and Alexander Hayne clash, both hoping to improve on their already incredible weekends.* 
 
@@ -116,7 +116,7 @@ At this point Hayne, who was facing down lethal damage, knew that he needed a lo
 
 After attacking for 16, Hayne had to [Terminus](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) away the board before playing the final card in his hand. A land.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/sf_cho1.jpg)
+![](https://i.ormos.uk/eb/21/eb21134a3c9e0aa55c645bc26f7f45686ee54e72378928714526864c6f88f3dc.jpg)
 
 *Cho battles through a number of board resets with plenty of threats waiting in reserve.* 
 
@@ -142,7 +142,7 @@ When Hayne finally miracled a [Temporal Mastery](https://web.archive.org/web/201
 
 On his [Temporal Mastery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) turn, Hayne cast an [Entreat the Angels](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) for three, and suddenly it was Cho who was in trouble.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/sf_hayne1.jpg)
+![](https://i.ormos.uk/5f/c5/5fc5e7655c2290be6d2488e7e7a1bac55c92095aa3be3de730fb9ec9904d84ad.jpg)
 
 *Hayne mounts on offense with an angelic army.* 
 
@@ -158,7 +158,7 @@ Josh Cho 2, Alexander Hayne 1
 
 Cho mulliganed down to six, and shook his head exclaiming that he was "off to a suspicious start" before keeping his six card hand. Cho's first turn [Avacyn's Pilgrim](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim) fell to a miracled [Terminus](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus), and Cho then revealed why his hand was so "suspicious" as he passed his second turn without playing a land.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/sf_cho2.jpg)
+![](https://i.ormos.uk/18/bf/18bf1abea1a19fadcb858df40adcf7564538262620d8c76c73b88686901c77e5.jpg)
 
 *Miracles: they tend to happen to the player with more miracle cards in their deck.* 
 
@@ -184,7 +184,7 @@ It seemed as though Cho was about to advance to the finals...
 
 However, Hayne had other plans. A [Feeling of Dread](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread) tapped down Cho's only blocker and allowed Hayne to attack for ten. [Temporal Mastery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) allowed him to attack for another ten, knocking Cho (who had gained life thanks to [Huntmaster of the Fells](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells)) down to 4, and a second [Temporal Mastery](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Mastery) allowed Hayne to finish his onslaught and move on to the finals.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptavr12/sf_finish.jpg)
+![](https://i.ormos.uk/e5/0d/e50d9dcdbc4399affbaae1ad14af8bd060e9c0322835db1123b2df0c73d08bea.jpg)
 
 *The crowd roars with excitement to an epic finish of a thrilling match.* 
 

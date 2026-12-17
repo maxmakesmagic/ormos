@@ -52,11 +52,11 @@ archive_source:
   sha256: 8736d2742c52f8c3c09298ab2d7a408c0623847c4422acacc3732455a55f2154
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_banner.jpg)
+![](https://i.ormos.uk/d4/1e/d41ebcc1a0670f3a49d1306fdc410f00aa7e4b07c3e7d8cf8715f91e8de04f98.jpg)
 
 ### Brian Kibler
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_kibler.jpg)
+![](https://i.ormos.uk/2f/63/2f63a08075fde139f3a816cae57856608bd3fbd47a9625880ce7632391187053.jpg)
 
 **Age:** 28
 
@@ -95,7 +95,7 @@ render_recovery: []
 
 ### Michael Hebky
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_hebky.jpg)
+![](https://i.ormos.uk/1a/66/1a661c238557a8c9a909ac3c985b8ecaa6c511ebf721a0848bbaf22637299f49.jpg)
 
 **Age:** 22
 
@@ -130,7 +130,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Christophe Gregoir
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_gregoir.jpg)
+![](https://i.ormos.uk/ac/6a/ac6a149f926a3248abd6be2677e0618009aacb19ce087c87710ad2e5c9d8be52.jpg)
 
 **Age:** 25
 
@@ -169,7 +169,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Conley Woods
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_woods.jpg)
+![](https://i.ormos.uk/4a/3f/4a3fa2a9f39a9f473e1946ba82c8f6080b3b95e04af9655703795af15399c7ad.jpg)
 
 **Age:** 22
 
@@ -210,7 +210,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Zac Hill
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_hill.jpg)
+![](https://i.ormos.uk/1c/9d/1c9d2eaf4a4aca2c050207b81024cfd09b40039546942239b14f8074ee1d2124.jpg)
 
 **Age:** 23
 
@@ -250,7 +250,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Kazuya Mitamura
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_mitamura.jpg)
+![](https://i.ormos.uk/f1/e0/f1e0b49b98da31ae1e8f51049e72afade19e946de3d46572874352ab1a210d98.jpg)
 
 **Age:** 28
 
@@ -289,7 +289,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Tom Ross
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_ross.jpg)
+![](https://i.ormos.uk/5d/ba/5dba0a5f5106f59ad89e627155c8f0e654bff5415c2072bb8d014c54d89e8821.jpg)
 
 **Age:** 25
 
@@ -329,7 +329,7 @@ Other previous Magic achievements: GP top 8, Czech national team 2008
 
 ### Paul Rietzl
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/pthon09/top8_rietzl.jpg)
+![](https://i.ormos.uk/48/ee/48ee0c979053b6b2ec1d52123d227cfb88b10dc70f897304cd640040a057c97a.jpg)
 
 **Age:** 23
 

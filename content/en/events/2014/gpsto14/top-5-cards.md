@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Here are five cards that sum up some of the biggest stories of the weekend.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle%20of%20Lightning)
+![](https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg)
 
 ### 5. [Riddle of Lightning](https://web.archive.org/web/20141026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riddle+of+Lightning)
 

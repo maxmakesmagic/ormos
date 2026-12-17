@@ -55,7 +55,7 @@ Uh…playtest?
 
 "Yeah. After my first round \[at Nationals\], I told myself that no matter what in Round 2 I was going to keep my opening hand. I lost after keeping some odd hands, but only barely so." In Round 3 he admitted he had conceded to Antonino de Rosa, the friend of a friend and a bad matchup anyway. "Today in the MSS, I actually lost to Ant's friend playing a copy of his list," Abel added.
 
-![](https://www.wizards.com/sideboard/images/usnat07/Abel.jpg)
+![](https://i.ormos.uk/73/c8/73c8e9f84574a7f169ed1676da5fc7d60c49e307f10888e3d4c34304cfcaf7ee.jpg)
 
 Still, being qualified for U.S. Nationals via a tough tournament circuit appropriately titled "the meatgrinders" and being qualified for the MSS Championship were not enough. After winning an 8-person Standard tournament using a Blink list he got from friend Gavin Verhey, Kellen signed up for another side tournament, a Standard event whose prize was a Microsoft Zune. One problem: because the tournament started after the main festivities had ended it promised to finish *late* in the evening. That still didn't stop Abel from continuing on a roll, jumping to a 7-0 lead before losing in the final round to end at 7-1. Fortunately for him, his tiebreakers held and he managed to walk away with the mp3 player.
 

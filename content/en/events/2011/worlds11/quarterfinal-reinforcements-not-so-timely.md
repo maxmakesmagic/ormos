@@ -76,7 +76,7 @@ archive_source:
   sha256: cb48657671ae115279c5095c47a726f6ac4e2d04b5820bd2b79b8311b54e51cf
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf3)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf3)
 
   
 [Jun'ya Iyanaga  
@@ -91,7 +91,7 @@ Craig Wescoe
 Conley Woods  
 (Tempered Steel) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf1)
 
   
 [Junya Iyanaga  
@@ -110,7 +110,7 @@ During one of the breaks, Woods revealed he needed to make the semifinals to rea
 
 "It's been a rough year," he said.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_wescoe_vs_woods.jpg)
+![](https://i.ormos.uk/aa/ca/aaca1161ffd3e7e10aa91f257a4b125d23f69f44d37e489ba818a4bc9b1e35b9.jpg)
 
 *Craig Wescoe fights for his Level 6 pro player status against the juggernaut of this year's World Championship: Conley Woods.* 
 
@@ -140,7 +140,7 @@ Woods stayed aggressive, attacking with his two fliers again. And the [Dispatch]
 
 Wescoe chose to attack with everything except the [Relic Ward](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Ward)er for fear of unleashing the [Signal Pest](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest). Woods used [Inkmoth Nexus](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) to chump block the [Mirran Crusader](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) and his [Etched Champion](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) to kill a Soldier Token. Once again the life totals are equal at 7.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_woods.jpg)
+![](https://i.ormos.uk/9a/0f/9a0f49a113d7600e41c0666d94e396ce9862b4e70b425ff6de64193b160e26de.jpg)
 
 *Win or lose, Woods has been showing the demeanor of a cold, calculating machine. Much like many of his creatures.* 
 
@@ -162,7 +162,7 @@ Wescoe 0, Woods 1
 
 But Wescoe fought back with duel [Leonin Relic-Warder](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Relic-Warder)s, removing a [Glint Hawk Idol](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol) and the offending [Tempered Steel](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel). The two Cat Clerics faced down the same [Etched Champion](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) that had been so problematic in game one, but they were quickly outclassed when [Dismember](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) removed the cat warding away the [Tempered Steel](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel). The resulting attack with the Champion and a [Glint Hawk Idol](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol) quickly dropped Wescoe to 2 life.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_wescoe.jpg)
+![](https://i.ormos.uk/6f/af/6fafb511366de7bbda18ec873122066fd89528764cef5a5135d1808cb79d3773.jpg)
 
 *Woods is back-peddling, but his Geist Aggro deck has plenty of removal and tricks for this match-up that can bring him back into the match.* 
 
@@ -188,7 +188,7 @@ Stymied for the moment, Wescoe went back to removing threats from the board. [Le
 
 This whole time Woods had been attacking with an [Etched Champion](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) that was again giving his opponent fits. As a result, Wescoe was behind on both life...and creatures.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_wescoe_2.jpg)
+![](https://i.ormos.uk/f0/b3/f0b3cb4b6a1837b7d5215ca0fa8b6207ebc2dcc10e4fab4aca156772d37a5fe8.jpg)
 
 *See where this is going?* 
 
@@ -224,7 +224,7 @@ Instead, it was another game, and another turn-one with no plays for Woods. He d
 
 But Wescoe had put together one of his deck's most feared starts. Turn-two [Honor of the Pure](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure), turn-three [Geist of Saint Traft](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft).
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_woods2.jpg)
+![](https://i.ormos.uk/ca/6b/ca6b07f5084cc9174040137942df884b00c67a8dcd627ceab41af7f2b1837ce5.jpg)
 
 *From 2-0 to 2-2. Woods is now battling against a monstrous start from Wescoe. Can the remaining Channel Fireball player in the Top 8 navigate through Wescoe's Geist for a win?* 
 
@@ -244,7 +244,7 @@ Wescoe attacked again. Woods used the [Inkmoth Nexus](https://web.archive.org/we
 
 Wescoe then followed up with [Timely Reinforcements](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements) right on – all together now – time. While the spell didn't gain any life, it did make three 3/3s thanks to [Honor of the Pure](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure).
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/qf_wescoe_woods_boardstate.jpg)
+![](https://i.ormos.uk/64/ba/64ba8e9d4cbeacd10bdd7b6a469c0e62ea330308d801af8e58e411b1d4238d84.jpg)
 
 *Woods fought both with and through a mess of soldier tokens to mount an improbable comeback in game five.* 
 

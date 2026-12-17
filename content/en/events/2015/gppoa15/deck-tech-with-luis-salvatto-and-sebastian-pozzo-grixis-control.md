@@ -178,7 +178,7 @@ In particular, we're drawing attention to the pair of [Countersquall](https://we
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Countersquall)](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countersquall)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampiric+Link)](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Link)
+[![](https://i.ormos.uk/56/58/5658a669b6b5def2a1b863feb846a0aec8d67bbd37c3f52eb75f700856cf1664.jpg)](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Link)
 
 **Salvatto:** At first, we had [Negate](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) in the sideboard but of course [Countersquall](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countersquall) is the upgrade. We're still a damage-based deck and we win by attacking with Tasigurs, [Snapcaster Mage](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)s and [Creeping Tar Pit](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit)s. The damage does add up and we found that a second copy of [Countersquall](https://web.archive.org/web/20151031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countersquall) was amazing against any of the control matchups. The damage does add up!
 

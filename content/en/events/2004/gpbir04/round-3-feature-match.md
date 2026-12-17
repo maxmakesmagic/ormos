@@ -85,7 +85,7 @@ render_recovery:
   - Yotian Soldier
   occurrences: 41
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm1_1.jpg) This match pits the current Irish national champion, Meaney, against the former English National Champion, Ben Ronaldson. Meaney is running blue-black-red while Ronaldson has a green-black-red deck with the always useful Glissa.
+![](https://i.ormos.uk/b7/38/b7388838eaf1829fd05a9829c35cf01296ec967d4a98cacaadcc936e0e87e30c.jpg) This match pits the current Irish national champion, Meaney, against the former English National Champion, Ben Ronaldson. Meaney is running blue-black-red while Ronaldson has a green-black-red deck with the always useful Glissa.
 
 Ronaldson won the die roll and thought for a bit before deciding to draw. Meaney was forced to mulligan and started with a Arcbound Stinger and Gold Myr before petering out. Ronaldson opened with a Tanglewalker and then a glitch in his mana where he had to cast a Talisman delayed Glissa arriving for a turn. The elf bomb didn't hang around for long as a Terror sent her packing.
 
@@ -125,7 +125,7 @@ The first couple of turns happened uneventfully until turn three when Meaney sum
 
 Altar's Light on Ronaldson's Arcbound Bruiser left the way through for another battering. Ronaldson traded the Tanglewalker for a Frogmite and rallied a little when an Essence Drain took out the Juggernaut.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm1_2.jpg)
+![](https://i.ormos.uk/45/14/4514cdadafc4e934c5e167b86182307dff1afa3c9ab9cea266a903f4c48307d2.jpg)
 
 War Wagon untapped and was joined by a Tel-Jihad Exile. Meaney seemed to have all the answers. Another artifact, Copper Myr, entered play to tap the Wagon and a Terror cleared out the Exile for another blitz.
 

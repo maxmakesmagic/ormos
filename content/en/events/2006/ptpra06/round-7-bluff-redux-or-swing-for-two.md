@@ -79,7 +79,7 @@ As Terry Soh sat down he asked Frank Karsten what he thought of his deck. The Du
 
 "Are you trying to bluff me?" enquired the bluffmaster himself. Unfortunately for Frank, and unbeknownst to Soh, Frank was playing it straight. His draft was a little patchy, with some colour-switching that left his deck a little precarious. Soh was letting nothing on about his deck. He had been forced to switch about in colours too, but seemed to have the better end of it.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm7_karsten.jpg"></div><div><i>Karsten looked to end Day One on a perfect note.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/10/ae/10ae0f8d58de0c651deaafafeb8544901d671ff45725ab05cc4b7b1aa2621e1e.jpg"></div><div><i>Karsten looked to end Day One on a perfect note.</i></div></td></tr></tbody></table>
 
 ### Game 1
 

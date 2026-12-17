@@ -82,9 +82,9 @@ However, Leong’s proudest Magic achievement is his Top 8 showing at the World 
 
 "\[Mori\] opened with a Turn 1 [Isochron Scepter](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter), imprinting Fire//Ice against my Boros deck in the deciding game," Leong recalls, "but fortunately, I had Turn 1 [Pithing Needle](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) at the ready!"
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
+[![](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)
+[![](https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)
 
 Nowadays, his work schedule and family commitments no longer afford him the time to play as much as he used to, although he still tries to make Pro Tour Qualifiers and regional events as a way to stay in touch with the game and the community as time permits. When he does, he tears up his local scene at Gamersaurus Rex.
 
@@ -97,7 +97,7 @@ Just one week ago, he was all prepared to take Affinity to battle, but a rise in
 
 Fast-forward four years later and we witnessed the third Singaporean achieve the elusive feat. Choo has two Grand Prix Top 8s and a Nationals win prior to his stellar performance at Hollywood and he achieved it with the help of Makihito Mihara's White Blue Red deck featuring the infinite combo of [Reveillark](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark), [Body Double](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) and [Greater Gargadon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+[![](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 
 He has determined that playing the fastest combo deck in the format was the best way to tackle the Modern metagame and will be attempting to reanimate [Griselbrand](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) with [Goryo's Vengeance](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) as early as turn one before drawing his entire library with the help of [Nourishing Shoal](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nourishing+Shoal) and [Worldspine Wurm](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm).
 
@@ -120,6 +120,6 @@ Testing with Tzu-Ching Kuo led him to experiment with adding a fourth color to t
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restoration+Angel)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
+[![](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker)
 
 *   [Complete coverage of Grand Prix Singapore](https://web.archive.org/web/20150627000000/http://magic.wizards.com/node/406171)

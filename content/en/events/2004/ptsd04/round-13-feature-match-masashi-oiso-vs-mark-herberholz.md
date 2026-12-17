@@ -431,7 +431,7 @@ render_recovery:
 ---
 * * *
 
-![Mark Herberholz](http://wizards.com/sideboard/images/ptsd04/fm25_1.jpg)
+![Mark Herberholz](https://i.ormos.uk/8c/25/8c25c9ab739d6f6897c0f34a6ee7722d51c4961ce7f7b11ecc290b35fe6124c2.jpg)
 
 You might have heard people mention Mark Herberholz. A player from Ann Arbor, Herberholz was weaned on the skills of Pat Chapin and Eric "Danger" Taylor. This is definitely his breakout performance, as he's sitting pretty at 11-2. His opponent Masashi Oiso hasn't slowed down since picking up the Rookie of the Year title last season. Herberholz has every reason to be nervous.
 
@@ -447,7 +447,7 @@ Herberholz could barely wait to finish untapping in order to slam down Domineer.
 
 Consume Spirit sent the Hoverguard into the Sanctum, and Oiso waited on his Shatter, so the Domineer got to join it. Rather than face that kind of inevitability, he went to Game 2.
 
-![Masashi Oiso](http://wizards.com/sideboard/images/ptsd04/fm25_2.jpg)
+![Masashi Oiso](https://i.ormos.uk/1f/93/1f93fe66e761c7d0ac28deddf1624355fd633dcf9d3a46097b963ff8b2ed5a0a.jpg)
 
 Hererholz 1 - Oiso 0
 

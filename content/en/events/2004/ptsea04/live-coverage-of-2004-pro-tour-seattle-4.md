@@ -80,7 +80,7 @@ render_recovery:
   - Echoing Courage
   occurrences: 29
 ---
-![Your Move Games](http://www.wizards.com/sideboard/images/ptsea04/fm5_1.jpg "Your Move Games") Two teams of legends meeting in round 5 of a tournament is usually only black or white -- meaning they usually seem to face off when they are undefeated or facing elimination. In this case it's the latter, as both teams are 2-2 right now, and one more loss would mean they would not be able to make day 2.
+![Your Move Games](https://i.ormos.uk/a6/88/a6884e15bf36586937e96602770000790bd18321b523c0a128efc1b4b7033c95.jpg "Your Move Games") Two teams of legends meeting in round 5 of a tournament is usually only black or white -- meaning they usually seem to face off when they are undefeated or facing elimination. In this case it's the latter, as both teams are 2-2 right now, and one more loss would mean they would not be able to make day 2.
 
 Arguably the highest-profile match of day one, the Phoenix Foundation-Your Move Games showdown started auspiciously for this intrepid reporter.
 
@@ -123,7 +123,7 @@ Dirk ramped his mana quickly in game 3, starting off with three lands, two Talis
 
 Dougherty decided to take the damage from the Hoverguard, and Dirk followed up with a Myr Enforcer. Rob Deconstructed the Enforcer and used the mana to cast Ouphe Vandals before swinging with his team and dropping Dirk to thirteen. Dougherty lost his Manta to a block from Looming Hoverguard and Irradiate, explaining Dirk's earlier attack, but not leaving Dougherty with a happy look on his face. Now that its path was unimpeded, the Hoverguard went to work, taking three point chunks out of Dougherty's life total. Fangren Hunter met a Condescend, as Wall of Blood continued to hold down the ground for Dirk. 
 
-![Phoenix Foundation](http://www.wizards.com/sideboard/images/ptsea04/fm5_2.jpg "Phoenix Foundation")
+![Phoenix Foundation](https://i.ormos.uk/1f/5f/1f5fade8fe01a0c89809c3470b565bf3c5d5299d32bc11a49b5327b2b839363e.jpg "Phoenix Foundation")
 
 A desperate attack from Rob saw him lose two creatures to Dirk's zero, but he managed to drop Dirk's life to nine, and cast One Dozen Eyes for five 1/1s, possibly setting up a kill next turn (if Rob had Echoing Courage in hand). Dirk attacked with just the Somber next turn, dropping Rob to five, before Dougherty swung back with his team. No tricks ensued though, and Dougherty died on the next turn to a blue-flyer beatdown.
 

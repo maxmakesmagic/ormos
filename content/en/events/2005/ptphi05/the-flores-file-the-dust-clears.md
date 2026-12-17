@@ -269,7 +269,7 @@ After a great opening with an innovative build, Shimura was finally eliminated f
 
 After his disappointing losses to White Weenie decks, Kai completed a three-round skid in a hard-fought loss to Mark Herberholz. The win over Budde was the first of *four consecutive* Feature Matches at the front table for the Michigan college student. Herberholz's Gifts Ungiven deck took down first Budde, then the best deckbuilder in the world, Tsuyoshi Fujita, then posted a breathtaking comeback against Jim "Rotting Giant" Roy's Rootrunner recursion monstrosity, before finally hitting the breaks against Olivier Ruel's Sway the Stars all the way in Round 12. Luckily, Mark had already locked up a Top 8 spot.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/f4_herberholz.jpg"><br><i>Mark Herberholz earned his spot under the hot Feature Match lights.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c8/e7/c8e7cbf8972ee5e7fe2f67d0500dc3bea987d02e733dfac362000cc1ee2f51b5.jpg"><br><i>Mark Herberholz earned his spot under the hot Feature Match lights.</i></td></tr></tbody></table>
 
 The skill of the Gifts Ungiven players is one of the most compelling elements of this Pro Tour, in my opinion. Watching players like Herberholz think past big names like Budde or Fujita with slight variances in a deck build is a showcase of ability far beyond the ken of the average Magic player. The baseline strategies are easy. Gadiel Szleifer can play a Gifts Ungiven for Hana Kami, Stir the Grave, Soulless Revival, and Ethereal Haze to paralyze his opponent's offense. Which two cards do you give him?
 
@@ -291,7 +291,7 @@ For his part, Kenji played with no margin for error the entire day. Philadelphia
 
 The Philadelphia Top 8 is a showcase of both experienced talent and brand new faces. Steve Wolfman had to win a PTQ to get here, but hopes to follow up and improve upon his team 2020 Sunday performance from Boston a few years back with his Blue-green-white mid-range control deck. Like Wolfman, Andre Mueller is one of the control decks with just enough creatures to play Umezawa's Jitte. He complicates matters with Cranial Extraction and gives White Weenie a wink with *Kitsune Blademaster*(!).
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/f4_ruel.jpg"><br><i>Olivier Ruel made his second Top 8 this season.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/56/63/5663c78fdc34b3bfa22800f412492ea8ca2ed068e51e2ddad69db93238346b3c.jpg"><br><i>Olivier Ruel made his second Top 8 this season.</i></td></tr></tbody></table>
 
 Olivier Ruel's Sway the Stars deck adds a very "Upheaval, Psychatog" to the typical green mana acceleration of the block. Szleifer and Herberholz, young Americans with one previous Top 8 apiece, look to set up recursion with Gifts Ungiven and Hana Kami; they are joined by Tsumura running a similar strategy, but with the added flavor of Itaru Ishida's two favorite Myojins. The rookies of the bunch, Cimera and Jeff Novekoff, are the most aggressive, with half the Jittes and all the beatdown creatures in the Top 8 found in their two decks.
 

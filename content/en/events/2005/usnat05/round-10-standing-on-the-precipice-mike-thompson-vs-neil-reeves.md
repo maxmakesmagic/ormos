@@ -80,7 +80,7 @@ Thompson was forced to mulligan his opener, complaining that the second set wasn
 
 Child of Thorns and Akki Underling for Reeves squared off against Thompson's Hand of Cruelty and Frostling on turn two, as both players jockeyed for position. Reeves cast Gnarled Mass on his third turn and Thompson used his Frostling to get rid of the Child, making sure Reeves wouldn't be able to use it to gain an advantage in combat. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm10_Thompson.jpg"></div><div><i>Mike Thompson is looking for a breakthrough performance.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/68/9b/689b3070719bb62e169819a69d6f45e663cf1705481efe172ae0c4541f701c6a.jpg"></div><div><i>Mike Thompson is looking for a breakthrough performance.</i></div></td></tr></tbody></table>
 
 Turn four was where the separation began, as Thompson stalled while Reeves kept laying various weenies that sat back on defense while Gnarled Mass kept swinging past the Hand. A Kami of the Hunt and Soratami Cloud Chariot finished Game 1, with Thompson drawing nothing to go along with his Hand of Cruelty and a hand full of lands.
 
@@ -94,7 +94,7 @@ Late Goblin Cohorts and snide remarks from both players brought some smiles to t
 
 ### Game 3
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/fm10_reeves4.jpg"></div><div><i>Reeves engages in a little sleight of hand…or does he?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/24/08/24089a7269fb21c9107fdb5dba8144504188dbc7c07c046c90bcf4cd2da1fbe7.jpg"></div><div><i>Reeves engages in a little sleight of hand…or does he?</i></div></td></tr></tbody></table>
 
 Game 3 again started slowly for Thompson, as his draws simply would not cooperate. Reeves played out a series of weenies, and Mike traded with them early, but rapidly ran out of creatures. 
 

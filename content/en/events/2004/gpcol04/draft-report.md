@@ -119,7 +119,7 @@ render_recovery:
   - Death-Mask Duplicant
   occurrences: 91
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/dr1_1.jpg) Eugene Harvey and Mike Turian are two of the more recognizable names in Magic today. Both have multiple tournament successes, and both came out of Pittsburgh as part of team CMU, although Eugene is more recent. Today they would be sitting next to each other for the draft, and Matt Linde, across the table from them, shook his head when he saw this. In booster draft, though, drafting with a teammate to your right is not necessarily the best thing - if they share your card valuations, they can easily end up drafting the same colors to your right, taking the best cards before you can get to them. Eugene was doubtless hoping this did not happen. There were no other big-name players at table 1, but each of them got here with a very good performance yesterday.
+![](https://i.ormos.uk/43/40/43405a99c78c01c534f79ed0441f56f7b872d88f6ba86fda272006e7d9671bc3.jpg) Eugene Harvey and Mike Turian are two of the more recognizable names in Magic today. Both have multiple tournament successes, and both came out of Pittsburgh as part of team CMU, although Eugene is more recent. Today they would be sitting next to each other for the draft, and Matt Linde, across the table from them, shook his head when he saw this. In booster draft, though, drafting with a teammate to your right is not necessarily the best thing - if they share your card valuations, they can easily end up drafting the same colors to your right, taking the best cards before you can get to them. Eugene was doubtless hoping this did not happen. There were no other big-name players at table 1, but each of them got here with a very good performance yesterday.
 
 Eugene's first pack contained a Myr Enforcer and a Tel-Jilad Archers as the obvious best cards, and Eugene took the Myr Enforcer. Mike had opened a much deeper pack, with Electrostatic Bolt, Arc-Slogger, Wizard Replica, Skyhunter Patrol, Myr Enforcer and Altar's Light all being very playable. Mike grabbed the Arc-Slogger, the most powerful card, and passed the pack over to Eugene. Eugene picked up his second Enforcer, aiming him towards an Affinity deck of some kind, but many of the affinity cards are blue, and on his right Mike was taking a Looming Hoverguard for his second pick.
 
@@ -147,7 +147,7 @@ Mike had one more real decision to make - his next pack had another Arcbound Bru
 
 Mike was overall happy with his deck. The Arc-Slogger was an obvious first choice, and he explained that when the second pack was missing a common but still had the Looming Hoverguard, he knew the player on his right, Josh Lampert, was not playing blue, as there is no blue common that should be taken over the Hoverguard. Also, he knew that Josh had played R/G yesterday in the sealed, and hoped that Josh would be selecting green cards again today. From there on he saw no reason to rethink his color choices.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/dr1_2.jpg)
+![](https://i.ormos.uk/5c/06/5c06f844c0658797ab5366ba557df0571090a50e7eeb2a0705a40ef4b0bb810b.jpg)
 
 Mike also kept an eye out for black cards after he ended up with the Leaden Myr and two red/black Talismans, but didn't see any Essence Drains in Darksteel that might make him splash. He is running a couple sub-optimal cards, but expects the rest of his deck to make up for that. He is expecting to 2-1 with his deck, as he thinks that there is a really good white deck somewhere at the table that will give him problems.
 

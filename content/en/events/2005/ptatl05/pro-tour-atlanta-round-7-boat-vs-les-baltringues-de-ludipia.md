@@ -265,7 +265,7 @@ render_recovery:
 
 At the close of business Friday, these were the last two teams with undefeated records. As such, they had a 9 a.m. appointment in the feature match area to narrow the undefeated to one team. Boat was sporting a spotless record at 6-0. While Les Baltringues de Ludipia were undefeated as well, there were some streaks in the shine on their record at 5-0-1. They took a draw in the first round but have been tearing it up ever since.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm7_boat.jpg"><br><i>Boat (Bastos, Chan, Mariani) went 6-0 on Day 1.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4a/5b/4a5b85d396611c76bb957f5afeaefe79dfa4436b5e39e9ba9d0b8d7271070d44.jpg"><br><i>Boat (Bastos, Chan, Mariani) went 6-0 on Day 1.</i></td></tr></tbody></table>
 
 Boat is a Portuguese team made up of two-time Pro Tour Top 8 competitor Frederico Bastos, Nagoya 9th-place finisher Tiago Chan, and Pro Tour semi-regular Rui Mariani. When asked for his PT credentials Rui smiled, "I have three GP Top 8 in the last century and two PT Top 32 finishes." 
 
@@ -279,7 +279,7 @@ Their team drafts together regularly and has been qualified together for years a
 
 "I think this format is really reactive," explained Bastos. He added with a smirk, "Although what we should have done was choose Seat 2 so we could have opened all the bombs." 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm7_ludipia.jpg"><br><i>Les Baltringues de Ludipia: Caumes, Bornarel, Fenet.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3e/4b/3e4bb2a9af743bcf030ed09d4c732d4541969bb00021897cc19d3781156f30aa.jpg"><br><i>Les Baltringues de Ludipia: Caumes, Bornarel, Fenet.</i></td></tr></tbody></table>
 
 Les Baltringues de Ludipia is a French squad with Benjamin Caumes at the center of it. Ben is a solid French Pro who is often overlooked in the recent flurry of French success stories. His last major accomplishment was his quarterfinals clash with Jon Finkel in Yokohama. Since then, he and Nicolas Bornarel have busied themselves with running the game store Ludipia in Clermont-Ferrand, France that is the latter-half of the team name. The former half roughly translates to . . . well . . . I guess "bathhouse" is as close as I can get. 
 
@@ -295,7 +295,7 @@ Frederico's deck was capable of some very fast starts and would be in good shape
 
 Split-Tail Miko was the initial play from Benjamin while Frederico had a Minamo Sightbender. The Portuguese player followed with Kami of Twisted Reflection while Ben sat back on his healer. Glasskite showed up on turn four for Caumes and Bastos' Burr Grafter meant he could get in for three. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm7_caumes.jpg"><br><i>Caumes had Meloku on his side.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2a/14/2a14e8bc205a660493b736aff7cc8db51eb6235a3901dd86c95fd7f4d9ebfee5.jpg"><br><i>Caumes had Meloku on his side.</i></td></tr></tbody></table>
 
 Turn five was exactly what Bastos did not want to see happen on the heels of his slow draw. Caumes flew in for two and tapped out for Meloku. Frederico got in for five with his B-team and hoped he would have time to find some answers with his Honden of Seeing Winds. The fliers came over for four and Benjamin left a freshly-baked Kami of Tattered Shoji and one white to activate his Split-Tail. 
 
@@ -351,7 +351,7 @@ Benjamin activated his Genju twice on the next turn to gain four precious points
 
 Scaled Hulk from the Portuguese player preceded an attack with his now 3/3 Kami. Caumes double-blocked and Bastos used his Child of Thorns to save it. The score was 11-6 in Bastos' favor but the game's momentum had swung around to the French side of the table and a Soratami Mirror-Guard came down for the deliberate Caumes. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/fm7_bastos.jpg"><br><i>A full Boat looms over the rail.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/30/6a/306a6f25f3172b43fe41caa12a65d00b1486e2f0bbf71fc43b14ad0f0221fb31.jpg"><br><i>A full Boat looms over the rail.</i></td></tr></tbody></table>
 
 With Rui and Nicolas looming on the rail, Bastos played Sosuke, Son of Seishiro and passed the turn hoping that he could draw one of his Sightbenders to push his Scaled Hulk through for a truckload of damage before Caumes tapped five or six mana. 
 

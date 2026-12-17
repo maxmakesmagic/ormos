@@ -67,7 +67,7 @@ render_recovery:
 ---
 Adam "Baby Chamby" Chambers is renowned for playing fat, expensive green men in draft events, often to the seeming detriment of his decks. He talked to me after the fourth draft of the weekend and mentioned that he actually had a Patron of the Orochi in the sideboard of his blue-green deck, a move he described as "a big step for me."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm10_chambers_komuro.jpg"></div><div><i>Both of these men have seen the Top 8 spotlight this season.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/90/b290ce7f7498d7baf3af6dfd354c39b1194f5384c4424568afbe28f056a44bb1.jpg"></div><div><i>Both of these men have seen the Top 8 spotlight this season.</i></div></td></tr></tbody></table>
 
 His opponent took one huge step back in February by winning Pro Tour-Nagoya, vaulting Shu Komuro from relative obscurity into a very bright spotlight. His draft deck seems a bit underpowered this time, sporting few of the fat black or green spirits that really make that archetype hum.
 
@@ -81,7 +81,7 @@ Chambers 1, Komuro 0
 
 Both players kept for Game 2, but Komuro had a considerably better opening this time with Petalmane Baku on turn 2 and Gnarled Mass on turn three. Chambers's draws weren't bad either, but Shinen of Life's Roar and Matsu-Tribe Sniper have a hard time dealing with 3/3s. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm10_chambers.jpg"></div><div><i>Chambers wasted little time in securing victory.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/7c/4e/7c4e1dd33a912d0e001a6ed8abd8f834351fa354e29de018c61eb3017fe94b48.jpg"></div><div><i>Chambers wasted little time in securing victory.</i></div></td></tr></tbody></table>
 
 Unless, of course, you add Kodama's Might to the equation, which is exactly what Adam did to take down Bob Gnarly on Komuro's turn-four attack. Shu cast Razorjaw Oni after the attacks, indicating he either didn't have any black cards he wanted to block with any time soon, or he was clearly going on the offensive.
 

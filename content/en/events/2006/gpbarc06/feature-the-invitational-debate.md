@@ -53,7 +53,7 @@ archive_source:
   sha256: 7af995ba0b87af7cf6e44dee97464682fbc59426df8a4878475ecc92379f1fd5
 render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gpbarc06/invitational.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Feature matches only await players and spectators in this year's Invitational (May 10-12), surrounded by controversy.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a9/46/a946da6970d56309a7f02c634ac085e8ee7d430f696d5d8bae9089e286f5001f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Feature matches only await players and spectators in this year's Invitational (May 10-12), surrounded by controversy.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In the weeks before this GP, one event has caused a lot of heated debate among the Magic community: This year's Invitational. After most ballots were decided, the Fan Favorite voting should decide about the last two players in this most prestigious event of the year. The vote was held on Wizard's website, but after it had ended it became clear that the votes had been manipulated on different levels. So the vote was re-run, and the second poll about who should be the two fan favorites was placed on the Wizards message boards, with the results open to see for everybody even before the vote ended.
 

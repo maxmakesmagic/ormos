@@ -70,7 +70,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpkra07/robert_jacko.jpg) 
+![](https://i.ormos.uk/d2/38/d238cee56e0e4dd9efcbea7e4b1cc030921d64acef845ca4fc3e0b33f413ea4b.jpg) 
 
 ### Robert Jacko
 
@@ -93,7 +93,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/david_besso.jpg) 
+![](https://i.ormos.uk/91/bf/91bf8ed19102d849c75ff6faf6d1c4fdf3f72b575bf21474720c4cc305b61b69.jpg) 
 
 ### David Besso
 
@@ -116,7 +116,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/matej_zatlkaj.jpg) 
+![](https://i.ormos.uk/98/f1/98f1116d651f5e37072132a3fe3c4df6d0cd45c55de421237a41b5e7a1044960.jpg) 
 
 ### Matej Zatlkaj
 
@@ -139,7 +139,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/armin_birner.jpg) 
+![](https://i.ormos.uk/28/16/2816c7f7e11aeb371129ff3dd66c8139280ea481014731d7dd03946b8049053f.jpg) 
 
 ### Armin Birner
 
@@ -162,7 +162,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/paul_cheon.jpg) 
+![](https://i.ormos.uk/e9/76/e97636e15e26944d7833295bfba139f76128db95e00832f24c2483658cbbe50f.jpg) 
 
 ### Paul Cheon
 
@@ -185,7 +185,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/guillaume_wafo-tapa.jpg) 
+![](https://i.ormos.uk/65/1c/651c4a4845eb5a823fc8040370ddd00d88c7ae5cd4520e091548549315eb44e6.jpg) 
 
 ### Guillaume Wafo-Tapa
 
@@ -208,7 +208,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/olivier_ruel.jpg) 
+![](https://i.ormos.uk/b9/2f/b92f43e1e88121034ea411f31c754cf6f915d175ad9496f853974c2c135ae2e9.jpg) 
 
 ### Olivier Ruel
 
@@ -231,7 +231,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/gpkra07/amiel_tenenbaum.jpg) 
+![](https://i.ormos.uk/44/a8/44a844e3db0f629f20316f1885aa80d9f74b09eb86b64b3d327b458e2c438155.jpg) 
 
 ### Amiel Tenenbaum
 

@@ -169,7 +169,7 @@ Firebolt plus flashback dispatched *that* dangerous beater and the body count fo
 
 Moreno 2, Tormos 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/q_moreno.jpg"></div><div><i>Moreno was blistered in Game 4, but came back strong in Game 5.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e3/3a/e33aafc4ae7505c84a44f34b59c6b89f8eecf667cb658a4800703f1cea050537.jpg"></div><div><i>Moreno was blistered in Game 4, but came back strong in Game 5.</i></div></td></tr></tbody></table>
 
 ### Game 5
 

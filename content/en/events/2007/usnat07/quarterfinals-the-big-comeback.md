@@ -103,7 +103,7 @@ A third Solifuge stuck a couple of turns later and Conrad-after assessing that J
 
 Jacob looked over at his mass graveyard of Giant Solifuges and could only fantasize how the hand would have played out against his best matchup. "Just imagine how bad this would have been for you if you were playing a Blink deck."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_kolos.jpg">&#10;      </div>&#10;      <div>&#10;        <i>I'm coming for you, Michael Jacob!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/68/cc6850c9d3cc9018c0a87a1cc1ea4c24a294df40a4d3bb50fd15236b91d580dd.jpg">&#10;      </div>&#10;      <div>&#10;        <i>I'm coming for you, Michael Jacob!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I guess I am glad I am not playing a Blink deck," said Conrad as he let the Troll hit and untapped to Damnation away Jacob's board. He prompted Jacob for the mandatory response for someone drawing their one mass removal spell, "How lucky?"
 
@@ -123,7 +123,7 @@ After a first-turn Llanowar Elves, Conrad wanted to gripe about Michael's draw b
 
 "Sorry to keep reading it," said Conrad sheepishly before his second Remand. Damnation cleared the board but Jacob was able to find a fourth land and slammed a Solifuge down with Conrad tapped out and took him to nine. Things started to get a little heated at this point when Conrad wanted to check with a judge about whether or not he could use Desert on a Solifuge. His Desert was printed in Russian and he was unsure of the actual wording. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_kolosjacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A win meant a spot on the U.S. National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3c/d4/3cd47d3144bb5e381b637f79d8b532f637490c36ed5d61adfe688147c34fdad6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A win meant a spot on the U.S. National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Whatever," said Jacob, who was clearly irritated. 
 
@@ -171,7 +171,7 @@ Kolos 2, Jacob 2
 
 While the two players shuffled for the rubber game of the match, Chapin and Flores were laughing at the fourth game's closing play. "That is something you just don't see every day…Ball Lightning with a Cloak on it."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_jacob.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The comeback came slowly but surely for Jacob.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/39/3d/393de0bcd511f8f9f765d93c41fe1d40e0b54146cdf4410dc0c5113d1dcde524.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The comeback came slowly but surely for Jacob.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I wait all year for **Magic** Weekend to see something like that."
 

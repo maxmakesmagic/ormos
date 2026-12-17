@@ -83,7 +83,7 @@ render_recovery:
   - Faerie Conclave
   occurrences: 65
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r14_black.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black, with Black-Green Elves, thinks hard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/20/1c/201c8dc82c63dfdabd3056b0bd99d195eab19ee50ea7f59922149519dcb2fc12.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black, with Black-Green Elves, thinks hard.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This was it. Sam vs. Sam for all the marbles, the whole enchilada, shebang, and nine yards. With both players at 30 points and unable to draw in, it was win and in. Both players briefly discussed the merits of drawing and trusting to their tiebreakers, but eventually opted for the do-or-die Round 14. It was the new classic matchup of Sam Black's Black-Green Elves against Sam Stein's Faeries.
 
@@ -117,7 +117,7 @@ Both players kept their opening hands.
 
 Black led with a Boreal Druid off of a Pendelhaven, and Stein countered with his own one-drop, Ancestral Vision.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r14_stein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein flies high with Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/80/4f/804fe3a6d479737568903a10dcc99f4e7d53d5b76ee9ad4217ce79ad1dc44d1b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein flies high with Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Black had the requisite Imperious Perfect on turn two, but Stein had the Terror. Black, naturally, summoned a second Perfect and swung for 2.
 
@@ -157,7 +157,7 @@ Draw-go from Stein was met by a somewhat hesitant attack from Black, who knew th
 
 Stein played a main-phase Vendillion Clique to dodge the Nameless Inversion, sending it to the bottom of the library, and ended with a Mutavault.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r14_black_stein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam vs. Sam for all the marbles.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5d/ce/5dce7b9fef3f5a62f5a5ff44234d434c9c785895fb74a70af15d1bc4fc478b44.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam vs. Sam for all the marbles.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On his turn, Black started doing the math on his fingers and eventually chose to play an Imperious Perfect and send in Llanowar Elves and Wren's Run Vanquisher against the Vendilion Clique. With Stein at 5, he traded the Clique for the Llanowar Elves and fell to one.
 

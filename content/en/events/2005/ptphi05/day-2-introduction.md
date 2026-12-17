@@ -54,7 +54,7 @@ render_recovery:
   - Gifts Ungiven
   occurrences: 4
 ---
-![](https://www.wizards.com/sideboard/images/ptphi05/d2_end.jpg) 
+![](https://i.ormos.uk/e2/7b/e27b6c99ed058b3f52389bc3185d1fe9789e7bdc40426444b5611c05e89ee465.jpg) 
 
   
 

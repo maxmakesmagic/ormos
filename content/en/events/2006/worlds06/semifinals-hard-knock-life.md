@@ -309,7 +309,7 @@ Mihara is known as the designer of the CAL Solitary Confinement deck in Extended
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/SF_Mihara_Nassif.jpg"><br><i>Gabriel Nassif and Mikihito Mihara play a tense, quiet match.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d0/24/d024418c635f54b5891a558f0718d087295aaab032a043ce48e04d44619a1f8e.jpg"><br><i>Gabriel Nassif and Mikihito Mihara play a tense, quiet match.</i></td></tr></tbody></table>
 
 Both players kept their openers, and while Gabriel started with Urza's Power Plant, Mihara had a turn-one suspended Lotus Bloom. Gabriel built his Urzatron for the first couple of turns before successfully playing Martyr of Sands on turn three. Makihito played a Telling Time at the end of turn, trying to build the perfect turn to go off with Dragonstorm, but was thwarted by Nassif's Remand on his Bloom the following turn. 
 
@@ -329,7 +329,7 @@ When Nassif's Condemn took the life totals to 63 and 20, it looked that it was a
 
 Mihara 1 - 0 Nassif
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/SF_Mihara.jpg"><br><i>Shame on you for gaining all that life.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/b0/20b0bb83f5129cafd159fd4022675ee521ae1d09e2012c742ba0f2fd0f0bc6a7.jpg"><br><i>Shame on you for gaining all that life.</i></td></tr></tbody></table>
 
 If Game 1 was tough for Mihara, it was not going to be any easier in the second. With Circle of Protection: Red and Evangelize likely coming in, it would be very tough for Dragonstorm to get through sufficient damage. Against Nassif's deck, reducing an opponent from 20 to 0 requires a few extra steps. In the quarterfinals, Nassif's life total in a single game got to over 15 times what it began at. The key would be to get a very quick win, as without speed, Mihara's deck had little at all.
 
@@ -365,7 +365,7 @@ Gabriel used Compulsive Research, discarding Adarkar Wastes, which found him the
 
 Nassif got up to three Azorius Signets but was running a little light on actual lands. He stopped and thought carefully before playing a Martyr of Sands. Makihito simply drew and passed the turn.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/SF_Nassif.jpg"><br><i>Nassif thinks carefully.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fd/41/fd41a04f1e6955b5eebd40e16aff806f6d7e72d8bf1d3cdcb324504e66cd29a2.jpg"><br><i>Nassif thinks carefully.</i></td></tr></tbody></table>
 
 In an effort to slow Makihito's mana development, Gabriel played a Faith's Fetters on Calciform Pools. It looked that Mihara was looking to go off though, as he used Gigadrowse to target Nassif's lone untapped land. He responded with a sacrifice on his Martyr - revealing two Proclamation of Rebirth and Faith's Fetters - only to have the ability stopped by Trickbind. 
 
@@ -389,7 +389,7 @@ Nassif explained that he was now gaining more per turn than his opponent could p
 
 For the first time in the match, Mihara was forced to mulligan, and on the play no less. He did have a suspended turn 1 Lotus bloom in his opening six though, so there still looked likely to be a game. Nassif went with a turn one Weathered Wayfarer, and chose to use it on turn two following Mihara's Dreadship Reef to make it two lands. He played a Hallowed Fountain for the turn, and cast Martyr of Sands. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/SF_Look.jpg"><br><i>'…judging by the troubled look on Nassif's face…'</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/90/a4907c35f958231906e007c014683d6aef0e859a376289a69fe12807addcfacd.jpg"><br><i>'…judging by the troubled look on Nassif's face…'</i></td></tr></tbody></table>
 
 The following turn, Mihara declined to play a land, and indeed the only play he had was to put a counter on Dreadship Reef as Nassif attacked. 
 
@@ -407,7 +407,7 @@ The Bogardan Hellkite took Nassif down to 20 on a swing, and on Gabriel's turn h
 
 Mihara checked Nassif's life total on his turn, as Nassif was fully tapped out from the forecast on Proclamation of Rebirth. Upon confirming that the total was 20, Mihara went for a blistering double Seething SongDragonstorm to get the remaining two Bogardan Hellkites and Hunted Dragon. 10 damage from the new Hellkites and 11 from attacks were enough to finish Nassif off. Mihara's incredible finish took the game and the match.
 
-![](http://www.wizards.com/sideboard/images/worlds06/SF_Mihara_Nassif_Shake.jpg)
+![](https://i.ormos.uk/7f/a0/7fa0cefd52cdb29c6e8d39c4ed5742821c7a975a9ff7df5633938a5473fb6181.jpg)
 
   
 

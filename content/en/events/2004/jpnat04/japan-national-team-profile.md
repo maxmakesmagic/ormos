@@ -53,7 +53,7 @@ archive_source:
   sha256: 74609c450771a5dec7f5048a781504d6203ca8292dfaabc91ce604aae1cea4fc
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/nt1.jpg) Japan has never failed to send high caliber players to the World Championship. This year, the team's chances look quite good, though it lacks some of the powerhouse veterans expected to be on the team. But with a mix of famous names and dark horses, the Land of the Rising Sun has a strong shot at capturing the World Championship.
+![](https://i.ormos.uk/e7/e1/e7e11bf3144a6fc39e2806bd37d5e789d6c07702efd96f486532fc1d83836032.jpg) Japan has never failed to send high caliber players to the World Championship. This year, the team's chances look quite good, though it lacks some of the powerhouse veterans expected to be on the team. But with a mix of famous names and dark horses, the Land of the Rising Sun has a strong shot at capturing the World Championship.
 
 2004 Japanese National Champion Tsuyoshi Fujita was the first Japanese pro to make to a Sunday, and went all the way to the finals at Pro Tour Osaka 2002. Until Masahiro Kuroda took the trophy at Pro Tour Osaka, he was the most successful Sunday player in Japanese history. He's won Grand Prix: Bangkok and Kyoto 2000. He's made one trips to the Invitational, where his Dance Dance Revolution skills have been widely touted in print. He resides in Osaka.
 

@@ -81,7 +81,7 @@ render_recovery:
   - Vine Trellis
   occurrences: 48
 ---
-![Tom Guevin](http://www.wizards.com/sideboard/images/usnat04/fm3_1.jpg "Tom Guevin") Jordan Berkowitz and Tom Guevin are two of the more "colorful" players on the Pro Tour currently. They were once teammates as part of the YMG conglomerate, but it seems that relationship is at least temporarily over.
+![Tom Guevin](https://i.ormos.uk/35/33/3533f29eb84ade188d77fcb58fa2c70b5c4ebb9ac28011451180c1cdeddb6508.jpg "Tom Guevin") Jordan Berkowitz and Tom Guevin are two of the more "colorful" players on the Pro Tour currently. They were once teammates as part of the YMG conglomerate, but it seems that relationship is at least temporarily over.
 
 As the players shuffled they compared their tales of woe that had brought both of them to a 1-1 record. Berkowitz shook his head, saying, "I mulliganed to four in Game 3 and still almost won." Guevin responded in his usual style. "Was he a good player though? My opponent was certainly not."
 
@@ -137,7 +137,7 @@ Tom Guevin 1 - Jordan Berkowitz 1
 
 They were mostly silent before the final game, except for a musing from Tom, "So who do you think they were referring to with the unsporting conduct announcement this morning, you or me?" At the beginning of the day, Head Judge Mike Guptil had announced that the judges would not be tolerating any unsportsmanlike behavior.
 
-![Jordan Berkowitz](http://www.wizards.com/sideboard/images/usnat04/fm3_2.jpg "Jordan Berkowitz")
+![Jordan Berkowitz](https://i.ormos.uk/c6/d2/c6d265513c1a28ba7bec5d9106cc8941e9144d68dc4b14fd3bf1761907a22b33.jpg "Jordan Berkowitz")
 
 Tom shipped his hand back for a new six, but found only one Forest. Down to five he went. He started with Forest and Birds, and had Vine Trellis the next turn, which seemed like an auspicious start. Unfortunately he spent the next five or six turns drawing nothing but lands and mana producers. Berkowitz developed his board, drawing cards with Clamp and eventually finding two Disciples. Two Shrapnel Blasts finished the match.
 

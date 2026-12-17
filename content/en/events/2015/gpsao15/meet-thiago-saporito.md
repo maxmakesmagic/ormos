@@ -78,9 +78,9 @@ Soon, he was introduced to the local community and started to play outside of hi
 
 "My first competitive deck was Tooth and Nail, with a blue splash for [Condescend](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend). I prefer aggressive or midrange decks and I guess the inclinations surfaced early."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)
+[![](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condescend)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)
+[![](https://i.ormos.uk/14/a5/14a5bef58b1b5b22575997175e6b3486e72a040e3376b4cc2b0010692c1c6bb7.jpg)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condescend)
 
   
 *Saporito starts to get serious.*
@@ -91,11 +91,11 @@ He didn't do very well, so he decided to try again next year. In 2006, he played
 
 It was not until the year later that something exciting happened. On a random whim, he decided to attend Grand Prix Buenos Aires in 2008. As a young student with limited allowance, he scrimped and saved for an air ticket from his hometown in São Paulo and took the plunge.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
+[![](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
+[![](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Body+Double)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double)
+[![](https://i.ormos.uk/93/4b/934b113a4181a4a72e6ef356da1bacf91e5b0bce772a42bde634c675fea48b00.jpg)](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double)
 
 This was his very first Grand Prix, and he arrived with the White Blue Red [Reveillark](https://web.archive.org/web/20150502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) deck designed by Hall of Famer Makihito Mihara. He cruised through the Swiss rounds and found himself playing for Top 8 in the final round. Unfortunately, the match went to time and ended up in a draw.
 

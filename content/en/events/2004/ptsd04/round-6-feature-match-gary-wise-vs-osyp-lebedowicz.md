@@ -92,7 +92,7 @@ render_recovery:
   - Arcbound Stinger
   occurrences: 72
 ---
-![A befuddled Gary Wise](https://www.wizards.com/sideboard/images/ptsd04/fm10_1.jpg "A befuddled Gary Wise") Gary Wise, known Canadian, has long been an ambassador for the game of Magic. After a long career as a writer and Pro Player, however, he's thinking about finally packing it all in. Of course, he's threatened to do this before, but like so many who've adamantly turned their backs on the game they love, he hasn't been able to make it stick. Yet.
+![A befuddled Gary Wise](https://i.ormos.uk/40/33/4033f60d3f09a343eb972a13af95356346d8dd7dbbd1c08f97e5d8ebcdaca473.jpg "A befuddled Gary Wise") Gary Wise, known Canadian, has long been an ambassador for the game of Magic. After a long career as a writer and Pro Player, however, he's thinking about finally packing it all in. Of course, he's threatened to do this before, but like so many who've adamantly turned their backs on the game they love, he hasn't been able to make it stick. Yet.
 
 Osyp Lebedowicz, most recently the Pro Tour - Venice Champion, is best described as Magic's Clown Prince. Can you really trust a man whose pseudonyms include "Peppermint von Courderoy"? However, not even his outlandish exaggerations and phony tales can eclipse the fact that he's a heck of a player.
 
@@ -134,7 +134,7 @@ Lebedowicz 1 - Wise 0
 
 Lebedowicz' good humor evaporated when he had to paris to six cards. Still, he was able to lead with Arcbound Worker and Vulshok Gauntlets. Wise dropped Bonesplitter, Slagwurm Armor and a discounted Frogmite. Lebedowicz put the Gauntlets on his Worker and bashed before passing it back. Wise suited up and hit for four. Skyhunter Cub came into play on Lebedowicz's side.
 
-![Osyp Lebedowicz](https://www.wizards.com/sideboard/images/ptsd04/fm10_2.jpg "Osyp Lebedowicz")
+![Osyp Lebedowicz](https://i.ormos.uk/a8/45/a8453c34c7651555b99791c57f3997c56c2145e74aa94fbf905c5d9edcca17ad.jpg "Osyp Lebedowicz")
 
 Wise hit again and passed it back. He had Irradiate ready when Lebedowicz tried to move the Gauntlets. Lebedowicz shrugged and brought out Auriok Transfixer and put the Gauntlets on it. Wise showed him a second Irradiate.
 
@@ -182,7 +182,7 @@ Then Lebedowicz drew his own Skeleton Shard, and things started to tip his way. 
 
 Two Dross Golems, a Razor Golem, the Battlegeared Bats, the Skyhunter, the Nim Replica, the Silver Myr and the Den Guard. Wise lined up his blockers. Armored Bats on Bats. The two Replicas on the two Dross Golems, Frogmite on the Razor Golem, the Atog on the Den Guard, the Needlebug on the Nim Replica, and he was set to take three. Before damage he ate the chump-blocking Frogmite. Then damage was stacked. Wise blew up the Skeleton Shard with his Goblin. Lebedowicz sacrificed his Nim Replica in response and got it back, since he had no other artifact men in his graveyard.
 
-![Yay for Gary Wise!](https://www.wizards.com/sideboard/images/ptsd04/fm10_3.jpg "Yay for Gary Wise!")
+![Yay for Gary Wise!](https://i.ormos.uk/4f/39/4f394f2e658a82edf49d66e7168d553f01895d6a974a3962b2c6a7c6e55f9057.jpg "Yay for Gary Wise!")
 
 The dust settled. Lebedowicz didn't have enough left to make a go of it. Wise started recursing his Replica to decimate Lebedowicz's board. Soon he was left with just Grimclaw Bats, Leonin Skyhunter and Auriok Transfixer. He had Wise at seven, all he needed to do was to tap down his Arcbound Stinger, untap, draw Razor Barrier, and push his Bats (lethal thanks to six swamps) past Wise's only colored blocker. He failed to draw the card that made this plan possible, and the match was Wise's.
 

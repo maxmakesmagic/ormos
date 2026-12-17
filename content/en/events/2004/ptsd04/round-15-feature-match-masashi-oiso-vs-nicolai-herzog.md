@@ -431,7 +431,7 @@ render_recovery:
 ---
 * * *
 
-![Nicolai Herzog](http://wizards.com/sideboard/images/ptsd04/fm26_1.jpg)
+![Nicolai Herzog](https://i.ormos.uk/78/82/7882b837670a5f235a94697530f2c2d775ceac9a61b5db713766508d69cde581.jpg)
 
 Nicolai Herzog is getting to the point where he needs no introduction. In fact, he needs no more match points either, having already clinched a Top 8 berth. Why not concede to Rookie of the Year Masashi Oiso? Well, his good friends Anton Jonsson and Antoine Ruel were hoping for a spot in the Top 8 as well, and asked Herzog to play in an attempt to increase their chances.
 
@@ -459,7 +459,7 @@ Oiso played a fifth land and said go with three cards in hand. Nicolai summoned 
 
 He drew, played a Mountain, and said go, sitting on mana to activate his Replica. Herzog swung into the red zone with Wizard Replica, Nim Shambler, and Dross Golem. Goblin Replica eventually jumped in front of Dross Golem and was sacrificed to kill the Wizard Replica after damage. Oiso fell to two life and Herzog flipped over Death Cloud.
 
-![Masashi Oiso](http://wizards.com/sideboard/images/ptsd04/fm26_2.jpg)
+![Masashi Oiso](https://i.ormos.uk/f8/b4/f8b47a3ff877e4474eb4948c14de7cf553f344af0c89fd573e5233689b7a25d5.jpg)
 
 Both players were dejected as they packed up their cards in silence, with the language barrier preventing any meaningful conversation. Eventually Nicolai glanced over, saying, "I've never felt worse in my life about winning."
 

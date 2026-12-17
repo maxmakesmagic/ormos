@@ -53,7 +53,7 @@ archive_source:
   sha256: 530aa5b1fb58ddc849a3c29b387505d9eb453eaba98542083f75195b10f5b931
 render_recovery: []
 ---
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/geneva_wide2.jpg)
+![](https://i.ormos.uk/dd/59/dd594d79c5437fd9ca8e3a7a41ede07837900bdf51c28c3bb03ac7f9fd9c8176.jpg)
 
 ### Geneva Palexpo
 
@@ -65,7 +65,7 @@ A true international city located at the crossroads of Europe, Geneva truly shin
 
 Geneva is the first stop in the 2007 Pro Tour season. But not only the Pros will be enjoying themselves in this winter wonderland: the Pro Tour is above all a [great weekend of **Magic** that brings you fantastic opportunities](/en/events/2006/geneva07/2007-pro-tour-geneva-side-events-schedule), highlighted by PTQs for the upcoming Pro Tours in Yokohama and San Diego. Try out the new Two-Headed Giant team format with your friends, win iPods, **Magic** snowboards, **Magic** fleece jackets, and much more! It’s Christmas all over again at Pro Tour–Geneva, so make sure you show up!
 
-<table><tbody><tr><td><img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2006/worlds_gazeteer.jpg"></td></tr><tr><td>Get a full rundown of all the happenings at Pro Tour–Geneva by downloading The Gazeteer! This full-color handout contains side event details, transportation and accomodation tips, and venue information. All files are pdf format.</td></tr><tr><td><li><a href="https://media.ormos.uk/de/a7/dea79db084f6b9578d68cc261575dee61c275c908b1ae87f6f8b9a40fbbc6694.pdf">Page 1</a> (2.2 MB) | <a href="https://media.ormos.uk/be/88/be88940a2840ab43ff0b1f4f7fc37c672dd9214a2e221256fbfbae9b652c7a24.pdf">Page 2</a> (6.4 MB)</li><li><a href="https://media.ormos.uk/8a/47/8a4763e315c6ec0c97633be0223633cb0a50412ea47ac8d10d71249d29e4f412.pdf">Page 3</a> (2.1 MB) | <a href="https://media.ormos.uk/8b/47/8b47fc722c4278cd5165234b1faa951fc03eb07acc21c321871f9d7f860cfa64.pdf">Page 4</a> (4.0 MB)</li></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/55/6f/556f131d976b7f6504345ebbc3cc28885d9bcd27272d755657c82dd7c790fe9d.jpg"></td></tr><tr><td>Get a full rundown of all the happenings at Pro Tour–Geneva by downloading The Gazeteer! This full-color handout contains side event details, transportation and accomodation tips, and venue information. All files are pdf format.</td></tr><tr><td><li><a href="https://media.ormos.uk/de/a7/dea79db084f6b9578d68cc261575dee61c275c908b1ae87f6f8b9a40fbbc6694.pdf">Page 1</a> (2.2 MB) | <a href="https://media.ormos.uk/be/88/be88940a2840ab43ff0b1f4f7fc37c672dd9214a2e221256fbfbae9b652c7a24.pdf">Page 2</a> (6.4 MB)</li><li><a href="https://media.ormos.uk/8a/47/8a4763e315c6ec0c97633be0223633cb0a50412ea47ac8d10d71249d29e4f412.pdf">Page 3</a> (2.1 MB) | <a href="https://media.ormos.uk/8b/47/8b47fc722c4278cd5165234b1faa951fc03eb07acc21c321871f9d7f860cfa64.pdf">Page 4</a> (4.0 MB)</li></td></tr></tbody></table>
 
 Pro Tour–Geneva is a *Time Spiral* Booster Draft event that runs February 9-11, 2007. The Last-Chance Qualifier will be run on Thursday, February 8 at Geneva Palexpo, starting at 4 p.m. (limited to 396 players).
 

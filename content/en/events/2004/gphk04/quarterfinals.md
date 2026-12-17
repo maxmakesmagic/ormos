@@ -727,7 +727,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gphk04/qf1_1.jpg)
+![](https://i.ormos.uk/5e/69/5e6955383b6307f0546d1f9c3d133f860b16683bba753a1d538e9f424be1b028.jpg)
 
 Gabe's deck was not what you would normally qualify as good. He went into mono-black a little too late in *Mirrodin* and other players around him got the same idea. His deck had no Echoing Decay, Chittering Rats, or Grimclaw Bats as a result. Gabe always has a smile though and laughed off his misfortune and clowned for the spectators.
 
@@ -749,7 +749,7 @@ He put the Cloak on the Shrieker and although Chi-Chung did indeed have the Spid
 
 Walls - 1 Hwa - 0
 
-![](http://www.wizards.com/sideboard/images/gphk04/qf1_2.jpg)
+![](https://i.ormos.uk/bf/50/bf5002dd9466bfc8b5a9e58456556501a93e4bdf4d771171743fd087d1bd03e5.jpg)
 
 ### Game 2
 

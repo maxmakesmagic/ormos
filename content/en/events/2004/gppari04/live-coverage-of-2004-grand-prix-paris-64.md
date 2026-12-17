@@ -77,7 +77,7 @@ render_recovery:
   - Devouring Greed
   occurrences: 25
 ---
-Welcome back to the second Draft at table 1 of GP Paris! Giuseppe Reale drafted a Green/White deck in pod 1 in the first draft and used it to sweep his three opponents while dodging the two Black decks sporting several Nezumi Cutthroats. Right now he is almost guaranteed to be in the top 8 as he only needs to draw one of the remaining three rounds. Trailing him are three players with 11-1 records: Raphael Levy, Marcio Carvalho and Bastien Perez. The other four remaining players - Arnost Zidek, Davide Fenu, Julien Goron and Yoan Malmont - are sitting at 10-1-1. The cut for top 8 is either going to be 13-2 or 12-2-1 with good tiebreakers. That means those eight players are all in a really good position to make it, but at least two of them, probably even three or four, are going to fall behind. ![](https://www.wizards.com/sideboard/images/gppari04/dr21.jpg)
+Welcome back to the second Draft at table 1 of GP Paris! Giuseppe Reale drafted a Green/White deck in pod 1 in the first draft and used it to sweep his three opponents while dodging the two Black decks sporting several Nezumi Cutthroats. Right now he is almost guaranteed to be in the top 8 as he only needs to draw one of the remaining three rounds. Trailing him are three players with 11-1 records: Raphael Levy, Marcio Carvalho and Bastien Perez. The other four remaining players - Arnost Zidek, Davide Fenu, Julien Goron and Yoan Malmont - are sitting at 10-1-1. The cut for top 8 is either going to be 13-2 or 12-2-1 with good tiebreakers. That means those eight players are all in a really good position to make it, but at least two of them, probably even three or four, are going to fall behind. ![](https://i.ormos.uk/ad/00/ad00507f43018ce9b5008194f96f92322ddf30413a88c90c4754409568abc15f.jpg)
 
 The seating for the draft was the following:
 
@@ -104,7 +104,7 @@ But Marcio, Raphael and Bastien all have really good chances. They do not only h
 
 Raphael has a nice Blue/White deck once again. This time he is a bit short on cards and has to run a few fillers but he ended up with two Nagao, Bound by Honor, which means that his deck is good anyway.
 
-![](https://www.wizards.com/sideboard/images/gppari04/dr22.jpg)
+![](https://i.ormos.uk/6b/9a/6b9a7e666ef2c462f8164a5550dca3ee8f4996e63160606864445c15cf8dc0c1.jpg)
 
 Bastien drafted a good Black/Red deck that runs two Gutwrencher Oni and a Painwracker Oni. Late in pack 3 he had the choice of Ronin Houndmaster and Bloodthirsty Ogre and for some reason he chose to go with the Red creature. Two of his three possible first round opponents are Marcio and Raphael who both have almost no removal at all and can not beat the combo of demon and Bloodthirsty Ogre while the houndmaster is a good card but it does not win games on its own. Still, the three Onis are accompanied by two Nezumi Cutthroats, an Earthshaker, a Nezumi Graverobber, a Devouring Greed and some removal spells. That should be good enough for the single needed win as well.
 

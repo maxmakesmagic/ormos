@@ -130,7 +130,7 @@ render_recovery:
   - Wrench Mind
   occurrences: 92
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/db2.jpg) After I built this deck I thought to myself, 'I am either a genius or an idiot'", laughed Rob Dougherty as he laid out the deck he would playing in this weekend's tournament. Rob is one of the most well known players in the world and is the founder of Your Move Games. Since his Top 8 performance at Pro Tour Houston , Rob's increasingly busy life has impacted the amount of time he could dedicate to the game. A marriage, multiple successful business ventures, and two births can do that to a man.
+![](https://i.ormos.uk/d6/07/d607fb302a0179fd0fe008e600f55479b759fcf06abb31f0c545d94a24a1d331.jpg) After I built this deck I thought to myself, 'I am either a genius or an idiot'", laughed Rob Dougherty as he laid out the deck he would playing in this weekend's tournament. Rob is one of the most well known players in the world and is the founder of Your Move Games. Since his Top 8 performance at Pro Tour Houston , Rob's increasingly busy life has impacted the amount of time he could dedicate to the game. A marriage, multiple successful business ventures, and two births can do that to a man.
 
 Rob was not qualified for Kobe and is similarly uninvited to San Diego--currently. He came here with an eye toward getting back on the Tour. He rolled those eyes upward when he opened the pool of cards he would have to work with this weekend.
 

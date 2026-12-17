@@ -72,7 +72,7 @@ In the history of *Magic*, "super-teams" have come into existence from time to t
 
 Depending on who you ask, the group of super players came together as long ago as Worlds 2010 in Chiba, Japan or earlier this year for Pro Tour Paris. Headed into Philadelphia, the testing team included the following players (though after speaking to a half dozen members of the team, all agreed it was possible they were forgetting a few players): Luis Scott-Vargas, Owen Turtenwald, Shuhei Nakamura, Yuuya Watanabe, Brad Nelson, Brian Kibler, David Ochoa, Josh Utter-Leyton, Matt Nass, Conley Woods, Martin Juza, Lucas Blohon, Ben Stark, and Paulo Vitor Damo da Rosa. If you're looking for the team with the most Pro Tour Top 8s of all time, this might be it.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/st_lsv.jpg)
+![](https://i.ormos.uk/35/81/358125366877fcddce908f69acecfda20dea091cc6e8a810b4fc03f74879924e.jpg)
 
 *Unofficial Team ChannelFireball leader Luis Scott-Vargas*
 
@@ -82,7 +82,7 @@ The first question I wanted to know was how the group had come together in the f
 
 "Well, it's a lot of people who mutually knew each other and got along well," Luis told me, receiving nods of agreement from those crowded around him. While the majority of the team is made up of American players, it has begun adding more international flair. Paulo Vitor Damo da Rosa comes to the team from Brazil, while for this event Czech stars Martin Juza and Lucas Blohon and Japanese greats Shuhei Nakamura and Yuuya Watanabe also joined up.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/st_watanabe.jpg)
+![](https://i.ormos.uk/84/3a/843a1a246f2dd702199c6e82dfbd0f1a6926d1499f6d6d927e9bc8da024d74b3.jpg)
 
 *Japanese ringer Yuuya Watanabe*
 
@@ -102,6 +102,6 @@ So how, I wondered, do readers at home go about putting together a group like Ch
 
 As to the question of whether they have plans of changing how they prepare in the future? I think the photo says it all...
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/teamcfb.jpg)
+![](https://i.ormos.uk/70/aa/70aaf8e7c8b971c873a97039f35f7a5007480b45540b54054a0f28939fc7f55e.jpg)
 
 *From left: Brian Kibler, Lucas Blohon, Owen Turtenwald, Brad Nelson, Conley Woods, Josh Utter-Leyton, Matt Nass, Luis Scott-Vargas, Shuhei Nakamura, and Yuuya Watanabe, just part of the considerable talent that Team ChannelFireball brings to bear.*

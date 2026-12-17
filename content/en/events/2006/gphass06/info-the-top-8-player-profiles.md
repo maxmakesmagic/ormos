@@ -52,7 +52,7 @@ render_recovery:
   - Dimir Guildmage
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8nelson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Helge Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/25/4025ef3fb1f4719e4c65b19ef7b8c3862e27eaaeddd6585d447ad7caa45664f2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Helge Nelson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Helge Nelson** 
 
@@ -62,7 +62,7 @@ Helge is German, and recently moved to Dortmund to study Physics. Before that, h
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8palijama.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Maurice Palijama</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/30/44/30446079544bd4933cf933450b4726edd31b8debed15e4c605b19f721a31be9b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Maurice Palijama</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Maurice Palijama** 
 
@@ -72,7 +72,7 @@ Maurice, 18 years old and the youngest contestant in the top 8, usually lives in
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8reinderman.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dimitri Reinderman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/6a/f46a64b12fb1ab79e09ba033e6ee7fceebef16520faa71ece824306db0515336.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dimitri Reinderman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Dimitri Reinderman** 
 
@@ -84,7 +84,7 @@ Back in Holland, his friends call him Dimi - and, recently, Dimi R. He really de
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8moreau.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Francois Moreau</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f5/a0/f5a0b4b1974efd046b488094c0e974eee4903455da80ca8354f5b627e7a729e4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Francois Moreau</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Francois Moreau** 
 
@@ -94,7 +94,7 @@ Francois is French, as some people may guess from his name. He has a single pro 
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8gomersall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/25/b3/25b3aa78b168f0cf947b31ab2663a64bd9a9a344b3b6aa9f994280748f190a05.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Sam Gomersall** 
 
@@ -106,7 +106,7 @@ Okay so technically Gomersall seems to be in the States more than he's back at h
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8goron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Goron</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/54/31/543175b4831ac86973ea07ee7fcc30ea0a88f0758dafc61a7fc152036da58c63.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Julien Goron</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Julien Goron** 
 
@@ -116,7 +116,7 @@ Julien Goron is the latest in a seemingly infinite line of good French players t
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8martin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b9/56/b956cbfcdfc1c31d3301953bd5282cdb709107e6b38dcb3d733d5d5e4f56b26a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Quentin Martin</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Quentin Martin** 
 
@@ -126,7 +126,7 @@ The world is probably going to end. The last time the UK put two players in the 
 
 * * *
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/t8kunc.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ziga Fritz Kunc</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1c/ea/1cea702097a23e74fd94df944709c2e4cacfdb6fa72eb5b2755d5d2cab8b802f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ziga Fritz Kunc</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Ziga Fritz Kunc** 
 

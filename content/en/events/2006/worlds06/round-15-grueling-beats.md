@@ -279,7 +279,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R15_Andersen_Lovett.jpg"><br><i>Nicolas Lovett reacts nonchalantly as Øyvind Andersen gets aggressive.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3e/56/3e5651530b990c8bec45991dc46e94a07956389dd07f542744c1e794ccfc57a4.jpg"><br><i>Nicolas Lovett reacts nonchalantly as Øyvind Andersen gets aggressive.</i></td></tr></tbody></table>
 
 For this match-up, Andersen is playing a straight-forward red-green beatdown deck while Lovett's sporting a four-color special that looks like a Rock deck splashing white for Loxodon Hierarch and blue for Gifts Ungiven. 
 
@@ -293,7 +293,7 @@ The Swamp was tapped and indeed it was Cabal Therapy, naming Troll Ascetic. "No 
 
 Next was Golgari Rot Farm for Lovett, while Andersen fetched up a Forest for his monkey to attack for 2, followed by Wild Mongrel. Lovett had a Pernicious Deed but was dropping quickly, eating a Sudden Shock to the face and then another attack before he could get the Deed off. Once the board was cleared Andersen played his Call of the Herd, getting the last known spell out of his hand before Lovett could flash back his Therapy, and keeping up the pressure. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R15_Andersen.jpg"><br><i>Andersen lights up the red zone.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/34/49/3449e6c0bc1bbd23bc026bfe6b4ab57db86c033482e44f608cee38a517699ca1.jpg"><br><i>Andersen lights up the red zone.</i></td></tr></tbody></table>
 
 Lovett had Plow Under, but dropped to 6. On his next turn he looked like he might be climbing back into the game with Birds of Paradise and Eternal Witness, but surprisingly he got the Plow Under back, not the Deed. I couldn't see his hand, so I figured that must mean he had some removal for his next turn and wanted to use that plus the Plow Under to push Andersen back. However, Andersen pointed a Volcanic Eruption at the board, making it one to the Bird, one to the Witness, and 2 to the face plus a smash from the Elephant, dropping Lovett to 1 in a brutal turn. Lovett drew his card and immediately conceded, wincing. "Maybe I should have brought back the Deed?"
 
@@ -329,7 +329,7 @@ Again the game went back and forth, this time with a new Genesis added to the ta
 
 At this point time was called, and the players would have 5 more turns to play. Lovett sent his whole team in, and after combat and a post-combat Pernicious Deed to finally off the Troll (Andersen didn't have enough mana left to save it), there was just a Hierarch left in play and a new Birds for Lovett, with Andersen at 7 and two more turns for Lovett. Going to the top of deck and now clearly fighting just for a draw, Andersen found a rather nervous Grim Lavamancer. Lovett though hard on his next turn, weighing his options, and eventually went with a Gifts Ungiven for Vindicate, Loxodon Hierarch, Putrefy, and Ravenous Baloth, trying to put the whole thing away. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R15_Lovett.jpg"><br><i>Lovett doesn't get lost in the shuffle.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f9/7d/f97d3f3c1766a54b6bb9705e061ce182cae83cc0b94cb2ee9066c1dde66f3344.jpg"><br><i>Lovett doesn't get lost in the shuffle.</i></td></tr></tbody></table>
 
 Figuring out his best chances to pull out the draw by living one extra turn, Andersen opted for giving his opponent the fatties, denying the two removal spells in the process. The Hierarch ate the Lavamancer and was joined by a second Hierarch, all the mana Lovett had left for his next-to-last turn. And so we were back to Andersen needing a topdeck again, this time to survive one last turn and pull out a draw. Peeling off his final card, it turned out to be a Call of the Herd! With 7 life left, Lovett would need a removal spell to get both Hierarchs through for lethal damage.
 

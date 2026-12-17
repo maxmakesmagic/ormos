@@ -70,7 +70,7 @@ Clearly, *Magic* is never too difficult to learn!
 
 While doing his research in preparation for Grand Prix Chiba, which is his third Grand Prix, he came across something similar and found the engine of [Food Chain](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) to be very abusable. Not only that, the deck looked like a lot of fun and he quickly put together the deck and started practicing. Relentlessly putting in games for the past three months, he's now very familiar with all the interactions in his deck and understands what to do in various matchups.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Food+Chain)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
+[![](https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain)
 
 “When I found the deck online, it is a little different from what I have today. However, the concept is the same and that it is a deck that works well against all fair decks. Shardless Sultai, Delver, Miracles, for example, are all examples of fair decks and [Food Chain](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) has a good matchup against them.”
 
@@ -84,7 +84,7 @@ In order to find these cards, [Manipulate Fate](https://web.archive.org/web/2016
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misthollow+Griffin)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misthollow+Griffin)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 By the way, you can also exile Misthollow Raven to [Force of Will](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will). Nifty! It is bizarre that a powerful deck like Miracles could get beaten up by a card as odd as [Manipulate Fate](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manipulate+Fate) but in this shell it is probably one of the best tools.
 
@@ -96,7 +96,7 @@ But what if you don't always find [Food Chain](https://web.archive.org/web/20161
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baleful+Strix)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
+[![](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library)
 
 Kageyama also points out that the deck is actually “very grindy” too. For example, [Baleful Strix](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix) is usually a two-for-one, Misthollow Raven and [Eternal Scourge](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Scourge) can't ever be killed, and [Manipulate Fate](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manipulate+Fate) is bonkers (never thought I'll ever say that in my lifetime). There's also [Brainstorm](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Ponder](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder) and [Sylvan Library](https://web.archive.org/web/20161127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library) which makes it possible to stack up against decks like Shardless Sultai who also share common elements.
 

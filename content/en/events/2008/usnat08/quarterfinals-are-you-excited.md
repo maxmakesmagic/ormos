@@ -77,7 +77,7 @@ render_recovery:
   - Coalition Relic
   occurrences: 56
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf2_soorani.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani stares intently.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6a/27/6a27dd5a69791237a1851b4706044221dff1058f6d9c116675ed64a4f8889ac5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani stares intently.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 If the name Shaheen Soorani sounds familiar to you, don't be surprised. In addition to finishing in 9th place at the 2006 World Championships, Shaheen has been credited for creating such decks as Blink Riders and Greater Good Combo. Sam Black is no slouch either. The Madison, Wisconsin native is a long time gamer and managed to leave victorious at the Win a Car tournament held at Worlds this past December.
 
@@ -111,7 +111,7 @@ Black 1, Soorani 1
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf2_black.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black gives up nothing.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/59/07/59077acc0f93b22a6707aec9e8a22ce350b40b300b74cdf6b79d3bac6451bce1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Black gives up nothing.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "You ready for the epic fifth game coming up?" the talkative Soorani teased his opponent. Sam simply smiled knowingly, then sent his opener back for a grip of six cards. Both players commented on the number of mulligans in the matchup, then laughed when Soorani had to send *his* opener back for the third game in a row.
 
@@ -134,7 +134,7 @@ Sam Black looked around in a concerned fashion while shuffling for the fourth ga
 
 Sam echoed his opponent's Colossus by playing one of his own, but could only watch as two Tarmogoyfs and an Ancestral Vision on suspend joined his opponent's side of the board. If he had managed to find himself a Sudden Spoiling he could trump; otherwise, things were starting to look bad for Sam.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/qf2_soorani_long.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Soorani has a Vision of victory, but Black proves it's just a mirage.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/95/f2955f36eeb82d026e2cedd54db7adb236c08ca0ae36b768e6c9ae11b95bd768.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Soorani has a Vision of victory, but Black proves it's just a mirage.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Black then made an attack which left his opponent at 12, then played Wren's Run Vanquisher exclaiming, "Do not get the member's discount!" Without an Elf in his hand, or perhaps not willing to reveal which Elves if any he *did* have in his hand, Sam had been forced to pay the full five mana for the 3/3.
 

@@ -79,7 +79,7 @@ render_recovery:
   - Creeping Mold
   occurrences: 23
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r13fm1_1.jpg) They shuffled up in silence while the crowd gathered around. Some people were there to cheer for the Spanish player, some people just wanted a picture of Kai Budde. For Gonzalez it must be strange to play a game surrounded by barriers to keep the crowd back. For Kai Budde is probably just another Feature Match.
+![](https://i.ormos.uk/25/e1/25e1b765cbb73606fe384f8983701009935981be56887dd54dd981bddf417d5d.jpg) They shuffled up in silence while the crowd gathered around. Some people were there to cheer for the Spanish player, some people just wanted a picture of Kai Budde. For Gonzalez it must be strange to play a game surrounded by barriers to keep the crowd back. For Kai Budde is probably just another Feature Match.
 
 ### Game 1
 
@@ -104,7 +104,7 @@ Kai 1 - Raul 0.
 
 Again the Spanish had the turn two Tel-Jilad Chosen followed by a Myr while Kai dropped two Myrs and Leonin Den-Guard. Gonzalez used Echoing Ruin to kill one of the Myrs and Sylvan Scrying to fish out an artifact land. The Den-Guard grabbed Vulshok Gauntlets and Raul laughed.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r13fm1_2.jpg)
+![](https://i.ormos.uk/0b/f2/0bf2e9f7f6d60799887678cac238a3422b9b29aed0ae68e8296e0605c3df3e67.jpg)
 
 Good sport or not, he still had to take the damage. When Kai added Spire Golem to the mix the Spanish groaned. At eight he had to find a quick solution or start offering his Myrs to the Chumping Gods. Thankfully he had the answer: Creeping Mold.
 

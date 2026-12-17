@@ -190,7 +190,7 @@ Paul started playing Magic with a new crowd, one that was appreciably better tha
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/Rd10OMahoney-Schwartz.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan O'Mahoney-Schwartz </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/dd/35/dd353ec58ae485c6eeea9beced930c570dde87f97770cc1b92aa5ed2c963c92b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dan O'Mahoney-Schwartz </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Dan, a notoriously deliberate player, agonized over his first turn play. Finally he broke his fetch land and put Sacred Foundry into play and summoned a Mogg Fanatic.
 
@@ -220,7 +220,7 @@ Paul came very close to actually missing when he revealed five lands, two Burnin
 
 Dan led with a Kird Ape and went to fifteen on turn two from his lands and added Dark Confidant. He needed a third land to turn on his Vindicates in hand but had to content himself with Tarmogoyf on turn three. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/Rd10Mathews.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Mathews </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/34/60/3460f837aefe041ff2fa064b803b4cf3e77628cde18b341965aac5e1cb9da058.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Mathews </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Matthews played Peer through Depths at the end of the turn and revealed Rite of Flame. He looked over the other cards in his hand and started to do some math as he untapped.
 
@@ -246,7 +246,7 @@ Before the fist game, Adam won the die roll and chose to play. "First or second?
 
 Game 1: 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd10Chapin.jpg) Adam's first play consisted of dropping a Tolaria West into play tapped. Patrick was more productive, as he fetched a Godless Shrine, played Chrome Mox (imprinting Counterbalance), and used his two mana to play Dark Confidant. Adam found his first piece of the Urzatron with an Urza's Mine, and fell to 18 when Dark Confidant went into the red zone. Patrick played another Chrome Mox (imprinting Gaddock Teeg) and a land, and played the second Teeg in his hand. With only two mana available, Adam could only play Condescend for 1, which Patrick was happy to pay.
+![](https://i.ormos.uk/42/98/4298f8ec7483f7d4a62710948fca8596d73df99e5c03ff32d36b5e28abe34c89.jpg) Adam's first play consisted of dropping a Tolaria West into play tapped. Patrick was more productive, as he fetched a Godless Shrine, played Chrome Mox (imprinting Counterbalance), and used his two mana to play Dark Confidant. Adam found his first piece of the Urzatron with an Urza's Mine, and fell to 18 when Dark Confidant went into the red zone. Patrick played another Chrome Mox (imprinting Gaddock Teeg) and a land, and played the second Teeg in his hand. With only two mana available, Adam could only play Condescend for 1, which Patrick was happy to pay.
 
 Adam found his second Urza land (Power Plant), and played Thirst for Knowledge, pitching Tormod's Crypt. Dark Confidant revealed Tarmogoyf, sending Patrick to 13. He played the Goyf after attacking Adam for 4. Again, Adam dug for the last piece of the Urzatron with Thirst for Knowledge, but it wasn't there. He did manage to find a Skycloud Expanse. Patrick attacked for 7 and played a second Dark Confidant. The pair of Confidants would take him to 4 on his next turn. Patrick attacked again, and Adam cycled Decree of Justice, making two Soldier tokens to block Tarmogoyf and Gaddock Teeg. A Vindicate on Adam's Skycloud Expanse took away his White mana, but only until he played an Azorius Signet. Patrick, however, was at 4 life with 2 Dark Confidant triggers waiting to resolve. "Greatness, at any cost," he said, before flipping over the top card. It was Spell Snare, taking him to 3. The second card was . . .
 
@@ -256,7 +256,7 @@ Chapin 1, Yurchick 0.
 
 Both players took their time sideboarding. They each looked at several cards, putting a few in here and there. After each player shuffled methodically, we were on to the second game.
 
-![](https://www.wizards.com/sideboard/images/gpphi08/Rd10Yurchick.jpg)
+![](https://i.ormos.uk/7a/b6/7ab670af37a798c5102fced879ff63659d7b45413d38c0d85c3c906c791982d0.jpg)
 
 Game 2: Adam played first again and took a mulligan to six. He started his quest for the Urzatron right away this time with an Urza's Mine. Patrick's had a far less explosive first turn than last game, consisting solely of a Flooded Strand. Adam added a Skycloud Expanse to his side, and Patrick traded in his Strand for a Hallowed Fountain. He played a Forest and Tarmogoyf, and this time could not pay the extra mana when Adam had Condescend for 1. Patrick's next play was Gaddock Teeg, which resolved. Adam had a quick answer for the troublesome Kithkin in Oblivion Ring. Undeterred by the removal of Teeg, Patrick played an second Teeg and a Tarmogoyf, then passed the turn.
 
@@ -290,7 +290,7 @@ The biggest story from the top of the standings, especially in light of the meta
 
 Two players were piloting Patrick Chapin's latest creation in this tournament and both of them collided in Round 11. Steven Sadin and the World Championships finalist met in the 75-card mirror and while Patrick has to be happy with his deck's success he would have preferred to be sitting down for this Deck Tech at 10-1 instead of 9-2. Steven took the match in two games and was looking to win his second Grand Prix behind the absurdly powerful tandem of Counterbalance and Sensei's Divining Top. 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/deck-tech-chapin.jpg) Patrick has had a profound effect on the Extended metagame this season with his Next Level Blue deck that evolved in the hands of Cheon and LSV into Previous Level Blue. While this weekend's deck has been lumped into the overarching Split Level Blue archetype Patrick contends that this deck owes its origins to the Pro Tour Valencia winning decklist. 
+![](https://i.ormos.uk/dc/b7/dcb7bb6656564ab8f7ba6eb3301b5b8d27ab792d3c657e243d63bda8ead8750e.jpg) Patrick has had a profound effect on the Extended metagame this season with his Next Level Blue deck that evolved in the hands of Cheon and LSV into Previous Level Blue. While this weekend's deck has been lumped into the overarching Split Level Blue archetype Patrick contends that this deck owes its origins to the Pro Tour Valencia winning decklist. 
 
 "I like to call decks things so people will know what they are," explained Patrick. "This is really more of Chase Rare Control deck. So many people have played Next Level Blue that players were siding in things like Ancient Grudge and Boil. Vindicate and Dark Confidant seem particularly good right now. I also wanted to take away some of the control elements and play a more tempo oriented strategy."
 
@@ -304,7 +304,7 @@ His preferred match-ups were anything blue, combo-based, or decks like Death Clo
 
 Patrick was surprised that more people weren't playing a variant of his deck or Dredge. "The are only two viable strategies involve Sensei's Divining Top and Narcomoeba. I think extended would be much better if both cards were banned but I guess I get to play with Top this way which is good for me. For some reason other people still choose not to play with it but it is way too powerful."
 
-![](https://www.wizards.com/sideboard/images/gpphi08/deck-tech-sadin.jpg) With Steve Sadin going strong it looked like Patrick's deck had an excellent shot at reaching the Top 8 and at 9-2 Patrick was also in a great position to get there as well. Don't be surprised if the deck ends up putting multiple players into the Top 8 of today's 239-person PTQ as Patrick was besieged with requests to copy down his decklist last night. There might be as many as 20 players in the consolation tournament playing his list.
+![](https://i.ormos.uk/d5/5c/d55c2bb3c439b1f54cea4df251d9c3465cd570412f6bdfd3c4596b1d78237182.jpg) With Steve Sadin going strong it looked like Patrick's deck had an excellent shot at reaching the Top 8 and at 9-2 Patrick was also in a great position to get there as well. Don't be surprised if the deck ends up putting multiple players into the Top 8 of today's 239-person PTQ as Patrick was besieged with requests to copy down his decklist last night. There might be as many as 20 players in the consolation tournament playing his list.
 
 For more details on this creation you can check out the video deck tech by Evan Erwin [here](http://www.youtube.com/user/mrorangeguy).
 
@@ -419,7 +419,7 @@ Final result: Chris Ripple defeated Gerry Thompson, 2-0.
 
     *By Duncan McGregor*
 
-![](https://www.wizards.com/sideboard/images/gpphi08/DeckTechMillerandHansen.jpg)
+![](https://i.ormos.uk/08/e4/08e4dc36eda03641ccd5c348153f7281a0e1b7d89e8d54f656eafc0c2adf1033.jpg)
 
 The green-white Tallowisp deck has been building momentum since the middle of this PTQ season. One Top 8... two Top 8s a few weeks later... then a blue envelope, and suddenly it wasn't just a rogue deck, but one with a lot of street cred. Two players ran the deck into Day Two, Rashad Miller and Matt Hansen, and each had some insight to provide.
 
@@ -509,7 +509,7 @@ Asher Hecht, a New York PTQ regular and Top8Magic intern, came up to me on Satur
 
 I made a mental note to keep my eye on Adam and sure enough he continued to bob along just near the top of the standings throughout Day One; along with Zach Hall who abandoned his blue-green Tron list from Vancouver for the retro blue-white build. Adam ended Day One with only a draw to blemish his record and as of the end of Round Thirteen had only picked up one loss on the weekend – a seemingly unlikely loss to Doran. 
 
-![](https://www.wizards.com/sideboard/images/gpphi08/decktechYurchick.jpg)
+![](https://i.ormos.uk/67/28/67287b456420d89be44c19cfdb475bc3e6e46314ff939c72eeea0865589463d7.jpg)
 
 "After Vancouver blue-green Tron did well. I played it in a PTQ and got second," explained Adam when asked how he arrived at his current list. "I have always liked Tron so I kept playing it and playing it. I was testing all week and we realized that everyone had hate like Extirpate, Destructive Flow, and Gaddock Teeg."
 
@@ -610,7 +610,7 @@ At 10-2 coming into this match, both players were looking for a win to push them
 
 Game 1:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/Rd13kastner.jpg">&#10;        </div>&#10;        <div>&#10;          <i>DJ Kastner</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3e/15/3e15d3d3d828255e48ec80c55d3306f178ffebb59d4dcc6b245f91849f8cd6b7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>DJ Kastner</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 DJ was on the play; both players kept their starting seven. DJ kicked things off with a Sensei's Divining Top. Luis' attempt at a second-turn Top was met with a Counterspell from DJ. DJ tried to play Tarmogoyf, but that was stopped by Spell Snare. That gave LSV the opening to play Vedalken Shackles, then he resolved a Top on his next turn. The players fought over Luis' end-of-turn Thirst for Knowledge, with LSV getting the better of the Cryptic Command exchange, countering DJ's and drawing a card. With DJ's resources expended, LSV was free to drop Tarmogoyf and Counterbalance. DJ paid 5 for an Engineered Explosives with 2 counters, dodging Counterbalance. LSV bashed with his 4/5 Tarmogoyf and played another Thirst for Knowledge. Engineered Explosives sent Goyf and Counterbalance to the graveyard.
 
@@ -622,7 +622,7 @@ The first game took 30 minutes. Looking at only 20 minutes left in the round, th
 
 Game 2:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/rd13LSV.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b1/48/b14813924995c848f2bada0aac11166b4b146b29fda248bb4e205aa4e9537833.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 On the play, DJ mulliganed to 6 and led of with a Polluted Delta. Luis went to 18 right away for Breeding Pool and the omnipresent Sensei's Divining Top. When Luis went to crack his fetchland, DJ used his to get the lands needed to Krosan Grip the Top. Luis played Counterbalance, but was unable to use the enchantment to counter DJ's Engineered Explosives for 2. Academy Ruins got Luis' Top back for him. DJ went looking for answers with Thirst for Knowledge, while LSV was content to replay his Top. When DJ used Engineered Explosives, Luis had no Cryptic Command ready this time, but he did have a Krosan Grip for DJ's Top.
 
@@ -644,7 +644,7 @@ The snake eyes that Chris rolled seemed to set the stage for the first game. Mat
 
 Chris Ripple 0 – 1 Matt Hansen
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/rd14Ripple.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Ripple</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a6/8a/a68aea1c5304862086f305763ee867dd2fcfbbcc47ccb944bee98041f3f3e2f5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Ripple</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Matt mulled to six in the second game, and after Chris kept the first turns saw Treetop Villages from each player. Chris' second turn Bob was looking more impressive this game when it was only answered by a Tallowisp, and Chris Vindicated that before it could trigger. Matt replaced it with a Kami of Ancient Law and passed the turn back, but not before playing a Temple Garden untapped. During Chris' draw phase he used the Orim's Chant he'd telegraphed, leaving Chris nothing to do except attack. He had to take additional damage for the green mana he needed to animate the Village, and after Matt traded his Kami for Bob the life totals were even at 13.
 
@@ -656,7 +656,7 @@ Matt's next draw was a good one, as Chameleon Colossus joined his team. Bob gave
 
 Chris Ripple 1 – 1 Matt Hansen
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/rd14Hansen.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Hansen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0f/14/0f14eddb06a3a3f1357d2e96e368f3080726b3bd397fa6c95a5e66f494290f57.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Hansen</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Matt thought for a while about his initial hand in Game 3 (Wooded Foothills, Chrome Mox, Temporal Isolation, Kami of Ancient Law, two Troll Ascetics and Phantom Centaur) before shipping it back. Chris likewise went down to six before keeping, but had very explosive six. After Matt's Treetop Village, he was able to play a first turn Dark Confidant off Chrome Mox. Chris had only another Village, and when Bob turned up a Vindicate Chris used it on one of the lands before starting the beats.
 
@@ -684,7 +684,7 @@ Gerard Fabiano had been lurking just off the top tables all weekend. A round fiv
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/rd%2015%20sadin.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steven Sadin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a4/d2/a4d2fdbc247567d6acfe840c12b2abdd282c140f041a912a489be6dda1571089.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Steven Sadin</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Steve went right to eighteen and played Sensei's Divining Top. Gerard looked at Steve and named Counterbalance with Cabal Therapy. Steve showed him a hand that had a Counterspell and nothing else of note.
 
@@ -716,7 +716,7 @@ He was now able to start bashing with his Treetop Village. Steve Counterspelled 
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpphi08/rd%2015%20fabiano.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gerard Fabiano </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2e/c5/2ec517e6fb6eee322e8329f8c1566b7ab29e331f32b4d2fd7cf26dba6d862c17.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gerard Fabiano </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Steve went back to the well after looking at his starting seven. He kept the next six and led off with a tapped Overgrown Tomb – not his strongest opening. Gerard spent 25% of his life total on a turn one Thoughtsieze that revealed two Goyf, Bob, and Counterspell. Gerard took the black card.
 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 The room buzzed as China, one of the tournament's unexpected success stories, faced the home team. Hui Zhang, Hua Chao Song, and Zhou Long drifted in a sea of whispering Japanese reporters. In any sport, from judo to badminton, soccer to table tennis, Chinese and Japanese fans are passionate rivals. A win here would help solidify China's chances of reaching the finals. They faced off the solid team of Takuma Morofuji, Ichirou Shimura, and Masashi Oiso.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/draft_china.jpg"></div><div><i>The Chinese team was a surprising fifth at the start of Saturday.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b9/b7/b9b7399a341390d2accf5bfb07bea1462653f6123edfd3e769c62286bd9bcaf4.jpg"></div><div><i>The Chinese team was a surprising fifth at the start of Saturday.</i></div></td></tr></tbody></table>
 
 China won the die roll, and opted to have Japan open first. The two teams quickly gravitated to a mirror format. Long and Shimura kept taking green cards, though both were unwilling to bias themselves towards white or black. Zhang and Morofuji locked themselves into a Boros mirror match. Zhang's teammates kept pointing him towards bigger, more powerful creatures. He ended up with an Oathbound Giant and Veteran Armorers. Killing his creatures would be a daunting task for Morofuji. Masashi Oiso's first-pack pick was Induce Paranoia, showing his desire to sign up with House Dimir. The first couple of packs were dry for blue, and Masashi stole a few Golgari cards from Song. 
 
@@ -93,7 +93,7 @@ Shimura took a few Selesnya cards, but was scooping up good black removal. Oiso 
 
 The visiting team knew that Oiso needed to be stopped, and Long jumped into blue. He grabbed multiples of Snapping Drake, Vedalken Dismisser, and Peel from Reality. This kept Oiso from having a ridiculous blue deck. Shimura kept teasing green/white, picking up Tolsimir Wolfblood, Centaur Safeguard, and Guardian of Vitu-Ghazi. He also snagged a mid-pack Woebringer Demon, which prompted Song to first-pick a Fists of Ironwood over Bramble Elemental in the following pack. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/draft_japan.jpg"></div><div><i>Picked as one of the favorites at the start of Worlds, Japan had some work to do to make it to Sunday.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4a/cf/4acf708a05785ccc574dc1738c1805fb62626d8abda211b61ba8b80c7256bd21.jpg"></div><div><i>Picked as one of the favorites at the start of Worlds, Japan had some work to do to make it to Sunday.</i></div></td></tr></tbody></table>
 
 After 18 packs, the Boros match looked like a coin flip. With creatures like Skyknight Legionnaire, Firemane Angel, Oathbound Giant, Veteran Armorer, and Conclave Equenaut, Zhang had the creature advantage. But his opponent Morofuji had superior removal spells. A Lightning Helix, two copies of Faith's Fetters and Galvanic Arc, coupled with a leaner assortment of bears and beaters, could spell victory.
 

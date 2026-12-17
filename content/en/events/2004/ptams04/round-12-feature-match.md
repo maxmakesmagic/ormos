@@ -78,7 +78,7 @@ render_recovery:
   - Frogmite
   occurrences: 27
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm22_1.jpg) Both of these players are on the bubble for Top 8- one more loss, and they don't play tomorrow. To say that Walls isn't confident would be a bit of an understatement.
+![](https://i.ormos.uk/4e/b2/4eb2349438869c8eb5a89846954c6a70820a78ec81a25b8b4c9574b1b83f921b.jpg) Both of these players are on the bubble for Top 8- one more loss, and they don't play tomorrow. To say that Walls isn't confident would be a bit of an understatement.
 
 Walls- "He's got three Spikeshot Goblins and I've got three Molten Rains, so it's evenly matched."
 
@@ -93,7 +93,7 @@ Me- "Are they (the three Molten Rains) coming out?"
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm22_2.jpg)
+![](https://i.ormos.uk/db/f0/dbf009a27e492e658ac47be9145e96e080b350dd9f0f807ceb59fe5605bece78.jpg)
 
 Once again, Oosawa had a first turn Longbow. He played a second turn Alpha Myr, and Walls played Molten Rain on an island. He did the same on the following turn on a mountain, and when Oosawa missed a land drop, Walls laughed maniacally. The third Molten Rain in a row left Oosawa with no lands, and Walls had no problem announcing it to the world. With Oosawa's mana crippled and Walls playing threats every turn, Oosawa conceded.
 

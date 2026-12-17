@@ -80,7 +80,7 @@ render_recovery:
   - Leonin Abunas
   occurrences: 32
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r11fm1_1.jpg) This match features the French Tooth and Nail deck against Fujita's Big Red. For those who say this format is entirely lopsided towards Affinity, the success of these two decks shows that there are other options available. The Tooth and Nail deck has been the big surprise of the tournament thus far, smashing victims to pieces with Platinum Angel and Darksteel Colossus. Big Red is packed with tons of burn, and the efficient Arc-Slogger. If Ruel gets a Colossus into play, it's going to be very hard for Fujita to deal with.
+![](https://i.ormos.uk/b8/8e/b88e2d920efcf28933fbf60f930078748b2d8004ee95077dd9408304c3ae9bad.jpg) This match features the French Tooth and Nail deck against Fujita's Big Red. For those who say this format is entirely lopsided towards Affinity, the success of these two decks shows that there are other options available. The Tooth and Nail deck has been the big surprise of the tournament thus far, smashing victims to pieces with Platinum Angel and Darksteel Colossus. Big Red is packed with tons of burn, and the efficient Arc-Slogger. If Ruel gets a Colossus into play, it's going to be very hard for Fujita to deal with.
 
 ### Game 1
 
@@ -90,7 +90,7 @@ Ruel's Blinkmoth Nexus died to Barbed Lightning, and he had a pair of Solemn Sim
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r11fm1_2.jpg)
+![](https://i.ormos.uk/eb/9f/eb9fb80b664540a733cc9c5562f0f69e042a0b040e068ef3c0330243d03a30d6.jpg)
 
 Fujita played a second turn Talisman, which was destroyed right away by Oxidize. Sylvan Scrying got Ruel his second Cloudpost, and Fujita summoned a Simulacrum. Reap and Sow with entwine set him back a bit, and put the third Cloudpost into play. On the next turn Scrying got Blinkmoth Nexus instead of the fourth Post. With plenty of mana available, Ruel played and activated Mindslaver. On end step, Fujita targeted Ruel with Pulse of the Forge, and sacrificed his Simulacrum to Shrapnel Blast. Fujita's hand contained two Furnace Dragons, Pulse of the Forge and a Simulacrum, so Ruel pointed the Pulse at Fujita and did nothing else. He untapped and played Platinum Angel, attacked with a Nexus, and put Oblivion Stone into play. Fujita played the Simulacrum, and Ruel attacked in the air for five. Fujita almost had enough mana to play Furnace Dragon, and he'd need it to get rid of Platinum Angel. Molten Rain killed the Nexus and the next attack brought Ruel to four, but the Angel was still keeping him alive. For a little added insurance, Ruel played Leonin Abunas off a Talisman to protect the Angel. Ruel put fate counters on Abunas and the Angel, and then set off the Stone to kill the Simulacrum to make the Dragon in Fujita's hand more expensive. He didn't have the time or mana to play it, and conceded.
 

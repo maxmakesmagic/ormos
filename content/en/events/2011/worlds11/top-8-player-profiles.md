@@ -68,7 +68,7 @@ archive_source:
   sha256: f2a05a03ffcaf950699c54fe09138b81db8c5b4763bd532cdbccbfe4de063339
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_woods.jpg)
+![](https://i.ormos.uk/4a/e9/4ae95283663cda2532ad2f13485ad0317372df495bbef5894904353787e62b12.jpg)
 
  
 
@@ -108,7 +108,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_darosa.jpg)
+![](https://i.ormos.uk/e7/64/e764fb5e3656aec7b0420f76d63c78bac31a5d48650c18a72c21a8c91ea7ee4e.jpg)
 
  
 
@@ -149,7 +149,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_scottvargas.jpg)
+![](https://i.ormos.uk/41/c7/41c736597553ffbaa0817b9f16e6121ca0bb97bb37e7c5cccc189e5acdc9164e.jpg)
 
  
 
@@ -190,7 +190,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_iyanaga.jpg)
+![](https://i.ormos.uk/40/9a/409aab14b4412078a4d63cecde5fac4576efc1cb3858e7231828a693a7b38f2b.jpg)
 
  
 
@@ -231,7 +231,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_utterleyton.jpg)
+![](https://i.ormos.uk/cc/dd/ccdd0896b63dedda91f07fb17abd841d486268f4670b63e32f9eadbe8ca2aa31.jpg)
 
  
 
@@ -272,7 +272,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_bland.jpg)
+![](https://i.ormos.uk/7d/83/7d83a1456cbb76897adb1dd00c2ce6abc3a5c6b4c6ab4d2d081e2f262dc5c7f5.jpg)
 
  
 
@@ -313,7 +313,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_caplan.jpg)
+![](https://i.ormos.uk/83/27/8327ca5b5882b37c029698c48346f00f02c1e0a053460b75042ea4c2b0a70b60.jpg)
 
  
 
@@ -351,7 +351,7 @@ render_recovery: []
   
   
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/top8_wescoe.jpg)
+![](https://i.ormos.uk/fa/7b/fa7bf7f3cc3c2dfeaf5da77ff6dd383f8d2580c9e7f8705f86b5c38da684ea54.jpg)
 
  
 

@@ -75,7 +75,7 @@ render_recovery:
   - Megatog
   occurrences: 41
 ---
-![Paul Russell](http://www.wizards.com/sideboard/images/gpnj04/fm11_1.jpg "Paul Russell") Jeff Garza is the reigning JSS Champion from Massachusetts and is fresh off a top 8 finish at Grand Prix: Orlando. His strong showing here in New Jersey has continued a hot Constructed streak that started with his JSS victory in Kansas City back in June. Paul Russell is from Toronto and has had recent success with his team finishing top four in Pro Tour: Seattle, and also finished top 16 in Orlando. Paul is playing a Big Red deck versus Jeff's Tooth and Nail deck. Jeff has a very strong deck advantage in this match, since Big Red is built with heavy artifact removal to deal with Affinity, which means Paul will have plenty of dead cards game 1 versus Tooth. A key card in this matchup is Paul's Molten Rains, with can destroy Tooth's Cloudposts, thus preventing them from casting the expensive spells in their deck.
+![Paul Russell](https://i.ormos.uk/5b/7b/5b7bd6ae052f03ecbca2e45da498bffeb0b7b3ececc73fd20334bc1341c98f6a.jpg "Paul Russell") Jeff Garza is the reigning JSS Champion from Massachusetts and is fresh off a top 8 finish at Grand Prix: Orlando. His strong showing here in New Jersey has continued a hot Constructed streak that started with his JSS victory in Kansas City back in June. Paul Russell is from Toronto and has had recent success with his team finishing top four in Pro Tour: Seattle, and also finished top 16 in Orlando. Paul is playing a Big Red deck versus Jeff's Tooth and Nail deck. Jeff has a very strong deck advantage in this match, since Big Red is built with heavy artifact removal to deal with Affinity, which means Paul will have plenty of dead cards game 1 versus Tooth. A key card in this matchup is Paul's Molten Rains, with can destroy Tooth's Cloudposts, thus preventing them from casting the expensive spells in their deck.
 
 ### Game 1
 
@@ -91,7 +91,7 @@ Russell 1 - Garza 1
 
 ### Game 3
 
-![Jeff Garza](http://www.wizards.com/sideboard/images/gpnj04/fm11_2.jpg "Jeff Garza")
+![Jeff Garza](https://i.ormos.uk/27/25/2725d0b272da18a3faeb0195a3fe56598b3e83a4bd86b22ce3b7f43811bfd726.jpg "Jeff Garza")
 
 Both players are visibly frustrated at their opening hands, seeming almost resigned to give up before play had begun. Jeff started out with three Cloudposts, and this time Paul had no Molten Rain. An early Tooth and Nail brought out Colossus and Duplicant and things looked bleak for Paul. Reap and Sow on a Great Furnace and Oxidize on a Talisman ensured that Paul won't be able to cast Furnace Dragon to remove the Colossus from play. Paul had a different play and used Grab the Reigns to gain control of the Colossus and sacrifice it to his Megatog, getting around the indestructible feature of the Colossus. With no Colossus, the board is now even, with Megatog facing down a Witness and Duplicant. A second Witness came into play, allowing Jeff to cast Tooth and Nail again, and Paul couldn't find any answers. 
 

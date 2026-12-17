@@ -79,7 +79,7 @@ render_recovery:
   - Wipe Away
   occurrences: 39
 ---
-![](http://www.wizards.com/sideboard/images/ptkob06/Round8_Saito.jpg)
+![](https://i.ormos.uk/dd/c4/ddc436d911d1e411020ae8f91a6cde349ab68f0be56dd2d03a0d7e9d7bfd1659.jpg)
 
 Tomoharu was a bundle of energy at the beginning of this first round on Saturday morning. He was undefeated, a perfect 7-0, and raring to continue the beats. Opposing Tomoharu was America's own Mark Herberholz. By contrast to Tomoharu's boundless enthusiasm, Mark seemed very lethargic as he sat in his chair, slowly shuffling his deck. Late night, Mark?
 
@@ -96,7 +96,7 @@ Saito 1 - Herberholz 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Round8_Herberholz.jpg)
+![](https://i.ormos.uk/1b/cb/1bcb5bb4d96d53b9600467052f1987dfd5c47b962b3c40b3c48abbe2cd171260.jpg)
 
 The player shuffled quietly for the second game. After the decks were presented and re-shuffled, Tomoharu again offered his opponent favor.
 
@@ -107,7 +107,7 @@ Both players kept, although once again Tomoharu was stuck with lands of a single
 
 Saito 1 - Herberholz 1
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Round8_Herberholz_Saito.jpg)
+![](https://i.ormos.uk/9c/03/9c0300ff9fe66ba7c4f00cf639b12f34f73546997feeb3fb61ab074cbd48c108.jpg)
 
 The table was completely silent as the players shuffled up for the final game. As the decks were presented, Tomoharu almost started to say something to his opponent. Remembering the lessons from the previous game, he stayed quiet as he took his deck and looked at the initial seven. Mark threw back his first hand and kept the next six. Mark led off with his own Sage of Epityr. From the previous games we can see that whoever has cast Undying Rage or Sage of Epityr has won. Are these cards at the same power level?
 

@@ -62,7 +62,7 @@ render_recovery:
   - Sparksmith
   occurrences: 4
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm11_1.jpg) Yesterday both these players ran the tables to be two of four players to end the day with perfect 8-0 records. Vasilis Fatouros of Greece and Wenzel Krautmann of Germany both have Pro Tour experience. For this tournament they are both running Goblins so expect a quick, brutal match.
+![](https://i.ormos.uk/8f/5c/8f5c41b4b80ff325b816638f75d2ea4cfd8341d0814ebf9f31cf4e005346f80a.jpg) Yesterday both these players ran the tables to be two of four players to end the day with perfect 8-0 records. Vasilis Fatouros of Greece and Wenzel Krautmann of Germany both have Pro Tour experience. For this tournament they are both running Goblins so expect a quick, brutal match.
 
 ### Game 1
 
@@ -80,7 +80,7 @@ Krautmann 1-0 Fatouros
 
 The second game was the usual massacre of early guys. Fatouros's Prospector fell to an Incinerator and Krautmann's Warchief was Bolted off the board.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm11_2.jpg)
+![](https://i.ormos.uk/eb/95/eb95ae5bf8d5201b8de61d693ef7b056faa7b49e687c7fe665157d159985a49b.jpg)
 
 Unfortunately for the Greek player his deck seemed to have woken up on the wrong side of the bed this morning. After the flood of the first game he was now caught in a drought that saw him stuck on two nexi and a Mountain. Krautmann took full advantage as a Siege-Gang Commander followed out a Sparksmith.
 

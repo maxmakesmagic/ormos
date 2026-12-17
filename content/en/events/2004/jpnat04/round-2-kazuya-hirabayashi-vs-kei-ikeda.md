@@ -71,7 +71,7 @@ render_recovery:
   - Great Furnace
   occurrences: 39
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm4_1.jpg) Mr. Kazuya Hirabayashi is a Constructed specialist, and lately has been putting up finishes that show he has the playskill to go along with his deckbuilding reputation. He made the Top 8 of Grand Prix Okayama, and came in ninth and Pro Tour San Diego a few weeks ago, missing the Sunday stage on tiebreakers. This round, he has an affinity mirror match against Kei Ikeda.
+![](https://i.ormos.uk/64/63/64633b8a7949d59825bc849a9c7489a5f0009af88a740b818a379da2b20dcd0e.jpg) Mr. Kazuya Hirabayashi is a Constructed specialist, and lately has been putting up finishes that show he has the playskill to go along with his deckbuilding reputation. He made the Top 8 of Grand Prix Okayama, and came in ninth and Pro Tour San Diego a few weeks ago, missing the Sunday stage on tiebreakers. This round, he has an affinity mirror match against Kei Ikeda.
 
 ### Game 1
 
@@ -87,7 +87,7 @@ Hirabayashi- 1 Ikeda- 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm4_2.jpg)
+![](https://i.ormos.uk/65/f1/65f17060c39ddac52fcc2452de0296e9b476dd8db09bf7b34c1f76eb60b3ac7c.jpg)
 
 Ikeda mulliganed down to six. Once again, both sides had a Worker on the first turn. Hirabayashi played Chromatic Sphere, followed by Thoughtcast. He sent his Worker in for an attack, and it got through for a point. Ikeda's Worker swung back, and he played a Ravager. Hirabayashi's Worker attacked past the Ravager for a point, and Hirabayashi cycled through a Sphere to play a Disciple. Ikeda played Skullclamp and put it on the Worker, then attacked with his Ravager for three. Hirabayashi was stuck at two lands, and didn't have the action affinity cards to keep pace. Ikeda played a Welding Jar, then put Skullclamp on a Frogmite and attacked with his creatures. The Disciple blocked the Frogmite, and the Ravager became bigger as Ikeda drew more cards. With the help of Seething Song he used Shatter to blow up Hirabayashi's Great Furnace, and then played a Talisman along with another Ravager. A turn later, Hirabayashi conceded.
 

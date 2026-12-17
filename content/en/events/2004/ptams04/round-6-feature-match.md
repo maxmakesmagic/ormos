@@ -76,7 +76,7 @@ render_recovery:
   - Somber Hoverguard
   occurrences: 18
 ---
-![Nassif v Rubin](https://www.wizards.com/sideboard/images/ptams04/fm12_1.jpg "Nassif v Rubin") All of the players in the Feature Match Area were facing elimination. Anyone without twelve points would be done for the day and the who's who of Magic that sat on the stage all had two losses pressing into their backs. Gabriel Nassif saw many a Day 2 and his fair share of Sundays last season. 
+![Nassif v Rubin](https://i.ormos.uk/33/d2/33d27651a3f08c053f3a9c2c366274a2ed6e8a99684374037f9741f85b8811ae.jpg "Nassif v Rubin") All of the players in the Feature Match Area were facing elimination. Anyone without twelve points would be done for the day and the who's who of Magic that sat on the stage all had two losses pressing into their backs. Gabriel Nassif saw many a Day 2 and his fair share of Sundays last season. 
 
 His opponent Ben Rubin was fresh off of his GP Anaheim vicotry. He was not expected to be here--he said he would not be attending during the Grand Prix. He grinned sheepishly when reminded thqt he had dismissed the possibillity of coming here. 
 
@@ -90,7 +90,7 @@ Ben just shook his head slowly and noted sadly, "...and you don't have a die eit
 
 ### Game 1
 
-![Gabriel Nassif](https://www.wizards.com/sideboard/images/ptams04/fm12_3.jpg "Gabriel Nassif")
+![Gabriel Nassif](https://i.ormos.uk/0e/00/0e001d0fe2edf2cb2e2f4ba045bde3b750f8c45f2cff4cb737769a4e925653da.jpg "Gabriel Nassif")
 
 Gabriel opened with a Viridian Longbow and Ben played an Ancient Den and a Lifespark Spellbomb. Gabriel frowned at his turn two Alpha Myr, "Why aren't you a Den-Guard?" He attcked for two on the next turn and equipped the Myr after playing his third land.
 
@@ -104,7 +104,7 @@ Gabriel tried to muster his trademark smile while he looked through his sideboar
 
 ### Game 2
 
-![Ben Rubin](https://www.wizards.com/sideboard/images/ptams04/fm12_2.jpg "Ben Rubin")
+![Ben Rubin](https://i.ormos.uk/01/0b/010b7ead1670648e968ac3eee14a0374b38d2835a7003f9b5802be3769d2a09b.jpg "Ben Rubin")
 
 Gabriel sent back a five land hand after an intense internal struggle. The next hand had three lands and that was all he would manage for most of the game. His Leaden Myr allowed him to Detonate a Wizard replica and cast an Icy but he could never quite get in the game despite a slower start from Ben. 
 

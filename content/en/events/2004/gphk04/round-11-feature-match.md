@@ -648,7 +648,7 @@ render_recovery:
 ---
 ### Ben Stark vs. Anton Jonsson
 
-![](http://www.wizards.com/sideboard/images/gphk04/r11fm1_1.jpg)
+![](https://i.ormos.uk/e7/1a/e71ab87d14047d1f50cc67adb080004aa02a151d8437cedf9de47627e1e763a8.jpg)
 
 After countless feature match photos where Ben Stark appeared stoic he attempted to change up his image this round, "I tried to think of something funny so I would smile in the picture."
 
@@ -706,7 +706,7 @@ The Swede recalled his previous match, "I cast it for four mana against Jens las
 
 Ben was eager to get past the match, "I can't wait to not be playing with this deck. My deck is actually not that bad…it is just too green."
 
-![](http://www.wizards.com/sideboard/images/gphk04/r11fm1_2.jpg)
+![](https://i.ormos.uk/ab/f7/abf7e96c6c4c18e711393148e9442ba60433405fdf8a43f68fb66b45a01df139.jpg)
 
 Anton "led off" the action with a Cathodion. Ben had no play and Anton hit for three and added a War Wagon . Ben played his fourth Forest and cast Tangle Golem. "Please don't have artifact destruction--somehow."
 

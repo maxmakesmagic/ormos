@@ -173,7 +173,7 @@ render_recovery:
 
 Nick Eisel qualified for Nationals by making Top 4 at Western Pennsylvania Regionals. In Round 2 his fate was to sit down in the Feature Match area across from a man who got an automatic invite: Antonino De Rosa, the defending U.S. National Champion. The banter started immediately.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat06/fm2_derosaeisel.jpg"><br><i>Nick Eisel faced off against the defending U.S. National Champ in round 2.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c7/80/c780cbfda4054cf7a8a305c85a230081f286af4921f5710d1e0c7f6b276fcbd5.jpg"><br><i>Nick Eisel faced off against the defending U.S. National Champ in round 2.</i></td></tr></tbody></table>
 
 De Rosa: "Is your deck good?"  
  Eisel: "What is this, draft?"
@@ -200,7 +200,7 @@ Eisel: "I don't even know what you're playing. Brushland, Wood Elves…"
 
 De Rosa played first, but Eisel had another fast mana start with a turn-one Llanowar Elves. De Rosa showed he was no sitting duck this time, deploying a Watchwolf. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat06/fm2_eisel.jpg"><br><i>Eisel's Jitte-wielding elves earned him a Game 1 victory.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d7/0b/d70b12e4a5b088cf561761372270bff1e00cc99503b58354f658125afd5c5055.jpg"><br><i>Eisel's Jitte-wielding elves earned him a Game 1 victory.</i></td></tr></tbody></table>
 
 Eisel made a Trygon Predator, which would be good disruption for De Rosa's Glare of Subdual creature-tapping strategy if the Predator weren't itself a creature. For now it was a 2/3 flyer.
 
@@ -259,7 +259,7 @@ Eisel 1 - De Rosa 1
 
 The players reached for their sideboards again, but both seemed at a loss for what to change in.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat06/fm2_derosa.jpg"><br><i>Antonino contemplated his early-game options in Game 3.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/de/bade50be8dd1dd49ceff47e18e18bce9a394b8690bb476143361167fbcc398cd.jpg"><br><i>Antonino contemplated his early-game options in Game 3.</i></td></tr></tbody></table>
 
 De Rosa: "I don't know if any of my cards are good against you."  
  Eisel (dryly): "Arashi's pretty good."

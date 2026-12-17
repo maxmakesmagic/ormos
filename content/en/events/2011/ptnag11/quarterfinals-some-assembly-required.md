@@ -78,7 +78,7 @@ Luis Scott-Vargas
 
 It was established pro versus rising star here in the quarterfinals, and both players appeared calm and confident in their decks. Luis Scott-Vargas, Magic maven and fan favorite, had settled into infect in the middle of pack two and gotten hooked up in a big way, including tabling both [Phyrexian Hydra](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Hydra) and [Plague Stinger](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger). With the help of [Sphere of the Suns](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphere+of+the+Suns), he had a small red splash for removal.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf3.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas and Toshiyuki Kadooka both seem confident about their chances.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/54/ea/54ea1c1a7d89075aac298148c98a41c9ca61e79e41fad1e58b0635ea41d52b43.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas and Toshiyuki Kadooka both seem confident about their chances.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Kadooka, an up-and-coming grinder from Japan, had drafted green-black non-infect, touching blue for some powerful cards like [Treasure Mage](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage) ([Thopter Foundry](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) definitely counts as a treasure), [Vedalken Anatomist](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Anatomist), and [Phyrexian Ingester](https://web.archive.org/web/20110611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ingester). A pair of Viridian Emissaries helped to smooth his mana.
 
@@ -90,7 +90,7 @@ Kadooka sent the [Viridian Emissary](https://web.archive.org/web/20110611000000/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf3tsco.jpg"></div>&#10;&#10;			<div><i>LSV thinks hard during the draft.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1f/5e/1f5e74a7ca6b03ba15af764d696ba25afe9b9ef0ef5654650bc1afdc863ec50a.jpg"></div>&#10;&#10;			<div><i>LSV thinks hard during the draft.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -110,7 +110,7 @@ With that aggressive of a start, Scott-Vargas chose to summon [Pith Driller](htt
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf3tkad.jpg"></div>&#10;&#10;			<div><i>During the draft: 'Please let me get a Treasure Mage, please let me get a Treasure Mage...' </i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/72/c5/72c5a4924e99fc28847ed048759cc6b007d5de51598690e328bc13901fce6fe5.jpg"></div>&#10;&#10;			<div><i>During the draft: 'Please let me get a Treasure Mage, please let me get a Treasure Mage...' </i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -130,7 +130,7 @@ Kadooka played another land and a [Ratchet Bomb](https://web.archive.org/web/201
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf3kad.jpg"></div>&#10;&#10;			<div><i>Kadooka leans heavily on Thopter Assembly, with Treasure Mage to help find it—a strategy that seems to be paying dividends.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/db/82/db8238e0c8791f71363abcf50854ae25a66705b9d9e5cb9c64837fc10f29086b.jpg"></div>&#10;&#10;			<div><i>Kadooka leans heavily on Thopter Assembly, with Treasure Mage to help find it—a strategy that seems to be paying dividends.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -148,7 +148,7 @@ Eventually he chose to play [Mountain](https://web.archive.org/web/2011061100000
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/qf3sco.jpg"></div>&#10;&#10;			<div><i>Luis struggles for an out.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3d/24/3d24e885a10e50f9134c64fbc2f323261edbe1c6ccb3b68e999abe0dfb9ca863.jpg"></div>&#10;&#10;			<div><i>Luis struggles for an out.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -118,7 +118,7 @@ Poor Jeroen. He is going to have to go to Prague a week early and test with a gr
 
 One of the biggest surprises in Honolulu was the absence of Japanese players in the Top 8 after a year in which they utterly dominated the Pro Tour scene. With a few notable exceptions, the Japanese players do not play on MTGO. They feel confident going into this event that they will return to form given that the rest of the world will not have its usual digital edge. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkyo03/a982.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masahiko Morita is poised for a Pro Tour breakout.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f5/11/f511d1b4841ae930d7a6118c65849090394b5ac2ae807bdc1505f27d229411ba.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Masahiko Morita is poised for a Pro Tour breakout.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 I spoke to my Japanese counterpart, Keita Mori, and asked him who he thought would do well this weekend. Apparently the Japanese consensus is that this will be Masahiko Morita's breakout event. Masahiko is among the very best Japanese players and has more Grand Prix Top 8 appearances than everyone not named Itaru Ishida, Olivier Ruel, or Alex Shvartsman. For a long time Morita barely traveled to Pro Tours outside of Asia, but turned it on last year to finish as a Level 5 mage despite never having reached the Top 8 of a Pro Tour.
 

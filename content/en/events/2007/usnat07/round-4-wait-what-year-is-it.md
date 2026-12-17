@@ -82,7 +82,7 @@ The two players commented on the quality of each other's decks before the match 
 
 Vargas started the match with a rather inauspicious mulligan. "Ugh. My hand was a bunch of green cards and plains." After keeping his six, he led Game 1 off with a turn-two Gemhide Sliver that got a Thrill of the Hunt to get up and over Ben's blocker on the next turn. Lundquist, meanwhile, played a morph and then used a Subterranean Shambler to wipe the little Sliver away. Over the next couple of turns, both players continued to add men to their sides of the board.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R4_Lundquist_Scott-Vargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006 U.S. National teammates Ben Lundquist and Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ef/e3/efe340a39969a6fe919cfc92793d87ba0348c8080ffc3f3ef3117fd29eeac6df.jpg">&#10;      </div>&#10;      <div>&#10;        <i>2006 U.S. National teammates Ben Lundquist and Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 When Luis swung his Centaur Omenreader and Spider in, Ben unmorphed his Gathan Raiders by madnessing a Grave Scrabbler and threw both little men in the path of Luis' Centaur. Luis tried to Judge Unworthy the larger Raiders, but when his deck failed to cough up a 3-drop in the first three cards, he had to settle for the Evolution Charm on the top of his deck. Thanks to a flashed back Thrill of the Hunt, Luis managed to leave Ben with only a Subterranean Shambler and a Rathi Trapper.
 

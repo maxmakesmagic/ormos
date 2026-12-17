@@ -189,7 +189,7 @@ With just one more round to go, both players come into this match looking for on
 
 With that much at stake, this one didn't open the way Ben was hoping as he mulliganned both his first hand and then also his six-card start. At five cards he found a keeper, playing Tomb of Urami and Plagued Rusalka. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm15_osyp.jpg"><br><i>Osyp looked to snap a Top 8 drought</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/18/d1/18d1306e51d4098995e80149314ee5dd796f6be321a9206568430b595f5e88dd.jpg"><br><i>Osyp looked to snap a Top 8 drought</i></td></tr></tbody></table>
 
 Osyp joked about the unusual cards Ben's innovative deck was sporting, then asked him a question: "So you know what I'm playing?" 
 
@@ -225,7 +225,7 @@ Osyp played the third piece of the Urzatron on turn four, and casually dropped o
 
 But then Ben played a Pillory of the Sleepless on it, which drew chuckles from the crowd. Osyp joked "nice draft deck!" 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm15_goodman.jpg"><br><i>The wide-eyed Goodman gave as good as he got from Joe Black</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/96/e49620a99231344b8a38edf4ff40bbb77e01ad47a5f708b6c45738b361266ca4.jpg"><br><i>The wide-eyed Goodman gave as good as he got from Joe Black</i></td></tr></tbody></table>
 
 "Thanks, it's excellent!"
 
@@ -271,7 +271,7 @@ Ben barely glanced at his next card, and offered the hand. Michael Flores jumped
 
 Ben smiled ruefully. "It's OK, I won't go to my mom and cry. Luck happens. How do you think I'm here?"
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm15_osypgoodman.jpg"><br><i>The youngster corrects Osyp…that's TWO days on the Pro Tour</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4a/4e/4a4e8cc900c84a14b42bab3c8aa27d3ef2e85af6530c73122b551c12a340f8b2.jpg"><br><i>The youngster corrects Osyp…that's TWO days on the Pro Tour</i></td></tr></tbody></table>
 
 At this point, Osyp began a serious celebration for making Top 8, the kind that comes with a dance and everything. "Two years! That's a *long* time! I *am* good!" Hearing the commotion, Randy came over to interview him, starting with "So, how do you feel?"
 

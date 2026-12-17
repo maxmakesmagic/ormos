@@ -77,7 +77,7 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 52
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r4fm2_1.jpg) Coming into this weekend many players were grousing about a two-deck format. Everyone assumed that there would be Affinity decks and anti-Affinity Green-Red decks. The problem with all of the other decks was that they only beat one or the other of the aforementioned decks.
+![](https://i.ormos.uk/7b/f8/7bf8004d31f82a6cb2e049966ef2dad4927b51e59db6c7555a8270f4d858831a.jpg) Coming into this weekend many players were grousing about a two-deck format. Everyone assumed that there would be Affinity decks and anti-Affinity Green-Red decks. The problem with all of the other decks was that they only beat one or the other of the aforementioned decks.
 
 Viva la France! Gabriel Nassif and the Ruel brothers concocted a nearly mono-green monstrosity that revolved around Cloudpost and Tooth and Nail. The deck is solid against both of the anticipated archetypes and has a good game against anything else the field might toss against them. 
 
@@ -97,7 +97,7 @@ Ruel was ready with an Oxidize and buried the artifact. He got in for another fo
 
 Cabral played a Sylvan Scrying for another Cloudpost and played Oblivion Stone. Ruel had another Oxidize and smoked the Stone. With that out of the way he played Leonin Abunas. Cabral played and activated a Mindslaver on his next turn and cursed in French at Antoine's grip which included Oblivion Stone, Tooth and Nail, and Cloudpost. If the Cloudpost was any other land he would be able to play and activate the Stone. He had to satisfy himself with casting Tooth and Nail and finding nothing. 
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r4fm2_2.jpg)
+![](https://i.ormos.uk/74/c1/74c1ef3e0cbfb98c167de6569fa197e228f93fb8cbb97a6b945c99c48afa3c38.jpg)
 
 Cabral cast Tooth and Nail with entwine on his next turn and put Duplicant--targeting the Abnas--and a Platinum Angel into play. He was holding Oxidize and used it on a Talisman to keep Antoine at least a turn away from Stone mana. 
 

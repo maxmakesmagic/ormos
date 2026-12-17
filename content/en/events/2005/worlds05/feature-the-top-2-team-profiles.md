@@ -53,7 +53,7 @@ archive_source:
   sha256: 4dbba79645fec09964ac68d270014379b311b267de9f1b835883f76572baa2e4
 render_recovery: []
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Team USA</h3>&#10;    </td>&#10;    <td>&#10;      <h3>Team Japan</h3>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/worlds05/teamusa.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/worlds05/teamjapan.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Team USA</h3>&#10;    </td>&#10;    <td>&#10;      <h3>Team Japan</h3>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ab/27/ab27129e17c898fdf40fa1d56e81853958b50e52de5b14db4a0185d81393b3a1.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c4/31/c4314c34a869362e09d2fc43850101401c785f5c8905cdb7798397e1755cac80.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

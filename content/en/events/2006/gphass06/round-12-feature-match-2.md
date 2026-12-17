@@ -63,14 +63,14 @@ render_recovery:
   - Indentured Oaf
   occurrences: 15
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gphass06/fm12_3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>French Champion, Julien Goron</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/93/26/9326c0ca3e75236c9bd04d732b7b442b950a56022b840d019dd6cca97f66dd0b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>French Champion, Julien Goron</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 It's round 12, and again two players with X-2 records are in the feature match area. Julien is the current French champion, and had some solid results on the Pro Tour circuit in 2005. Jeroen was Dutch champion in 2004, is a Pro Tour champion, but had a rough season in 2005, where he even dropped to level three in the Pro Players Club. Maybe this is his opportunity to come back with a good finish.
 
 It seems like Jeroen drafted a five-colour deck this time, as Dimir Aqueduct replaces a Plains on turn 3 with a Forest and a Mountain already in play. His two-drop: Vinelasher Kudzu. The Kudzu never misses out on a counter in this game, and is dealing first 3, then 4 and then 5 damage to Julien. Golgari Rotwurm is Jeroen's next threat, alongside two Selesnya Evangels.  
  Julien is still in this game though, a turn 3 Fangtail and a Firemane Angel keep things quite balanced. The Angel attacks a few times, and Vinelasher Kudzu gets sacrificed in response to Boros-Fury Shield. Now that Jeroen is no longer attacking, Julien starts shooting Remie each turn as well. Tattered Drake might be an answer to Firemane Angel, but Sparkmage Apprentice in combination with the Fangtail clear the way for a lethal attack.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/fm12_4.jpg"></div><div><i>Pen-Chewing Champion, Jeroen Remie</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/51/2f/512ff5a80a74c4c21dc8d1475961492605b25487eef775ff8eb22c5081f8518d.jpg"></div><div><i>Pen-Chewing Champion, Jeroen Remie</i></div></td></tr></tbody></table>
 
 Julien 1-0
 

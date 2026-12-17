@@ -87,7 +87,7 @@ I don't know what happened this time… I expected to get ninth place here today
 
 It'll be nice to be back on the Pro Tour, since I fell off the train, but between this, San Diego, and the team season, I should be back on it.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/stavola.jpg)
+![](https://i.ormos.uk/47/05/47057899cabc1e71a7394aa1a1773eb8b06f130c59a478ac5ebb7a40c7473b4f.jpg)
 
 ### Kate Stavola
 
@@ -98,7 +98,7 @@ G/W is actually my preferred archetype. You get solid creatures, White has flyer
 
 Avoid: B/W and G/U are both really bad. My second favorite combination is probably G/B because it's really underdrafted, and that gives you extra Tangle Golems and creatures that are hard for your opponents to deal with. Plus, you get late bombs that you simply don't see in other colors.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/turian.jpg)
+![](https://i.ormos.uk/0a/9c/0a9c1ec0e766ad968911eb28ac77f8b9355af6be5036f1ed8ab4e773dc3b4108.jpg)
 
 ### Mike Turian
 
@@ -111,7 +111,7 @@ In my second draft, I started out Red from Electrostatic Bolt and Shatter), and 
 
 I probably want to avoid Green at the top table, though I'll wait and see what cards come to me.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/larson.jpg)
+![](https://i.ormos.uk/f4/b6/f4b69c669af100ac48eac2b8b075a69778714672a556af889c924ecae31c80f2.jpg)
 
 ### Matt Larson
 
@@ -124,7 +124,7 @@ Green is really bad. Nothing short of opening a Molder Slug will make me go Gree
 
 I'm terrible, you won't get any words of wisdom from me here.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/lipczynski.jpg)
+![](https://i.ormos.uk/d8/1e/d81e1cac774b87b7571539f80e0a2fb9b84e781361d59ba60dd3ba1db0b29c09.jpg)
 
 ### Aaron Lipczynski
 
@@ -160,7 +160,7 @@ I prefer to draft whatever is underdrafted and pair it up with a strong color li
 
 What I try to avoid are pairing two colors that don't have evasion or combat tricks. W/G is a fine deck and all, but if you don't get Blinding Beams, you could end up in real trouble. Oh, and I'm an amateur, so things have gone really well for me today.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/parker.jpg)
+![](https://i.ormos.uk/33/8d/338d7101fe6df5e5bcbb3e17d240c7aa6264cb644923fd813d9415e349ee6ec4.jpg)
 
 ### Brock Parker
 

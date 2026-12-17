@@ -85,7 +85,7 @@ Gerry Thomson.
 
 Bottomless font of hate. Always great for a swift kick to a passing child. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R13A_DeRosa_Thompson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa and Gerry Thompson; not, perhaps, how you imagined the ultimate showdown of good and evil.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/57/4a/574a883495b848ad39d179a4b8656370bf5e93a2136093d97c4869ad6c142daa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa and Gerry Thompson; not, perhaps, how you imagined the ultimate showdown of good and evil.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This was a match with everything on the line. Both player had to win and had worked very hard to get to where they are now. The stage was set for a no-holds-barred brawl. 
 
@@ -113,7 +113,7 @@ Gerry dropped a Wall of Roots into play to stymie Ant's offense. Ant just upped 
 
 Antonino De Rosa 1, Gerry Thompson 0
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R13A_Thompson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Thompson gives his opponent The Stare.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8f/29/8f29f78bab0e3c9e9d73e96f01a91744e074896b6c0ed18c32688844dbdd40f1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Thompson gives his opponent The Stare.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Between games, both players started sideboarding. Ant watched Gerry sideboard and chuckled as he let Gerry in on a little secret.
 

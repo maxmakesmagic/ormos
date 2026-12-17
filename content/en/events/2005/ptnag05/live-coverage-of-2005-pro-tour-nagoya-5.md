@@ -471,7 +471,7 @@ render_recovery:
 
 Masashiro Kuroda is a master of his realm. He won Pro Tour–Kobe last year and then won Grand Prix–Osaka as a member of PS2 earlier in January, and was now sitting at 7-1 here in Nagoya. Interestingly, he doesn't have a string of average performances in between these events. So far he has declined to leave the island of Japan, so this has been his first Pro Tour since his win in Kobe. Conveniently, the World championships will also be in Japan this year, giving him a chance to cap what has started as a very strong season.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/jb7.jpg"><br><i> Kuroda defended his home soil against Jeroen Remie.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/f7/59f736f0f6a49595e6fc3f76a883a76e27bf16e843eba9803961fb35298d812a.jpg"><br><i> Kuroda defended his home soil against Jeroen Remie.</i></td></tr></tbody></table>
 
 Jeroen Remie won Pro Tour–Seattle 2004 as part of Von Dutch and has two other Top 8s to his name. He's been a top Pro Player for several years now and is looking to follow up on his success.
 

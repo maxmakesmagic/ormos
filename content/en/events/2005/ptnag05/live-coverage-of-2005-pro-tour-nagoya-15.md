@@ -113,7 +113,7 @@ render_recovery:
 
 With the Anton Jonsson-Masashiro Kuroda and Frank Karsten-Terry Sho matchups casting long shadows across the quarterfinals, the other two showdowns didn't disappoint.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qff1.jpg"><br><i>Evans, left, and Harkonen faced off in the quarterfinals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0e/5c/0e5c9452ea2aa7f08d98a1e58f7ac91f127515c0a7ec6b7d98e0d87873a58c7d.jpg"><br><i>Evans, left, and Harkonen faced off in the quarterfinals.</i></td></tr></tbody></table>
 
 The other side of the bracket pitted Shu Komuro against Vasilis Fatouros while Murray Evans would be looking to take out Jarno Harkonen. As the various matches prepared to play, Harkonen informed me with a laugh that his preparation for this event hadn't exactly been comprehensive. After a two-year break from the game he came back and played a ton of Magic Online for three days leading up to Grand Prix-Helsinki. For this event, he got in a full seven days of practice -- by just about any pro standards that's a phenomenally low amount of drafting to prep for a PT. 
 
@@ -123,7 +123,7 @@ On the next table over, Komuro of Japan (playing blue-green splashing red) was f
 
 Watching both matches unfold, there turned out to be several parallels. Though both green decks looked reasonable on paper, each kept running into the same problems game after game. For Fatouros, the trouble was Soratami Mirror-Mage and Soratami Savant. Seemingly every time I looked over to the board position on that table, Vasilis had a hand of great cards that he just couldn't get (or keep) in play. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qff2.jpg"><br><i>Komuro, left, overwhelmed Fatouros with Soratamis.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0d/ed/0ded9f2c9494f4b4401474e3393ae4c67e3b6b625973d3cd671ff77a7db44de7.jpg"><br><i>Komuro, left, overwhelmed Fatouros with Soratamis.</i></td></tr></tbody></table>
 
 To exacerbate the issue, Komuro's ground creatures were often set to gum up the ground, making it impossible for the Greek to race on the board since what creatures he could keep in play were tied up while the fliers from the Japanese player drained his life total in four- and five-point chunks. Fatouros managed to take one of the four games they played, but each time I looked at their board it seemed to be the same problem -- and there just didn't seem to be much Fatouros could have done to solve it. Sho Komuro advanced to the semifinals, attempting to defend his native Japanese soil a la Masashiro Kuroda at Pro Tour-Kobe.
 

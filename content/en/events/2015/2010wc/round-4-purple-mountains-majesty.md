@@ -67,7 +67,7 @@ Conrad Kolos is having a great season and is looking to help bring the World Cha
 
 Calcano won the die roll and chose to play first. He would also mulligan to six. Kolos kept his opening seven.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r4_calcano_kolos.jpg)  
+![](https://i.ormos.uk/e2/c4/e2c401777b19e9deced1a509a4cac0fd4f9849476ec01581a3ee50ea8e7ac293.jpg)  
 *Conrad Kolos and Christian Calcano, helpfully labeled for your viewing convenience.*
 
 The first bit of “action” was Calcano’s turn-two [Khalni Heart Expedition](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition), while Kolos followed that with an [Overgrown Battlement](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement). A [Cultivate](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate) from Calcano added two land to his side of the battlefield as well as two counters on his Expedition. Not to be outdone, Kolos resolved an Expedition of his own as well as an [Explore](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore). Two land, including [Valakut, the Molten Pinnacle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle), hit the table for Kolos adding two counters to his Expedition. Calcano played a second [Cultivate](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultivate) and an [Explore](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore) on his turn, increasing his Mountain count by three but he was noticably missing Valakut to take advantage of the additional lands entering the battlefield. Kolos, on his turn, only played a Mountain and passed the turn with three counters on his Expedition and six mana available.
@@ -76,7 +76,7 @@ Smelling the “trap,” Calcano added a second Khalni HeartExpedition then a Mo
 
 Kolos 1, Calcano 0
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r4_calcano.jpg)  
+![](https://i.ormos.uk/93/cf/93cfad60d581193d2a6fe722ddd6993329cf69297e0c0341c161591e4c787c1e.jpg)  
 *Christian Calcano ramps up.*
 
 “I don’t know why I wrote ‘20/20’ on my life pad,” Calcano said, a commentary on the way the Valakut mirror usually plays out. As evident in Game 1, the life totals had the potential to drop from 20 to 0 at any moment.
@@ -89,7 +89,7 @@ Calcano kept his opening seven while Kolos would mulligan to 5. Calcano’s firs
 
 “Doing it for the red, white, and blue?” asked Calcano. Kolos replied with a wave of the Stars and Stripes in the air.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r4_kolos.jpg)  
+![](https://i.ormos.uk/9f/28/9f28e7be193091f33b664f3f30bc39f3d3fb4a3043adc401ade9dfd2b7ed0afd.jpg)  
 *Kolos is crazy for the red, white, and blue.*
 
 Kolos started mounting a comeback with an [Evolving Wilds](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds), followed by [Harrow](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow), which put three counters on [Khalni Heart Expedition](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition). After sacrificing the Expedition, Kolos was able to untap with two Forests and four Mountains. Kolos promptly passed the turn with those six lands untapped.

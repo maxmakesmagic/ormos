@@ -73,7 +73,7 @@ The start of this match between our reigning world champion Katsuhiro Mori and p
 
 Olivier won the die roll and was now on the play. Turn two for Ruel played out like so many do in limited these days: karoo land, go. The two-turn karoo or Signet has become such a staple in Magic these days players have actual been known to drop their jaws in disbelief when turn two plays out any other way. Katsuhiro Mori played Azorius First-Wing on his second turn and continued to come out of the gate flying with a turn-three Sell Sword Brute. Olivier decided to put some creatures on the table with a Keening Banshee that eliminated the Brute and shocked Mori in the process. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm4_mori.jpg"></div><div><i>Mori would not be taunted by Olivier.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/0d/ea/0deae4104af1680b83239f16d9709f0a8f8d8a328105e622e8509d19580132a8.jpg"></div><div><i>Mori would not be taunted by Olivier.</i></div></td></tr></tbody></table>
 
 A few turns later Olivier attempted to taunt Mori into blocking with numerous eyebrow raises and some chin-stroking, but Mori - ever the wily vet - would not be goaded into putting his Conclave Equenaut in the way of Banshee. Olivier seemed disappointed that his trick would have to remain in his hand for another turn.
 
@@ -86,7 +86,7 @@ With combat damage now on the stack Olivier used the Trial half to return to han
 
 Between games Olivier thought about siding in Castigate for Demon's Jester, but after sleeving and unsleeving and sleeving again he finally decided against it.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm4_ruelmori.jpg"></div><div><i>Ruel vacillated on his plan of attack.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fc/21/fc2184c52279972afbf6869d6608f3966368f98a5f761cb0e2b42473b2831730.jpg"></div><div><i>Ruel vacillated on his plan of attack.</i></div></td></tr></tbody></table>
 
 Game 2 started with a turn-two Azorius Guildmage. Mori set Ruel back a turn with a main-phase Repeal. Moving ahead a couple of turns and we learned that Petrahydrox is just no match to the recursive targeting powerhouse that is Azorius Guildmage, as it is bounced allowing the Guildmage got in there for two.
 

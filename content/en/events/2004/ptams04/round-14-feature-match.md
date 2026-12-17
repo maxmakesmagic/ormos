@@ -623,7 +623,7 @@ render_recovery:
 ---
 ### Osyp Lebedowicz vs. Mike Turian
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm26_1.jpg)
+![](https://i.ormos.uk/0b/27/0b2778c966cb78e7411d854f7239aa69a782cb2469fda9a46b055715474f7302.jpg)
 
 Osyp led with AEther and Necrogen Spellbombs, followed by Nuisance Engine. Mike, on the other hand, led with a curve of Leonin Skyhunter and Vulshok Battlegear. Osyp's turn four play, Neurok Spy, traded with a Vulshok Berserker. Osyp sacrificed his Necrogen Spellbomb and passes the turn, then fell to fourteen from the attack. Mike played Steel Wall and equips it with Longbow. Osyp made a Pest token at end of turn.
 
@@ -643,7 +643,7 @@ Turian shot Osyp to three, then untapped and played Myr Enforcer, threatening a 
 
 Mike took out Steel Wall and Rustspore Ram for Awe Strike and Ogre Leadfoot.
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm26_2.jpg)
+![](https://i.ormos.uk/aa/cb/aacbbb4d9250f21a36f67fad96bc81455fd1b55d3cbd8e3fd963cb4962e676be.jpg)
 
 During the shuffling, Finkel, from the raised spectator area, kept going on about about Osyp's bald spot. Eventually Osyp asked for Finkel to be removed from the premises, but with Osyp's reputation, the judge couldn't be sure if he was serious. Finkel looked down and smiled, "I'm immune."
 
@@ -669,7 +669,7 @@ Mike mulliganed to start the deciding game. Spellbombs appeared on both sides, t
 
 Enforcer took to the air and hit for four. Mike yet again armored up a creature (Krark-Clan Grunt) and attacked for five, giving him a lead of sixteen to thirteen. Osyp cycled his Necrogen Spellbomb.
 
-![](http://www.wizards.com/sideboard/images/ptams04/fm26_3.jpg)
+![](https://i.ormos.uk/d5/9f/d59fa52780c437a31f30ea525973a9fb36621ef296c9be51afa101ba1ac55742.jpg)
 
 Osyp swung with Myr Enforcer for another four. He then summoned a 5/1 Nim Lasher and moved the Hoversail to it. Mike cracked back with Krark-Clan Grunt hit for five and played out the best card in his deck: Loxodon Warhammer.
 

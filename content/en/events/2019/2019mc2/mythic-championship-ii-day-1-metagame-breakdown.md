@@ -62,7 +62,7 @@ At Pro Tour *Rivals of Ixalan* in Bilbao in January 2018, no deck captured even 
 
 Here, at Mythic Championship II, three decks have captured over 10% of the Modern metagame: Tron, Izzet Phoenix, and the ever-popular Humans. Tron was the fourth most popular deck in Bilbao, with 6.9% of players choosing it, and Izzet Phoenix had yet to become a deck, as it still lacked its namesake card, [Arclight Phoenix](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix), introduced in Guilds of Ravnica.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 
@@ -78,7 +78,7 @@ Izzet Phoenix has been on the rise in the months since Guilds of Ravnica and [Ar
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arclight+Phoenix)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)
 
@@ -106,7 +106,7 @@ Briefly the boogeyman of the Modern format, Grixis Shadow saw a sharp decline in
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steel+Overseer)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
 Affinity, 8% of the field in Bilbao, now has only eight *players* on the once-popular deck. Its decline is linked to the rise of Hardened Scales, which combines some of Affinity's old tools like [Mox Opal](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal) and [Arcbound Ravager](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) into a new, more explosive deck that exploits +1/+1 counter synergies. Hardened Scales, which started putting a copy or two into Grand Prix Top 8s in 2018, is now the seventh most popular deck in London at almost 5% of the field.
 
@@ -116,7 +116,7 @@ Twenty-five players chose to power out [Thought-Knot Seer](https://web.archive.o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amulet+of+Vigor)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azusa%2C+Lost+but+Seeking)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking)
+[![](https://i.ormos.uk/72/d3/72d3c1c966b22b77cdde09c8c95e2ee994d6a05e3df22ed078db3e9d071239f1.jpg)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azusa%2C+Lost+but+Seeking)
 
 Amulet Titan, always on the fringes of the format since the ban of [Summer Bloom](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summer+Bloom), is bouncing back in a real way. The deck that powered out [Primeval Titan](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) with the help of [Amulet of Vigor](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Vigor) and a bevy of lands from original Ravnica like [Simic Growth Chamber](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Growth+Chamber) took a steep nosedive in the Modern metagame after Summer Bloom's ban, but there were a dedicated few who believed that there was still something there. Like Dredge, Amulet Titan is a deck that has the potential to benefit from the London mulligan.
 
@@ -124,7 +124,7 @@ Lantern Control hit the peak of its popularity at Pro Tour *Rivals of Ixalan*, w
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)](https://web.archive.org/web/20190426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)
 

@@ -74,7 +74,7 @@ Luis Scott-Vargas and Brian Kibler have described their Doran deck as "Tree Comb
 
 ![Treefolk Harbinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treefolk+Harbinger)
 
-![Treetop Village](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)
+![Treetop Village](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)
 
 [Ad Nauseam](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam), as a combo, can be deceptive in its speed, because it goes from practically nothing to a kill all in one big turn. The amount of mana the deck needs to go off is normally six ([Ad Nauseam](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam) plus [Angel's Grace](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel%27s+Grace)), however, that amount of mana can often be reached closer to turn four thanks to acceleration like [Simian Spirit Guide](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), [Lotus Bloom](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), and [Coalition Relic](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic).
 
@@ -92,7 +92,7 @@ Finally we have [Pyromancer Ascension](https://web.archive.org/web/2010090400000
 
 ![Pyromancer Ascension](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyromancer+Ascension)
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 Disruption and acceleration play key roles in this format, as each player works to get ahead in the race to victory. One of the things that has stood both White Weenie and Doran decks in good stead this weekend is a very solid disruption package. [Ethersworn Canonist](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethersworn+Canonist) is a beater that really puts the hurt on both cascade combo and [Ad Nauseam](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ad+Nauseam). [Duress](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) and [Thoughtseize](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) can pick apart many a perfect start. We've even seen Kai stopping [Restore Balance](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) with [Lapse of Certainty](https://web.archive.org/web/20100904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lapse+of+Certainty). Being control is not all about being blue, or even about being slow.
 

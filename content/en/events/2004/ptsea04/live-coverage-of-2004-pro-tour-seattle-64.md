@@ -95,7 +95,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 61
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/sf1_1.jpg) This matchup between long-time pros and a Canadian Cinderella story almost didn't happen. If Chris Pikula of The Max Fischer Players had made the correct play with Inflame on the last round on Saturday, his team would probably have knocked Pocket Rockets out of contention. But that didn't happen, and now Matt Wood, a 25-year-old amateur from Toronto, is sitting across from Kamiel Cornelissen, a 23-year-old Dutchie who is now participating in his fourth Pro Tour Sunday.
+![](https://i.ormos.uk/86/ef/86efabc8901dc10067f2962e58eeae6ad65671d54564ea0f01589339a01eb7f5.jpg) This matchup between long-time pros and a Canadian Cinderella story almost didn't happen. If Chris Pikula of The Max Fischer Players had made the correct play with Inflame on the last round on Saturday, his team would probably have knocked Pocket Rockets out of contention. But that didn't happen, and now Matt Wood, a 25-year-old amateur from Toronto, is sitting across from Kamiel Cornelissen, a 23-year-old Dutchie who is now participating in his fourth Pro Tour Sunday.
 
 The deck matchup between these two suggested an interesting matchup, as Kamiel is playing a five-color Green deck with a lot of spell power but few hefty creatures, while Wood drafted a more speedy R/B deck with solid removal and some evasion. Kamiel's strategy was all about getting acceleration early (and keeping it around), but if Wood could benefit from getting down an early creature and a removal-heavy draw, the Dutchman might be in for a load of trouble.
 
@@ -111,7 +111,7 @@ A 4/4 Skyreach Manta from Kamiel wasn't enough to deter the Rats from swinging a
 
 Looming Hoverguard put the Scimitar back on top of Wood's library, and this time the Dutchman got in there to smack Wood for 6. The Idol attacked again, this time without help from the Scimitar, and traded with Kamiel's fresh Hoverguard. Wood then cast the Scimitar again and passed the turn. Kamiel attacked with the Wolf and the Manta, and bounced the Scimitar back to Wood's hand after he turned it into a creature, dropping the Canadian to 6, and then played Tel-Jilad Outrider. Wood drew his card, thought for a while, and frowned, scooping his cards up and starting to shuffle for game 2.
 
-![](https://www.wizards.com/sideboard/images/ptsea04/sf1_2.jpg)
+![](https://i.ormos.uk/3c/1d/3c1da23453f551670f3a4173a3e15535717cbd7e933f701d31adc8fb8be99710.jpg)
 
 About the time Wood was frowning, Jelger Wiegersma took his game 1 over Joe Derro as well, giving Von Dutch a one game lead in all three matches.
 
@@ -141,7 +141,7 @@ Cornelissen 1 - Wood 1
 
 Game 3
 
-**![](https://www.wizards.com/sideboard/images/ptsea04/sf1_3.jpg)
+**![](https://i.ormos.uk/c9/dc/c9dc570bd1801b96e811cb714d0ba0f0ce8c4872d997cb015a8d109f18331e60.jpg)
 
 An opening hand of Pentad Prism, Crystal Shard, Sylvok Explorer, Yotian Soldier, Ouphe Vandals, and two Forests greeted Kamiel this time, while Wood thought long and hard about his hand before choosing to mulligan. The second six were clearly better, and they were off. Kamiel stalled at two land early, but Sylvok Explorer helped remedy that a bit, and a turn 3 Ouphe Vandals hit for two, only to be followed up by a very hefty turn 3 Tangle Golem, eliciting a "wow" and a roll of the eyes from Wood.
 

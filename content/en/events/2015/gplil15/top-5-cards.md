@@ -80,7 +80,7 @@ The delve mechanic continues to play a huge role in the format. Lots of differen
 
 ### 2.) Sensei's Divining Top
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
 Miracles had already claimed the top two spots at the previous Legacy Grand Prix, in Kyoto earlier this year. In what can only be described as a miracle, it did the same here. And [Sensei's Divining Top](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) is the central element that holds the deck together. Not only does it combine perfectly with [Counterbalance](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) to create a soft lock, it also reliably enables players to empty the board with [Terminus](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) and later fill it via [Entreat the Angels](https://web.archive.org/web/20150705000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels) at bargain prices.
 

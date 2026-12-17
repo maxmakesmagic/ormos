@@ -341,7 +341,7 @@ render_recovery:
   - Ætherling
   occurrences: 551
 ---
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/trophy.jpg) 
+![](https://i.ormos.uk/5b/b5/5bb51191ec3285dcc997060dfc3943599ffd5e484bc0d6d38a1d4cafb59a3a23.jpg) 
 
   
 
@@ -394,7 +394,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_triphonratana.jpg)
+ ![](https://i.ormos.uk/76/9a/769a2476b805aeabf8534df9594bee8a683d878db741359cf04ba678dc3d065d.jpg)
 
 ### Boonyarit Triphonratana (Pong)
 
@@ -446,7 +446,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_huang.jpg)
+ ![](https://i.ormos.uk/5b/f3/5bf38d9f1ce40fbe54c34230e9d4e42e67084d4b7ed868a152df55ec4569c55b.jpg)
 
 ### Yu-Chung Huang
 
@@ -498,7 +498,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_kamolto.jpg)
+ ![](https://i.ormos.uk/38/78/3878a8b92e537c90fb937055573dc09b56da56cbe267916a2e1a762610be3072.jpg)
 
 ### Chanaphol Kamolto
 
@@ -550,7 +550,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_wong.jpg)
+ ![](https://i.ormos.uk/b1/01/b10122ea97e12a53152676677a9fc3642885818aeab8770f880c26d457d16a68.jpg)
 
 ### Nicholas Jonathan Wong
 
@@ -602,7 +602,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_tan.jpg)
+ ![](https://i.ormos.uk/2c/5d/2c5dfe60290651300086d6c66d91cfaf255d966d0851fe0634a20f916087ebbe.jpg)
 
 ### Raymond Tan
 
@@ -654,7 +654,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_watanabe.jpg)
+ ![](https://i.ormos.uk/7e/8e/7e8e996b115f72548f80640550f281c4d2ee193c36c3eda481ac458dd6a4a38c.jpg)
 
 ### Yuuya Watanabe
 
@@ -706,7 +706,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_patriawan.jpg)
+ ![](https://i.ormos.uk/a6/99/a69930436e85191643e1a749bd1c3a400b75dd635fe8200adaeaf31076115a44.jpg)
 
 ### Kurniadi Patriawan
 
@@ -758,7 +758,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpban13/t8_beaumer.jpg)
+ ![](https://i.ormos.uk/68/59/6859035c87d7342aeb732d11b65b75bcd26f05f79ea03718fb9cc9369a0908d8.jpg)
 
 ### Beaumer Michael
 
@@ -1479,7 +1479,7 @@ Wong started the finals off in aggressive style with a Spike Jester, while Kamol
 
 Kamolto summoned an Obzedat, Ghost Council, which Wong promptly killed with an Explosive Impact. Kamolto smiled and used an Obzedat's Aid to reanimate his legend, and then cast a Desecration Demon to add to Wong's worries. Wong used a Martial Glory to take care of the Demon, but Obzedat was another matter entirely. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_kamalto.jpg)  
+![](https://i.ormos.uk/e5/fb/e5fbe25d4eec2e26f10dca461a72e04ff37f3c3e42482027a79e8c515052ec89.jpg)  
  *Chanaphon Kalamto's Obzedat keeps coming back for more.* 
 
   
@@ -1500,7 +1500,7 @@ Chanapho Kamalto 1 – Nicholas Wong 1
 
 Kamalto started with some early defense, summoning a Murmuring Phantasm before a Kingpin's Pet. Wong had a Frostburn Weird but wasn't able to get through the defensive Spirit. Kamalto added to his air offensive with a Runewing, which Wong promptly shot out of the sky. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_wong.jpg)  
+![](https://i.ormos.uk/8f/57/8f574bf43c011a69d2b39e9a6db44a3d992832bbe4850158f20092fbf897abec.jpg)  
 *Rakdos, Lord of Riots and enough Swamps to cast him is a combo Wong can get behind.* 
 
   
@@ -1530,7 +1530,7 @@ Beaumer had a second Sewer Shambler, putting Watanabe on a significant clock. Se
 
 Watanabe, implacable, summoned a Guttersnipe, and then unloaded his hand of pump spells to take the first game in a wave of damage. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_watanabe.jpg)  
+![](https://i.ormos.uk/91/2b/912b8d30b57a1e3e0584b2e11b9c029fd83698779bf74f9e1dbf7cce6d68c460.jpg)  
  *Watanabe's armor-piercing stare on display.* 
 
   
@@ -1541,7 +1541,7 @@ Watanbe started the second game with a Riot Piker, while Beaumer had a Metropoli
 
 Beaumer summoned a Sewer Shambler before attacking with his fliers, keen to race Watanabe. Watanabe summoned his Ceratok pre-combat and left several mana open, representing all manner of potential tricks. Beaumer declined to block and summoned a Catacomb Slug on his turn to provide some defense. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_beaumer.jpg)  
+![](https://i.ormos.uk/9e/24/9e242125cf5b36f88c1ee52ff0f00dcaedf7471b518837f7b51a3c85666ecd61.jpg)  
  *Beaumer does the math, and it doesn't look good.* 
 
   
@@ -1583,7 +1583,7 @@ Patriawan Kurniadi 0 – Triphonratana Boonyarit 1
 
 This time, it would be Kurniadi's turn to be on the offensive. After gumming up the ground with Murmuring Phantasm, he proceeded to summon a pair of flyers, in the form of Seller of Songbirds and Beetleform Mage. Five by five, that took chunks off his opponent's life totals. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_patriawan.jpg)  
+![](https://i.ormos.uk/bf/7a/bf7a67fe694b33d2025e98fa121753d44d762b3585a630a269e2c933631a96f9.jpg)  
  *Patriawan Kurniadi* 
 
   
@@ -1600,7 +1600,7 @@ Patriawan Kurniadi 1 – Triphonratana Boonyarit 1
 
 Kurniadi powered out a turn three Master Biomancer with a turn two Mana Bloom. Erm, yea. That was pretty much it.Kurniadi proceeded to make all his creatures ridiculous. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_triphonratana.jpg)  
+![](https://i.ormos.uk/ab/46/ab463f2da91afb504ec6ee9d6876c96106fb20174efc2857e55cec44c263c4ca.jpg)  
  *Triphonratana Boonyarit* 
 
   
@@ -1630,7 +1630,7 @@ Chung won the die roll and kickstarted the party with Gore-House Chainwalker, Ri
 
 A flurry of exchanges ensued and the board was reset back to a mere Bomber Corps and Spire Tracer, versus Huang's Seller of Songbirds. Selesnya Charm created a Knight token, taking the Seller down but Huang reloaded with Selesnya Sentry. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/qf_huang.jpg)  
+![](https://i.ormos.uk/06/94/0694b5a3b024a46a514642d339e4fd60b5e5bc25ae669d5cd3e3401ee158cea2.jpg)  
  *Huang Yu Chung* 
 
   
@@ -1668,7 +1668,7 @@ Huang Yu Chung 2 - Tan Raymond 0
 
 Huang came steaming out of the gates in the first game with a Naya-flavoured array of aggressive favourites, but Patriawan was able to stabilise, thanks in no small part to a Master Biomancer. A few massive trampling creatures later, and it was off to the sideboards for the second game. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/sf_patriawan.jpg)  
+![](https://i.ormos.uk/77/32/7732aa14af20467de7b8cb8222d85b76ebf99d0dfa2b3723b6501a545e8fcef3.jpg)  
  *Patriawan likes his creatures big and aggressive. His opponent's don't.* 
 
   
@@ -1679,7 +1679,7 @@ Kurniadi Patriawan 1 – Yu Chung Huang 0
 
 Huang started off the game with a Greenside Watcher, while Patriawan had a Battering Krasis. An Assault Griffin took to the skies for Huang, while a Seller of Songbirds let loose a Bird token to keep it company for Patriawan. Huang upped the ante considerably by giving his Assault Griffin some Knightly Valor. "That's going to hurt," tsked Patriawan, summoning a Centaur Healer and a Murmuring Phantasm. His Krasis rumbled in and Huang's Watcher and Knight token happily traded with it before things got even more out of hand. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/sf_huang.jpg)  
+![](https://i.ormos.uk/5f/fd/5ffd40d2276613a8e1487db96f8709286d25ccb85a798bd964b26b4260641758.jpg)  
  *Huang suits up his dudes and prepares for battle.* 
 
   
@@ -1727,7 +1727,7 @@ It was Watanabe's turn to stumble on mana this time but he still managed to put 
 
 Watanabe's lack of action stemmed from the disability to draw a green source. Wong decided to see what aces were up his sleeve with Sin Collector. After revealing Viashino Fangtail, Maze Behemoth, Carnage Gladiator, Wild Beastmaster, Brushstrider and Gatecreeper Vine, it led to Wong's delirious chanting of "NO FOREST NO FOREST NO FOREST" during Watanabe's next draw step. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/sf_wong.jpg)  
+![](https://i.ormos.uk/ee/84/ee842edc9c701bd6f3ce3707ac3574dac629f70126ce85449a964e648f1edaaf.jpg)  
  *Nicholas Jonathan Wong* 
 
   
@@ -1746,7 +1746,7 @@ Yuuya Watanabe 1 vs. Nicholas Jonathan Wong 1
 
 Watanabe mulled down to six cards but Wong had an action-light hand himself. Both players passed their first three turns, doing nothing but laying basics and Guildgates.
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/sf_watanabe.jpg)  
+![](https://i.ormos.uk/79/9e/799e864fc50ae5e896e5c831ccadb2bf2d78a552ab34f17dcb003f574dfcf924.jpg)  
  *Yuuya Watanabe* 
 
   
@@ -1778,7 +1778,7 @@ After defeating Yuuya Watanabe in the finals, Nicholas Jonathan Wong has found h
 
 Both players were eyeing the Championship trophy, and Kurniadi was also playing for the additional bonus to be crowned the first ever Indonesian Grand Prix Champion in the history of the game.
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/finals_wong.jpg)  
+![](https://i.ormos.uk/e3/bd/e3bd7120095fe7152c85715d71e77b743209bfbb37f32e8181287fe6e22bc99a.jpg)  
  *Nicholas Jonathan Wong* 
 
   
@@ -1797,7 +1797,7 @@ Wong attacked with his Bellows Lizard and Sin Collector and Kurniadi declined to
 
 He evolved Elusive Krasis by casting Seller of Songbirds, Battering Krasis and Centaur Healer to gum up the board, then eventually plopping Knightly Valor on the unblockable monster, now capable of taking five unblockable damage every turn. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/finals_patriawan.jpg)  
+![](https://i.ormos.uk/84/5e/845e67b72b79fab9ab63076e6f0388e2320dd444f9a0ffa62f8f09476ff89250.jpg)  
  *Patriawan Kurniadi* 
 
   
@@ -1832,7 +1832,7 @@ There is nothing anyone can do to beat Ætherling.
 
 Nicholas Jonathan Wong vs. Patriawan Kurniadi 1-2
 
-![](http://www.wizards.com/mtg/images/daily/events/gpban13/finals_shake.jpg)
+![](https://i.ormos.uk/1f/c5/1fc558256985f2e1879c7b7f5fae851a760cc84cb423d2c9c7222e3f7d7bd30a.jpg)
 
   
   

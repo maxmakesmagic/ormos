@@ -61,7 +61,7 @@ render_recovery:
   - Tooth and Nail
   occurrences: 2
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_reeves.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Neil Reeves</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e8/c7/e8c73d384243cefcade74651d590be6bf65a1ef7b16f442d5306c7ebccb8ef59.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Neil Reeves</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Neil Reeves
 
@@ -97,7 +97,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_patnik.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Patnik</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6d/15/6d157c7afcd42011e8fc22c3e4cca1eefc24412f9247b275867cd1fd7828d9e8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Michael Patnik</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Michael Patnik
 
@@ -133,7 +133,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_derosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b2/bc/b2bc99b2c6844fb321547e7fd61f93387fe9e25bd93d9fb27e35ff9d91cc5067.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino De Rosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Antonino De Rosa
 
@@ -169,7 +169,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_lieberman.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Lieberman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/c3/dfc3df2ef5a3bae36fc2992ca8aa35820ce881351e101c9799898c8d666c37fc.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Lieberman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Alex Lieberman
 
@@ -241,7 +241,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_goodman.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Goodman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a7/2e/a72ed711a600c87529d23cc943c349562582ca59916e699e015237192b3b9df5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kyle Goodman</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Kyle Goodman
 
@@ -277,7 +277,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_manning.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris Manning</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c7/a6/c7a6078a294bf444ce6932f58398a1e04ee7cf78bbaeb321281add360a67a482.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Chris Manning</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Chris Manning
 
@@ -313,7 +313,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/t8_ravitz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Josh Ravitz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c1/d7/c1d7eba53b15e18dfcbaa554edb9a38bb3ca90d9634eeda7963e5f8f220361a6.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Josh Ravitz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Josh Ravitz
 

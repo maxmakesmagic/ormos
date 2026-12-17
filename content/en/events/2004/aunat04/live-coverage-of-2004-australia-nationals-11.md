@@ -89,7 +89,7 @@ render_recovery:
   - Hoverguard Sweepers
   occurrences: 68
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fm7_1.jpg) After winning the die roll Tim He elects to play first. Sunbeam Spellbomb is the first card down for Bryce Trevilyan and it is met by a second turn Bonesplitter from He. An optimal turn two Lightning Greaves comes into play for Trevilyan and he attempts to summon a Grimclaw Bats but it is met with a Condescend from He.
+![](https://i.ormos.uk/ec/04/ec045d0d9ad807c47b893abc84ef6a60f3f369ac89974d61fbeb1232016273d5.jpg) After winning the die roll Tim He elects to play first. Sunbeam Spellbomb is the first card down for Bryce Trevilyan and it is met by a second turn Bonesplitter from He. An optimal turn two Lightning Greaves comes into play for Trevilyan and he attempts to summon a Grimclaw Bats but it is met with a Condescend from He.
 
 Vulshok Berserker is the first creature to make it into play and it deals 3 points of damage to Trevilyan. Trevilyan finds a third swamp and uses it to play out a Fleshgrafter, he pushes the Greaves onto it but elects not to attack. He puts the splitter onto the Berserker and comes slamming into the red zone again. Fleshgrafter blocks, trading the two off and He follows up with a Quicksilver Behemoth thanks to two Vault of Whispers. Trevilyan plays Neurok Familiar however it flips over a Terror instead of an artifact, a card that would have obviously been useful in dealing with the 4/5 monster.
 
@@ -117,7 +117,7 @@ Tied 1-1
 
 He elects to play first in the final game and starts off once again with a first turn Wayfarers Bauble. Trevilyan follows up with a first turn Slagwurm Armour and then a second turn Healer's Headdress. He explodes his Bauble and finds a mountain, summoning out his Vulshok Berserker and pushing it into the red zone. Trevilyan uses terror to knock it off the board and He plays out Neurok Spy and an Atog. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm7_2.jpg)
+![](https://i.ormos.uk/45/1c/451c956d57f224db01457dc9e374377b27e7f7609bf05838e6a51344136f5f1f.jpg)
 
 "Tick Tock" comments Trevilyan, in reference to the Neurok Spy clock, as he begins his turn and drops down Scream from within on the Spy. He plays out Bonesplitter and attaches it to the Neurok Spy sending it in for damage. Trevilyan plays out Grimclaw Bats and straps Slagwurm Armour to it. He attacks straight into the bats and the Atog bounces right off it, but his Spy gets through for another three damage. Trevilyan attacks with his Bats and then casts a Fleshgrafter, strapping the Healer's Headdress onto it. Neurok Spy comes in on its own again and He passes the turn back across. Trevilyan brings the Surestrike Trident into play and straps it onto his Grimclaw Bats before passing the turn. He plays the gamebreaker, Hoverguard Sweepers, knocking all of Trevilyan's creatures back to his hand and then simply attacks for the win. 
 

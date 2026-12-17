@@ -76,7 +76,7 @@ render_recovery:
   - Seat of the Synod
   occurrences: 32
 ---
-![Mike Long](http://www.wizards.com/sideboard/images/usnat04/fm1_1.jpg "Mike Long") Mike Long, one of the oldest and most famous Magic pros on the planet, had to qualify through California Regionals to make it to Nats this year. Since U.S. Nationals is always one of his best events, slogging through the necessary rounds to make it to the big event seemed an obvious choice to him. Gadiel Szleifer, on the other hand, is a fifteen-year-old pro from the Chicago area who finished in the money at New Orleans and Seattle, and is the producer of some mildly vitriolic tournament reports published on the Internet. Considering Long's charisma and Gadiel's reputation as a champion trash talker, it seemed like an obvious choice to kick off the Championship.
+![Mike Long](https://i.ormos.uk/5f/b1/5fb1abfd74c27f855d2fd14d11f45e7fa0615d1e30c1c60b9aa0d2d335039556.jpg "Mike Long") Mike Long, one of the oldest and most famous Magic pros on the planet, had to qualify through California Regionals to make it to Nats this year. Since U.S. Nationals is always one of his best events, slogging through the necessary rounds to make it to the big event seemed an obvious choice to him. Gadiel Szleifer, on the other hand, is a fifteen-year-old pro from the Chicago area who finished in the money at New Orleans and Seattle, and is the producer of some mildly vitriolic tournament reports published on the Internet. Considering Long's charisma and Gadiel's reputation as a champion trash talker, it seemed like an obvious choice to kick off the Championship.
 
 Mike had obviously never heard of Gadiel before and was a bit confused about the choice of covering this feature match, as this exchange took place while the players were shuffling.
 
@@ -115,7 +115,7 @@ The players were quiet as they shuffled up for the next game. Since Long seemed 
 
 Both players kept their hands for game 2. Long kicked things off by Oxidizing Gadiel's Vault of Whispers, and when the fifteen-year-old didn't have a second land on turn 2, he gave a small pump of the fist. Glimmervoid hit the board on turn 3 for Gadiel, along with a Disciple of the Vault and the lament, "Slice and Dice me."
 
-![Gadiel Szleifer](http://www.wizards.com/sideboard/images/usnat04/fm1_2.jpg "Gadiel Szleifer")
+![Gadiel Szleifer](https://i.ormos.uk/ec/7e/ec7e972394c6eb393771809526a1cd4749b96b046c9a4667181df524782d1a20.jpg "Gadiel Szleifer")
 
 A Damping Matrix for Long, and a Thoughtcast for Gadiel slowed things down a bit, as Long mostly played Darksteel Ingots, building up to Furnace Dragon mana plus affinity, while Gadiel tried to get enough pressure on the board to make any Dragons irrelevant. Another Thoughtcast refilled Gadiel's hands with seven cards including a Mana Leak. Arc-Slogger on Long's side stopped the 1/1 creatures from beating him down. Then back to back Bolts on Disciple and Myr Enforcer brought Gadiel's team down to a mere Arcbound Worker, as Mike paused for a moment before Bolting the Worker and Oxidizing a Seat of the Synod, giving him a four removal spell turn, decimating the Affinity player's board. 
 

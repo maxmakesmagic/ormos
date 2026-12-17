@@ -161,7 +161,7 @@ render_recovery:
 
 Sam Gomersall is fresh off of a Grand Prix victory in *Ravnica* Limited, but will freely admit to you that Constructed is not where his strengths lie. He's hoping that the last three weeks spent having fun (and testing) in the sun here in Hawaii will change his luck and result in a stellar finish. He's looking to his Zoo deck sporting maindeck Flames of the Blood Hand to do it for him.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm3_goodmangomersall.jpg"><br><i>Gomersall's Zoo faced off against Goodman's black-white Attrition</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ad/a0/ada00f4144e5f931e52ad29991935b18a14bc8031da9f9fe20102953ba81218d.jpg"><br><i>Gomersall's Zoo faced off against Goodman's black-white Attrition</i></td></tr></tbody></table>
 
 Sitting across from Sam is youthful Kyle Goodman, a player who has the exact opposite strengths of Mr. Gomersall. Kyle has never done particularly well in Limited, but can consistently be found lurking at the top of the standings at practically every event he attends. 
 

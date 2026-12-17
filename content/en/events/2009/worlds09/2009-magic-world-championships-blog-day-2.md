@@ -2407,7 +2407,7 @@ These are your undefeated decklists and players from the first day of competitio
 
     *by Gis Hoogendijk*
 
-![](http://www.wizards.com/sideboard/images/worlds06/Jaap.jpg)
+![](https://i.ormos.uk/24/8e/248e59d95c9fe8b71d1daca00ca86ae082269f3c745e5f45bc69d4be3e448199.jpg)
 
 Last year Jaap Brouwer [wrote a piece about me](/en/events/2008/worlds08/2008-worlds-feature-welcome-to-level-e) moving from active to Judge Emeritus status, so I guess now it’s my turn. The Dutch Vikings have officially retired.
 

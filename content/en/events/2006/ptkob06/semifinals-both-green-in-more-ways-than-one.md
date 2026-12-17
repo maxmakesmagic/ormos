@@ -76,7 +76,7 @@ render_recovery:
   - Call of the Herd
   occurrences: 33
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/SF_Perez_Merkel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bastien Perez and Jan-Moritz Merkel fight for the Finals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ef/7b/ef7b2ad54cc9c343a778fbe2062581d9b482dfde953d2a7ebdc7676956d47b2b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bastien Perez and Jan-Moritz Merkel fight for the Finals.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Welcome to Semifinal number two, which will feature two European teenagers playing decks with green in them (a much-derided color coming into the weekend) for a spot in the finals. Bastien Perez is sitting here after demolishing Kenji Tsumura and his white weenies in the quarters, mostly on the back of Tromp the Domains and Empty the Warrens. Jan-Moritz Merkel had to beat a Japanese superstar of his own to get here, taking down one-time Tsumura teammate Tomoharu Saito - an especially impressive feat for a player attending his very first Pro Tour. In fact, all of the stars in this Top 8 fell in the quarters, leaving the door wide open for one of these two to become **Magic**'s newest poster boy.
 
@@ -88,7 +88,7 @@ Perez 1 - Merkel 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/SF_Perez.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Perez cuts the sky.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fb/9a/fb9a026ff9036385366a8ac43d9b02d7212a7d4abb44fb0ccfb51f53707ef55a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Perez cuts the sky.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Merkel started a bit better in Game 2 than he did in Game 1, putting a face-up Coral Trickster into play on turn two and a morph on turn 3. Perez was doing alright himself, casting Gemhide Sliver and Wormwood Dryad, but Mystic Snake on a Thallid Germinator was a bit of a bother. Perez would go on to do nothing further this game and fell quickly under an *Onslaught* of men from Merkel.
 
@@ -98,7 +98,7 @@ Merkel mulliganed for Game 3 but still suspended an Errant Ephemeron on turn 2. 
 
 Perez 1 - Merkel 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/SF_Merkel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jan-Moritz always looks worried.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/06/8a/068a908f8aa00461ddb81525c0e0d7c3d6d720f729d9569960675038ec183845.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jan-Moritz always looks worried.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Perez sighed deeply when he was forced to mulligan his opening hand in Game 4, keeping the six-card hand but reacting as if it was lacking as well. To make matters worse, Merkel hit his curve on turns two, three, and four, putting Looter *il*-Kor, Prodigal Sorcerer, and Herd Gnarr into play. Perez wasn't without some action, playing Wormwood Dryad on turn 3 (Prodigal Sorceror got it a turn later), a Herd Gnarr of his own, and another rawdogged Empty the Warrens. Unfortunately, that was it for him, while Merkel pushed the peddle to the floor with Call of the Herd. Perez simply shrugged and extended his hand, congratulating Merkel on his trip to the finals.
 

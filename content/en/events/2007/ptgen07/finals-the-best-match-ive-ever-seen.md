@@ -96,7 +96,7 @@ render_recovery:
   - Shaper Parasite
   occurrences: 98
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptgen07/F_Hron_Osawa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Takuya Osawa vie for different but equally impressive achievements.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/46/b0/46b0b888a8ff8487bb2fe28c837e21bcca539e348e8567082afcae95d766cf6e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Mike Hron and Takuya Osawa vie for different but equally impressive achievements.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It has been 6 years and 7 days since an American won a Limited Pro Tour. It seems like it's been about 6 hours since a Japanese player won one, though Takuya Osawa was actually the last to do it back in Prague last season. Osawa has a chance to do it again here, while Mike Hron is looking to change American **Magic** fortunes and bring a new trophy home to the country that once dominated Limited events around the world. Even from an insider's perspective, the level of play in this Pro Tour has been some of the highest anyone can recall, especially at the end as players struggled to make the Sunday Draft. The Top 32 going into the final draft was practically a who's who of major players in the last two seasons, but Hron and Osawa managed to down all comers and are now the last two men standing. Hron, a 27 year-old American hailing from Madison, Wisconsin, is an old-timer who seems to win whenever he plays - but rarely plays. An excellent Limited player, he can usually be seen at Grand Prix in the Midwest and has a long association with Bob "The Great One" Maher. His last notable appearance was when his team finished second to :B at Grand Prix - Chicago 2004.
 
@@ -114,7 +114,7 @@ Osawa 1, Hron 0
 
 Hron had to mulligan - not the start he was looking for against a deck that Katsuhiro Mori called one of the best he had ever seen in this format, though you might have to be as good as Katsu to see that. Osawa's deck certainly looks amazing when it hits suspended monsters on turns one and two and gets to Phthisis a fattie to end the game, that's for certain. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/F_Hron.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron stays focused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4f/87/4f87fd52e10ad5ca0e00790fc767a27adf1b9e59e0ed0b2f19b048f5db4cc5f5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hron stays focused.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Hron opened Game 2 with Essence Warden and Ashcoat Bear, while Osawa took early damage from the animals before throwing one of his many morphs onto the table, and then suspended Corpulent Corpse a turn later, preferring to wait for the Zombie and keep his mana free on instead of playing it outright. Hron added another bear to his team and the game stalled, with Hron hoping to pick up enough fat in the coming turns to start whittling down Osawa's remaining 14 life. Wurmcalling with buyback created a 1/1 for Hron, while Osawa again flashed Drudge Reavers into play, making Hron's eventual task that much tougher - though with three colors of land in play and four creatures, Tromp the Domains was now becoming a legitimate concern. Osawa laid another morph and sent it into the red zone for 6 a turn later, while Hron cast Search for Tomorrows for his missing sixth land. An untap later, Tromp might have been the hoped-for play, but instead Hron played Citanul Woodreaders with kicker, digging further through his deck and adding another creature to the cause.
 
@@ -128,7 +128,7 @@ Osawa had to mulligan on the play, but Hron did the same last game and still won
 
 Double Vampiric Link on Ephemeron - one from each player, even - stopped the 4/4 from dealing useful damage, but it did still make a lifegain outlet for Osawa, so he kept sending it across. The game was essentially stable as Hron waited for Phthisis to fire off, trading Strangling Soot for Dunerider Outlaw, while Osawa's life total kept moving further out of reach in four-point chunks, and the realization hit the crowd that we could be here a while despite a fast pace of play. The black removal spell finally hit play, and Osawa aimed it at Essence Warden, trying to prevent Hron from sharing in his lifegain shenanigans. The plan worked, but Hron switched gears at that point, now creating a 5/5 with buyback (whee, Wurmcalling!) every turn while Osawa flipped up a Slipstream Serpent and braced for the eventual impact.
 
-![](https://www.wizards.com/sideboard/images/ptgen07/F_Game.jpg)
+![](https://i.ormos.uk/f1/76/f176d05b267a9d2e6b2b165978136bf73e33a1cd076d422cb903f6ed48a8ff21.jpg)
 
 Hron stayed flexible, though, playing Stonebrow of the hill people and Trespasser il-Vec on his next turn, and Osawa answered back with Corpulent Corpse, giving him an evasive creature that could actually deal damage. Stonebrow attacked to give Hron a positive move in the life totals for once, and then Hron suspended Greater Gargadon, giving every indication that he planned to win the long game. Melancholy on Hron's Trespasser tapped it to open the door for Osawa's Corpse beatings, but the Corpse only dropped Hron to 16 before Strangling Soot made sure that nonsense disappeared without another attack. Another turn, another draw gave Osawa another Errant Ephemeron, and another evasive creature that could not only deal damage, but would not die to another Strangling Soot. In short, the goofy-looking blue flyer was practically perfect in every respect. 
 
@@ -154,7 +154,7 @@ Hron thought a long time about options on his next turn, eventually pushing both
 
 The Force rumbled forward, up-rooting trees, dislodging rocks, and crushing dreams on its way as Osawa paused to consider his options. 10 life. Six toughness of creatures in Shaper Parasite and Corpulent Corpse. A 9/9 trampler barreling toward him. He finally put the Parasite in front of the Force and took 6, dropping to 4. This was a clear mistake that would be compounded in following turns. Apparently Osawa somehow misunderstood or forgot what Spectral Force actually reads. Because Takuya had a black permanent in play when Spectral Force attacked, it would get to untap on Hron's next turn. Takuya seemed to think that it only untapped every other turn no matter what, which was why:
 
-![](https://www.wizards.com/sideboard/images/ptgen07/F_Shake.jpg)
+![](https://i.ormos.uk/ed/3b/ed3b663ca6134d204ead35b07a1d71a7d9868ca3a7120009c7197077722beb9e.jpg)
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;      </td><td>1. He blocked with the <a>Shaper Parasite</a> on that turn (instead of the <a>Corpulent Corpse</a>).<br> 2. He attacked with his <a>Corpulent Corpse</a> on his own turn instead of leaving it back to block the <a>Spectral Force</a> along with his fresh <a>Viscerid Deepwalker</a>, which would drop him to 1 life instead of killing him.<br> 3. He died with three <a>Phthisis</a> in his hand and a land on top of his deck (it was flipped over after Osawa conceded). </td>&#10;    </tr>&#10;  </tbody></table>
 
@@ -164,4 +164,4 @@ Congratulations to Mike Hron, the Pro Tour - Geneva 2007 champion!
 
   
 
-![](https://www.wizards.com/sideboard/images/ptgen07/F_Trophy_Hron.jpg)
+![](https://i.ormos.uk/65/da/65dac9cddac436d754a5d9713e1dcddc5b89d3d5f80c962bba0e3e562926f56a.jpg)

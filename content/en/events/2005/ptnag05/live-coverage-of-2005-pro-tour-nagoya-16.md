@@ -223,7 +223,7 @@ render_recovery:
 
 Greek player Vasilis was playing in his third Pro Tour, although his previous best record was something along the lines of 2-3. He -- and Jeroen -- were 9-2 to this point. Although Jeroen's reputation precedes him (he has three Pro Tour Top 8s with a big check to show for one of them), he and Vasilis knew each other from the European tournament scene. Vasilis finished in the Top 8 of Grand Prix Brussels with Julian Nuijten, Kai Budde, and winner Tobias Henke.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fm12.jpg"><br><i>Vasilis Fatouros is the sole Greek player at PT Nagoya.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e0/60/e060b4001623350a88b357ad2fe6592de5b24b31563c2c784846300cbcb62013.jpg"><br><i>Vasilis Fatouros is the sole Greek player at PT Nagoya.</i></td></tr></tbody></table>
 
 As these two players sat down to determine the winner of their draft table, they compared opponents from the draft. "I don't know," strained Remie. "I played two guys I never heard of."
 
@@ -249,7 +249,7 @@ Remie 1, Fatouros 0
 
 Vasilis kept his hand for Game 2 while Jeroen shipped back an assortment of white cards that were accompanied by Forests. He peeked at the top of his deck and grimaced at the Plains that was taunting him with a lost opportunity at back-to-back turn-four Nagaos. He kept his next six and the game got underway. 
 
-<figure class="card-frame"><a><img alt="Nagao bound by honor" src="http://www.wizards.com/global/images/magic/general/Nagao_bound_by_honor.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Nagao bound by honor" src="https://i.ormos.uk/01/25/0125ae007ce703458c281b163a88ebafbfe7e40939d303a503bb6bb230558b5b.jpg"></a></figure>
 
 The game looked to be in Jeroen's control as the two players traded soft blows. Jeroen seemed to be in great shape when he attempted to Reciprocate a Soratami Mirror-Guard only to have his spell countered with Thoughtbind. Vasilis did not have much to add to his board by the middle turns but when he cast a turn six Kodama's Reach, Jeroen began to slump in his chair. Sure enough, the Greek player finished him off with Strength of Cedars a turn later.
 

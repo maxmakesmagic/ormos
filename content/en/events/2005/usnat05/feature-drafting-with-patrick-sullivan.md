@@ -100,7 +100,7 @@ render_recovery:
   - Yamabushi's Storm
   occurrences: 74
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/d_row.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sullivan, Fabiano and Krempels formed a formidable draft wall.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d9/cb/d9cbd45f024b7b16d798be06f8f7869ea2f251dd3ce055b36593636d68a3e73a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sullivan, Fabiano and Krempels formed a formidable draft wall.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Could you take this pod, Sam?" I asked English National Team Member and pseudo-American Sam Gomersall, who was once again allowed entry into our fine country, though they appear to have stolen his luggage as a tariff. 
 
@@ -112,7 +112,7 @@ Patrick Sullivan confessed coming into the draft that he knew he was going to be
 
 Kami of Fire's Roar, Kami of the Hunt, Brutal Deceiver, Gibbering Kami, and Reciprocate, were there for the next pack, and Pat chose the Red Kami. Cruel Deceiver was picked out of pack 4 when again there was very little in his colors to entice, including a lack of good green cards this time. Pack 5 delivered a Feral Deceiver, a card that has gone down in value in the last two packs, but still a welcome pick in the absence of anything else reasonable. Ember-Fist Zubera, another Tribe Elder, and Brothers Yamazaki were the options for pack 6, giving Sullivan a second mana snake. Brutal Deceiver in pack 7, nada out of Pack 8, and Gale Force from pack 9 rounded out the notable cards from *Champions of Kamigawa*.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/d_hall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Hall, center, was last year's Limited champ at U.S. Nats.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/78/99/78996e50dcb08a72e8ed075d3773d2f632daf13e042ed56bab9ba0ef1058c6f0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mike Hall, center, was last year's Limited champ at U.S. Nats.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In front of Sullivan, Michael Patnik was firmly entrenched in blue/black, though he flirted with some white cards like Kitsune Blademaster early in the draft. Fabiano was in black-green after pack 1, meaning it would be a mistake for Sullivan to move into black, but the other colors were at least somewhat open.
 
@@ -120,7 +120,7 @@ Final Judgment was delivered unto Patrick's hands in *Betrayers*, but the former
 
 Child of Thorns made for an underwhelming second pick out of the pack, and Pack 3 gave Patrick a tough choice between Cunning Bandit, Patron of the Akki and Bob Gnarly, with the Akki Patron ending up as the clear pick. Scaled Hulk fit the plan for pack 4 over Sakura-Tribe Springcaller, with Moonlit Strider and Ninja of the Deep Hours still available. Frost Ogre was an easy choice from pack 5 before Matsu-Tribe Sniper, Frostling, and Sosuke's Summons appeared in pack 6 and Sullivan made a surprise choice, grabbing the Frostling and shipping the Sniper along. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/d_sullivan2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pat Sullivan benefited from three Barrel-Down Sokenzans in pack 3.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c9/8c/c98cd917cfd49621596fc729066e4c46b32d4217a263902b020505a9e9b48abe.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pat Sullivan benefited from three Barrel-Down Sokenzans in pack 3.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 He shook his head sternly at a very late Split-Tail Miko in the next pack, perhaps ruing the choice not to dip into white with the gift of Final Judgment, but it was too late now, as Sullivan added another Ogre and a First Volley to his stack out of *Betrayers*.
 

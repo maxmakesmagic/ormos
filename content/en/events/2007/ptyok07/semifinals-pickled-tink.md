@@ -86,7 +86,7 @@ Despite the large stakes, just two wins away from Pro Tour victory, the friends 
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Mitamura_Saito.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito and Kazuya Mitamura, friends and now rivals for the Finals, head into their match happy and relaxed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/60/db/60db0e25ba6e96d79bc9fa30ea0c0843941f817a3bfc6366eedb57ddd115379a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito and Kazuya Mitamura, friends and now rivals for the Finals, head into their match happy and relaxed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Saito kicked off the series with Magus of the Scroll and Sulfur Elemental. Mitamura tried to defend with a morph, but it was Fiery Tempered away. That seemed like a fine time for Mitamura to play Damnation, tapping out to wipe the board clean. Saito used his window to play Timbermare, who axed his opponent what it was like to be minus 5 life. The second Timbermare tried something similar but fell to Cancel. The *third* one did hit, and suddenly Mitamura was sitting on 4. Damnation again came to clear the board. Saito merely drew his card and tapped six mana-one for Assault, three for Stormbind, and the final two for dealing the final 2. A brutal start from Tomoharu.
 
@@ -104,7 +104,7 @@ Saito 1, Mitamura 1
 
 Tomoharu quickly kept, while Kazuya had more difficulty with his. Finally, Mitamura decided he couldn't keep and tried again with six. That hand was much easier: an automatic mulligan. At five new cards, Kazuya still looked uncomfortable but, in a display of faith, slammed his hand onto the table and kept.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Saito.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito and his little red men.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e3/65/e365d9612fe90a52ca6c010b20b921102496befdfca277edfd5af17f82494f7b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tomoharu Saito and his little red men.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Saito led first with Mogg War Marshal. With a laugh, Mitamura declared "Squire play!" and summoned a face-up Willbender. A suspended Rift Bolt tried to kill the perfect War Marshal stopper but was thwarted by a Cancel. Stymied, Saito merely summoned another War Marshal and passed the turn. Saito soon got down a creature with bite, Sulfur Elemental, and dealt some damage. Strangling Soot took it down soon after, while Mitamura's facedown Willbender took a Rift Bolt. Mitamura's second morph did stick, scarily representing another Shapeshifter / Willbender. Still unable to get past the 1/2 and 2/2, Saito merely played a pair of Blood Knights.
 
@@ -136,7 +136,7 @@ Saito 2, Mitamura 2
 
 After four kinetic games, the players had one more chance to prove that they deserved to make the Finals. Saito started well here, with a War Marshal and a Soot-eating token. A suspended Rift Bolt frustrated Mitamura from laying a morph, leading him instead to take 3 to the face. The War Marshal continued to hit until Mitamura got six mana, when he again played a face up Brine Elemental. Does Mitamura-san know that creature has morph?
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Mitamura.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kazuya Mitamura wants _that_ one.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/77/e8/77e866189ff903783809b39820d757382e61f5ab1f5817fcb141710a03efa426.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Kazuya Mitamura wants _that_ one.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tomoharu had a tapped-out opponent. What to do with him? Stormbind with two mana open was the answer. In came the 5/4, which transformed War Marshal to its alternate form. Post-combat, Mitamura played and immediately flipped a Vesuvan Shapeshifter, locking away Saito's untap step. Tomoharu drew and considered for a number of minutes, earning a verbal prod from the table judge. Finally, Tomoharu Saito laid his land and used Assault plus Stormbind to destroy the copied Brine Elemental. 
 

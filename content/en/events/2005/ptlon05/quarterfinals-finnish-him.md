@@ -435,7 +435,7 @@ Before the match started, Tomi Walamies shared his memories of previous encounte
 
 "The first time I ever played Antti Malin was at Friday Night Magic in 1998, where I was beating him pretty badly with my Draw, Go deck," recollected Walamies. "The next day I played in a prerelease and lost in the first round because my deck was terrible. I even threw the deck in the trash, it was so bad. I told the Tournament Organizer to drop me from the tournament, but he thought I was kidding. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/qf_walamies.jpg"><br><i>Tomi Walamies was back under the spotlights after a long absence.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/16/3c160a23d1a7790beaad7c2ebde19835ca592769ef0c5c854ed7c0ad0d928418.jpg"><br><i>Tomi Walamies was back under the spotlights after a long absence.</i></td></tr></tbody></table>
 
 "So the pairings go up for the next round and I see that my name is still up there and I have to play Antti. I didn't have my deck anymore, so figured I'd have some fun with him and grabbed my Draw, Go deck out of my bag to play. I sat down across from him and the first thing out of his mouth was, 'At least I won't have to see you cast Impulse this match.' Turn two passes and I have two Islands on the table with my 60-card deck. At the end of Antti's turn, I cast Impulse… you should have seen his face. He had no idea what was going on."
 
@@ -459,7 +459,7 @@ Keiga, the Tide Star provided exactly that and Malin was briefly stymied as he t
 
 Tomi cast Haru-Onna on his next turn and began to pull away, drawing and casting Stampeding Serow as well. Rend Spirit got rid of the Onna, meaning the Serow was on strict blocker duty until Tomi could find another Green creature. The Slave kept dropping Malin's life total by three a pop and Tomi added a Mistblade Shinobi as well, making the score 5-1 in favor of Antti when he finally drew his first Plains of the game, casting Araba Mothrider to give him the win on the next turn. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/qf_malin.jpg"><br><i>Malin opened up to an early lead on Walamies.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5a/10/5a10e5f9d484be6f61fca58fe7c102de2d7eb6ff40beee03b89e51f6b6baefe4.jpg"><br><i>Malin opened up to an early lead on Walamies.</i></td></tr></tbody></table>
 
 "Veil of Secrecy," said Tomi, targeting his ninja. "That's nasty," Malin admitted, seeing his hope of killing Tomi slowly slip away. He blocked with the Mothrider, losing it to the slave, but his face totally fell when Tomi recast the Serow and revealed that he's finally drawn another green creature to go with it - a Sakura-Tribe Scout. Malin wasn't out of tricks himself though, blocking the Slave with his Mothrider, using Mending Hands to prevent four damage, and then Blessing of Leeches to block and regenerate his flyer, dropping to one life during his upkeep and then killing Walamies on the counterattack.
 
@@ -507,7 +507,7 @@ Malin 2, Walamies 1
 
 Tomi again chose to play, keeping his hand and starting off with a Hankyu followed by Elder Pine of Jukai, while Malin went beatdown with a Raving Oni-Slave. Rend Spirit whacked the Elder Pine before it became active, so Tomi dropped a Dripping Tongue and Kaijin of the Vanishing Touch. Malin pondered his options on turn four before casting Cage of Hands on the Kaijin and getting wrecked on the return attack from Mistblade Shinobi, which quickly gained a Shuriken as well. Torii Watchward made another appearance in the match on Malin's side of the board but was kept at bay by the thought of losing it to a weenie, even after Malin played Moonlit Strider to stand beside it. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/qf_malin_walamies.jpg"><br><i>The 'rivalry' between these two dates back to 1998.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/df/28/df28bde509281c3fde072445049c760b9859398478d52bcc4ca0efd2c6ae1816.jpg"><br><i>The 'rivalry' between these two dates back to 1998.</i></td></tr></tbody></table>
 
 "Hankyu's broken," Malin observed, noting just how good the bow can be when the game devolves into a stall. Horobi's Whisper killed Tomi's ninja, taking Shuriken offline, and the Strider stepped in to save Malin's Watchward from Hankyu. Malin's next attack dropped Tomi to 8 before he finally drew his seventh land to cast Vine Kami causing Malin to return Cage of Hands to his hand. Antti again sent with his team and Walamies was forced to block the Slave with his Kaijin, chump the Watchward, and take three from Nezumi Ronin, making the life totals 5-6 in favor of Malin post-combat.
 

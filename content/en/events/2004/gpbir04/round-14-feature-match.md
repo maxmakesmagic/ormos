@@ -96,7 +96,7 @@ render_recovery:
   - Neurok Prodigy
   occurrences: 90
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm17_1.jpg) Stefan is no stranger to GP success, having won GP Prague last year. Kai of course needs no introduction, the "German Juggernaut" looking to add another GP top eight to his long, long resume.
+![](https://i.ormos.uk/ad/47/ad479bd8c243e5efa6e92f9eefd83a0c6704346a2b01a38ab961cceedc9fb898.jpg) Stefan is no stranger to GP success, having won GP Prague last year. Kai of course needs no introduction, the "German Juggernaut" looking to add another GP top eight to his long, long resume.
 
 The players chatted in German as they shuffled up, and we're quickly underway at quite a pace!
 
@@ -150,7 +150,7 @@ Kai drew a card from his Serum Tank, laid another artifact land, and cycled a Ne
 
 The life scores stood at Stefan 17, Kai 10. A huge crowd had gathered to watch the match.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm17_2.jpg)
+![](https://i.ormos.uk/64/c3/64c35edd1ced52808c590093063b8d4295116bf209da72d6d48b64416bb8a8d3.jpg)
 
 Stefan sent in the Skyhunter Patrol, and Kai double-blocked. Kai shot Stefan before his Spire Golem died to the first strike damage, and Awe Strike saved the Patrol from the Hoverguard. Stefan made a Neurok Prodigy and passed.
 

@@ -735,7 +735,7 @@ render_recovery:
 ---
 ### Bob Maher vs. Steven Wolfman
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm12_1.jpg)
+![](https://i.ormos.uk/40/69/4069c3b6f6d2e985248f2731f918cb5af69795e039f188eb519e92109f105d52.jpg)
 
 Neither player was terribly happy about their deck. Bob had tried to force black-red in the first pack by taking a Pyrite Spellbomb over cards like Fangren Hunter and Soul Nova. He was confident that the player to his right was in red-white and cutting it off hard. After a couple of picks he caught on and switched to a blue-white deck that was splashing red for a Spikeshot Goblin.
 
@@ -783,7 +783,7 @@ His team untapped and when Bob declared his attack step--without bothering to eq
 
 After the match Bob and Steve discussed Game 2 and Bob realized that the Fangren Hunter that was in play was from the second pack that he opened. "I should have recognized that the stamp was from my pack it would have made my decisions much easier--I was worried that you had the Soul Nova. I should have known that you didn't. I don't know if I would have played it differently but Soul Nova wouldn't have been a concern."
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm12_2.jpg)
+![](https://i.ormos.uk/3f/3c/3f3c5535af72721f3a96c7e2f75b1c06b368b8f97bcd9e34d491cadb0068fc44.jpg)
 
 When asked about whether or not he was able to glean anything from the Pro Tour and Grand Prix stamps on cards he nodded. "It is relevant about once a draft. I worked over Jamie Parke with it in the last draft."  
  Apparently Jamie had a Spikeshot in play and cast a Bonesplitter with the same draft stamp. Bob was able to determine from Jamie that the Spikeshot was a first pick and thus he knew that the Bonesplitter was as well. Jamie tried to pretend it was passed to him but Bob knew both of Jamie's first picks. 

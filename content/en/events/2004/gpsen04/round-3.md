@@ -77,7 +77,7 @@ render_recovery:
   - Test of Faith
   occurrences: 21
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r3fm1_1.jpg) Elegance versus thuggery? Perhaps. Tsuyoshi Fujita always looks dapper, elegant and refined in his scarf, while Masayuki Higashino looks more like the kind of guy who would start a fight with you in a bar if you so much as looked at him the wrong way. And win. Appearances aside, Fujita and Higashino have been friends since before they started playing Magic, and are on the same playtest team. Both are true veterans of the game, and Higashino even won the first Grand Prix Sendai, back in 1999.
+![](https://i.ormos.uk/eb/04/eb04fe48103967cd37312f15ce9f789803cb7dc65babf7899a8ea381c6ea8a87.jpg) Elegance versus thuggery? Perhaps. Tsuyoshi Fujita always looks dapper, elegant and refined in his scarf, while Masayuki Higashino looks more like the kind of guy who would start a fight with you in a bar if you so much as looked at him the wrong way. And win. Appearances aside, Fujita and Higashino have been friends since before they started playing Magic, and are on the same playtest team. Both are true veterans of the game, and Higashino even won the first Grand Prix Sendai, back in 1999.
 
 ### Game 1
 
@@ -89,7 +89,7 @@ Fujita- 0 Higashino- 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r3fm1_2.jpg)
+![](https://i.ormos.uk/93/c0/93c07609e951811b8f30ad66f609a39c0b1a187db574eaf229dbcede0faa5c49.jpg)
 
 Fujita mulliganed his opening hand, and didn't fare too well with the hand he got back as he missed his third land drop. Higashino had no problems, playing a Myr and a third turn Razor Golem. Fujita tried to keep pace with Echoing Ruin to take out the 3/4 creature, but mana screw when playing first is hard to overcome in limited. Higashino played two Ghosts, Nim Replica and Vulshok Morningstar, while Fujita found a third mana source in a Talisman, and a turn later was able to summon Spikeshot Goblin. Higashino played a Den-Guard, and Fujita drew and played a land, but was far behind. His Spikeshot went into combat and came out bigger and stronger thanks to Test of Faith, but any hopes of a comeback were dashed by Mindslaver.
 

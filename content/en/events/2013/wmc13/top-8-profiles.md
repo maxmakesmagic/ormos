@@ -70,7 +70,7 @@ render_recovery: []
 ---
 ### Iceland
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/Iceland.jpg)
+![](https://i.ormos.uk/b4/d4/b4d4f65063b5c6556f2e727cc42eb93001093b06deb7781b2dbd2b0641a25582.jpg)
 
 *Iceland National Team* 
 
@@ -186,7 +186,7 @@ Call them the giant-killers. Despite only having twelve lifetime Pro Points betw
 
 ### Czech Republic
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/CzechRepublic.jpg)
+![](https://i.ormos.uk/35/46/354685fc19b0e9f272d79bfb8da1312e3857e86e560b8944d5150eb02b2b5c00.jpg)
 
 *Czech Republic National Team* 
 
@@ -302,7 +302,7 @@ Captain Stanislav Cifka may have missed the Top 4 in the 2013 **Magic** World Ch
 
 ### France
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/France.jpg)
+![](https://i.ormos.uk/1d/42/1d421baa3556a615cb149efcabc5cca028ea05f5b95214ccf2bf5e490c02654c.jpg)
 
 *French National Team* 
 
@@ -418,7 +418,7 @@ When you're captained by a Hall of Famer, you have to be a favorite to reach Sun
 
 ### Austria
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/Austria.jpg)
+![](https://i.ormos.uk/1e/3e/1e3e7956c9d741ef40a10502448db0ea5addfb7ba4057b2e4cc1b565ca659ad1.jpg)
 
 *Austrian National Team* 
 
@@ -534,7 +534,7 @@ Another team for whom anything less than Top 8 would be a disappointment, Austri
 
 ### Estonia
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/Estonia.jpg)
+![](https://i.ormos.uk/1e/a2/1ea2e8d1a66216db957ede3da649962ad1f4769ca849e45ef6fbfe48ef9e5047.jpg)
 
 *Estonian National Team* 
 
@@ -649,7 +649,7 @@ Revelation for six (Blue-White-Red in Standard).
 
 ### Hungary
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/Hungary.jpg)
+![](https://i.ormos.uk/2f/7f/2f7f6c483c34f4762995aeb0557c48e8f6976c0c8fe7456991983119e4f75494.jpg)
 
 *Hungarian National Team* 
 
@@ -765,7 +765,7 @@ Featuring two of the more experienced members in the field, Hungary had a lot to
 
 ### New Zealand
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/NewZealand.jpg)
+![](https://i.ormos.uk/0c/22/0c223acb8c37b7f2199dde760c9d72dca69a05c2f99137faa796e664f76758e0.jpg)
 
 *New Zealand National Team* 
 
@@ -881,7 +881,7 @@ Led by Grand Prix Auckland champion Walker Macmurdo, all four members of the New
 
 ### Belgium
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/teams/Belgium.jpg)
+![](https://i.ormos.uk/45/1b/451b21e773b5a1591eced04809833d8666348313d0095f37abd9275d962ea44e.jpg)
 
 *Team Belgium* 
 

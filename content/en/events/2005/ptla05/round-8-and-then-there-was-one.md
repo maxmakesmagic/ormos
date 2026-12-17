@@ -347,7 +347,7 @@ Craig Jones sat down speaking of the English curse. That is, how the English hav
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm8_levyjones.jpg"><br><i>An undefeated Day One was on the line.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/15/96/159680d912753d43e0ce563fabb97d89877be7abcbfc8bc13266c8af01012020.jpg"><br><i>An undefeated Day One was on the line.</i></td></tr></tbody></table>
 
 Levy began with a Swamp and Duress. Jones revealed Life from the Loam, Deep Analysis, Darkblast, Chrome Mox, Golgari Grave-Troll, Wild Mongrel and Polluted Delta. The Delta was Jones' only land, so Levy predictably took the Mox. 
 
@@ -381,7 +381,7 @@ Jones 1, Levy 0
 
 Levy played a turn-one Overgrown Tomb and a Birds of Paradise and followed it with a turn-two Hypnotic Specter. Jones wasn't off to nearly as speedy of a start and only played a turn-two Wild Mongrel.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm8_levy.jpg"><br><i>Levy went on the offensive with Hypnotic Specters</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/10/15/1015b6edac1cb05d23c7921e0a337027d503691bee0965237457c2e4c77258a7.jpg"><br><i>Levy went on the offensive with Hypnotic Specters</i></td></tr></tbody></table>
 
 Levy swung in with the Specter and plucked a Tog from Jones' hand. Levy brought out a second Specter to punish Jones. Jones hit back with a Wild Mongrel and played a Pernicious Deed. 
 
@@ -395,7 +395,7 @@ Jones 1, Levy 1
 
 Jones began with a dual and a Darkblast for Levy's first-turn Birds of Paradise. Jones went on the early offensive with a second-turn Wild Mongrel. I could see Levy's hand and it would have been much better on the play. Levy needed to make up his mind.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm8_jones.jpg"><br><i>Why is this man smiling? He might just be undefeated.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/58/2a/582a6609e3c472caf4925cba737f66d7c46f7585f5a087654378a610b915ed31.jpg"><br><i>Why is this man smiling? He might just be undefeated.</i></td></tr></tbody></table>
 
 His hand was Hypnotic Specter, Chrome Mox, Withered Wretch, Smother, Duress, Swamp and Windswept Heath and his board a Forest.
 

@@ -76,7 +76,7 @@ archive_source:
   sha256: 6db1cad0c0cdac5d259a2d3793ef1fbc4baf8de93279e7fefaf93e3bfbc2bd79
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf4)
 
   
 [Craig Wescoe  
@@ -91,7 +91,7 @@ Junya Iyanaga
 Conley Woods  
 (Tempered Steel) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
 
   
 [Richard Bland  
@@ -106,7 +106,7 @@ For the semifinals, Conley Woods, who had yet to lose a match at this World Cham
 
 Iyanaga already had an amazing tournament. In addition to making the Top 4 of the World Championships, he had been playing in the *Magic Online* Championship (username SEVERUS), meaning that every day after playing six rounds in the main event, he'd have three or four more to play.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/sf_iyanaga_vs_woods.jpg)
+![](https://i.ormos.uk/24/8b/248b596a504e681c6a29ddbb3017c5f44859ad843469258b4046e80bbcff0433.jpg)
 
 *Facing his toughest match of the Top 8, Junya Iyanaga and his Wolf Run Ramp deck, Conley Woods is fighting to not only keep Channel Fireball represented, but also to preserve his winning record in the tournament.* 
 
@@ -124,7 +124,7 @@ Iyanaga contented himself to get in for one point of poison using his [Inkmoth N
 
 All Conley had now was his [Etched Champion](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion), a [Mox Opal](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Opal), and some lands. He had just a single card in hand, and sat with his arms crossed as he watched Iyanaga resolve a [Green Sun's Zenith](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) for [Primeval Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), which in turn got another [Kessig Wolf Run](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) and Iyanaga's last copy of Inmoth Nexus.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/sf_woods2.jpg)
+![](https://i.ormos.uk/dd/7f/dd7fb78f820e1d67e6af3bd3bc8f227a4882827b4ba3e4fb478b54ac59bae354.jpg)
 
 *You wouldn't be happy either if your opponent got their second [Primeval Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) into play for the game.* 
 
@@ -158,7 +158,7 @@ Iyanaga had some ramping in a [Sphere of the Suns](https://web.archive.org/web/2
 
 With just one artifact in play, Woods' [Etched Champion](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Champion) was open to being killed off by Iyanaga, and killed off it was, with a [Viridian Corrupter](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Corrupter) fetched out by [Green Sun's Zenith](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith). Woods had a [Memnite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) to follow up with, but this was soon killed off by [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/sf_iyanaga2.jpg)
+![](https://i.ormos.uk/63/14/6314bbaf0e46e16c785bed52efb509471bf9a87db608433facf7eab1617897a3.jpg)
 
 *Junya Iyanaga makes quick work of his opponent's creatures.* 
 
@@ -180,7 +180,7 @@ After all that, he began with a [Vault Skirge](https://web.archive.org/web/20111
 
 Woods looked to rebuild with [Shrine of Loyal Legions](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Loyal+Legions), and that [Memnite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite), but [Thrun, the Last Troll](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrun%2C+the+Last+Troll) and [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) were not about to give him long to get something going. He cracked the [Shrine of Loyal Legions](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Loyal+Legions) to make some token blockers, but when a second [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) came along there was nothing he could do. Woods extended his hand, gracious in defeat. That second [Inferno Titan](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) had got him.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/sf_outcome.jpg)
+![](https://i.ormos.uk/38/19/3819bbc8a9c108037f5663e4a6c252b17a61ca280a994e25e9cd40c7b46cf521.jpg)
 
 *Iyanaga takes down the man who couldn't be defeated this weekend, Conley Woods, in order to advance to the finals!* 
 

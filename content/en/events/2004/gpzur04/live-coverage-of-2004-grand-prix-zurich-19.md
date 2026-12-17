@@ -72,7 +72,7 @@ render_recovery:
   - Condescend
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm5_1.jpg) This is it. The big one. A full day of Magic, well seven rounds so far, just to earn the right to play this last match. Winner makes day two, loser gets to wander around the tournament site looking for money draft partners for tomorrow.
+![](https://i.ormos.uk/b7/a0/b7a007f156c81e4be8cc462288db5a5b6987480f80e6d4ac0eed39b32b45de78.jpg) This is it. The big one. A full day of Magic, well seven rounds so far, just to earn the right to play this last match. Winner makes day two, loser gets to wander around the tournament site looking for money draft partners for tomorrow.
 
 ### Game 1
 
@@ -107,7 +107,7 @@ With his graveyard piling up Reinhard Blech cycled through his deck like a madma
 
 The French hardly blinked. He took another hit from the first Qumulox down to nine and Pulsed Blech to ten. Then he stopped. And thought about it. And decided to tap out to Pulse again.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm5_2.jpg)
+![](https://i.ormos.uk/65/93/659354d6418c8743c34ac1246af67af8c14f09a147150faa4baec06374e06b8d.jpg)
 
 Blech showed him Condescend. Peset untapped and drew. With Day Two on the line they looked at each other with their best poker faces. Thoren brought Blech down to eight.
 

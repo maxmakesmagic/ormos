@@ -69,7 +69,7 @@ render_recovery:
   - One Dozen Eyes
   occurrences: 13
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r3fm1_1.jpg) Both of these players from Sweden are easily among the world's best. Osterberg has had a huge breakout season, making the finals of Pro Tour Boston before winning it all at Pro Tour New Orleans. He's currently the leader in the Player of the Year race, fourteen points ahead of Nicolai Herzog who is trailing him in second. His opponent Jonsson added another big finish to his resume with a third Top 8 appearance at Amsterdam in January. Both are playing the same deck this weekend, although they have different sideboards.
+![](https://i.ormos.uk/c1/b4/c1b47792430a7b1ef8c0853c6efe3a91f4ea9133e5c96fb494b10c2f60c639d9.jpg) Both of these players from Sweden are easily among the world's best. Osterberg has had a huge breakout season, making the finals of Pro Tour Boston before winning it all at Pro Tour New Orleans. He's currently the leader in the Player of the Year race, fourteen points ahead of Nicolai Herzog who is trailing him in second. His opponent Jonsson added another big finish to his resume with a third Top 8 appearance at Amsterdam in January. Both are playing the same deck this weekend, although they have different sideboards.
 
 ### Game 1
 
@@ -79,7 +79,7 @@ Osterberg- 1 Jonsson- 0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r3fm1_2.jpg)
+![](https://i.ormos.uk/09/67/096759dfa9d229be1115fddfecc3690575d5c4fa25c9ebefb35786ce7853a94f.jpg)
 
 Both players exchanged Talismans and Detonates, and summoned their own Simulacrums. They traded in combat, and Jonsson played another. Once again, Osterberg had Furnace Dragon, but this time Jonsson had one of his own. Osterberg had the Terror to kill it, however, and an attack and a Fireball brought Jonsson down to four. A Fireball came from the other side of the table to kill the Dragon and keep Jonsson alive, but Osterberg put another lethal threat on the table by making a 5/5 creature with One Dozen Eyes. Jonsson stopped the attack with Arc-Slogger, but it didn't matter as Osterberg played his own Slogger and had two mana open to deal exactly four damage and win.
 

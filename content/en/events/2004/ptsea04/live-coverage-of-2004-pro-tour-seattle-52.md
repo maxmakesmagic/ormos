@@ -76,7 +76,7 @@ render_recovery:
   - Leonin Squire
   occurrences: 26
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/dr6_1.jpg) As I sat down to cover this draft, I asked Gary Wise to verify his team name for me. He concentrated for a moment, then listed off the entire team name. After a pause he got a big smile and threw his hands into the air in triumph. "I got it! That's the first time I got it!" His teammates smiled proudly at the accomplishment.
+![](https://i.ormos.uk/eb/5d/eb5d1437d854c710cc40cbf31f9dcac0a8fd296d3c52480a4696e9ce37cf3a60.jpg) As I sat down to cover this draft, I asked Gary Wise to verify his team name for me. He concentrated for a moment, then listed off the entire team name. After a pause he got a big smile and threw his hands into the air in triumph. "I got it! That's the first time I got it!" His teammates smiled proudly at the accomplishment.
 
 Joining Gary for this event are former U.S. champ Eugene Harvey and former Car Acrobat Team member Andrew Cuneo. Though all three players have strong resumes, it's the Wise one who is going for the record this weekend: first player to make four Sundays in Team Limited. 
 
@@ -100,7 +100,7 @@ Asked how they thought the overall match would turn out, nobody had a prediction
 
 I asked Cuneo what he thought, to which he responded, "Why are you asking me? I don't even know what colors my opponent is playing."
 
-![](https://www.wizards.com/sideboard/images/ptsea04/dr6_2.jpg)
+![](https://i.ormos.uk/51/2f/512fe6c79f2f33b2127dc77c3a4bdc573297656e4411fc57058c01a4951704c1.jpg)
 
 Moving over to the Japanese players during their deck building, it was clear all three were happy. Ikeda's blue/black did indeed have a number of nasty tricks, but also looked like it might have the needed muscle to convert all that card advantage into game advantage, including a Blasting Station that he was able to scoop up surprisingly late. Jin, who was paired up against Wise, had a great red/white deck featuring an outstanding aggressive curve as well as the dreaded Summoner's Bauble/Leonin Squire combo. 
 

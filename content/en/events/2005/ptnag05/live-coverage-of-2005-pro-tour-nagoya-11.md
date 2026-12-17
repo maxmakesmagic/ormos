@@ -79,7 +79,7 @@ render_recovery:
 ---
 The feature match area could hardly contain the star power for this matchup. Both Osyp Lebedowicz and Masahiro Kuroda sport one Block Constructed Pro Tour title to their names, plus each has a Grand Prix title and a host of other accolades tacked on to their resumes. In addition to the accomplishments, both men are among the more likeable and photogenic **Magic** players their country have to offer. The interesting twist here is that neither player is considered a particularly strong Limited player in terms of Pro Tour results achieved, but that hasn't stopped them from locking up spots in Day 2 with equivalent 5-1 records.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/fm7.jpg"></div><div><i>Masahiro Kuroda won the last Pro Tour in Japan.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/89/05/89051c95422d675be793bbe983203c781655e6bfb6f265769558c0de491c658e.jpg"></div><div><i>Masahiro Kuroda won the last Pro Tour in Japan.</i></div></td></tr></tbody></table>
 
 ### Game 1
 

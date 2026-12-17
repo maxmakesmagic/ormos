@@ -75,7 +75,7 @@ render_recovery:
   - Glimmervoid
   occurrences: 24
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm3_1.jpg) This is what you get when you have a Grand Prix in your country: the best of the Europe beats a path to your doorstep to crush you round after round. Keim is hoping to stop former French National champion from stamping his passport for day two in this round.
+![](https://i.ormos.uk/a9/6f/a96f37b3f588147de1a0b301865d9e0fe9d6651bda0f0b92ec3748dc0ff3506d.jpg) This is what you get when you have a Grand Prix in your country: the best of the Europe beats a path to your doorstep to crush you round after round. Keim is hoping to stop former French National champion from stamping his passport for day two in this round.
 
 ### Game 1
 
@@ -104,7 +104,7 @@ Again Lauriol played turn two Chosen, turn three Tel-Jilad Justice and Oxidize. 
 
 Lauriol deck was built to blow up artifacts and without the initial push Keim had to pull some clever tricks to even the game. He played Somber Hoverguard.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm3_2.jpg)
+![](https://i.ormos.uk/b7/63/b763ab4d44b5cf9412b3d7c52374111bb80e7f5f8e2b9ae97f93405840d49c8d.jpg)
 
 The French tapped out to play Molder Slug and the young Swiss smiled. He lost his Darksteel Citadel and had to play another one to keep Glimmervoid around. The Hoverguard did its best to keep the race close but Lauriol was in a rush. A second Eternal Witness gave him Tel-Jilad Justice again.
 

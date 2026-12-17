@@ -423,7 +423,7 @@ render_recovery:
 ---
 * * *
 
-![Masashi Ooiso](http://wizards.com/sideboard/images/ptsd04/fm4_1.jpg)
+![Masashi Ooiso](https://i.ormos.uk/6f/46/6f469031f49ba7772cc88ed6011cd243823572ec5258ebd45954330780ea0ee7.jpg)
 
 In just a short period of time Masashi Ooiso has burst upon the competitive Magic scene, playing his way to two Pro Tour Top 8's. As last season's Rookie of the Year, he received a title to go along with his accomplishments, but don't let that fool you into thinking Ooiso is "potential". He's the real deal, and is sure to be a force on the Pro Tour for years to come. His opponent this round, Ben Rubin, is probably the youngest veteran in the game. Placing in two Pro Tour finals as a young teenager, he went on to win two Masters events. He seems to be less enthusiastic about Magic these days, but still manages to do well, particularly in Grand Prix events. He hasn't been on the Sunday stage of a Pro Tour in a while however, and is looking to return this weekend.
 
@@ -437,7 +437,7 @@ Oiso- 1 Rubin- 0
 
 ### Game 2
 
-![Ben Rubin](http://wizards.com/sideboard/images/ptsd04/fm4_2.jpg)
+![Ben Rubin](https://i.ormos.uk/b4/49/b449e64ed715d6f6ba6ba45a77fc413e9faa78eaa92ad344b54ea1d233b74e49.jpg)
 
 Ooiso opened with Leonin Scimitar, and played a third turn Darksteel Ingot, which was Annuled. Rubin played Hematite Golem, and Ooiso played Tangle Golem for three mana, giving him enough left over to hand it the Scimitar. Rubin played an Arcbound Stinger, which chump blocked the Golem. Ooiso improved his side with Tel-Jilad Chosen, and Rubin played Vedalken Archmage. Deconstruct destroyed the Golem, and Ooiso played a second Tangle Golem. All Rubin could muster to stay in the game was a Hoverguard, and Ooiso once again had Predator's Strike to finish it.
 

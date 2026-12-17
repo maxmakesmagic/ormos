@@ -84,7 +84,7 @@ For the final round of Standard for today, we have Eugene Harvey of the USA agai
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r5_harvey.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eugene Harvey plays a frosty blue control match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/34/b6/34b63daa151beb6df72d711ffc44cbb3b09ef4007ecdd48f13257d8d3c096da0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eugene Harvey plays a frosty blue control match.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Amiel won the roll, and started out with a Mountain, while Eugene had a suspended Ancestral Visions. From there, each player looked to sculpt the perfect hand. It looked likely that Amiel was some version of the Dragonstorm deck, but with Eugene bouncing a Molten Slagheap and drawing extra cards with Ancestral Visions, the American was better positioned to sculpt a hand.
 
@@ -106,7 +106,7 @@ Ancestral Visions from Harvey threatened to change this, but with a Spinerock Kn
 
 However, there were bigger problems for Eugene. In spite of having drawn a great many extra cards, he hadn't got past the two-mana mark. With just a pair of lands to work with, he was ill-prepared to do much to stop Amiel. 
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://www.wizards.com/sideboard/images/worlds07/r5_tenenbaum.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Amiel Tenenbaum pilots a fiery Storm deck.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/4b/5e/4b5e51a0916731a0206af3ddbaf04ba7ac31750a2f6b8a5aa30b7b52b9dd46a0.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Amiel Tenenbaum pilots a fiery Storm deck.</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 It took a couple of turns of draw-go to get there, but eventually Amiel had the magic combination, with two copies of Shock, followed by Incinerate letting a Spinerock Knoll flip up Pyromancer's Swath. A Grapeshot sealed the deal.
 

@@ -94,7 +94,7 @@ Also worth noting is that Black tried to ascend Mount Cleverest when he gave the
 
 ### 5) [Blood Moon](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
-![Blood Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
+![Blood Moon](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)
 
 Every Pro Tour has that one moment that seems to put an exclamation mark on the whole event. For Philadelphia, that moment came in game four of the finals, when Samuele Estratti resolved [Blood Moon](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) against Josh Utter-Leyton's board of nonbasics and hand full of fetch lands. Utter-Leyton seemed caught completely off guard. He had faced Alessandro Portaro in the quarterfinals and played around [Blood Moon](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) every game. Portaro was surprised; he hadn't been bringing in [Blood Moon](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon). Utter-Leyton remarked afterwards that in his testing that match, too many of his losses had come to getting locked out by [Blood Moon](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 

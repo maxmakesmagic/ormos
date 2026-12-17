@@ -90,7 +90,7 @@ As recent Hall of Fame inductee Zvi Mowshowitz sat down to square off against Ja
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/worlds07/r6_tower.jpg)
+![](https://i.ormos.uk/44/c7/44c7c4cae4cee73ffca516b89081dcf7373c59f14cdcb3f84f7a237844dc931f.jpg)
 
 Ogura was first on the board of play with a turn two Kithkin Daggerdare. His opponent, who had led with Mountain, pondered his response to the 1/1 Kithkin before playing an Island and a Smokebraider and passing. Wizened Cenn from Ogura meant the Daggerdare got in for 2, putting Zvi to 18. When he had the turn back Zvi made a sour face after considering his options before playing Flamekin Bladewhirl revealing Amoeboid Changeling, then playing the blue two-drop. Apparently two creatures in one turn wasn't enough for Mowshowitz, facing down superior threats from his opponent.
 

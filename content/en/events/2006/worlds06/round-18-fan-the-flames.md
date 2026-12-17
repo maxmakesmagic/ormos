@@ -85,7 +85,7 @@ render_recovery:
 ---
 Going into the final round, there is quite a tussle for the final few spots in the Top 8. While there are some players that are locks for Sunday play, the same cannot be said for Paulo Carvalho and Christian Flaaten with just one match to go. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/r18_carvalho_flaaten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A spot in the Top 8 sat in the balance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3d/07/3d0752df4ed1a4a498dc7b5210297a1c6074b8bf01895b9b9f5e1020d77e37b9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A spot in the Top 8 sat in the balance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 After some careful standings checking it just looked like too much of a gamble to go with an intentional draw for Christian, meaning that there would be quite a battle in the final round.
 
@@ -135,7 +135,7 @@ With the only turn-one play, in the form of Isamaru, Hound of Konda, Christian w
 
 He played a Wild Mongrel, and kept on swinging. The life totals were 14 to 13 in his favour. Swings from Watchwolf and Wild mongrel the following turn prompted a block from Silver Knight on Watchwolf, and a Lava Dart to finish it off with first strike. Sudden Shock dealt with the Mongrel, and suddenly Paulo was looking good.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/r18_carvalho.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Portuguese National Team member would not be denied.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ec/c2/ecc230d078e8a387ed814020a31dc0f120710ff5a97f8d836fc4f4dae9e73c62.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Portuguese National Team member would not be denied.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Not to worry, I have more," quipped Flaaten as he dropped another Watchwolf onto the board.
 

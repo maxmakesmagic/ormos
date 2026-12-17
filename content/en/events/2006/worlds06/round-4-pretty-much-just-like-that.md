@@ -76,7 +76,7 @@ render_recovery:
 ---
 While these two shuffled up, I asked if they'd played each other before. They both nodded yes, but it was Paulo of Brazil that offered up who won it between them in Hawaii, with a smile and a wink, while Osyp shuffled on determinedly. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round4_DamodeRosa_Osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo de Rosa makes a play while Osyp Lebedowicz looks nonplussed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8b/95/8b95b78261824b6a20f9b6cb4e2022d823b4c89a006d2042c562cbe1a1b762ee.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paulo Vitor Damo de Rosa makes a play while Osyp Lebedowicz looks nonplussed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Osyp had the advantage of going first in this battle of the 3-0 aggro decks. Both players took a mulligan, and we were off to races. Osyp played Kird Ape for his first turn, but had to run it off the decidedly non-ForestSacred Foundry, while Paulo opened with Scorched Rusalka. Osyp drew for his second turn, and incredibly had to pass the turn pack, stuck on one land and a 1/1 monkey. 
 
@@ -88,7 +88,7 @@ Damo de Rosa 1 - 0 Lebedowicz
 
 **Game 2** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round4_Osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Don't meet his gaze… You may anger him.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c6/c3/c6c34d50b2c1d808f186faafcae734b12dae699959061e56ece0d95797fdd61c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Don't meet his gaze… You may anger him.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This time it was Osyp overpowering the board, playing out nothing but creatures the entire game: Savannah Lion, Scab-Clan Mauler, Call of the Herd token, Call of the Herd token #2, Savannah Lion #2 and Watchwolf, Llanowar Elf, and then Watchwolf #2. 
 
@@ -98,7 +98,7 @@ Damo de Rosa 1 - 1 Lebedowicz
 
 **Game 3** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round4_DamodeRosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Here… Get my good side.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/9d/cc9d7639ad466d313a3ceaf9776da49273f2a428d12b9e7dce46f7e386b6900a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Here… Get my good side.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For this one Osyp was again the aggressor, leading with a Savannah Lion for early damage plus an Honorable Passage turn three to save it from a Volcanic Hammer. The Lion caught fire under a second hammer, but Osyp had a big follow-up with Loxodon Hierarch. With no creatures and a screwy hand of Honorable Passage and Worship, Paulo was in trouble. That is, he was in trouble right up until he drew his card for the turn and was greeted with the badly needed pro-red Soltari Priest. Slipping it into play and then taking a big hit the next turn, he untapped and dropped Worship onto the table, looking Osyp right in the eye as he did so to watch for any reaction. 
 

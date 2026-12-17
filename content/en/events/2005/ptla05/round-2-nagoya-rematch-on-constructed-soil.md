@@ -81,7 +81,7 @@ render_recovery:
   - Wonder
   occurrences: 84
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptla05/fm2_shuanton.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A rematch from the finals of Pro Tour-Nagoya.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/be/70beffde0d3ae20fd0fefb687fb3c97c29d378f30d5b84547c6f2e37329bdc19.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A rematch from the finals of Pro Tour-Nagoya.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Anton and Shu share a moment in time. Anton had just played Mystic Restraints on Shu's Order of the Sacred Bell. The aura served to keep Anton's hopes of winning Pro Tour-Nagoya alive by tapping down the 4/3 monk. Anton knew his opponent; this was the third time they had played over the weekend. He was down two games to one in the finals, but this was his fifth top eight and he had never been so close to being a Pro Tour champion.
 
@@ -99,7 +99,7 @@ Talking with Anton on Friday morning, he revealed that his play testing for this
 
 Shu started with a Polluted Delta, while Anton had a turn-one Birds of Paradise. Anton had a turn-two Sakura-Tribe Elder met with a Force Spike from Shu. Anton laid out a turn-three Sensei's Divining Top but when he missed his third land drop, Shu pounced by hitting the Birds of Paradise with a Putrefy. Shu's game plan appeared to revolve around keeping Anton manascrewed.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm2_shu.jpg"></div><div><i>A misplaced sideboard card cost Shu a game loss.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/49/7a/497a0b3f97d7d1bb8239742dc6a4995fc354b0ef083e4a0ffdfef3ff59f3947c.jpg"></div><div><i>A misplaced sideboard card cost Shu a game loss.</i></div></td></tr></tbody></table>
 
 Shu didn't appear to have much countermagic in his hand but Anton was light on both threats and mana. Anton finally found his third land by searching with the Top and placing on top. Shu, meanwhile, just kept playing out lands. 
 
@@ -119,7 +119,7 @@ This game, the Gifts didn't mean instant death for Shu as he got a Nightmare Voi
 
 Anton knew he needed to get busy before the Dredge engine kicked in. He cast a Gifts Ungiven of his own. After about five minutes Anton pulled out Cranial Extraction, Nostalgic Dreams, a Russian 9th edition Reclaim, and Eternal Witness. Now it was time for Shu to go into the tank and finally he gave Anton the Reclaim and Nostalgic Dreams.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm2_anton.jpg"></div><div><i>Despite never dealing a point of damage, Anton proved victorious.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/9d/58/9d58675d1b5cfc3a14bce836f29042dfebf8cd757d10f1fb2edb4a8c2c98a1df.jpg"></div><div><i>Despite never dealing a point of damage, Anton proved victorious.</i></div></td></tr></tbody></table>
 
 With the entirety of card tutoring out of the way, the discard kicked into overdrive. Shu played a Nightmare Void on his turn taking the Nostalgic Dreams out of Anton's hand. Anton fought back as he used the Reclaim to bring back Cranial Extraction and named Psychatog ripping one from Shu's hand and two from his deck. 
 

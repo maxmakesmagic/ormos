@@ -263,7 +263,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R17_Arita_Nassif.jpg"><br><i>Gabriel Nassif and Ryuuchi Arita play hardball.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ce/e4/cee493f2711f42776e8c3399d1044729ce3ec50c86eefe2a5663a79f034f8367.jpg"><br><i>Gabriel Nassif and Ryuuchi Arita play hardball.</i></td></tr></tbody></table>
 
 For Round 17 the feature match area was graced with a pair of competitors with 10 Pro Tour Top 8s between them. With 6 to his opponent's 4, Gabriel was out in front, but there was a nod to Japanese **Magic** prowess in his deck choice. Nassif is playing AngelTop control, a deck piloted by Masashiro Kuroda at the Japanese 'Finals Competition' in the Extended portion on his way to victory.
 
@@ -293,7 +293,7 @@ For Game 2 it was Nassif's turn to take a mulligan to six, on the draw against A
 
 With damage from dual lands coming into play untapped, Nassif was down to 12 before playing a spell, the Fire half of Fire/Ice to kill Isamaru. He followed this up with an Ancient Furnace and Pyrite Spellbomb. Ryuuchi's pace was not to be slowed, though. He played Disenchant on the new land, forcing Nassif's hand on using the spellbomb. Lavamancer got one shot in on the way to the graveyard and was then replaced by a new Isamaru. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R17_Arita.jpg"><br><i>Arita does the math.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/11/01115879b8f4d9efc6ca95d21d06e3070fbdf82c9a4a05c1f371efb0623e6ec9.jpg"><br><i>Arita does the math.</i></td></tr></tbody></table>
 
 Everything was going to the face from Arita, as he threw out a Firebolt and continued to attack. Isamaru was dealt with thanks to another Pyrite Spellbomb, but on just 7 with an imminent flashback Firebolt, Nassif was on a clock, and he knew it. An Ice drew Nassif a card, and when the Firebolt was flashed back, the Frenchman had a Divert to try to get back in the race. 
 
@@ -321,7 +321,7 @@ Top spinning began, and Nassif put down another threat - this time a morph.
 
 Arita's response was a lot of thought, followed by a confident slam of Fledging Dragon onto the board. Knowing what was on top of his deck, Nassif didn't fight the dragon. With Arita having exactly threshold, the undercosted Shivan Dragon looked pretty threatening front and centre of Ryuuchi's board. Suddenly Nassif didn't fancy attacking. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R17_Nassif.jpg"><br><i>Gabriel Nassif is looking for his seventh Pro Tour Top 8.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/92/94/929450e90fd85d8a8ebb8ebbee7b42ad7408091d6022a5688a2191604363b611.jpg"><br><i>Gabriel Nassif is looking for his seventh Pro Tour Top 8.</i></td></tr></tbody></table>
 
 Instead he passed his turn without play and looked on as a Molten Rain attacked one of his white sources. This forced the Exalted Angel (as the morph always seemed likely to be) to flip. The dragon swung through unimpeded, and Arita played a Firebolt at Nassif's head with a single card left in hand. Nassif, on just 7 after the big swing, was forced to use his Sensei's Divining Top to counter the Bolt just in case. He then tried to race with an Angel swing before replaying the Top. 
 

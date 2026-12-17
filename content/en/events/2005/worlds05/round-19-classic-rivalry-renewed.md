@@ -94,7 +94,7 @@ render_recovery:
 ---
 This match started poorly for China, as their champion Hui Zhang had registered a 39-card deck. He was visibly flustered as the judges pulled him aside to explain the ruling. He could beat the odds by winning two in a row against Takuma Morofuji, but it wasn't going to be easy.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm19_longshimura.jpg"></div><div><i>Shimura had an early lead on Long.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e3/a1/e3a19449c049fe7100613933c3055dcb19136a9392a9717ea2215f957ca077bd.jpg"></div><div><i>Shimura had an early lead on Long.</i></div></td></tr></tbody></table>
 
 Most pros have expressed dislike for Golgari this weekend, so it was a surprise to see Ichirou Shimura facing off Hui Chao Long in a Golgari mirror match. Shimura took the early advantage in Game 1, starting the aggression with a Trophy Hunter. Song played a Mortivore on turn three with the aid of Selesnya Signet, but it quickly died to the Keening Banshee. Song made a Root-Kin Ally to block the Trophy Hunter, but Shimura had the Gaze of the Gorgon. 
 
@@ -110,7 +110,7 @@ The men kept marching onto the table. Song recruited a Lurking Informant and Gre
 
 Red and white clashed on the other side of the crimson bridge. Hui Zhang made up his early loss from deck registration errors with a quick win and was apparently sitting pretty, with a Voyager Staff ready to go just in case. Takuma Morofuji was trying to stem the tide with his Thundersong Trumpeter and Wojek Embermage against a Veteran Armorer and Conclave Equenaut. The Fiery Conclusion, Faith's Fetters, and Galvanic Arc in the Japanese champion's hand looked poor in the face of Voyager Staff. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm19_morofuji.jpg"></div><div><i>Japan's national champion Morofuji clinched the first round for his country.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/85/6a/856ac5412343653ecd0f535f5d29477eacc7f1a4baa9b848c6912cb5a6f827cc.jpg"></div><div><i>Japan's national champion Morofuji clinched the first round for his country.</i></div></td></tr></tbody></table>
 
 After an attack with his smaller men, Morofuji used a Fiery Conclusion to kill off the Veteran Armorer. Zhang kept his Staff in reserve, sensing foul play. Morofuji added a Conclave Phalanx that netted him two life, and in a desperate bid to stay alive he played a Faith's Fetters on his Plains. That life gain was just enough to keep him alive. Zhang drew lands two turns in a row. Morofuji smiled, as he topdecked his first pick of the draft, a Lightning Helix. The Helix wasn't necessary, since he could just play his Galvanic Arc on Zhang's Equenaut. That extra redundancy solidified the deal, clinching the match for Japan.
 

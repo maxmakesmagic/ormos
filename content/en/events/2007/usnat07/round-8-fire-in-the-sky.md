@@ -69,7 +69,7 @@ render_recovery:
   - Fatal Attraction
   occurrences: 39
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R8_Scott-Vargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas is hoping to make another trip to Worlds with the U.S. National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/bd/f8bd3867edd0a8996f80e462f3d369c9d90457f3b61642cba4450ecc194aafe4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas is hoping to make another trip to Worlds with the U.S. National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Luis Scott-Vargas has received a bit of coverage this weekend, making a nice run at this year's Nationals and trying to make a second National Team appearance. Standing in his way is Grand Prix-Columbus champion Steve Sadin. Steve has managed to battle his way to a 6-1 record without the virtue of his first choice for the Standard portion of the event, and it appears that he hasn't lost a handle on his Draft decks either. Scott-Vargas is also 6-1, and both players are looking fine to make a dash for Top 8.
 
@@ -91,7 +91,7 @@ Sadin 1 - Scott-Vargas 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R8_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin proves that he's no slouch when it comes to 40-card decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/34/5d/345dd69e7c6945c5259b4ea5985ec26d253b927fe2121ac0f490004866f5a6f7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Steve Sadin proves that he's no slouch when it comes to 40-card decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Steve made the first aggressive moves of the game, suspending an Infiltrator il-Kor and an Arc Blade on consecutive turns, which was a great start for a deck that has the storm-enabled finishing power his has. Luis had a 3-power creature of his own, though, in Dodecapod, to try and keep up in the race. Just as in the first game, the Dodecapod met with an early demise at the hands of a Shatter, I mean Fury Charm. Luis decided to Piracy Charm Steve's Infiltrator in retaliation, and that left the board clear. He then added a Dreamscape Artist to the board knowing full well it would die to the Arc Blade, but he figured it was worth the activation it would get off before it died. 
 

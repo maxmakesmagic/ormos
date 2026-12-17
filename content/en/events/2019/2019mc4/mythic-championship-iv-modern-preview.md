@@ -99,7 +99,7 @@ As the above graphic shows, almost every deck got relevant upgrades in recent mo
 *   [![Aria of Flame](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aria+of+Flame)](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aria+of+Flame)
 *   [![Finale of Promise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Finale+of+Promise)](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finale+of+Promise)
 *   [![Magmatic Sinkhole](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magmatic+Sinkhole)](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magmatic+Sinkhole)
-*   [![Lava Dart](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Dart)](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart)
+*   [![Lava Dart](https://i.ormos.uk/bb/8e/bb8e71c64e118a7c9502a54ce5d840ba87b451f5cbdfb36b33ff97159c3ba27d.jpg)](https://web.archive.org/web/20190724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart)
 
  
 

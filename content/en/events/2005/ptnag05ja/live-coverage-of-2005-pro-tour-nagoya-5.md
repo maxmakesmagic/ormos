@@ -1106,7 +1106,7 @@ render_recovery:
 **Pack 8**  
  青を決めたが2色目がまだである塩津は《山伏の炎/Yamabushi's Flame》を選択。続いて黒田《残酷な詐欺師/Cruel Deceiver》、Jonsson《手の檻/Cage of Hands》、Chan《武道家の庭師/Budoka Gardener》、熱田《鼠の骨読み/Nezumi Bone-Reader》、Soh《宮殿の野の神/Kami of the Palace Fields》《未達の目/Eye of Nowhere》、小室《大蛇の野伏/Orochi Ranger》《松の頂の峰/Pinecrest Ridge》、猪野《灯籠の神/Lantern Kami》《溶岩の撃ち込み/Lava Spike》。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jd6_1.jpg">&#10;      <i>左から小室、猪野、塩津</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/79/83/7983c88a4c8a68ad43bb4fd45c6be8069403f5f133c4e5dc4d3062441c232ad5.jpg">&#10;      <i>左から小室、猪野、塩津</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Pack 9**  
  塩津は《嵐の種父/Sire of the Storm》で青路線続行。猪野は《鼠の短牙/Nezumi Shortfang》に手を出す。小室は怪訝な顔をしながら《霊魂の奪取/Rend Spirit》、以下Soh《狐の刃遣い/Kitsune Blademaster》、熱田《火の咆哮の神/Kami of Fire's Roar》、Chan《山崎兄弟/Brothers Yamazaki》、Jonssonは《浮き夢のずべら/Floating-Dream Zubera》《来世への旅/Otherworldly Journey》、黒田《呪われた浪人/Cursed Ronin》。
@@ -1132,7 +1132,7 @@ render_recovery:
 **Pack 16**  
  黒田は両隣と上手く協調でき、緑黒の安定したデッキができつつある。このパックでは《鼠の殺し屋/Nezumi Cutthroat》。塩津《空民の学者/Soratami Savant》、猪野《木霊の力/Kodama's Might》、小室《欠け月の神/Kami of the Waning Moon》、Soh《呪師の弟子/Jushi Apprentice》、熱田は《無神経な詐欺師/Callous Deceiver》をカット。Chanは《刻みを継ぐもの/Burr Grafter》、Jonssonは《溶岩の撃ち込み/Lava Spike》を取る程度と恵まれなかった。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jd6_2.jpg">&#10;      <i>黒田（左）とJonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/52/8c/528cefb8bbcbed364357a68ac6275ae279a6a615b0106b6dcef460b2cbd03655.jpg">&#10;      <i>黒田（左）とJonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Pack 17**  
  黒田は少し悩みつつも《鼠の墓荒らし/Nezumi Graverobber》。Jonssonは《秘教の抑制/Mystic Restraints》、Chanが《肉体の奪取/Rend Flesh》（黒田の悩んだもう1枚）。熱田が《血塗られた悪姥/Wicked Akuba》、Sohが《不退転の意志/Indomitable Will》、小室《桜族の長老/Sakura-Tribe Elder》《魂無き蘇生/Soulless Revival》、猪野《残忍な詐欺師/Feral Deceiver》《灰色肌のずべら/Ashen-Skin Zubera》、塩津《師範の占い独楽/Sensei's Divining Top》《沈黙の歌のずべら/Silent-Chant Zubera》

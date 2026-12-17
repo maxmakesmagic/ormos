@@ -140,7 +140,7 @@ render_recovery:
   - Wurmskin Forger
   occurrences: 139
 ---
-![You'd be smiling too if you were 10-0-1](https://www.wizards.com/sideboard/images/gpoak04/r10fm1_1.jpg "You'd be smiling too if you were 10-0-1") Dan Cahir is a young student from the Settle area who used to tear up the JSS circuit. He was also an intern in the Renton offices at Wizards a few summers ago. While he has qualified for a fair number of Pro Tours he has only recently started attending them. When asked if he was attending PT Kobe the young Washingtonian smiled, "I sold out in the finals of a PTQ."
+![You'd be smiling too if you were 10-0-1](https://i.ormos.uk/bc/5b/bc5ba17dab1d6c950e4196ac90d579fcae5471bbed29b1f50f851949a5816c33.jpg "You'd be smiling too if you were 10-0-1") Dan Cahir is a young student from the Settle area who used to tear up the JSS circuit. He was also an intern in the Renton offices at Wizards a few summers ago. While he has qualified for a fair number of Pro Tours he has only recently started attending them. When asked if he was attending PT Kobe the young Washingtonian smiled, "I sold out in the finals of a PTQ."
 
 Mike Turian was homing in on yet another Top 8 appearance as his farewell tour rolled into Oakland. He was undefeated yesterday and his draw with Ben Rubin-of the unintentional variety-left only him and Rubin as the remaining undefeated players with a pair of 9-0-1 records.
 
@@ -193,7 +193,7 @@ Turian - 1 Cahir - 1
 
 Dan kicked thing off with a Bola and when Mike had no play Dan smilingly accused him of slow rolling the Arcbound Worker. Dan played a Leonin Den-Guard. Mike had the Slith Bloodletter and chose not to block when Dan equipped his man and swung in for two next turn. Dan tapped down the Slith but Mike was having no more of those shenanigans and used Turn to Dust on the Bola and played a Skeleton Shard. 
 
-![Renton! Jump on it! Jump on it! Jump on it!](https://www.wizards.com/sideboard/images/gpoak04/r10fm1_2.jpg "Renton! Jump on it! Jump on it! Jump on it!")
+![Renton! Jump on it! Jump on it! Jump on it!](https://i.ormos.uk/b6/4a/b64a1d78029d28e0fc11dabf6232c56029acc1ae2f5bcb471cbc94df616fdc33.jpg "Renton! Jump on it! Jump on it! Jump on it!")
 
 Dan put his naked Den Guard in the way of the Slith next turn and Mike had the ubiquitous Predator's Strike. Dan played an Emissary of Hope and got in for a turn. He had to Blinding Bean Mike's team to buy some time but Mike played a Tel-Jilad Archers during his main phase. 
 

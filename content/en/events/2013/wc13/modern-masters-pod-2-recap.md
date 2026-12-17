@@ -78,9 +78,9 @@ Kibler could only smile as he was passed the green-white knight in the first pac
 
 Two [Tarmogoyf](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s were opened next to each other, as both Stanislav Cifka and Shi Tian Lee opened the mythic rare in their second pack of the draft. However, the 2012 **Magic** World Championship players are not here to pick a [Tarmogoyf](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) for their collection. There are bigger prizes, such as the title of World Champion. Yet, Brian Kibler, who sat directly to the right of Stanislav Cifka, got a chuckle out of being passed [Tarmogoyf](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) twice.
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 <table><tbody><tr><td colspan="2"><i>Round and round they go. Where will they stop? Well, for one of them, Kibler knows. </i></td>&#10;		</tr></tbody></table>
 
@@ -92,7 +92,7 @@ Yesterday, I asked Grand Prix Top 8 collector Martin Juza and Pro Tour *Return t
 
 [Kodama's Reach](https://web.archive.org/web/20130731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) and a basic land.
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 ![Forest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
 

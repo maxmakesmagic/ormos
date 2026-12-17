@@ -90,7 +90,7 @@ Antonino De Rosa is a five-time Nationals Top 8 competitor, three times in the U
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/QF2_DeRosa_Drake.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Threepeat U.S. Nationals Top 8er Antonino De Rosa faces Sunday first-timer Thomas Drake for a slot on the National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9d/f8/9df88db871c6523fa82bdb9afb28f34706dc6ccd1459359a5f5f0a5c6ee28853.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Threepeat U.S. Nationals Top 8er Antonino De Rosa faces Sunday first-timer Thomas Drake for a slot on the National Team.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 De Rosa won the die roll, but the two players were forced to wait for permission from the judges before beginning match play. Table judge Chris Richter gave the word, and the two got under way. Neither player needed a mulligan, and De Rosa came out of the gates right away with a Scorched Rusalka. Aggressive draws were exactly what his Rakdos 10 deck was going to need if he wanted to escape this bad matchup in the Quarterfinals.
 
@@ -120,7 +120,7 @@ De Rosa had another turn-one play to start Game 2, this time a Greater Gargadon 
 
 Drake needed some time to think on his turn. He managed a fifth land, then finally decided on Aven Riftwatcher but hesitated before adding counters to it. "Is that good?" he asked his opponent, but the former Champ simply said, "Sure." Antonino's upkeep brought him his Epochrasite, complete with +1/+1 counters, and he quickly turned all three of his threats sideways in the Red Zone. The Riftwatcher hopped in front of the Epochrasite and De Rosa opted to pump his War Marshal with his legendary land. After combat, the totals stood 20-18 in De Rosa's favor.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/QF2_Drake.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake doesn't blink, but his deck does.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/80/ff/80ff2f464af0cd525219f734aef44688696b7cd522f7f93677de69ca7895cae9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Drake doesn't blink, but his deck does.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Riftwing Cloudskate Thomas Drake had suspended on his third turn dropped to its final suspend counter, threatening to make an interesting upkeep the following turn, and Drake played a Sacred Foundry untapped before passing. The 2 life he paid to make his land drop seemed odd, and things got even odder when he had no effects during De Rosa's combat step. At the end of the turn, however, things became more clear. He made Aethermage's Touch, leaving Lightning Helix and Momentary Blink mana up, and De Rosa threatened to close his eyes again. He didn't need to, as the instant flipped four mana sources and simply went to the graveyard.
 

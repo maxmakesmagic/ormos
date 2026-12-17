@@ -72,7 +72,7 @@ render_recovery:
   - Pulse of the Forge
   occurrences: 19
 ---
-![](https://www.wizards.com/sideboard/images/gporl04/fin1_1.jpg)
+![](https://i.ormos.uk/12/b5/12b5c5b9c8ac1e00d08c6d4ab1a5c3c478c4033bc43b51194de276e6690c22e4.jpg)
 
 Pro Tour winner and TOGIT superstar Osyp Lebedowicz has already shown he's a master of the Block Constructed format, and coming into this weekend noted Magic pundit Josh Ravitz gave him fifty-fifty odds of making the top 8. Michael Kuhman probably could have gotten 1000-1 coming into the weekend that he would not make the finals, and in the end it would have been a great bet. His Big Red deck has allowed him to survive play mistake after play mistake on his way to a huge payout as both top amateur and at least second place.
 
@@ -86,7 +86,7 @@ In Game 2, a turn 1 Vial from Osyp died to Shatter, while a second turn Ravager 
 
 Lebedowicz 2 - Kuhman 0
 
-![](https://www.wizards.com/sideboard/images/gporl04/fin1_2.jpg)
+![](https://i.ormos.uk/8d/38/8d38512280af3ae254eeed13f4535dc37ea0802a94b1bf905bfcaddb67de8c29.jpg)
 
 "What was your opening hand?" asked Osyp. "One land, double Electrostatic Bolt and Shatter. I had to keep it because it was too good. I even drew the lands I needed for the first couple of turns, but it didn't matter."
 

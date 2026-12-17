@@ -90,7 +90,7 @@ Olivier is and will always be a jester. He takes life and Magic lightly, lightly
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpkra07/table_pic_sf2.jpg) Cheon opened with Ancestral Visions. To mark the Suspend counters, he used the blue die that David Besso, his quarterfinal opponent, had given him "to use for your first-turn Ancestral Visions." Olivier kept up via Mulldrifter, and Manneqin on Mulldrifter. Or at least he tried, since Cheon was disinclined to acquiesce that request and produced Cryptic Command, meaning "no". 
+![](https://i.ormos.uk/21/d1/21d1b7ed1fb98622b29035ff9ddcdcc078533073de751c5e6e5efcf999303d08.jpg) Cheon opened with Ancestral Visions. To mark the Suspend counters, he used the blue die that David Besso, his quarterfinal opponent, had given him "to use for your first-turn Ancestral Visions." Olivier kept up via Mulldrifter, and Manneqin on Mulldrifter. Or at least he tried, since Cheon was disinclined to acquiesce that request and produced Cryptic Command, meaning "no". 
 
 Vesuvan Shapeshifter copied and bounced Olivier's Riftwing Cloudskate, which returned the favor a turn later. And went to Olivier's hand again when Cheon had Venser, Shaper Savant. The very busy Cloudskate came back again, and this time, it decided to float Cheon's emtpy storage land.
 
@@ -138,7 +138,7 @@ Cheon rebuilt with a Shapeshifter-morph. The bounce dance began anew, as Olivier
 
 Amidst the wealth of blue cards, a black one found its way to the red zone. Thoughtseize revealed and removed Aeon Chronicler amongst Brine Elemental, and Vesuvan Shapeshifter. "Interesting," Olivier murmured, and had Shriekmaw to kill Cheon's Teferi. The American used the mage's flash-giving one last time for Vesuvan Shapeshifter, copying Shriekmaw and destroying Olivier's Riftwing Cloudskate. With Faerie Trickery, Cheon prevented another Cloudskate from disturbing his plans.
 
-![](http://www.wizards.com/sideboard/images/gpkra07/olivier_ruel_sf2.jpg) "This is a good game!" exclaimed Olivier Ruel, while both players stared at the board and played mental magic. In their minds, they probably held a duel with swords in slow motion and with really cool sound effects; in this reality, the two decks bore more resemblance to slow-moving tanks, circling each other and digging their chains deeper and deeper into the desert sand that would ultimately render them useless.
+![](https://i.ormos.uk/a6/57/a6578839d840e17090c56ee259f6aa7e28d953edf4051ec0682f9ede2bfd8be6.jpg) "This is a good game!" exclaimed Olivier Ruel, while both players stared at the board and played mental magic. In their minds, they probably held a duel with swords in slow motion and with really cool sound effects; in this reality, the two decks bore more resemblance to slow-moving tanks, circling each other and digging their chains deeper and deeper into the desert sand that would ultimately render them useless.
 
 Olivier tried to dig himself out a little, with Makeshift Mannequin on Riftwing Cloudskate, bouncing Cheon's three-countered storage land. Attack! And Cheon fell to nine life. Everybody knew he had Brine Elemental in his hand, but how, when and where he would use it remained unclear. It would have been a good followup to Rune Snag, had Olivier not decided to simply let his Phyrexian Ironfoot go to the graveyard.
 

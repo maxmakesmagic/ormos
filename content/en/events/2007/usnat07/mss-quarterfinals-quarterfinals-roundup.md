@@ -97,7 +97,7 @@ I cruised around the MSS Quarterfinals tables to catch the highlights. Here's a 
 
 ### Jacob Gosche/Greg Poverelli
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_poverelligosche.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob Poverelli, left, takes on Jacob Gosche.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/00/3c/003c40830738fe8dc6e7c8cfde930dd1aa1885d8fccd4c618102a9f8794eb210.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jacob Poverelli, left, takes on Jacob Gosche.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Game 1: Seventeen-year-old Greg Poverelli's early beatdown walked into a three-for-one from Jacob Gosche's Angelfire deck in the form of Wrath of God. However the three creatures were all Keldon Marauders meaning Florida native Gosche still lost a healthy chunk of his life when his removal spell resolved. That proved critical in the long run as his Lightning Angel wasn't early enough to stem the tides. A topdecked Seal of Fire from Poverelli sent it to Game 2.
 

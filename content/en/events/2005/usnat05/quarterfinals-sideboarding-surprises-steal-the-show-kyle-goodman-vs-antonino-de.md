@@ -89,7 +89,7 @@ De Rosa paused for a long time, considering the options his deck gave him. "I'm 
 
 Goodman started off quite well with his opening hand, playing Pithing Needle naming Sensei's Divining Top on turn one and Nezumi Shortfang on turn two. De Rosa's first play in the game was to imprint a Condescend on Chrome Mox in order to cast Solemn Simulacrum on turn three. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/qf_goodman.jpg"></div><div><i>Game 1 went to the Rats.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/70/8e/708e6837259bd5ca9805425e334155d68bd55697b886b9be39fce01a6e270662.jpg"></div><div><i>Game 1 went to the Rats.</i></div></td></tr></tbody></table>
 
 The annoying little rodent (Shortfang, not Goodman) went to work on De Rosa's hand, but not before he cast Umezawa's Jitte. De Rosa put a Mindslaver down on the board on the next turn, but Goodman had an answer for the legendary artifact in Viridian Shaman, and things began to look very bad for the Italian Stallion. 
 
@@ -131,7 +131,7 @@ Goodman 1, De Rosa 1
 
 De Rosa drew his opening set of cards for this game and complained, "During the tournament, I always had the Tron in my opening hand and I never had to think. Now… man, this deck is bad without the Tron."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/qf_derosa.jpg"></div><div><i>De Rosa's sideboarding kept Goodman off guard.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/16/5c/165c7a99f01df48733a1b1969e7fbe0631030d3e82db61e0534cc12896c868da.jpg"></div><div><i>De Rosa's sideboarding kept Goodman off guard.</i></div></td></tr></tbody></table>
 
 De Rosa kept his hand anyway and Goodman had the good start again with Pithing Needle on the Top and a second-turn Distress, stealing Mindslaver. 
 

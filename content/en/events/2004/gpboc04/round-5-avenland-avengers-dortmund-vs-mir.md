@@ -73,7 +73,7 @@ render_recovery:
   - Quicksilver Behemoth
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/gpboc04/fm4_1.jpg) Super Falk Bernhardt finished runner-up to Dirk Baberowski at last years German nationals and is currently playing against the former German champion from 2001 and current World Champion, Daniel Zink.
+![](https://i.ormos.uk/ce/1b/ce1b6846de61c459b0cd50fd254835d618e25a31a6c24024d1dadf07d8cbf8cb.jpg) Super Falk Bernhardt finished runner-up to Dirk Baberowski at last years German nationals and is currently playing against the former German champion from 2001 and current World Champion, Daniel Zink.
 
 "This won't take long," Falk said as they sat down, letting slip he was taking it for the team and had been handed the sacrificial deck.
 
@@ -99,7 +99,7 @@ Zink 2-0 Bernhardt.
 
 $MIR 1 - 0 Avenland Avengers Dortmund 1
 
-![](http://www.wizards.com/sideboard/images/gpboc04/fm4_2.jpg)
+![](https://i.ormos.uk/2a/9b/2a9b3b6f75c6c0dd660af2517334d94053aaeb19b1d7d674a2d8fb9663f4f02e.jpg)
 
 Currently Zink's team mate Andre Mueller was 1-0 up against Sören Kerner while the other match was tied at 1 apiece.
 

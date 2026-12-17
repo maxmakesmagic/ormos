@@ -77,7 +77,7 @@ render_recovery:
   - Plains
   occurrences: 75
 ---
-![Craig Kempels](http://www.wizards.com/sideboard/images/usnat04/fin_1.jpg "Craig Kempels") This was it, the finals of US Nationals, 2004. Bragging rights, a big trophy, and an even bigger check were all waiting for whichever player pulled out of this one victorious.
+![Craig Kempels](https://i.ormos.uk/58/83/5883dda5a9d640f130d38c2f4377dbe241c0808bd0786d6cb10a86a90382e855.jpg "Craig Kempels") This was it, the finals of US Nationals, 2004. Bragging rights, a big trophy, and an even bigger check were all waiting for whichever player pulled out of this one victorious.
 
 Stead won the coin flip and chose to play. He took some time to consider what to do with his opening hand before choosing to Paris. After looking at the lands on the top of his deck, he let out a huge groan. 
 
@@ -106,7 +106,7 @@ Stead: "Gah, I didn't even know what Vernal Bloom does. I thought Elf and Nail w
 
 Craig kept a hand of Birds, Clamp, Tooth, Shaman, Wood Elves and Vine Trellis, plus a Forest to open Game 2. Stead also kept his hand and cycled a Dragon on turn 2, while Craig played out a Birds and a Trellis, and used a Wood Elf to find his second land. A fourth turn Wrath of God would be brutal for Craig, as it would leave him with two lands and a Clamp, but it was not to be as Craig was able to begin the sick "Clamp, draw two cards" cycle that makes Elf and Nail such a fantastic deck.
 
-![](http://www.wizards.com/sideboard/images/usnat04/fin_2.jpg)
+![](https://i.ormos.uk/6c/b3/6cb39ea4e0679dd1cf4b5949bde3583559b3e4018fe8ac851e639b56f293367b.jpg)
 
 Turn 5 again brought no action from Stead. An unentwined Tooth and Nail put Sundering Titan and Darksteel Colossus into play for Krempels, eliciting a scoff of disbelief from Stead. What a blood bath.
 
@@ -139,7 +139,7 @@ Craig actually went so far as to discard a card on turn 3, even though he had an
 
 Stead doubled his beatdown with another Weathered Wayfarer while staying at one land, playing out one of the stranger finals matches in history. Krempels finally broke the stalemate at this point, sacrificing his Wooded Foothills, and casting Vine Trellis. Stead used one of his Wayfarers to search out a land, and ended up discarding a Wrath of God before ending his turn.
 
-![](http://www.wizards.com/sideboard/images/usnat04/fin_4.jpg)
+![](https://i.ormos.uk/be/8e/be8ead21d613b631258c1fd66c0752e5623d29d6632b7b5d51bed508c2dfad93.jpg)
 
 Some Symbiote/Wood Elves shenanigans allowed Craig to go from two lands to five in the blink of an eye, as he tried to outrace Stead's Cloudpost searches. Stead merely played another Cloudpost (his second) and passed the turn back to Craig, who searched out two more Forests with stupid Elf tricks, giving him seven Forests, and netting him an eighth after he played his land for the turn. Clamping a Wood Elves also let him draw a Tooth and Nail, and setting up a devastating turn on his next untap.
 

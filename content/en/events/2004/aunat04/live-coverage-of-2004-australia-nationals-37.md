@@ -75,7 +75,7 @@ render_recovery:
   - Darksteel Citadel
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/3po1.jpg) Greg Romans and Chris Nadebaum are both regulars to the Nationals scene, as both have previous Top 8s finishes. Greg's was way back in 1997 while Chris recorded his in 2003, so it's literally the old man against the young man.
+![](https://i.ormos.uk/11/70/1170f7df3a95c1c9d7b2d1b53ac827e5e2ef58de855963f82912ffeb125a709a.jpg) Greg Romans and Chris Nadebaum are both regulars to the Nationals scene, as both have previous Top 8s finishes. Greg's was way back in 1997 while Chris recorded his in 2003, so it's literally the old man against the young man.
 
 Greg had toyed with his pet Deathcloud deck for the last month after finishing one ranking position outside the invited players and was determined to grind in, but to no avail. In a last-ditch attempt to play at Nationals, he switched to a friend's Ravager deck for the final grinder and rode it all the way into the Top 8. 
 
@@ -105,7 +105,7 @@ Another Chittering Rats meant another discard phase from Greg was avoided, and t
 
 Finally Greg's lands appeared and he was able to bust out a Somber Hoverguard and a Disciple of the Vault -- but Dark Banishing and Smother ended those hopes and Chris activated Nexus to swing for seven damage.
 
-![](https://www.wizards.com/sideboard/images/aunat04/3po2.jpg)
+![](https://i.ormos.uk/d5/4e/d54e34ed17d1b0bb0f17833530012978100f19e8a8129e1b372fd596062a06e4.jpg)
 
 Two freshly cast Arcbound Ravagers from Greg stood in front of the still-swinging Chittering Rats, with Jens coming through unblocked with the Nexus. Chris lamented that he wanted to draw a card to gas up again, but Greg didn't have any sympathy for him, as he was at five life with three damage from unblocked creatures.
 

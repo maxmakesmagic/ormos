@@ -411,7 +411,7 @@ render_recovery:
 ---
 ### Masashiro Kuroda vs. Eugene Sanchez Mata
 
-![](http://www.wizards.com/sideboard/images/ptkob04/r16fm1_1.jpg)
+![](https://i.ormos.uk/ad/01/ad0158ced317dbfbc368104dc9d3287886d4aca87558dbe8688e6bc32c665207.jpg)
 
 Three times before this weekend Masashiro Kuroda has gone undefeated on day one of a premier tournament: Japanese Nationals in 2003, Grand Prix Sapporo in 2002, and Grand Prix Kyoto in 2003.
 
@@ -453,7 +453,7 @@ Pulse number two.
 
 The crowd stared with baited breath as lethal damage waited on the stack. Mata sat and thought. He had two Forests untapped, so Nourish was a possibility.
 
-![](http://www.wizards.com/sideboard/images/ptkob04/r16fm1_2.jpg)
+![](https://i.ormos.uk/ff/d0/ffd0ca011fbfe5f995b0d7f673063e04b86f9a2783fd7ff6ee9fec36e37e3807.jpg)
 
 But it was only a bluff. A minute later he dropped his hand face up on the table. Two Bloodscents stared up at the sky. If they had only been Oxidizes, the Blinkmoth chump blockers could have been cleared out of the way and Kuroda would be at six life less than he was now. As in, less than zero.
 

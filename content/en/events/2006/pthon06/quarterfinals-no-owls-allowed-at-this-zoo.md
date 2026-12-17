@@ -211,7 +211,7 @@ So what are you going to do if you lose?" asked Antoine Ruel. "I don't want to k
 
 "Bah, even if I lose, life goes on," responded Craig Jones. "I know this is heavily in my favor, but you can't take anything for granted." 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_jones.jpg"><br><i>Why is this man smiling? Too many reasons to list</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ab/37/ab370dec0a107105559ab0bf7ac4240d7ca4ce31468ede07e1e148b96a9877e1.jpg"><br><i>Why is this man smiling? Too many reasons to list</i></td></tr></tbody></table>
 
 Jones knows that for a fact, having jumped out to an undefeated start at two previous Constructed Pro Tours before collapsing on Day Two and finishing far short of the Top 8. All of that is behind him now, since Jones managed a 7-1 on Day One this time around, and then devoured a series of slow control and combo decks on Saturday to become the first player to lock up a Sunday spot here in Hawaii.
 
@@ -243,7 +243,7 @@ Lightning Helix killed the Kami and Savannah Lions were now also on the prowl, b
 
 Sadly for the Frenchman, animals are like Doritos in the Zoo deck - Antoine could crunch all he wanted, but Jones was just going to make more, fed by the very plan that lets Ruel actually win matches. Evacuation put the reinforcements back into Craig's hand, but they just came back down a turn later, eventually dropping Ruel to 5, while a Sudden Impact for eight put Jones at 11. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_ruelrecall.jpg"><br><i>Antoine flashes a bit of Vintage comedy</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6b/8a/6b8aa5d4b39bc29280f833be6488a1170924c010c783761e07d9d2cab295224e.jpg"><br><i>Antoine flashes a bit of Vintage comedy</i></td></tr></tbody></table>
 
 Jones tried to attack for the win with Watchwolf and Isamaru when Ruel cast Gigadrowse to tap the two creatures, Boomerang-ing Jones's Watchwolf when he tried to foil the 'Drowse with Bathe in Light. Jones put a Kird Ape down in the Wolf's stead and passed the turn. Ruel then whimsically notched a moment in Pro Tour history, passing his turn and then stacking Sudden Impact against Jones after Craig's draw. With the Impact on the stack, Antoine cast Ancestral Recall targeting Jones, a classic piece of showmanship from the Pro Tour champ.
 

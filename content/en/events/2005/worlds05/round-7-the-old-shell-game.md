@@ -271,7 +271,7 @@ render_recovery:
 
 Both of the players sitting down to face off in the first round of Day Two have racked up a Pro Tour Top 8 this season. The Netherlands' Frank Karsten got his the last time he was in Japan when he reached the Sunday stage in Nagoya, clutching his draft list for the final Rochester Draft Pro Tour -- the last individual Rochester Draft Pro Tour, anyway. Rising Japanese star Tomohiro Kaji earned his moment in the spotlight as a member of One Spin during Team Rochester in Pro Tour-Atlanta. His teammates were Kenji Tsumura and Tomoharu Saito.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm7_karsten.jpg"><br><i>Frank Karsten, not as evil as he looks.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/35/3835870856f1e06eb9861c351097730deb4971b11e146d3b36ca36fdf041d51b.jpg"><br><i>Frank Karsten, not as evil as he looks.</i></td></tr></tbody></table>
 
 Karsten and Kaji were seated next to each other for the draft and they got along perfectly. Karsten took green-white cards with a smattering of red and happily passed green-black to his left. Both players ended up with solid decks. Karsten had three Selesnya Evangels and Tolsimir Wolfblood while Kaji had a pair of Keening Banshees among his notable cards. 
 
@@ -291,7 +291,7 @@ Kaji 1, Karsten 0
 
 Kaji had the Farseek again on turn two. Karsten could not play his Evangel because he had to take a turn to lay her Sanctuary, but it appeared a turn later. Kaji used his four mana on turn three to play Nullmage Shepherd. Karsten played a second Evangel. He took two from the Shepherd and Kaji dropped Golgari Rotwurm. Root-Kin Ally was convoked into play and was assigned guard duty along with a token. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm7_kaji.jpg"><br><i>Tomohiro Kaji had a fine Imp-Shell plan working to perfection.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a2/82/a282f01e705666c65a80c661a71bf6442873b9899f9bc36709e9732c94675872.jpg"><br><i>Tomohiro Kaji had a fine Imp-Shell plan working to perfection.</i></td></tr></tbody></table>
 
 Kaji enchanted the fattie with Clinging Darkness and swung in. Karsten blocked the Shepherd and pumped his Ally with the token. He took five from the Rotwurm and Kaji reinforced with a not-so-impressive Centaur. Karsten untapped and now had two active Evangels - even with darkness clinging to it the Root-Kin could grow pretty large. Karsten added Nightguard Patrol to his increasingly crowded side of the board. 
 

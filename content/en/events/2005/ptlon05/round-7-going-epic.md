@@ -77,7 +77,7 @@ render_recovery:
 ---
 Geoffrey Siron first popped up on the radar at this year's World Championships as a member of the Belgian National Team. He next appeared in the Top 8 of Pro Tour-Columbus with his Blue-green Madness deck. He has kept a low profile since then but after reeling off six straight wins on Day One he was looking good for a second Sunday appearance this weekend.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm7_oisosiron.jpg"></div><div><i>Oiso had many a bomb, and Siron admitted he didn't like his chances.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e7/38/e7381e45bbc9ccf2d88de6cc7cdb79bb01e945c44437609f7267cd5cf716afc7.jpg"></div><div><i>Oiso had many a bomb, and Siron admitted he didn't like his chances.</i></div></td></tr></tbody></table>
 
 Had things taken a slightly different turn in Columbus, Siron could have easily faced off with Masashi Oiso in the semifinals - their bracket pushed through Pierre Canali and Olivier Ruel instead. Oiso was an early Player of the Year favorite with several strong Grand Prix - including a win in Boston - to go with his Top 8. He took off Pro Tour-Philadelphia due to school conflicts, although he says he would have found a way to get to Philly had he been aware of the Player's Club.
 
@@ -96,7 +96,7 @@ Siron's pick came out on turn two but never got to do its thing as he just curve
 Oiso missed his third land drop but recovered a turn later on Soratami Rainshaper.  
  Oiso weighed his options for a very long time before attacking with the flier and deploying one half of the Brothers Yamazaki. Siron's turn was more straightforward. He sent in his first striker and then followed through on his curve into Kami of the Painted Road. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm7_oiso.jpg"></div><div><i>The death stare of Masashi Oiso.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/11/9c/119c32480d723a6f7b7a2d698ff683c1ed25247848a4586ac2ad4f1e9670f724.jpg"></div><div><i>The death stare of Masashi Oiso.</i></div></td></tr></tbody></table>
 
 Oiso banged in for two more and then passed the turn with five mana open. Siron was wary and slowed down his pace. He attempted Torii Watchward and gave his Kami protection from red - Oiso responded with Barrel-Down Sokenzan. Brothers traded with Empty Graves. 
 
@@ -118,7 +118,7 @@ Siron 1, Oiso 1
 
 It is always amazing to watch Oiso make his mulligan decisions. He holds his cards out in front on him on the table and practically bores a hole in them going through all the different scenarios. He is not just deciding about whether or not to mulligan, but what will happen if he mulligans, and what will happen if he doesn't.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm7_siron.jpg"></div><div><i>Siron was looking toward a second Top 8 appearance.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/72/3f/723fe8cd03f6487ec2fdc6eb4e7f12a0203ffbdc06e36ccd16668ee7c1c0a5eb.jpg"></div><div><i>Siron was looking toward a second Top 8 appearance.</i></div></td></tr></tbody></table>
 
 After agonizing over his opening seven and finally sending them back, he barely needed a moment to send back the next six (that's what a no-lander will do for you). His five-card hand was remarkably competitive. He traded Akki Underling for a Skullsnatcher and followed with Soratami Rainshaper. 
 

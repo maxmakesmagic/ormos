@@ -82,7 +82,7 @@ Better than [Young Pyromancer](https://web.archive.org/web/20151108000000/http:/
 
 ### 2\. [Sensei's Divining Top](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
+[![](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
 While Legacy is a format oft defined by the staples like [Brainstorm](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) and [Wasteland](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland), there's one card that arguably stands just as tall as those stalwarts: [Sensei's Divining Top](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). In conjunction with [Counterbalance](https://web.archive.org/web/20151108000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance) it's been a powerful part of decks for years, and in the land-light manabases that drive the Legacy metagame a first turn Top can mean the difference between falling woefully behind and drawing things exactly when they're needed.
 

@@ -71,7 +71,7 @@ render_recovery:
   - Paradise Mantle
   occurrences: 17
 ---
-![Sean Buckley](https://www.wizards.com/sideboard/images/gporl04/fm4_1.jpg "Sean Buckley")
+![Sean Buckley](https://i.ormos.uk/8c/60/8c60bfed05ee1b6aace37e11e13094aad9e07f51ef186734fe9c42894b9d4c3a.jpg "Sean Buckley")
 
 Sean Buckley is a seventeen-year-old Magic player from Connecticut whose only Pro Tour points are from Grand Prix: Atlanta, though he says he is already qualified for Pro Tour: Columbus. William Jensen, or "Baby Huey" as he is more widely known, is a name that need little introduction He has four Pro Tour top 8 finishes, including a win with his team The Brockafellers at Pro Tour: Boston. Huey is widely considered one of the best Limited players in the world, and one of the best American Magic players period, though many Pros wonder what kind of success he could have if he actually played more consistently. His attendance at Magic events has been sporadic lately, to the point where it's actually a surprise to see him attend a non-Pro Tour caliber tournament.
 

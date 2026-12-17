@@ -86,7 +86,7 @@ render_recovery:
   - Prismatic Lens
   occurrences: 50
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r3_bauer_herberholz.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Bauer and Mark Herberholz battle it out on the big stage.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/54/ac/54acd4969cc0561fc3791a15fdc003d199d3522e79b7a311a633fb14a071780c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Michael Bauer and Mark Herberholz battle it out on the big stage.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With a camera crew hovering nearby at all times, amateur player Michael Bauer found himself under even more pressure than he normally would be staring down the barrel of a Pro Tour Champion. Mark Herberholz is not only the [Pro Tour–Honolulu](/en/events/2006/pthon06/living-on-heezy-street) Champion and appeared in the Top 8 of a Pro Tour four times, but he has also been the focus of attention from an outside film crew this week at Nationals. You know... just to add a little more pressure on the Long Island, NY player who qualified for the event via Regionals.
 
@@ -112,7 +112,7 @@ Bauer examined the array of three lands, which included Reflecting Pool and Drea
 
 "Just checking. I am just trying to figure out what you got."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r3_bauer.jpg">&#10;        </div>&#10;        <div>&#10;          <i>You can make black with the Reflecting Pool right now?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/1f/08/1f08b4da3856deaee98cb3c085796c5abaf1a302fc84864eaa7c373a0ec7d435.jpg">&#10;        </div>&#10;        <div>&#10;          <i>You can make black with the Reflecting Pool right now?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "I don't know..." shrugged Mark, who was much more interested in the blue mana he could make to dismiss Bauer's Reveillark with Cryptic Command.
 
@@ -142,7 +142,7 @@ Herberholz 1, Bauer 0
 
 Herberholz made the first play of the game with Wall of Roots, and Bauer reset the PT Champion's mana development to par with Fulminator Mage, taking out a Vivid Creek. He then bogied Mark when Sower of Temptation took a freshly grown Wall of Roots.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r3_herberholz.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Can I?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a7/e7/a7e7f31c1e25b77e7f52dc2ed3b5c9839ded59bb84ae7ccb11c2729a8e981a15.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Can I?</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mark looked to reset things with Firespout but Bauer had Pact of Negation (not to mention the (very much in vogue) counter on top of his deck to remind him to pay his usurious upkeep). Mark restocked his hand with Mulldrifter and also blocked the airways for the Sower. Bauer left the flyer back and sent in a Kitchen Finks and Mark was happy to trade with the Mulldrifter. Mark played another, but it was Vensered back to his hand.
 

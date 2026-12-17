@@ -83,7 +83,7 @@ Sam Stein, Level 2 player from the USA, had piloted his Affinity deck through al
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_muller_stein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein, running Affinity, faces a tough matchup against Andre Müller's Enduring Ideal.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8b/6e/8b6edd9c9dc55a8bdfccc59e22580363652cba0ff9ac2a651506a00a38045775.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein, running Affinity, faces a tough matchup against Andre Müller's Enduring Ideal.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This season is ripe with fast games in the Top 8. After Jacob Van Lunen's and Chris Lachmann's superfast match in the finals of San Diego, Müller set out to break their record.
 
@@ -99,7 +99,7 @@ Andre Müller had been psyched for this Pro Tour. He and the other Germans felt 
 
 Stein had the exact same opening, except that his artifact land was a Vault of Whispers instead of a Seat of the Synod this time. Müller suspended Lotus Bloom. Stein did not go aggressive, playing out only a Chromatic Star and not looking entirely happy. On the other hand, a poker player like him should be able to control is facial expressions and make a, well, **Magic** face.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_muller.jpg">&#10;        </div>&#10;        <div>&#10;          <i>That IS Andre Müller's poker face.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/38/17/38178225b1d843ecf94abee27d3a40e63db1fd0d7f0e5e1493df6878ac1cebaf.jpg">&#10;        </div>&#10;        <div>&#10;          <i>That IS Andre Müller's poker face.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Seal of Primordium was the first obstacle Stein threw in Müller's way. The German was just stockpiling on sacrifical lands, going to 17. A *second* Seal of Primordium from Stein was supposed to make it difficult for Müller to keep his enchantments in play. But Müller, when he resolved his Ideal the turn after, just searched out Pernicious Deed and blew up the two Seals. Stein possibly should have blown the Lotus Bloom on the upkeep it came into play (at least if he knew Pernicious Deed was a danger), but it made no difference in the end.
 
@@ -131,7 +131,7 @@ Even though he had just won a game, Stein didn't get his hopes up. "I've tested 
 
 ### Game 4
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/qf_stein.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein tries to hold on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bf/ac/bfacf821755d9062929cc1537f925b38bf849f6257f231cf3e8ccf0a62bc1d95.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sam Stein tries to hold on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Müller opened with two suspended Lotus Blooms, while Stein had the all too familiar Ornithopter and Arcbound Worker hand. Müller seemed confident that he would win this game, too, but Stein gave him just a small window, hitting for 9 damage with the help of Cranial Plating. "Next turn will probably be a kill turn. Three cards in hand, that could be anything," Müller speculated. His mana was plenty, but did he have a play? Judging by the amount of time that Müller took to decide on cracking his Lotus Bloom for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) and ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), he had a risky plan. Two Seething Songs and a Burning Wish later, Müller had Enduring Ideal for Pernicious Deed, with Pentad Prism and a sacrificial land to power it up.
 

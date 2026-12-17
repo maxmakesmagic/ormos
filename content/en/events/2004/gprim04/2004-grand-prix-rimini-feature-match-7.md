@@ -81,7 +81,7 @@ render_recovery:
   - Thoughtcast
   occurrences: 44
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/qf4_1.jpg) This is a Tooth and Nail (Pils) on Affinity (Brodzak) rematch. Both players faced each other in round 14. Brodzak won a close match as Pils won the first game top-decking a couple times in a row, before Brodzak won the next two games getting fortunate in his draws too, especially as he peeled an Atog for the win in Game 2.
+![](https://i.ormos.uk/b1/1d/b11d4d62a278c719814113658a45437c119324915de420c2b614b317a759539a.jpg) This is a Tooth and Nail (Pils) on Affinity (Brodzak) rematch. Both players faced each other in round 14. Brodzak won a close match as Pils won the first game top-decking a couple times in a row, before Brodzak won the next two games getting fortunate in his draws too, especially as he peeled an Atog for the win in Game 2.
 
 Brodzak declined the coin flip and asked for a die, and was glad with his choice as he won a very important roll. He had to mulligan once, but Pils made it even as he too took a trip to Paris. The German had to mulligan a second time though, and if Brodzak's opening hand was decent, it could be a very quick Game 1. 
 
@@ -99,7 +99,7 @@ Pils was now going to have the advantage of starting a game, maybe even keep a s
 
 Indeed, Pils kept his opening hand, a fine one too (4 forests, a Solemn, an Oxidize and a Tel-Jilad Justice), and it was Brodzak's turn to mulligan. Brodzak was good to go with his next six and Pils got to Oxidize Brodzak's turn one Vial. He then made Brodzak sac his Welding Jar when he targeted the Vault of Whispers with his Justice. Brodzak played a Glimmervoid and an Arcbound Worker. Pils took his third turn to Scry for a Cloudpost and put it into play. The Czech had no third land but got two Disciple of the Vault into play. Pils used another Justice to get rid of Brodzak's only artifact land, and all Brodzak could do was attack the German down to fourteen. Pils then summoned a Solemn, and Brodzak played a second Worker. Pils summoned another Jens and said go. Brozak finally drew a land and was able to play a Frogmite and a Thoughtcast. It seemed like Pils would quickly be in trouble if he didn't draw anything good. Except this time, his top card was…….
 
-![](http://www.wizards.com/sideboard/images/gprim04/qf4_2.jpg)
+![](https://i.ormos.uk/e0/8f/e08fa322022bf49a95b95503ac2599f077d85688365f99f468b4ad71a3a41d53.jpg)
 
 ….. a Platinum Angel.
 

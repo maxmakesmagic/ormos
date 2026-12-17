@@ -163,7 +163,7 @@ Albertus lost his match and that left only Nick as a lock for Day Two with the S
 
   
 
-*    **Saturday, July 24: 4:51 pm - Retrieving Info**![Tomohiro Kaji orders drinks for everyone!](https://www.wizards.com/sideboard/images/gpkl04/blog6.jpg "Tomohiro Kaji orders drinks for everyone!")
+*    **Saturday, July 24: 4:51 pm - Retrieving Info**![Tomohiro Kaji orders drinks for everyone!](https://i.ormos.uk/c5/cb/c5cbbb3b0eb7695b6eafcde0bda6a78fad4dd866aa4178c1982b0e3d66abd5a2.jpg "Tomohiro Kaji orders drinks for everyone!")
 
 I approached Oiso for more information about his Salvaging Station/Ironworks deck. He was politely demonstrating the combo to his fifth round opponent. There were judges and spectators huddled around as he did so--the deck is the early leader in the buzz race for this tournament. It turns out that he did not design the deck. It was originally designed by Tomohiro Kaji who is currently third in the Rookie of the Tear Race.
 
@@ -183,7 +183,7 @@ Fortunately, another former Rookie of the Year had something new up his sleeve. 
 
 Albertus was playing the same deck as the rest of his Singapore Squad. The group settled on a Green-White Slide deck that they have dubbed, "Not an Elf". Apparently they tested an Eternal Witness/Wirewood Symbiote deck for weeks before determining that the Witness was a Human Shaman. Nick Wong and company had to resort to my personal favorite method of Witness Protection--Astral Slide.
 
-![Albertus Law, unfortunately NOT a hidden character in Tekken 5.](https://www.wizards.com/sideboard/images/gpkl04/blog4.jpg "Albertus Law, unfortunately NOT a hidden character in Tekken 5.")
+![Albertus Law, unfortunately NOT a hidden character in Tekken 5.](https://i.ormos.uk/00/85/0085f41647b9663d4449e1f6b9d825ccf3b9a530ac341007259930b03da7eac2.jpg "Albertus Law, unfortunately NOT a hidden character in Tekken 5.")
 
 Game 2 saw Albertus Rampant Growth on turn two and on turn three he played a Scrabbling Claws. He put two Darksteel Citadels on top of Oiso's deck the next turn. Two turns later he Shamaned a Talisman and Creeping Molded an Ancient Den. One Reap and Sow and second Plow Under later they were onto Game 3. Oiso shrugged at his handful of Thoughtcasts and Fabricates with no blue mana to be found. 
 
@@ -195,7 +195,7 @@ He sacrificed a land to play a Myr Retriever and got back the Talisman, which he
 
 Law tapped five and attempted to Plow Under two Citadels but Oiso ate them both and burned for four. He dug with Thoughtcast on the next turn but could only mister and attack for one with his Retriever. Law cast Creeping Mold on the Ironworks and Oiso sacrificed his Retriever to fetch Scrabbling Claws. He used Second Sunrise EOT to return the Ironworks and Retriever to play. By this time a large crowd was gathering as word of Oiso's deck spread. 
 
-![Masashi Oiso can talk to the cards.](https://www.wizards.com/sideboard/images/gpkl04/blog5.jpg "Masashi Oiso can talk to the cards.")
+![Masashi Oiso can talk to the cards.](https://i.ormos.uk/42/c2/42c2ebdac38e142e60974e11acab4e81a191b5593ab4de4d987f5568549b8969.jpg "Masashi Oiso can talk to the cards.")
 
 Oiso dug deep with Thoughtcast, Claws, and Bauble until he found the cards he wanted. He sacrificed everything to the Ironworks and cast another Roar of Reclamation. He Fabricated for a Salvaging Station and played it with his abundant floating mana. He began to go off with the Salvaging Station, two Myr Retrievers, and a Conjurer's Bauble until he found a Fabricate and searched for a Pyrite Spellbomb. 
 
@@ -209,7 +209,7 @@ The words "He built a new Replenish…" were heard wafting from the crowd.
 
 While watching the Trial's last night there was one deck that I found myself pulling for in one of the later events. It was a mono-green deck that bore a passing resemblance to the Elf and Nail decks from US Regionals/Nationals. The deck had fallen out of favor without the card drawing of Skullclamp to power it up. Plus, with all the green decks running around since the debt of Eternal Witness, nobody really wanted to tap out for a Vernal Bloom that the opponent could take advantage of first.
 
-![Pulperm Phungrachit, you betta axe somebody!](https://www.wizards.com/sideboard/images/gpkl04/blog3.jpg "Pulperm Phungrachit, you betta axe somebody!")
+![Pulperm Phungrachit, you betta axe somebody!](https://i.ormos.uk/ba/d1/bad159f4fe9be8a98074deb4505f92e1192368e053deb0b0bb7fd0d092254ba9.jpg "Pulperm Phungrachit, you betta axe somebody!")
 
 Thailand's Pulperm Phungrachit came up with a new twist on the deck that utilizes a group of cards that seem as outlandish as the original listing of Elf and Nail. He retained the Symbiote/Wood Elf synergy and often has twice the land in play as his opponent by turn four or five. He presses that advantage with Beacon of Creation. The Beacon interacts with his Blasting Stations and Fecundity in ways that are downright sickening. In the third round of today's tournament I watched him kill an Arch-Slogger and draw five cards in the process with his combo. He finished his opponent off a turn later with Biorhythm.
 
@@ -233,7 +233,7 @@ It was a bit of a letdown. Starr is clearly a fan of Thompson and that was a lit
 
 The book that really nailed me was "Samaritan" by Richard Price. I have been a huge fan of Price's fro years going back to the "The Wanderers" and "Clockers". I hadn't read his previous book and I had been meaning to pick up his latest for months but kept putting it off. I grabbed a trade paperback of it at the airport and it kept me riveted from Hong Kong to Kuala Lumpur and even distracted me from my lunatic cab driver on the way to the hotel. I can't recommend it highly enough!
 
-![Nothing follows up a good Hot Dog on a Stick like ice skating!](https://www.wizards.com/sideboard/images/gpkl04/blog2.jpg "Nothing follows up a good Hot Dog on a Stick like ice skating!")
+![Nothing follows up a good Hot Dog on a Stick like ice skating!](https://i.ormos.uk/0f/23/0f231fba5c9a7bd198966f0846124c704f062f3f86abd4ce8540cf3edc7f6f33.jpg "Nothing follows up a good Hot Dog on a Stick like ice skating!")
 
 When I got to the hotel I made the mistake of letting my head hit the pillow at three in the afternoon and I woke up around 3am with only HBO to get me through to breakfast. Good grief, Rollerball is a bad film! I wandered over to the site after breakfast and was startled to find an ice skating rink on the middle of the mall. We are in the jungle just this side of the equator after all.
 

@@ -407,7 +407,7 @@ render_recovery:
 ---
 ### Itaru Ishida vs. Kazaya Hirabayashi
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r6fm1ja1.jpg)
+![](https://i.ormos.uk/e4/85/e4856c681243ea0c203490d945bb85f821dca26c465958c4748b2d4f8175febe.jpg)
 
 This round we have a battle of reanimation decks, as Hirabayashi's Angry Hermit inspired Dancing Ghoul deck goes up against Ishida's more traditional blue-black reanimator. Thus far both players have fared well, coming into this round at 5-0. This match is a contrast in reputations, as Ishida is one of Japan's most experienced Magic veterans, while Hirabayashi is extremely well-respected as a writer and deck builder.
 
@@ -417,7 +417,7 @@ Hirabayashi played Mox Diamond and City of Brass, and Ishida played Putrid Imp. 
 
 Ishida- 1 Hirabayashi- 0
 
-![](http://www.wizards.com/sideboard/images/gpoka04/r6fm1ja2.jpg)
+![](https://i.ormos.uk/8d/82/8d8257a9ca473609173603323999e59fecac28018fbf44fd9edc7fb4c4a5f6f1.jpg)
 
 ### Game 2
 

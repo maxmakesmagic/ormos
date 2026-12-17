@@ -84,7 +84,7 @@ Tomoya Fujimoto was second on the Japanese squad with 28 individual points, but 
 
 Makihito Mihara was the rock that paced the Japanese team in individual competition with a whopping 34 points in the Swiss rounds. He finished the individual competition in 49th place. He finished 2-2 in team rounds, but with his teammates going undefeated, it was hardly needed.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/teamsStyled/japan.jpg)
+![](https://i.ormos.uk/7b/d7/7bd7836db67cfee6e61615dea3265fe8467cdfaed6d0943a9d2557123de43bdc.jpg)
 
 **Name**: Ryuichiro Ishida  
 **Age**: 23  
@@ -139,7 +139,7 @@ Jonassen dominated Standard this weekend, going 5-1 in the individual rounds and
 
 Nordahl stumbled out of the gate with an unfortunate 1-5 Standard record, but immediately rebounded by being one of only a handful of players with a perfect draft record on Day Two before rounding out his weekend with a 3-3 in Modern. But where he really made noise was in Legacy with a 4-0 record, facing down teams from Sweden, Finland, Mexico and Denmark. He'll face off against Tomoya Fujimoto in a battle of undefeated Legacy players.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/teamsStyled/norway.jpg)
+![](https://i.ormos.uk/f9/77/f977aa3ec99a978c6ac0bd7e6758bb01e76e662a47e25067866c8842cfaeebee.jpg)
 
 **Name**: Sveinung "Sene" Bjørnerud  
 **Age**: 22  

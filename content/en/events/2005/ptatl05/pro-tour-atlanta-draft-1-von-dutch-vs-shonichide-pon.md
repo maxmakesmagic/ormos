@@ -257,7 +257,7 @@ render_recovery:
 
 Von Dutch -- Jeroen Remie, Kamiel Cornelissen, and Jelger Wiegersma -- were a lock to make Day 2 after Round 4, they started 4-0 but now have found themselves on a slide. They have lost their last two rounds and now sit at a 4-2 record. Shonichide Pon -- Masashi Oiso, Katsuhito Mori, Masahiko Morita -- need to win out to keep the dream of a Top 4 alive. Only three Japanese teams made Day 2 but they have come to own the Rochester Draft format in the past year.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/dr1_vondutch.jpg"><br><i>Von Dutch had their work cut out for them.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ec/62/ec62d0fd965aacb90dd347561be493e9d7a76b09b90b182313c99e707871004c.jpg"><br><i>Von Dutch had their work cut out for them.</i></td></tr></tbody></table>
 
 Shonichide Pon won the die roll and elected to draft second. That seems to be the consensus among the pros in this format: let your opponent place his colors first and then you change your color choices to form the good matchups. The black removal of Rend Spirit and Rend Flesh puts a strain on what type of deck it wants to face off against. 
 
@@ -276,7 +276,7 @@ Cornelissen had a chance to help his team out with a strong last pack of *Champi
 
 *Betrayers of Kamigawa* saw Shonichide Pon pull farther and farther ahead. Cornelissen first-picked a Floodbringer, leaving Horobi's Whisper to fall to his opponent, Morita. Cornelissen must have been in desperate need for cards to let such a powerful card as the Whisper go to his opponent, especially considering that he was blue-white. The only answers he had were a Blessed Breath and the aforementioned Hisoka's Defiance.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptatl05/dr1_crowd.jpg"><br><i>The draft drew quite a crowd.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c4/b4/c4b413da9af8fd9362884f6076ecb82b0145a1a61353a05fb465d36ec357e112.jpg"><br><i>The draft drew quite a crowd.</i></td></tr></tbody></table>
 
 Oiso took advantage of a Kodama's Reach that he had grabbed earlier in the draft to splash a Torrent of Stone while leaving Mori a Ninja of the Deep Hours. Then Mori picked up a Ronin Warclub.
 

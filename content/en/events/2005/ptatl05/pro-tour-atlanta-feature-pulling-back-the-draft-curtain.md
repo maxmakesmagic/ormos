@@ -79,7 +79,7 @@ We posed a series of questions to some of the top Pros here in Atlanta about how
 **Team: Von Dutch**  
 **Name: Jeroen Remie**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_remie.jpg"></div><div><i>Jeroen Remie</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/28/58/285800743052c55d28009b4d58cd38f7786775562ddc45b2c683c96814fb2599.jpg"></div><div><i>Jeroen Remie</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -108,7 +108,7 @@ Waxmane Baku, Matsu-Tribe Sniper, and Horobi's Whisper. The rest of the commons 
 **Team: Dave's The Boss**  
 **Name: Paul Rietzl**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_rietzl.jpg"></div><div><i>Paul Rietzl</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/95/d4/95d4962a0fb10bec33c346bc428cecb9229e2fd54132f4f5b3ba683219724285.jpg"></div><div><i>Paul Rietzl</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -162,7 +162,7 @@ Matsu-Tribe Sniper just shuts down their blue and/or white deck.
 **Team: Sherman's March**  
 **Name: Craig Krempels**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_krempels.jpg"></div><div><i>Craig Krempels</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/55/8b/558bb9ad9f536f811c88d9b148d101e4311a7b4bab127b759fbc28c46195e290.jpg"></div><div><i>Craig Krempels</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -185,7 +185,7 @@ Hey! I don't write **Magic** strategy articles for a reason!
 **Team: Free Yayo**  
 **Name: Zach Parker**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_parker.jpg"></div><div><i>Zach Parker</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/79/87/7987cd551a463fcae7c2b97144a89b450380dca24653e0eb7df0a061b60a61fe.jpg"></div><div><i>Zach Parker</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -222,7 +222,7 @@ White: Waxmane, Kami of False Hope
 **Team: Big Tyming w/A.Derosa**  
 **Name: Antonino DeRosa**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_derosa.jpg"></div><div><i>Antonino DeRosa</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/df/69/df69fa2987103514f80171b6a56e61e8874220b9b3948729dea3edee6f43462d.jpg"></div><div><i>Antonino DeRosa</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -247,7 +247,7 @@ Not a specific card . . . it is all about matchups, synergy, and mana curve.
 **Team: NFC**  
 **Name: Osyp Lebedowicz**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_osyp.jpg"></div><div><i>Osyp Lebedowicz</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/61/aa/61aafe284b4dda66b9073c95a55de98dc84a01f55bf96e9b7722cdff21a74ead.jpg"></div><div><i>Osyp Lebedowicz</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -276,7 +276,7 @@ Waxmane Baku is so good.
 **Team: Boat**  
 **Name: Tiago Chan**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_chan.jpg"></div><div><i>Tiago Chan</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/55/79/557937ca9fcc4b158ec1e687d900e3b33be0464ccb9e3dc2d9da22b318307e79.jpg"></div><div><i>Tiago Chan</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 
@@ -303,7 +303,7 @@ Waxmane Baku, Horobi's Whisper and Torrent of Stone. None of us have played much
 **Team: Squads, Packs, Souls**  
 **Name: Joseph Crosby**
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/team_crosby.jpg"></div><div><i>Joseph Crosby</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8a/5a/8a5a36df9433eef81cdd05df24142665ed5707883ff588bd73e88aec23a9f6ad.jpg"></div><div><i>Joseph Crosby</i></div></td></tr></tbody></table>
 
 **Who is calling your team's draft? Why?**
 

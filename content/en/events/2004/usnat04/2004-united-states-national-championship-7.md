@@ -60,7 +60,7 @@ render_recovery:
   - Skullclamp
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/usnat04/thurs_night.jpg)
+![](https://i.ormos.uk/00/89/0089b367c4db26396baa41c411282671913c953c8b18a82757cd44cd194d6bc1.jpg)
 
 177 players have come to Kansas City this weekend, looking to earn a spot on the United States National Team, and a piece of the $70,000 up for grabs. This tournament is the stuff of Magic legends, as it has existed since before the first Pro Tour took place. Names such as Jon Finkel, Mike Long, Matt Place, Justin Gary, Mark Justice, Eugene Harvey and Zvi Mowshowitz made their mark at this tournament, often using it as a landmark accomplishment to either jumpstart a Magic career, or solidify a reputation. This weekend the tradition continues, as a new generation of American competitors look to make a statement come Worlds, and reclaim the ground that has been lost recently to European and Japanese players in international competition.
 

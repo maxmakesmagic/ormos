@@ -265,7 +265,7 @@ The specter of the Faerie deck hung over this tournament in the days leading up 
 
 PV’s first hand was a bit of a clunker, so he sent it back. His reward? Six nonlands. He quickly went to five, shaking his head. His first two turns were playing a Mutavault and then attacking with it. Meanwhile, van Medevoort was suspending Ancestral Vision and dropping Bitterblossom. PV took the opportunity to main-phase a Scion of Oona.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r10_damo%20da%20rosa_van%20medevoort.jpg"><br><i>Robert van Medevoort and Paulo Vitor Damo da Rosa are both packing Faeries </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8a/7d/8a7d9afec395de9569b554cdad2d055819c639808545536ed9deb72390093353.jpg"><br><i>Robert van Medevoort and Paulo Vitor Damo da Rosa are both packing Faeries </i></td></tr></tbody></table>
 
 Van Medevoort untapped, then went for the gusto with a second Bitterblossom. For good measure, he suspended a second Vision. PV started to send his Mutavault, keeping the Faerie population somewhat in check. The second time, van Medevoort tried to interpose a Vendillion Clique, but Spellstutter Sprite sent it to the bin. Van Medevoort was still waiting on his fourth land.
 

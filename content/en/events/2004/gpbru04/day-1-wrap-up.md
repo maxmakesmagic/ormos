@@ -53,7 +53,7 @@ archive_source:
   sha256: 8d18fcad0e17b26442125feb5000a5f0659a38232282527dd2f1afe84185204e
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/day2.jpg) 
+![](https://i.ormos.uk/fc/49/fc49b4dde1fd17641113baf9b4dbdadf52ac8d1a5b2ab9d6fde382cfe3bfcf45.jpg) 
 
 Day one of Grand Prix Brussels is over! 
 

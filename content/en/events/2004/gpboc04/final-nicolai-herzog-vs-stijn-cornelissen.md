@@ -85,7 +85,7 @@ render_recovery:
   - Darksteel Colossus
   occurrences: 38
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fin4_1.jpg) Nicolai is certainly the most experienced player in this matchup, having just won GP Amsterdam a few months ago. Cornelissen is a veteran team player, though, having played in various Dutch teams in the last few Team Pro Tours. Both have green decks, but got slim pickings in the draft. Nicolai's creatures are slightly better, but Stijn has the powerful Grab the Reins to swing games.
+![](https://i.ormos.uk/92/3d/923d3104f9b7d4554082506deed0cf04c600b9e9522c522fd30e9830ea40fd05.jpg) Nicolai is certainly the most experienced player in this matchup, having just won GP Amsterdam a few months ago. Cornelissen is a veteran team player, though, having played in various Dutch teams in the last few Team Pro Tours. Both have green decks, but got slim pickings in the draft. Nicolai's creatures are slightly better, but Stijn has the powerful Grab the Reins to swing games.
 
 ### Game 1
 
@@ -105,6 +105,6 @@ Nicolai had only an Alpha Myr for his next turn, but that was enough to hold bac
 
 Both players kept their first hands, with Nicolai having 6 mana cards in hand and a Fangren Hunter. The first play was his, with an Iron Myr hasting out a Vulshok Berserker. Stijn had no turn three play, but played his own Berserker on turn 4, swinging back. Nicolai busted out his Hunter, and was looking at the dream start for a red/green mage. However, his hand was now all lands, and he had to try to keep up the pressure somehow. The Dutchman played a Clockwork Vorrac, which meant that Nicolai would have to swing in with both creatures, leaving the board empty except for Nico's myr. He played Talisman and Ingot, and the Dutch played an Arcbound Hybrid and attacked.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fin4_2.jpg)
+![](https://i.ormos.uk/03/c9/03c9fea6bd74f87c36c9e4e33e8286de4d62479255f0c51672e2cbae8454cc34.jpg)
 
 Nicolai was at this point hoping to draw a Darksteel Colossus to go with his enormous supply of mana, but none was forthcoming. Instead, Stijn played a Trolls of Tel-Jilad. Nicolai got another land, and was beat down by Stijn's huge creatures. The Myr had to chump the Troll, and Stijn followed up with a Tel-Jilad Chosen. Goblin Dirigible wasn't going to do it for the Norwegian, prompting a concession.

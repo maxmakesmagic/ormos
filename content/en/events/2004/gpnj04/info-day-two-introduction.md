@@ -53,7 +53,7 @@ archive_source:
   sha256: 904102d568f44afad40f3c9544d78a3ab4afe941b25b0819bdc0fa2403f0a816
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnj04/day1.jpg)
+![](https://i.ormos.uk/05/9f/059fb13ba8c5b52ccf245b64954eaf5aa5d207b2b25d35a25e404a761fc57a91.jpg)
 
 Things are underway again here in New Jersey. 128 players will play through six rounds of swiss today in order to determine which eight will make it to the elimination rounds. Eugene Harvey, John Pelcak, Paul Russell, and Josh Rider were the four undefeated players going into the day, but Pelcak and Russell quickly fell, and when Harvey defeated Rider in round 11, Eugenius stood alone at the top of the standings. 
 

@@ -631,7 +631,7 @@ render_recovery:
 ---
 * * *
 
-![Craig Krempels](http://www.wizards.com/sideboard/images/ptsea04/dr3_1.jpg)
+![Craig Krempels](https://i.ormos.uk/de/c9/dec995bdf496b4c2f976adb8943d3c25043956e55001de0d5842b326777f9538.jpg)
 
 Some deck pools are easier to work with than others, but it's the most challenging ones that separate the top teams from the "almost" guys. Though it started out well for The American Way, by the time all the cards had been laid out it was clear these guys would have some work to do.
 

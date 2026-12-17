@@ -206,7 +206,7 @@ render_recovery:
 [![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Top 8 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpslc12/welcome) 
 
-[![](http://www.wizards.com/mtg/images/daily/events/ArrowR.png)  
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)  
 Day 2 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpslc12/day2) 
 
   

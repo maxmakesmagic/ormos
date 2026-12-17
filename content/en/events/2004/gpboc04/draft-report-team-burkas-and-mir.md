@@ -143,7 +143,7 @@ render_recovery:
   - Krark-Clan Stoker
   occurrences: 131
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/dr3_1.jpg) These two are among the most experienced teams at the tournament. Recent PT Amsterdam winner Nicolai Herzog has teamed with fellow PT Amsterdam Top 8er Anton Jonsson and Pro Tour mainstay Tuomo Nieminen. On the other side of the table is PT New Orleans Top 8 player Hans Joachim Hoeh, world champion Daniel Zink and Daniel Mueller.
+![](https://i.ormos.uk/24/ea/24ea3e38cabb765601ab6309c0adf3b4edd80ee71527b203f326c6fbb20cc6aa.jpg) These two are among the most experienced teams at the tournament. Recent PT Amsterdam winner Nicolai Herzog has teamed with fellow PT Amsterdam Top 8er Anton Jonsson and Pro Tour mainstay Tuomo Nieminen. On the other side of the table is PT New Orleans Top 8 player Hans Joachim Hoeh, world champion Daniel Zink and Daniel Mueller.
 
 The Nordic team kicked off the draft with a pretty strong booster, Anton picking Viridian Longbow, and Tuomo getting a Spikeshot Goblin. Hoeh chose Chosen, showing a preference for green in the A seat. Zink got a Pewter Golem, and Mueller got a Granite Shard. Nicolai got a great wheel in Thirst For Knowledge and Consume Spirit, moving directly into heavy black. 
 
@@ -183,7 +183,7 @@ Zink opened another Quicksilver Behemoth, giving Mueller a Barbed Lightning. Nic
 
 Mueller's final booster gave him an Echoing Ruin. Nicolai took Greater Harvester, which looks pretty good in his almost mono-black deck. Anton hated an Essence Drain, and Tuomo took an Oxidize. Hoeh continued with his arcbound plan, getting a slith and a bruiser. Zink got a good black wheel with Dross Golem and Grimclaw Bats.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/dr3_2.jpg)
+![](https://i.ormos.uk/97/b9/97b9b85d949f7f3d21b70f715a4337e837a5c94f4c4d36aec05b442acf096408.jpg)
 
 The final booster was powerful as well, with Nico opening and taking Chittering Rats. Anton chose Leonin Bola over Hoverguard Observer, and Tuomo took Barbed Lightning. Hoeh got the clunky team of Tangle Spider and Roaring Slagwurm, while Zink got the Observer and an Oxidda Golem. Mueller took a Talon of Pain and Krark-Clan Stoker. 
 

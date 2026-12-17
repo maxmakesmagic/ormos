@@ -73,7 +73,7 @@ Both at 4-2, Luis Scott-Vargas and Chris Lachmann have performed well so far, bu
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r7_lachmann_scott-vargas.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Lachmann and Luis Scott-Vargas study the board as spectators look on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/18/fc/18fc736bf7d6507bc8226044b7b9ac7d5464392893a2a5e1fb485e4dfe6f48b8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris Lachmann and Luis Scott-Vargas study the board as spectators look on.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Both kept seven-card hands and Scott-Vargas, on the play, started things off with a turn-three Flickerwisp. Lachmann answered with that always-on-time, turn-three Silkbind Faerie that kept Scott-Vargas's ‘wisp and two newly made Safehold Sentries to a crawl. A turn-five Prison Term on Flickerwisp left Lachmann mana open for his flyer's untap ability, and his second attack brought Scott-Vargas to 18—breaking him down one step at a time. However, in the wars of the untappers, the Safehold Sentry was the victory. After Lachmann tapped one down, it simply untapped, and both Elites went to the red zone, getting in for 2 (as the other was blocked by the Silkbind).
 

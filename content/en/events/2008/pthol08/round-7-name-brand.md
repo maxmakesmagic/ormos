@@ -429,7 +429,7 @@ render_recovery:
 
 Paulo Vitor Damo da Rosa. Guillaume Wafo-Tapa. Seven incredible names. Two players. One winner.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_da%20rosa.jpg"><br><i> Brazilian Paulo Vitor Damo da Rosa is ready to spring.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f5/da/f5da5598dbabef9d9f0abce4e0415feb0c3f62d6bb9e7fa84cef6e622bd4f935.jpg"><br><i> Brazilian Paulo Vitor Damo da Rosa is ready to spring.</i></td></tr></tbody></table>
 
 Here in Round 7, I found myself in a spot in which I try to put myself as frequently as possible: in a prime spot to watch Guillaume Wafo-Tapo play **Magic: The Gathering**. Right now, Wafo-Tapo is one of the top players on the planet. Watching him play is reminiscent of watching Kai or Finkel play back in the day (or even at the last PT, in Finkel’s case). He’s always calm, always deliberate, and best, almost never wrong. He plays the game on his own level.
 
@@ -447,7 +447,7 @@ Damo da Rosa finally played a spell during his own turn when his Ancestral Visio
 
 Damo da Rosa kept to his game plan, merely drawing a card, playing a land, and passing the turn. After Wafo-Tapa had drawn a card, Damo da Rosa played a Vendilion Clique to try and strip some goods out of Wafo-Tapa’s hand. A Makeshift Mannequin went to the bottom, and it wasn’t replaced with anything of any real value. Wafo-Tapa just attacked with his Kitchen Finks and Cloudthresher, the latter of which got Terrored. Da Rosa was running low on gasoline, and didn’t have the cash to fill up his tank. Luckily for him, his following swing brought Wafo-Tapa down to a precarious 3. Wafo-Tapa calmly (like there’s any other way for him) drew his card, tapped six mana, and played Oona, Queen of the Fae. A Rune Snag was easily paid for, leaving Wafo-Tapa with three untapped lands and a firmer grip on the game.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_wafo-tapa.jpg"><br><i> Frenchman Guillaume Wafo-Tapa is piloting an unusual deck, to say the least.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/29/d229e8e55dbb0a927d8e28261700360621a7f9f5f0ab53efcb61c6945aa27bc0.jpg"><br><i> Frenchman Guillaume Wafo-Tapa is piloting an unusual deck, to say the least.</i></td></tr></tbody></table>
 
 When Damo da Rosa sent his Faerie Conclave and Vendilion Clique in on the following turn, Wafo-Tapa activated his Oona for two naming blue. Since it’s apparent by now that Wafo-Tapa can do no wrong, I shouldn’t need to tell you that he hit two cards, removing Rune Snag and a Mistbind Clique from the game. Oona then jumped in front of the Faerie Conclave, and one of his tokens jumped in front of the Clique. A Scion of Oona kept the Clique alive, but there was no such help for the Conclave. When the Queen of the Fae wants a Faerie dead, they die. Wafo-Tapa retaliated by sending his Kitchen Finks and his remaining token in to knock Damo da Rosa down to 5.
 
@@ -465,7 +465,7 @@ After that, things got kind of quiet. Both players just drew their cards and pla
 
 During Wafo-Tapa’s next upkeep, Damo da Rosa tried a Mistbind Clique, which was Dismissed by a Cryptic Command. On the following turn, Damo da Rosa’s Ancestral Vision went down to its last counter, and he set another one up to come off four turns later. When the first Vision did come off on the next turn, it too was Dismissed by Cryptic Command. Damo da Rosa just shrugged and dropped a Bitterblossom. Wafo-Tapa drew his card and asked Damo da Rosa how many cards he had. Wafo-Tapa had four himself, and Damo da Rosa had a mere two, but he had a Bitterblossom in play now, and a ton of life to spare for it. Wafo-Tapa thought for a bit before deciding to evoke a Wispmare in an attempt to kill the enchantment. Damo da Rosa responded by activating his Mutavault and trying to Spellstutter Sprite Wafo-Tapa’s little pony. In response to that, Wafo-Tapa dug a little further into his deck with a Careful Consideration and found himself a Slaughter Pact to kill the Mutavault. Consequently, the Sprite hit play and couldn’t counter the Wispmare, which destroyed the Bitterblossom. Things never got this complicated with *Fifth Edition* rules...
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r7_da%20rosa_wafo-tapa.jpg"><br><i> This ‘masters edition’ feature match draws a crowd.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ec/5d/ec5d7cff72a18d81ab177c4bb385d15a0d5c1cb6335cd32fea6e7f286dd0e6b5.jpg"><br><i> This ‘masters edition’ feature match draws a crowd.</i></td></tr></tbody></table>
 
 The Sprite may not have stopped the Wispmare, but it still got its beat on. Pendelhaven gave it an extra boost and dropped Wafo-Tapa to 14. And then there was Oona. How is a Faerie deck supposed to win if their Queen is batting for the other team? All Damo da Rosa could do was draw and pass his turn, which lead to the first of many Oona activations by Wafo-Tapa. Four cards later, he had himself a shiny new Faerie Rogue token. On top of that, Oona smashed in on the next turn to drop Damo da Rosa to 13. Yes, that’s right, Oona has a game-winning ability *and* has a 5/5 flying body to boot. Seriously, I’d vote for her.
 

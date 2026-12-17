@@ -84,7 +84,7 @@ With a lot of players secure in their Top 8 berths, it fell to the reigning Worl
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/r13fm_connor_mihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sean Connor and Makihito Mihara play out the classic control vs. aggromatchup.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/da/ff/daffc786a9da1f5f989a7fc6ea2d436fff1cb7e4a9c6f88a9c80f5c0c41d0ddb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sean Connor and Makihito Mihara play out the classic control vs. aggromatchup.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sean Connor won the dice roll and began as he meant to go on with a Barbarian Ring and Skirk Prospector on his first turn, while Makihito Mihara responded immediately with a Chrome Mox and Plains that allowing him to play a Chalice of the Void on the first turn, putting a single counter on. The Chalice immediately set to work and caught Sean out as on his second turn he tried to play a Rite of Flame to bring his Goblin Warchief into play, but when he was reminded about the Chalice, Connor could only shake his head at his error and pass the turn back to Mihara
 

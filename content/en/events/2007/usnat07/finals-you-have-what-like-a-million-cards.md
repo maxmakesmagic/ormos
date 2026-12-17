@@ -128,7 +128,7 @@ Luis Scott-Vargas 2, Thomas Drake 1
 
 ### Game 4
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/F_Scott-Vargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas stays ahead with Drake snapping at his heels.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/52/db/52db01f877f618ebd69547d3fbe90673edf3138d76c8f667ed8e3d29301c0b3a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas stays ahead with Drake snapping at his heels.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 To start the fourth game, Thomas mulled for a minute or two before deciding to throw his hand back. After he decided to keep his next six, Luis finally checked his hand and deemed it unworthy as well. Just like Thomas, he kept his next six. Luis's six card hand was a one-lander, though, as was evidenced by his missed land drops on turns two, three, and four. Then Thomas had a Rider for Luis's lone land and a Momentary Blink for the one he had just drawn, this game ended up in a repeat of the second. Less than two minutes in, and a win for Thomas Drake.
 

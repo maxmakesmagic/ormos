@@ -93,7 +93,7 @@ Lee fanned opened his cards and pretty much decided to keep his hand instantly. 
 
 Pitching a pair of [Simian Spirit Guide](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide), he threw out [Blood Moon](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) on his very first turn, causing the audience and Watanabe to wince.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 With Watanabe totally locked out, Lee proceeded to cast [Desperate Ritual](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ritual) to resolve [Through the Breach](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach). [Worldspine Wurm](https://web.archive.org/web/20150627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm) rushed into the red zone and when it bit the dust at the end of the turn, that left three 5/5 Wurms in its wake.
 

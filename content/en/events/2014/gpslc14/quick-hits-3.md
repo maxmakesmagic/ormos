@@ -69,7 +69,7 @@ As the final limited Grand Prix before the release of *Khans of Tarkir*, Grand P
 
 **David Ochoa, top 8 Pro Tour Seattle 2012** 
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%20Rot)
+![](https://i.ormos.uk/15/a6/15a6b6097189a8ea85a92c3b3e66333b461f64bb8b3daca0005b3a1d3b396405.jpg)
 
 ![](http://media.wizards.com/2014/events/gpslc14/Ochoa.jpg)
 

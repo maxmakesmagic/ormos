@@ -59,7 +59,7 @@ render_recovery:
 ---
 ### Stuart Wright
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/wright.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stuart Wright</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ae/fc/aefc8e5c443537b3ac5a65da4f117496442d43b3317a4541eaf26b0d9f0d32a7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Stuart Wright</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 23
 
@@ -99,7 +99,7 @@ Birmingham, probably. Maybe somewhere a little further north, but somewhere fair
 
 ### Craig Stevenson
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8stevenson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Stevenson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/30/42/3042bee3514e1cb83318c293cdea4988a30f2486073fd5729108e9d29d5daef8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Craig Stevenson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 32
 
@@ -139,7 +139,7 @@ Leeds! Or else somewhere as central as possible.
 
 ### Pete Norris
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8norris.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pete Norris</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/87/20/87208392b1fde9898b35a0b0a860fbf83931c929346437240c8308d2e0864c47.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pete Norris</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 29
 
@@ -179,7 +179,7 @@ Birmingham. It's central, easy to get to and has an airport.
 
 ### David Yendall
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8yendall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Yendall</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/e2/be/e2bece5d65b83fb6bae189e2fef7a5bbde4ae4a4b50a891ee69c621f220e4bbf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Yendall</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 14
 
@@ -219,7 +219,7 @@ London
 
 ### Ian Riboulet
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8riboulet.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ian Riboulet</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c8/ff/c8ffdfa49e8de465e1ebe5c93203c042b759e612ac48ca65f6f963a924d76837.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ian Riboulet</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 19
 
@@ -257,7 +257,7 @@ London or Cardiff
 
 ### Paul Gower
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8gower.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Gower</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/70/6f/706f36d2b98af0600837389d0defd388bfcce4007c8c96b7a46361d022aeca32.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Paul Gower</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 29
 
@@ -295,7 +295,7 @@ England would be nice.
 
 ### Calum Stephenson
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8stephenson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Calum Stephenson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/69/d6/69d67fb4a9acf62c4444c4dafb5b79d5840782903ac5ed62d20aa1d0f4c801d2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Calum Stephenson</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 20
 
@@ -335,7 +335,7 @@ Birmingham.
 
 ### Andrew Clayton
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ennat06/t8clayton.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Andrew Clayton</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ca/f9/caf934b5116927962a11f7736308d58c6f5f37eaee22e5d3d1bd487498fb3b9c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Andrew Clayton</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 23
 

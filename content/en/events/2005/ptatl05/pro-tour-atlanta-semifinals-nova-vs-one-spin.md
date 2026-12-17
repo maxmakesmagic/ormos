@@ -82,7 +82,7 @@ render_recovery:
 ---
 One Spin have come a long way since their Top 4 at Grand Prix-Osaka in January. This team of close friends seems to love to game together, and they had an awesome instructor for this tournament in Japanese Team Rochester master Itaru Ishida.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/sf2_saito.jpg"></div><div><i>Tomoharu Saito had a tough matchup against Nassif.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e5/ad/e5ad7d0531d5987a3a4522f27c4e8ea3dbfe8cc75aed95b15746fe9eaa8459db.jpg"></div><div><i>Tomoharu Saito had a tough matchup against Nassif.</i></div></td></tr></tbody></table>
 
 However, coming out of the draft, they found themselves in a very difficult position. Gabriel Nassif's green-red deck looked to be a near lock for victory over Tomoharu Saito and his underpowered black-green deck, and David Rood's blue-red double-Glacial Ray deck looked to have a large advantage over Kenji Tsumura's blue-white deck. The only place where they managed to put Nova into a tough spot was giving Kumano, Master Yamabushi to Tomohiro Kaji against Gab Tsang and his black-white deck that had precisely zero answers to a resolved red Masticore.
 
@@ -90,7 +90,7 @@ Nassif's opening hand was gassy except for the fact that it had no green source 
 
 Nassif paused to consider his options for turn three, staring at the Kami of the Hunt and Ronin Houndmaster in hand before sending with the Budoka and casting the Kami. Saito attacked back with his Ronin, making Nassif pause again (this will probably happen a lot this match -- Nassif tends to be very deliberate), before letting the rat through unblocked. Saito followed with a Sakura-Tribe Springcaller. From there the game hit a stall, as both players battened the hatches while calling reinforcements and waiting for some source of advantage.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/sf2_nassif.jpg"></div><div><i>This look belies Nassif's advantage.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/03/96/03964e1c54fe58d2a180885232a3f71f7d676764e9f545b4d436e38f41153a24.jpg"></div><div><i>This look belies Nassif's advantage.</i></div></td></tr></tbody></table>
 
 Nassif actually complained about the pace of Saito's play at this point, and rightly so -- Saito was actually taking minutes (and sometimes many of them) every time he activated his Top. The table judge briefly conferred with another judge before asking Saito to speed up his pace of play. 
 
@@ -112,7 +112,7 @@ Interestingly, Nassif brought out the sideboard for Game 2, taking out two Soken
 
 Nassif's hand for Game 2 was Iwamori, Honden of Life's Web, Sosuke's Summons plus Yamabushi's Storm and Ronin Houndmaster. He'd need a bit of help in order to make a go of things, but kept it anyway. Saito played a turn-two Budoka Gardener, while Nassif drew the Mountain he needed and played a turn-three Gnarled Mass after Saito Reached for two more lands. Saito used his Gardner to gain an even bigger lead in lands and cast Orochi Sustainer plus Gibbering Kami. Nassif just took that as his cue to drop Iwamori of the Open Fist on the board and then turn away, hoping Saito had no free legendary creature to throw down. Saito grimaced and did nothing, giving Nassif a board of fatties even a Turian could love.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/sf2_end.jpg"></div><div><i>And with the handshake, Nova was on to the Final.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/55/0f/550fa973a51f2602e9c2de1db3d196580892e1e0defbe364a8619c5cd1537d2c.jpg"></div><div><i>And with the handshake, Nova was on to the Final.</i></div></td></tr></tbody></table>
 
 On his turn Saito had some decisions to make, using his Top to draw an extra card from his deck and then casting Loam Dweller before sending things back at Nassif, leaving seven power of blockers on the board. Nassif cast Ronin Houndmaster and brought the noise. Blockers plus Yamabushi's Storm left Saito bereft of any men, and his one card in hand would have to be amazing to pull this one out. A Kami of the Hunt from Gab and a grip of lands displayed by Saito meant that Nassif and his Nova teammates were off to the finals of Pro Tour-Atlanta 2005.
 

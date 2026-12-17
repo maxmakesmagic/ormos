@@ -111,7 +111,7 @@ Two familiar Pro Tour faces will not be making the trip to Japan. Having recentl
 
 ### Players to watch
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/ptams04/fm15ja_2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9f/a7/9fa7e3125243af38bb2841c8dfa0c6d48b5c36584b26d6a1326578bf2cd64231.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Anton Jonsson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Well, how about the aforementioned **Anton Jonsson** for starters? Anton finished in the Top 8 of both of last season’s Limited Pro Tours and more recently finished in the Top 8 of Grand Prix–Helsinki. He is considered to be one of the top Limited minds in the game and is a serious threat to win any Limited (or Constructed for that matter -- he has two PT Top 8s in that half of the game as well) Pro Tour. The only X-factor for Anton is how much practice he has been able to get in. The Swedish **Magic** scene is not what it once was and Anton has found himself without easy access to high-quality playtesting.
 
@@ -125,7 +125,7 @@ While we are talking about France, there are a few other players I would be remi
 
 **Pierre Canali** will be under a microscope to see how he fares in the Limited environment. He did not sound optimistic about his chances when I interviewed him a couple weeks ago but, come to think of it, he did not sound too confident at any point during the weekend of Columbus -- even after he won $30,000. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/pttok01/653.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tsuyoshi Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/80/b0/80b0f05690742723553e7a10a0e16c6b20dcc5056072a984fd13cd722a9f5dd2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tsuyoshi Fujita</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 No group of players enjoys the home-crowd advantage quite like the Japanese. The Japanese **Magic** community always seems to rise to the challenge in hometown events. All of their breakthrough events have been on home soil from **Tsuyoshi Fujita’s** second-place finish at Pro Tour–Tokyo to **Masashiro Kuroda’s** Big Red victory in Kobe.
 

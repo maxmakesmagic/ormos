@@ -84,7 +84,7 @@ David Caplan
 Paulo Vitor Damo da Rosa  
 (Tempered Steel) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf2)
 
   
 [Richard Bland  
@@ -99,7 +99,7 @@ Ironic that I would get to cover the Tempered Steel on Mono-Red quarterfinals ma
 
 This weekend had already seen a series of historic moments. The newest class was inducted into the Hall of Fame. Team Channel Fireball *dominated* the tournament, cementing this as one of the most dominating performances by a team ever at a Pro Tour. Conley Woods won every single match that he played, only losing when he chose to concede to his teammates, making it one of the most dominating performances by a single player in Pro Tour history. David Caplan and Jun'ya Iyanaga made both the Top 8 of Worlds and participated in the **Magic Online** Championship. They had a truck that served cupcakes...This Worlds has been amazing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/qf_caplan_vs_pv.jpg)
+![](https://i.ormos.uk/54/ae/54aeaca43ef31161c13c6ff69d91462d6a5bd487187e80300a3ae02edf79c98f.jpg)
 
 *Both players are representing big accomplishments. While Paulo Vitor Damo da Rosa is one of four Channel Fireball players in the Top 8, David Caplan found his way onto the Sunday stage thanks to the *Magic Online* Championship.* 
 
@@ -115,7 +115,7 @@ Damo da Rosa started with a first-turn flurry of action, playing a [Memnite](htt
 
 Damo da Rosa sent his first attack in on the next turn, playing a [Signal Pest](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) to turn on his Idol and activating his Nexus. With only a [Signal Pest](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Signal+Pest) for defense, Caplan found time to attack, sending his Noble and a freshly-cast [Chandra's Phoenix](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) past the Pest. Damo da Rosa took care of the Phoenix with his last card, a [Dispatch](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch), before it could do any damage, making sure it would never return. Damo da Rosa made a [Memnite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memnite) on his turn and attacked with his team, putting Caplan to 9 life and five poison. Caplan could only recruit another Noble, attack with his first, and pass the turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/qf_pv.jpg)
+![](https://i.ormos.uk/f1/94/f194b8357ca85446d1606263cca893bb8452caf403c66c32e0a72c6958eefa81.jpg)
 
 *Damo da Rosa isn't letting up in his first game against Caplan.* 
 
@@ -133,7 +133,7 @@ Both players reached for their sideboards after the first game. Caplan had a few
 
 Caplan got on the offensive first with a [Goblin Fireslinger](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) and a [Grim Lavamancer](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer). Damo da Rosa showed his sideboard cards early, with a [Spellskite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) coming down after an [Origin Spellbomb](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Origin+Spellbomb). [Chandra's Phoenix](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Phoenix) for Caplan took the fight to the skies, flying over to drop Damo da Rosa to 17. A [Glint Hawk Idol](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glint+Hawk+Idol) put Damo da Rosa into metalcraft, enabling him to remove the Phoenix with [Dispatch](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispatch). Caplan simply exiled it and passed his turn. When Damo da Rosa went to activate his Idol, Caplan used [Dismember](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember) to force Damo da Rosa to redirect to his [Spellskite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite). With the [Spellskite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) gone, Caplan took care of the Idol with a [Galvanic Blast](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast), leaving Damo da Rosa with a lone Spellbomb. He cracked it for a Myr, rebuilt with another Idol, and passed the turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/qf_caplan.jpg)
+![](https://i.ormos.uk/a8/80/a880f627d4314ff51f7ee0876300d2d30be9e22db7a16b2c5c547b8e0ea12253.jpg)
 
 *Caplan presses on with his Mono-Red deck.* 
 
@@ -159,7 +159,7 @@ Caplan 2, Vitor Damo da Rosa 1
 
 As the cameras closed in to watch what may be the final game, Caplan scanned around to comment, "That's a lot of cameras..."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/qf_caplan_vs_pv2.jpg)
+![](https://i.ormos.uk/42/bd/42bd2749f3c8fbad40a9a889ff3d8178396c08f1d59def30e9d43062f9254d0a.jpg)
 
 *The Pro Tour mainstay has his back against the wall. Could the *Magic Online* Championship player break through to the semifinals?* 
 

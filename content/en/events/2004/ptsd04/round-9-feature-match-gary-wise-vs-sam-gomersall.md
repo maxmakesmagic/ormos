@@ -391,7 +391,7 @@ render_recovery:
 ---
 * * *
 
-![Sam Gomersall](http://wizards.com/sideboard/images/ptsd04/fm18_1.jpg)
+![Sam Gomersall](https://i.ormos.uk/0d/1e/0d1ee919f41ea76471bfbc2bf8a13a93a7e7ebd0ec6ac3a448d364bee2a408ed.jpg)
 
 Sam Gomersall has been anticipated to be the next big thing to come out of Europe. Whereas England was once considered a major force in Magic, the glory days of Hampton Court Palace and the best tech in the world seem to be a distant memory. Gomersall could be the man to bring back that tradition in some way, and thus far he's proving that the hype is justified. He's very familiar with his opponent this round- back when Gary Wise was living in Hampton Court Palace, Gomersall used to drop by and draft with the rest of England's top players.
 
@@ -425,7 +425,7 @@ Wise- 1 Gomersall- 1
 
 ### Game 3
 
-![Gary Wise](http://wizards.com/sideboard/images/ptsd04/fm18_2.jpg)
+![Gary Wise](https://i.ormos.uk/63/e7/63e788c90424495b4d191ac6ea00766b8b9b5ea2ff1dfb23e6915b6e29c7828b.jpg)
 
 Once again, Gomersall mulliganed his opening hand. Wise played a first turn Disciple, and an AEther Spellbomb was cycled. Gomersall summoned Neurok Prodigy on turn three, and Wise had Spikeshot Goblin. Echoing Decay handled the Spikeshot, and the Familiar attacked for two. The Disciple swung back, while Wise added Wizard Replica and Steel Wall to his side. Gomersall played Soldevi Simulacrum and Wise played Banshee's Blade, giving it to the Replica. It got through for damage, and the Blade started to grow. Gomersall gained a little card advantage with Chittering Rats, and played a Neurok Transmuter, which was quickly killed with Echoing Decay. The Blade continued to get more powerful as the Replica attacked, and Gomersall attacked back with his Prodigy before playing Nim Shrieker and Frogmite. Echoing Decay killed the Frogmite, and Gomersall played Bonesplitter, giving it to his Shrieker for an attack that brought Wise down to five. Gomersall had too many fliers to handle, and the game ended a turn later.
 

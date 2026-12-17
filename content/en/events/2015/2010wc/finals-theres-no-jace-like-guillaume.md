@@ -56,7 +56,7 @@ render_recovery: []
 
 The 2010 *Magic: The Gathering* World Championships in Chiba, Japan, were down to one final match. The battle was an experiment in mimicry: on one side of the table sat a French player named Guillaume playing Blue-Black Control. On the other side of the table? A different French player named Guillaume playing Blue-Black Control!
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_matignon_wafo-tapa.jpg)  
+![](https://i.ormos.uk/fe/79/fe7998c8afbc9ea3fb61f91f64e0d3c1c30c6e74a0e49c1a7b1744c73a310ab7.jpg)  
 *Guillaume Matignon, left, and Guillaume Wafo-Tapa face the ultimate mirror match.*
 
 For Guillaume Matignon and former Pro Tour champion Guillaume Wafo-Tapa, this ultimate mirror match meant that for the first time ever the *Magic* World Champion would hail from France. Long one of the game's most successful nations, the two friends settled in for a good-natured battle, the pride of their nation no longer on the line as a French victory was assured.
@@ -69,7 +69,7 @@ A [Sea Gate Oracle](https://web.archive.org/web/20101213000000/https://gatherer.
 
 Guillaume Matignon cast a [Sea Gate Oracle](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle), ending his opponent's attacks with his own copy of the 1/3. Trying a [Grave Titan](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), Matignon seemed a bit surprised to see it resolve with no fight from his opponent. In addition to not countering the 6/6, Wafo-Tapa passed his very next turn without casting any spells leaving open the possibility he was short on action and that his opponent was going to begin running away with the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_matignon_smile.jpg)  
+![](https://i.ormos.uk/23/f7/23f76b2d54d8ab3adb1ba82e42c9238cb2ae8bbd40f1b75c0a4f9af134487222.jpg)  
 *A friendly match ... with the Worlds title on the line.*
 
 The Titan and a team of Zombies went to the red zone, but a [Consume the Meek](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek) from Wafo-Tapa killed the tokens and cleared the battlefield of [Sea Gate Oracle](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle)s. Post-combat Matignon cast a second [Grave Titan](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) and a single draw step after was all it took for Wafo-Tapa to concede the first game.
@@ -84,7 +84,7 @@ Wafo-Tapa smiled at the comment but still opted to play first.
 
 Matignon started on a mulligan but had the first spell of the game anyway, casting [Inquisition of Kozilek](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) on his first turn. The discard spell nabbed a [Jace Beleren](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) from his opponent, and both players spent a turn trading [Preordain](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain)s before settling into a rhythm of draw, go. Matignon tried to break serve by casting a flurry of discard spells, but they were stopped by his opponent via a flurry of counterspells. Unfortunately for Matignon, the sequence left him tapped too low to cast countermagic and provided his opponent the opportunity to cast [Inquisition of Kozilek](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek) himself. That paved the way for Wafo-Tapa to resolve [Memoricide](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide), permanently knocking [Jace, the Mind Sculptor](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) out of his opponent's deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_wafo-tapa.jpg)  
+![](https://i.ormos.uk/1b/d3/1bd3250afff80e5d605f02632ad1889f82c6ea9b0b14e60dd67f56226f4b7f69.jpg)  
 *The real headline-grabber of the tournament: Guillaume Wafo-Tapa Cracks a Smile!*
 
 The turn of events was very bad for Guillaume Matignon, but a topdeck of Grave Titan would allow him to shrug it off. Shockingly, that was exactly the card he drew after the Memoricide! Matignon couldn't contain his glee, giggling while offering up an, "Oops!" to his opponent, who had played the turns better. The 6/6 began attacking with a team of Zombies a turn later and was joined by a Creeping Tar Pit and, shockingly, Wafo-Tapa found himself in an 0-2 hole after a lucky draw from his opponent!
@@ -99,7 +99,7 @@ A [Jace, the Mind Sculptor](https://web.archive.org/web/20101213000000/https://g
 
 It was finally Guillaume Matignon's turn to feel he was on the back foot in the match, but he attempted to catch back up by casting a [Grave Titan](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) of his own after digging in to some black mana. His opponent's Jace, however, had been the fount of too many extra cards and that allowed Wafo-Tapa to hold a lead over his opponent's creatures. He wound his [Jace Beleren](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) down to zero loyalty, casting [Jace, the Mind Sculptor](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) after doing so. That allowed him to bounce his opponent's Titan in order to begin attacking with his own.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_matignon.jpg)  
+![](https://i.ormos.uk/00/76/0076388c448ebcba82f2ddf6bb74efd1b6e5f61a1a0d767adb5a36b222668dc8.jpg)  
 *The match has its serious moments too.*
 
 Matignon recast his Titan, but had it bounced yet again on his opponent's turn, this time with a Memoricide to remove it for good. When he saw his opponent's copy of the sorcery, Matignon conceded to the superior board position, locked out of his marquee threat.
@@ -112,16 +112,16 @@ Feeling the tide of momentum in the match slowly turning in favor of his opponen
 
 Matignon took a risk, casting [Jace, the Mind Sculptor](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) despite the fact his opponent had counter mana up. It paid off, however, as the planeswalker successfully resolved. Considering the right play for a moment, Matignon then decided to use the Jace to fateseal himself. Wafo-Tapa fired back with a copy of Jace himself, and his opponent clearly wasn't happy to lose his so quickly. He knew Wafo-Tapa had not had very many turns in which to draw the powerful spell thanks to the early [Inquisition of Kozilek](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_wafo-tapa.jpg)  
+![](https://i.ormos.uk/1b/d3/1bd3250afff80e5d605f02632ad1889f82c6ea9b0b14e60dd67f56226f4b7f69.jpg)  
 *Wafo-Tapa looks for a way out.*
 
 A [Jace Beleren](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) for Wafo-Tapa was countered by [Deprive](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deprive) from his opponent, who tried to fire back with a [Memoricide](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide) on getting the turn back. The sorcery resolved, with Matignon naming "[Grave Titan](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan)" and revealing that Wafo-Tapa was holding nothing but lands. Matignon wiggled in his seat, clearly happy at the turn of events, the taste of the title strong in his mouth.
 
 [Creeping Tar Pit](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) for Matignon began going through the motions of putting an end to his countryman's run at the championship title. Wafo-Tapa fired back attacking with his own copy of the card, but Matignon then cast [Duress](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) to clear his opponent's hand of counters. When he found none there, Matignon cast [Grave Titan](https://web.archive.org/web/20101213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), and his friend and countryman graciously extended his hand in defeat.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_shake.jpg)  
+![](https://i.ormos.uk/fc/d9/fcd962975dac1f9928190d90853d4831146db5bdbc62b9f6b54b50ef866e8b70.jpg)  
 *Guillaume Matignon defeats Guillaume Wafo-Tapa 3-1 to become the 2010 World Champion!*
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/f_trophy.jpg)
+![](https://i.ormos.uk/da/af/daafd809ba4870f0859a9230301fd86af7ec562f9c8b941a08c91b03233e3d61.jpg)
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101213000000/https://magic.wizards.com/node/340296)

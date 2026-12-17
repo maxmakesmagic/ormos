@@ -70,7 +70,7 @@ render_recovery:
 ---
 Another former world champion had to start the tournament "early" (before round 3:) Tom van de Logt. He won back in 2001, but not enough of his rating was left to give him more than 1 bye.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/b4.jpg"></div><div><i>Former World Champion, Tom van de Logt</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8f/84/8f843ee295d98200b7938e10397b9c17e7f95e8653436d7b3d34516883753c24.jpg"></div><div><i>Former World Champion, Tom van de Logt</i></div></td></tr></tbody></table>
 
 He came to Hasselt from nearby Holland, and had the opportunity to show he still possessed the skills that got him to the top five years earlier.
 
@@ -82,7 +82,7 @@ He won the roll, and wanted Holger to start. Holger had to mulligan, and was shy
 
 In Game 2, was the one who had to start and to mulligan. Holger got a bit of a flying offense going, but Tom's Selesnya Sagittars produced a stand-off, and it looked like the players were getting ready for a long game. However, Holger managed to get some card advantage with Savra, Queen of the Golgari and Dimir House Guard, and Selesnya Guildmage made it impossible for Tom to keep up. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/b5.jpg"></div><div><i>Holger Wiedenbein</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/62/10/6210eab3754f72fec4475f8ae922db99325dae613f8b3ad46fb6e6e417fbe2c7.jpg"></div><div><i>Holger Wiedenbein</i></div></td></tr></tbody></table>
 
 1-1
 

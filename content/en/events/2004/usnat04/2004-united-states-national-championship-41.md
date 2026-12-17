@@ -60,7 +60,7 @@ render_recovery:
   - March of the Machines
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/usnat04/top8.jpg)
+![](https://i.ormos.uk/50/bc/50bc42b6ed1c960ecdf76063c91514f9529bc91cfdf63c99c42a4ae904bf367c.jpg)
 
 The Top Eight has been decided. After fourteen long rounds of Swiss, Alex Melnikow has emerged as the lone player with 33 points. He combined a 5-2 in Limited with a 6-1 in Constructed and faced Neil Reeves in the final round. An abundance of intentional draws meant that one player would make it in as top seed and the other would miss completely. After a deck check, Neil Reeves was awarded a game loss and a quick second game later, Alex had won the match and the honor of entering the final day in first.
 

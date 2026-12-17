@@ -53,7 +53,7 @@ archive_source:
   sha256: 073e2e366c42e6be113dcbb2cae6013abd7a45f48e75813e157f4f97997ab6bf
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnj04/day1.jpg)
+![](https://i.ormos.uk/05/9f/059fb13ba8c5b52ccf245b64954eaf5aa5d207b2b25d35a25e404a761fc57a91.jpg)
 
 Welcome to New Jersey, home of the largest Grand Prix in North American history!
 

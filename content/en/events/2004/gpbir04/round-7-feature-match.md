@@ -96,7 +96,7 @@ render_recovery:
   - Mask of Memory
   occurrences: 70
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm8_1.jpg)
+![](https://i.ormos.uk/fa/bc/fabcf87834c6ec9bfa77d8f41d14b5262aba8521bc1c5bafaef29c3e8d59c340.jpg)
 
 ### Game 1
 
@@ -170,7 +170,7 @@ Markus rolled out a mask of memory, equipped it to the Golem and sent it in. Jos
 
 Jose untapped, declines to peek with the Pendant in his upkeep, and plays a Viridian Longbow. Echoing Decay killed the golem and with but 40 seconds left in the round, the outlook for a conclusion looked poor.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm8_2.jpg)
+![](https://i.ormos.uk/89/85/89858a75fc4f50e3183726b27388c24ced894e9ff671af532ff2f77acb741787.jpg)
 
 Markus used Looming Hoverguard to return Jose's Wizard Replica. Mark of Memory was equipped to the Hoverguard, and Markus passed.
 

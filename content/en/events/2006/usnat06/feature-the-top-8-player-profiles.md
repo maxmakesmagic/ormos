@@ -55,7 +55,7 @@ render_recovery:
 ---
 ### Alex (John) Sittner
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_sittner.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Sittner</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f4/10/f410795629dc46e4e2b107f1938eb576d79fac0fb1a0bc1a86fe705db0654495.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Sittner</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 19
 
@@ -132,7 +132,7 @@ White-blue-black Reanimator. No idea.
 
 ### Alex Kudlick
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_kudlick.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Kudlick</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ff/9c/ff9c67acfd0e1939631a70bccc8eaebc860363b56dfae56d3d78b7a9f146cf12.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alex Kudlick</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 19
 
@@ -170,7 +170,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 
 ### Ben Zoz
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_zoz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Zoz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/95/f5/95f5fb53f5891f961df8cdba3bea67f4ba535d9c088dac38ac2897282f8b77c4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ben Zoz</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 20
 
@@ -206,7 +206,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 
 ### Benjamin Lundquist
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_lundquist.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Benjamin Lundquist</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bd/14/bd1486e806c07d396ae534614258c7ac8f3d2a12d93846ecafaa92d68bc8e98f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Benjamin Lundquist</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 19
 
@@ -240,7 +240,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 
 ### Luis Scott-Vargas
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_scottvargas.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5c/0d/5c0d37437d85291575ccb67b2ae533bf5036a6c8cab7db62ee343555503a874a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Scott-Vargas</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 23
 
@@ -276,7 +276,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 
 ### Antonino De Rosa
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_derosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/36/a3/36a3a90775b9ffe7059479291b854c4ff149160607be545ec2c39a59ef274083.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antonino DeRosa</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 24
 
@@ -312,7 +312,7 @@ Black-white Husk. I was worried about the Tron matchup, but I figured that the m
 
 ### Tim Aten
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat06/top8_aten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tim Aten</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/88/60/88604718eb6df29aebc28a365a5618d9a26f6c95cc1a34c66860d19e96f341ea.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tim Aten</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **Age:** 400 
 

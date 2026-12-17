@@ -83,7 +83,7 @@ render_recovery:
   - Decree of Justice
   occurrences: 36
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/fm16_sonneravitz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>U.S. loyalties were torn in Round 16.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a7/35/a735ea11685aa2ab515239e6762c8b682fe7c123969f882885d4dae76cdd409e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>U.S. loyalties were torn in Round 16.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 These two players get to battle consistently in playtesting back in the New York area, but it's rare that they would face each other with so much on the line. If I read the standings correctly, both of these men have to win out in order to have a shot at the Top 8, and Jon Sonne needs to keep racking up wins to help keep the U.S. at the top of the leaderboard for Saturday's Team Rochester action.
 
@@ -95,7 +95,7 @@ Ravitz won the die roll and kicked off the spell slinging with a turn-two Farsee
 
 Sonne literally took 10 minutes for his next series of plays, finally attacking for 11 to drop Ravitz to 9, but leaving himself tapped out. Ravitz then resolved Astral Slide and then cycled at the end of his turn, keeping the Tog out of play through Sonne's turn while Rifting him in the process. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm16_sonne.jpg"></div><div><i>Sonne didn't go catatonic during the match, it just seemed that way once or twice.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d5/34/d534ad9becc173f2fbb3fe54d204d0e6c6c8c812d2b8cae94e938aad58cafeb5.jpg"></div><div><i>Sonne didn't go catatonic during the match, it just seemed that way once or twice.</i></div></td></tr></tbody></table>
 
 Sonne cast Life from the Loam on his turn, grabbing some lands and then passing the turn back. Ravitz threw a second Lightning Rift onto the board, daring Sonne to counter it with his two open lands, but tapping him out of red mana for the only cycling card in his hand, a Forgotten Cave. This was clearly a dangerous gambit, should Sonne choose to push the issue and attack next turn for the full boat, even though Ravitz had four open mana available. 
 
@@ -113,7 +113,7 @@ The second game started with a cordial warning from Ravitz about the pace of the
 
 "Jon, I understand you are tired but you just have to play faster," Ravitz said. "I'll get the judge if I have to."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm16_ravitz.jpg"></div><div><i>Ravitz turned up the heat with Lighting Rift.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/83/80/838042ef2d3391530b53e0d2ef5e4003dd3239de066aea042536cf3a5f5e727b.jpg"></div><div><i>Ravitz turned up the heat with Lighting Rift.</i></div></td></tr></tbody></table>
 
 Ravitz resolved a turn-three Rift to kick off Game 2. Sonne once again responded with Dr. Teeth, and Ravitz Boiled away his only Island to keep Jon off blue mana, though Sonne had another Polluted Delta on the next turn. A Krosan Tusker cycle made Sonne discard Genesis to make sure his Tog lived. 
 

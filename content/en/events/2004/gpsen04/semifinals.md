@@ -85,7 +85,7 @@ render_recovery:
   - Wall of Blood
   occurrences: 41
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/sasaki.jpg) Yusuke Sasaki has served his one year suspension, and now he's back with a vengeance. He made Top 8 at Grand Prix Shizuoka back in the fall, and now has another Grand Prix Top 8 for the season. With two more match wins, he'll be able to do one better and win the whole thing.
+![](https://i.ormos.uk/8b/01/8b018cb5656d4ef019da73832fba14145d4c559837209e56a9c43f7a98f9e7c7.jpg) Yusuke Sasaki has served his one year suspension, and now he's back with a vengeance. He made Top 8 at Grand Prix Shizuoka back in the fall, and now has another Grand Prix Top 8 for the season. With two more match wins, he'll be able to do one better and win the whole thing.
 
 ### Game 1
 
@@ -103,7 +103,7 @@ Shimura- 1 Sasaki- 1
 
 Sasaki played a first turn Slagwurm Armor, and Shimura played Leonin Scimitar. Sasaki played Frogmite on turn three, and Shimura summoned Oxidda Golem, keeping it back. Goblin Replica built up Sasaki's side a little more, and Shimura's Golem grabbed the Scimitar to get through for four damage. Shimura put the Armor on the Replica, and Shimura went to the air with Pteron Ghost, giving it the Scimitar. Shimura targeted the Golem with Goblin Replica, perhaps looking to get a trade with the Ghost, but Shimura had Razor Barrier. Sasaki's Nim Lasher died to Electrostatic Bolt, and he was quickly falling behind. A second Nim Lasher took the Slagwurm Armor to provide a much needed blocker, but the Ghost was still swinging for two damage a turn. After a few attacks, Sasaki found an answer in Echoing Decay. Shimura played an Arcbound Bruiser, and gave the Golem the Scimitar. It attacked, and pumped to trade with the Armored Lasher. Shimura still had white mana available, and used it to play Leonin Skyhunter. 
 
-![](https://www.wizards.com/sideboard/images/gpsen04/shimura.jpg)
+![](https://i.ormos.uk/21/05/21058a72369598a5cb742a930d4b72e580842c029ebd546400d4250cd2fcc211.jpg)
 
 Sasaki used Irradiate to kill the Oxidda Golem, and played a Nim Shrieker. It donned the Armor, and was now a 4/7 flier. He was at five, but seemed to have the board stabilized. Shimura played Rustmouth Ogre, and put the Scimitar on the Bruiser. Sasaki played Wall of Blood and Sunstrike Trident, which provided him with a win condition while neither played could successfully attack. Shimura played Rustpore Ram to destroy the Slagwurm Armor, making combat a far more attractive proposition. He put the Scimitar on the Ogre, and attacked with all his creatures, which was enough to convince Sasaki to concede. 
 

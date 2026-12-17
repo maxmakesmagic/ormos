@@ -68,7 +68,7 @@ archive_source:
   sha256: a7ddc9317defe16adc53125b7002a7c696fcd6c822201f999ca9f46013053af0
 render_recovery: []
 ---
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowl.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
 
   
 [David Ochoa  
@@ -81,7 +81,7 @@ Shouta Yasooka (U/R/G Control)
 
  
 
-[![](http://media.wizards.com/legacy/mtg/images/daily/events/arrowr.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12)
 
   
 [Paulo Vitor Damo da Rosa  
@@ -92,7 +92,7 @@ Last round was a very good one for Shouta Yasooka. With his victory over Martin 
 
 Paulo Vitor Damo da Rosa, on the other hand, was still sitting on the outside looking in, hoping to win his next two rounds to guarantee him a spot alongside Yasooka. Tensions were high as the matches went not timed for the final two rounds so that as many matches as possible could be shown on the live video.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r11_pv_v_yasooka.JPG)  
+![](https://i.ormos.uk/bc/9b/bc9b2ced268221a1efd113cf900ac3aafa50f163a6bb49991a58e3ffa121f5eb.jpg)  
 *Paulo Vitor Damo da Rosa still had a shot at the Top 4. But there was one very big obstacle standing in his way: Shouta Yasooka.*
 
 These were the final elimination rounds, when the initial field would be quartered for the chance to play in the final day.
@@ -103,7 +103,7 @@ Damo da Rosa began the game by bolting himself, fetching a [Temple Garden](https
 
 Yasooka made a [Vendilion Clique](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) to start racing, revealing those last two cards to be lands, which he let Damo da Rosa keep. To keep the ground shored up, Yasooka added a pair of [Tarmogoyf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s to dominate the board. He began attacking with his whole team. Damo da Rosa lined his two blockers up in front of one of the Goyfs, trading his [Kird Ape](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) for the much larger attacker but falling to 5 in the process.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r11_pv.JPG)  
+![](https://i.ormos.uk/e6/a7/e6a734f888127440a2adf65d9b772b1399bfa96861ebfd34f150a8b2cf96b260.jpg)  
 *Damo da Rosa presses on with his Domain Zoo deck.*
 
 Damo da Rosa found a second [Tarmogoyf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), which he played to defend while the other attacked Yasooka to 10, but Yasooka had a [Vapor Snag](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vapor+Snag) (along with a pair of [Cryptic Command](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)s in hand) to remove the blocker and leave the alley clear for the final attack.
@@ -126,7 +126,7 @@ Both players kept their openers for the final game. Yasooka was on the play with
 
 Damo da Rosa was wisely using his [Relic of Progenitus](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus), paring his own graveyard to make sure that the Goyfs were as small as possible. When he was presented with the opportunity, he sacrificed it to clear both graveyards, allowing his [Kird Ape](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) to kill an attacking [Tarmogoyf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf). After combat, Yasooka began to rebuild his graveyard and his Goyf's by proxy. He also added a third counter to his Vial, indicating a [Vendilion Clique](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vendilion+Clique) or [Eternal Witness](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) in the future. He used [Combust](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Combust) to kill the [Loam Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loam+Lion) that Damo da Rosa played, keeping himself at a slight advantage.
 
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/r11_yasooka.JPG)  
+![](https://i.ormos.uk/42/00/42004d10428e24502f0da021555cec1159f43f91578ab39218df8d16f2036290.jpg)  
 *Yasooka has an active [Æther Vial](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial), but playing against the graveyard-hating [Relic of Progenitus](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) can be tense.*
 
 Damo da Rosa took the advantage back, adding a [Steppe Lynx](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) to his side, which forced Yasooka to keep his Goyf at home. Yasooka ticked his Vial up to four counters, the threat of something stellar looming in the future. When Damo da Rosa attempted a [Relic of Progenitus](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) that would have broken Yasooka, the Japanese player was forced to [Mana Leak](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) it.

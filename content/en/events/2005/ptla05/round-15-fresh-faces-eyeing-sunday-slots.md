@@ -297,7 +297,7 @@ Moreno trotted a Basking Rootwalla out on the first turn and Chang hit it with F
 
 Moreno attacked for two. He could not get any action off of either of his creatures since the Frostling would kill either in response. He just played a Chrome Mox and passed. Chang tossed out a hasty Slith and attacked with both his guys. Moreno Madnessed up Arrogant Wurm. While Madness on the stack, Chang Lava Darted the Aquamoeba. The Wurm grew fat on the Slith.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm15_chang.jpg"><br><i>Chang's Red Deck held Moreno at bay.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b5/be/b5bec94540dd4d936a38d0536455275f4c37bf1da4a510079cfa1fabe0707321.jpg"><br><i>Chang's Red Deck held Moreno at bay.</i></td></tr></tbody></table>
 
 Moreno untapped and played Umezawa's Jitte. He equipped his Arrogant Wurm and attacked. Nick West, who was clinging along the wall like he had been bitten by a radioactive spider, drew a big laugh from the crowd as he stage whispered to Moreno's girlfriend, "That is really good." 
 
@@ -335,7 +335,7 @@ Moreno untapped with a relieved sigh. He played and equipped Jitte to his monste
 
 Chang's turn-one Frostling was matched by a first-turn Mongrel from Moxy Moreno. Neither player attacked for two turns unwilling to get into a fight over the Mongrel. Finally Moreno attempted to madness out Arrogant Wurm. Chang killed it with Helix and Frostling. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/fm15_moreno.jpg"><br><i>Moreno inched closer toward the Top 8 as the clock ticked down.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d8/2e/d82e2cc721c41a13357f60e20a322f7a9a6fe14a11945a90190e15ec9c25f898.jpg"><br><i>Moreno inched closer toward the Top 8 as the clock ticked down.</i></td></tr></tbody></table>
 
 Moreno played a second Mongrel. Chang made another ersatz Mogg Fanatic. Moreno beat in for four a turn with his pair of dogs. Eventually Chang Charred one. He untapped and cracked a fetch land which ultimately dropped him to three for an untapped Foundry. Flametongue resolved and killed the other Mongrel. 
 

@@ -879,7 +879,7 @@ Going into GP Krakow, the race to the title looked like this:
  9. Mike Hron (37 points)  
  10. Shuuhei Nakamura (37 points)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/shuuhei_kenji.JPG"><br><i>Shuuhei Nakamura and Kenji Tsumura spearhead the Japanese contingent at GP Krakow, with gratuitous manga poses.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3d/f3/3df377ea15c67087aa92f3134e0f2e3d4101efcbfbb1eac71670ff18805a1d45.jpg"><br><i>Shuuhei Nakamura and Kenji Tsumura spearhead the Japanese contingent at GP Krakow, with gratuitous manga poses.</i></td></tr></tbody></table>
 
 The Japanese contestants are here in Krakow – save one: Shingo Kurihara missed out. "Everytime I asked him, he said 'I decide tomorrow'," says Shuuhei Nakamura. When he asked Shingo on Wednesday one last time, the third-place runner declined to join the team. But Tomoharu Saito, Kenji Tsumura, and Shouta Yasooka took the chance and joined Shuuhei on the plane to Europe. The Japanese quartet had enough time to take in the city's numerous sights. "It's much like Prague," said Shuuhei, "only nicer". Krakow is well known for its Rennaissance architecture. Veit Stoß (Polish: Wit Stwosz) was one of the builder-architects who made his mark here. Among other things, he was responsible for parts of the interior decoration of the Wawel castle, Krakow's city residence of the Polish kings around the 15th century.
 
@@ -926,7 +926,7 @@ Magri had decided against trickiness for this GP, running straight R/G aggro wit
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/manuel_bucher.jpg"><br><i> Hawk-like, Bucher hovers over the playing field, eager to seize even the smallest mouse... er, chance.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b0/f0/b0f052920225cc70e1ed9b1ad705dd36d8a9fd8b94e9b48900dd0989a2b2ded3.jpg"><br><i> Hawk-like, Bucher hovers over the playing field, eager to seize even the smallest mouse... er, chance.</i></td></tr></tbody></table>
 
 Bucher dispatched Magri’s first army with Damnation, had his Jace Beleren kicked to the curb by the next wave of attackers, and soon faced lethal damage on the board. Rift Bolt hit him in the face and took Bucher to four life. Tarmogoyf threatened to kill the Swiss but he transmuted Tolaria West for Slaughter Pact to stop the impending doom. A die on top of his library reminded him to actually pay for the Pact, but Magri finished Bucher with Mogg Fanatic nonetheless.
 
@@ -940,7 +940,7 @@ Bucher decided that he wanted to play and take a mulligan. Magri’s Keldon Mara
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/saverio_magri.jpg"><br><i>Not quite as sharp as Bucher, Magri did not falter on the backs of Gargadons.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/0d/a40de65fa848644b8d3779871eb46cda4eeb0e8b6c1e32be0281b2e55e326c13.jpg"><br><i>Not quite as sharp as Bucher, Magri did not falter on the backs of Gargadons.</i></td></tr></tbody></table>
 
 Faerie Trickery dealt with Siege-Gang Commander, and Bucher transmuted Tolaria West for Academy Ruins. Recurring Bottle Gnomes was the plan to put a mighty wrench into Magri’s aggro plan, who could do nothing but shrug and take yet another counter off his Gargadon.
 
@@ -965,7 +965,7 @@ Manuel Bucher 0 – 2 Saverio Magri
 
 *WARNING: The following two pictures might be offensive to vegetarians.*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/manger1.jpg"><br><i>Isn't that a nice expression of pure bliss on Rich Hagon's face?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bf/f1/bff182a55b9fdd0c90e033766cd16708658b6bf41f4d87a440fe27e57c290231.jpg"><br><i>Isn't that a nice expression of pure bliss on Rich Hagon's face?</i></td></tr></tbody></table>
 
 Food. It's what makes a country special. According to ace podcaster Rich Hagon, he had "never been confronted with such a massive offering of food before", when we went out for a bite yesterday night. In reality, we bit off more than we could chew off the menu. Curious and eager for traditional Polish food, Rich, his sidekick Ben Coleman and me decided on a restaurant that blue scorekeeper Jason Howlett and card tradesman Nigel Rowledge had recommended.
 
@@ -973,7 +973,7 @@ The restaurant offered such things as "Russian bling with caviar". At least that
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/manger2.jpg"><br><i>It's finishing move: Meat-filled pierogi. No dessert necessary?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c8/57/c857f9dfdb0bb4d41079d736aac240531810a229c193e2931e6ef822c3642977.jpg"><br><i>It's finishing move: Meat-filled pierogi. No dessert necessary?</i></td></tr></tbody></table>
 
 After the three of us were so full with meat of various kinds that we moved in slow-motion, the remains were still enough for a couple of more people to eat. Rich argued that ten people could have easily had a fair share of the platter, but we agreed on six in the end. And that was just the four-person portion. It can be done for up to 20...
 
@@ -1011,7 +1011,7 @@ Another commodity of high value were Snow-covered lands. The dealers had not a s
 
     *by Hanno Terbuyken*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/nicolay.jpg"><br><i>The best Russian to play Magic: Nicolay Potovin.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/14/2f/142fd2154d31502ef092166c9cb0adff2698cac92f5a5e4b995633894e23569f.jpg"><br><i>The best Russian to play Magic: Nicolay Potovin.</i></td></tr></tbody></table>
 
 "You're on fire. You're the man to beat", said Antoine Ruel when he realized that his opponent, Russian level 3 pro Nicolay Potovin, had not only a Top 16 finish at PT Valencia to his name, but also the GP Stockholm title. The Russian was the first in his country to make it to pro level 3, and he is steel-minded at least to stay there in the future, if not more.
 
@@ -1025,7 +1025,7 @@ Antoine Ruel 0 – 1 NicolayPotovin
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/puppies.jpg"><br><i>Aaaaaadorable!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/39/81/39816afb58dd03888b4358e7a02851132e7de2ff54a03bf67a208343b43ec856.jpg"><br><i>Aaaaaadorable!</i></td></tr></tbody></table>
 
 Both players were quick to keep their initial seven. Nicolay had a solid opener, with a Gargadon to suspend and Mogg War Marshal to go along with it. Epochrasite from Antoine looked not as solid in comparision. Nicolay declined to pay Echo and upped the cute factor on the table by about 248: His tokens of choice were little stuffed puppies.
 
@@ -1035,7 +1035,7 @@ Nicolay resupplied his front with Looter il-Kor and Phyrexian Ironfoot, but Anto
 
 Nicolay, who had spent his Jace, suspended Gargadon number three, while Antoine's Epochrasite came to attack and took Nicolay to 12. Venser from Antoine bounced a land – the Frenchman needed offense, and took Nicolay to a nearly lethal 6 life. Nicolai had one Incinerate, but that was not enough to keep him alive at that point, because Antoine took another chunk of 4 from Nicolay.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/antoine.jpg"><br><i>Antoine Ruel won a game on Potovin's mistake.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/40/cb/40cb187380dd5014c4b95539ea86f7c9d018bceb8c49908954da2718bc743176.jpg"><br><i>Antoine Ruel won a game on Potovin's mistake.</i></td></tr></tbody></table>
 
 Nicolay decided on a risky maneuver: On just 2 life, he took six mana into his pool, sacrificed the lands to finally bring the Gargadon into play, and attacked. Antoine blocked with a fresh Shadowmage Infiltrator. Nicolay played Psionic Blast – oops! The Russian had forgotten that the Blast dealt two damage to himself as well. At first, the players thought the game was a draw, but quickly figured out that Nicolay had, in fact, killed himself.
 
@@ -1058,7 +1058,7 @@ It was Luis Scott-Vargas' first European Grand Prix, while Olivier has played ab
 
 Game 1:
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/lsv.jpg"><br><i>A big Grand Prix for LSV.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/68/9c/689cf14f9dafad7fc30a176bed51f5bfa616dcd385a95452e8afcce840b9a01c.jpg"><br><i>A big Grand Prix for LSV.</i></td></tr></tbody></table>
 
 After a healthy number of turns, LSV had Rune Snag and a resolved Ancestral Visions in his graveyard, while Olivier had his Makeshift Mannequin, Phyrexian Ironfoot, Riftwing Cloudskate, and Mulldrifter dealt with through that Runesnag and a Wrath of God from LSV. Two Oblivion Rings held Olivier's Riftwing Cloudskate and Shadowmage Infiltrator.
 
@@ -1072,7 +1072,7 @@ Luis Scott-Vargas 0 – 1 Olivier Ruel
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/ruel.jpg"><br><i>&quot;Thank god he is not wearing sunglasses... &quot;</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dd/3c/dd3c657277613d870d58fce5950ad2dc7d5a614459f50437a7b6cb0ffc527fac.jpg"><br><i>&quot;Thank god he is not wearing sunglasses... &quot;</i></td></tr></tbody></table>
 
 While Olivier resolved his mulligan, Geoffrey Siron – current score: 6-0 – wandered by to tell us that he won his game because his opponent simply forgot to pay for a Pact. Things like that happen.
 
@@ -1088,7 +1088,7 @@ Luis Scott-Vargas 1 – 1 Olivier Ruel
 
 "Good spells?" -Olivier
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/both.jpg"><br><i>Tied one game apiece, the control mirror was set to take its time.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/55/61/5561456396be0fdf81f47e5bd9eb4decb1d0f5b4a95cc05098d52fdab1df7653.jpg"><br><i>Tied one game apiece, the control mirror was set to take its time.</i></td></tr></tbody></table>
 
 The American was content to keep six, and drew Ancestral Visions off the top of his deck. Olivier evoked two Mulldrifters in a row – "that's my Ancestral Vision!" – and followed that up with Pithing Needle. Olivier pointed the prickly stick at LSV's Phyrexian Ironfoot in play. Mulldrifter #3 drew Olivier another two cards, and foregoing the short-term bursts, Olivier made Shadowmage Infiltrator. Meanwhile, LSV had Teferi, Mage of Zhalfir, to deal the first damage of the game.
 
@@ -1124,7 +1124,7 @@ André Coimbra from Portugal and Willy Edel from Brazil have taken their seats a
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/coimbra_edel.jpg"><br><i>So fast I forgot to take their picture: André Coimbra and Willy Edel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/64/3c64f864605ecfabaec2eefe4cc2b441c572fb6998613a71fb60550f1913a425.jpg"><br><i>So fast I forgot to take their picture: André Coimbra and Willy Edel</i></td></tr></tbody></table>
 
 Willy Edel operated on one land and still managed to bring Tarmogoyf and Nameless Inversion to play, via Llanowar Elves. But when André started cranking out Nekrataals to kill the Elf and the Tarmogoyf, Willy failed to draw another land and scooped up his lonely permanent shortly after.
 
@@ -1150,7 +1150,7 @@ André Coimbra 2 – 0 Willy Edel
 
     *by Hanno Terbuyken*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/wafo-tapa.jpg"><br><i>The taciturn Frenchman doesn't really care about the PoY race, he says.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1b/00/1b00c2cff8c6024604943f7308dd9a69ab734e1e6cbab71546f51fb613b63da9.jpg"><br><i>The taciturn Frenchman doesn't really care about the PoY race, he says.</i></td></tr></tbody></table>
 
 Apparently, the Player of the Year race is not on everybody's mind. Guillaume Wafo-Tapa, while in the thick of it, strives not for the elusive title. Or, to put it profanely: "I don't really care about it. It costs a lot of money to go to all the GPs." And that's what the race is all about: picking up points everywhere around the world. Grand Prix in Japan and the US are still more expensive than the attendance fee a level 6 gets, says Guillaume. "I'll try to win Worlds, though!"
 
@@ -1162,7 +1162,7 @@ Walking and talking, that was the same plan Luis Scott-Vargas and his partner in
 
 Regarding Lorwyn in general, the Planeswalkers are currently still underestimated in his opinion. "The Planeswalkers are really good. They change how the game plays, and they will even get better", said LSV, once people found more interactions other than the obvious uses for the mighty sorcerers.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkra07/draft.jpg"><br><i>Spot the Pro! How many pro points are in the picture? Paul Cheon (at the end of the table) drafting with the Dutchies. </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/65/e9/65e97f9990c25cb39d52a7471c5f8667f4d3f7d32849789b8a8a0c2f86a90c8b.jpg"><br><i>Spot the Pro! How many pro points are in the picture? Paul Cheon (at the end of the table) drafting with the Dutchies. </i></td></tr></tbody></table>
 
 Both have laid out their road to the next level. "We both need nine more pro points to level up," he says. Two points here in Krakow, two points at GP Daytona Beach, and five more points at Worlds, that's how they want to achieve level 5 in the Pro Players Club. "The Players Club delineates precisely how many points you need to achieve the next level," explained LSV. One point makes all the difference, and that convinces players to actually travel around the world. When Scott-Vargas and Cheon had checked their travel costs for the upcoming end of the season run, they figured that Krakow was cheaper than the upcoming GP in Kitakyuushuu.
 

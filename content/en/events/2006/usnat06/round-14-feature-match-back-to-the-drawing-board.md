@@ -86,7 +86,7 @@ Stein: "So, win and in, eh? Is that the hope?"
 
 Sam Stein is with Hand in Hand, a versatile creature deck based on the power of the Orzhov. Gabe Walls brings green-white Ghazi-Glare featuring hordes of little green men and one giant white dragon. Both players were on the Top 8 bubble here, with Stein looking to secure a wobbly claim to 8th place on tiebreakers and Walls needing a win.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round14_Walls.jpg"></div><div><i>Gabe Walls needs to win it to be in it.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/33/5c/335c9db69957967da089e5e571aed7d20242782a64eec9d1cb4b35670c4ae8c7.jpg"></div><div><i>Gabe Walls needs to win it to be in it.</i></div></td></tr></tbody></table>
 
 The players shook hands and checked their openers. Walls had to mulligan but kept his next six.
 
@@ -114,7 +114,7 @@ Walls: "If you don't have Shining Shoal it's lethal."
  Stein: (still thinking and arranging blockers) "Okay."  
  Walls (to the crowd): "Sam is awesome!"
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round14_Stein_Walls.jpg"></div><div><i>Stein stares at Walls's walls.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d1/dd/d1ddaf6effd695fd5bc67257dd74d82ba2c44fb95f286b245ed8864fb37b04c3.jpg"></div><div><i>Stein stares at Walls's walls.</i></div></td></tr></tbody></table>
 
 Stein indeed had the Shining Shoal, pitching a second Ghost Council, enough to prevent damage to his blockers, live through the turn, and smash back for return-the-lethal-favor.
 
@@ -138,7 +138,7 @@ Stein ripped another Ghost Council. Double equip.
 
 "Stop it! I hate you, Sam Stein."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round14_Stein.jpg"></div><div><i>Sam Stein sees red.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/6a/4f6a65f8a13d9d1ca8cc9ba494ca82706d6f394e210f00c9d55b48da1bc26577.jpg"></div><div><i>Sam Stein sees red.</i></div></td></tr></tbody></table>
 
 But Walls had a Hierarch. It met Mortify, and Ghost Council got in for 6. Walls only played Jitte, and Ghost Council got in for 6 again despite Walls's ability to make a token-he had bigger plans.
 

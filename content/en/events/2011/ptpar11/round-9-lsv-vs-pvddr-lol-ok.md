@@ -88,7 +88,7 @@ Saberclaw took a magnet tumble next attack, and Paulo swung with the rest (using
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r9_scott-vargas.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas battles while a crowd of onlookers, well, looks on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/95/c0/95c08aa1186345d47c74c82cb3b32c26cff4b6df58e46be1e770948b920a5da9.jpg"></div>&#10;&#10;			<div><i>Luis Scott-Vargas battles while a crowd of onlookers, well, looks on.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -112,7 +112,7 @@ Dueling Spellbombs (Flight and Origin) started the game, and a [Wall of Tangleco
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/r9_damodarosa.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa has a bad feeling about this.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/7e/7a/7e7a794ed30b41b241dc7846924443ed45dabd4c46da51b9b6060d060a858096.jpg"></div>&#10;&#10;			<div><i>Paulo Vitor Damo da Rosa has a bad feeling about this.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

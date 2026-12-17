@@ -91,7 +91,7 @@ render_recovery:
   - Teysa, Orzhov Scion
   occurrences: 48
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round1_Canali_Levy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pierre Canali and Raphael Levy have met countless times…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/34/1b/341bea4a9b217604a244ac94c655fc44eda61eb230d2fca9bbf1dba1aa6edd18.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Pierre Canali and Raphael Levy have met countless times…</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 These guys have met countless times before on the European GP circuit and belong to the most consistent crowd among the Pro Tour regulars. His consistency has carried Raphael to his 49th consecutive Pro Tour, an achievement honored by his introduction into the **Magic** Pro Tour Hall of Fame this very morning. It's their home country (even though Raphael is living in Sweden), they are two friends up on the very top of the **Magic** summit, and they are about to kick off the 2006 World Championships in Paris!
 
@@ -103,7 +103,7 @@ Kai Budde, who was facing Nicolai Herzog next to this match, pointed to the two 
 
 Wall of Roots from Raphael indicated a game that would not be likely over in the first few turns, especially with Pierre showing Island and Adarkar Wastes. The Wall accelerated Raphael into an early Loxodon Hierarch, while Pierre was digging with Think Twice. A second Hierarch, looking to seal the deal early, was met by Pierre's Rune Snag.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round1_Levy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Levy brings the heat</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/19/fd/19fdd13c2e0d18368f4904eb8bfbb2b4d8c69a97a002bd9c45c5eaf54d9d4d7c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Levy brings the heat</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Desert and pass the turn did not do much for Pierre, who was down to 12 by now and needed some kind of answer to the Hierarch and the newly-cast Teysa from Raphael. The salsa instructor was in deep thought, weighing his options, and decided to Repeal the Teysa. Stuck on four lands - three lands and a Desert, really - Canali lost his usual smile. He could Rewind the Teysa, but the Hierarch had slipped under his counter wall early on and promised to get the job done.
 
@@ -121,7 +121,7 @@ The lights over the feature match area grew hot, and the crowd pushed in right b
 
 Both players kept their initial hands. On the draw, Raphael hesitantly brought in Godless Shrine untapped and cast Soul Warden. He followed with his Hall of Fame colleague Bob Maher, Jr., a.k.a. Dark Confidant. Pierre had Last Gasp for the Human Wizard and two(!) Deserts, effectively shutting off Raphael's offense.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds06/Round1_Canali.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Canali and the peanut gallery</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/eb/fb/ebfbe039cfc43ef29ec50741193f4d362aefee0de07ed402fbc01a59d578d9ad.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Canali and the peanut gallery</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Meanwhile, Kai and Nico were sideboarding for their Game 3. "What about boarding Persecute?" Nico joked. Instead of answering, Kai pointed to Raphael: "He does! And he probably does, too," indicating Pierre. Sure enough, a turn later Raphael tapped four mana and Persecuted Pierre. "That's why I hate playing next to Kai," said the French Hall of Famer, and Nico Herzog added: "Yeah, he can read you even from over there!"
 

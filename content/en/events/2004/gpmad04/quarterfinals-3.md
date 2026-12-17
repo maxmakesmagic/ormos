@@ -77,7 +77,7 @@ render_recovery:
   - Juggernaut
   occurrences: 20
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/qf2_1.jpg)
+![](https://i.ormos.uk/7c/67/7c678510b90b2db04af58df7ef3754cde9a6f1c351a980c47f60b3dfadb4de51.jpg)
 
 ### Game 1
 
@@ -101,7 +101,7 @@ The second was he had to face a Platinum Angel when he was at four, and he could
 
 Levy 1-1 Alcaraz
 
-![](https://www.wizards.com/sideboard/images/gpmad04/qf2_2.jpg)
+![](https://i.ormos.uk/d3/72/d372ba10df3a5653b803e62b9fa0e7bd369d74c809e3cee106069699094259f0.jpg)
 
 The third game was all about racing. It would have even been the faster if Levy didn't take three minutes a turn. Alcaraz took the lead with Leonin Skyhunter and Neurok Spy. Unfortunately this start, despite how perfect it was, was not enough to compensate both Levy´s good draws (a turn 2 Leaden Myr, a turn 3 Scarabs, a turn 4 Pewter Golem, and a turn 5 Whispersilk Cloak), and the fact that his deck didn't want to offer him a third creature, ever. After a last rush, putting Levy down to seven, Ariol Alcaraz conceded the match.
 

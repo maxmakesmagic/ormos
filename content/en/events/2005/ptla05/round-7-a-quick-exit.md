@@ -63,7 +63,7 @@ render_recovery:
 ---
 Gadiel Szleifer is one of the hottest players on the planet. Tied for second in the Player of the Year race, Szleifer already has a Top 8 in Extended this season. At the moment, however, he's 3-3 and fighting for his Pro Tour life. His opponent Akira Asahara, is one of the best players in the world when on Japanese soil. Asahara is a Constructed master who also picked up a Grand Prix win in Limited earlier this year.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm7_gadiel.jpg"></div><div><i>Gadiel needed a strong finish to take the lead in the Player of the Year race.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/bb/99/bb99d79d20b88335a9bbe97f0fdfa4cfd8046678abe2f7a7679eec71695c6804.jpg"></div><div><i>Gadiel needed a strong finish to take the lead in the Player of the Year race.</i></div></td></tr></tbody></table>
 
 Unfortunately, Akira has yet to join the rest of the Japanese in breaking out at the Pro Tour. This match carries extra significance in that Asahara is close friends with Masashi Oiso, the player currently tied with Szleifer in player points this year. Gadiel's elimination would mean very good things for Masashi in the race for the title.
 
@@ -77,7 +77,7 @@ Asahara 1 - Szleifer 0
 
 "We'll need a lot of these," Szleifer noted as he flashed four Blood Moons out of his sideboard. "It's going to be tight."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm7_asahara.jpg"></div><div><i>Asahara benefited from copious mulligans on Szleifer's part.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5c/fe/5cfecbce039822d199ae0290577eefddb4fb6be79d975068816250dc96b1932d.jpg"></div><div><i>Asahara benefited from copious mulligans on Szleifer's part.</i></div></td></tr></tbody></table>
 
 Szleifer again had to mulligan for Game 2, this time of the down-to-four variety. The first three hands were pure garbage, and when the fourth yielded little useful and no Blood Moon, Gadiel took another dive into his deck, desperately searching for the enchantment and some lands. 
 

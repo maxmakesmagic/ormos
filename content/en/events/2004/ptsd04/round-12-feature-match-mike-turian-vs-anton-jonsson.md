@@ -367,7 +367,7 @@ render_recovery:
 ---
 * * *
 
-![Michael Turian](http://wizards.com/sideboard/images/ptsd04/fm24_1.jpg)
+![Michael Turian](https://i.ormos.uk/b2/26/b226a164b7b94b8a2d67723192d09c3ea94c5b0da95b14ec59d884e5c9ec6804.jpg)
 
 This is Mike Turian's last Pro Tour. Don't even try to tell him to stick around for Worlds. He's having none of it. He's even going to be *in* Seattle for the Pro Tour, but won't be competing. He's currently working on going out with a bang, sitting at a very strong 10-2 record. Sitting opposite him is the mighty Anton Jonsson, who would be due for another Top 8 if he hadn't just gotten one at Pro Tour - Amsterdam.
 
@@ -419,7 +419,7 @@ Jonsson dropped a Duskworker and swung all out. Turian flipped up a sideboarded 
 
 "What does that do?" - Kai Budde
 
-![Anton Jonsson](http://wizards.com/sideboard/images/ptsd04/fm24_2.jpg)
+![Anton Jonsson](https://i.ormos.uk/da/99/da99a65af34065ea14d8101d10e88089ddfda1d60683279dc562b7a41dec1c82.jpg)
 
 The freed Golem and big Swordsmith took care of business. Turian had to lose his Bowed-up Myr, but Jonsson lost his Ghost, Den-Guard and Elder. It was devastating. Worse for Jonsson, the Golem picked up the Gauntlets and started hitting for nine. Jonsson thought hard. He put the Splitter on Duskworker and swung with both his men. He lost his Razor Golem but took care of the Swordsmith. His Frogmite came on board and took the axe.
 

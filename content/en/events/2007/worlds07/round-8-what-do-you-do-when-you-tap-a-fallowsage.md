@@ -95,7 +95,7 @@ Round 8 sees Katsuhiro Mori, back off his suspension from earlier in the year, a
 
 Both players started out with nothing but islands. Mori had Stonybrook Angler on the play, while Silvergill Douser came from Huber. Next up it was Merrow Reejerey from Mori, compared to an Angler for Christoph. Being on the play really helped Mori, who could apply pressure with his Reejerey tapping down opposing Merfolk as more of his own hit the table. Streambed Aquitects joined his side of the board, leaving Huber the first to stutter on curving out, using Ponder before passing. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r8_mori.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Katsuhiro Mori makes his point.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/74/79/7479ce615bcc791f0a73b3c6f2ea9e58df43a485615418ca5d03194ba1ee7797.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Katsuhiro Mori makes his point.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Katsuhiro had a Forest, the first non-Island land of the game, and after attacking Huber to 13, he dropped Merrow Harbinger, fetching out a Fallowsage. Huber was still on the defensive, using his two creatures to hold back attacks as best he could, but he still dropped to 9 on subsequent attacks. Mori's Fallowsage was hit with Broken Ambitions, revealing a Fallowsage on the top of Huber's deck, who soon made it into play. It also milled Dreamspoiler Witches into Mori's graveyard—suggesting that there might be more to his deck than had shown up at the start of this game.
 
@@ -119,7 +119,7 @@ A Dreamspoiler Witches allowed Mori to kill of the irksome Deeptread Merrow with
 
 The Douser was soon in play along with that Fallowsage, who Mori again chose to bounce on his attacks. This turn, though, Mori had a wicked follow-up in the form of Garruk Wildspeaker, who promptly brought a Beast token with him. Huber attacked the planeswalker with Mulldrifter, and Mori declined to block with his Dreamspoiler Witches. Garruk went away, and Huber played a Veteran of the Depths, threatening a messy combat sometime in the not-too-distant future. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r8_huber.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Huber is awake!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/03/bb/03bb0d1225880753f17c553377a1c4685bad2611cf510e246da8aa5a2a3c0c35.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Christoph Huber is awake!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 With Christoph virtually tapped out, Katsuhiro played Incremental Growth, making his Dreamspoiler Witches 3/3, his Merrow Harbinger 4/4, and his Surgespanner a colossal 5/5. Just the Surgespanner then ran in, bouncing Silvergill Douser. It didn't get through, but its work was done.
 

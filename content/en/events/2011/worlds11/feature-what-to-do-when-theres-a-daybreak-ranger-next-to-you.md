@@ -92,7 +92,7 @@ Most of the time players will shy away from a card that requires you to build yo
 
 Knowing that Iyanaga was (almost certainly) going to take the [Daybreak Ranger](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daybreak+Ranger) – Levy didn't want to take a green card, because then he would have to fight with Iyanaga over green.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/levy.jpg)
+![](https://i.ormos.uk/bf/7f/bf7f8cd9ceb86a9bb47d1a94c07873f66191b93284c7e88f4dbc295af8ca2dcd.jpg)
 
 *Raphael Levy: a man with a plan.* 
 

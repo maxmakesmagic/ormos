@@ -80,7 +80,7 @@ render_recovery:
   - Necrogen Spellbomb
   occurrences: 40
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r10fm1_1.jpg) As soon as I got to the feature match area, Olivier showed me his deck, which featured some very sparkly purple sleeves. He showed me that he had Bosh and Broodstar, although he thought that Neurok Spy may have been a better pick than the affinity powered flier. "If I have a choice between two cards like that, I'm almost always just going to take the rare." Even though he had some bombs, he also had his share of mediocre maindeck cards like Unforge, Krark-Clan Shaman and Override.
+![](https://i.ormos.uk/cd/37/cd3713c5be4ba2ac4b7c42dff34977706d9f4b12555a97c318e264575b169395.jpg) As soon as I got to the feature match area, Olivier showed me his deck, which featured some very sparkly purple sleeves. He showed me that he had Bosh and Broodstar, although he thought that Neurok Spy may have been a better pick than the affinity powered flier. "If I have a choice between two cards like that, I'm almost always just going to take the rare." Even though he had some bombs, he also had his share of mediocre maindeck cards like Unforge, Krark-Clan Shaman and Override.
 
 ### Game 1
 
@@ -90,7 +90,7 @@ Ruel- 1 Katou- 0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r10fm1_2.jpg)
+![](https://i.ormos.uk/e5/47/e5475be26f16a882ce5a28eb513abe8952f99bf1127d1f8a9d777f9377b51672.jpg)
 
 Katou had a third turn Dross Golem, and Ruel played Vedalken Engineer along with Cathodion. Mask of Memory went on the Golem as Katou looked for a trade, but Ruel bounced the Cathodion back after damage went on the stack with Echoing Truth. Katou summoned Grimclaw Bats, and his Yotian Soldier was countered with Override. Ruel attacked with the Engineer and Cathodion for four, and played a Krark-Clan Shaman along with Quicksilver Behemoth. Katou put the Mask on the Bats and got to work gaining some card advantage. Woebearer was another significant threat, and on the following attack it brought back Dross Golem. It came out for one mana, along with Nim Abomination. Echoing Ruin destroyed the Mask, and Katou's offense had been stopped, with Nim Abomination running into the Behemoth. Katou was now out of gas, and Ruel smiled as he drew Necrogen Spellbomb and made a black mana with the Engineer. He simply used it to play Broodstar, and drew a card rather than making Katou lose his only card. Bosh came out a turn later, and Katou conceded.
 

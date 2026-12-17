@@ -74,7 +74,7 @@ Rounding out the top five archetypes was Red-Blue-Green Control. Commonly referr
 
 These were only the top five archetypes here in Chiba. Five more archetypes accounted for upward of five percent of the field each, including [Quest for the Holy Relic](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+the+Holy+Relic), Boros , [Genesis Wave](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave), Red Deck Wins and Mono-green Ramp. Eight more archetypes made up over 19 rogue lists. Which of these decks would help carry its pilot to a birth on Sunday? Find out in the days to come.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/regions_620.png)  
+![](https://i.ormos.uk/2e/31/2e3168aa433d0822c3f2f0bfd4b8415b7a89bc600192ec1ca217f655bfd788c0.png)  
 *A breakdown of the top three deck archetypes by region.*
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

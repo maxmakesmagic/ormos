@@ -231,7 +231,7 @@ Eivind Nitter, on the other hand, disappeared from the **Magic** scene a couple 
 
 After Nitter's turn-one Savannah Lions traded with Kenji's Selesnya Guildmage, the players rebuilt with Umezawa's Jitte for Nitter and a Loxodon Hierarch for Kenji. Given that Nitter's land base consisted exclusively of red and white lands, it didn't look good for the European player. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm4_tsumura.jpg"><br><i>It didn't take long for Kenji to make a name for himself.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b1/46/b146efbc46dd86bf0c0ca9d488123c094cfeb14f8c09dd2a60dee057dbb63c63.jpg"><br><i>It didn't take long for Kenji to make a name for himself.</i></td></tr></tbody></table>
 
 Nitter made a face as he realized how far he had to go with his opponent at 24. He tossed down two Shocks targeting the Hierarch and passed the turn. Kenji simply played a fifth land and Arashi, the Sky Asunder, while Nitter made Kami of Ancient Law and equipped it with Jitte.
 

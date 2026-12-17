@@ -70,7 +70,7 @@ render_recovery:
 ---
 Morgan Douglass is alone in a sea of Snakes, Myojins, and Fox Clerics as the only ninja master on Day Two. He and Gabriel Nassif chose the road less traveled for this weekend with a blue-white aggro-control deck featuring plenty of one drops to parlay in Ninja of the Deep Hours and Mistblade Shinobi. Nassif way waylaid by the middle rounds Friday but Morgan ended Day One at 5-1 and was one of only 33 players with less than two losses in this triple-elimination tournament. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm7_douglass.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Morgan Douglass had many ninja in his back pocket.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3c/5e/3c5e8ba8efb1b76fa37d90ef556023e4dd57bf6d836c0b91847670658a8dd7ce.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Morgan Douglass had many ninja in his back pocket.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Morgan's performance this weekend may make this deck as popular for the coming Block Constructed season as his blue-white take on Mind's Desire became in Extended. After the Ruels chose not to play with this deck in Philadelphia, leaving only Douglass, Nassif, and Ruud Warmenhoven. Ruud went 0-3 and Nassif went 1-3. As Morgan's bankroll grew with each passing round, he could only shudder at Nassif's performance. "Who would have thought that a 20 percent split with Nassif at a Constructed event could turn out this badly?"
 
@@ -112,7 +112,7 @@ Rich was willing to concede the ninja, "It's fine if you don't have Hinder."
 
 There is something very pleasing about covering two excellent players. More often than not they go about their business with a minimum of fuss for the vagaries of the game. Richie just shrugged as he could not keep his opening seven and as he shuffled for six better cards. He tried to figure out the recipe for Morgan's deck and asked, "How many Shurikens are you playing?"
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm7_hoaen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hoaen was hurt by a slow draw.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/2e/bf/2ebfad79dbcb342e66e14156612bde55556a5198cf61cb484aae27705aef866f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich Hoaen was hurt by a slow draw.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Just the two in the board," explained Morgan. "It's actually not very good. They are just good against White Weenie."
 

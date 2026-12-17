@@ -54,7 +54,7 @@ render_recovery: []
 *   Two-Headed Giant Booster Draft
 *   All teams must designate an A & B player. During play, the A player is the primary player and sits to the right of the B player (who is the secondary player):
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2hgseatingchart.jpg) 
+![](https://i.ormos.uk/b9/a2/b9a2637274d32f489046d11267d36ccc985d40319a784a928c41a0b422aa46af.jpg) 
 
 *   2 *Time Spiral*, 2 *Planar Chaos*, and 2 *Future Sight* booster packs will be used by each 2-person team for drafting.
 *   Competition will consist of 7 Booster Drafts, each followed by 2 rounds of competition.

@@ -154,8 +154,8 @@ But while a consensus on the optimal build is lacking, a large part of the field
 *   [![Aria of Flame](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aria+of+Flame)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aria+of+Flame)
 *   [![Faithless Looting](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)
 *   [![Manamorphose](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manamorphose)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose)
-*   [![Serum Visions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
-*   [![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+*   [![Serum Visions](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+*   [![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 Some things don't change. Several months ago, at Mythic Championship II in London, Izzet Phoenix was the [second-most-popular deck](/en/events/2019/2019mc2/mythic-championship-ii-day-1-metagame-breakdown). This weekend, it's the same.
 
@@ -228,10 +228,10 @@ These card draw spells, by the way, still form the core of the deck. They help f
 
 *   [![Urza's Power Plant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant)
 *   [![Urza's Mine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)
-*   [![Urza's Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+*   [![Urza's Tower](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 *   [![Eldrazi Temple](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Temple)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Temple)
 *   [![Thought-Knot Seer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought-Knot+Seer)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought-Knot+Seer)
-*   [![Chalice of the Void](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+*   [![Chalice of the Void](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 *   [![Karn, the Great Creator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn%2C+the+Great+Creator)](https://web.archive.org/web/20190726000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+the+Great+Creator)
 
 At Mythic Championship II in London, the most-played deck was Tron, and there were many different Eldrazi decks in a variety of colors. This weekend in Barcelona, it seems like most of those players have latched on to Eldrazi Tron instead.

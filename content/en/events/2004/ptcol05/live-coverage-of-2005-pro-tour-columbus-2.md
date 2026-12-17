@@ -91,7 +91,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 
 * * *
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/west.jpg"></div><div><i>Nicholas West</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/22/f6/22f67384eb4f0c45a3b6c79c7c52a1b8e51932cf18930ed62c8065f1988ef0e6.jpg"></div><div><i>Nicholas West</i></div></td></tr></tbody></table>
 
 ### Nicholas West
 
@@ -137,7 +137,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 
 * * *
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/ooiso.jpg"></div><div><i>Masashi Ooiso</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/de/b2dee85ff6cd264814b62299464562cd89bfd0c431e3bfe3acdb88f927e11207.jpg"></div><div><i>Masashi Ooiso</i></div></td></tr></tbody></table>
 
 ### Masashi Ooiso
 
@@ -183,7 +183,7 @@ Eight different decks, five countries represented, two first-time Pro Tour playe
 
 * * *
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptcol05/nakamura.jpg"></div><div><i>Shuhei Nakamura</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/62/cc/62cc620c40974556496fcacd7ee6313bc9d931698f547f9b4691cb15fc669631.jpg"></div><div><i>Shuhei Nakamura</i></div></td></tr></tbody></table>
 
 ### Shuhei Nakamura
 

@@ -999,7 +999,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptsea04/sf2_1.jpg)
+![](https://i.ormos.uk/a9/e7/a9e7255ad0bf26ce9067a1a31eb01c7e3c394cf3f2e95f30ed721bea4b3a149e.jpg)
 
 Having never made a Day 3 Team appearance before, Japan's Magic community took a giant step forward at Pro Tour Seattle as one was guaranteed to make Sunday's final. Ichirou Shimura, Masami Ibamoto and Ryuuichi Arita of S.A.I. were friendly with countrymen Itaru Ishida, Tsuyoshi Ikeda and Jin Okamoto of www.shop-fireBall.com2 as they pile-shuffled before the start of Game 1, although they grew more serious as they were wired for the cameras.
 
@@ -1050,7 +1050,7 @@ A spot in the finals rested on the Seat A matchup. Ishida put down a Chittering 
 
 The mood seemed far more serious now, as joking had been put aside by newcomers and veterans alike. Spire Golem complemented various Hoverguards, creating an air force too large for the Bola to stop. Vulshok Sorcerer came down to kill the Courier, but it had already netted five card draws in exchange for five unnecessary lands. 
 
-![](http://www.wizards.com/sideboard/images/ptsea04/sf2_2.jpg)
+![](https://i.ormos.uk/4a/f3/4af35b7ee3baa371e1f53262da3f29c348a1aee0834828bb68b42681fe95c7ed.jpg)
 
 Before the Sorcerer could do any further damage, Essence Drain took it down and the flyers started in on Shimura's life total. Loxodon Anchorite attempted to help stop the bleeding, but a second Essence Drain took it out. Thanks to the special ability of Advanced Hoverguard, it continued to get through for two damage a turn while Shimura was unwilling to sacrifice an artifact to his Thermal Navigator. Things could have gone along in this fashion, but with a new Fleshgrafter and Blind Creeper, Ishida decided to send in the ground assault troops as well, leaving back only Alpha Myr. The attack drew out an Awe Strike, getting in two damage but clearly could not be repeated with the loss of the new creatures. 
 

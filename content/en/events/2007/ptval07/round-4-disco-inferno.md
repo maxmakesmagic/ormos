@@ -267,7 +267,7 @@ The players shook hands, wished each other good luck, and proceeded to go on wit
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/r4fm_fujita_levy.jpg"><br><i>Osamu Fujita and Raphael Levy</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9e/b5/9eb5538c0ef9d4c4514c664b905cbab84751392a681346985d9ce6ca1c349907.jpg"><br><i>Osamu Fujita and Raphael Levy</i></td></tr></tbody></table>
 
 After three turns, Fujita's mana base of Ghost Quarter, Blood Crypt, Mountain and Chrome Mox looked positively bleak against Raphael's turn-three array of Overgrown Tomb, Steam Vents and Godless Shrine, showing more colors than a disco ball. And the disco party was on the offense, with Isamaru, Hound of Konda and his buddy "Goofy" Tarmogoyf rocking out on the dance floor that was Fujita's life total.
 

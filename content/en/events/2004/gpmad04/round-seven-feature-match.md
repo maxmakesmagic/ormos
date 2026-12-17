@@ -80,7 +80,7 @@ render_recovery:
   - Echoing Ruin
   occurrences: 40
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r7fm1_1.jpg) This has been a very, very long day but things seem to be working out well for these two players. They have sailed through six rounds without a scratch and whoever wins this round will almost certainly be guaranteed a seat tomorrow.
+![](https://i.ormos.uk/f3/ca/f3cacf9eb0ce138c95cb43a628226abbbac0a7556c9aaeb17e18300e9063180d.jpg) This has been a very, very long day but things seem to be working out well for these two players. They have sailed through six rounds without a scratch and whoever wins this round will almost certainly be guaranteed a seat tomorrow.
 
 ### Game 1
 
@@ -112,7 +112,7 @@ Olivier: "I played badly but I still won."
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r7fm1_2.jpg)
+![](https://i.ormos.uk/3a/e3/3ae31da29e9771dae6019a19ebb9ce568bf4004e10dddb26b819931bcf512cf3.jpg)
 
 They came out smoking for the second game with Olivier again dropping a bunch of creatures on the first few turns. Irradiate got rid of one and Dross Golem and Leonin Bola looked like the answer to another. And then the French tapped five mana. And out came Molder Slug.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: ce58d7c15ce80f89651b0d6be78eabc9af2c32a2b26ef3f1ccc6866b8c6538ee
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gporl04/fm11_1.jpg)
+![](https://i.ormos.uk/82/5c/825c15f09a58264949841bbbd1b86380f3eb51efb235ef0e7537f5659e77f2ea.jpg)
 
 Jeff Garza is the sixteen year-old 2004 JSS Champion who sat down and immediately lodged a complaint that we didn't cover him when he was eliminating National Champion Craig Krempels from competition in round 7. Brock Parker is the baby-faced Pro Tour: Boston Champion who, like fellow Magicians Dave Williams and Thomas Keller, sat at the final table during a World Series of Poker event this year.
 
@@ -65,7 +65,7 @@ Game 2 went by in a flash, as Brock started off with a Worker, Ravager, Frogmite
 
 In Game 3, Garza cast a turn 3 Damping Matrix, shutting down some of the important parts of Brock's deck, including Paradise Mantle. This prevented Brock from any Ravager tricks, and also wrecked his ability to cast any sideboarded Qumuloxes. Brock nearly stabilized, but Garza killed Brock's lone red source with Shatter, and mana burned himself down to one life. He then untapped and burned Brock out from ten with Pulse of the Forge and a Magma Jet.
 
-![](https://www.wizards.com/sideboard/images/gporl04/fm11_2.jpg)
+![](https://i.ormos.uk/e2/ea/e2ea870c02d9059888703dc6116a297032d2657879416e38950ffefff3460353.jpg)
 
 Garza: "I didn't side in the Matrix on the draw because it's not that good there, especially if he gets a fast start. I generally cast the Matrix against Affinity to stop Ravagers and to shut down their Atogs, which just beat the hell out of me. It's probably not as good against Brock's version, but it definitely had an affect on our last game."
 

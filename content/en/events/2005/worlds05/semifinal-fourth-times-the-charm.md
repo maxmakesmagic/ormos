@@ -261,7 +261,7 @@ render_recovery:
 
 These two players are developing quite the history. While they had never played each other in a Pro Tour before this week, in this tournament alone this will be their fourth battle. Their match record is a complete tie at 1-1-1. In Standard, Tomohiro Kaji was victorious. In draft, Katsuhiro Mori was the winner, and in Extended, they fought to a draw. This matchup would determine a victor in more ways than one.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_morikaji.jpg"><br><i>These two countrymen became very familiar with each other over the weekend.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9a/31/9a3123655285ed1d8f1f7b7939d380df43d09e440c780832609048d911aedb7f.jpg"><br><i>These two countrymen became very familiar with each other over the weekend.</i></td></tr></tbody></table>
 
 Another factor of note is that Kaji currently has 64 pro player points as of getting this far at Worlds, exactly one point short of the vaunted Level 6 status. With a win here, he will guarantee himself leveling up and getting amazing benefits of hotel rooms and sky-high appearance fees at Pro Tours and Grand Prix. In fact, he has said that he would travel to all the American events next year if he does indeed level up. Perhaps the American pros should be rooting for Mori?
 
@@ -273,7 +273,7 @@ The players kept their hands, with Kaji looking at Seed Spark, Umezawa's Jitte, 
 
 Mori's next threat was Glare of Subdual, effectively neutralizing Kaji's Jitte. Loxodon Hierarch was up next, but was one-upped by Yosei, the Morning Star. No matter, Kaji just equipped Jitte onto a Saproling, forcing Mori to tap it, and attacked in for five. He then added a Llanowar Elves and a Pithing Needle of his own on Glare of Subdual.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/qf_kaji2.jpg"><br><i>Kaji wondered what to do under a legendary dragon assault.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/ca/88ca1cecb45bd6ca1cd1481e75a41f07fb6ad58fca94a4c64899da69108f40fe.jpg"><br><i>Kaji wondered what to do under a legendary dragon assault.</i></td></tr></tbody></table>
 
 Yosei attacked and brought Kaji to 16 and was joined by Arashi, the Sky Asunder. These two creatures are quite the combo, giving the owner a chance to tap down his opponent for a couple turns whenever he feels it is necessary. Kaji moved his Jitte to Loxodon Hierarch and attacked into a chump block to gain a couple counters. When Mori played his own Jitte, Kaji responded by killing Llanowar Elves and pumping his Saproling.
 
@@ -331,7 +331,7 @@ Predictably, he missed his turn-two land drop while Mori accelerated with Wood E
 
 Katsuhiro Mori 2, Tomohiro Kaji 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/sf_mori.jpg"><br><i>Mori was closing in on a ticket to the finals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/60/736056b8ecf7729579e8385bb9b6793bde3081596c274b3ed10774c7ab2f8430.jpg"><br><i>Mori was closing in on a ticket to the finals.</i></td></tr></tbody></table>
 
 ### Game 4
 

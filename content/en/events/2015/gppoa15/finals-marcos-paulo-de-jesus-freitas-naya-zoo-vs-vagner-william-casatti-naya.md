@@ -108,7 +108,7 @@ De Jesus Freitas prayed for a good hand, but was cursed with a mulligan. It was 
 
 Laying [Stomping Ground](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground) untapped and passing the turn was unorthodox, but it was something De Jesus Freitas opted to do, fearing hasty creatures in Casatti's deck. Unfortunately for him, Casatti's creatureless draw was laden with burn spells.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blaze)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze)
 

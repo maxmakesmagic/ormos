@@ -53,7 +53,7 @@ archive_source:
   sha256: 356d13c41887911c9646fd390966091657d5a06ceddbfb4b60555f611cb50b43
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/feat2_1.jpg) Scanning the team list reveals few surprises. German team, German team, French team, Dutch team, German team, New Zealand team, German team…
+![](https://i.ormos.uk/ee/3d/ee3d67026ff9170f523f35995e103aee41908f843cea5636921d425beb0265ad.jpg) Scanning the team list reveals few surprises. German team, German team, French team, Dutch team, German team, New Zealand team, German team…
 
 Whoa, whoa right there!
 

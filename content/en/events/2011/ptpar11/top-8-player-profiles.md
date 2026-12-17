@@ -70,7 +70,7 @@ render_recovery: []
 ---
 After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro Tour Paris is set! Learn more about this event’s Top 8 competitors, their history at the top tables, and more by taking a look through the Top 8 profiles.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_lemoine.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f3/81/f381b876994e51ec712d64eeabdfdd80f66e433a6266fe4f46c2178e2202e9e1.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -110,7 +110,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_bohny.jpg"></div>&#10;&#10;			<div><i>Nico Bohny</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/33/99/3399ad032c4c3bd3ae898e7285680ccd99402e0f872faed50c0694db1601a241.jpg"></div>&#10;&#10;			<div><i>Nico Bohny</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -152,7 +152,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_stark.jpg"></div>&#10;&#10;			<div><i>Ben Stark</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e0/c9/e0c9ffde698576e61057957d9a6e3575e80c857729917d7bbccc469b933e76b7.jpg"></div>&#10;&#10;			<div><i>Ben Stark</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -192,7 +192,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_chapin.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/3c/f4/3cf47dbc6df9b10571a66eb1084952f0a3cd7db9a584f37bf350e62f241e3c22.jpg"></div>&#10;&#10;			<div><i>Patrick Chapin</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -232,7 +232,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c6/b0/c6b03a305d2f5f704e5bd708727dfbf243ede47d621f38c5e582f850b1cef428.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -273,7 +273,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_martell.jpg"></div>&#10;&#10;			<div><i>Tom Martell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f9/92/f99240c2606b5050e15f931044963acc8e6f5280c0406f657e1cec067e74b606.jpg"></div>&#10;&#10;			<div><i>Tom Martell</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -315,7 +315,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_nakada.jpg"></div>&#10;&#10;			<div><i>Naoki Nakada</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1a/93/1a9367436262d4ac4aabcf7faea57a32cd743f5f7f203f87ebb044160ad85289.jpg"></div>&#10;&#10;			<div><i>Naoki Nakada</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -352,7 +352,7 @@ After many rounds of Swiss and some great games of *Magic*, the Top 8 for Pro To
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/top8_ishimura.jpg"></div>&#10;&#10;			<div><i>Shintaro Ishimura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/af/e2/afe2a48692488946218b498c94630d9e56328909fdd035e34464081d7bd83d35.jpg"></div>&#10;&#10;			<div><i>Shintaro Ishimura</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

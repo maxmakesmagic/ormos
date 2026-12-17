@@ -68,7 +68,7 @@ render_recovery:
   - Flame Fusillade
   occurrences: 23
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gphass06/fm7_4.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel uses excellent body language</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6c/81/6c817f462755840de367eaaf9ed12ef932918484ca90d962b4e5f561f93e35e0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel uses excellent body language</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players need very little introduction and are cruising at perfect 6-0 records.  
  Olivier feels that he is heavily an underdog in this match since he thinks that he always loses to Tiago. Tiago on the other hand isn't quite that confidant in his changes as he also knows this is all part of Olivier act.
@@ -101,7 +101,7 @@ On turn 4 Tiago plays his trademark Mossdog that gets answered by a Centaur Safe
 
 When Tiago comes out of his little think tank the only thing he can muster is returning a land to put a Selesnya Sanctuary in play. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/fm7_3.jpg"></div><div><i>This is Tiego Chan's 'I own Olivier' face</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/7a/27/7a275881eaa176948be0b3dbdf95ed3f14c9c96b2a0f22f1fd253c706d44741e.jpg"></div><div><i>This is Tiego Chan's 'I own Olivier' face</i></div></td></tr></tbody></table>
 
 Olivier is very fast putting a Faith's Fetters on Tiago's creature but that was exactly what Tiago was anticipating and Fiery Conclusion's finishes Olivier's Mortipede.
 

@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The truth is, you've never heard of Donald Scot Sinclair. As someone who is attending only his second Pro Tour, he's certainly not famous. The only reason I know him is because he used to play at a little store in California where I played a couple years ago, The Davis Endzone. While I was in the Player's Lounge talking to one of the players about an article I was working on, I ran into Scot and we sat down to catch up on old times.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/feat4.jpg"></div><div><i>Sinclair is making the most of his second Pro Tour appearance.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f8/58/f85852675e1c7b8f16a2e7afa3d341f9a43bb50a779cfcba2c5c9f849d158923.jpg"></div><div><i>Sinclair is making the most of his second Pro Tour appearance.</i></div></td></tr></tbody></table>
 
 There are many players that have become fixtures on the Pro Tour, players that are no stranger to the bright lights and big paychecks that the Pro Tour has to offer. But I'm guessing that Scot is more like most of you reading this article. He's played in some qualifiers here and there and enjoyed some modest success, but mostly he plays because the game is just really fun. 
 

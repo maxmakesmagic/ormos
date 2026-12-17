@@ -65,11 +65,11 @@ It had been a full weekend of *Magic* here at Grand Prix Indianapolis, and team 
 
 In the *Magic* world, a "lord" is an informal term which refers to a creature that boosts other creatures of the same creature type. The etymology of this word - which was now deeply entrenched in our culture - originated in 1993. [Lord of Atlantis](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis), [Zombie Master](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Master), and [Goblin King](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King) appeared in Alpha, and that paved the way for the tribes. Since then, we've seen tribal themes take the spotlight in several blocks, such as the *Onslaught* block and the *Lorwyn* block.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Master)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Master)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+King)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)
+[![](https://i.ormos.uk/bc/a0/bca0a95cbe7dd4a0d3d4e28203e877d3489b091f2a10ed33963eef2e711a138b.jpg)](https://web.archive.org/web/20180122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)
 
 *Ixalan* and *Rivals of Ixalan* revisited this concept, with four centric tribes on this brand new plane - namely Pirates, Vampires, Merfolk, and Dinosaurs. Since Team Sealed required you to build three decks, you could technically start by assembling four tribal decks and then shave away one after that. In particular, players have been looking out for these uncommons to bolster their entire army!
 

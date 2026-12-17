@@ -332,7 +332,7 @@ While he does not claim to be a true-blue deckbuilder, he does have a knack to f
 
 Roping Choo Yong Han (PT Hollywood 2008 Top 8er and ex-Singapore National Champ) on board, both players found themselves playing almost identical 75 cards today and both are enjoying success with this lightly-modified (and forgotten) brew. Choo is currently at 10-1, while Huang is only one match behind.
 
-![Avacynâ€™s Pilgrim](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avacyn%27s+Pilgrim)![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Avacynâ€™s Pilgrim](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avacyn%27s+Pilgrim)![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
 *The sick draw enabler.*
 

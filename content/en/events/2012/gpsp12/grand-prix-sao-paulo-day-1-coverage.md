@@ -901,14 +901,14 @@ Class dismissed.
 
  *Carlos Romao – "Thragtusk, with Restoration Angel."* 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpsp12/QQWillyEdel.JPG)
+![](https://i.ormos.uk/af/97/af97e0d2a3aa5800b74e491943a807ade09f0635071eaf5a29c27036ee912acf.jpg)
 
  *Willy Edel - "Obviously Thragtusk, but also Flames of the Firebrand. And also the black cards. I think there finally might be enough for a black deck."* 
 
   
   
 
-![](http://www.wizards.com/mtg/images/daily/events/gpsp12/QQPauloVitorDamoDaRosa.JPG)
+![](https://i.ormos.uk/dc/cf/dccf635890802c579ac2a515447264dd31135eedb1b5d5b0ab17115cbb91522f.jpg)
 
  *Paulo Vitor Damo da Rosa – "Rancor. Rancor is awesome."* 
 

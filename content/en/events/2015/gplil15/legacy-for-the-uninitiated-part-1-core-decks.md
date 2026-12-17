@@ -67,9 +67,9 @@ I should add the caveat that this is intended as a basic primer. I'm not a Legac
 
 First up, there are two cards that have a massive influence on Legacy: [Force of Will](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) and [Brainstorm](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 My own personal opinion is that [Force of Will](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) is powerful and ubiquitous enough that under normal circumstances it would be banned ... if it wasn't the safety valve of the format. There are many card combos capable of ending the game very quickly, in some cases before the other player has even had a chance to play a land. [Force of Will](https://web.archive.org/web/20150704000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will), for the cheap alternate cost of 1 life and pitching a blue card, gives players the ability to say, "Nope, we won't be having any of those shenanigans this game, let's play normal Magic instead." For a format stretching over as many years and sets as Legacy, that's an important tool to have.
 

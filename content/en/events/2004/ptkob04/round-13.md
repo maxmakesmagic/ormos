@@ -79,7 +79,7 @@ render_recovery:
   - Oxidize
   occurrences: 52
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r13fm1_1.jpg) Argh, Cloudpost. I don't know what to keep." - Rickard Österberg
+![](https://i.ormos.uk/65/72/6572acc4ae0a9ce0b20a9d0f3127ea5bb57b0b5252e360dda5ed6f50396245be.jpg) Argh, Cloudpost. I don't know what to keep." - Rickard Österberg
 
 Certainly nobody had Darksteel Colossus on their list of cards to watch out for, but France's Gabriel Nassif is hardly one to play by the rules. Taking advantage of the presence of Reap and Sow and Sylvan Scrying to maximize Cloudpost, he designed a truly heinous Tooth and Nail deck. His cadre of playtesters tweaked it to perfection, and now it's taking the tournament by storm. Norway's Rickard Österberg is piloting Big Red, and didn't much care for his chances.
 
@@ -99,7 +99,7 @@ Nassif 1 - Österberg 0
 
 Österberg led off with a Talisman, and Nassif put on his thinking face before ridding himself of it with Oxidize. He played a Cloudpost as his second land and ended his turn. Österberg played one of his own and made a Chromatic Sphere. Nassif untapped and played a forest before putting another 'Post into play with Reap and Sow.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r13fm1_2.jpg)
+![](https://i.ormos.uk/cb/4c/cb4cd9f8745dbe2d21c38effc310c1f1c7573497277faeed42cc529a4321898d.jpg)
 
 Österberg untapped and cycled his Sphere to get a Simulacrum into play. Nassif counted his opponent's mana and didn't like the number he got, so he entwined a Reap and Sow on Österberg's Cloudpost. Viridian SHaman took out the Simulacrum. Österberg played another Cloudpost and hit for one with his Blinkmoth Nexus.
 

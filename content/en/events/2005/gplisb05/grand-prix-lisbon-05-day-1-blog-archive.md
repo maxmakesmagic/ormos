@@ -230,7 +230,7 @@ Names like Bernardo Cabral, Geoffrey Siron, Raphael Levy, Frederico Bastos, Pier
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/john_avon.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Artist John Avon.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cc/08/cc0829be8d4ea19e29ce796900557eb7807cf73c5f35e4170acbc9daac04154b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Artist John Avon.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Well, it wouldn't really be a premier event without one of MtG's artists wearing his fingers away signing hundreds of cards. Today it was the land master himself, John Avon, who probably tricked more players into picking up red cards with his Mirage Mountains than all of Dan Paskins' masterful articles.
 
@@ -241,7 +241,7 @@ The highlights of John's Kamigawa work includes Gods' Eye, Gate to the Reikai, U
 *   **Saturday, April 23: 11:33 am - Round 4 Feature Match Round-Up**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/peleira_martin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Portuguese Champion, Mauro Peleira against Pablo Martin.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7e/ed/7eed4a4515b8f80deac3fddcf7a2e4635d07179156f17db1d6a61a2552850744.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Portuguese Champion, Mauro Peleira against Pablo Martin.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Instead of focusing on a single feature match for round four we picked one table from each side of the room and decided to give you a brief glimpse of what happened.
 
@@ -249,7 +249,7 @@ Mauro Peleira, the current Portuguese champion, packing a White-Black deck fough
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/ramiao_oliveira.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ramiao does his usual slouch as Paulo Oliveira shuffles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/86/e0/86e00534a2d423d75709e3e4abdca1aa5b77decfb31794e05d7107cd2c861fd8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ramiao does his usual slouch as Paulo Oliveira shuffles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 On the second table two strong Portuguese players finally got to play some Magic after enjoying their three byes. South Side legendary slacker Ricardo Ramiao faced one third of the dreaded Lourinha team sealed titans, Paulo Oliveira. In the second game Ramiao cunningly walked his opponent into a 4-for-1 Hideous Laughter and then managed to keep Paulo's second wave back long enough to pull a very, very close Devouring Greed win.
 
@@ -261,7 +261,7 @@ On the second table two strong Portuguese players finally got to play some Magic
 
 Despite his Asian name Ishii is indeed a local. In fact, he's a former Portuguese National champion having won that particular tournament with a somewhat broken creature you might know: Psychatog. That was over two years ago, and he just restarted playing a few weeks ago. So far it's been good enough for a 4-0. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/canali.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Even Canali's salsa moves can't keep him safe from Ishii's creatures.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/5e/53/5e53e18736bbe7ef4b99e8900e1b0ec6662116a5136fbdcec1d8da42330ce4a3.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Even Canali's salsa moves can't keep him safe from Ishii's creatures.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Canali, besides being a salsa dancing machine, is also a Pro Tour Champion. He won that title also with a somewhat broken creature: Arcbound Ravager. Well, and also for cunningly figuring out that Aether Vial and Meddling Mage would help survive all the hate.
 
@@ -280,7 +280,7 @@ Naturally Ishii's army rushed in and the tapped out French threw his creature at
 Kuniyoshi: "Snake deck?"  
  Pierre: "I wish."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/ishii.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The serious Ishii sending his crew in.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/14/22/1422460a970c158698676b6b207d92d9a2e129311c5ff58e3b33568de8b1fb5d.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The serious Ishii sending his crew in.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Again the Portuguese unleashed his army, and again Canali blocked to stem the bleeding keeping his creature this time. Ogre Marauder joined Sachi but at four Pierre Canali's chances looked as slim as most top models.
 
@@ -296,7 +296,7 @@ The Oni started working on Canali's life totals and along the way Kitsune Bladem
 
 Kuniyoshi 2-0 Pierre.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/negrin_jonsson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Negrin and Jonsson early in their first game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b7/5a/b75a1b661b3832e72f24c005ada819f80c50ee9a79273a75fe9f420d35c29869.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Negrin and Jonsson early in their first game.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Meanwhile, in the other Feature Match table, Pro Tour Megastar Anton Jonsson (White-Blue-Red) played against Spain's Jaime Negrin (Black-Red). Jaime took the first game with a very timely Lava Spike. Jonsson snatched the second game and the third game was very cool. 
 
@@ -308,7 +308,7 @@ The Swede survived a brutal early *Onslaught* and worked his Genju of the Fields
 *   **Saturday, April 23: 2:06 pm - Feature Match Round Six: Tiago Barbosa vs. Marcio Carvalho**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/carvalho.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Marcio Carvalho's deck is just... too much for words.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/69/fd/69fd5bf791fa93cd843488b53c2fd587607f33b9dd958adf6c69c9088855ac00.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Marcio Carvalho's deck is just... too much for words.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Barbosa got here the hard way: a 5-0 result with no byes. Even Marcio was quick to acknowledge that clearly indicated how good his deck probably was. But the big story here is Marcio's deck. One of the first thing anyone tells me when they talk to me is "Have you seen Marcio's deck?" 
 
@@ -320,7 +320,7 @@ Then Marcio Carvalho dropped the elbow. Turn four: Umezawa's Jitte.
 
 Tiago: "Ouch."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/barbosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tiago Barbosa trying to survive the dreaded Jitte lock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6e/33/6e3397d51466e38d335ec5af58beb2f479f40be483d136e57c9bb61c2c682cac.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tiago Barbosa trying to survive the dreaded Jitte lock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 He tried to work his way out of the problem but he found no answer. He surveyed the table one last time…
 
@@ -336,7 +336,7 @@ Carvalho fell to five on the next swing and used Final Judgement to wipe Tiago B
 
 Marcio: "And it's a foil."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/nieto_levy.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nieto and Levy quietly going through their business.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/60/12/601219f1125a09389d95d0a2b992148974d481dff676e278c6f8f97bc1654719.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nieto and Levy quietly going through their business.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 A turn later he dropped Isamaru, Hound of Konda. The legendary mutt picked up Jitte and dealt with Tiago's attempts to climb back into the game. 
 
@@ -408,7 +408,7 @@ Well, we sneaked by the checklist judge team and got a hold of his deck. Here is
 *   **Saturday, April 23: 4:32 pm - Feature Match Round Seven: Joao Martins vs. Frederico Bastos**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/bastos.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Frederico Bastos' deck has a built-in Stasis lock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/40/09/4009f7c63a71bff7dd81a1575f5a4f4eda98546f741085c07af31f53743c720a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Frederico Bastos' deck has a built-in Stasis lock.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The round started with Bastos, the two time Pro Tour Top8er, explaining how he had "Stasis" locked one of his opponent with a complicated scheme involving several creatures. Frankly, he lost me somewhere along the way. It involves Yosei, The Morning Star, Lifespinner and something else.
 
@@ -425,7 +425,7 @@ Martins drew and asked Frederico how many cards he had in his hand. Satisfied he
 Frederico: "That's a bomb."  
  Joao: "You already had two rares in play."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/martins.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joao Martins doing his Keanu Reeves impersonation.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/45/89/4589be70d29ad6f84779733d36b17f43981f08740f2cba5108201bedd66e3ed1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Joao Martins doing his Keanu Reeves impersonation.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 That certainly stopped the veteran. He announced the game was looking a lot simpler a few moments ago. Ryusei dove into the Red Zone and brought Frederico to thirteen. Joao Martins unloaded several ground creatures, hoping to clog up the floor while his Dragon Spirit flew over for the win.
 
@@ -441,7 +441,7 @@ Unfazed Joao Martins sent his crew in. When the dust settled he had one creature
 
 Martins brought out his own dragon: Ryusei, the Falling Star. But by now Bastos was at full speed. He dropped Lifespinner - another piece of his strange lock - and Martins sent it away with Torrent of Stone. Bastos got it back with Soulless Revival.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/sousa_ferreira.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Sousa and Bruno Ferreira.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/3b/be/3bbed40bddcd31d0e60284cd3de03d6bb511225d97371d3caa1dd0d456c5b503.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Luis Sousa and Bruno Ferreira.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Martins dropped Gibbering Kami and sent everyone in. The dragons traded and Joao Martins showed Bastos the Serpent Skin for Kami. That dealt exactly the three remaining points.
 
@@ -455,7 +455,7 @@ On the other table Luis Sousa and Bruno Ferreira were locked on what could only 
 *   **Saturday, April 23: 6:14 pm - Feature Match Round Eight: Alberto Munoz vs. Olivier Ruel**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/munoz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alberto Munoz, quietly blowing creatures out of the way.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/17/a5/17a5ec38e8a05d06d4c5c54132c322d6340d530777dea63d22c7e01dd69e1414.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Alberto Munoz, quietly blowing creatures out of the way.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 It wouldn't be a European Grand Prix without Olivier Ruel. Once crowned the Clown Prince of Magic, he has constantly done well in Grand Prix. He would probably especially enjoy winning in Grand Prix in Portugal because he once lost a GP final here… to his brother.
 
@@ -473,7 +473,7 @@ Alberto 1-0 Olivier.
 
 Again the French came out with a blur of Blue flyers before Munoz could even blink. The Spaniard stuck to the always sure path of "play red dorks, blow dudes out of the way" but this time Olivier Ruel was in no mood to slow down.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/o_ruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel, the master of the Blue-White Beats decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a7/c0/a7c02caa8efe42df133226202207ee0857f70df1d724ade888f7ddea57f5c971.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel, the master of the Blue-White Beats decks.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Ruel fought back with his own removal, in the shaky shape of First Volley, and his three flyers looked like a very good plan until Alberto Munoz dropped Frostwielder.
 
@@ -492,7 +492,7 @@ Frostwielder came out to replace him and Ruel answered with Hikari, Twilight Gua
 
 With the pace of the game stuck in "lightning fast" they fought over board control like maniacs, with the Frostwielder trying to play catch-up with Olivier's early swings and the Samurai Enforcers' bites. Soon Alberto Munoz found himself at one, forced to throw creatures at the huge incoming Enforcers.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/jonsson_ferreira.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anton Jonnson playing against Bruno Ferreira.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/48/ce/48ce4dc46f5b494fd5829eba67afbc37a582376f9702253a18a21e8866051d04.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Anton Jonnson playing against Bruno Ferreira.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Ruel found another flyer - Shimmering Glasskite - to breakthrough for that last precious point of damage. Munoz had one turn to solve that puzzle. He tried to trick Olivier with an attack but the seasoned pro quickly settled for the right solution. Munoz extended his hand.
 
@@ -506,7 +506,7 @@ On the other table the Portuguese Bruno Ferreira, with a White-Black deck, was f
 *   **Saturday, April 23: 7:37 pm - Feature Match Round Nine: Anton Jonsson vs. David Jensen**  
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/jensen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Jensen surveys his army.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/0e/60/0e6094b51fb6c253ee01323a11735c63fc5e921bf678934d69031991c4b52a9e.jpg">&#10;      </div>&#10;      <div>&#10;        <i>David Jensen surveys his army.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 On the Green side there are still four players with no losses. Swede Anton Jonsson, Denmark's David Jensen and Portuguese Marcio Carvalho are 8-0, while Olivier Ruel is 7-0-1. We decided to check out the match between the two Nordic players. The winner will come back tomorrow to draft with a 9-0 head start. 
 
@@ -521,7 +521,7 @@ For lack of a better play he started using his Genju of the Fields as a super-Sp
 
 Ninja of the Deep Hours showed up to give Tomorrow extra chances to shine. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/jonsson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nobody smirks like Anton Jonsson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/99/ca/99cae840ffe7f8908b7eceb74cef4147e98078651d0339eb53b785f32862a34b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Nobody smirks like Anton Jonsson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Anton: "You are having way too much fun."
 
@@ -547,7 +547,7 @@ Anton: "That works."
 
 Then Ninja of the Deep Hours tag teamed with one of David's attackers.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gplisb05/gutierrez_luengo.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Two Spanish players fighting for the bragging rights of the Blue side of the room.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/8f/da/8fdacefad1cca5f4736e60b26ae40c77639689ea81f0e0789fe3b49d3ba6b37c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Two Spanish players fighting for the bragging rights of the Blue side of the room.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Anton: "Here comes the Ninja…"
 

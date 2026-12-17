@@ -81,7 +81,7 @@ render_recovery:
   - Crystal Shard
   occurrences: 34
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fin1.jpg) This is it. One more match for all the marbles. Kraft is currently 16-0 and on a seemingly unstoppable rampage. Standing in his way is the young Austrian Stefan Jedlicka. Jedlicka isn't inexperienced though, he's already got a GP title under his belt and knocked out Kai Budde to reach the top 8 here.
+![](https://i.ormos.uk/d2/c3/d2c3355ea1da01d2cedd25eabd372d2aa709562b8b00e4e59285746ed89b6a6d.jpg) This is it. One more match for all the marbles. Kraft is currently 16-0 and on a seemingly unstoppable rampage. Standing in his way is the young Austrian Stefan Jedlicka. Jedlicka isn't inexperienced though, he's already got a GP title under his belt and knocked out Kai Budde to reach the top 8 here.
 
 Kraft has a solid black-red deck while Jedlicka is running a bomb-laden but slow green-blue deck.
 
@@ -107,7 +107,7 @@ The problem with green things is most of the time you kill one critter only for 
 
 Kraft was playing black though, and black happens to have even bigger, meaner and uglier monsters. He tapped five and brought out an unpleasant looking Greater Harvester.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fin2.jpg)
+![](https://i.ormos.uk/90/b2/90b2707c5b633fdc73f8a1c377881d13541247c5f668f4188eab490388c326b5.jpg)
 
 The Harvester charged in on the next turn only to be ambushed by a Tangle Spider that joined the mob of Spy and Hunter blocking it. The Harvester traded for the Hunter and Kraft followed up with some Chittering Rats.
 
@@ -136,7 +136,7 @@ Jedlicka was running out of blockers as he kept picking away with the Spy. A Spi
 
 Kraft had to lose a little momentum to shift the Gauntlets around and Jedlicka took advantage of the lull to bring out a Tel-Jihad Exile and then a Fangren Hunter. All of a sudden Kraft's offence was blunted. Jedlicka was clinging on at 4 life while Kraft was at a healthy 11.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fin3.jpg)
+![](https://i.ormos.uk/5b/0d/5b0dec21af56166a4362a9651a9fc0e12cd1ece0fb6df0f964ca59f36352a121.jpg)
 
 A Crystal Shard allowed Jedlicka a cheeky hit for 4 with a hunter. Echoing Ruin stopped those shenanigans but Kraft's deck was stubbornly refusing yield one of the many cards that would end the game and give him the title. Another Exile appeared for Jedlicka. The Golem traded for the Hunter to leave Jedlicka with two Exiles to Kraft's Gauntlet armed Scarab. Still the German couldn't find the killing blow.
 

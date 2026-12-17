@@ -53,7 +53,7 @@ archive_source:
   sha256: fe45d7496021e033525c1319f4a8ec4d4b9974a8d86030c8700dc8e751151ade
 render_recovery: []
 ---
-![Magic Weekend Coverage Blog](http://www.wizards.com/sideboard/images/ptsea04/d1bloghead.jpg "Magic Weekend Coverage Blog") 
+![Magic Weekend Coverage Blog](https://i.ormos.uk/aa/c3/aac33bb7a48b2eb748b3ec89e8300277262ddb07adca4404ef391df734ced44c.jpg "Magic Weekend Coverage Blog") 
 
 The blog is back! 
 
@@ -66,7 +66,7 @@ Due to overwhelmingly popular demand, BDM's back in business roaming the halls o
 
 * * *
 
-*   **Friday, July 09: 8:01 pm**![Not as incredible as when Rocky beat Apollo, but close.](http://www.wizards.com/sideboard/images/ptsea04/blog8.jpg "Not as incredible as when Rocky beat Apollo, but close.")
+*   **Friday, July 09: 8:01 pm**![Not as incredible as when Rocky beat Apollo, but close.](https://i.ormos.uk/eb/9b/eb9b785605593041a358647ca70a2193f425b603bbff8e289098264725152841.jpg "Not as incredible as when Rocky beat Apollo, but close.")
 
 Things are starting to get ugly for the big-name teams…
 
@@ -76,7 +76,7 @@ Nicolai Herzog has also been kicked to the curb. Team Burkas (Nicolai Herzog, An
 
   
 
-*   **Friday, July 09: 7:32 pm**![Magic players don't respect their elders.](http://www.wizards.com/sideboard/images/ptsea04/blog9.jpg "Magic players don't respect their elders.")
+*   **Friday, July 09: 7:32 pm**![Magic players don't respect their elders.](https://i.ormos.uk/a2/2d/a22dd5a9435ebd0ed014baa1871a18832fa8ef466b63ddccbb5b3f74f97e7bec.jpg "Magic players don't respect their elders.")
 
 Randy Buehler quipped, "What year is this?"
 
@@ -106,7 +106,7 @@ I discussed the success of the Japanese team with Mike Turian. He was impressed 
 
   
 
-*   **Friday, July 09: 5:20 pm**![Kai Budde doesn't want to spend tomorrow at the Space Needle.](http://www.wizards.com/sideboard/images/ptsea04/blog6.jpg "Kai Budde doesn't want to spend tomorrow at the Space Needle.")
+*   **Friday, July 09: 5:20 pm**![Kai Budde doesn't want to spend tomorrow at the Space Needle.](https://i.ormos.uk/0f/4c/0f4c259098446356b79ef154b6b4b05b147ea15864dbc832199121c5cd84ff36.jpg "Kai Budde doesn't want to spend tomorrow at the Space Needle.")
 
 Neither team knows it yet, but one of the two best-known teams in the history of the Team Pro Tour is going to fall by the wayside after round five of Day One. YMG (Rob Dougherty, Darwin Kastle, and Dave Humphereys) are paired off with Phoenix Foundation (Kai Budde, Dirk Baberowski, and Marco Blume) for the next round. Both teams started off at 0-2 and have scuffled back to 2-2 records. With only 4-2 records or better advancing to play on Saturday, at least one of the teams will be assured an opportunity to catch the sights of Seattle this weekend.
 
@@ -119,7 +119,7 @@ Kai and friends had also opened up an solid card pool. Dirk had a sturdy-looking
 Stay tuned for the inevitable feature match. It should be a doozy.
 
   
- ![What a sight to delight in white tonight.](http://www.wizards.com/sideboard/images/ptsea04/blog7.jpg "What a sight to delight in white tonight.")
+ ![What a sight to delight in white tonight.](https://i.ormos.uk/6e/f6/6ef60da479eae887b3d7bd4f6bf5494218fdc0180a07d5ed264ffc50c41ef843.jpg "What a sight to delight in white tonight.")
 *   **Friday, July 09: 5:15 pm**
 
 Update for Josh…
@@ -167,7 +167,7 @@ This tournament has serious implications on the Player of the Year Race and the 
 
 This list is made up of the all the players with at least 10 points in the race. Any of them are one or two events away from taking over the lead. If a rookie wins the tournament they will receive more points than the current leader had coming into the event -- twenty-four points.
 
-![Lets Magic'ing!](http://www.wizards.com/sideboard/images/ptsea04/blog5.jpg "Lets Magic'ing!")
+![Lets Magic'ing!](https://i.ormos.uk/6b/42/6b4290a2b7c21f532e1cc236db91e32128cfb6d171abad9f09d2621b831ca28f.jpg "Lets Magic'ing!")
 
 The Japanese have made a strong push into the forefront of the competitive Magic scene. Two of the last three Rookies of the Year have come from Japan and they take the race very seriously. Unfortunately, the leader of the race could not attend this tournament. Shiki and the players he would have teamed with all qualified for this year's World Championships. They felt that the Team Sealed format was too risky to spend the money traveling to the States -- especially when you consider that this is the only Pro Tour format that has not seen a Japanese representative on Day Three. There are normally thirty to forty Japanese players at an individual Pro Tour but there are only five Japanese teams in attendance this weekend. 
 
@@ -233,7 +233,7 @@ Phoenix Foundation is also kicking off their weekend at a challenging 0-2. More 
 
   
 
-*   **Friday, July 09: 12:33 pm**![Canada - ketchup flavored potato chips, yes. Caffinated citrus beverages, no.](http://www.wizards.com/sideboard/images/ptsea04/blog4.jpg "Canada - ketchup flavored potato chips, yes. Caffinated citrus beverages, no.")
+*   **Friday, July 09: 12:33 pm**![Canada - ketchup flavored potato chips, yes. Caffinated citrus beverages, no.](https://i.ormos.uk/49/79/4979cfbd51c59522de8b5b0c6c47f1acc6ddc64392a9a1769a3a9ee89b94d655.jpg "Canada - ketchup flavored potato chips, yes. Caffinated citrus beverages, no.")
 
 The real reason Josh Bennett is not here… I worked Canadian Nationals last weekend with Josh. For those of you who have never seen the inside of the event coverage room, it is littered with candy wrappers and empty cans of caffeinated beverages. My pick-me-up of choice: Diet Mountain Dew. Reid Schmadeka, all-around good guy and Wizards point man for Can Nats, somehow located a case for me in Canada and I was sucking it down all weekend … but I still felt miserable and sluggish and could not understand why. On Sunday I found out that Canadian Mountain Dew contains no caffeine. They only caffeinate their brown beverages, it turns out, which is why Canadian gamers are usually seen swigging Dr. Pepper. 
 
@@ -255,7 +255,7 @@ Uh-oh. Reigning Team Champions the Brockafellers are in a spot of trouble after 
 
   
 
-*   **Friday, July 09: 12:09 pm**![Stop looking at me, Swans!](http://www.wizards.com/sideboard/images/ptsea04/blog3.jpg "Stop looking at me, Swans!")
+*   **Friday, July 09: 12:09 pm**![Stop looking at me, Swans!](https://i.ormos.uk/86/ea/86ea906abf6c33f3faab78979b1256a6c93c61547150a603719e3a6a51a9ca5f.jpg "Stop looking at me, Swans!")
 
 The family that plays together…  
  The Swans are made up of three members of the same family. Brad and Greg Swan are brothers and their third member is their father Tom. While many kids would groan at the thought of playing Magic with their pops, Tom does have a Grand Prix title to his credit (he won Grand Prix Boston in 2001). Brad has a few GP Top 8s to his credit and made the Top 8 of Pro Tour Barcelona. Greg has a little catching up to do although he is an accomplished JSS player with tremendous upside. 
@@ -264,7 +264,7 @@ For all you SaberMagicians out there, there is a neat little feature in the Tour
 
   
 
-*   **Friday, July 09: 11:30 am**![Froehlich touches the Hat of Power.](http://www.wizards.com/sideboard/images/ptsea04/blog2.jpg "Froehlich touches the Hat of Power.")
+*   **Friday, July 09: 11:30 am**![Froehlich touches the Hat of Power.](https://i.ormos.uk/77/f9/77f9c341ab335311fc989a4b2d87cc0d937b2ef14d00780893e478ea6aeaf9c8.jpg "Froehlich touches the Hat of Power.")
 
 The 13th Step (Jon Finkel, Eric Froehlich, and Brian Kibler) were facing off against Something Amazing (Mitch Tamblyn, Nate Heiss, and Joshua Wagener) and their match came down to Game 3 between Jon and Mitch. Finkel found himself up against the ropes when he went to two life from Mitch's Leonin Skyhunter with a Vulshok Morningstar. He had a Tangle Spider and he would have to lose it to a chump block next turn if he didn't deal with the flier -- Mitch moved the Morningstar over to a potential blocker after the attack.
 
@@ -286,7 +286,7 @@ When I got to the airport yesterday morning, we ran into Mike Turian wandering a
 
   
 
-*   **Friday, July 09: 10:05 am**![Awesome POV Shot.](http://www.wizards.com/sideboard/images/ptsea04/blog1.jpg "Awesome POV Shot.")
+*   **Friday, July 09: 10:05 am**![Awesome POV Shot.](https://i.ormos.uk/85/fa/85fa84bef6dd9a75649710afde958c5156febc2f3109ed0fabffd4a2850a9fc3.jpg "Awesome POV Shot.")
 
 Osyp Lebedowicz flirted with the idea of playing Well of Lost Dreams and Clearwater Goblet in his deck to straddle the life gain and card-drawing schools of the game. He was just living up to the team name Shenanigans, and Patrick Sullivan and Adam Horvath let out a sigh of relief when he only played the Goblet.
 

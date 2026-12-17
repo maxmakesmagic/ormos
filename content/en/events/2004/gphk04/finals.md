@@ -735,7 +735,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gphk04/f1_1.jpg)
+![](https://i.ormos.uk/6a/02/6a0279abe2615c55a8f81af3440f876da5a113e0b02efd613a3f11920486103f.jpg)
 
 Olivier Ruel was the heavy underdog in this match-up by his own account. His unwieldy deck needed time to unfold and he might not have it against Chuen Hwa Tan's speedy black-white concoction. This was the French player's fifteenth trip to the Top 8 of a high level event in individual competition. He had yet to win the whole she-bang and was hoping to change that up today despite the odds.
 
@@ -759,7 +759,7 @@ Ruel sided in a Serum Tank, Goblin Charbelcher, and Lifespark Spellbomb for his 
 
 Tan played a turn two Gold Myr while Ruel had the Serum Tank on turn three. Tan played a Clockwork Condor and Ruel played to the crowd, "What is your life at? Twenty?" He cast a confident Goblin Charbelcher and passed the turn. He took three in the air and Tan added a Skyhunter Cub and Vulshok Gauntlets. Ruel had an Atog and pleaded with his opponent, "You could look impressed."
 
-![](http://www.wizards.com/sideboard/images/gphk04/f1_2.jpg)
+![](https://i.ormos.uk/b4/29/b42968a346230f062199994db59417c679842c26d1d2464c48a543831bd4a87b.jpg)
 
 Tan put the Gauntlets on his Myr and attacked with everyone. Ruel activated the Charbelcher and shot down the equipped Myr. He fell to thirteen. Atog got in for a ferocious one point. 
 
@@ -779,7 +779,7 @@ Ruel shook his head and laughed at himself as he found an Unforge in his board a
 
 Tan led off with the Grimclaw Bats and earned nervous good-bye wave from Ruel. His third turn saw an attack for one and the appearance of Dross Golem and Disciple of the Vault. Ruel tried to look as affable as possible and asked his opponent nicely, "Oh yeah! Did you want to split?"
 
-![](http://www.wizards.com/sideboard/images/gphk04/f1_3.jpg)
+![](https://i.ormos.uk/10/3b/103bb91f0c3082aaef2edb5eeb907c17b9b98563a1dc6a521630aa810b8fb0b7.jpg)
 
 He took eight on the next turn and Tan played a Leonin Elder. "I don't even know what I could top deck here." Ruel played a Goblin War Wagon and tried to look confident.
 

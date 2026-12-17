@@ -89,7 +89,7 @@ render_recovery:
   - Double Cleave
   occurrences: 54
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r5_diodato.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dominick Diodato qualified in a grinder tournament Thursday night.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/53/3c534a79f67a8a5f0f04cc1ab87b1b6bb9e1e197f51effaf6a049351d56be613.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dominick Diodato qualified in a grinder tournament Thursday night.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 "Have you ever been in a feature match before?" asked Shaheen Soorani as he sat down across from relative unknown Dominick Diodato.
 
@@ -109,7 +109,7 @@ Diodato managed to draw first blood, however, with his second-turn Medicine Runn
 
 Rendclaw Trow tried to muck up the ground for Soorani, but even the persistent can draw their last breath when targeted by, well, Last Breath. That left the path clear for Diodato to keep attacking, though the 4 life granted by Last Breath nullified a full two attacks from the little Medicine Runner that could.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r5_soorani.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani sees what his draw step has brought him.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a5/af/a5afa5671edbd6af694ffe7ed94a4fef8b2f7c7e5a7a7747b98f450c11a15889.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani sees what his draw step has brought him.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 , left-aligned, cap=""A Shell Skulkin from Diodato was met by a Boggart Ram-Gang from Soorani, who declined to swing into the Skulkin. Diodato, for his part, was more than willing to make the trade, and attacked with the Skulkin, who went through unscathed.
 
@@ -147,7 +147,7 @@ Diodato matched with his own two-drop in Medicine Runner. Only it wasn’t long 
 
 A hasty Kulrath Knight the following turn got Æthertowed as Soorani wondered out loud about playing right into Repel the Intruders (yet another four-mana white-blue spell you don’t want to swing into). A second Æthertow gave everyone in the feature match area that *Groundhog’s Day* feeling. Again. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r5_diodato_soorani.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani considers before being forced to concede that, yes, Dominick Diodato’s name is longer than his.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f0/c3/f0c3322d9b65dfc823bfe9c0edb644818802fd3a62873b276bb6f19dabccb017.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shaheen Soorani considers before being forced to concede that, yes, Dominick Diodato’s name is longer than his.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The seldom-seen Goldenglow Moth ate a ping before the Kulrath Knight finally got in for 3.
 

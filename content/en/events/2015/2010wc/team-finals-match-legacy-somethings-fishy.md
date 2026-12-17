@@ -56,7 +56,7 @@ render_recovery: []
 
 When Ivan Floch and Adam Witton sat down in the [Arena](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena) to represent the Slovak Republic and Australia respectively in the Finals of the National Team Competition at the 2010 World Championship, neither was sure how it would turn out. But they knew their teammates were counting on them to navigate the treacherous waters of Legacy successfully. The winner would be the team that won two out of the three matches, each of which was itself two out of three. Standard was on one side and Extended on the other, but the play area in front of Witton and Floch was what they had to win to bring glory to their respective countries.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds10/tf2_floch_witton.jpg)  
+![](https://i.ormos.uk/70/af/70af30d2ed8dac439a8cebd4ddd206a70f563f18ff499d994e4fe0ceab289d32.jpg)  
 *Slovak Republic's Ivan Floch and Australia's Adam Witton square off in Legacy, a format in which each team thought the other had the advantage.*
 
 **Game 1**
@@ -94,7 +94,7 @@ Witton had a more adventurous first turn. He started with a fetch land, which he
 
 Floch cast a [Thopter Foundry](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry), and Witton incremented his [Æther Vial](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial). Then both players began to ride their one-mana artifacts, as Floch used [Sensei's Divining Top](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and Witton put a [Cursecatcher](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher) onto the battlefield, while incrementing the [Æther Vial](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) again.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds10/tf2_floch.jpg)  
+![](https://i.ormos.uk/a2/f2/a2f2f0f70e0dd3d33ad3c9a513805725e0a1e205497f2d2ec58896d9e102873c.jpg)  
 *Floch gets the point.*
 
 Floch's antics with [Sensei's Divining Top](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) were filling his hand with [Counterspell](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s and [Force of Will](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)s. Unfortunately for him, Witton didn't need to cast spells from this point on. He used [Æther Vial](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial) for [Lord of Atlantis](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis), which Floch had to exile with [Swords to Plowshares](https://web.archive.org/web/20101212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). If you're Old School, that play looks like this: "StP LoA."

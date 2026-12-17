@@ -78,7 +78,7 @@ render_recovery:
   - Sword of Fire and Ice
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/qf1_1.jpg) Frank, the king of splits has done it again. Despite only having a 5% split during the swiss, his quarterfinal opponent agreed to a split before these games. This is what Frank does, and he is the best at what he does! Frank, the guy who is called the cutest amongst all magic players by his female fans, has had an impressive, yet not really awe inspiring career on the PT. He has been gravytraing for a couple of years now and is very much respected by his peers. His opponent, Kamman, who is originally also Dutch but now lives in the UK, is just at the started of his PT career. He had also made top 32 at GP Madrid though, so be wary of this up and comer.
+![](https://i.ormos.uk/fd/17/fd17a27f887184766f76675432b424853b89d3f222db161d58cb9162be977cfa.jpg) Frank, the king of splits has done it again. Despite only having a 5% split during the swiss, his quarterfinal opponent agreed to a split before these games. This is what Frank does, and he is the best at what he does! Frank, the guy who is called the cutest amongst all magic players by his female fans, has had an impressive, yet not really awe inspiring career on the PT. He has been gravytraing for a couple of years now and is very much respected by his peers. His opponent, Kamman, who is originally also Dutch but now lives in the UK, is just at the started of his PT career. He had also made top 32 at GP Madrid though, so be wary of this up and comer.
 
 ### Game 1
 
@@ -90,7 +90,7 @@ After the game Frank boarded in a swamp for a mountain. He had two Nim Replica's
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpbir04/qf1_2.jpg)
+![](https://i.ormos.uk/24/d3/24d3dcd18d764984606e153fd10ca6add82df4c0df2d603ea62fd0c2f069f092.jpg)
 
 Kamman decided to start again, and did so with a mulligan. He still came out of the gates blazing though, with a turn one Arcbound Worker and a turn three Fatespinner. But still, compared to the last game it was of course sad, and that is exactly how Kamman looked. He was stuck on three Islands this time. Frank did play some lands and despite skipping his attacks he added a Pyrite spellbomb, a Morningstar, a Neurok Spy and a Spire Golem to the board, while Kamman could only muster a Neurok Spy. On turn 5 Frank skipped his draw and then played the bomb that is the Sword of Fire and Ice and put it on his Neurok Spy, attacking for four, killing Kamman's Spy and drawing a card! Kamman, stuck on 3 lands just looked in disgust and scooped up his cards. 
 

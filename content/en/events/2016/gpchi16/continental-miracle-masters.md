@@ -74,7 +74,7 @@ Two-time Grand Prix Top 8 competitor Joe Lossett has a [reputation](/en/events/2
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
+[![](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)
 
 What kind of world do we live in where three [Swords to Plowshares](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) and three [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) in the maindeck is the correct number?
 
@@ -94,7 +94,7 @@ While a lot of players value card advantage in the mirror match (which gives ris
 
 This proactive approach is certainly good in circumventing one of Miracle's weaknesses and that is the ability to close games quickly. There is also the fear of picking up a draw due to the long matches resulting one in dropping into the draw bracket where things spiral downhill as you get matched against other slow matchups.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moat)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)
+[![](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Back+to+Basics)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics)
 
@@ -223,7 +223,7 @@ While most players are playing four copies of [Ponder](https://web.archive.org/w
 
 Also, Saito is agreeing with Lossett on the [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics), which he is also playing today. However, he has cited a very, very different reason for wanting [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) over [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
+[![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flooded+Strand)
 
@@ -346,19 +346,19 @@ Mackl says that you only want the Entreat against decks which are grindy, withou
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroblast)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Red+Elemental+Blast)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast)
+[![](https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast)
 
 Both look the same but the difference is that [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroblast) can target any spell or any permanent. You never worry about not having a and to target so you can always get your prowess triggers when you need them. Imagine a situation where you have [Monastery Mentor](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monastery+Mentor) and your opponent is at three life and you draw [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast). Oh, oh...
 
 Also, Mackl is on the other side of the fence when it comes to his mana disruption card of choice. Both Lossett and Saito prefer [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics), but Mackl does not.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
 "My theory is that, when you're bringing in [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) and you resolve it, you should win that game. You don't need to worry about not having white mana or not being able to sacrifice your fetch lands anymore. If you resolve [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) against Eldrazi, they are not likely to beat you with only [Endless One](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+One)s. If you resolve [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) against Lands, they're not going to beat you either. Most importantly, [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) comes in against matchups that [Back to Basics](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Back+to+Basics) doesn't, for example Grixis Delver. [Blood Moon](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) is also better against [Abrupt Decay](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay). In decks like Jund, they can just play Taiga and [Bayou](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bayou) and cast [Abrupt Decay](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) to get out of trouble."
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Snare)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
+[![](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
 However, Mackl's choices also deviate slightly when it comes to the "two countermagic slots". Lossett is playing 2 [Spell Snare](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare), Saito is playing 1 [Counterspell](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) and 1 [Spell Snare](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spell+Snare), while Mackl is playing 2 [Counterspell](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s.
 

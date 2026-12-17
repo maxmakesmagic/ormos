@@ -1173,7 +1173,7 @@ Madison has produced a lot of great **Magic** players, and is home to Pro Tour H
 
 **Quarterfinals**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds07/car_kurihara.jpg"><br><i>Throughout the weekend, Shingo Kurihara was heard to gleefully shout, ‘CAR!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e8/63/e863d1b40ac2769d5d1adb48a09a80e1e6af2a556cdab5a43405e220cb5604ee.jpg"><br><i>Throughout the weekend, Shingo Kurihara was heard to gleefully shout, ‘CAR!</i></td></tr></tbody></table>
 
 A Level 6 mage from Japan, Shingo Kurihara was one of only a handful of players who could have unseated Tomoharu Saito as Player of the Year coming into this event. When he fell out of contention in the main event, he decided that winning the Car Tournament was the next best thing. He found himself in the contention for the FJ Cruiser by top-2ing one of the Two-Headed Giant qualifiers. Unfortunately for Kurihara, his opponent in the Quarterfinals, Robert Seder, was not to let that happen. A PTQ player from Long Island, Seder took advantage of the tournament’s proximity and spent the weekend competing in side events. He eventually qualified for the Car Tournament by finishing second in the Vigor Art Sealed Deck tournament, losing to fellow Top-8er Francisco Braga. Seder defeated Kurihara with his blue-black Mannequin deck in three close games.
 
@@ -1185,7 +1185,7 @@ Winner Sam Black, meanwhile, quickly dispatched Annapolis, MA native Nate Chafe 
 
 **Semifinals**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds07/car_semis.jpg"><br><i>The Semifinals play out.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/5e/415e9e5f01f0eeba67e305f73ecc7f4402c181feee2d16812079da654f01814a.jpg"><br><i>The Semifinals play out.</i></td></tr></tbody></table>
 
 Robert Seder put up a fight against Black’s Goblins, but his Phyrexian Ironfoots, Epochrasites, and Mulldrifters were quickly overrun by multiple Siege-Gang Commanders who teamed up with Knucklebone Witch, Mad Auntie, and Mudbutton Torchrunners to make a successful combat virtually impossible for Seder.
 
@@ -1193,7 +1193,7 @@ The other Semifinal pitted Innace and his Dragonstorm deck against Braga’s bla
 
 **Finals: Sam Black vs. Francisco Braga**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds07/car_braga.jpg"><br><i>Finalist Francisco Braga of Brazil.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/50/a4506311528375116743858eab81c7fa32cdcd8f7e5f8ca810410d69794c9678.jpg"><br><i>Finalist Francisco Braga of Brazil.</i></td></tr></tbody></table>
 
 We had an Elves vs. Goblins finals, although both decks were significantly more powerful than their preconstructed namesakes. In the first game, Black won the die roll, and after both players mulliganed, Braga led things off with double Treetop Village, double Troll Ascetic, quickly knocking Black down to 11 life. Black, meanwhile, played out a Mogg War Marshal, Mudbutton Torchrunner, and Squeaking Pie Sneak (revealing Boggart Shenanigans, which he then played). Braga had to read the Shenanigans, surely not the first person to do so during Black’s run to the finals.
 
@@ -1207,14 +1207,14 @@ Braga opted to play first and didn’t take long to send back his first hand. Fo
 
 Braga only went down one card, but he was on his heels the entire game because of Black’s explosive start. Even the mighty Loxodon Warhammer could only buy him an extra turn. Black added a Marsh Flitter to his already impressive board and Braga countered with a Riftsweeper. On his turn, Black spent a little time doing the math, and eventually sacrificed his Torchrunner to Marsh Flitter, clearing the Riftsweeper out of the way before swinging with the rest of his team. He got in for 10 and the Mogg Fanatic did the final point.
 
-![](http://www.wizards.com/sideboard/images/worlds07/car_shake.jpg)
+![](https://i.ormos.uk/c5/dc/c5dc868df4ac849126b257436db164a63eac5f50fd86cd0d058aed3dc03b5179.jpg)
 
   
   
 
 Said Black, in victory: “I’m happy that the car tournament wasn’t won by a deck played in Worlds.” Congratulations to Sam Black and to all of the other participants. Vroom!
 
-![](http://www.wizards.com/sideboard/images/worlds07/car2.jpg)
+![](https://i.ormos.uk/03/64/0364a4f46d9a8e4a6a56ed31c10c378f5eea93ae7d0d3749e5093f9a35e6280a.jpg)
 
 ### Top 8 Decklists
 

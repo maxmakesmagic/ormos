@@ -1561,7 +1561,7 @@ Patrick could have Faith's Fettered a Bloodscale Prowler but decided to make an 
 
 Kamiel Cornelissen, already eliminated, watched over Jon's shoulder as he sideboarded with no games to give to avoid elimination. An ever-so-slight mile creased Kamiel's ever-stoic face as Jon reached for a Plains and Dromad Purebred to stave off that third loss for one more round. Not at enough of a disadvantage, Jon mulliganed his opening seven. With six bounce lands, Jon's build was much more resistant to mulligans than other decks relying on traditional lands. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/finkel_tomelitsch.jpg"><br><i>Jon's day came to an end at the hands of Patrick Tomelitsch.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/14/6d/146d10187f7fefa91634963b08b5e2b23fd0f0c2b398a563c71c1e3285cb7dfe.jpg"><br><i>Jon's day came to an end at the hands of Patrick Tomelitsch.</i></td></tr></tbody></table>
 
 Patrick made the first man with a Wild Cantor which was quickly joined by a Civic Wayfinder. Jon had no plays yet and just fired off an Izzet Boilerworks. Patrick punished the slow hand with his Fertile Imagination, naming creatures and hit four - for eight tokens. Razia, Riftcutter, Bloodscale, and Purebred. He also saw two lands and Last Gasp which took out the Wayfinder end-of-turn. 
 

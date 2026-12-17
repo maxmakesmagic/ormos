@@ -69,7 +69,7 @@ render_recovery:
   - Ravenous Baloth
   occurrences: 16
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm9_1.jpg) Julien is the new big thing in the Netherlands looking for his breaktrough on the international stage. Ruel needs no introduction.
+![](https://i.ormos.uk/82/6c/826c134c21fd3d151c8232c58283dc829094c7a9bfaa10f7a7343b8ef335011f.jpg) Julien is the new big thing in the Netherlands looking for his breaktrough on the international stage. Ruel needs no introduction.
 
 ### Game 1
 
@@ -92,7 +92,7 @@ When Olivier looks at his opening 7 he starts laughing saying he's so bad; he fo
 Once Julien is up to 3 land again he is able to play 2 Sharpshooters.  
  Olivier's whole team gets shot next turn but he's able to draw 3 cards off the Solemn combined with a Skullclamp….which gave him his one Bane of the Living that is in his deck.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm9_2.jpg)
+![](https://i.ormos.uk/e7/aa/e7aa899f44d71217aaab7e8b72e9654dcc8917ac757aca7462e614cf0cbda3bf.jpg)
 
 Julien sac's all of his Goblins in order to save 1 Sharpshooter. All of his hopes to go into day 2 undefeated get shattered as Olivier plays a Ravenous Baloth next turn. Since Olivier has an Oversold Cemetery in play and Julien doesn't have anything to remove the Cemetery Olivier takes game and match.
 

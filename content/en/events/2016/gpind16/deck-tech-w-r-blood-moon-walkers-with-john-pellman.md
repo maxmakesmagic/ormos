@@ -152,9 +152,9 @@ The 28-year old mortgage officer from Kentucky has a good track record when it c
 </div>
 </section>
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
+[![](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chalice+of+the+Void)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
+[![](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leyline+of+Sanctity)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Sanctity)
 
@@ -184,7 +184,7 @@ Eventually, Pellman aims to win with planeswalkers: "[Simian Spirit Guide](https
 
 The standout planeswalker, which is arguably the card that made the deck possible, is [Nahiri, the Harbinger](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nahiri%2C+the+Harbinger). "Nahiri makes the deck so much better," Pellman explained. "She's so versatile: removal, filtering, and a quicker win condition with Emrakul."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock)
+[![](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Shock)
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zealous+Conscripts)](https://web.archive.org/web/20160828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zealous+Conscripts)
 

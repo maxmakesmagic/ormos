@@ -62,7 +62,7 @@ render_recovery:
   - Ancestral Recall
   occurrences: 4
 ---
-![Grand Prix](http://www.wizards.com/grandprix/images/NEW_GP.jpg "Grand Prix")
+![Grand Prix](https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg "Grand Prix")
 
 ### Pro Tour–Kyoto Qualifier  
  November 14th-16th

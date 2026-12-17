@@ -68,7 +68,7 @@ archive_source:
   sha256: 4a1d9c04a274385e9adb45c46e4d96f16926a6d2c1498d3349ab0e5e7ef9753d
 render_recovery: []
 ---
-![](http://archive.wizards.com/mtg/images/daily/events/tpc12/cilKibler.jpg)
+![](https://i.ormos.uk/53/7f/537f964ce5dd8cb399e1e021df8408049b5b8708aba4b8ed9ccad6bed0d69480.jpg)
 
 On Thursday, Hall of Famer Brian Kibler joined us on CoverItLive to participate in an interview where viewers at home asked all the questions. Below, you can find the complete transcript of that interview.
 

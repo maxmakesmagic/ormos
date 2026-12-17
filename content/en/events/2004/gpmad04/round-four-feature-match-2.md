@@ -91,7 +91,7 @@ render_recovery:
   - Vedalken Engineer
   occurrences: 39
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r4fm1_1.jpg) As these two players got right down to business, so shall we.
+![](https://i.ormos.uk/20/d0/20d048e543f45a60a607bb9dc58e380886a219dde8ec3edf9c4dcfb9eecfe5ef.jpg) As these two players got right down to business, so shall we.
 
 ### Game 1
 
@@ -117,7 +117,7 @@ Bernardo 1 - Amiel 1
 
 The third game starts once more with a mulligan from Bernardo.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r4fm1_2.jpg)
+![](https://i.ormos.uk/2c/70/2c70ebd936afae2149919d5170bc1ac2852bba38a5f1ced2386a246fb73fa34d.jpg)
 
 A Goblin Replica and a Yotian Soldier from Bernardo were the first plays. The goblin was Shattered to protect Amiel's Loxodon Warhammer. Bernardo increased the pressure with an Hematite Golem and destroyed the Warhammer with an Echoing Ruin. Amiel answered by finally casting a creature (an Ogre Leadfoot). The players started a damage race with Amiel trading his recently cast Vedalken Engineer and Slith Firewalker for an Oxida Golem. With a Barbed Lightning Bernardo clearing the way Bernardo just had to pump the hematite to win the round.
 

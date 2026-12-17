@@ -421,7 +421,7 @@ render_recovery:
 
 Walking into the feature match area this round, I was a little surprised that the speakers weren’t blasting hits from Tupac and Biggie Smalls. This was an East Side vs. West Side battle worthy of an hour-long VH1 special. Szleifer, originally from Chi-town, has relocated out to Northern California for school. Parke, on the other hand, came here from the mean streets of New York. Both players were ready to rep their hood in this clash of old school versus new school.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r5_parke.jpg"><br><i>Jamie Parke: no mana, mo’ problems.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f8/1d/f81d68122c1e8eedcba67f4b298dc46a4cad681376b441d2b3ecae13aa7b173f.jpg"><br><i>Jamie Parke: no mana, mo’ problems.</i></td></tr></tbody></table>
 
 “Wanna call it in the air?” Szleifer asked as he pulled out a quarter to see who would go first. When Parke agreed, Szleifer launched the quarter completely off the table. “Oh, Jesus,” he blurted when the coin landed in Parke’s lap. Parke launched the coin back onto the table with a simple “You call it.” When Szleifer chose wrong, Parke won the right to serve first.
 
@@ -441,7 +441,7 @@ Losing Game 1 put him a bit against the ropes, and a mulligan to six on the play
 
 The Colossus started his beats on the following turn, dropping Szleifer to 15. He was joined on the table by a Magus of the Moon. Szleifer made some Faerie Rogues with his Bitterblossoms, and then used his freshly transformed Mountains to play a Murderous Redcap to 187 the Magus. On his next turn, though, Parke decided to send his Colossus in and pump it, dropping Szleifer to 5. With two Bitterblossoms churning and a rampaging Colossus, Szleifer was on a clock so big Flavor Flav would die of shock. After drawing his card, Szleifer tapped out.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r5_szleifer.jpg"><br><i>Gadiel Szleifer makes some changes.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/73/1b/731bee187e02437d4bb736dcd3648d223d9859d63352e4d164eb494912f9a2ac.jpg"><br><i>Gadiel Szleifer makes some changes.</i></td></tr></tbody></table>
 
 Parke 1, Szleifer 1
 

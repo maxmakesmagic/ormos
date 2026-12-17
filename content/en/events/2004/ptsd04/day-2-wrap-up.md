@@ -53,7 +53,7 @@ archive_source:
   sha256: b8161c21e677441487210d46a7e8ecbc6f3326b8e67dd96c3d381e9f9d005faa
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/day3.jpg)
+![](https://i.ormos.uk/de/3b/de3ba01141cd2a93e427f00ac6f768de4be0c11460b086f1be1b107d750a6ca0.jpg)
 
 Reports of the demise of American Magic have been greatly exaggerated. Tomorrow, three of the eight players in the Top 8 will be playing on home soil. Mike Turian says this is his last Pro Tour, and if that is the case he's certainly going out in a blaze of glory. Turian has never won an individual Pro Tour, so a victory tomorrow would be a nice way to conclude his career. As tomorrow's rounds are played out, it's very possible that Turian will have more support in the crowd than any other competitor. If he is the nostalgic veteran pick for tomorrow, then Ben Stark is the man to watch for the present and future. After paying his dues on the Grand Prix circuit and improving his game, Stark has quickly become one of the best American players on the Pro Tour. Considering that this tournament signifies a revival of sorts, it's only fitting for him to be right there in the trenches, with back-to-back Pro Tour Top 8 finishes. Filling out the ranks of the Americans is Mark Herberholz, a Michigan native who has apparently picked up a thing or two from Pat Chapin and Eric Taylor. He's been at a lot of events, but this is his first big finish.
 

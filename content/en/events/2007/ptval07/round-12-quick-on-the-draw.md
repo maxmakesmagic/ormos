@@ -289,7 +289,7 @@ Before the match, Thomas noticed that some of Shuhei's sleeves had begun to get 
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/r12fm_nakamura_refsdal.jpg"><br><i>Thomas Refsdal of Norway and Shuhei Nakamura of Japan fight hard to make Top 8.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b4/51/b4513178dc24227413dc01b9f71d846d316ae2d97865ba420963e65b3f831a5d.jpg"><br><i>Thomas Refsdal of Norway and Shuhei Nakamura of Japan fight hard to make Top 8.</i></td></tr></tbody></table>
 
 Thomas began this marathon match with an ideal first-turn Cephalid Illusionist courtesy of a Chrome Mox. Shuhei applied the brakes immediately with a Tormod's Crypt before Thomas could even get a chance to target his Illusionist once. A single Crypt wasn't going to be enough to stop Thomas's deck, though, and on his next turn, he Living Wished for a Harmonic Sliver. He also slung a Cabal Therapy at Shuhei naming Cabal Therapy. All Thomas had seen from Shuhei thus far was a Hallowed Fountain and a Tormod's Crypt. He knew that a portion of the Japanese players were playing Scepter-Chant, and he decided to take a swing. When he saw the Urza's Power Plant in Shuhei's hand, he knew he had been wrong.
 

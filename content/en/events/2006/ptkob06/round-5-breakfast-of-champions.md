@@ -64,7 +64,7 @@ render_recovery:
   - Castle Raptors
   occurrences: 18
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round5_VandeLogt.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tom Van de Logt, a blast from the past.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/4b/f7/4bf79c961c59d83e7d660b3d6680d811192bdaacf6a69f87fe5a79a919b316e1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tom Van de Logt, a blast from the past.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Looks like a former World Champion was timeshifted into our midst. Tom Van de Logt was the 2001 Magic world champ, but hasn't been a Pro Tour regular in many years. Shuhei Nakamura has merely taken seventh place at a worlds, in 2005. Shuhei's recent victory at Grand Prix Hiroshima may indicate he's does have some game. Regardless, both of these players find themselves at the 2-2 stage entering this round. Champion statuses notwithstanding, the loser of this match would not be playing Day Two of Pro Tour - Kobe.
 
@@ -90,7 +90,7 @@ Nakamura - 1
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round5_Shuhei_Van%20de%20Logt.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei and Tom are held in suspense.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f8/ff/f8fff3e6c822fbc6cf795583081f8bf16cb91e8746400f497a289be7bf83b1be.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Shuhei and Tom are held in suspense.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Each player started with a mulligan in the final game. Tom started off well with suspended Deepwalker into a suspended Errant Ephemeron. Shuhei again had the answer with Pull From Eternity, and followed up with very reasonable creatures. By the time Deepwalker came into play, Tom was still stuck on two lands against Shuhei's Watcher Sliver, Castle Raptors, and a Celestial Crusader. Tom couldn't get past his opponent's quality creatures and his own mana troubles and was forced to concede the game and match.
 

@@ -94,7 +94,7 @@ Brad Nelson put it very eloquently.
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/nelson.jpg"></div>&#10;&#10;			<div><i>Brad Nelson: 'This is the only format I've ever seen that is so incredibly dependant on your first few picks.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/25/00/2500c83ff74fec0cbc00e8ba37fac1c93d8bc008abce55fb68c025a3e8ecfe24.jpg"></div>&#10;&#10;			<div><i>Brad Nelson: 'This is the only format I've ever seen that is so incredibly dependant on your first few picks.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -114,7 +114,7 @@ On the other hand, infect has gotten a facelift.
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/ochoa.jpg"></div>&#10;&#10;			<div><i>David Ochoa: 'Infect can support one more player in a draft now.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6f/e0/6fe046ecb1b17455022f7257cc943034d4be9458501bca33761c46a681d50fe0.jpg"></div>&#10;&#10;			<div><i>David Ochoa: 'Infect can support one more player in a draft now.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -134,7 +134,7 @@ Sadin agreed. "Any card that gives you card advantage has gotten better, even if
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/sadin.jpg"></div>&#10;&#10;			<div><i>Steve Sadin: 'Any card that gives you card advantage has gotten better, even if the cost may seem a little steep.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/63/ac/63ac67937dc968e225ae8136f7834296308dce87458ed7cb77eb6d8c1b6f1cd9.jpg"></div>&#10;&#10;			<div><i>Steve Sadin: 'Any card that gives you card advantage has gotten better, even if the cost may seem a little steep.'</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -76,7 +76,7 @@ or
 
 *   [![Ghitu Lavarunner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghitu+Lavarunner)](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Lavarunner)
 *   [![Rigging Runner](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rigging+Runner)](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rigging+Runner)
-*   [![Shock](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+*   [![Shock](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 *   [![Wizard's Lightning](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizard%27s+Lightning)](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard%27s+Lightning)
 
 Most of the red-black decks here are the former—tuned for the mirror match, trying to provide enough reach to go over the top. It's a smart, staid strategy. They are loaded up on [Magma Spray](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray)s for opposing [Scrapheap Scrounger](https://web.archive.org/web/20180921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scrapheap+Scrounger)s, and bringing top-end body slams to finish the job. So as long as you're confident in your mirror match, which you are expecting to see percentage-wise, you've got good odds this weekend.

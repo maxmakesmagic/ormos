@@ -94,7 +94,7 @@ Although most Golgari Midrange decks looked similar, I did notice a trend of put
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
+[![](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crackling+Drake)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Drake)
 
@@ -140,7 +140,7 @@ Speaking of overlap, one issue was [Vivien Reid](https://web.archive.org/web/201
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Chainwhirler)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siege-Gang+Commander)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)
+[![](https://i.ormos.uk/59/81/598138026e78552accaff6dba9b1dc49ded1cc713a2c0b18d4755e1e52750f52.jpg)](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)
 
 At [the Pro Tour](/en/articles/event-coverage/undated/pro-tour-guilds-of-ravnica-2), Mono-Red Aggro was the most popular [Goblin Chainwhirler](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) deck by far, using the firepower of [Ghitu Lavarunner](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Lavarunner), [Wizard's Lightning](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizard%27s+Lightning), and [Experimental Frenzy](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Experimental+Frenzy). Most shells looked similar to the one used by Etienne Busson to win [Grand Prix Lille](/en/articles/event-coverage/undated/grand-prix-lille-2018-2). There was only one player on Big Red at the Pro Tour: Ben Weitz. Still, he had put a lot of work into his take on mono-red, and it paid off for him with a 7-3 record there. He stuck with the archetype for an 11-4 finish at [Grand Prix Milwaukee](/en/articles/event-coverage/undated/grand-prix-milwaukee-2018) and a 7-1 result in [the MOCS](/en/events/2020/standard-mocs-2018-11-25/standard-mocs). Since then, more and more players have picked up the deck. This weekend, the [Goblin Chainwhirler](https://web.archive.org/web/20181214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler) decks were split equally between ten Mono-Red Aggro and ten Big Red players.
 

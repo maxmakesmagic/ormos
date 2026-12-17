@@ -72,7 +72,7 @@ The World *Magic* Cup has brought players from across the planet to play *Magic*
 
 Before you can do that, though, you just need to get here. The World *Magic* Cup is taking place at Gen Con Indianapolis, and players have been rolling in over the last week or so to check out what's up here, maybe get some Midwest beef, and perhaps do a little early testing.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/WMC-GCBanner.jpg)
+![](https://i.ormos.uk/41/8d/418de059d4f37925c180d4ac89a86c2e72c3be96764e7e25e5810f846cc6be1b.jpg)
 
 *The World *Magic* Cup at Gen Con Indy* 
 
@@ -92,7 +92,7 @@ It was time for Plan C, formed hastily to preserve the best chance of Japanese d
 
 Not every cab driver will be mentally and physically ready to make a 600-mile drive at the drop of a hat. Most will find a way to do so when they know the amount of cash that will be dropped to do so. Google Maps suggests the drive should take 9 hours 59 minutes. The taxi driver did it in ten hours flat, which is pretty impressive when you consider the fact that those timings likely don't include bathroom or refuelling breaks. This was his first fare more than $1,000 (it came to $1,400 all in), and while language barriers meant there wasn't a whole lot of cabbie chat, the Nippon crew were confident he was over the moon with his big score.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/JapanArrives.jpg)
+![](https://i.ormos.uk/9a/5c/9a5c5bed37b6e80e85cb03be0bd7306d9479177106779f0ff6407f263e5838d6.jpg)
 
 *Team Japan's triumphant arrival* 
 

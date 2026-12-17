@@ -86,7 +86,7 @@ render_recovery:
   - Arcbound Bruiser
   occurrences: 32
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/dr3_1.jpg) Masashii Oiso has had a hot season, making 3 of the last 6 Pro Tour Top Eights. His chances at his home country's nationals, on the other hand, are a bit long. Seated in Pod 2, he has difficult but possible odds of reaching the Championship. Sitting down between Shinosuke Hayashi and Shunsuke Kamei, he had nothing but a serious, thoughtful expression on his face.
+![](https://i.ormos.uk/cf/77/cf777d4bb33d6193111957de9c7e5f887c9f476cef00e584ca0601ce157b1acb.jpg) Masashii Oiso has had a hot season, making 3 of the last 6 Pro Tour Top Eights. His chances at his home country's nationals, on the other hand, are a bit long. Seated in Pod 2, he has difficult but possible odds of reaching the Championship. Sitting down between Shinosuke Hayashi and Shunsuke Kamei, he had nothing but a serious, thoughtful expression on his face.
 
 The first pack submitted Hematite Golem, Spikeshot Goblin, Pewter Golem, and Thirst for Knowledge for his approval. Oiso mulled over his choices. By passing the Goblin, he could send a solid signal that Red was open to the right. But he couldn't pass up Red's powerhouse common, and drafted the Goblin. He then received another tough decision in the form of Skyhunter Patrol, Arrest, Bottle Gnomes, and Leonin Skyhunter. Oiso could have taken the Bottle Gnomes and kept his color options open, but he decided instead to commit to white by taking Arrest. But passing two strong white cards would haunt him later.
 

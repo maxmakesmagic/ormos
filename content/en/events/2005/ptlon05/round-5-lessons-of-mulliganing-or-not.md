@@ -241,7 +241,7 @@ render_recovery:
 
 Invitational winner Terry Soh sat down to watch the feature match from the sidelines alongside some of the game's biggest names. Like Osyp Lebedowicz and Anton Jonsson, Terry had taken a third loss and was effectively eliminated from making Day Two.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm5_derosa_postlethewait.jpg"><br><i>Disgruntled railbirds perch above Postlethwait, left, and DeRosa.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c0/b4/c0b42027f3f1f1fb657a376323ea450294f24439a9143e4f0c826789a79f652e.jpg"><br><i>Disgruntled railbirds perch above Postlethwait, left, and DeRosa.</i></td></tr></tbody></table>
 
 "Terry, don't you know you can't Day Two a tournament after winning the Invitational? You should have gone to a GP first or something," Osyp chided the Malaysian player. 
 
@@ -271,7 +271,7 @@ DeRosa played Genju of the Fields - careful to not put it on a summoning-sick la
 
 Finally he sent in just the Samurai and the Genju. Billy double-blocked the Samurai and put the Innocence Kami in the way of the land. DeRosa saved his Samurai with his healer and Billy lost his Glasskite. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm5_postlethewait.jpg"><br><i>Billy tried to delay the inevitable.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/81/21/81218e3a8ebfb5792f3973b0ecaf4a67b351f2108db3a2ef8c0be86a74a465f8.jpg"><br><i>Billy tried to delay the inevitable.</i></td></tr></tbody></table>
 
 Billy could not muster an attack and fortified with Tori Watchward. When DeRosa announced his own attack he also backed down from a confrontation after Billy tapped his Miko. 
 
@@ -295,7 +295,7 @@ Billy narrowed his eyes but let it slide - he shouldn't have, though. DeRosa cou
 
 Billy added Kitsune Loreweaver and Genju of the Falls. DeRosa sat back on his Genju next turn and animated to block Billy's two ground creatures. Billy basically sealed the game with a Consuming Vortex that served as a one-two punch of land destruction and enchantment removal. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/fm5_derosa.jpg"><br><i>Antonino kept an eye on the rail.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/20/69/2069f826870fa5656464c8230cd077bc357e453cc0ba6dc096060811d8b66626.jpg"><br><i>Antonino kept an eye on the rail.</i></td></tr></tbody></table>
 
 DeRosa started to climb back in but he could not overcome the fast start from Billy, who topped out with an Innocence Kami. Billy attacked with everything and used Hundred-Talon strike to untap his Innocence Kami and lock down a potential blocker. 
 

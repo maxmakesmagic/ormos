@@ -72,7 +72,7 @@ render_recovery:
   - Wood Elves
   occurrences: 26
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm2_1.jpg) Round 4 and the stars come out. Kai Budde ran Goblins to a disappointing finish in the German nationals and wasn't about to make the same mistake here. Today he's with arguably the best deck in the field - Ravager Affinity. Pascoli's hard work on the *Onslaught* block paid off with a semi-final finish at London last year. Today he's running with the popular Elf and Nail deck.
+![](https://i.ormos.uk/a8/10/a810b0ad871172b190748ab61bbf421201c3f5b8c3eb900214e7bfb212f23b5d.jpg) Round 4 and the stars come out. Kai Budde ran Goblins to a disappointing finish in the German nationals and wasn't about to make the same mistake here. Today he's with arguably the best deck in the field - Ravager Affinity. Pascoli's hard work on the *Onslaught* block paid off with a semi-final finish at London last year. Today he's running with the popular Elf and Nail deck.
 
 ### Game 1
 
@@ -114,7 +114,7 @@ Pascoli's Shaman took out only a Welding Jar, but he had an Electrostatic Bolt t
 
 Pascoli's deck was still burning, Wood Elves fetches a Forest and then two cards off the clamp. One of which was an Oxidise for Budde's Ravager. He kept burning through his deck with the Skullclamp and Budde started shaking his head as the Symbiote appeared to set up the bouncing Shaman combo.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm2_2.jpg)
+![](https://i.ormos.uk/8d/a2/8da2ffa1bb3a5889bf994e8c09f9ec56af9211635a6d68fe4326995092c38b89.jpg)
 
 Budde dropped two Disciple's too at least make it painful to the Italian. That plan was foiled as a Triskelion pinged them off the board in the following turn. They did 4 damage but Pascoli was still safe at 12 life.
 

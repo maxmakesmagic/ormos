@@ -83,7 +83,7 @@ render_recovery:
   - Dismantle
   occurrences: 33
 ---
-![Tony Gregg](http://www.wizards.com/sideboard/images/usnat04/fm8_1.jpg "Tony Gregg") Tony Gregg is a seventeen-year old Regionals qualifier from Maryland. He's known as a solid PTQ player in the area who frequently top 8s Limited events. This is his second U.S. Nationals. Gabe Walls, on the other hand, was a member of the 2003 U.S. National team, and went on a 6-0 run after losing round 1 yesterday. His friends describe him as "a buffoon… but a threat."
+![Tony Gregg](https://i.ormos.uk/16/ba/16ba9d32721cfe952e328f865a2b6c04b13d5450e49f5ec9d5b0c879076dd2bb.jpg "Tony Gregg") Tony Gregg is a seventeen-year old Regionals qualifier from Maryland. He's known as a solid PTQ player in the area who frequently top 8s Limited events. This is his second U.S. Nationals. Gabe Walls, on the other hand, was a member of the 2003 U.S. National team, and went on a 6-0 run after losing round 1 yesterday. His friends describe him as "a buffoon… but a threat."
 
 Tony: "Is your deck good?"  
  Gabe: "Let's just say if you are moving all-in, I'd be calling in a second. I got rockets."
@@ -103,7 +103,7 @@ Walls 1 - Gregg 0
 
 Turn 2 Cranial Plating from Tony was quickly nullified by Gabe's Stasis Cocoon. Tony cast an ominous Fleshgrafter and Battered Golem, but remained stuck at three land for a couple of turns. On Gabe's side, he built a small army of weenies in Drill-Skimmer and Vulshok Sorcerer, but the Skimmer transformed into much more of a flying pest when equipped with Empyrial Plate. Thermal Navigator again hit the board from Tony's side, at least giving him a blocker for the 6/5 flier, but he instead chose to take the damage, dropping him to five.
 
-![Gabe Walls](http://www.wizards.com/sideboard/images/usnat04/fm8_2.jpg "Gabe Walls")
+![Gabe Walls](https://i.ormos.uk/3a/10/3a1043db18a72e7adb1caff8350dd53dd8ecfd4ff3bd70ac4a9fe99ce63a6311.jpg "Gabe Walls")
 
 Gabe followed with a Myr Quadropod, making his Skimmer untargetable, as Tony made the mistake of not untapping his Battered Golem when the 1/4 entered play, since the triggered untapping ability is a "may" affect. It wasn't crucial, however, as Gregg untapped it himself with an Arcbound Bruiser, and sacrificed it during Gabe's next attack to give the counters to his Thermal Navigator and trade with the Skimmer.
 

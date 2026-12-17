@@ -74,7 +74,7 @@ What made the win extra sweet for the YMG squad – especially for Darwin – wa
 
  **[Pro Tour-New York 2000](https://web.archive.org/web/20140102210232/http://www.wizards.com/sideboard/article.asp?x=PTNY0001/welcome): Potato Nation (Scott Johns, Gary Wise, Mike Turian)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/PTNY0001/Images/780.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Johns, Wise, and Turian cemented their legacies with a win in New York.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/87/24/87249a6790c559d74fdae98b3530e2db85aa6222e22b44649a1525391645ae7f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Johns, Wise, and Turian cemented their legacies with a win in New York.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 What could be better than winning a Pro Tour? How about winning it in Madison Square Garden? Like the YMG team from the previous season, this is the career highlight for a stellar squad with 14 Pro Tour Top 8s on their collective resumes. Scott Johns could very well be stepping up on the stage in Paris when the HoF rings are handed out this year, as could former Week in Reviewer Gary Wise. Mike Turian will be part of an incredibly crowded third-year class that has more likely first-ballot Hall of Famers than available rings.
 

@@ -61,7 +61,7 @@ render_recovery:
   - Time of Need
   occurrences: 17
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm10_wiegersma_fabiano.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Why are these men smiling? Elimination stares them in the face!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/17/cd/17cd2c501fa2552083ffb4150da2ee1d18f939e55464189c2411f27cea172191.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Why are these men smiling? Elimination stares them in the face!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Welcome to the 74-card mirror match. The 3-Color Control deck that most of TOGIT and the Dutch are playing is Limited Expert Richard Hoaen's design, and was a late adoption by the half of the superteam that did not run Snakes at this tournament. As part of the rapidly diminishing field, there's a good chance that one of them will drive the deck directly into Sunday's Top 8 matches.
 
@@ -77,7 +77,7 @@ Fabiano 1, Wiegersma 0
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm10_wiegersma.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jelger evened the match quickly in Game 2.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/cb/a1/cba1484cfd3c4b926e519ef745a2d8f5d61a5a014a28f11040f45035a5e5d93a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Jelger evened the match quickly in Game 2.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Genju's are so good in the mirror," Gerard said. "We should have like two more of them in the board, just for this type of matchup." 
 
@@ -95,7 +95,7 @@ Gerard's Top again served up something to crack the mirror, this time in the for
 
 Another Meloku and Kodama's Reach were the plays from Fabiano when the game returned to action, earning a bit of a frown Wiegersma, though the attitude throughout the game thus far was very friendly. An attack from Meloku and an illusion bearing a Jitte dropped Jelger to 6 and things looked very grim for the Dutchman. He needed his deck to serve up Final *Judgment* or he was finished. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm10_fabiano.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Now he has a reason to smile.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/a1/85/a1855c871993b848a6c9d9b00225b1c9aacd6bd7f527a62cd17644fc7cbcbc61.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Now he has a reason to smile.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 That's exactly what Sensei's Magical Time-Wasting Thawing Glacial Pace of Play Top did, and the board again reset. Fabiano Topped himself, leaving Hisoka's Defiance waiting in case Jelger cast something juicy on his turn. Fabiano also put North Side into play, which would certainly end things in a hurry, provided it could make it past Jelger's Genju.
 

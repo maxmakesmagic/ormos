@@ -56,7 +56,7 @@ render_recovery: []
 
 “This is my first ever feature match!” Christopher Wolf announced, nervously eying up his opponent, clearly aware that Paulo Vitor Damo da Rosa was the reason he was sitting under lights of the feature match arena.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r9_damodarosa.jpg)  
+![](https://i.ormos.uk/e6/f9/e6f9cdb5b44177e6ef9e66b796e648213a4e43f1e954257ea856ee62ff2ae550.jpg)  
 *The inestimable Paulo Vitor Damo da Rosa at work.*
 
 **Game 1**
@@ -67,7 +67,7 @@ By now, Damo da Rosa’s Scudder had attacked enough that Wolf’s life total ha
 
 The Scudder attacked again, this time meeting the Artisan half way across the table. With only one of Wolf’s many Forests open, Damo da Rosa was happy to trade, but Wolf had the [Withstand Death](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withstand+Death). His route to victory finally dealt with, Damo da Rosa replaced it with a substantially more threatening [Carnifex Demon](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnifex+Demon). With Wolf on 5 life, to Damo da Rosa’s 15 and a single poison counter, things were looking somewhat one-sided. The only thing saving Wolf from death was the [Golem Artisan](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Artisan), so Damo da Rosa Turned it to Slag, and they were off to Game 2.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r9_wolf.jpg)  
+![](https://i.ormos.uk/83/3a/833abd3e638b8e56e0c74d8794df0d71f02c9172975f0f40f153dcc204045226.jpg)  
 *Christopher Wolf graces the feature match arena for the first time.*
 
 Damo da Rosa 1, Wolf 0

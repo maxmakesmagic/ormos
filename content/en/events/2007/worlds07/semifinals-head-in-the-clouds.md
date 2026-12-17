@@ -110,7 +110,7 @@ Uri Peleg: “I guess I’ll see.”
 
 Peleg mulliganed his first hand, and then they were off. Otsuka led with Faerie Conclave, and Peleg Thoughtseized him. It couldn’t have been better in a dream: five land and Shadowmage Infiltrator, immediately binned. Peleg followed up with Treetop Village and Llanowar Elves the next turn. Otsuka’s deck tried to rescue him, giving up a second Finkel. Peleg was ready with Eyeblight’s Ending.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/sf2_otsuka.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Japan’s Kotaro Otsuka remains calm and collected.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/39/69/3969ce7352ae4c44ac9b26a4e6a05d76bf733ddae1b6b97c46beee2ebaa9d794.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Japan’s Kotaro Otsuka remains calm and collected.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 He untapped and moved to put it away with Ohran Viper, but fortune hadn’t abandoned Otsuka yet. He had Shriekmaw on hand. One good reversal deserves another, and so Peleg’s Profane Command resurrected his Viper and executed the Shriekmaw. Otsuka returned fire with Damnation straight off the top.
 

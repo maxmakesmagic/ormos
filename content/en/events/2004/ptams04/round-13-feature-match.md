@@ -75,7 +75,7 @@ render_recovery:
   - Solar Tide
   occurrences: 23
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm27_1.jpg) The countdown to Mike Turian's retirement has begun. His fiancee Rachel took a job as a programmer at Wizards and by DCI rule he will no longer be able to play in sanctioned Magic tournaments once they move in together. Now that is love boys and girls!
+![](https://i.ormos.uk/78/e3/78e341a2dd42eed8a7d0cd0ef4c8c367872b03838461d4bc6e948b5e88db16b2.jpg) The countdown to Mike Turian's retirement has begun. His fiancee Rachel took a job as a programmer at Wizards and by DCI rule he will no longer be able to play in sanctioned Magic tournaments once they move in together. Now that is love boys and girls!
 
 Many people have speculated that this menat Mike would have to win this Pro Tour. He had a tough road to climb, needing two wins in his final three rounds to even get a shot at winning the whole thing. His foe this round was no slouch.
 
@@ -117,7 +117,7 @@ Nicolai played a Serum Tank but when he choked on a succession of lands over two
 
 As they settled in for the final game, Turian extended his hand and wished his opponent well, "It has been fun playing against you no matter how it turns out. It is rare that you get to play against such a formidible opponent *for three straight hours.*
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm27_2.jpg)
+![](https://i.ormos.uk/a0/c6/a0c6adbf34c805b3111b37f38bfe2844f2fda7db59988a5077d79f020e1815cc.jpg)
 
 Mike's good cheer began to erode when his third turn Grunt was Terrored and Nicolai untqpped to cast Goblin Charbelcher. Mike sighed, "I always like to see more randomness on the Pro Tour."
 

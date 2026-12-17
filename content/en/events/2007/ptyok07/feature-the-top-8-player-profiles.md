@@ -70,7 +70,7 @@ render_recovery:
   - Teferi's Moat
   occurrences: 12
 ---
-![](https://www.wizards.com/sideboard/images/ptyok07/top8_levy.jpg)
+![](https://i.ormos.uk/e8/ca/e8caf83958ae73e30547f4688bae168af341bb0bf07a612b5eaabdb46a943c76.jpg)
 
 ### Raphael Levy
 
@@ -128,7 +128,7 @@ Avoid Wall of Roots if possible.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_thaler.jpg)
+ ![](https://i.ormos.uk/82/4d/824df674089a6e3d7324526206338b4eeac8de2b82759137e98a7483bde6f4a8.jpg)
 
 ### Sebastian Thaler
 
@@ -245,7 +245,7 @@ Avoid Wall of Roots if possible.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_wafotapa.jpg)
+ ![](https://i.ormos.uk/25/81/258178eedfe8ec8e3e7318780ca769fe0eb7a36548a1435369bbcc3a5a1cf8d2.jpg)
 
 ### Guillaume Wafo-Tapa
 
@@ -298,7 +298,7 @@ Avoid Wall of Roots if possible.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_mitamura.jpg)
+ ![](https://i.ormos.uk/fb/02/fb0227c2020c0463ec3907e3c36fe6d3d03a64371a8779df95b5495875d27606.jpg)
 
 ### Kazuya Mitamura
 
@@ -354,7 +354,7 @@ Avoid Wall of Roots if possible.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_saito.jpg)
+ ![](https://i.ormos.uk/cd/a1/cda1d7db36bb5bd80a91cc35209d8aba9c6f1055842fda2458f05066982fb243.jpg)
 
 ### Tomoharu Saito
 
@@ -407,7 +407,7 @@ Avoid Wall of Roots if possible.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_herberholz.jpg)
+ ![](https://i.ormos.uk/c0/93/c0930e33e42016a850965b22debb32d8740a8b68f067bcf3b510cf3777d1b307.jpg)
 
 ### Mark Herberholz
 
@@ -465,7 +465,7 @@ Practice with it a lot - it's very hard to play.
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/ptyok07/top8_oiso.jpg)
+ ![](https://i.ormos.uk/0d/f6/0df69534d718cdaca1db9119d7992b443ecaaaa79c0357ba912a8c1419f50890.jpg)
 
 ### Masashi Oiso
 

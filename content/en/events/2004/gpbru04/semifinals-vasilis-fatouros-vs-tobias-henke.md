@@ -69,7 +69,7 @@ render_recovery:
   - Glimmervoid
   occurrences: 17
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/sf1_1.jpg) Both semifinals feature the same matchup : Goblins vs Affinity. Tobias is piloting the Ravager deck while Vasilis is with Goblins, both decks powered up by Skullclamp. You probably know by now that Vasilis is from Greece, where he won a trial getting his flight paid in the process while Tobias is from Germany, and is part of team mir.
+![](https://i.ormos.uk/59/3c/593c5ff4fe1e43c3207a2aa8823eb769b1d9e990509171da91791265106ed3f6.jpg) Both semifinals feature the same matchup : Goblins vs Affinity. Tobias is piloting the Ravager deck while Vasilis is with Goblins, both decks powered up by Skullclamp. You probably know by now that Vasilis is from Greece, where he won a trial getting his flight paid in the process while Tobias is from Germany, and is part of team mir.
 
 The german won the die roll and kept his opening seven unlike his opponent who has to paris once but is fine with his next six.
 
@@ -82,7 +82,7 @@ Both players sideboard prettty quickly as they are used to the matchup by now.
 **Vasilis:** +2 Shatter -1 Skirk Prospector -1 Clickslither  
 **Tobias:** +4 Pyroclasm +2 Shatter -2 Disciple -2 Shrapnel Blast -2 Frogmite
 
-![](http://www.wizards.com/sideboard/images/gpbru04/sf1_2.jpg)
+![](https://i.ormos.uk/82/f8/82f8fa81d05f2f985faaa0549dcb2ea11d8979f4b35ca8437b55e00cde9a59f5.jpg)
 
 It's Tobias turn to paris this time and Vasilis kicks off with a Sledder on turn one followed by a Nexus on his second turn but no play. Tobias doesn't have a very good start either as he only has a Frogmite out by turn two. Vasilis plays a Sparksmith on turn three but no third land, and Tobias plays a Ravager along with a Bolt on the annoying goblin. Vasilis draws a mountain and is able to cast a Warchief but keeps his guys at bay while Tobias takes his turn to draw three from a Thirst for Knowldege, sending his Ravager in for one but not droping a fourth land. Vasilis gets rid of both creatures with a Bolt and a cycled Gempalm and things look good for him again. Tobias just repeats his last turn, playing a Glimmervoid and trying to Bolt the Warchief saved by the sacrifice of his little buddy but all Vasilis can do with four lands is equip his Warchief and send it in along with a Nexus unless he's playing around Pyroclasm. Again, Tobias plays a thirst, drawing no lands and playing a Skullclamp as Vasilis is able to attack him down to eight. Tobias then gets rid of the Skullclamp and lays down an Atog. Vasilis is ready for this though and trades it for his Warchief and a Bolt. His next two goblins get killed by a Pyroclasm and Tobias casts a Ravager with only five lands out as other permanents. The Greek then summons a Warchief and a Clamp but no mana to equip it and Tobias drops two Disciples before sending his Ravager into the red zone which is lethal if one of Tobias two cards in hand is a Shrapnel Blast. Vasilis thinks for a while but let's it through cause he can't really win if he starts chump-blocking. Tobias sure has the red spell and ends the game after checking the math again.
 

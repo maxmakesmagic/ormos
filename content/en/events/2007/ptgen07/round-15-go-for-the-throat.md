@@ -263,7 +263,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptgen07/fm15_heroldhron.jpg"><br><i>Neither Herold nor Hron had tasted the Top 8 of a Pro Tour before.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/86/0d/860d72e06d7b735c148d156872b23e86cfbea39158b9224acb93ac4048dfc350.jpg"><br><i>Neither Herold nor Hron had tasted the Top 8 of a Pro Tour before.</i></td></tr></tbody></table>
 
 The final round before the cut to the Top 8, this match pits Mike Hron of the U.S. against Jim Herold of Germany. At 10-2-1, Herold boasts the better record of the two, but was hoping for a pairing against one of the other players looking for a draw. While a loss might still get him into the final day of play, a draw or win would guarantee his slot. For Hron things were more difficult, as he'd need to win here to even have the chance.
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: c9ac0084136068cd41223a205b0286f3dd145eb6319b1a5e3cc8319c4ea81dd5
 render_recovery: []
 ---
-![Osyp Lebedowicz](http://www.wizards.com/sideboard/images/usnat04/fm2_1.jpg "Osyp Lebedowicz") There were some rumblings that Seth was particularly scared of the CMU Elf and Nail deck, and he expressed this as soon as he got to the feature match table.
+![Osyp Lebedowicz](https://i.ormos.uk/7d/0f/7d0f8791b63aed68c04764895db1ab4019fb2bdaf8f4ac818c2c52b40e77376e.jpg "Osyp Lebedowicz") There were some rumblings that Seth was particularly scared of the CMU Elf and Nail deck, and he expressed this as soon as he got to the feature match table.
 
 Seth- "My deck is terrible against you."  
  Osyp- "I love how Goblin decks now have seven or eight casting cost stuff like Insurrection and when you ask, 'How are you going to cast all that?' the answer is always Skirk Prospector."  
@@ -84,7 +84,7 @@ Osyp- 1 Seth- 1
 
 Once again, Osyp mulliganed.
 
-![Seth Burn](http://www.wizards.com/sideboard/images/usnat04/fm2_2.jpg "Seth Burn")
+![Seth Burn](https://i.ormos.uk/5a/e6/5ae664f8d1ec437684fc370e97021856852732d160256ffa7b72baad4fbaac59.jpg "Seth Burn")
 
 Seth (looking at his first seven)- "If you can win despite this hand, your deck is phenomenal."  
  Osyp- "I hate it when people say that."  

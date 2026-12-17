@@ -68,7 +68,7 @@ render_recovery:
   - Pteron Ghost
   occurrences: 13
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm6_1.jpg) The last round of day two and the top table sees experienced pro Mattias Jorstedt playing local hero Jonny Chapman for the honour of going into day two undefeated. Mattias Jorstedt from Sweden has a Pro Tour title (Osaka) under his belt. Jonny Chapman might be the clown of British Magic, but shouldn't be too lightly dismissed as he has made day two at the British Grand Prix for the last three years.
+![](https://i.ormos.uk/5b/0a/5b0a6b5ddefceacd53c86abd339a8fb54ab4af020995922b2344abbf2f6726dd.jpg) The last round of day two and the top table sees experienced pro Mattias Jorstedt playing local hero Jonny Chapman for the honour of going into day two undefeated. Mattias Jorstedt from Sweden has a Pro Tour title (Osaka) under his belt. Jonny Chapman might be the clown of British Magic, but shouldn't be too lightly dismissed as he has made day two at the British Grand Prix for the last three years.
 
 Owing to a few technical problems I arrived at this game just after the beginning of the first game. Chapman had to mulligan but it was plain to see why both decks were 7-0 as both played a Skullclamp on turn 1.
 
@@ -85,7 +85,7 @@ Another hit from the tooled up Frogmite dropped Chapman to 8. He drew a rather u
 
 Chapman opened with a Transfixer and Myr and then ramped up to a Razor Golem that Jorstedt copied with Sculpting Steel. Jorstedt then found a useful Spectre's Shroud to stick on a Pteron Ghost to start to strip Chapman's hand away.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm6_2.jpg)
+![](https://i.ormos.uk/02/fd/02fda96d26ed8be0a53fcf8ce7af15b5b65fc63f72eb89e133e3548bcf7b327d.jpg)
 
 Again Jorstedt found the Skullclamp and again Chapman's board position was outclassed. The ground was snarled up with a Razor Golem on either side and Jorstedt was the only one with fliers as a Drillskimer joined his team.
 

@@ -38,4 +38,4 @@ archive_source:
   sha256: 3d604e375e411aac82234092b01ac84e3d86f64291881a990a004a15015b436f
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/JParchives2.jpg)
+![](https://i.ormos.uk/f9/8d/f98d413b2a1cbd9abd495e138e3ff78604b0438d51ea6024745ddaf891634c01.jpg)

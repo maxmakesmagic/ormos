@@ -84,7 +84,7 @@ After a long weekend of Block Constructed and Draft, only one match separated th
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_sharfman.jpg"></div>&#10;&#10;			<div><i>David Sharfman once again gets off to a strong start.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c2/c4/c2c43634f491292d6ec00cfa992f1ed6f0490e524ed97faaa08a5c4672d68d18.jpg"></div>&#10;&#10;			<div><i>David Sharfman once again gets off to a strong start.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -102,7 +102,7 @@ True to his deck's game plan, the Japanese player worked on accelerating his man
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_kadooka.jpg"></div>&#10;&#10;			<div><i>Toshiyuki Kadooka tries to assemble his machine.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1e/a9/1ea99b75e7ab452715a3ded6d7e478faab392f058e7ced03e7ddf15f078304dc.jpg"></div>&#10;&#10;			<div><i>Toshiyuki Kadooka tries to assemble his machine.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -114,7 +114,7 @@ David Sharfman certainly wasn't waiting to find out, casting a [Spin Engine](htt
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_crowd.jpg"></div>&#10;&#10;			<div><i>The on-site crowd is tense. (We're guessing the folks watching the webcast at home, whether in Japanese or English, are on the edge of their seats too.)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1f/bd/1fbddcac11ed0c82e8975ab5891af1546e5854bc8cd182fa72ac8fc4c15ab396.jpg"></div>&#10;&#10;			<div><i>The on-site crowd is tense. (We're guessing the folks watching the webcast at home, whether in Japanese or English, are on the edge of their seats too.)</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -130,13 +130,13 @@ The turn of events was huge for the American. He spilled creatures to the battle
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_shake.jpg)
+![](https://i.ormos.uk/2b/53/2b53a1a991554e5a0e2ea2518bf7f438671a26441ce0e5e36a415219b7949f66.jpg)
 
  
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_slump.jpg)
+![](https://i.ormos.uk/df/3a/df3aa524181e5f0bdadb49622415709d1e8e3fe9949b9f32035c31e02ab6b3bf.jpg)
 
  
 
@@ -144,13 +144,13 @@ The turn of events was huge for the American. He spilled creatures to the battle
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_highfives.jpg)
+![](https://i.ormos.uk/d1/48/d148e9b9f0c627be538a268d1a8d1337f078c06ed253b7469ede70a9b1d75b77.jpg)
 
  
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/f_trophy.jpg)
+![](https://i.ormos.uk/05/2a/052a3f4662547d3c07b20e80dcfa51290b2cb5a7f57307aca5d501fbbe28b8fb.jpg)
 
  
 

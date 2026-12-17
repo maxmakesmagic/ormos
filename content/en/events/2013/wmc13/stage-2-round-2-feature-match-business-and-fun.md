@@ -70,7 +70,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r1FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r1FeatureMatch)
 
   
 [Team Belarus  
@@ -83,7 +83,7 @@ vs.
 Team Ireland  
 (Unified Standard)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r3FeatureMatch)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r3FeatureMatch)
 
   
 [Team Czech Republic  
@@ -99,7 +99,7 @@ Alvin Orri Gislason, Captain of Team Iceland, was walking on sunshine. After sho
 
 Contrast that with Team France. Anything less than Top 16 would have been a disappointment for them, and then they'd dropped their first round against Greece and had their backs against the wall. A loss here, and they would spend their Sunday on the sidelines.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r5_france_iceland.jpg)  
+![](https://i.ormos.uk/df/0c/df0ca306665b25fea39761ed73997491c6bfa179b4310812e5fabc2cd57debec.jpg)  
 *Iceland is having fun this weekend, excited at their performance. France, led by Hall of Famer Raphaël Lévy, had other goals in mind. They needed to win the next two rounds to secure a Top 8 finish. Would Iceland stop them from seeing the Sunday stage?* 
 
  
@@ -116,7 +116,7 @@ It was hard to know who was ahead in the control match. Haraldsson had a couple 
 
 Lévy and Gislason both went down to six cards. They both opened with [Elvish Mystic](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic)s, and Gislason went for a second-turn [Bonfire of the Damned](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) for one, hoping that Lévy was tight on mana. Unfortunately for him, Lévy had more land in hand, and his [Scavenging Ooze](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scavenging+Ooze) entered play unopposed. It began to grow and slowly took over the board.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r5_france.jpg)  
+![](https://i.ormos.uk/e8/15/e8151526365913a3f8fdf6e2a2b4758846b6bb62047505cbe10cd31aa3e5a11a.jpg)  
 *France's cards continued to work through Iceland's forces.* 
 
  
@@ -127,7 +127,7 @@ Meanwhile Simonot was again putting the screws to Sigardsson. He followed up [Ol
 
 Lévy's Ooze grew and grew. Gislason dealt with other creatures with [Ghor-Clan Rampager](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Rampager) on offence, but Lévy never risked the Ooze until it was gigantic. with [Strangleroot Geist](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and [Predator Ooze](https://web.archive.org/web/20130803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Ooze) holding the fort at home, it wasn't long before Gislason was forced to concede.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc13/r5_iceland.jpg)  
+![](https://i.ormos.uk/f5/09/f509971c103851f762b49a74d2a05137dd8adfb095d88787949e483c1a570fc7.jpg)  
 *Iceland found themselves down a match, and in need of a miracle to come back.* 
 
  

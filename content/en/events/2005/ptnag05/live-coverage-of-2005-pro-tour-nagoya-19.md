@@ -77,7 +77,7 @@ render_recovery:
 ---
 When the second Rochester draft of the day began for Osyp Lebedowicz at Table 1, things were looking good. Starting with the very first pack, Osyp was able to establish himself as the red player, and it quickly looked like he would have two chairs in either direction between him and any other players drafting the red cards. Given Osyp's opinion that red is likely the strongest color in the format, it's an enviable position in which to find oneself.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/feat3_1.jpg"></div><div><i>Not the face of a happy drafter.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4f/9a/4f9a34bf978ca7a8a4a1cb11a51593a5ca572423c68c6c6f8ce9cb452ad51c4b.jpg"></div><div><i>Not the face of a happy drafter.</i></div></td></tr></tbody></table>
 
 And yet, half a draft later, frustrated by repeated hate-drafting from the players on both sides of him, Osyp found himself hate-drafting a Cage of Hands to draw a line in the sand -- ripping the card in half and leaving the pieces on the table in front of him. 
 
@@ -93,7 +93,7 @@ When asked him how he liked his chances in the coming rounds, he answered by poi
 
 After the pairings were announced, it was Bernardo Da Costa Cabral on the other side of the table. The players chatted pleasantly as they shuffled up their decks, reminiscing on the near-miss at the beginning of their draft when another player had come very close to missing the draft altogether, arriving at his chair at exactly the very last moment possible. Had he arrived any later (as happened to Alex Shvartsman) the player would have been forced to sit the draft out, ending any hope of making Day 2. Unprompted, Bernardo also commiserated with Osyp's difficulties with his neighbors, in a format where neighbors that cooperate often have a significant advantage. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptnag05/feat3_2.jpg"></div><div><i>A scarved Bernardo vs. a hatted Osyp.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/cf/97/cf97b8dce0cc951c1c5c66075475b38d7338dc0c657546fcad84272b0aaa360d.jpg"></div><div><i>A scarved Bernardo vs. a hatted Osyp.</i></div></td></tr></tbody></table>
 
 And then it was time to play. Both players had nice aggressive starts. Bernardo was on the play and used a turn two Sakura-Tribe Elder to accelerate into an early Feral Deceiver, while Osyp had turn two Hearth Kami followed by Ronin Houndmaster and a quick swing for four damage. Bernardo's fourth turn brought a massive 5/4 Gutwrencher Oni into play, followed by a devastating Hideous Laughter to wipe out Osyp's team. When the smoke cleared, the only creature left standing was the demon. Osyp did his best to mount some defense but the beefy Oni -- plus a timely Rend Flesh -- was too much for Osyp's battered life total to handle. 
 

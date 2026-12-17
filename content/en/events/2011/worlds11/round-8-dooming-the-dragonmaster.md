@@ -68,7 +68,7 @@ archive_source:
   sha256: 867b0ea65bf3508d64a52e212c8787b21afc1ed23a3267637db934a7060250c5
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm7)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm7)
 
   
 [Andrew Cueneu  
@@ -81,7 +81,7 @@ vs.
 Fabian Thiele  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm9)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm9)
 
   
 [Ivan Floch  
@@ -93,7 +93,7 @@ You may have known Fabian Thiele as the "casual" player who had some big finishe
 
 His opponent was Brian Kibler. A Hall of Famer with quite a list of accomplishments including multiple Grand Prix and Pro Tour Top 8s and wins. Both players sat at 6-1 after six rounds of Standard and the one round of *Innistrad* draft.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r8_thiele.jpg)
+![](https://i.ormos.uk/41/30/41308100a59c67fbb74c463551820895c0a1a1389cd3228c50cdfd8ac37de671.jpg)
 
 *Sebastian Thiele presses on in his match against Hall of Famer Brian Kibler.* 
 
@@ -109,7 +109,7 @@ Kibler used [Ghoulcaller's Chant](https://web.archive.org/web/20111118000000/htt
 
 [Chapel Geist](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chapel+Geist) joined Thiele's team while another turn was passed without a play from Kibler. Thiele attacked again with [Thraben Militia](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thraben+Militia) but this time [Cackling Counterpart](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cackling+Counterpart) allowed Kibler to double-block with two 3/4 Drakes. The token copy of [Stitched Drake](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stitched+Drake) died and Kibler survived another turn.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r8_kibler_vs_thiele.jpg)
+![](https://i.ormos.uk/ec/7a/ec7abb5593f27125424e6a4cddfb4cad674dbe3b34f4ad8a843818a935e56583.jpg)
 
 *At just 1 life, Brian Kibler climbs his way back into the game, but Fabian Thiele's not out of gas just yet!* 
 
@@ -129,7 +129,7 @@ Kibler's first two turns were again [Island](https://web.archive.org/web/2011111
 
 Kibler attempted to defend himself with a second Morkov Patrician but it met a [Tribute to Hunger](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribute+to+Hunger) from Thiele, who then attacked with [Fiend Hunter](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiend+Hunter), [Unholy Fiend](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Fiend) and [Doomed Traveler](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler). Life totals were 10 to 18 in Thiele's favor.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r8_kibler.jpg)
+![](https://i.ormos.uk/62/de/62deacdda90e0974797c7253f97579e0fbbbf5e82c918c3a6906636a3c3d6ee4.jpg)
 
 *Sometimes, the Dragonmaster is going to get pinned down before he gets off the ground.* 
 

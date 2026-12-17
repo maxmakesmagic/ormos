@@ -90,7 +90,7 @@ render_recovery:
   - Ancient Den
   occurrences: 35
 ---
-![Outta Left Field](http://www.wizards.com/sideboard/images/ptsea04/fm2_1.jpg "Outta Left Field") The legendary Kai Budde is from Germany, although when it comes to Team Limited, many people think he and the Phoenix Foundation play on a different planet. The Phoenix Foundation's second-round matchup was against Outta Left Field, a squad comprised of solid Florida pros which has been together for two other Team Pro Tours (finishing 13th at Boston two years ago, while not making day 2 last year). Budde's team, on the other hand, needs little introduction, as they have made the Top 4 of every Team Pro Tour since 2001. Things have not gone perfectly so far for the Germans on this day, however, as they started off the tournament with a round 1 loss. A second loss would still leave them with the possibility of making day 2, but might doom their hopes of returning for yet another Sunday appearance.
+![Outta Left Field](https://i.ormos.uk/d1/12/d1125e27764912df4263501f4c2b097249578018d28d32b41a953ba2a1e45668.jpg "Outta Left Field") The legendary Kai Budde is from Germany, although when it comes to Team Limited, many people think he and the Phoenix Foundation play on a different planet. The Phoenix Foundation's second-round matchup was against Outta Left Field, a squad comprised of solid Florida pros which has been together for two other Team Pro Tours (finishing 13th at Boston two years ago, while not making day 2 last year). Budde's team, on the other hand, needs little introduction, as they have made the Top 4 of every Team Pro Tour since 2001. Things have not gone perfectly so far for the Germans on this day, however, as they started off the tournament with a round 1 loss. A second loss would still leave them with the possibility of making day 2, but might doom their hopes of returning for yet another Sunday appearance.
 
 ### Game 1 (Seat A)
 
@@ -118,7 +118,7 @@ Seat A: Budde 2 - Herring 0
 
 Maraj (player C for Left Field) kept his first seven, as Baberowski was forced to toss his hand back. Maraj drew first blood with an attack of Vulshok Berserker and Sylvok Explorer, while Baberowski swung back for five with his Nim Shrieker. Wizard Replica was placed in the Shrieker's path, as Baberowski equipped the Shrieker with a three-counter Opaline Bracer and kept it back to black, only to watch it get blown out of the sky by Shrapnel Blast at the end of his turn. Maraj followed this monster play with a Goblin Dirigible, increasing the pressure on Baberowski, who was sitting dead at the moment with a hand full of blue cards and no Island.
 
-![Phoenix Foundation](http://www.wizards.com/sideboard/images/ptsea04/fm2_2.jpg "Phoenix Foundation")
+![Phoenix Foundation](https://i.ormos.uk/9d/40/9d40221504100303928d2b215bb2abd98fb35e1f222ff587e6d82e294e9e2f66.jpg "Phoenix Foundation")
 
 He finally found one on the top of is deck and cast Somber Hoverguard, equipping it with the Bracers and passing the turn. Maraj cast another Berserker and swung with the team, losing the Dirigible in the process, but dropping Baberowski to one. Vedalken Engineer and a second Ancient Den were not the play Baberowski was looking for, as Maraj attacked again for the final point of life.
 

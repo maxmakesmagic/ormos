@@ -79,7 +79,7 @@ render_recovery:
 ---
 Takuya Osawa is a 21-year-old Japanese pro with four Grand Prix Top 8's to his name, but no Pro Tour Sunday appearances. Picked by Tim Aten as one of the drafters to watch this weekend (at least partially because Osawa often manages to beat Aten at the side draft tables), Takuya is looking to add a third Pro Tour victory to Japan's exploding Pro Tour resume.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/f_brackmannosawa.jpg"></div><div><i>Cameras zoomed in on the final between Brackmann, left, and Osawa.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/81/2c812c663b0e9ef50af9cb64f58ebbc695e2e4b28eb7f751bb2d44d175dba121.jpg"></div><div><i>Cameras zoomed in on the final between Brackmann, left, and Osawa.</i></div></td></tr></tbody></table>
 
 This chance comes in spite of the fact that the vast majority of notable Japanese pros bowed out of the action on Day 1. Osawa's opponent is Aaron Brackmann, a 21-year-old student from Frankfurt, Germany. Brackmann is also a Pro Tour Sunday debutant, and had to be excited by the *at least* $22,000 he had already pocketed on the weekend. If he wasn't pleased with his performance already, however, he was in for a bit of a downer when he saw Osawa's decklist. Takuya's deck looked to be a beating, and it would take savvy play and a healthy share of luck for Brackmann to come out on top.
 
@@ -89,7 +89,7 @@ Brackmann won the die roll and elected to play. His first spell was Silhana Star
 
 Nonplussed, Osawa went one bigger than the Shaman, putting Golgari Rotwurm into play. Brackmann cast Simic Ragworm to add another body to his board, but then frowned deeply when Osawa played Cytoplast Root-Kin. The German chose this moment to push both of his beaters into the red zone, challenging Osawa to call his bluff. Osawa did, but Brackmann had the Wildsize in hand for his Worm, earning a trade of Rotwurm for the smaller Simic monster.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/f_brackmann.jpg"></div><div><i>Brackmann needed answers for Osawa's huge Wurms.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/db/7e/db7e07b9ccd3ac0b0f749ede6d13bb35397e5d31daeae4585fe0499096740280.jpg"></div><div><i>Brackmann needed answers for Osawa's huge Wurms.</i></div></td></tr></tbody></table>
 
 Speaking of monsters, Osawa cracked back with his Root-Kin during his own turn, triggering bloodthirst for Ghor-Clan Savage, weighing his side of the table down with boom booms. Brackmann looked to stabilize with Seal of Fire and Dowsing Shaman tricks, but Osawa dropped an elbow on the game by casting another Rotwurm, adding a graft counter from the Root-Kin to give it a five-butt. 
 
@@ -101,7 +101,7 @@ Osawa had an intriguing start for this one, casting two Utopia Sprawls on the sa
 
 Wildsize saved the Frogling as part of a double block to kill the Streetbreaker, but Osawa just followed that with a Sporeback Troll, giving him a regenerator for his grafted Mortipede. At the end of another blank turn for Brackmann, he also Scattered the Seeds, giving him a huge lead on the board. The 'Pede took down Brackmann's team, and Brackmann died a turn later when Osawa added Gruul Scrapper to the board as well, putting Brackmann in a huge hole.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/f_osawa.jpg"></div><div><i>Osawa's tokens put most of his creatures well out of Weird reach.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/be/46/be46a2e87c0c98059f6728d0e66a611408d9c533fd37a1f1fba2827d5c2d27cc.jpg"></div><div><i>Osawa's tokens put most of his creatures well out of Weird reach.</i></div></td></tr></tbody></table>
 
 ### Game 3
 

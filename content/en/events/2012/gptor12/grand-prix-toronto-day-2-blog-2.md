@@ -589,7 +589,7 @@ But why?
 
 RG Tron is the interesting one, as it's a clear-cut second place, putting 16 players onto Day 2. Part of the reason is that, with Jund moving away from [Maelstrom Pulse](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) , [Karn Liberated](https://web.archive.org/web/20121209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%2BLiberated) is more difficult to answer for Jund lists than previous incarnations. The second is that fast combo decks—the kind of lists that prey on Tron—appear to be at an all-time low. Just four copies of Storm, three of poison and two of Eggs made Day 2, with a significant-but-still-low 9 Twin decks making the cut. All told, non- [Scapeshift](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) , non-Pod combo decks comprise just 13.4 percent of the field on Day 2.
 
-![Pyromancer Ascension](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyromancer+Ascension)![Second Sunrise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second+Sunrise)
+![Pyromancer Ascension](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyromancer+Ascension)![Second Sunrise](https://i.ormos.uk/b5/bf/b5bfb1ea3a3e8fa5fb9a069bce4cee2912f92720590e382784a45bc8af39bd13.jpg)
 
 This has not been a good weekend for players trying to combo off quickly.
 
@@ -747,7 +747,7 @@ The [Wall of Roots](https://web.archive.org/web/20121209000000/https://gatherer.
 
 The next two turns passed without incident until Edel pulled the trigger on a [Tarmogoyf](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) . In response, Brown cast [Chord of Calling](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling) for [Spellskite](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and followed up the next turn with [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) . Once that resolved, Brown had a repeatable lightning rod to keep Edel's removal off his back. It appeared as if Edel had missed his opportunity to start removing creatures, though his hand was missing anything that could kill a creature with more than two toughness. As long as [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20121209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiki-Jiki%252C%2BMirror%2BBreaker) and [Spellskite](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) were available, Edel's options would be limited.
 
-![Kiki-Jiki, Mirror Breaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)![Spellskite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)
+![Kiki-Jiki, Mirror Breaker](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)![Spellskite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)
 
 Brown then started adding value creatures to his board. [Thragtusk](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) and [Kitchen Finks](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) were followed by [Phyrexian Metamorph](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph) copying [Thragtusk](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) . When Brown copied [Thragtusk](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thragtusk) with [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20121209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kiki-Jiki%252C%2BMirror%2BBreaker) the following turn, that was more than enough for Edel to move on to game three.
 
@@ -790,7 +790,7 @@ That's mostly where the similarities end.
 
 Edel opted to trim his [Dark Confidant](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) s to just two in order to make room for another two drop that hasn't gotten much love in Modern: [Lotus Cobra](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) . I'll let Edel explain.
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)![Lotus Cobra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)![Lotus Cobra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
 
 Two two-drops can be too much for many decks to handle.
 
@@ -806,7 +806,7 @@ Speaking of [Lingering Souls](https://web.archive.org/web/20121209000000/https:/
 
 So instead of going all in on Sprits, Edel split his main deck and sideboard up with copies of [Lingering Souls](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Souls) and [Kitchen Finks](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) , two in the main with the rest in the board. [Kitchen Finks](https://web.archive.org/web/20121209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) , he said, has also given him a leg up in the mirror, where they're especially good.
 
-![Lingering Souls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Souls)![Kitchen Finks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
+![Lingering Souls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Souls)![Kitchen Finks](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)
 
 These threes are threats to a variety of decks.
 

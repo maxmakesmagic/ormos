@@ -73,7 +73,7 @@ render_recovery:
   - Urza's Tower
   occurrences: 68
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/sf_sonne.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sonne took an early lead thanks to Memnarch.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/ba/dfba7665d7a41f586421affa02b4942514270acd7e6fc37303b7c7b2de697509.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sonne took an early lead thanks to Memnarch.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Neil Reeves shook his head as he shuffled his Monoblue Control deck for his match with Sonne's Monoblue Tron. Reeves beat Josh Ravitz in the quarters in three straight games despite feeling like the odds were against him.
 
@@ -97,7 +97,7 @@ Jon offered Mindslaver. Neil feebly offered Rewind but Jon had Condescend.
 
 "Haha…you forgot to scry. You suck."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/sf_judgeslip.jpg"></div><div><i>Daniel Wong's notation system.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/87/6c/876c4ee03a7a33c174c08c945b6fa641c68fa22a0e9bf095721121ff6b5fa2ef.jpg"></div><div><i>Daniel Wong's notation system.</i></div></td></tr></tbody></table>
 
 He tapped Neil out and played Memnarch on the next turn which was about all the beatings Neil was prepared to take this time around. 
 
@@ -123,7 +123,7 @@ Sonne 1, Reeves 1
 
 Turn four was a natural Urzatron but Neil chose to bust it up with Boomerang. He had no fourth land of his own and stared forlornly at the ceiling. Jon had no play until Neil's end step when he looked at three cards with Thirst for Knowledge and discarded Jushi Apprentice and Mana Leak.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/sf_reeves.jpg"></div><div><i>Reeves sported a throwback Cal Ripken jersey, honoring the local legend.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/91/e2/91e2cba175b0535b1110d4d06c3b695918e27a8220f006f4c7c72ecf9aaa2ce1.jpg"></div><div><i>Reeves sported a throwback Cal Ripken jersey, honoring the local legend.</i></div></td></tr></tbody></table>
 
 "That can't be good for me," assessed Neil.
 
@@ -165,7 +165,7 @@ Sonne led off with Serum Visions. He attempted another on turn three before play
 
 "No, scry cards are supposed to go to the bottom. That's what scry is for."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/sf_reevessonne2.jpg"></div><div><i>Reeves and Sonne had a big crowd around them.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/39/eb/39eb547ee9422bdaaca265e32c264955676d2558089f5fd244d705186c23baab.jpg"></div><div><i>Reeves and Sonne had a big crowd around them.</i></div></td></tr></tbody></table>
 
 Jon did scuffle a bit for lands with four to Neil's six. He found a fifth land but was nowhere near a Tron. Neil made a 3/3 and started to attack. His Shackles was Mana Leaked but Jon fell to 14 from the Stalking Stones. 
 

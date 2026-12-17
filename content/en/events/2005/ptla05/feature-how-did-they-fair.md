@@ -115,7 +115,7 @@ So what does this have to do with Stone Rain?
 
 Among Red Deck Wins' many losses coming into this format were Rishadan Port and Wasteland, the deck's key disruptive elements. With those specialty lands in the mix, Red Deck Wins could open on Jackal Pup and keep a deck like The Rock off its Ravenous Baloth mana until the arrival of a 4/4 for four was too late. However without those colorless compliments, Red Deck Wins in modern Extended runs the risk of losing to an opponent with more powerful creatures and spells. 
 
-![](https://www.wizards.com/sideboard/images/ptla05/feat8_1.jpg)
+![](https://i.ormos.uk/c3/d5/c3d54dc3e28f7ed1cafb2d729bf3dd0138574bffabdb53529c21eee27cc1b7a9.jpg)
 
 Fujita solved this problem by adding four Molten Rains and four Pillages - eight Stone Rains, more or less - to his main deck. As in the past, his Boros deck can start on a Jackal Pup (okay, a Savannah Lions), follow up with a Goblin Legionnaire, and then keep his opponent off his plan with Molten Rains until the Helixes start connecting.
 

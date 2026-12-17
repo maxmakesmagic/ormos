@@ -79,7 +79,7 @@ As the number of rounds decreases, though, the number of times a player has to g
 
 The event coordinators here at Pro Tour-Valencia had some serious work cut out for them in deciding how best to proceed after it became clear that Day One was a no go. They knew that no one wants a format where they feel that luck trumps skill, yet at the same time, they were under time constraints. How many rounds were enough for players to feel that they had *played* for their chance to win? Could they justify extra long days to the players? How could they run a two-day event and not cheapen all the hard work that players had put into their preparation? Ultimately, they decided that the best way to enable the Pro Tour to continue and maintain its integrity was to treat it like another professional event with which they've had a large amount of experience—a large, European Grand Prix.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptval07/flood_5.jpg"><br><i>The water crept in Friday night, threatening Serra Angel.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/de/4a/de4ad29e57510fc6cb37a5ba1615f87974364543b5587b5d6e09f355974547b4.jpg"><br><i>The water crept in Friday night, threatening Serra Angel.</i></td></tr></tbody></table>
 
 The judging staff and tournament coordinating staff for this Pro Tour happen to be mostly European, and consequently no strangers to large, professional-level events with time constraints. European GPs are known for their vast size and very long days. Since it's a system the staff is used to using, there won't be any adjustment phase. Euro GP's are efficient—when you're used to having to whittle a field of over a thousand down to eight, you learn to use your time wisely.
 

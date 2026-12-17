@@ -68,7 +68,7 @@ A few turns of stalemante ensued and players were comfortable to play the waitin
 
 When Gideon Jura entered the red zone, Lü pointed Go for the Throat at the Planeswalker but it was countered again, this time, with a second Spell Pierce. Even though Lü was drawing more cards with his Jace Beleren, he was having problems finding a solution for Gideon Jura. When he did manage to resolve Wurmcoil Engine, Xu sent it Into the Roil to end the game with one final punch.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://archive.wizards.com/mtg/images/daily/events/chnat11/sf1LuJiachong.JPG"></div>&#10;&#10;			<div><em>Lü Jiachong harnessing the power of Jace and his ingenuity.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/29/08/29080fd9a1e9b93a4f23fdaab50a9b58b5bf3bbdb3636f86348a1757d30e56df.jpg"></div>&#10;&#10;			<div><em>Lü Jiachong harnessing the power of Jace and his ingenuity.</em></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Xu Bin wins Game One.
 

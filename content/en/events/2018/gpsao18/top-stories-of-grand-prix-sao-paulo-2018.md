@@ -76,11 +76,11 @@ At first glance, Mardu Pyromancer and Tron represent the top-two most played arc
 Don't you love this game?
 
 *   [![Karn Liberated](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karn+Liberated)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated)
-*   [![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
+*   [![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
 *   [![Goblin Guide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)
 *   [![Young Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)
-*   [![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
-*   [![Krark-Clan Ironworks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krark-Clan+Ironworks)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks)
+*   [![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+*   [![Krark-Clan Ironworks](https://i.ormos.uk/70/58/7058699f9b7e0edf41f5b9e4183b7a757d050d51dd129987bde09b64e133560d.jpg)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks)
 
 Moving on to Day 2, the top performing decks were Tron, Humans, and Burn, followed by a three-way tie between Mardu Pyromancer, Affinity, and [Krark-Clan Ironworks](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Ironworks).
 
@@ -334,7 +334,7 @@ Aside from their love for *Magic* and Legacy, what did these two players have in
 They were both huge fans of the Lands deck, a deck harnessing the power of [Exploration](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration), [Life from the Loam](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), and the deadly combo of [Thespian's Stage](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage) and [Dark Depths](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths). While most Constructed decks keep between twenty to twenty-five lands, the Legacy Lands deck can go up to thirty-five.
 
 *   [![Exploration](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration)
-*   [![Life from the Loam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+*   [![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 *   [![Thespian's Stage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thespian%27s+Stage)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage)
 *   [![Dark Depths](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Depths)](https://web.archive.org/web/20180709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths)
 

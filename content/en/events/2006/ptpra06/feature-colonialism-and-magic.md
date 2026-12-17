@@ -58,7 +58,7 @@ With *Dissension* literally debuting for wide release on the day the Pro Tour be
 
 **The Dutch** 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/nuijten_draft.jpg"></div><div><i>Nuijten's open house was an invitation to draft all day, every day.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/0b/07/0b074c5e61922649ca1b241128be34d5775012281e3c474e9d29942f946c1f80.jpg"></div><div><i>Nuijten's open house was an invitation to draft all day, every day.</i></div></td></tr></tbody></table>
 
 We're calling this the Dutch colony because it took place at Julien Nuijten's house in Amsterdam, but the roster for this one includes both Ruels, Geoffrey Siron, Bernardo Da Costa Cabral, and basically every major Dutch pro not named Remie. The majority of them got together on Thursday, a full week before the event, and ran about 4-5 drafts a day. 
 
@@ -80,7 +80,7 @@ Seven Japanese players clustered at Masahiko Morita's apartment in Osaka to get 
 
 Unfortunately for this story, only Mori and Oosawa made Day Two, and Oosawa alone is still in contention for a high finish, having drafted at table one for the fourth draft of the weekend. I suggested that Kenji might want to invite Rich Hoaen to stay at his house prior to Pro Tour-Kobe later this year, and the Japanese Ben Goodman appeared more than intrigued by the idea.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/hoaen.jpg"></div><div><i>Rich Hoaen was part of the San Diego draft contingent.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/78/b5/78b5c9f8d36fa8a47599cb7b26eb846e3a8cb6512e38fd5cbca4497b7ad7025b.jpg"></div><div><i>Rich Hoaen was part of the San Diego draft contingent.</i></div></td></tr></tbody></table>
 
 **The California Crew**
 

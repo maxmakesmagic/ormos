@@ -101,7 +101,7 @@ Head judge Jaap Brouwer flipped a coin to determine which player would play firs
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/sf2_barra_fortier.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Giulio Barra and Remi Fortier battle in silence.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/11/c5/11c56c262dba8a38bde883230c831da8ef6f4aee13830ff17372cd35cfe4068c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Giulio Barra and Remi Fortier battle in silence.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Neither player needed a mulligan, and Remi led with Flooded Strand. Giulio parried with Duress seeing a hand of Stifle, Counter, Trinket Mage, Hallowed Fountain, and double Venser, Shaper Savant. He opted to nab Counterspell, and Remi cracked his Strand for a tapped Watery Grave. The Frenchman followed up with an untapped Hallowed Fountain for... a topdecked Dark Confidant! The Wizard was an excellent draw for Fortier, threatening to help him overwhelm his opponent with card advantage.
 
@@ -139,7 +139,7 @@ Barra immediately tested the waters with a Duress. Fortier thought for a moment,
 
 A Pernicious Deed followed up the land-kill spell and Fortier opted to sacrifice an untapped Flooded Strand with his Counterbalance trigger on the stack. That let him shuffle his library to remove the Hallowed Fountain, potentially giving him a second shot at countering the three-drop. An Island meant he whiffed, but it also meant he was able to Trinket Mage for Pithing Needle the following turn, turning the Deed off anyway.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/sf2_barra.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Barra remains confident.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/be/9f/be9f95ded5fe33815ea5096e2b09b37d6b284b04ad14666119c8bd4d24562f42.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Barra remains confident.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Giulio didn't seem concerned. He added a Loxodon Hierarch to his board, putting himself to 23 while Remi was at 15, and Counterbalance revealed *not* a four-drop (Thirst for Knowledge). Barra's attack made things 23-11, but he had no play despite having five lands. An end of turn Putrefy put an end to the pachyderm shenanigans, and when Barra drew for his turn, played a land, and passed, it looked like he was getting mana-flooded.
 
@@ -169,7 +169,7 @@ His opponent had to think about whether he would sacrifice his Tribe Elder or ho
 
 At that point in the match, Jaap Brouwer interceded to urge both players to play faster. They were playing very methodically, but both agreed to speed up.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/sf2_fortier.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortier manages to look even less concerned.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/38/6f/386f49cbef21fe322a4c4d8f2e029d46e4c0394cbc0355766523835c9d6b9418.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortier manages to look even less concerned.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Barra spent his turn Smothering his opponent's Trinket Mage, then attacking for two with his Witness and playing another Tribe Elder. The life totals stood 16-13 in favor of Barra, and Fortier was slightly behind. Still, he had managed to draw and play an Academy Ruins, ensuring he could return his Jitte if it became relevant. His draw yielded no play, and he passed the turn after playing a Polluted Delta that would enable him to assemble the green mana he needed to cast his Putrefy.
 

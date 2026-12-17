@@ -83,7 +83,7 @@ This match pits Pro Tour-Nagoya '05 champion Shu Komuro of Japan against Pro Tou
 
 Shu began this one with a mulligan. Pulling up his next six, it was Gifts, Gifts, Goryo's Vengeance, a dragon, and two land that produced the wrong colors of mana. A couple thoughts and a shake of the head and that hand went back too. The five-card version was much better, containing a good mix of land, acceleration, and a Gifts Ungiven to get things going. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm6_komuro.jpg"></div><div><i>Komuro had to mulligan to five in Game 1</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fc/b4/fcb41386ba6879c651f910ca2b54b7762954ae222cbc01342f4bba83ad69053e.jpg"></div><div><i>Komuro had to mulligan to five in Game 1</i></div></td></tr></tbody></table>
 
 Shu's Farseek ran into Mana Leak, with Osyp perfectly happy to keep some pressure on his double-mulligan opponent, trading cards one-for-one to take advantage of the extra cards in his hand. Osyp played an Izzet Signet, then used his other two mana to Remand a Kodama's Reach, developing his own mana and slowing his opponent in the process. Meloku joined Osyp's team, which allowed Shu to finally get his mana established, but now he was facing one of the best finishers in the game. 
 
@@ -95,7 +95,7 @@ Recollect went for Wrath, a seventh land was played, and Wrath cleared the table
 
 Shu shook his head, gave a little smile, and quickly sent back the opening hand for this one as well. He began with two Sakura-Tribe Elders, but the second one ran into a Remand. The problem was on Osyp's side however, when the Remand failed to yield up land No. 3. Osyp pulled up the card from his draw phase and again whiffed, discarding and passing the turn. Fortunately for him his next turn found the badly needed land, which then allowed a Compulsive Research. He didn't find any more land in those three cards, discarding Keiga and an Izzet Signet. Shu had only an elder to punish Osyp for tapping out, having land troubles of his own. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm6_osyp.jpg"></div><div><i>Osyp listens to his inner Finkel</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/99/0e/990ef3def9858d27d198971ae37f65134d67d28e03481a002a34fd68e5e0a950.jpg"></div><div><i>Osyp listens to his inner Finkel</i></div></td></tr></tbody></table>
 
 Osyp found that fourth land, got an Izzet Signet into play along with the first part of his Urzatron, and finally got to start developing his mana while keeping up countermagic. Shu was stuck on four land once he used his Elder, so Osyp went for the beatdown plan, surprising Shu with a Giant Solifuge. Shu took the damage and used all his lands to cast Gifts, ending up with Yosei and Ink-Eyes in hand and Myojin of Night's Reach+Kokusho in the graveyard. 
 

@@ -93,7 +93,7 @@ Prior to the tournament, they had discussed the likelihood of simply forcing "th
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r4_hansen_scheel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Hansen and Brandon Scheel came to the table with the same strategy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/0c/9d/0c9db909b79b615d7e34388f0240afb9820226dc440ca28c24f43e21070300c8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Matt Hansen and Brandon Scheel came to the table with the same strategy.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hansen got aggressive early, hitting with Heartlash Cinder and Boggart Ram-Gang on successive turns, while Scheel built his mana and took out the Ram-Gang with Burn Trail.
 

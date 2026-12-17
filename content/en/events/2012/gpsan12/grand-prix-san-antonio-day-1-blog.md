@@ -708,13 +708,13 @@ Game Concepts
 
 **Burn:** Since most of the spells that are capable of directly dealing damage to a player or creature use fire or lightning imagery, they are collectively known as burn spells, even if they don't actually use fire. Examples of burn common to Standard include [Searing Spear](https://web.archive.org/web/20121125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear) , [Pillar of Flame](https://web.archive.org/web/20121125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillar+of+Flame) , and [Brimstone Volley](https://web.archive.org/web/20121125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) .
 
-![Barbed Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barbed+Lightning)![Beacon of Destruction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Destruction)
+![Barbed Lightning](https://i.ormos.uk/04/6d/046d0b999359f33f48d2556f9d586a8740ca6bfd1f4abf0f6b2eead5e3eaa59a.jpg)![Beacon of Destruction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Destruction)
 
 *For every target,there is a burn spell, and direct damage for every purpose under **Magic**.* 
 
 ***Card Advantage:** The concept of card advantage has received more discussion over the history of **Magic** than any other topic. In short, the concept of card advantage relates to the equivalences of exchanges in **Magic**. Basically, if one card allows you to draw two cards or destroy two of your opponent's permanents, you are gaining card advantage.*
 
-*![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)![Gleeful Sabotage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleeful+Sabotage)*
+*![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)![Gleeful Sabotage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gleeful+Sabotage)*
 
 **Blue gives direct card advantage in the form of extra cards, but card advantage also comes from any use of one of your cards to negate *more* than one of your opponent's cards.** 
 
@@ -726,7 +726,7 @@ Game Concepts
 
 ***Fetch:** Fetch is simply a catchall term used to describe the action of retrieving a card from the library. [Farseek](https://web.archive.org/web/20121125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) is an example of a card that allows players to "fetch" a land from their deck.*
 
-*![Demonic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Tutor)![Mystical Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)*
+*![Demonic Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Tutor)![Mystical Tutor](https://i.ormos.uk/8d/74/8d7491fc2b2774b10422c0af22092f1699a00f4b32d1f33838d8ba7f266e5b3a.jpg)*
 
 **Two classic fetch cards** 
 

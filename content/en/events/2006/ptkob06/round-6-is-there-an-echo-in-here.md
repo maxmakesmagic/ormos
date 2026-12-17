@@ -90,7 +90,7 @@ Both players were 3-2 entering this round, so only one could advance. (Day One h
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round6_Dama%20da%20Rosa_Gomersall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall and Paulo Vitor Damo da Rosa play fast and furious.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/45/2a/452a61c17f0e5828370ca1c24b93d215dc4083ed19ff85bbd753146adcbc95db.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall and Paulo Vitor Damo da Rosa play fast and furious.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The first game set a blistering pace for what turned out to be a battle of two different base-red-green decks. Seeing the forests in play on both sides Sam joked, "Two green decks in the final for our table? Is that a first in this format?"
 
@@ -100,7 +100,7 @@ He then used Grapeshot to storm off the Blast, offing the Germinator. Looking a 
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round6_Gomersall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Larger than life, or at least dramatically lit.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/12/54/1254313f05215fb5815fa537ace45530f343d6ad7918c9a515cd952bb3df1828.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Larger than life, or at least dramatically lit.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In a normal match this probably would have felt quick, but at 10 minutes it was half again (or so) as long as the first. Sam had a turn-one Halberdier for suspendville, but Paulo had an absolutely absurd opening of Thick-Skinned Goblin followed by not one but *two*Hunting Moas. To exacerbate things, Sam didn't have a creature for turn two, and his turn-four Scarwood Treefolk had to start tapped, so he was *way* behind just four turns into the game. The Goblin was up to 6/5 in very short order, and Sam was down to 7 life. Sam did his best to hold on but was just too far behnd. The end came after a Mogg War Marshall made some tokens and was joined by a Pendelhaven Elder as Sam scrambled to catch up with Halberdier and a Gnarr on defense.
 
@@ -110,7 +110,7 @@ After the match, I asked about Paulo's fifth turn. Having decided he wanted to k
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round6_DamadaRosa.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Look there! In the distance!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/56/fc/56fcd88e5532aed967562611446b8cd3985ab06c0b9688a7e5683172cfcae138.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Look there! In the distance!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 This one came out quick again, with a suspended Halberdier, Thelon of Havenwood, and Herd Gnarr for Sam against Greenseeker, Gemhide Sliver, Undying Rage on the Greenseeker, and then Durkwood Tracker for Paulo. Sam's Halberdier came into play and led a desperate-looking alpha strike, but when the Tracker blocked Thelon, a Stonewood Invocation sent the Tracker to the graveyard. Paulo, totally composed, sent all his own forces in, making it 10-10, then paused to consider for a moment. Playing a Desert, Sam picked it up and read it, then made a very displeased face. 
 

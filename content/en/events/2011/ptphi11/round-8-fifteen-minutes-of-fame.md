@@ -72,7 +72,7 @@ Brad Nelson's claim to fame? He's Brad Nelson, the *Magic Online* FFfreak who to
 
 William Postlethwaite's claim to fame? Among his myriad other achievements, "Billy P" was the only person that coverage overlord Richard Hagon defeated during the last Pro Tour Philadelphia in 2005. (Full disclosure: Rich paid me to include that.)
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r8_nelson_postlethwaite.jpg)
+![](https://i.ormos.uk/1e/b8/1eb81046c86e106d468c7bb4f70a1babccea9f94d6caf77a224a94c661d3158a.jpg)
 
 *William Postlethwaite and Brad Nelson will both make Day Two, but it's all in how you get there.*
 
@@ -88,7 +88,7 @@ Postlethwaite 1, Nelson 0
 
 Nelson's began to fight back in the second game with a [Bloodrage Vampire](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodrage+Vampire), although the Vampire got no further than being blocked by Postlethwaite's [Goblin Tunneler](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Tunneler). Postlethwaite threw down a [Rusted Sentinel](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rusted+Sentinel) for a little muscle, but Nelson immediately trumped that by summoning the evergreen [Sengir Vampire](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) to his side. The [Sengir Vampire](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire) would have won many similar games, but Billy P simply shrugged and charred the dapper Vampire with [Chandra's Outrage](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Outrage).
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/r8_postlethwaite.jpg)
+![](https://i.ormos.uk/46/15/46150c99e2a98e22c492b3b2933ccbe4809c1d1ab81072bca6dc49b231eae637.jpg)
 
 *His toughness is 4. Outrageous!*
 

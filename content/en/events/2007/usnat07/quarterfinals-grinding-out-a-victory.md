@@ -92,7 +92,7 @@ From a reporter's perspective, this is a great quarterfinal matchup. On one side
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_bennethuteson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Sunday spotlight was new for both Bennet, left, and Huteson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6a/a5/6aa52998d5a06337d809a06e139f81cf826c8f0b76b0fda5d50b1f114f2e782b.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The Sunday spotlight was new for both Bennet, left, and Huteson.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players shuffled quietly before the game, and both kept their initial hands. Huteson dropped a Mountain and a Mogg Fanatic, with Bennett's play being a Temple Garden tapped. Huteson played Pendelhaven and used it to swing for 2 with the Fanatic, ending his turn after suspending a Greater Gargadon. Bennett played a Gemstone Mine and Wall of Roots, using the Wall immediately to drop Birds of Paradise onto the table. Huteson swung with his Fanatic, and Bennett, mindful of the burn spells in his opponent's deck, chose not to block, falling to 17. Thomas added a Tin Street Hooligan to his side, dropped a Treetop Village, and picked off Michael's Birds with his Fanatic. 
 
@@ -110,7 +110,7 @@ Huteson 1, Bennett 0
 
 Just as they were before the first game, both players were quiet as they pondered their sideboard decisions. Huteson swapped five cards and Bennett changed four. After some more shuffling in silence, it was on to the second game.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_huteson.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Huteson applied the beatdown in Game 1.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/f5/5f/f55f21410a8ed2d716b52dbf4edcf5cfc32659c2690a3b55ac125acc7ac6f841.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Huteson applied the beatdown in Game 1.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players mulliganed to six cards. Bennett had a first-turn Essence Warden, and Huteson's opening play was Treetop Village. The Essence Warden got into the red zone, and Bennett dropped a Godless Shrine tapped. Huteson laid a Karplusan Forest and went to 18 for Seal of Fire. Bennett added a Wall of Roots to his side, going to 21, and pushed the Warden into the red zone again, knocking Huteson to 17. Thomas answered by attacking with Treetop Village, putting Michael at 18. Bennett played a Temple Garden untapped and used it to summon Loxodon Hierarch, leaving him at a healthy 21 life.
 
@@ -134,7 +134,7 @@ Huteson kept his opening hand. Bennett, on the other hand, was dissatisfied with
 
 Thomas played a second untapped Stomping Ground, Charring the Hierarch and going to 14. Another goblin got past the wall, putting Bennett at 18. On his turn, Bennett fetched Saffi Eriksdotter with Glittering Wish and played her. Huteson had a Pithing Needle ready for the legend, Incinerated the depleted Wall of Roots, and swung with his goblins. Saffi took care of the token; the Marshal left Bennett at 17. Saffi showed her love for combat by attacking Huteson to 12. Bennett added another Wall of Roots and passed. Thomas suspended both Greater Gargadon and Rift Bolt on his turn. Saffi attacked again, and Mogg War Marshal became Gargadon food after blocking. Michael played an Orzhov Basilica and passed, then lost his Saffi to Rift Bolt on Thomas' upkeep.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/qf_bennett.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Saffi and Hierarch made for fun times for Bennett.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/19/17/1917ec8e3685fe714fc300cf96907faaaa16c6921800dae6ac0f293ffae28c27.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Saffi and Hierarch made for fun times for Bennett.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Bennett played Elves of Deep Shadow, then used Chord of Calling for four to put Ghost Council of Orzhova into play. This put the life totals at 18-11 in Bennett's favor. Ghost Council squashed a goblin token in combat, after which Bennett added Dark Confidant to his team. Huteson hardcast Rift Bolt, targeting Dark Confidant, but the likeness of Bob Maher quickly became a sacrifice to the Ghost Council. On the next turn, Michael attacked with the Ghost Council again. 
 

@@ -72,7 +72,7 @@ render_recovery:
 ---
 Milton is a twenty-two year old sometime pro from Puerto Rico who now lives in Miami. He says that he currently loafing through life right now without a job. Mike Kuhman is a twenty-one year old amateur from Cocoa, Florida who says , "I think the DCI cancelled my rating because it was too low. I guess I'm due to lose."
 
-![](https://www.wizards.com/sideboard/images/gporl04/fm10_1.jpg)
+![](https://i.ormos.uk/6b/f9/6bf9a3b4c2139522d5159cdaf3f09319cfba43666ee36fea63015f8cd8d257bc.jpg)
 
 These two players are the last two undefeateds left in the tournament, and this Affinity versus Big Red matchup would leave only one player without a blemish on his record this weekend. This was the first Feature Match for both players, and was practically riddled with bad decisions and play mistakes. Kuhman ended up winning in the end, as both players seemed to try their hardest to give the opponent a match win.
 
@@ -82,7 +82,7 @@ Game 2 was a very different story, as Kuhman domed himself for six damage with F
 
 Game 3 marked the first contested game of the match, as Figueroa brought out the air force, beating Kuhman down with two Somber Hoverguards until they were blown from the sky by an Arc-Slogger. A land glut from the Affinity player slowed his recovery and lessened the pressure on Kuhman enough to let him win through Slog beatings and Pulse of the Forge, in spite of a series of misplays and inefficient mana usage.
 
-![](https://www.wizards.com/sideboard/images/gporl04/fm10_2.jpg)
+![](https://i.ormos.uk/95/15/9515a5aa6ce2fae85c2c93e5ea6b8686ca068be5e65ac6208f732800b56f612f.jpg)
 
 Figueroa: I kept my hand in game 1 because I didn't want to mulligan into a no-land hand, and then I literally didn't notice the Arcbound Ravager in my hand that I forgot to play until I passed the turn. What an awful game.
 

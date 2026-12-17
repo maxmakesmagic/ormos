@@ -96,7 +96,7 @@ When he sat down to draft at the 2-1 pod, this was the table that greeted him:
 
 That's pretty rough for table 11! And with that in mind, what better time to start your draft off with an absolute bomb? Sam's first pack was insanely deep, but I barely saw it all because he shot a Meloku the Clouded Mirror to his picks pile before he'd even seen the rest of the pack. And what a pack it was! The cards I saw included Befoul, Scuttling Death, Earthshaker, Kodama's Reach, Hearth Kami, Soratami Rainshaper, Kodama's Might, and possibly some other cards I didn't manage to see in the rush. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/draft2_gomersall2.jpg"></div><div><i>Hello, Meloku…</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8a/e4/8ae4f8d0063944aab4a183ef3f27133cbbc7a0a39e41cacd23b104ccc41b8d6c.jpg"></div><div><i>Hello, Meloku…</i></div></td></tr></tbody></table>
 
 Sam's next pack offered Kodama's Reach, Honden of Night's Reach, or Burr Grafter, and since Sam had come in looking to draft green it was down to just Reach and Burr Grafter, and Burr Grafter wasn't winning that one, particularly with a Meloku waiting to be accelerated out. After that Sam's deck settled strongly into green, with Moss Kami, Time of Need, Orochi Sustainer, and Serpent Skin, with only Callous Deceiver from a decidedly mediocre pack showing up to increase his blue count. 
 
@@ -163,7 +163,7 @@ During the build phase Sam tried several builds to see if he could play one or b
 
 After he was done building the deck and had turned in his decklist, I grabbed him for a few minutes to pick his brain on the draft and get his opinions on the format itself. For starters, I asked why he was so notorious as a drafter, and he responded that it had to be his love of cards that others just don't see in the same light. In particular he quickly pointed to Petalmane Baku. "I just *love* that card! I *really* love creatures with low casting costs, and I just never seem to get screwed when I have that guy in play. I know other people will play it, but they don't love it the way I do."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/draft2_gomersall.jpg"></div><div><i>Sam could probably build draft decks in his sleep. Wait, there's no 'probably' about it.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c6/c4/c6c496cce2374f1c90559b4cefa03727d5e0bb479704459dbd6f1d8d095e5423.jpg"></div><div><i>Sam could probably build draft decks in his sleep. Wait, there's no 'probably' about it.</i></div></td></tr></tbody></table>
 
 When I asked what his preferences were coming into the event, he said that his primary goal was to aim for green. In order, his preference was to go for black-green, blue-white, red-green, blue-green, and possibly black-white if the cards dictated. He also came in wanting to avoid red unless it was paired specifically with green, as he just doesn't feel the color normally pairs well with black, white, *or* blue once *Saviors* is in the mix. He also feels that white is less powerful with only one *Champions* pack. In addition to losing several cards, Sam feels the color suffers in the new format because he thinks soulshift is much more important with *Saviors*, and white just doesn't have the great early drops to make that work well. 
 

@@ -397,7 +397,7 @@ render_recovery:
   - Seething Song
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat04/qf1_1.jpg)
+![](https://i.ormos.uk/8f/60/8f6066f9b29b394ee24a8daa5fe34f275ddb8c10d4153fc94b0b5dd5237337e0.jpg)
 
 Tomohiro Yokosuka put together his Standard deck on Friday morning, simply throwing together a strategy that he thought would best handle Affinity. Apparently it worked well for Yokosuka, who has a Pro Tour Top 8 to his credit. Odds are he's happy with his first round pairing, since he's up against Kenji Tsumura's Affinity deck.
 
@@ -419,7 +419,7 @@ Yokosuka- 0 Tsumura- 2
 
 Yokosuka decided to draw first. Tsumura played a first turn Chromatic Sphere, then a Disciple, Frogmite and Welding Jar on turn two. Tsumura played a Skullclamp and tried to put it on his Frogmite, drawing a Purge out of Yokosuka. Naturally, Tsumura let it die, keeping the Welding Jar to protect the Skullclamp. A second Purge killed the Disciple, but Tsumura simply played another. Tsumura played another Frogmite and gave it the Skullclamp, then played one more Skullclamp. With only two lands Tsumura wasn't able to make the best of this situation by drawing cards off the Frogmite immediately, but he was certainly gaining a lot of momentum despite his lack of mana. The Frogmite attacked, and Yokosuka Oxidized the Skullclamp. Tsumura didn't sacrifice his Welding Jar, and instead put the other Clamp on it after the attack was over. Yokosuka cast Wrath of God, and Tsumura played Shrapnel Blast in response, sacrificing his Frogmite. He drew two cards in the process, and played a Somber Hoverguard on his turn via Chromatic Sphere. Tsumura had only three lands, and none of them produced blue mana.
 
-![](http://www.wizards.com/sideboard/images/jpnat04/qf1_2.jpg)
+![](https://i.ormos.uk/85/4d/854d8d7815888c99d363016096a3763296b2e2e237ad23366feb6193d99ad073.jpg)
 
 The Hoverguard took the Skullclamp, and when it attacked, Yokosuka had Wing Shards. Tsumura came right back with a Myr Enforcer, along with another Skullclamp. He had a second Welding Jar, and when Yokosuka attempted disruption via Naturalize he gladly sacrificed it. The Enforcer took both Skullclamps and attacked for six, while Tsumura had a Ravager out as well. Wrath of God cleared the board, but gave Tsumura plenty of cards in the process. He played a Hoverguard off a Sphere, followed by a Frogmite. Tsumura continued to bring out threats, and when Yokosuka tried to stay in the game with Pulse of the Fields, Tsumura cast Shrapnel Blast in response to advance to the Semifinals.
 

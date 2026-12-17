@@ -78,7 +78,7 @@ render_recovery:
   - Echoing Courage
   occurrences: 34
 ---
-![Want to have a staring contest?](https://www.wizards.com/sideboard/images/gpoak04/qf1_1.jpg "Want to have a staring contest?") Mike Turian is just coming off his top 8 in Amsterdam to his undefeated streak in the swiss portion of this Grand Prix. Needless to say he is happy at the great success he has had recently before his final Pro Tour coming up at PT San Diego.
+![Want to have a staring contest?](https://i.ormos.uk/f2/97/f2971f61145fb622bd29814462fda1789e0c37c6f749858ee8eaf13a42000bde.jpg "Want to have a staring contest?") Mike Turian is just coming off his top 8 in Amsterdam to his undefeated streak in the swiss portion of this Grand Prix. Needless to say he is happy at the great success he has had recently before his final Pro Tour coming up at PT San Diego.
 
 Mitchell Tamblyn has been out of Magic for awhile, but when he was 15, he was 5-0 at a Pro Tour and featured as the child prodigy. Mitchell said that taking time off of Magic was really good for him but he was glad to be back.
 
@@ -107,7 +107,7 @@ Mike Turian 1-0
 
 Game 2 started out slow again with cards like Steel Wall, Bottle Gnome, and Tel-Jilad Exile being the first cards to hit play. Mike played the first real aggressive cards - Nim Shambler and Juggernaut. Mitchell played out a not-so surprising Tangle Spider to attempt to block the Juggernaut, but he decided not to because of the Arcbound Hybrid Mike had just played. Mike had the ability to sacrifice it to his Nim shambler at any time to give his Juggernaut a little extra juice. Mitchell took the attack and went to 15 life.
 
-![Watch the match, judge, the match!](https://www.wizards.com/sideboard/images/gpoak04/qf1_2.jpg "Watch the match, judge, the match!")
+![Watch the match, judge, the match!](https://i.ormos.uk/9b/cd/9bcde3777e15be273215290dd3f9d2e0ee565727567a0b5e24aa743074d37a44.jpg "Watch the match, judge, the match!")
 
 The Juggernaut was destroyed by Creeping Mold, only to return with Mikes Moriok Scavanger. Mitchell tried to create a standstill by playing out Malachite Golem, but the Juggernaut cannot be stopped. It rolled on in, this time with Bonesplitter and being double blocked by the Malachite Golem and the Tangle Spider. Alas, the Juggernaut was defeated, but so was the golem.
 

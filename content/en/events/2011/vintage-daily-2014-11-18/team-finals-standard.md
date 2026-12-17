@@ -84,7 +84,7 @@ archive_source:
   sha256: cd9174bcf9e1500a1fce7969f4e4d7ad9efcf70dba5b36c3b540e5e70d743baa
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfmodern)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfmodern)
 
   
 [Fujimoto Tomoya  
@@ -109,7 +109,7 @@ While Kristoffer Jonassen of Team Norway waited for his opponent to arrive at th
 
 "5-1, then 3-1 in teams."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/team_ishida_jonassen.jpg)
+![](https://i.ormos.uk/52/ba/52ba3e9885ed3eba2b1404d2f8b964feb46811148a2e20da1796633fca022736.jpg)
 
 *Norway's Kristoffer Jonassen gets his Token Town deck going against Ryuichiro Ishida, the 2011 Japanese National Champion.* 
 
@@ -129,7 +129,7 @@ Playing a fifth land, Ishida cast [Garruk Relentless](https://web.archive.org/we
 
 "Top!" Ishida responded with a grin, pointing to his library.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/team_Jonassen.jpg)
+![](https://i.ormos.uk/37/4c/374cb9ddf01b3388dbab7edac426dd5d643d6729c4be381a40d54ddb245dae76.jpg)
 
 *Jonassen's dreams: shattered by a [Day of Judgment](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment).* 
 
@@ -157,7 +157,7 @@ Ishida sideboarded the following:
 
 Jonassen again consulted with his teammate on his opening hands, mulliganing three times before settling on four cards he only barely liked the look of. Somehow, he still managed to play lands all the way up to a turn-four [Hero of Bladehold](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold), watching impassively as Ishida [Rampant Growth](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)ed his way up to a [Gideon Jura](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura). Jonassen sent his team at [Gideon](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon) before casting a [Sword of Feast and Famine](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). Ishida cleared the way with a [Day of Judgment](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) and attacked with [Gideon](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon). Two turns later, he cast [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elesh+Norn%2C+Grand+Cenobite), causing Jonassen to burst out laughing as he gathered up his cards.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/team_ishida.jpg)
+![](https://i.ormos.uk/03/2c/032cf89e3ea7c490cdfcb2775bc0928f427ccf9be22c104038382f041dac61e0.jpg)
 
 *Ishida makes quick work of his opponent in the Team Final.* 
 

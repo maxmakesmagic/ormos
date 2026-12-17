@@ -91,7 +91,7 @@ At this point the judge came over and asked the two to write their names down on
 
 Osyp shook his head. "There could be less. We might kick Ravitz off."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm1_1.jpg"></div><div><i>The roommates battled in Round One.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/6e/59/6e59730addc61a48a8536972ac86b0d9285e7d0bb922bc96cdb7ae3d7370eea8.jpg"></div><div><i>The roommates battled in Round One.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -118,7 +118,7 @@ Eugene Harvey 1, Oscar Lebowitz of "7" Kings 0
 
 Osyp sided in two Rending Vines for the Jitte and a Traproot Kami for the green mirror.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/fm1_2.jpg"></div><div><i>Eugene puts on his best 'putting up with Osyp' face.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/17/2d/172d0cc1cdce21d47362581181cc1ff1b2a17bc21acb913aec73d14d34a45513.jpg"></div><div><i>Eugene puts on his best 'putting up with Osyp' face.</i></div></td></tr></tbody></table>
 
 "Exactly how I wanted to start my Pro Tour…playing against a friend, and he has a Jitte. Well, at least I've got a split." 
 

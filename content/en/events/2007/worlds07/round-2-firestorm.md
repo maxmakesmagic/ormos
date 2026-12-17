@@ -81,7 +81,7 @@ When Hron found a land compared to Nassif's Force of Will, he joked that they bo
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds07/r2_hron_nassif.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif and Mike Hron, both Pro Tour winners</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/81/96/81964c981fc81a0f2a06d7d3b8a9d98d0bc4ec2122ea707a8b2e8b4bd36eb1fa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Gabriel Nassif and Mike Hron, both Pro Tour winners</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A turn-one Lotus Bloom was soon joined by an array of charge lands from Nassif, while Hron had a Wall of Roots to accelerate out Siege-Gang Commander from his red-green big mana deck.
 

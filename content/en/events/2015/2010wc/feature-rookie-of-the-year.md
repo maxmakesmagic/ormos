@@ -62,7 +62,7 @@ Andrea Giarola is an 18-year-old student who hails from Milan, Italy. Citing his
 
 "I'd like to thank all of the players in Italy!" he said as he hoisted his trophy for the first time on the Sunday stage.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/giarola.jpg)  
+![](https://i.ormos.uk/cc/67/cc67dd9c0c4e76bd2fd420cf7b6939dbb5b12bf0be460fc3188a8612212682ca.jpg)  
 *Andrea Giarola of Italy is the 2010 Rookie of the Year!*
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101213000000/https://magic.wizards.com/node/340296)

@@ -79,7 +79,7 @@ render_recovery:
   - Slaughter Pact
   occurrences: 47
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds07/r3_mueller.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller shrugs and goes for it.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/8e/578eedc94478a5cd51ef046dc85a71eada6c54d685570af590b14370073f1798.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller shrugs and goes for it.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Kenji Tsumura is generally credited as being one of (if not *the*) best players in the game today. The former Player of the Year's accolades are plentiful, and he entered the third round of the 2007 World Championships undefeated. That said his opponent for the round, German player Andre Müller, is no slouch himself. He entered the matchup fresh off a finals finish at Pro Tour–Valencia with six match points himself.
 
@@ -97,7 +97,7 @@ Tsumura 1, Müller 0
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds07/r3_tsumura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura and his Elf back-up calmly take it home.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6d/20/6d20283f527d097bfc320a24aebbd31d0b668baf756fd6bb3ebd4d5de53ea511.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura and his Elf back-up calmly take it home.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Andre quickly kept his opening hand for Game 2 and led with Karplusan Forest into Search for Tomorrows suspended. Kenji played Gilt-Leaf Palace but opted to leave it tapped, and on his second turn Andre ran out a Tarmogoyf despite no cards being in either player's graveyard. Tsumura quickly changed that with a Thoughtseize for his turn-two play, opting to take a Fertile Ground from the German's hand. While certainly a powerful choice to remove as an option for his opponent, "enchantment" is one of the harder card types to get into the graveyard and it was surely going to be relevant throughout the course of the game.
 

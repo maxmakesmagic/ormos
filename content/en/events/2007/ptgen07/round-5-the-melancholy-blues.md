@@ -73,7 +73,7 @@ Jon Sonne and Osyp Lebedowicz were teammates on TOGIT and its variations for yea
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptgen07/R5_Sonne_Osyp.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Osyp Lebedowicz and Jon Sonne battle for the 5-0 record.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/20/b6/20b69cdfedc8d6f756a3fd53777637beaf11a20a0e898f91de493e8b2f9fda78.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Osyp Lebedowicz and Jon Sonne battle for the 5-0 record.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sonne opened the match action with a turn-two suspended Errant Ephemeron, while Osyp cast Prismatic Lens and then Mana Skimmer. The Skimmer attacked on turn four to put Sonne's lone red source of mana on lock. Osyp followed this with Skulking Knight and Pit Keeper, and then smashed a face-down Brine Elemental with Orcish Cannonade, taking easy control of the game. 
 

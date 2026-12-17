@@ -84,7 +84,7 @@ The boys were excited to have their father playing the game with them. It was a 
 
 The learning curve was steep, but soon the Kaechs were fully immersed in the game and it was time for the next step. That next step was Grand Prix Vancouver in January, where Stone made Day 2 and they stuck around for the finals, watching as Hayne took down Peter Sundholm to win his third Grand Prix in six months.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpvan14/f_hayne_sundholm.jpg)
+![](https://i.ormos.uk/fb/98/fb9889c9d53e19ae52490e43eb3033ae7ffbbde827aed8a1a129175689b63292.jpg)
 
 *The Kaechs were at Grand Prix Vancouver in January to witness Hayne win his third Grand Prix title in six months.* 
 

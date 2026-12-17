@@ -53,7 +53,7 @@ archive_source:
   sha256: b8db88a3ab9dd74315b618d788bb61746616259806783151492bdda516db03f2
 render_recovery: []
 ---
-The Team Pro Tour has a unique way of unearthing the dinosaurs of the Magic game. Players routinely retire from the game only to get dragged back in by their friends, and it's no different among the pro ranks. We thought it would be interesting to take a look at all the players that hopped in the wayback machine and showed up here in Seattle to once again sling spells with their friends (and don't be afraid to Google some of these names if you haven't heard of them recently, many of them have been gone for some time). ![Something Cool](https://www.wizards.com/sideboard/images/ptsea04/feat1_1.jpg "Something Cool")
+The Team Pro Tour has a unique way of unearthing the dinosaurs of the Magic game. Players routinely retire from the game only to get dragged back in by their friends, and it's no different among the pro ranks. We thought it would be interesting to take a look at all the players that hopped in the wayback machine and showed up here in Seattle to once again sling spells with their friends (and don't be afraid to Google some of these names if you haven't heard of them recently, many of them have been gone for some time). ![Something Cool](https://i.ormos.uk/34/f5/34f514b521abfeda173a66851d0beb369f922c0cb3b6c9fab2e5d594a2708bd5.jpg "Something Cool")
 
 **Tommi Hovi (Something Cool)**  
  The first man ever to win multiple Pro Tours dropped away from the game for years, Tommi entered the army for a bit and came back this weekend to play with Swedish powerhouse Mattias Jorstedt and Frecnhman Raphael Levy. If this team has put in the work to return Hovi to his former skill level, they could be one to watch over the weekend.
@@ -67,7 +67,7 @@ The Team Pro Tour has a unique way of unearthing the dinosaurs of the Magic game
 **Gary Wise, Andrew Cuneo (Cosmic Tones for Mental Theo)**  
  Gary and Eugene Harvey both made the final day at the last Team Pro Tour as part of Zabuton Nemonaut, with the now-retired Mike Turian comprising their third. Eugene has been a consistent part of the Pro Tour for years (in spite of his inability to catch a flight that actually left the ground to attend this year's U.S. Nationals). However, Wise is preparing to retire from the game permanently and Cuneo (who has two Team PT Top 4s to his name as part of the original Car Acrobatic Team) routinely floats in and out of the game, and is considered one of the best Magic players in the world who doesn't play much Magic.
 
-![The Max Fischer Players](https://www.wizards.com/sideboard/images/ptsea04/feat1_2.jpg "The Max Fischer Players")
+![The Max Fischer Players](https://i.ormos.uk/1c/3b/1c3b6ff57cc8af15e0e5885c5cc917b2deab532cb4c5f018d8fababe9d7004ce.jpg "The Max Fischer Players")
 
 **Chris Pikula(The Max Fischer Players)**  
  The Meddling Mage qualified with the youthful Josh Ravitz while dragging another dinosaur with him -- Igor Frayman. When I talked to Ravitz earlier in the week, he said that his teammates had done a lot of work on the Sealed Deck format (Day One), but that their preparation was probably a little weak should they make Day Two.

@@ -88,7 +88,7 @@ Stead 1 - Zoz 0
 
 Ben's hand for game 2 was four lands, a Silver Knight, Exalted Angel, and big Pris (Pristine Angel). A turn 2 Knight plus turn 3 morph created a nice clock for Zoz, putting Stead on the defensive. Unfortunately for Ben, Bill's whole deck is designed to play defense, so his creatures looked to have a lifespan of about two turns. The Angel was unmorphed at the end of Bill's turn 4 as Zoz drew a Rewind on his turn, giving him two counters against Stead's possible removal.
 
-![](http://www.wizards.com/sideboard/images/usnat04/sf2_2.jpg)
+![](https://i.ormos.uk/84/f9/84f96891c76c0ef4d3f20a8a01eb61fd0ea86efcabb5d787faee6bf3682eb1fc.jpg)
 
 Stead hardcast Renewed Faith during Zoz's next attack and then cast Wing Shards. Zoz Leaked a copy of it, losing a Knight, but keeping his Angel in the game, and dropping Stead to eleven. Another unanswered attack from the Angel dropped Bill to seven and sent Ben's life to a soaring thirty-two. Decree of Justice for two Angels from Bill was countered, and the next Angel swing dropped Bill to three. An Akroma's Vengeance from Bill finally resolved, as he let out a long breath of air, pleased that he could live another turn. Bill then simply nodded as Zoz cast Pristine Angel, and then got himself back in the game through casting Pulse of the Fields twice, bringing his life back up to eleven.
 
@@ -112,6 +112,6 @@ The Angel unmorphed and it followed the Knight entered the red zone, dropping St
 
 Stead cast Akroma's Vengeance, even though Zoz had lands open for Mana Leak, and pumped the fist when it resolved. Ben wasn't done though, as he promptly drew and played yet another Silver Knight. With one card in hand to Bill's five, Zoz really needed to finish Bill soon or he would soon be out of the game. With that in mind, he cast his last card, Pristine Angel, and hoped that it would hold up.
 
-![Ben Zoz](http://www.wizards.com/sideboard/images/usnat04/sf2_3.jpg "Ben Zoz")
+![Ben Zoz](https://i.ormos.uk/78/1e/781ec870757dca098cf9b223aa350493faf73adf1f0ca7b736966a03dfc4a8af.jpg "Ben Zoz")
 
 Stead did not have a Wrath or Vengeance, but he did cast an Eternal Dragon. Zoz drew his cards and attacked with Pristine Angel. Before blockers were declared, he cast Thirst for Knowledge, effectively making his Angel unblockable. Stead cycled a Renewed Faith with damage on the stack, dropping himself to one life, but staying alive for at least one more draw step. He again passed the turn, but this time cycled a Decree of Justice before blockers were declared, creating five blockers, and taking no damage. When Zoz saw that both his creatures would die, he said, "Alright, that's game," conceding the game from thirty-one life because he knew that he could no longer make it through Stead's defenses before Bill completely took over the game.

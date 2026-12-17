@@ -74,7 +74,7 @@ As the third format of Worlds, Modern was apt to be the one that many teams did 
 
 Not according to Vincent Lemoine from Belgium. Having tested with Frank Karsten and Marijn Lybaert for the event, he was convinced that this was the format that warranted the bulk of his time. "The third day of Worlds is often tested less by some teams, but I think that is a mistake. People know less about Modern, and if we've tested it more, that is worth more than being ahead in another format."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/testing_lemoine.jpg)
+![](https://i.ormos.uk/f0/3d/f03d08658d88751029754db7242bdedda61ef67165a988cc6e28d517236aefc4.jpg)
 
 *Vincent Lemoine, like the other Belgium players he tested with, felt that Modern was the most important format to work on.*
 
@@ -92,7 +92,7 @@ Networking is certainly a big part of getting to a great list. There's nothing l
 
 For a deck designer like Gerry Thompson, Modern was a tough one to test. While he plays quite a bit of Standard in tournaments, Modern has not been something he's had as much real life practice with, and with a new job eating into his time, he had not played as much online as he might have in the past. That said, being on Patrick Chapin's mailing list is a good way to get a leg up. With the likes of Michael Jacob working with him as well, this think tank is always one to watch for new innovations. Chapin in particular seemed very happy with the deck he had for the final six Swiss rounds of Worlds, so perhaps all that thinking paid off.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/testing_gerryt.jpg)
+![](https://i.ormos.uk/73/28/7328795efdcd48e7365d1fd595700e5dc62eff9a0c3c79cfacd91c0268a01865.jpg)
 
 *Gerry Thompson's Modern experience is low. However, he's got a great list of contacts to network with on finding a good deck for the format.*
 
@@ -100,6 +100,6 @@ For a deck designer like Gerry Thompson, Modern was a tough one to test. While h
 
 Finally, we have Reid Duke. The MOCS competitor is currently leading in that tournament, but not performing so well in Worlds itself. "I'm using Worlds as a testing ground for the deck I'm going to play in the MOCS", the New Yorker mused at the start of the day. With a smile he pointed out that there are few places that testing is as effective as against some of the best players in the world. There not having been a great many events with Modern in its current guise meant that some of the normal spots to learn about the intricacies of a format weren't there yet. While it's unlikely that Reid will be getting feature matches in Worlds, if his last minute testing pans out, he could easily be featured on the Sunday finals of MOCS, following a good run tonight in the last four rounds there.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/testing_duke.jpg)
+![](https://i.ormos.uk/87/5f/875f6b37ad86c1919a1bc02710d7d27b9dcf7cc5bed027a4ec9fa6a16f456a93.jpg)
 
 *Then there's Reid Duke, who is using Modern at Worlds to prepare for the last four rounds of the *Magic* Online Championship!*

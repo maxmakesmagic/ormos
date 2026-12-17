@@ -80,7 +80,7 @@ The very first time I met Sheldon Menery, I was convinced that he was the most t
 
 Getting to know him a little better my years doing coverage, I realized that everything I thought about him when I first met him was true. He *does* have a sense of gruffness to him. He *doesn't* brook any nonsense. He *is* terrifying...if you're on the wrong side of him. But there were other things as well. He is a man who deeply values and respects those who *earn* it. If you want to improve and care about what you're doing, Menery wants the same, and gushes with the desire to help. He enjoys the fine things in life, and a desire to keep things that way is why he is the way he is. He doesn't want to see the things he cares about destroyed, abused, or neglected. *That* is what has made him such a good Sheriff.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/judges_3.jpg)
+![](https://i.ormos.uk/22/a4/22a43b62bbe7841e8cbd160a3cdfe6f48c4983e1bcb90607d928f0a491d038d6.jpg)
 
 *People know to check themselves when "The Sheriff" is running the show.*
 
@@ -120,7 +120,7 @@ This tough love that he has shown has made a tremendous impact on those around h
 
 "Even though he's a high-level judge, I view him as a friend. He comes around and talks with the players, jokes with them. He goes out of his way to make sure you know that he's just one of the guys, really laid back. He can come over and make a ruling against you, which he's done to me before, but you never feel like it was something personal or that he were just there to make a ruling and fade back. Five minutes later, you can be talking and joking with him about things."
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/judges_2.jpg)
+![](https://i.ormos.uk/cf/2b/cf2ba9c78df1a4c7c6e24481511bc9d6b779aa7f220800e520d3e4873c73828b.jpg)
 
 *Players from the Pro Tour will miss you, Sheldon. Thanks for everything!*
 

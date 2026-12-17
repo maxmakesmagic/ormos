@@ -72,7 +72,7 @@ Pikula has been around professional *Magic* since the beginning. He competed at 
 
 Success came quickly to Pikula, who posted back-to-back Top 8 appearances at Pro Tours Atlanta Dallas late in 1996, follow by another Top 8 two years later at Worlds in Seattle. While he was reaching the top of mountain with regularity — two Grand Prix Top 8s followed in 1999 — the summit eluded him. That changed with the 2000 Invitational in Kuala Lumpur, when he knocked off Johnny *Magic* himself, Jon Finkel, to claim the title. With the title came the spoils, and Pikula was given the opportunity to design a *Magic* card that has endured ever since—[Meddling Mage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26591)—even though he admitted then he didn’t think it would end up being very good.
 
-**![](http://www.wizards.com/sideboard/images/MI00/988.jpg)**  
+**![](https://i.ormos.uk/54/f3/54f30c5a2afc795607cd87c3d7dd3ce454526cd8168b11d8d91b7bad8d1c2fca.jpg)**  
 *Pikula and his Mage. He was wrong about just how good [Meddling Mage](https://web.archive.org/web/20160131000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=26591)—which has endured through the years — would be.*
 
 That was the high point for Pikula. He attended a few more Invitationals in the following years but family and work slowly pushed him out of the professional scene, a development he lamented in a 2002 interview with Wizards of the Coast reporter Toby Wachter.

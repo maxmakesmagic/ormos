@@ -78,7 +78,7 @@ render_recovery:
   - Auratouched Mage
   occurrences: 43
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/fm15_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Maurice Palijama keeps his cards where he can see 'em</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/61/ca/61cae1e8202f04df518445dd8e0abf35f582c4291e1caf347c8834ba7d5cbb39.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Maurice Palijama keeps his cards where he can see 'em</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Maurice hails from Groningen, a town in the north of the Netherlands. He is playing for his first GP top 8. Hans Joachim (aka HaJo) was a pro tour regular with a PT top 8 back in the days. The last couple years this German took a break for Magic and devoted himself to the Versus System game. But he got back on the Magic scene again lately. An understandable move, and not only because Magic is just a lot more fun to play. HaJo drafted a Boros deck, while Maurice brings a Golgari/Selesnya deck to the table.
 
@@ -96,7 +96,7 @@ Maurice 1 - HaJo 0
 
 No mulligans this time. Maurice stalled on two lands and a Signet for a while, unable to cast anything. HaJo made a Molten Sentry, but the die roll was not in his favor. Instead of getting a hasty 5/2 against his mana screwed opponent, he got a useless Wall. Maurice's deck then decided to give him some lands, enabling him to power out Golgari Rotwurm. HaJo quickly destroyed the Rotwurm with a Fiery Conclusion, sacrificing his unfortunate Wall. The German then made an Ordruun Commando and started to hit for 4. Maurice only played Lurking Informant and Thoughtpicker Witch. Surprising. I expected more impressive cards, now that he was up to 5 lands.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gphass06/fm15_2.jpg"></div><div><i>Hans Joachim Hoeh still knows how to play Magic</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/1d/b51d17d1bee91e9f5d405b6f19d7d6fa70af593b171b43e379ca229e84f18bbc.jpg"></div><div><i>Hans Joachim Hoeh still knows how to play Magic</i></div></td></tr></tbody></table>
 
 HaJo's deck surely did not fail to impress though, with … drumroll … an Instill Furor on the Informant. Next up was Viashino Fangtail, which was killed by Last Gasp right away. Maurice then cast a Watchwolf and used Seed Spark took care of the terrifying Instill Furor. Yawn. Okay, so what was going on? HaJo (at 17 life) had an Ordruun Commando that had hit Maurice to 12, while Maurice's board was much better; Lurking Informant, Thoughtpicker Witch, Watchwolf, and a couple tokens. 
 

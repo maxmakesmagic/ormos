@@ -172,7 +172,7 @@ A lot of cool games took place over the weekend. I could tell you about breathta
 
 *   [![Thing in the Ice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thing+in+the+Ice)](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice)
 *   [![Dispel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispel)](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel)
-*   [![Negate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+*   [![Negate](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 In the last round of the Swiss, 2016 Magic Online Champion Niels Noorlander went for a bizarre play to secure his Top 8 berth: He countered his own spells…twice! He was looking for a way to transform [Thing in the Ice](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice)—a powerful sideboard card in his Blue-Red Control deck—and he saw that he transform them by Dispelling his own [Negate](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate), then Dispelling his [Dispel](https://web.archive.org/web/20170521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dispel). A little weird, but the 7/8 Horrors won him the deciding game!
 

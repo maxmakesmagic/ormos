@@ -85,7 +85,7 @@ The banter was light as the players discussed draft strategies and previous matc
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round3_Gomersall.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall makes his move.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fa/1e/fa1e58eb9536d60c40e8185e7109736a749872dcb5d6662dca87b0f71a586562.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sam Gomersall makes his move.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sam, on the play, kept his opener, as did Ruel. Antoine had the first moves of the game, a second-turn suspended Errant Ephemeron into a third-turn Drifter *il-*Dal and suspended Duskrider Peregrine. Sam wasn't resting on his laurels through this, as he came back with Opaline Sliver and Venser's Sliver. Two Calciform Pools from Sam prompted Antoine to ask if Sam was packing an Akroma. Sam smiled ever so slightly, than played out a Castle Raptors to block the incipient suspended creatures. Raptors kept the fliers home, but Antoine wasn't done playing beaters. Double Knight of the Holy Nimbus were summoned, to which Gomersall replied with double Flickering Spirit. Back and forth the creatures attacked, both players very interested in finishing the game as quickly as possible. A potentially backbreaking Riftwing Cloudskate on Castle Raptors from Antoine was foiled by Sam's Momentary Blink. 
 
@@ -96,7 +96,7 @@ Gomersall 1 Ruel 0
 Antoine: "I've seen that whoever has been playing first often gets the win."  
  Sam: "I've found that be true as well."
 
-![](http://www.wizards.com/sideboard/images/ptkob06/EternalDragon.jpg)
+![](https://i.ormos.uk/e6/29/e6299596a2bff14d60692960b76cbd473a6f4f8a65c628ffe47ddf74ac8489e6.jpg)
 
 During their sideboarding, both players lamented not being able to play their promo card, succinctly identifying the potency of adding an Eternal Dragon into their decks.
 
@@ -117,7 +117,7 @@ Gomersall 1
 Antoine: "If only you were able to play first that game."  
  Sam: "True."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round3_Ruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel is all smiles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/7d/32/7d3293c1183a9da8197f0981010181645370c04d7b2067a7a8726b0fffc8b580.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Antoine Ruel is all smiles.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sam was forced to mulligan his opener but kept his next six: an Opaline Sliver and five lands. Antoine had the first play of the game, an Amrou Scout. This rebel searcher was one of the most powerful cards Antoine could play in the blue-white mirror. Antoine, concerned with the split second of Wipe Away, began to main-phase his rebel searching. Meanwhile, Sam's draw had improved considerably as he added Watcher Sliver, Castle Raptors, and Weathered Bodyguards to his side of the table; excellent defense against Antoine's steadily increasing army. Finally, after putting into play Zealot *il-*Vec, Outrider *en*-Kor, and double Nimbus Knights, Antoine sent his creatures rushing in. Sam made his blocks and double-blocks appropriately, leaving Weathered Bodyguard to absorb the unblocked Zealot and Outrider. Unfortunately for Sam, Antoine had the +2/+0 half of Fortify which, after damage, had completely wiped Sam's board clean. Sam couldn't come back from losing every single creature and conceded to his opponent.  
  Antoine Ruel defeats Sam Gomersall 2-1.

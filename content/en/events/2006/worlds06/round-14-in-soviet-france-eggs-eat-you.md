@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R14_Chan_Rispal.jpg"><br><i>Tiago Chan and Jonathan Rispal growl at each other across the red zone.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2c/b9/2cb96e21649322811aa40365780872d5c8eec690115fcbc44b1135c514b5469a.jpg"><br><i>Tiago Chan and Jonathan Rispal growl at each other across the red zone.</i></td></tr></tbody></table>
 
 Both players were coming into this round on X-2. The talk was Jonathan's apparently insane deck, a Second Sunrise combination deck created by his fellow team member Sylvain Lauriol. Randy Buehler has been watching the deck in action and called it "probably the best deck in the format," and it was up to Jonathan to prove that claim this round.
 
@@ -373,7 +373,7 @@ Tiago brought in his anti-combo measures in the form of 4 Pyrostatic Pillar and 
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R14_Chan.jpg"><br><i>Tiago plays dummy while Rispal breaks some eggs.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b9/4b/b94bbfd4c55c0f59dd939bd1379af420e5444b37593b5b470ba2bbdcc9ac6b37.jpg"><br><i>Tiago plays dummy while Rispal breaks some eggs.</i></td></tr></tbody></table>
 
 Tiago seemed slightly miffed to have been out cold in Game 1. The Top 8 hopeful didn't like his creatures being marginalized by the combo deck. "This is my fifth feature match in this tournament," Tiago told Jonathan, "but it is the only one where I am just featured because I am your dummy!" And yes, hope was low for the aggro player. His deck could only try to be faster than the combo deck, but the average kill turn of the Boros deck is significantly lower than that of a combo deck, especially since Jonathan again had turn one Lotus Bloom against Tiago's Savannah Lions.
 
@@ -391,7 +391,7 @@ Tiago Chan 1 - 1 Jonathan Rispal
 
 Tiago did not expect that win, having already resigned himself to his self-proclaimed role as Jonathan's dummy. He brought back in two Lava Dart, taking out two Silver Knights in the process in the hope of burning Jonathan out.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds06/R14_Rispal.jpg"><br><i>Welcome to my lair, Mr. Chan…</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/56/c8/56c8510bd876607c8636f1478a3d9b29e1eef201abfbe54759bae6808bf68b81.jpg"><br><i>Welcome to my lair, Mr. Chan…</i></td></tr></tbody></table>
 
 Tiago's initial hand contained land, two Savannah Lions, and two Molten Rain. After some thought, he decided to keep, but Jonathan spoiled his hopes by making his third first-turn Lotus Bloom in a row, followed by Pyrite Spellbomb. Instead of killing the Lions Tiago made, Jonathan decided to draw with the Spellbomb, and put down an Egg and Chromatic Sphere - but he didn't have the mana for both. As Tiago was about to take his turn, Jonathan noticed and returned the Sphere to his hand with an apology. Tiago let it slide, and so did the judge right behind him.
 

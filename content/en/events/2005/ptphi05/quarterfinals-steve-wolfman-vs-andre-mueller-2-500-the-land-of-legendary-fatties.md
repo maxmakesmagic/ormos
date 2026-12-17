@@ -298,7 +298,7 @@ render_recovery:
 
 "My opponent is trying to make it easier on all of you -- he's only running two Sensei's Divining Tops," said Steve Wolfman, commenting about how long each of the untimed quarterfinals might take and the toll it would wreak on the writing and judging staff. This happened while we were still waiting for Mueller to show up in the Feature Match area, since Andre needed to track down a couple of cards to make sure his sleeveless deck was unmarked.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/qf4_1.jpg"><br><i>The affable Mueller entertained the table.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4f/eb/4feb7451bfd026ab95b720b565ba0b964f9ad85d140947f13d4f16802fd1a729.jpg"><br><i>The affable Mueller entertained the table.</i></td></tr></tbody></table>
 
 Wolfman told Mueller that because he was a little late getting to the table he had received a game loss. Mueller's eyebrows shot up briefly before he just laughed it off. 
 
@@ -324,7 +324,7 @@ Both players kept their hands, Mueller starting the action with a turn-two Umeza
 
 He put the Hokori back on top, cast Kitsune Blademaster and passed the turn. On Wolfman's turn he played Time of Need for Yosei and then cast a Jitte of his own, clearing the board of Toshiro's Pointy Sticks. With Wolfman tapped out, Mueller took the opportunity to cast Hokori, giving him four power of beats on the board and a one land advantage.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/qf4_wolfman.jpg"><br><i>Wolfman fell in a deep hole early in the match.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/44/ac4431d1cec3863443346a74cfc558a3e4e2063968639002182a10c122717977.jpg"><br><i>Wolfman fell in a deep hole early in the match.</i></td></tr></tbody></table>
 
 Two untap steps later, a previously cast Genju of the Cedars came online for the Wolf, effectively shutting down Mueller's attack steps until the German decided Hokori was expendable. Kitsune Blademaster got in there for two in the meantime, as Wolfman decided not tapping out under the legged Winter Orb was worth taking the two damage. 
 
@@ -342,7 +342,7 @@ Between games, Mueller entertained us with his ability to recite some flavor tex
 
 "You know what's more fun and more profitable than winning Prereleases?" interjected as Mueller segued this way and that. "Playing in Type One tournaments. I look forward to at least bettering wherever I end up here when I play in Rochester in June.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptphi05/qf4_mueller.jpg"><br><i>Mueller was up a quick two games.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f7/2a/f72adb4581bf5b692cee976388ab6dd2c91ad2bad2475bd2fe79b7d692a6f190.jpg"><br><i>Mueller was up a quick two games.</i></td></tr></tbody></table>
 
 "Type One is crazy in Europe as well. Have you seen that Paris tournament that Wizards is giving next weekend? The prizes are ridiculous!"
 

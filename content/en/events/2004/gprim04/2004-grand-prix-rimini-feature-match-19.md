@@ -81,7 +81,7 @@ render_recovery:
   - Atog
   occurrences: 40
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm9_1.jpg) Both players have one loss and Blech tried to talk Ruel into a draw but the Frenchman declined as he would still make day two if he lost which doesn't seem to be the case of the German. Ruel is running mono green Tooth and Nail and Blech is with Affinity.
+![](https://i.ormos.uk/ab/64/ab64a918913c5a8d2132bf941cbd79541d6418cdb5fbad53b99f0eca70228f8f.jpg) Both players have one loss and Blech tried to talk Ruel into a draw but the Frenchman declined as he would still make day two if he lost which doesn't seem to be the case of the German. Ruel is running mono green Tooth and Nail and Blech is with Affinity.
 
 Blech (to me): "He's a bad man" (talking bout Ruel's refusal).  
  Me: "I would have done the same heh, sorry mbrah".
@@ -108,7 +108,7 @@ Antoine Ruel 1 - 1 Reinhard Blech
 Blech: "Draw?"  
  Ruel: "No."
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm9_2.jpg)
+![](https://i.ormos.uk/24/a3/24a39d89fc727728e21cbf67793a6879af7d73a49f11dfb24da6c6ea440e7a6f.jpg)
 
 Both player kept their opening seven for the deciding game, and Antoine opened with Forest, Blinkmoth Nexus and Scrying for Cloudpost, while Blech had a Nexus and a Vial followed by a turn two Frogmite along with another Vial but Ruel was able to slow him down as he had a Shaman for Blech's Great Furnace on his third turn. The German had no third land and flashed to me his double Thoughtcast, double Plating, Hoverguard hand in disgust. Ruel had a turn four Oblivion Stone and got rid of the German's board (two Vials and an Atog) on turn five. He followed up with two Witness on the following turn, and had double Shaman when Blech finally drew a third land to cast his Ravager.
 

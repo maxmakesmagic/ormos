@@ -88,7 +88,7 @@ render_recovery:
   - Echoing Ruin
   occurrences: 68
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r9fm2_1.jpg) As Jelger Wiegersma and Diego Ostrovich sauntered toward the feature match area they turned many a head. They were decked out in white and green kimonos from Diego's hotel. Jelger greeted his opponent and asked, "You like my Kimono?"
+![](https://i.ormos.uk/e0/c2/e0c2e285f969d3e00cd0758c02c0720c761f9f10b2f9ca20fdd540e881012cd0.jpg) As Jelger Wiegersma and Diego Ostrovich sauntered toward the feature match area they turned many a head. They were decked out in white and green kimonos from Diego's hotel. Jelger greeted his opponent and asked, "You like my Kimono?"
 
 "It is very nice."
 
@@ -150,7 +150,7 @@ He deliberated the correct play on his next turn. He could cast a Talisman and d
 
 He chose the latter play. Jelger had another Skullclamp waiting in the wings and put it on his Enforcer. He attacked with everyone and dropped Kuroda to one.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r9fm2_2.jpg)
+![](https://i.ormos.uk/da/bc/dabc569c65a38da2d2274edbd078ffc280f334fc27fe5ea8b9bed0797f1b5c52.jpg)
 
 Even if he drew a Furnace Dragon this turn, Kuroda would need his Talisman to power it out and he would die in the process. He shook his head and extended the hand in defeat. 
 

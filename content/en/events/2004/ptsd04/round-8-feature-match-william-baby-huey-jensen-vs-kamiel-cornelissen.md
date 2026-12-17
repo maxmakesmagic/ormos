@@ -391,7 +391,7 @@ render_recovery:
 ---
 * * *
 
-![William Jensen](http://wizards.com/sideboard/images/ptsd04/fm7_1.jpg)
+![William Jensen](https://i.ormos.uk/18/ae/18ae2096ff095e479b856335784c8f2a82fb290eb3594f339caf43818890bf9d.jpg)
 
 Both of these accomplished players were in dire straits as Day 2 began in San Diego. Each had only four wins against three losses, and Cornelissen postulated that neither could afford a single loss today if they were to make Top 8. On top of that, both had lost the first round with these specific draft decks (last night), so neither was feeling confident--or particularly awake--as the opening bell sounded this morning.
 
@@ -419,7 +419,7 @@ Jensen 1 - Cornelissen 1
 
 ### Game 3
 
-![Kamiel Cornelissen](http://wizards.com/sideboard/images/ptams04/cornelissen.jpg)
+![Kamiel Cornelissen](https://i.ormos.uk/40/e3/40e3e4673c76256a01bfcbcc5c50939c8200109c05f776c05256abf57ceceea8.jpg)
 
 The action began in Game 3 with Cornelissen attacking with his Tel-Jilad Wolf into Jensen's Tel-Jilad Exile. Jensen knew Kamiel wasn't bluffing--he had seen plenty of tricks to this point--and had to decide if losing his Troll was worth having Kamiel not be able to play another creature this turn. He decided he rather have access to regeneration later, took the 2, and Kamiel played out Glissa Sunseeker--bad news for Jensen's Leonin Scimitar.
 

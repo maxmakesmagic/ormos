@@ -90,7 +90,7 @@ Sure enough, Sjöblom launched into his combo on the next turn. [Rite of Flame](
 
 [Peer Through Depths](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Peer+Through+Depths) x2, [Rite of Flame](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame) x2, [Manamorphose](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) x2, [Ideas Unbound](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ideas+Unbound) x2, [Lightning Bolt](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) x2, [Grapeshot](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) x8, [Remand](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand) the original [Grapeshot](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) back to hand, [Grapeshot](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) x10
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/qf1_nakajima.jpg)
+![](https://i.ormos.uk/fd/07/fd07472edeb28afc5be8ce1e01aa3925bb849c80989e72721176218ced1e9b1e.jpg)
 
 *That is a lot of [Grapeshot](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot)s.*
 
@@ -112,7 +112,7 @@ A second [Atog](https://web.archive.org/web/20110904000000/https://gatherer.wiza
 
 That sequence of plays meant that Nakajima had to feed both the [Ornithopter](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) and [Springleaf Drum](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springleaf+Drum) to his [Atog](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog) in order to keep his hungry red creature alive, but as Sjöblom could only follow up with a [Gitaxian Probe](https://web.archive.org/web/20110904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) to draw another two cards, it seemed that Nakajima might get an unexpected second chance.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptphi11/qf1_sjoblom.jpg)
+![](https://i.ormos.uk/61/04/6104c65a17b2f9273451f400c2920a65cfe0db6a0f22eb2a5aee00cff3b8b138.jpg)
 
 *cap="Sjöblom's deck falls just short, and Nakajima makes good use of the stumble.*
 

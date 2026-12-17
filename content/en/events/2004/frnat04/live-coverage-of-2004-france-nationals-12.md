@@ -90,7 +90,7 @@ render_recovery:
   - Tel-Jilad Outrider
   occurrences: 45
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/fm9_1.jpg) Coming into the round, Farid is on 7-1 and Mathias is two points back at 6-1-1. Although not well-known outside France Mathias has been to a handful of Pro Tours with his best finish being 35th.
+![](https://i.ormos.uk/cb/a4/cba498963b231919ac2926c8710bbdf5f8bb47c3ccf6047dd48e97ea13cba067.jpg) Coming into the round, Farid is on 7-1 and Mathias is two points back at 6-1-1. Although not well-known outside France Mathias has been to a handful of Pro Tours with his best finish being 35th.
 
 ### Game 1
 

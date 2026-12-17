@@ -80,7 +80,7 @@ render_recovery:
   - Sundering Titan
   occurrences: 26
 ---
-![Dave Humpherys](http://www.wizards.com/sideboard/images/usnat04/fm6_1.jpg "Dave Humpherys") If a major theme of this tournament is the emergence of the new generation of American Magic players, this match is a great example of the old guard against the new. Mitch Tamblyn has been on a roll lately, coming in the Top 16 of Pro Tour San Diego, and Top 8 at Grand Prix Oakland. His opponent, Dave Humpherys, needs no introduction. Worlds, Pro Tours, Team Pro Tours, Grand Prix tournaments- you name it, he's put up top finishes there. He has yet to be on a National team however, and is looking to change that this weekend. Both players came into this round with perfect 5-0 records, and are on their way to securing a seat for Sunday.
+![Dave Humpherys](https://i.ormos.uk/d8/81/d881b1fb84b913111458f77653d9e2f14bcca97213d51e18d5cee8d742b378a4.jpg "Dave Humpherys") If a major theme of this tournament is the emergence of the new generation of American Magic players, this match is a great example of the old guard against the new. Mitch Tamblyn has been on a roll lately, coming in the Top 16 of Pro Tour San Diego, and Top 8 at Grand Prix Oakland. His opponent, Dave Humpherys, needs no introduction. Worlds, Pro Tours, Team Pro Tours, Grand Prix tournaments- you name it, he's put up top finishes there. He has yet to be on a National team however, and is looking to change that this weekend. Both players came into this round with perfect 5-0 records, and are on their way to securing a seat for Sunday.
 
 ### Game 1
 
@@ -90,7 +90,7 @@ Tamblyn- 0 Humpherys- 1
 
 ### Game 2
 
-![Mitch Tamblyn](http://www.wizards.com/sideboard/images/usnat04/fm6_2.jpg "Mitch Tamblyn")
+![Mitch Tamblyn](https://i.ormos.uk/d8/11/d81144c02ff8fb04a40e3a0bc094871f70f93a5677a520d06fbb67ad65d96b07.jpg "Mitch Tamblyn")
 
 Tamblyn played Lightning Greaves, and once more Humpherys had a second turn Engineer. Suntouched Myr gave Tamblyn a 2/2 body, and it attacked right away thanks to the Greaves. Echoing Ruin destroyed the equipment, and Humpherys played Grafted Wargear. Tamblyn played Razor Golem, and attacked for two with the Myr. Humpherys played Auriok Siege Sled, and made it into an absolute monster thanks to the Wargear. All Tamblyn could do was play Silver Myr along with Leonin Squire, and end his turn. The Myr and Golem were forced to jump in front of the Sled and die, and Humpherys added a Goblin Brawler to his side. Tamblyn summoned Leonin Battlemage, and the Myr was next to die to the Sled. Talon of Pain made things look even better for Humpherys, and Tamblyn's Squire got through for three. Icy Manipulator followed, and now Tamblyn had a much needed answer to Humpherys' Sled. The Squire got through for three more, and Tamblyn made things look even better with a Leonin Skyhunter. Things shifted right back, when Humpherys cast Shatter on end step. This freed up his Siege Sled, and it got through for six damage. Sundering Titan followed, and Tamblyn couldn't recover. 
 

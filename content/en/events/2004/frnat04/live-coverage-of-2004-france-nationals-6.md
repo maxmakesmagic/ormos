@@ -70,7 +70,7 @@ render_recovery:
   - Slith Firewalker
   occurrences: 24
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/qf3_1.jpg) Sylvain has an interesting deck, which was also played by a few others. Bastien Perez lost in a feature match to Thomas Shaw with this crazy red-green deck featuring a generous selcection of morphs. Olivier is playing a much more standard Goblin-Bidding deck. Despite the hype given to Tooth and Nail, all eight of the deck is the top eight contain at least some red cards. Tooth and Nails demise can perhaps be attributed to the number of Blastminers in sideboard's (and Nassif's main-deck)
+![](https://i.ormos.uk/dd/b5/ddb542036b552e2e22bae898471ea1ba3bc4d3a11000d6d45d08d314ecba8b90.jpg) Sylvain has an interesting deck, which was also played by a few others. Bastien Perez lost in a feature match to Thomas Shaw with this crazy red-green deck featuring a generous selcection of morphs. Olivier is playing a much more standard Goblin-Bidding deck. Despite the hype given to Tooth and Nail, all eight of the deck is the top eight contain at least some red cards. Tooth and Nails demise can perhaps be attributed to the number of Blastminers in sideboard's (and Nassif's main-deck)
 
 ### Game 1
 

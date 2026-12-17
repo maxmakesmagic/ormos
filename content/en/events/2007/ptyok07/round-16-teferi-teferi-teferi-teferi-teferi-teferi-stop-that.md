@@ -88,7 +88,7 @@ This was the question posed by Amiel Tenenbaum as he went to sit down opposite M
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Morita_Tenenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita and Amiel Tenenbaum trade Teferis and counterspells in the final round.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/9e/ec/9eec5628135f12c72e02dabe458db509ca47bae7d2be5d60d6b863b60fce1611.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Masahiko Morita and Amiel Tenenbaum trade Teferis and counterspells in the final round.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Morita began and went aggressive with a morph off 3 Islands on turn three. He suspended Ancestral Vision on turn four, attacked and passed. Meanwhile, Amiel was simply playing lands, and building up mana on his storage lands. His first play was an Aeon Chronicler suspended for 3. All the while Morita continued to beat in with morphs, playing a second one to speed his clock. 
 
@@ -108,7 +108,7 @@ For his own turn, Amiel played Careful Consideration to improve his hand, and pa
 
 Amiel played a Mystical Teachings at the end of turn, and found himself a Pull from Eternity, which Morita responded to with a Teferi. Damnation put an end to that plan. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Tenenbaum.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Very obvious. Very obvious.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ec/34/ec342b2d9902890d49de5a77f523b898cc77cbe3837b5da8d3c30276fbe6294f.jpg">&#10;      </div>&#10;      <div>&#10;        <i>'Very obvious. Very obvious.'</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 At the end of his own turn, in response to Amiel tapping out to put a counter on Caliform Pools, Morita played his Pull to stop another Ancestral Vision, then a Teferi of his own to clear the board. Soon, Morita had yet a third Teferi. Amiel had to main phase flash back Mystical Teachings to find another Pull into Eternity for another Ancestral. Meanwhile, Teferi beat in, and was soon joined by Riftwing Cloudskate, to bounce Amiel's fullest storage land. 
 
@@ -144,7 +144,7 @@ Morita tapped out for an Aeon Chronicler suspension with two counters and allowe
 
 Damnation again cleared the board, and showed the next morph to be a Willbender too. Morita played Teferi and beat in further, taking Amiel to 6. At this point Tenenbaum had enough mana to make Assembly-Worker tokens, but they wouldn't have to block, as he also had a Sudden Death for Teferi. He used Mystical Teachings to find a Teferi of his own in order to stop a freshly suspended Aeon Chronicler from Morita. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Morita.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Morita reaches for victory.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ad/8e/ad8e646bd2d7eb25dcd38f9d0fb4b8a019fd3aab7cb3ca05d7184b54d5869971.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Morita reaches for victory.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The Japanese player tried a Riftwing Cloudskate, only for it to be hit by Dismal Failure. A second one was Canceled. The tide appeared to be turning in Amiel's favour all of a sudden, but time was now very tight. Morita played a morph and passed. Amiel flashed back Mystical Teachings for another one. 
 

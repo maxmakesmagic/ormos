@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 2
 ---
-![](https://www.wizards.com/protour/images/reg_lg.jpg)
+![](https://i.ormos.uk/06/a7/06a776874263f40e547274abdb9df5d7c81a6877a1c39f11f005a0b36f3cc9a4.jpg)
 
 Looking for the new Standard tech? Want to see who the best and brightest players are in your region? Wondering who has taken the first steps on the Road to Worlds? Let the decklists from Regionals be your guide as you explore the new Standard environment.
 

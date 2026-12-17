@@ -751,7 +751,7 @@ render_recovery:
 ---
 * * *
 
-![Ben Stark](http://wizards.com/sideboard/images/ptsd04/qf2_1.jpg)
+![Ben Stark](https://i.ormos.uk/e1/e1/e1e1ed22cd018310a794ac71da685ef25a61204bbd3255254f56f641e422a5d0.jpg)
 
 Ben Stark wasn't exactly a big name until recently, but his skills are quite respected in Pro circles. His results are catching up to his reputation however, with two Grand Prix Top 4's in 2003 and most recently a Top 8 at Pro Tour Kobe. If anything's the mark of a great player, it's back-to-back Top 8's.
 
@@ -783,7 +783,7 @@ The players borrowed a die from a nearby Mike Turian ("It's a dollar if you win!
 
 He bit the bullet and added Slith Predator to the table. Herzog could only shrug and show him the Barter. Stark nodded. He played out his Goblin War Wagon. Herzog tapped five for an Ogre Leadfoot, and they traded in combat. Stark put down a Tel-Jilad Wolf and watched it die to an Electrostatic Bolt.
 
-![Laugh! I command it!](http://wizards.com/sideboard/images/ptsd04/qf2_2.jpg)
+![Laugh! I command it!](https://i.ormos.uk/18/01/1801209cc42b891ffd82c58a879af154e4fafd9677582a4ba6329ac09c2cacf9.jpg)
 
 Herzog started some beats of his own with a Vulshok Berserker. Stark forced it to stay home the next turn with a Tel-Jilad exile, but then Herzog played his nightmare card: Darksteel Gargoyle. The only card in Stark's deck that could stop it was Tangle Spider, and against Herzog's removal, even that wouldn't last long. He frowned and played out Altar of Shadows.
 
@@ -825,7 +825,7 @@ Stark opened with Copper Myr and Tel-Jilad Outrider, but Herzog had Echoing Deca
 
 At least he was holding Oxidize. Herzog paused during his upkeep, but then didn't use his Mirror. He played a Nim Replica and passed it back. Stark held back on his Wolf and Leadfoot, letting his Myr worry about the Replica.
 
-![Nicolai Herzog](http://wizards.com/sideboard/images/ptsd04/qf2_3.jpg)
+![Nicolai Herzog](https://i.ormos.uk/7e/70/7e707636b959c19cb9a97b3099d4df5f4bba8624b9a59c540bd3024ea69f6269.jpg)
 
 Down came Darksteel Gargoyle. Stark ripped Isochron Scepter and stuck his Oxidize on it to get rid of the Mirror. Herzog returned the favor with Echoing Ruin. Stark had no choice but to bust out his Wolf and Leadfoot, since the Gargoyle was devouring him. Herzog's play of Greater Harvester was slightly better. He smashed, and Stark chumped with the Wolf.
 

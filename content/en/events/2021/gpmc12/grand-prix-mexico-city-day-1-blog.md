@@ -942,7 +942,7 @@ Peralta began game three just as he had started the second – by playing a [May
 
 A few big attacks later, and Archibal Sanchez Peralta was 8-0.
 
-![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/events/gpmex12/wescoe%2C%20utter%20et%20al..jpg)
+![](https://i.ormos.uk/33/3d/333d655abcb6e68471076a4531174db4641dac43a08fcd6e4a965fec2e4dfb92.jpg)
 
 *Craig Wescoe (bottom right) plays Archibal Sanchez Peralta (bottom left), while Josh Utter-Leyton plays against Juan Navarro at the next table* 
 

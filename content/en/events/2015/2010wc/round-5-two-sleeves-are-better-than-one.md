@@ -65,7 +65,7 @@ Martin Juza is on something of a hot streak, after winning Grand Prix–Bochum i
 
 On shuffling Watanabe's deck, Juza noted that Watanabe was taking part in the new trend that is set to sweep out of Japan into the rest of the *Magic*-playing world: double-sleeving! Coverage reporter Tim Willoughby says that he has personally witnessed a pint of beer being poured over a double-sleeved foil [Jace, the Mind Sculptor](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor) (by accident, of course), which survived the experience intact. That's probably not the original reason that double-sleeving got started, but it's still nice to know.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r5_doublesleeves.jpg)  
+![](https://i.ormos.uk/4a/52/4a529b29ade8f9711c8e2d72b9729dabf687c7f9bc97eb14ebfd65e75ac9b468.jpg)  
 *The outer sleeve protects the inner sleeve, which protects the card!*
 
 **Game 1**
@@ -78,7 +78,7 @@ Watanabe cast the [Ratchet Bomb](https://web.archive.org/web/20101209000000/http
 
 Watanabe increased the counters on his [Ratchet Bomb](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb) and played his [Calcite Snapper](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calcite+Snapper). Juza did nothing on his turn but put a second [Drowned Catacomb](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drowned+Catacomb) onto the battlefield. Watanabe didn't have a land to juice up his [Calcite Snapper](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calcite+Snapper), so its attack only brought Juza down to 19.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r5_watanabe.jpg)  
+![](https://i.ormos.uk/ba/3b/ba3be59c955606264fb7e81b0d8eba806c5d358708b99242cc57c09389c31001.jpg)  
 *Yuuya Watanabe, 2007 Rookie of the Year and 2009 Player of the Year*
 
 Juza's turn once more consisted of a single land drop. Watanabe also had a land, which made his [Calcite Snapper](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Calcite+Snapper) a more formidable attacker. This time, Juza activated a [Creeping Tar Pit](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit), but Watanabe used his [Tectonic Edge](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) to destroy it before it could be declared. After the attack, Juza was at 15.
@@ -93,7 +93,7 @@ Watanabe cast [Jace, the Mind Sculptor](https://web.archive.org/web/201012090000
 
 Watanabe again semi-Brainstormed, putting two cards on the top of his deck. Then he used [Preordain](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) to move those cards to the bottom and played a [Misty Rainforest](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest). On Juza's turn, he made the same attack as last time, Watanabe made the same block, and Jace was down to one loyalty counter.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r5_juza.jpg)  
+![](https://i.ormos.uk/22/f0/22f083903f2b3b37bd364933f5c3e089fe2b12fcd4ffbde7c92e0e8ce5e38a0f.jpg)  
 *Martin Juza, not entirely satisfied with his cards.*
 
 Watanabe continued to use [Jace, the Mind Sculptor](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)'s zero-loyalty-cost ability to [Brainstorm](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), then cast an [Abyssal Persecutor](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Persecutor). A 6/6 flyer? Gosh! Juza [Cancel](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel)led it, then (on his turn) sent both his [Sea Gate Oracle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle)s after Jace again. This time, Watanabe used [Into the Roil](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) to bounce the one that hadn't been blocked, giving Jace another turn of [Brainstorm](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ing. Juza replayed the [Sea Gate Oracle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Gate+Oracle) and did a little card sifting of his own. It was time to go to work, so he played [Spreading Seas](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Seas) on one of Watanabe's [Tectonic Edge](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge)s, then used his own [Tectonic Edge](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) to deal with the other one ... permanently.
@@ -116,7 +116,7 @@ Watanabe played a [Mimic Vat](https://web.archive.org/web/20101209000000/https:/
 
 Watanabe 1, Juza 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r5_watanabe_juza.jpg)  
+![](https://i.ormos.uk/f1/be/f1bec1167fa9018f0acb536ae0d6dae7aa29d8317da4ae9e768ab3813accf300.jpg)  
 *Yuuya Watanabe and Martin Juza, the players in the match you're reading about right now.*
 
 **Game 3**
@@ -129,7 +129,7 @@ Watanabe played a [Misty Rainforest](https://web.archive.org/web/20101209000000/
 
 Juza played [Jace Beleren](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and drew a card with it. Watanabe sent a [Creeping Tar Pit](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) into Jace, killing it. The [Vampire Nighthawk](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) took Watanabe down to 13. Then Watanabe had a [Grave Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) of his own, which brought with it two Zombies that looked suspiciously manga-ish. Juza responded with his own [Grave Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), which brought Kai and Gabriel along with it.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r5_gravetitans.jpg)  
+![](https://i.ormos.uk/c0/b5/c0b52f12a5481a37ecaec4d453704e40b354ddbb75bbc6c0db34acca69fb98f5.jpg)  
 *Observe the different philosophies reflected in the players' choice of zombie tokens*
 
 The game had clearly come to a dramatic point. Watanabe had a play: [Volition Reins](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volition+Reins) on Juza's [Grave Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan), followed by a big attack. When the dust cleared, the only creatures in play were all on Watanabe's side: the [Vampire Hexmage](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage), two Zombies, and Juza's [Grave Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan).

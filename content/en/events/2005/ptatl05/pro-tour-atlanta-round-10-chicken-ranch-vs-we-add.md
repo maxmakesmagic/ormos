@@ -78,7 +78,7 @@ render_recovery:
 ---
 So the set-up for this match is that the winning team MAY be able to draw into the Sunday action in the final round. Chicken Ranch can certainly draw in with a win since they came in with a draw in place of one of the losses on We Add's ledger. There looked to be a 24-point pile-up after this round, so a win for We Add did not necessarily mean they would be able to get a draw -- and they were not sure if they could even ask for one. Of course that was getting ahead of themselves because they still needed to get past the reigning World Champion and Rookie of the Year's team.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm10_nuijten.jpg"></div><div><i>The World Champ stood on the precipice of another Top 8.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/8b/b28b1a91e110e353b1b990557c25aac295a7998cd392f922dc2de4963a259393.jpg"></div><div><i>The World Champ stood on the precipice of another Top 8.</i></div></td></tr></tbody></table>
 
 Julien Nuijten's squad was the third-ranked team coming into this round. Joining him were former Dutch National Champion Rogier Maaten, and GP Paris semifinalist -- and "old man" on the Dutch Magic scene -- Wessel Oomens. 
 
@@ -122,7 +122,7 @@ Julien 0, Adam 1
 
 Julien found the Plains that eluded him last game and he led with Devoted Retainer followed by Cloudskater. There was no turn-three play for either of them and Julien beat with his 1/1s. Turn four was similarly blank for Julien but Adam busted out Seishiro's son Sosuke. Julien used his Cloudskater twice looking for Cage of Hands at the end of the turn. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/fm10_chambers.jpg"></div><div><i>Chambers had the goods to take down The Champ.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b2/fc/b2fcebc56a15902e472b0c6af80989a5397f2320027c426e08682df7bf36dc9d.jpg"></div><div><i>Chambers had the goods to take down The Champ.</i></div></td></tr></tbody></table>
 
 The flyer came in for one and the Champ laid down a Ronin Warclub. Harbinger of Spring came down for Adam while Julien tried to stabilize behind a Callow Jushi. He put Phantom Wings on one of Adam's men and held a Consuming Vortex for another. Adam drew the arcane bounce spell from the Champs hand with Kodama's Might. Adam moved quickly to his second main phase and slammed Mindblaze on the table. 
 

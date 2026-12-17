@@ -76,7 +76,7 @@ render_recovery:
   - Oxidize
   occurrences: 61
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r6fm3_1.jpg) Paul Rietzl did not want the scrutiny of a feature match. "This match is going to be a slaughter. Zvi worked with us on the deck I am playing and then last night built a deck that only beats our deck."
+![](https://i.ormos.uk/f4/50/f45097e01696f3afc11d18e3aebad4a5a29ec97ec6002b9a0ccfd89d760fc721.jpg) Paul Rietzl did not want the scrutiny of a feature match. "This match is going to be a slaughter. Zvi worked with us on the deck I am playing and then last night built a deck that only beats our deck."
 
 Both players were with Affinity. Rietzl's was the same version that most of the YMG squad was sporting with all the usual suspects like Disciple of the Vault and Arcbound Ravager. Zvi on the other hand was playing a highly meta-gamed Affinity deck with Leonin Elder, Aether Vial, and Sculpting Steel. The only problem was that he had not yet beat an Affinity deck to this point of the tournament
 

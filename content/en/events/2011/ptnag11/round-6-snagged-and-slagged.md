@@ -88,7 +88,7 @@ Luis Scott-Vargas
 
 So said Luis Scott-Vargas, and his opponent, Australia's Jeremy Neeman, couldn't help but agree. Both of them had swept the first five rounds playing the explosive white deck. Neeman is no stranger to [Plains](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)-based beatdown. He made Top 8 at last year's Pro Tour San Juan with just such a deck. Later that year, he defeated Luis Scott-Vargas in the finals of GP Sydney. The format was *Scars of Mirrodin* Limited. Now, in full-block Limited, Scott-Vargas had a chance for revenge.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r6_neeman_scott-vargas.jpg"></div>&#10;&#10;			<div><i>Jeremy Neeman and Luis Scott-Vargas reunite for a Grand Prix Sydney grudge match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/da/fa/dafaf077442d20d1f8b3d66045247fdd22c7795348074cd1ab4cd1c80735cfe5.jpg"></div>&#10;&#10;			<div><i>Jeremy Neeman and Luis Scott-Vargas reunite for a Grand Prix Sydney grudge match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -98,7 +98,7 @@ The first game started inauspiciously for Neeman. Scott-Vargas won the roll and 
 
 Neeman led out with [Oculus](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oculus), and after an [Inkmoth Nexus](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus) and [Iron Myr](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr) from Scott-Vargas, added [Trespassing Souleater](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trespassing+Souleater) to his board. Scott-Vargas poisoned him in the air and played [Blighted Agent](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). Neeman attacked with both his creatures and passed the turn. Scott-Vargas played a land and passed back. Neeman sent again, and Scott-Vargas flashed in a [Spire Monitor](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spire+Monitor). Neeman paid 2 life to make his Souleater unblockable, and Scott-Vargas let him keep his [Oculus](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oculus) rather than give him a card. Neeman played a fourth land, and spent 4 life on [Thundering Tanadon](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Tanadon).
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r6_scott-vargas.jpg"></div>&#10;&#10;			<div><i>He's the only one to turn to when your ripper's turned to slag.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/19/a5/19a5f8cf0554324aebbd0ccbcc7a53e98f33301a4de32057f5aff479a7d9bffa.jpg"></div>&#10;&#10;			<div><i>He's the only one to turn to when your ripper's turned to slag.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -112,7 +112,7 @@ Neeman chose to play. Scott-Vargas was first on the board with [Iron Myr](https:
 
 Scott-Vargas decided it was time to go big, and he cast [Treasure Mage](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Mage), getting Big Hexy himself, the [Hexplate Golem](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hexplate+Golem). Neeman's Ripper went unblocked for 3 damage, and he played [Lumengrid Gargoyle](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Gargoyle). Scott-Vargas tapped out for [Hexplate Golem](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hexplate+Golem). Neeman considered attacking with [Lumengrid Gargoyle](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lumengrid+Gargoyle), but thought better of it. He added [Flayer Husk](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) and [Gremlin Mine](https://web.archive.org/web/20110610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gremlin+Mine) to his board.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptnag11/r6_neeman.jpg"></div>&#10;&#10;			<div><i>Neeman looks askance.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2f/58/2f58a6fc4523c35694502d92dcc157efb84b19c0b7615d6ac5902c27e1ef6b56.jpg"></div>&#10;&#10;			<div><i>Neeman looks askance.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

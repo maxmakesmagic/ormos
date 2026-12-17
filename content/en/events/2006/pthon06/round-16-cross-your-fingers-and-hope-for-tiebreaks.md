@@ -175,7 +175,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm16_moreno.jpg"><br><i>Moreno was on the verge of a second Top 8 in as many Pro Tours</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/3c/453c12a04792840ecbf38d811ffe97fa008a8157efefb64e65370892ba8ab36d.jpg"><br><i>Moreno was on the verge of a second Top 8 in as many Pro Tours</i></td></tr></tbody></table>
 
 Billy Moreno has certainly proven this weekend that his finals appearance in Los Angeles was not a fluke. Craig Jones finally overcame his own curse and entered the Top 8 two rounds ago courtesy of Moreno technology, and Billy has given himself a chance of making the Top 8 as well if he can overcome one final opponent.
 

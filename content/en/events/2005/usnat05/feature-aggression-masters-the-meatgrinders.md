@@ -778,7 +778,7 @@ My pick for the most inventive deck of the Grinders has to be Teddy Wyly's Prote
 
 Combining many of the best elements of a true Control Blue deck with that "icky combo feeling" (tm Chris Pikula), Wyly's deck can attack an opponent on multiple fronts. Against a straightforward creature deck, its weapons are many: Vedalken Shackles and Threads of Disloyalty are the all stars of anti-beatdown in today's blue arsenal. But in Wyly's deck, they have a second motive. Wyly can steal a guy and then aim his Proteus Staff at it. Check that deck list: there is only one creature. He really is going to get that Darksteel Colossus.
 
-![](http://www.wizards.com/sideboard/images/usnat05/feat4_fan.jpg)
+![](https://i.ormos.uk/93/81/9381fc6311d46e61a611e2ef83e599e3e44fe894b7a4f7d6fa535367b891e8cc.jpg)
 
 Proteus Staff also allows Teddy to stack his deck for purposes of Goblin Charbelcher. With nothing more than a Fabricate and a Blinkmoth Nexus, Wyly can set up a lethal Charbelcher as well. This is particularly good in games where Wyly accidentally draws his Darksteel Colossus.
 

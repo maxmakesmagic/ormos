@@ -88,7 +88,7 @@ render_recovery:
 
 Chris Aitchison gets the game underway with a Vedalken Engineer and plays out a third turn 3/3 Skyreach Manta. Ben Yuill plays down a third turn Trinket Mage and uses it to search out his Leonin Bola before passing the turn back across. The Manta comes in for three damage and Elf Replica and Energy Chamber comes into play for Aitchison. Yuill plays out the Leonin Bola and then equips Trinket Mage with it, tapping down the Skyreach Manta in the next attack phase. Energy chamber puts a counter on the Elf Replica and Aitchison plays out a Darksteel Ingot to further develop his board. Yuill brings out 4 1/1 creatures using Beacon of Creation and straps the Bola back onto his Mage, passing the turn back. Energy chamber puts another token onto the Replica which gets tapped down during the attack phase, and the Manta comes in on its lonesome. Crystal Shard is summoned after combat to reinforce the comment made before the match about his deck being "all land and bombs".
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm9_1.jpg)
+![](https://i.ormos.uk/c0/b6/c0b6ee9a5b3f07b0eb57ca1c7ee7de9a897844cad9115577cba1203e01ce08b8.jpg)
 
 Yuill attacks with his four tokens and everything seems fine until he casts his first Echoing Courage and then a second, dealing 22 damage to Aitchison in the one turn.
 
@@ -108,7 +108,7 @@ Tied 1-1
 
 Yuill decides to play first for the final game and thinks long and hard about his opening grip. After deciding to keep it he plays out a first turn Steel Wall. No other spells are played until a third turn Journey of Discovery from Aitchison, netting him a Plains and a Swamp. At the same time this filled his hand forcing him to discard an Elf Replica. Yuill then plays out a Opaline Braces, putting three counters on it thanks to his forest, island and mountain opening three lands. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm9_2.jpg)
+![](https://i.ormos.uk/48/8c/488c4a2f8470624e6256ccc680e84c566c7e60f9b89463749a4d1fd30b0355eb.jpg)
 
 The two continue to build their resources with Aitchison playing out his Darksteel Ingot. Finally a creature enters play with Yuill summoning a Trinket Mage, searching for his Bola and playing it and attaching it to the Wall. When Aitchison plays out a 5/5 Manta it gets tapped down at the end of the turn allowing Yuill to attach the Bracers to his Mage and attack for 5 damage. During the next attack phase the Manta is tapped down again and Aitchison plays out an Arcbound Bruiser and a Vadalken Engineer. The Bruiser dives in front of the giant mage and transfers all its counters onto the Manta, which is tapped down by the wall before the attack phase. Pentavus comes into play for Aitchison as well as a Tangle Asp, to which Yuill responds with an end of turn Tangle Spider. Pentavus meets up with a five point Fireball and Yuill passes the turn. 
 

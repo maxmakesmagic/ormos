@@ -70,7 +70,7 @@ With half of the players playing Infect in day two making the top eight, it's cl
 In game three of the quarterfinals, Wesley Hovanec and Phillip Napoli had the exact same opening: turn one [Noble Hierarch](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch) into turn two [Blighted Agent](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent). Napoli, being on the play, had the ability to attack first and attack last with his [Blighted Agent](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Agent) sending the Napoli to the semifinals. 
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial%20Plating)
+![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 ### 3. [Cranial Plating](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 

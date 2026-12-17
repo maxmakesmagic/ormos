@@ -68,7 +68,7 @@ Bob Maher is confidant, but he's also confident that small and straightforward c
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphere%20of%20Resistance)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning%20Bolt)
+![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 **What cards get worse in Vintage because of [Treasure Cruise](https://web.archive.org/web/20141026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)?** 
 

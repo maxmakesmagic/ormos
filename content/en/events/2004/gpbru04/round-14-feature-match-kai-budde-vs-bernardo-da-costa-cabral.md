@@ -73,7 +73,7 @@ render_recovery:
   - Glimmervoid
   occurrences: 30
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm17_1.jpg) The winner is in top 8, the loser top 16, as simple as that. Last time those two played, Bernardo tried to end Kai's thirteen win streak in GP Madrid but failed. So it's either revenge time... or Ravager time.We'll find out soon enough.
+![](https://i.ormos.uk/81/da/81daa14faf80d6a2ef26a83d78467289c7f1ca5a5fe3a700caa0585c3957cfbe.jpg) The winner is in top 8, the loser top 16, as simple as that. Last time those two played, Bernardo tried to end Kai's thirteen win streak in GP Madrid but failed. So it's either revenge time... or Ravager time.We'll find out soon enough.
 
 Crowd: "Allez la Belgique!!!!!!"
 
@@ -109,7 +109,7 @@ They only have very little time to finish the third game though, less than ten m
 
 For the third time they both keep their opening hand and Kai leads off with turn two double Frogmite, Enforcer along with clamp and Sphere earning some laughs from the crowd.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm17_2.jpg)
+![](https://i.ormos.uk/bb/41/bb419de6e624f6f90d36cb0fa492fc9d13db1cff1e811845caf0d724f10f2304.jpg)
 
 Belgian guy in the crowd: "This guy is so good."
 

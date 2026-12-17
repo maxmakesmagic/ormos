@@ -81,7 +81,7 @@ Graham even stuck to his guns and drafted the way every hypothetical draft goes 
 
 “You know how when you open a pack and say ‘Well, what would you take if it was Day 2 of a Grand Prix?’ I had one of those today. I picked an [Oblivion Ring](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) over an Emrakul,” Stark said. “I’m proud of myself.”
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oblivion+Ring)](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
+[![](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn)](https://web.archive.org/web/20150531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)
 

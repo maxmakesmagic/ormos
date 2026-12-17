@@ -349,7 +349,7 @@ Mark Herberholz 1 – 1 Tim Aten
 
 A crowd has gathered at this point – all eagerly watching these spectacled combatants shuffle up. (Get it? "Spectacled"?! You see, they're both wearing glasses, and they're also both being watched! Nevermind.)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r8_atenherberholz.jpg"><br><i>Mark Herberholz and Tim Aten.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/1f/381f60300bd3159533d4914c8d6098eeb5b2aae922056a459897088e9a85ed2f.jpg"><br><i>Mark Herberholz and Tim Aten.</i></td></tr></tbody></table>
 
   
   

@@ -95,7 +95,7 @@ Sharfman 1, O'Bryant 1
 
 As if the initial game loss wasn't enough of a blow, O'Bryant was then forced to mulligan two land-light (or just plain land-absent) hands, going down to five. Could Sharfman really go to 8-0 thanks to a game loss and a mulligan?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r8_sharfman.jpg"></td></tr>&#10;<tr><td>David Sharfman is a Standard specialist, but Draft has been kind to him today.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e3/9f/e39f16a7515cde52c51af110fded0ef946ba50e22820926d3d0beb08f7ea3ba0.jpg"></td></tr>&#10;<tr><td>David Sharfman is a Standard specialist, but Draft has been kind to him today.</td></tr></tbody></table>
 
 O'Bryant actually looked to be out-drawing Sharfman for the first six turns, taking two-point chunks out of his color screwed opponent with Faerie Macabre.
 

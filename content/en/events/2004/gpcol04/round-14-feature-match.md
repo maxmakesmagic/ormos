@@ -851,7 +851,7 @@ render_recovery:
 ---
 ### Craig Krempels vs. Gerry Thompson
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm14_1.jpg)
+![](https://i.ormos.uk/ca/78/ca78e59151f530695719a8c47074553bc1a4461b2fd28035b2faada39b18aacf.jpg)
 
 Craig is an affiliate of TOGIT, and part of the TOGIT team that has two fifth place finishes at teams Grand Prixs and a fifth at the Pro Tour. He also has an individual GP top 8 and a ninth place at the Pro Tour, and is looking to add another top 8 today. His opponent, Gerry Thompson, is a Minnesota player who also has a GP top 8, and has competed several times on the Pro Tour. Both must win to preserve top 8.
 
@@ -899,7 +899,7 @@ Gerry attacked with the Spy and the Bats to put Craig to fourteen, then played a
 
 Craig Detonated the Plate, losing one to the Disciple in the process, and attacked again with his Yotian Soldier for one. He played a Copper Myr and passed the turn back. Gerry sent in the Bats and the Spy again, pumping the Bats three times to leave Craig at two and himself at thirteen. He had a Sunbeam Spellbomb to go with his Lifespark, but with only one mana could not finish Craig off that turn. Craig pumped the Vorrac and then paused for a moment to think.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm14_2.jpg)
+![](https://i.ormos.uk/41/ff/41ff2c3df8e733bbd665e631656ab54b9ac059e9f75a9cb1e2b825e8cd6bfbf0.jpg)
 
 Craig untapped and looked at his deck. "If this is a Mountain, I win." He drew, looked at the card, and played it... a Mountain. He started celebrating even as he attacked with the Vorrac and the Yotian. Gerry looked at him, trying to figure out if Craig was serious, or if he was just trying to goad Gerry into a mistake of some kind. He finally decided to double-block the Vorrac, and Craig tapped his seven mana for an entwined Savage Beating. Gerry sent one Spellbomb off to put Craig at one, but he had no more mana, and the fact that the Vorrac had trample meant that he was dead.
 

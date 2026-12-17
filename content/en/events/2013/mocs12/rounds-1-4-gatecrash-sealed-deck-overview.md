@@ -70,7 +70,7 @@ render_recovery: []
 ---
 After four rounds of *Gatecrash* Sealed Deck play, Malte " Malteko" Holm is the only remaining undefeated player in the tournament – having piloted his removal heavy Orzhov deck to a 4-0 record.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/malte-holm.jpg)  
+![](https://i.ormos.uk/95/f5/95f595490890c24d5babd61f35c23f3db5eb774eb0efa79199e6f887d654af01.jpg)  
 *Malte "Malteko" Holm* 
 
  
@@ -79,14 +79,14 @@ After winning his first three matches, Malte found himself facing down against H
 
 Upon opening their *Gatecrash* Sealed Decks, the majority of the 16 players in the event immediately highlighted their red and white cards and checked to see if they had the cards necessary to build a good aggressive Boros deck.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/hiroki-yamashita.jpg)  
+![](https://i.ormos.uk/5f/39/5f398702453bfe280c4c74ac5517821e3b27764906c308833f87864133997d93.jpg)  
 *Hiroki "ht991122" Yamashita* 
 
  
 
 Some of the players who had immediately eyed their Boros cards, such as Hiroki "ht991122" Yamashita, needed to look no further as their pools gave them everything they were looking for. But others, such as Andreas "Eken." Elklund felt compelled to go in different directions.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/andreas-eklund.jpg)  
+![](https://i.ormos.uk/ad/3a/ad3a7a1a4146c4836ac37420561a84933313e7e505d97a0f4fce7927d7076992.jpg)  
 *Andreas "Eken." Elklund* 
 
  
@@ -111,7 +111,7 @@ In the first round of the event, Jacek Sadurski defeated David Caplan. When the 
 
 While many of the players at the event had a strong bias for or against aggressive Boros decks, Malte "Malteko" Holm made it a point to set his biases aside and just build whatever his pool tells him to.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/mocs12/malte-sealed.jpg)
+![](https://i.ormos.uk/b9/37/b937e138afd23f3447a92fedcd6c7c09fca2601a467a5db97fc48ffd8ed50d1f.jpg)
 
  
 

@@ -101,7 +101,7 @@ Shuhei Nakamura is one of **Magic**'s greatest. He is not only very polite, kind
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/sf1_nakamura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura makes his play for the Finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/cc/b0/ccb0d9b42918e815ac5447379ed1173f792b8a06d255126e3bdd4bea47b4505e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shuhei Nakamura makes his play for the Finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Shuhei kicked off with Meddling Mage on turn two, naming Enduring Ideal. The Japanese player really had studied Andre's decklist to find that hidden gem of a card in there! Andre was content with suspending Lotus Bloom and loading up Pentad Prism. Shuhei browsed with Thirst for Knowledge, discarding Sundering Titan and making Vintage players everywhere think of Goblin Welder.
 
@@ -149,7 +149,7 @@ Müller 2, Nakamura 2
 
 ### Game 5
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptval07/sf1_muller.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller points toward victory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/84/01/84017b5498561f8295bce7e279f602aebef9afa2c41e5f8a5f9d7351e681a9eb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Andre Müller points toward victory.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This was it! The deciding game in a Semifinal that had so far taken up merely 55 minutes, while on the other table, Fortier and Barra were still in Game 3. The two players had delivered games worthy of a PT Top 8 so far, and the decider was nothing short of exciting.
 

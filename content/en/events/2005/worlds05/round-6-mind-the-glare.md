@@ -223,7 +223,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm6_kajimori.jpg"><br><i>A mirror match for a 6-0 Day One.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/06/0f067cefca6753ddf41c2a1d2c33b1183860b295de10edfc3580f86e0b618d40.jpg"><br><i>A mirror match for a 6-0 Day One.</i></td></tr></tbody></table>
 
 The White-green Glare of Subdual deck that the Japanese have brought is the talk of the tournament. Eighteen of the 33 Japanese players here are running it and three of them are sitting pretty at 5-0. Katsuhiro Mori and Tomohiro Kaji make up two out of the three, and while they haven't been getting as much press recently as Kenji Tsumura and Masashi Oiso, they are both fantastic players.
 
@@ -233,7 +233,7 @@ Kaji started with a Llanowar Elves and followed with Selesnya Guildmage, while M
 
 A Jitte showed up for Mori, allowing him to trade his Wood Elves for both a Saproling and the Guildmage. Kaji, however, had a replacement Guildmage and a Loxodon Hierarch. Mori started his turn with Wood Elves and then finished up with Glare of Subdual, a hugely powerful card in the mirror. He tapped Loxodon Hierarch but still took three from Kaji's other attackers.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm6_mori.jpg"><br><i>Katsuhiro Mori faced a tough task in Game 1.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/40/1c/401cb8932f3e4962b6f38dadb72e6ad7b5309f48dfeac235795f880da4d190d4.jpg"><br><i>Katsuhiro Mori faced a tough task in Game 1.</i></td></tr></tbody></table>
 
 Kaji then destroyed Mori's Jitte with the legend rule and passed the turn with four mana up, representing Seed Spark due to having left his Llanowar Elves back. Mori forced the issue with a second Jitte, and Kaji indeed tapped four, but still destroyed the Glare of Subdual, correctly recognizing it as the more relevant card. He traded one of the resulting tokens with the Wood Elves and then lost his other Guildmage to the counters.
 
@@ -278,7 +278,7 @@ Respecting the possibility of Seed Spark, Kaji didn't attack, but instead simply
 
 Mori untapped and added Llanowar Elves and Kodama of the North Tree, then tapped down three attackers, leaving his Kodama back and forcing Kaji to stay back. No matter, Kaji just increased his army with a token, a Loxodon Hierarch and a second Selesnya Guildmage.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fm6_kaji.jpg"><br><i>Tomohiro Kaji had Glare advantage.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2b/00/2b00b4af4225f1da94ebc5ed6d27e84333687b5e90ad343b1472f2e6174bc551.jpg"><br><i>Tomohiro Kaji had Glare advantage.</i></td></tr></tbody></table>
 
 The one Wrath in Mori's deck was sounding pretty good right now, but he hadn't drawn it, and couldn't do anything on his turn. Kaji made on token on end step, then paid two life to put down an untapped Temple Garden for access to eight mana. Mori tapped four creatures and Kaji happily just made two tokens with his Guildmage.
 

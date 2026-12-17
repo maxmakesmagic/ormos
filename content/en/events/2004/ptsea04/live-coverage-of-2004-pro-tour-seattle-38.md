@@ -88,7 +88,7 @@ render_recovery:
   - Tel-Jilad Chosen
   occurrences: 52
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/fm7_1.jpg) Bottom Set are again proving they are masters of the Team Limited format, starting Day 2 third in the standings despite having very little practice. Of course, that's easier to do when you have The Great One (Bob Maher), the man they call J.T. Money (Neil Reeves), and Magic's newest celebrity, World Series of Poker runner-up Dave Williams. After finishing sixth last year, they predicted they would either do awful on day 2 or we would see them again on Sunday, just like in 2002.
+![](https://i.ormos.uk/be/5f/be5fa2733c04b2fd46ed225f5f74c7ec96dc252d649381103063041e585b3a60.jpg) Bottom Set are again proving they are masters of the Team Limited format, starting Day 2 third in the standings despite having very little practice. Of course, that's easier to do when you have The Great One (Bob Maher), the man they call J.T. Money (Neil Reeves), and Magic's newest celebrity, World Series of Poker runner-up Dave Williams. After finishing sixth last year, they predicted they would either do awful on day 2 or we would see them again on Sunday, just like in 2002.
 
 Sitting across the table from them was The American Way, another team with a long history of Team Limited success, though with a slightly different composition and a new name. Composed of U.S. National champion Craig Krempels and the remaining two-thirds of Slay, Pillage, Gerard (Jon Sonne, Gerard Fabiano), they are looking to improve on their 5-1 record from Day 1, and perhaps reprise half of the same final four that saw Maher and Reeves make it two years ago.
 

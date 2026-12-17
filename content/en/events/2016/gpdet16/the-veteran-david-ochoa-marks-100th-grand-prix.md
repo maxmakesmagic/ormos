@@ -62,7 +62,7 @@ There were 272 players in that event. Nearly 10 times that many sat down Saturda
 
 *Magic* has grown and changed in many ways since Ochoa first made waves back in 2003 - but in many ways it hasn’t. Take, for example, the Top 8 in that even. Ben Rubin — not yet a Hall of Famer — won the event and is also competing in Detroit, and prominent cards featured were Grim Lavamancer, Chalice of the Void and Meddling Mage, all still key cards for Modern in 2016.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptrtr12/David_Ochoa.jpg)  
+![](https://i.ormos.uk/bf/18/bf18c9e9f12845e174062d56956778bc91408491e3b2c540f598e779287f2b61.jpg)  
 *David Ochoa at Pro Tour* Return to Ravnica*.*
 
 In the 99 Grand Prix he’s played in since Anaheim, Ochoa has had his fair share of success. Six Top 8 appearances solidify his legacy as one of the most consistent players of the past decade (though, he notes, he’s yet to win a game once in the Top 8). After his near-miss in 2003, Ochoa continued to find success on the local and regional level, and had his first major breakthrough at Grand Prix Minneapolis in 2009, which was followed up three years later by a Pro Tour Top 8 during *Return to Ravnica.* 

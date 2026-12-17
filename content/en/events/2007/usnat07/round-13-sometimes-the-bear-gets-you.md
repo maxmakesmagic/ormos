@@ -95,7 +95,7 @@ Between games, both players remained quiet. They thought about their sideboardin
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat07/R13B_Huteson_May.jpg">&#10;      </div>&#10;      <div>&#10;        <i>John May and Thomas Huteson both have a shot at the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/df/42/df42474d2f50504573e6adb908f736edd4d6d2d662600a1844ad5aa8d81a09d9.jpg">&#10;      </div>&#10;      <div>&#10;        <i>John May and Thomas Huteson both have a shot at the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both kept their opening hands, with May dropping an Island and Huteson using his Mountain to play Mogg Fanatic. May added a Plains to his board, took 1 from the Fanatic, but had a Remand when Huteson tried to play Mogg War Marshal. An untapped Watery Grave took May to 17, but only briefly, as the Aven Riftwatcher it enabled him to play brought him back up to 19. Huteson got his Mogg War Marshal this time, and added a tapped Stomping Ground to his side. May swung with his Aven and played a second one, leaving the life totals at 21-18 in his favor. Huteson paid the Marshal's echo and Incinerated the untapped Aven, putting May at 23, before attacking his opponent back down to 20. May swung with the Aven again, leaving Huteson at 16. He still had no fourth land, however, but did have an Azorius Signet.
 

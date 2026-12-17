@@ -189,7 +189,7 @@ render_recovery:
   - Wretch Mind
   occurrences: 199
 ---
-![](http://www.wizards.com/sideboard/images/gpcol04/fm5_1.jpg) Patrick Sullivan is a member of TOGIT, one of the most prominent of today's teams, and has competed on several Pro Tours. Ken Krouner made top 8 at Worlds in 2001, and is known for his writings on StarCity Games as well as other sites. He is no longer on the PT gravy train, though, and made reference to this as he came over to the table.
+![](https://i.ormos.uk/8b/ae/8bae2fe784a68d96473ba4e4895cf84d551365c3c0ccb7cf74e52dd57cf3271e.jpg) Patrick Sullivan is a member of TOGIT, one of the most prominent of today's teams, and has competed on several Pro Tours. Ken Krouner made top 8 at Worlds in 2001, and is known for his writings on StarCity Games as well as other sites. He is no longer on the PT gravy train, though, and made reference to this as he came over to the table.
 
 "This could well be my last feature match of all time," he declared. Patrick replied with, "Me, too," and came around the table to give Ken a hug.
 
@@ -221,7 +221,7 @@ Ken's deck, by contrast, seemed to be firing on all cylinders. He had a Bonespli
 
 Patrick nearly gaped at his next draw. "Oh my god, an actual spell!" He tapped his mana for a Pewter Golem, saying "Time to fire back." Ken untapped and attacked with his Stinger for one, then replayed the Neurok Prodigy and also dropped a Somber Hoverguard into play.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm5_2.jpg)
+![](https://i.ormos.uk/8a/39/8a39dbc21d442f0019737079daa4ab4341b57833a1a03dc9c7f791a0638aec6d.jpg)
 
 Patrick thought for a while on his turn. Ken tried to bolster his confidence. "You've gotten out of tougher situations than this." Patrick replied, "They all involved my opponent drawing extra cards or something." He finally tapped out to play a Quicksilver Behemoth, then debated attacking with his Pewter Golem before deciding to hold back.
 

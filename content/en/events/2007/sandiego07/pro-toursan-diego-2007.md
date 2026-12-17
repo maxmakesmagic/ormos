@@ -58,7 +58,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/pt_sandiego_wide.jpg)
+![](https://i.ormos.uk/c9/04/c9047ba51310fab58d9c4d760e0bd6576f03ce069b4bc58e52d4503b3336bd0a.jpg)
 
 ### San Diego Convention Center
 

@@ -76,7 +76,7 @@ render_recovery:
   - Selesnya Signet
   occurrences: 34
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/gphass06/fm11_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven doesn't let lack of sleep stop him from having a great time!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/1a/23/1a2320564e20c5c2aaf81deebd9f1c6e9dff011f4eeefe76cef1b431879d80cf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Ruud Warmenhoven doesn't let lack of sleep stop him from having a great time!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players probably needed to win the rest of their matches to have a shot at the top 8.
 
@@ -88,7 +88,7 @@ Julien drew both Cloaks, but no creatures in his opening hand. He decided to kee
 
   
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/gphass06/fm11_2.jpg"></div><div><i>Julien Nuijten reflects on his World Championship win</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5b/1d/5b1db2f2fc65b35e2d609623e1400e6967e714c871258561a520a9ed5f2ec5c0.jpg"></div><div><i>Julien Nuijten reflects on his World Championship win</i></div></td></tr></tbody></table>
 
 In Game 2, Julien revealed his secret weapon: Three Dreams. He found a Cloak, Faith's Fetters and Flickerform. A judge was called to clear up the interaction between Flickerform and Bramble Elemental. After checking the oracle, it was ruled that more tokens will be generated when the Elemental and the aura return to play. Flickerform on the Bramble Elemental gave the opportunity to make quite a lot of tokens, but it didn't even matter, as a 7/7 that could be phased out was more than enough. 
 

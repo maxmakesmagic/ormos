@@ -80,7 +80,7 @@ Looking at Grand Prix Charlotte last weekend, Abzan Company, Elves Company, and 
 
 # Trend 3: Affinity, Burn, Infect, R/G Tron, and Others Still Around
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20150620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20150620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)](https://web.archive.org/web/20150620000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike)
 

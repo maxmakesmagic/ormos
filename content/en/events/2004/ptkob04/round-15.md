@@ -163,7 +163,7 @@ Hoeh played a Vault of the Whispers and two Frogmites. He attacked with Atog and
 
 Hoeh dug for answers with Thoughtcast but had no play. With time about to be called Nassif played a Tooth and Nail for a Darksteel Colossus and a Viridian Shaman to take out one of Hoeh's lands. Hoeh used Shrapnel Blast to throw the targeted land at Nassif who fell to seven. 
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r15fm1_2.jpg)
+![](https://i.ormos.uk/53/fa/53fa765373e707a74ad1f3f12c8bd7b4c4fe4e6c586a1d664fa092d1f670fd1e.jpg)
 
 Time was called and Hoeh looked two cards deeper with another Thoughtcast. Nassif took the second of five turns and cast another Tooth and Nail with entwine. He put a Leonin Abunas and Platinum Angel into play and attacked for thirteen.
 

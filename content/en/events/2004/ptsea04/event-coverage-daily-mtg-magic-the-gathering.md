@@ -99,7 +99,7 @@ render_recovery:
   - Viridian Zealot
   occurrences: 40
 ---
-![Magic Weekend Coverage Blog](https://www.wizards.com/sideboard/images/ptsea04/d1bloghead.jpg "Magic Weekend Coverage Blog") 
+![Magic Weekend Coverage Blog](https://i.ormos.uk/aa/c3/aac33bb7a48b2eb748b3ec89e8300277262ddb07adca4404ef391df734ced44c.jpg "Magic Weekend Coverage Blog") 
 
 The blog is back! 
 
@@ -112,7 +112,7 @@ Due to overwhelmingly popular demand, BDM's back in business roaming the halls o
 
 * * *
 
-*   **Saturday, July 10: 8:45 pm**![Group hug!](https://www.wizards.com/sideboard/images/ptsea04/blog21.jpg "Group hug!")
+*   **Saturday, July 10: 8:45 pm**![Group hug!](https://i.ormos.uk/91/63/9163c1ee8656ffb061f81413a77b79877dcb9a7e58d2f90e032cb1c2a9cfc178.jpg "Group hug!")
 
 With two Japanese teams, one Canadian team, and the surging Dutch team making it to Sunday, this was the first time that an American would not be playing on Day Three of a Pro Tour. With one Japanese team destined for elimination in the first round (they are playing each other), it will be a continental battle between Asia, Europe, and North America tomorrow. 
 
@@ -126,7 +126,7 @@ Rubbing salt in the wound…After Pocket Rockets drew their way into the Top 4 -
 
   
 
-*   **Saturday, July 10: 7:55 pm**![Nothing some flying fish can't rememdy.](https://www.wizards.com/sideboard/images/ptsea04/blog20.jpg "Nothing some flying fish can't rememdy.")
+*   **Saturday, July 10: 7:55 pm**![Nothing some flying fish can't rememdy.](https://i.ormos.uk/7f/34/7f3487fddd4444ae4030fe7efb913777b501b93a939952c5d781b1e02b16846c.jpg "Nothing some flying fish can't rememdy.")
 
 Chris Pikula and company had just one more match to get through to make it into the Top 4 tomorrow. Chris had another obstacle to consider as he sat down opposite toernooicentrum.nl/faal team member Didier Deurloo. "My wife is going to be sooooo mad at me."
 
@@ -322,7 +322,7 @@ There were 84 players in last night's *Mirrodin* Block Constructed qualifier for
  
 
   
- ![Props to Tony Mayer!](https://www.wizards.com/sideboard/images/ptsea04/blog19.jpg "Props to Tony Mayer!")
+ ![Props to Tony Mayer!](https://i.ormos.uk/77/86/7786ef7b5dbb55db4e3b680003e71416b6b6ae99818167dc36df4332ff15c9a9.jpg "Props to Tony Mayer!")
 *   **Saturday, July 10: 3:50 pm**
 
 Level Four Judges Gijsbert Hoogendijk and Sheldon Menery congratulate Tony Mayer on achieving Level Three status at this event.
@@ -332,7 +332,7 @@ Level Four Judges Gijsbert Hoogendijk and Sheldon Menery congratulate Tony Mayer
   
   
 
-*   **Saturday, July 10: 3:18 pm**![Olivier Ruel just wants to be loved.](https://www.wizards.com/sideboard/images/ptsea04/blog18.jpg "Olivier Ruel just wants to be loved.")
+*   **Saturday, July 10: 3:18 pm**![Olivier Ruel just wants to be loved.](https://i.ormos.uk/7a/8d/7a8df49316e43d07340a5c3f5bd946299fba9b41b8b5f2bb24c1ba08c7ebf584.jpg "Olivier Ruel just wants to be loved.")
 
 "It is not fair! I won my match very quickly!" Olivier Ruel was disappointed with the picture on the front page of the Seattle Post-Intelligencer Business section this morning. There was a feature article about this weekend's Pro Tour entitled, "If You Believe in Magic…" and it was accompanied by a photo of teammates Gabriel Nassif and Antoine Ruel playing one of their matches yesterday -- after Olivier had already won his match.
 
@@ -350,7 +350,7 @@ A- Mark Rosewater. Mark illustrated Look at Me I'm the DCI for the Unglued set. 
 
   
 
-*   **Saturday, July 10: 2:56 pm**![Ted amazes the crowd with his turtle impression.](https://www.wizards.com/sideboard/images/ptsea04/blog17.jpg "Ted amazes the crowd with his turtle impression.")
+*   **Saturday, July 10: 2:56 pm**![Ted amazes the crowd with his turtle impression.](https://i.ormos.uk/0a/7d/0a7dec5ec004e389ca152aebb1a85bd3704de31ef9117176aff3ef2402592624.jpg "Ted amazes the crowd with his turtle impression.")
 
 Ted Knutson wants to take a moment to issue a formal and public apology to former Canadian national champion Peter Radonjic. It seems that Ted grossly misspelled Pete's name in the coverage yesterday and he received a firm talking to from him.
 
@@ -362,7 +362,7 @@ Ted Knutson wants to take a moment to issue a formal and public apology to forme
 
 If Pete Venters never illustrates another Magic card, it will because his hand fell off this weekend. Pete began painting images for Magic cards starting with Antiquities and has worked steadily on every single set since, with the sole exception of Portal: Three Kingdoms. That is a total of 213 images! Only five of those cards were not issued in an artist proof (a card with the art on one side and a blank card back).
 
-![This brings back memories of detention.](https://www.wizards.com/sideboard/images/ptsea04/blog16.jpg "This brings back memories of detention.")
+![This brings back memories of detention.](https://i.ormos.uk/e9/06/e9068b8addb3850aae70490df528438e94cede1d597106a78b990ebae2c13b4c.jpg "This brings back memories of detention.")
 
 Pete sold an entire collection of 208 artist proofs to one collector and agreed to sign them all. The cards that were not issued in artist proof were his two Vanguard cards, and APAC land, his player rewards Demon token, and the alternate art for the Chinese Carrion Wall (in case you were wondering).
 
@@ -392,7 +392,7 @@ Toby desperately wanted to become a super-hero and exposed himself to a near-let
 
   
 
-*   **Saturday, July 10: 1:33 pm**![Anger... rising.. must.. control!](https://www.wizards.com/sideboard/images/ptsea04/blog13.jpg "Anger... rising.. must.. control!")
+*   **Saturday, July 10: 1:33 pm**![Anger... rising.. must.. control!](https://i.ormos.uk/b7/44/b74437da66d41fd311c059b91672fa1a59c5c0f13632e26dd02a44fc24dc576e.jpg "Anger... rising.. must.. control!")
 
 Although Phoenix Foundation did not make it through to Day Two they are very much a part of the festivities -- in spirit, anyway. Mike Turian was grumbling about asking the various teams about their draft strategy. "They tell me their strategy and then when I ask them why they always say, 'Because Dirk said so' or 'That's what Kai told me to do'--it is very frustrating."
 
@@ -407,7 +407,7 @@ Very impressive. It looks like a Japanese team is almost certainly going to adva
 
   
 
-*   **Saturday, July 10: 1:12 pm**![These guys are all old n' stuff.](https://www.wizards.com/sideboard/images/ptsea04/blog14.jpg "These guys are all old n' stuff.")
+*   **Saturday, July 10: 1:12 pm**![These guys are all old n' stuff.](https://i.ormos.uk/42/41/4241f9d3e4c67025a8494aa65df2c76118504ff5535270caac04cefa9daba00e.jpg "These guys are all old n' stuff.")
 
 "I put the over/under at 11 1/2," mused Randy Buehler as he looked over at one of the more impressive draft tables in Magic history. Von Dutch (Jeroen Remie, Jelger Wiergesma, and Kamiel Cornelissen) were squared off against Something Cool (Mattias Jorstedt, Raphael Levy, and Tommi Hovi). He was referring to the total number of Pro Tour Top 8 appearances by players at the table. There was not a single player at that table with less than two Day Three appearances. 
 
@@ -417,7 +417,7 @@ A quick "ctrl-F" of the Pro Tour Top 8 page revealed that if you went with Scott
 
   
 
-*   **Saturday, July 10: 12:46 pm**![Bob ponders the Asp's Grasp.](https://www.wizards.com/sideboard/images/ptsea04/blog15.jpg "Bob ponders the Asp's Grasp.")
+*   **Saturday, July 10: 12:46 pm**![Bob ponders the Asp's Grasp.](https://i.ormos.uk/39/99/3999552e1475fd78b5df71aa62f07d62c8db6df18a51c20c0db6a9fe1e0956d3.jpg "Bob ponders the Asp's Grasp.")
 
 As Bob Maher prepared for his team's matchup with Jin Okomoto and company, he was happy with his deck but nervous about the Razormane Masticore in Jin's 40 cards. He shrugged and looked quickly through his cards, "But how hard can it be to deal with a 3/3 creature?"
 
@@ -431,7 +431,7 @@ The team had put in practice time playing with *Fifth Dawn* and although they ar
 
   
 
-*   **Saturday, July 10: 9:30 am**![](https://www.wizards.com/sideboard/images/ptsea04/blog11.jpg)
+*   **Saturday, July 10: 9:30 am**![](https://i.ormos.uk/26/2c/262c6d39dd5e5e5ec90d8d4946dfb9f4ea1995a8884755aba1b4b9d2fe3c94e2.jpg)
 
 I was talking with the members of The Max Fischer Players prior to the start of the day's first draft. They were arguing about Josh's assertion that their team did not need to have a green drafter. Josh had participated in and observed countless practice drafts at TOGIT in the weeks leading up to the event and his strategy was gleaned from that experience. TOGIT was the site of a Magic summit with Phoenix Foundation, Cosmic Tones for Mental Therapy, Von Dutch, Shenanigans, The American Way, and a couple of other teams gathered in New Jersey for an intense week of practice. 
 
@@ -453,7 +453,7 @@ Both Pat and Josh ended up going green-white. Pat had two Loxodon Mystics and a 
 
 "How do you want me to run my mana for the Angel? I'm listening…four Swamps, four Plains…?"
 
-![Magic makes me sleepy.](https://www.wizards.com/sideboard/images/ptsea04/blog12.jpg "Magic makes me sleepy.")
+![Magic makes me sleepy.](https://i.ormos.uk/b2/4b/b24bc4cf6c9236cb333472b55b9461b0df85079f7fc8120d63091ab4a01433bf.jpg "Magic makes me sleepy.")
 
 Chris Pikula put his foot down, "You are not running the Angel. Josh is insane!"
 
@@ -469,7 +469,7 @@ It should be noted that the only losses that The Max Fischer Players have taken 
 
   
 
-*   **Saturday, July 10: 8:45 am**![Yoo-hooo... Runnin crew!](https://www.wizards.com/sideboard/images/ptsea04/blog10.jpg "Yoo-hooo... Runnin crew!")
+*   **Saturday, July 10: 8:45 am**![Yoo-hooo... Runnin crew!](https://i.ormos.uk/f9/8c/f98c2f29fcb5deddd675e9edf15dc7292fa02f8816cab1f0e97b2f467cc2c668.jpg "Yoo-hooo... Runnin crew!")
 
 The fate of Josh's boys… I Blame Bung was still playing against Team Niccolo Macchiavelli last night after every other match had ended. They had a time extension and the crucial Game 3 came down to extra turns. Adam Hurd was facing off against a Greater Harvester and his Mirror Golem had just been Shattered. There was almost no chance of him winning on the extra turns and the best he could hope to do was stay alive. He managed to do so, but a tie eliminated both teams. Adam waited to see if his opponent had any interest in conceding and there was tense couple of minutes as both teams waited for the other to blink. Finally, the table judge broke the silence and demanded a result…
 

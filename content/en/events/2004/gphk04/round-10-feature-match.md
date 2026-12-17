@@ -687,7 +687,7 @@ render_recovery:
 ---
 ### Albertus Law vs. Jin Okamoto
 
-![](http://www.wizards.com/sideboard/images/gphk04/r10fm1_1.jpg)
+![](https://i.ormos.uk/d8/d4/d8d4d837b2bd05521bb0c0f0df8f1edaeea6f693665acaf7015130aa3174d0e7.jpg)
 
 Jin Okamoto is known as the Last Emperor. The Japanese player was the last winner of the now defunct APAC championships. When they canceled that tournament he was given his royal nickname. Jin has kept a low profile since his finals appearance at Worlds at the end of last season and was hoping to nab a Top 8 this weekend.
 
@@ -717,7 +717,7 @@ Jin reread the enchantment and shrugged. He cast an Arcbound Hybrid and got in f
 
 Law played the Bruiser and moved his Greaves doing seven points to the Last Emperor. He moved the Greaves back to his Enforcer after combat. Jin slapped the Gauntlets on his Cub and came over for eight. He had left his Hybrid back and moved the Gauntlets to his untapped guy in the second main phase. 
 
-![](http://www.wizards.com/sideboard/images/gphk04/r10fm1_2.jpg)
+![](https://i.ormos.uk/1c/31/1c31bbb8cbe29ad1b426cdb706a2856b25900626dfc79a4cb159cd430c50b7eb.jpg)
 
 Law's Neurok Familiar flipped a Plains into the bin. He moved the Greaves over to the flier and passed the turn. Jin had a Whispersilk Cloak and he put it on his Hybrid for an unblockable six points of damage with Law on five and the match.
 

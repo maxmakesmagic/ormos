@@ -63,7 +63,7 @@ render_recovery:
 ---
 Osyp Lebedowicz was playing a mono-red Goblin deck this tournament while Geoffrey Siron - last seen playing a near-mono-red draft deck while winning Pro Tour-London - was playing Golgari Madness, the Tog/Madness hybrid deck that has kept him and Craig Jones near the top of the standings for most of the tournament.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm13_sironosyp.jpg"></div><div><i>The crowd gathered to see what Osyp and Geoffrey were up to.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/57/e9/57e9118e575fe82bb374636ff93cb1230ce126fb0551121ca9c1812736822a82.jpg"></div><div><i>The crowd gathered to see what Osyp and Geoffrey were up to.</i></div></td></tr></tbody></table>
 
 Mike Flores and I were discussing the matchup before the round and it was his contention that the Tog hybrid could not withstand a blistering early game from Goblins or Affinity. He seemed startled that the deck had been doing as well as it had with so many of those two archetypes running around. Hopefully this match between the American and Belgian standouts would shed some light on the subject. 
 
@@ -93,7 +93,7 @@ Osyp suddenly brightened, "You don't have them?"
 
 While the continued shuffling, a spectator's phone rang and he answered it. Osyp looked up sharply and chastened him, "Hey, do you mind? This is kind of an important match here."
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm13_osyp.jpg"></div><div><i>When Osyp wasn't playing to the crowd, he was lost in deep thought.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f6/c0/f6c077ac6a9bd9ce8f8bb7a49b531f41d1dadfe94fa64eb98204f5039fb33c2f.jpg"></div><div><i>When Osyp wasn't playing to the crowd, he was lost in deep thought.</i></div></td></tr></tbody></table>
 
 "Sorry Osyp," smirked the offender. 
 
@@ -113,7 +113,7 @@ But Osyp wasn't done with the show. He looked over at Ryuchi Arita's girlfriend,
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm13_siron.jpg"></div><div><i>Siron could only watch as Goblins flooded the board.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/1a/a7/1aa7649a42ad14df4ca2170c7200231c20772fcae4c9681c75919cd5dbe8e324.jpg"></div><div><i>Siron could only watch as Goblins flooded the board.</i></div></td></tr></tbody></table>
 
 Game 2 was filthy. Osyp led off with a Skirk Prospector and on the second turn used it to set off double Seething Song into Warchief and Ringleader (he only snagged a Prospector, pushing two Blood Moons to the bottom). Siron was able to Echoing Truth the Warchief and minimize the carnage, but when he untapped and played a Tog, Osyp shut him down with Pithing Needle. 
 

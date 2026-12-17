@@ -84,7 +84,7 @@ render_recovery:
   - Compulsive Research
   occurrences: 92
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/worlds05/fm11_romaokarsten.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dimir met Dimir late on Day Two.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/71/68/7168727c1ae6a55227953d0b6fca32710293161dbd95d90f4812c0b79f6af698.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Dimir met Dimir late on Day Two.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Carlos Romão and Frank Karsten are currently second and fourth in the standings, respectively, and drafted next to each other at table one before Round 10. In fact, they both ended up drafting the Dimir Guild, a fact that should favor Romão since he was passing to Karsten in packs 1 and 3. Karsten is splashing red for Viashino Fangtail and Galvanic Arc, while Romão has only blue and black.
 
@@ -98,7 +98,7 @@ Karsten is a solid player with a recent top 8 in Nagoya, while Romão is a forme
 
 Romão applied some early pressure with a Halcyon Glaze (cast through a Terrarion, since he only had one Island) but Karsten put a stop to that with Clutch of the Undercity. The Dutch player then took control of the skies with Cerulean Sphinx. Romão summoned Dark Confidant, which surprised Karsten, who commented, "Risky business…uh, yep." He attacked Romão to 12 and then used Tidewater Minion to power out a turn-eight Nullstone Gargoyle.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm11_romao.jpg"></div><div><i>Romao, the 2002 World Champ, was moving up the leaderboard.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d6/49/d6491695729dc521fd192d845d514a261a6ba63c8b9fc801c78375f7ba3c0afd.jpg"></div><div><i>Romao, the 2002 World Champ, was moving up the leaderboard.</i></div></td></tr></tbody></table>
 
 Romão revealed an Island with the Confidant and dredged a Stinkweed Imp that traded with the Gargoyle. This allowed him to Peel from Reality Karsten's Sphinx and his own Confidant, a fine play since he was at a precarious 7. When Romão added Belltower Sphinx and a new Stinkweed Imp, it looked like he had the game locked up, as he also had a Vedalken Entrancer that was slowly grinding away at Karsten's library.
 

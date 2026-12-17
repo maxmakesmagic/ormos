@@ -71,7 +71,7 @@ We couldn't leave out the cutest of cards to make an impact this weekend, as fiv
 * * *
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana%20Crypt)
+![](https://i.ormos.uk/c6/62/c662132c75c96f06026e41884131725e53dbd8d847c7adba87ac569b24775909.jpg)
 
 ### 5\. [Mana Crypt](https://web.archive.org/web/20141207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Crypt)
 

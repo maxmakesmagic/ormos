@@ -52,7 +52,7 @@ archive_source:
   sha256: c1ab8913dc02820e468454ab23b209e18a3d3573a37b07d4e6bfd4912d937c68
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_wafotapa.jpg)
+![](https://i.ormos.uk/1d/f6/1df640a88ab2c8e7af3ac954682eed7d82753ffa65eaa839484e8627e60af411.jpg)
 
 ### Guillaume Wafo-Tapa
 
@@ -85,7 +85,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_nelson.jpg)
+![](https://i.ormos.uk/42/d3/42d32c2c956872897282e0d011e7cf98ad0f430368d07ba79863dc071ff1c4ed.jpg)
 
 ### Brad Nelson
 
@@ -119,7 +119,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_ma.jpg)
+![](https://i.ormos.uk/d5/91/d591f94b066d451659e89e5705dd708f2417f85ff3c6ac5116c01c762586b5da.jpg)
 
 ### Thomas Ma
 
@@ -153,7 +153,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_jacob.jpg)
+![](https://i.ormos.uk/79/03/7903ddf8bfc86a2e7e82d1dc642b66a9381b050ee52550bee4a69eca49faa2c2.jpg)
 
 ### Michael Jacob
 
@@ -187,7 +187,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_kibler.jpg)
+![](https://i.ormos.uk/32/da/32dae73625923c0f3739b88867913df897ecedd172813aff11c21843a20a26c9.jpg)
 
 ### Brian Kibler
 
@@ -226,7 +226,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_lybaert.jpg)
+![](https://i.ormos.uk/c2/b4/c2b421bb0fbf9b431d20327a1b5a2968537671a8b441a5e8a3365befbec6f720.jpg)
 
 ### Marijn Lybaert
 
@@ -259,7 +259,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_budde.jpg)
+![](https://i.ormos.uk/8b/8a/8b8a357b2c8c57a7651f8e9de85834e54c0af52ebb7571275e905f74f18af2a2.jpg)
 
 ### Kai Budde
 
@@ -289,7 +289,7 @@ render_recovery: []
 
   
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptams10/top8_rietzl.jpg)
+![](https://i.ormos.uk/fb/77/fb77670b11887cb91b380da3c8d2551cd50e5571c47b506b7da84f605af665e2.jpg)
 
 ### Paul Rietzl
 

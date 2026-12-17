@@ -187,7 +187,7 @@ This match pits grizzled Pro Tour veteran Jelger Wiegersma against relative newc
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm11_jelger.jpg"><br><i>Wiegersma had to stay one step ahead of Goron</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/92/43/924389d6249f8b9ed6efb4068cdccba38167385a4b09b44e1a30d7d443050c59.jpg"><br><i>Wiegersma had to stay one step ahead of Goron</i></td></tr></tbody></table>
 
 Goron began this one with a double mulligan, then had his hand stripped by two Castigates. The first revealed Congregation, Hierarch, Goryo's Vengeance, and Shizo. Congregation was removed from the game, followed by Vengeance next turn off the back of a new signet and Castigate No. 2. Goron looked to be out of gas as Jelger began running a City-Tree, but a Loxodon Hierarch followed by Greater Good looked like he might be able to get something rolling. 
 
@@ -209,7 +209,7 @@ A Castigate from Jelger revealed Cranial Extraction, Bottled Cloister, Yosei, We
 
 Greater Good came out and Jelger opted for Castigate rather than a Mortify on the Greater Good. Castigate hit Yosei, leaving Cranial Extraction and Bottled Cloister in his opponent's hand. At five mana, Goron simply said go rather than cast any of his spells. In response to the rat on Jelger's turn however, Goron roared into the lead with a Goryo's Vengeance on Kokusho, setting up a 10-point swing in life and a new set of cards for his hand off of Greater Good. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm11_goron.jpg"><br><i>Goron's steady hand paved the way to victory</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c1/c6/c1c66ee0a4da6630fab4f96b03627d0928234ae948afa9d876cbc25c8b18f101.jpg"><br><i>Goron's steady hand paved the way to victory</i></td></tr></tbody></table>
 
 Jelger gave an audible sigh seeing the card, knowing it had come off the top since he'd just used Castigate to make sure the coast was clear. It's a scenario anyone who has ever played discard knows well; that painful moment where you've discarded your opponent down to something manageable but then they pull away with help from their deck at that crucial moment. 
 

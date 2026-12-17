@@ -293,7 +293,7 @@ Both players brought blue decks to the table, with Herberholz splashing red for 
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r7_herberholz.jpg"><br><i>Mark Herberholz watches Stein's play closely.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/47/51/47517abd86346cc232f75536c69dde14ab917fbadc9bf54e6f85533aeef86ed3.jpg"><br><i>Mark Herberholz watches Stein's play closely.</i></td></tr></tbody></table>
 
 Herberholz won the die roll and elected to play. Both kept their hands.
 
@@ -373,7 +373,7 @@ With a far less obvious turn three, Stein elected to play Lurebound Scarecrow, b
 
 The Lurebound Scarecrow brought Herberholz to 16 for the first damage of a Game 3 that was already going longer than Game 2. He followed it up with Sturdy Hatchling, which was bit by Biting Tether, providing a potentially dangerous creature for Herberholz's nearly mono-blue deck. Instead, Herberholz threw it in front of the oncoming Lurebound Scarecrow, effectively trading his Biting Tether for the Hatchling.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat08/r7_stein.jpg"><br><i>Sam Stein is no stranger to playing under the lights.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e1/fe/e1febe192ae23ffc5a8a5dd1f93baa9b3d1bef29489eb23a37d4d6d299ccaaab.jpg"><br><i>Sam Stein is no stranger to playing under the lights.</i></td></tr></tbody></table>
 
 Stein followed with Briarberry Cohort and Kitchen Finks, while Herberholz countered with the stalwart of Game 1 in Wicker Warcrawler. Whimwader threatened to make things complicated should Herberholz play a blue permanent.
 

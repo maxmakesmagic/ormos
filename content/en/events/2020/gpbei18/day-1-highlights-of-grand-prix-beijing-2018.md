@@ -111,7 +111,7 @@ As for three-time Grand Prix Champion Yuta Takahashi, [Dread Shade](https://web.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zahid%2C+Djinn+of+the+Lamp)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zahid%2C+Djinn+of+the+Lamp)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mahamoti+Djinn)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)
+[![](https://i.ormos.uk/4b/24/4b24b8253b45cd7075dd0241c1a66b0378e6c212bc070861ee0637a31aceddb7.jpg)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)
 
 Silver pro Yoshihiko Ikawa placed 17th at Pro Tour *Ixalan* and named [Siege-Gang Commander](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander) as his most memorable card.
 
@@ -121,7 +121,7 @@ Silver pro Yoshihiko Ikawa placed 17th at Pro Tour *Ixalan* and named [Siege-Gan
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fight+with+Fire)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
+[![](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 
 5th-ranked Yuuya Watanabe loves to [Fight with Fire](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fight+with+Fire) because it reminded him of [Urza's Rage](https://web.archive.org/web/20180505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage). "It was true love," Watanabe said. "Both these cards are very similar, and they are both extremely powerful."
 

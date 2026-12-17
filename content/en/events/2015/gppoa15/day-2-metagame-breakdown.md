@@ -66,9 +66,9 @@ This long list might be a little tough to handle, so I loosely grouped them into
 
 Aggro decks are pretty easy to define. Their plan is to win by damage as quickly as they can, often through the use of cheap creatures, often supported by burn spells or a light touch of removal or counterspells.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
 Affinity is the clear leader in this category, with nearly 10% of the Day 2 metagame choosing to harness the power of [Cranial Plating](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating), [Arcbound Ravager](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Steel Overseer](https://web.archive.org/web/20151101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Overseer). Merfolk is surprisingly the next most popular archetype despite it being an utterly terrible matchup against Affinity. However, the combination of pressure and counters work great against the combo decks in the field.
 

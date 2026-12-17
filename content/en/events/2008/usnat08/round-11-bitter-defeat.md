@@ -70,7 +70,7 @@ render_recovery:
   - Mistbind Clique
   occurrences: 22
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r11_cheon.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon sports Faeries ‘n’ Finkel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/86/8b/868b9f25fa388cd41cc427110c316b4e2de13d5ca156f7cf6a2a1fdd1e4dc48d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon sports Faeries ‘n’ Finkel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Before the match our players discussed the draft portion of the event.
 
@@ -96,7 +96,7 @@ The players thumbed through their sideboards in relative silence before shufflin
 
 McDaniel took the play and kept, but Cheon made the first play with a suspended Ancestral Vision. McDaniel added Mind Stone on his second turn, and the ominous turn-two Bitterblossom came down for Cheon. McDaniel had no turn-three play, but Cheon sure did: another Bitterblossom. At the end of the turn, McDaniel’s Unmake took care of Cheon’s first 1/1 flyer.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r11_mcdaniel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris McDaniel’s Standard record has been spotty, but his draft skills have kept him at the top tables.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/82/93/829326229c411528efad1ebde623aeca6bcd98b78fd25298b2f6008afd8240cb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris McDaniel’s Standard record has been spotty, but his draft skills have kept him at the top tables.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 Turn four saw a Beseech the Queen from McDaniel, and Korlash came into his hand. Could he stick the large black grandeur creature and race the tokens?  

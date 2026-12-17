@@ -86,7 +86,7 @@ Oiso decided to go for the throat with a Terravore. Nassif allowed it to resolve
 
 Nassif, with only cantrips and Condescends in hand, began to do some mental math on how much damage he was willing to take from the beast. Nassif had to let the creature continue to attack, as casting Ice left him wide open for a lethal Balancing Act. Oiso looked like he was willing to take the risk, but ultimately passed with Nassif at 5 life.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm13_oiso.jpg"></div><div><i>Oiso tried to wear down Nassif in Game 1.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/18/94/189462ef36d587a8058acef34e2eb49c8f0eaa2bafe0afc09055749068f4b220.jpg"></div><div><i>Oiso tried to wear down Nassif in Game 1.</i></div></td></tr></tbody></table>
 
 Nassif did draw a Brushhopper of his own, but chose to try to bait a counter out of Oiso's hand with multiple Ice first. Oiso didn't rise to the bait and stoically let his creature become tapped each attack step and passed the turn.
 
@@ -100,7 +100,7 @@ Nassif offered his Terravore in trade and Oiso took killed them both off. Nassif
 
 Nassif 1, Oiso 0
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm13_nassif.jpg"></div><div><i>Nassif knew his Pro Tour life was on the line in Round 13.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/30/32/3032c3f0e7c3df0f4355d756096be9b470364038ed663d6decaeadba5be38676.jpg"></div><div><i>Nassif knew his Pro Tour life was on the line in Round 13.</i></div></td></tr></tbody></table>
 
 ### Game 2
 

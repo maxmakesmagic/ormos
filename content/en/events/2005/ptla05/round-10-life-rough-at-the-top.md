@@ -73,7 +73,7 @@ render_recovery:
 ---
 At Pro Tour Philadelphia Jeff Novekoff took a deck he got from a friend and battled into the Top 8 before Gadiel Szleifer took him down. For this event he said he practiced more and brought a deck of his own creation, Red Rock. The deck takes a traditional black-green Rock deck and adds red for Flametongue Kavu.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm10_novekoff.jpg"></div><div><i>Novekoff came into the round at the top of the charts.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2c/90/2c908fd2efcc25a6e364fa72584e1ec2ce5fe94ac00fd06d2c1bc5c62c1cbb05.jpg"></div><div><i>Novekoff came into the round at the top of the charts.</i></div></td></tr></tbody></table>
 
 Tsuyoshi Fujita brought a Boros Deck Wins. That is, take a traditional Red Deck Wins deck and add Kataki, War's Wage, Isamaru, Hound of Konda and Goblin Legionnaire while leaving in the burn and land destruction present in Red Deck Wins. Tsuyoshi was no stranger to red. He took a Red Deck Wins deck to a 9th-place finish at the other Extended Pro Tour this year in Columbus.
 
@@ -103,7 +103,7 @@ All of a sudden Jeff scooped. Tsuyoshi seemed surprised.
 
 Tsuyoshi 1, Jeff 0
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm10_fujita.jpg"></div><div><i>A quiet calm surrounded Fujita as he steamrolled into Round 11.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/9b/0d/9b0d870ee78a8088282209482151f50f7e2676cb2f1f8958301490bfeabc6780.jpg"></div><div><i>A quiet calm surrounded Fujita as he steamrolled into Round 11.</i></div></td></tr></tbody></table>
 
 ### Game 2
 

@@ -83,7 +83,7 @@ render_recovery:
   - Death Cloud
   occurrences: 36
 ---
-![](https://www.wizards.com/sideboard/images/aunat04/fm5_1.jpg) Greg Romans sure did cut it fine last night making it into the nationals in the very last grinder of the evening. Tristan Gall has been a solid player for many a year now posting consistent results in almost every tournament he goes to. Romans admits that he's pretty happy with the draft and Gall was surprised that no one at all was really drafting green yet the one green deck he did see was really bad. "I'm playing green too," laughed Romans, "As you'll soon see".
+![](https://i.ormos.uk/2f/91/2f91fd9dc510471d304fca36cbf65ab6a329ae96d34871233ef1011db3f20342.jpg) Greg Romans sure did cut it fine last night making it into the nationals in the very last grinder of the evening. Tristan Gall has been a solid player for many a year now posting consistent results in almost every tournament he goes to. Romans admits that he's pretty happy with the draft and Gall was surprised that no one at all was really drafting green yet the one green deck he did see was really bad. "I'm playing green too," laughed Romans, "As you'll soon see".
 
 ### Game 1
 
@@ -99,7 +99,7 @@ This time its Romans turn to take a mulligan and Gall leads out with a first tur
 
 Romans plays out a 5/5 Skyreach Manta thanks to his Reflection and then dumps out a Tangle Asp, passing the turn back across to Gall. Serum Visions allows Gall to take a look at his library and he follows up with a Bottle Gnomes and a Steelshapers Gift for Grafted Wargear. Iron-Barb Hellion joins the team for Romans who thinks for a long time before sending in his whole team. Gall elects to triple block the Hellion with his Bottle Gnomes, and Spire Golem and Skyhunter Prowler. Romans quickly decides to kill off the Spire Golem with all 5 damage and passes back the turn. 
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm5_2.jpg)
+![](https://i.ormos.uk/0b/2d/0b2d76aa2b7e479ecedba7761063b8444d077b678f0dd63d9f75dffd948e129d.jpg)
 
 Gall attacks with his two Skyhunters and casts a Loxodon Mystic. Romans thinks again before sending in his Asp and his Manta, with one of the Prowlers diving in front to prevent any damage. Romans then plays out a Sylvok Explorer and passes the turn. The searched Wargear enters play on Galls side strapped to the Prowler and he attacks with his Gnomes and Prowler, dealing 5 damage to Romans. The Manta gets tapped down by the Mystic and Romans shatters the Wargear, sending in the Explorer and the Asp. "Was that a peel?" asked Gall, "Yeah that was a peel" admitted Romans openly. Gall then played out a Duskworker and passed the turn. The Mantra was once again tapped down in the attack phase and Romans dropped down a Whispersilk Cloak and equipped it to the Mantra. Gall attacked with his Duskworker and Romans decided that he was going to throw his Asp in front. Romans attacked back with his Manta as it could no longer be tapped down and then cast Death Cloud for 6 ending the game.
 

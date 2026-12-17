@@ -79,7 +79,7 @@ A long day was nearing its end. Both players had some good days, but Amiel arriv
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/amiel_finals.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Amiel Tenenbaum in doubt if he could continue his winning streak through the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/55/5f/555f0b4b6a8cdd6d446efa065c965daaa249dde1b53d06a307efb939d6389a71.jpg">&#10;        </div>&#10;        <div>&#10;          <i> Amiel Tenenbaum in doubt if he could continue his winning streak through the finals.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Card drawing and Cryptic Commands commanded the early game. Amiel was first to press home with Think Twice, but Cheon got the bigger reward from his Ancestral Visions. Two Cryptic Commands that Amiel burned early for tempo and card advantage put the Frenchman ahead. The two players were keeping up neck by neck in terms of card advantage, with Cheon suspending a second Visions, Amiel thinking Twice twice again, and suspending Ancestral Visions of his own.
 
@@ -105,7 +105,7 @@ When the Ancestral Visions were about to resolve, both players spoke in tongues,
 
 With Ancestral Visions pending and one more creature than Cheon, Amiel looked positively ahead. The problem in this match-up was that imperfect information multiplied into unpredictability even more than usually, and one card could turn almost any tide. Take Oblivion Ring, for example. Cheon used it to remove Sower of Temptation and got his Brine Elemental back. Amiel tried to reverse that at least temporarily with Venser, but Cheon wouldn't let it fly: "I Venser your Venser."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/cheon_finals.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon was unsure if he'd master the complicated control mirror successfully after two long days. </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/93/7d/937d6192494d0b178dbb77840eb539ca95f79019698c456623461a87c8fd34ab.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paul Cheon was unsure if he'd master the complicated control mirror successfully after two long days. </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Now Paul Cheon was tapped out, giving Amiel the window he wanted to effectively use Venser. Amiel, though, tried to target the Sower of Temptation. That, of course, did not work, so Amiel had to return Oblivion Ring to Cheon's hand, gaining control of his Sower and Brine Elemental. But the Legend rule killed both Vensers.
 
@@ -129,7 +129,7 @@ Jace kept Cheon ahead and gave him options, options like suspending a second Chr
 
 This time, Amiel brought Faerie Trickery, and Cheon had Cryptic Command. Amiel had a second Trickery, and it looked like both players were sitting on Rune Snags. At least Cheon was, who used two Rune Snags to push Chronicler through. Amiel had to go to 4 life, before he could snag the Chronicler away from Cheon with Sower and Temptation and save himself from certain death.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/both_finals.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Congratulations to Paul Cheon, winner of GP Krakow, and finalist Amiel Tenenbaum!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/77/fb779202cf28db5ffb63651b521c35a1669e03eb951e0bbe3b6370ab7a94aa7d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Congratulations to Paul Cheon, winner of GP Krakow, and finalist Amiel Tenenbaum!</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Still, Cheon had 13 life to play with. A single successful attack with anything but an Assembly worker token would mean the first American champion at a GP since ages ago. Morph from Cheon met Rune Snag for six mana from Amiel. Cheon paid. Rune Snag #2, this time for eight mana, was too much for Cheon, who let his Brine Elemental slip away. Instead, Cheon had Oblivion Ring, removing Sower of Temptation and getting back Chronicler.
 

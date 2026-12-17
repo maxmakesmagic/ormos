@@ -68,7 +68,7 @@ The latest in an event-long string of grudge matches and re-matches, Round 13 of
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/r13_wafo-tapa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel's lucky pink moose hat didn't keep him in contention, but it may yet do the trick for Guillaume Wafo-Tapa </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/64/a8/64a8f6b70355b9c572d695e9fcdf2b0e297f5864269c80d65a040c852aea82a1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel's lucky pink moose hat didn't keep him in contention, but it may yet do the trick for Guillaume Wafo-Tapa </i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mitamura mulliganed, and led off with Ancestral Vision. Wafo-Tapa, having inherited the Pink Ruel Moose Hat, answered with Chalice of the Void for one. This was a blow to Mitamura, who failed to draw a third land and would have loved to Brainstorm. He suspended another Ancestral Vision.
 

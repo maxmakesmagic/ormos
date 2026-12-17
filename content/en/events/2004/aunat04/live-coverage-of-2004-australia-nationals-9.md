@@ -85,7 +85,7 @@ Hart plays out a temple of the False god and two Wayfarer's Baubles. Smith plays
 
 Crystal shard enters play for Smith and Hart decides its time to cast the Obliterate and powers straight out with a Bauble. Thirst for Knowledge is met with a condescend for one from Smith who jokes that he should have let him look at the cards before countering and then calling over a judge. The two then pass the turns back and forth with nothing to play but land. Smith tries to break the stalemate with Eternal Witness but Jake double Mana Leaks after Smith was able to pay for the first one.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm3_1.jpg)
+![](https://i.ormos.uk/38/a2/38a240fd26869412b5c19e314719e0e96cc2e3ff5a12227295c06008da02b327.jpg)
 
 Solemn Simulacrum is met with an Annul and Reap and Sow destroys Harts Temple of the False god. Thirst for knowledge from Smith results in hid discarding an Oxidize and a Viridian Shaman. Creeping Mould targeting a mountain forces Jake to count his graveyard to check to see how many are left in his deck before he lets it resolve. A mould the turn later also targeting a mountain slides through. Hart plays out a Darksteel Ingot and Smith attempts to Condescend for three, which is met with a Mana Leak from Hart. Smith casts Thirst for Knowledge and discards condescend and another Viridian Shaman, digging deep into his library for threats. 
 
@@ -101,7 +101,7 @@ Hart leads 1-0
 
 This time its Hart doing the mulliganing however he doesn't have to go as low down as Smith was forced to in the first game. Hart gets things underway with a turn two Darksteel Pendant. Unfortunately for Smith he is forced to start discarding on turn 4 having kept a bomb of a hand but not drawing a third land. During the discard step Hart casts a Thirst for Knowledge and then casts a main phase ingot. Smith draws a land but has no plays and passes the turn.
 
-![](https://www.wizards.com/sideboard/images/aunat04/fm3_2.jpg)
+![](https://i.ormos.uk/81/09/8109d0e25471d8d664033ab2335f301780e9aa0298f46510affd5d804977b6f8.jpg)
 
 Hart plays out March of the Machines and attacks for 5 passing the turn across to Smith.  
  Holding his breath Smith plays down another forest to make enough mana to cast a Creeping Mould for the March of the Machines but of course it is met by a Mana Leak. Hart then drops another land, attacks, and casts obliterate and Smith simply concedes the match. 

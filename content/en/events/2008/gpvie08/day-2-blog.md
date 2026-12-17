@@ -245,7 +245,7 @@ Koska played Dark Confidant, but was slightly on the back foot in the face of so
 
 Attacks from Nagy took Koska to 7, and cost him his Dark Confidant. Tarmogoyf was staring down Doran, Treefolk Harbinger and another Tarmogoyf. Koska dug deep, and played a second Tarmogoyf. He had a Smother for Doran, and a double block on his opponent's Tarmogoyf to put him up on the board, if not on life. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd10Koska.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koska with the two land special</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/36/a9/36a906aaacec39c06593ffd6bcfe111c895566719fa08a3a4aa01935043b725c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Koska with the two land special</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Backup Dorans from Nagy met a concerned "Hmmmmmm" from Koska, who had rallied a defence, but was still not in a position to attack Nagy's 15 life. The game had reached impasse, and each player set about refueling. Nagy was short on land, but had a Dark Confidant to address the problem with. Koska's turns were quieter. One of his Tarmogoyfs was taken down by Vindicate, and a blind Cabal Therapy missed for him, showing Loxodon Hierarch and a pair of Chrome Moxes to be Nagy's only cards.
 
@@ -273,7 +273,7 @@ András Nagy wins 2-1
 
     *by Tobias Henke*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd11Eigner.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eigner works it out</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5f/c1/5fc1783bd0fc12c4a4fc34192d80b8820dc170bc96c3d7af32abaa103e1ec9b2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Eigner works it out</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nikolaus Eigner won the last Grand Prix Vienna back in 2004. Apparently, he is back for more, sitting currently undefeated (one draw) at the top of the standings. Eigner is playing the amazingly popular Dredge deck, as is Saitou.
 
@@ -295,7 +295,7 @@ A third Careful Study by Eigner finally found a Chain of Vapor. The Austrian's B
 
 Eigner 1 –1 Saitou
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd11Saitou.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Don't blink or the Player of the Year will get you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8d/93/8d93b82154257a70d2934541cb7e0a69192c8749a7d6ba6dba7889cfb970e156.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Don't blink or the Player of the Year will get you.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Saitou chose to play first, but had to mulligan his first seven, while this time Eigner had Leyline of the Void – two of those, that is. With Chain of Vapor being the first and only line of defense against this particular wrecking ball (apparently, neither of the players is packing Echoing Truth), things weren't looking good for Saitou, who went for Narcomoeba beatdown instead.
 
@@ -313,7 +313,7 @@ When on turn three Eigner first played Breakthrough (X = 1), discarding two of b
 
 Remi Fortier is, it is pretty safe to say, in his element. The winner of Pro Tour Valencia first shot to prominence playing control in Extended, and he hasn't seen any reason to deviate from that plan for this weekend in Vienna. This was the plan too for Italy's Riccardo Neri, as the two faced off in round 11, each in good shot to top eight if they continued their strong performance from Saturday.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd12Fortier.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortunate Fortier Thinks</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9f/52/9f5235068e541eb5414965e8f7d9cda5d9883e6a282f475129ebbf46ad9a702d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Fortunate Fortier Thinks</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Fortier won the roll and led with a Breeding Pool and Ancestral Visions, one of the signature cards of 'Previous Level Blue'. Each player was happy to play draw-go in this matchup. The first counter fight was a Remand on Thirst For Knowledge, as Neri made tried to get ahead on cards prior to Ancestral Visions making his life difficult.
 
@@ -337,7 +337,7 @@ Fortier was tapped out with no cards in hand. Another Trinket Mage for Neri help
 
 Riccardo Neri 1 – 0 Remi Fortier
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd12Neri.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ricardo Neri is unafraid in the face of a Pro Tour winner</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b8/d1/b8d19dcd59f167284c6d2a6dd2bfcc701ec7d6863f9a1d18622ed601e442fb2c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Ricardo Neri is unafraid in the face of a Pro Tour winner</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 By this point 43 minutes had expired in the match, giving Fortier an uphill struggle for the win which must have been a concern in his sideboarding. Among others, he brought in Molder Slug, the solid beater that can fight get through Counterbalance, and handily eat awkward Shackles, Tops and Explosives.
 
@@ -385,7 +385,7 @@ Guillaume Wafo-Tapa wins 2 – 0
 
     *by Tim Willoughby*
 
-<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://www.wizards.com/sideboard/images/gpvie08/Viennas-Flock-of-Zebras.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Vienna's Flock of Zebras</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
+<table>&#10;      <tbody><tr>&#10;        <td>&#10;          <div>&#10;            <img src="https://i.ormos.uk/39/d2/39d22ddb7633142f55da0e5be5e4f41563c06639c37221f76e0d221726be2853.jpg">&#10;          </div>&#10;          <div>&#10;            <i>Vienna's Flock of Zebras</i>&#10;          </div>&#10;        </td>&#10;      </tr>&#10;    </tbody></table>
 
 Yesterday's Grand Prix performance was nothing short of miraculous from a judging and tournament organization standpoint. With so many players, to be able to be done with the final round of day 1 by 9pm set a whole new standard of excellence in tournament organization. It wasn't as if there weren't interesting rules questions over the course of the day either.
 
@@ -413,7 +413,7 @@ To be honest, nobody finished X-10 here in Vienna, but even X-3 wasn't enough to
 
 With just two rounds left in the Swiss portion of this Austrian tournament, now is the time that players are really fighting to lock up spots in top 8, and amongst them are German player Jakob Schnider, and Rasmus "Big Oots" Sibast of Denmark.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd14Schnider.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jakob Schnider</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6c/ac/6cacf772b506efd7132c49448fbb7b7ffd7f8c5a296eea9181b43a495f34ad6b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Jakob Schnider</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 This is a classic aggro against control matchup, where Schnider's red men face off against blue green Tron from the biggest of the Oots.
 
@@ -433,7 +433,7 @@ Big Oots had a Goyf of his own, and deployed it in what seemed likely to be a de
 
 With just 7 more damage to do Schnider was all out on the attack plan, casting Countryside Crusher, then doing so once more when Venser, Shaper Savant came down to bounce the Giant. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd14Sibast.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rasmus Sibast</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/e6/98/e6983efc966d767408b78d81b1ca43de15e7f663d9f41a952b7dda58325cf6c4.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Rasmus Sibast</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 By now Sibast had built his full Urzatron, and was in relative control. A Triskelion killed Countryside Crusher before it could get too big. Condescend stopped a Molten Rain to break up the Tron. It also found a Gifts Ungiven, providing Schnider with the tough choice between Life From the Loam, Academy Ruins, Mindslaver and Urza's Tower. Ultimately Sibast would have access to whichever he wanted, it was just that he had to jump through some Life From the Loamish tricks to get that Ruins going.
 
@@ -455,7 +455,7 @@ Rasmus Sibast wins 2 – 1
 
     *by Tobias Henke*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd15Thaler.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Thaler has a big turn - Creiche has an island</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/bb/aabb0ad25bb1d0aeb56d91cdbd6b33fbadff31db06165d7b92e1c369d2abd9bb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Thaler has a big turn - Creiche has an island</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Sebastian Thaler is running Dredge, while Selim Creiche is here with a Next Level Blue variant. Both players are currently at 36 points and need one more win to make top 8.
 
@@ -465,7 +465,7 @@ Even more amazing – those three creatures really seemed to be enough to put Cr
 
 Thaler 1 – 0 Creiche
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpvie08/Rd15Creiche.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Creiche sits and watches as Dredge does its thing</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9d/4f/9d4f70a4a07cf429605c43189d9da1c747b03299db6b6e58b79db51c73f71b0b.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Creiche sits and watches as Dredge does its thing</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Creiche boarded Tormod's Crypt, Gaddock Teeg and also some copies of Ancient Grudge, on the one hand to combat possible and even likely Pithing Needles from Thaler's side and on the other hand, because just about anything'd be better than Vedalken Shackles...
 

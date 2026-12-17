@@ -89,7 +89,7 @@ Absolute Samuals are a German team that have been going for a long time although
 
 The players were eager to go after the byes but had to wait for a deck check, ten minutes later the game could begin.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm1_1.jpg)
+![](https://i.ormos.uk/51/bf/51bf98e09799ae474f1372f24eefc315d880f3edfd87494339e7ad105fd92da9.jpg)
 
 ### Game 1
 
@@ -137,7 +137,7 @@ Now in time-added-on Blech tried to handle the airforce with a surprise Tangle S
 
 Getting desperate Blech swung with his whole team, straight into an entwined Roar of the Kha
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm1_2.jpg)
+![](https://i.ormos.uk/a6/14/a614e449db8a93253b93ee738c5bd9193bdfa63cf086b6909cb648a7d2ef11cb.jpg)
 
 Brucker's match ran out into a 1-1 draw meaning Blech had to win here to take the match for his team.
 

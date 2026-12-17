@@ -1542,7 +1542,7 @@ I took my chances not having a good match-up against aggro with my list and didn
     *by Frank Karsten*
   
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpman14/Juan%20Carlos%20Adebo%20Diaz%20%28left%29%20vs%20Sebastien%20Knoerr%20%28right%29.JPG) 
+![](https://i.ormos.uk/41/cd/41cd67f169465d584fc4715bc723efea8b8664f2314dacbb5d6e6e7b3160e74f.jpg) 
 
   
 
@@ -1556,7 +1556,7 @@ In Game 3, Knoerr used discard spells to strip Abdedo Diaz of creatures, and the
 
 **Juan Carlos Adebo Diaz 1 - Sebastien Knoerr 2** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpman14/Fabrizio%20Anteri%20%28left%29%20vs%20Marcio%20Carvalho%20%28right%29.JPG) 
+![](https://i.ormos.uk/ce/02/ce023575e1d62e928993411bbcd29f5011aaa42905b38b0357f3dfd5ac10cb01.jpg) 
 
   
 
@@ -1570,7 +1570,7 @@ In Game 3, there was an initial flurry of planeswalkers, creatures, and removal 
 
 **Fabrizio Anteri 2 – Marcio Carvalho 1** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpman14/Bradley%20Barclay%20%28left%29%20vs%20Tamas%20Glied%20%28right%29.JPG) 
+![](https://i.ormos.uk/64/8b/648bd536b4a9361df04847c8875aa1b2afb3554147d176d60ef140622962b888.jpg) 
 
   
 
@@ -1582,7 +1582,7 @@ Game 2 was over more quickly. Basically, haste creatures and Elspeth, Sun's Cham
 
 **Bradley Barclay 0 - Tamas Glied 2** 
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpman14/Valentin%20Mackl%20%28left%29%20-%20Nikolas%20Labahn%20%28right%29.JPG) 
+![](https://i.ormos.uk/50/43/5043702522f4d1b7422d3966712254be9a3c5699c0aa8f4c5cd555671d458575.jpg) 
 
   
 

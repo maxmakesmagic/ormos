@@ -68,7 +68,7 @@ archive_source:
   sha256: 54b714968c428333f1c84f9d803e0e61192c7658386288d8a9d0bdae8d640be1
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm10)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm10)
 
   
 [Nico Bohny  
@@ -81,7 +81,7 @@ vs.
 Paulo Vitor Damo da Rosa  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm12)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm12)
 
   
 [Raphael Levy  
@@ -93,7 +93,7 @@ This match is not for the faint of heart. On paper, it looks like a relatively s
 
 Eleven rounds in and Paulo Vitor Damo da Rosa and Gerry Thompson still knew how to throw haymakers back at one another, batting back from the brink multiple times.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r11_thompson_vs_vitor_damo_da_rosa.jpg)
+![](https://i.ormos.uk/e8/6a/e86ae3b95ed2c110b39594680cee7c7a5db325e0b9ba01e4767c5d12279c7b8c.jpg)
 
 *Gerry Thompson and Paulo Vitor Dama da Rosa clash heads in a question that plagues the minds of pop-culture enthusiasts everywhere: who would win in a fight? Vampires? Or Werewolves?* 
 
@@ -111,7 +111,7 @@ Da Rosa declined to play any spells on his turn and played a mountain to give hi
 
 Another Villagers and an [Orchard Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orchard+Spirit) followed for da Rosa as he continued to build a formidable board against the Fensnake.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r11_thompson.jpg)
+![](https://i.ormos.uk/57/ea/57eaaf254df6d245766e777582473779698666b0ae574992e3fdba4009d12691.jpg)
 
 *Thompson was down a game, but he wouldn't lose the match without a fight. One very long, painful, fight.* 
 
@@ -159,7 +159,7 @@ Thompson played [Hanweir Watchkeep](https://web.archive.org/web/20111118000000/h
 
 Another Villagers and an [Orchard Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orchard+Spirit) followed for da Rosa as he continued to build a formidable board against the Fensnake.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r11_da_rosa.jpg)
+![](https://i.ormos.uk/da/98/da98988386351532931e72a4c852b4c8a11b9ae3d5ff997bd8c6840dc91ed6ae.jpg)
 
 *It took approximately eighty-seven turns and the cumulative deaths of thousands of Werewolves and Vampires, but, eventually, da Rosa was able to break through.* 
 

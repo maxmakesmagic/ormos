@@ -66,7 +66,7 @@ Over the course of the weekend, pretty much all of the new double-faced Planeswa
 
 ## Nantuko Husk
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
+[![](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)
 
 [Nantuko Husk](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) looks so innocent, but every time it comes into Standard it makes a splash. In this case, it was a key part of the [Rally the Ancestors](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Ancestors) deck that set hearts (and graveyards) aflutter. Players such as Pierre Dagen, Timotée Simonot, and Kenji Tsumura packed Husk into Rally decks to combine with [Grim Haruspex](https://web.archive.org/web/20150802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Haruspex) to create formidable draw engines.
 

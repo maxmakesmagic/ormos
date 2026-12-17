@@ -63,7 +63,7 @@ render_recovery:
   - www.hawaiiconvention.com
   occurrences: 4
 ---
-![](http://www.wizards.commagic/images/tournamentcenter/2006/pt_honolulu_wide.jpg)
+![](https://i.ormos.uk/53/5a/535a3bed3f9303e534bb00492fa757e56ca77edea25ea8a90db812405eb7149c.jpg)
 
 <table><tbody><tr><td><h3>HAWAII CONVENTION CENTER</h3> MARCH 3-5, 2006</td></tr></tbody></table>
 
@@ -126,4 +126,4 @@ The Hawaii Convention Center is conveniently located 3.5 miles (5.6 km) east of 
 
   
   
-![](http://www.wizards.commagic/images/tournamentcenter/2006/scene.jpg)
+![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

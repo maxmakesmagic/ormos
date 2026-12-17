@@ -83,7 +83,7 @@ render_recovery:
   - Serrated Arrows
   occurrences: 55
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/QF1_Mitamura_Thaler.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sebastian Thaler of Germany and Kazuya Mitamura of Japan meet in both players' first Sunday appearance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/01/1c/011c84cddea1a003c6fd43adb8dc1f223179844c19826d88b1955f9e7aedb4bf.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Sebastian Thaler of Germany and Kazuya Mitamura of Japan meet in both players' first Sunday appearance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In the Top 8 of Yokohama, there were only two players not to have seen Pro Tour Sunday play before-though neither is any slouch at **Magic**. Sebastian Thaler was the Rookie of the Year last season, and lost out on a Top 8 slot in Geneva by only a single win. His opponent, Kazuya Mitamura was also a rising star of the 2006 season, having started at the same Pro Tour as Sebastian, PT-Prague. He managed a Top 8 in Charleston, which was also Block Constructed, so clearly these small-card-pool Constructed events are something of a specialty for him.
 
@@ -145,7 +145,7 @@ Mitamura attacked and flipped up Brine Elemental and Vesuvan Shapeshifter-hittin
 
 Thaler could not fight such attacks, and he soon scooped up his cards.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/ptyok07/QF1_Mitamura.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Thaler offers the hand.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d5/f2/d5f2e97113fdaa4bfde246cfa35fdeead279018d5a41a6c12e2a56f6672406c5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Thaler offers the hand.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Mitamura 3, Thaler 0
 

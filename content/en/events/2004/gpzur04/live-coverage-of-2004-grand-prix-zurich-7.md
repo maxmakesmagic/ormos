@@ -78,7 +78,7 @@ render_recovery:
   - Wand of the Elements
   occurrences: 41
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm4_1.jpg) Two Pro-caliber players battling it out to keep their perfect record. The reason why they are up here, it's David. The Cinderella story from the European Championships in Milan a few years ago. A Canadian leaving in Switzerland on a scolarship he walked into a regionals for an afternoon of fun... and a few weeks later he was a National champion.
+![](https://i.ormos.uk/b8/a3/b8a31fd85550fa6724b6003cedbba81d24c534a19594dcda7df5a13770836f86.jpg) Two Pro-caliber players battling it out to keep their perfect record. The reason why they are up here, it's David. The Cinderella story from the European Championships in Milan a few years ago. A Canadian leaving in Switzerland on a scolarship he walked into a regionals for an afternoon of fun... and a few weeks later he was a National champion.
 
 He managed to scrape the money together to travel to Milan for the European Championship, slept on a public garden on the first night... and reached the finals. Since then he hasn't done as well, but maybe today he'll be back to Top 8.
 
@@ -147,7 +147,7 @@ Not only could he not easily handle the big Slug but the Troll was untouchable. 
 
 David: "So you do have a Pulse."
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm4_2.jpg)
+![](https://i.ormos.uk/1a/37/1a37fb9505e67a46871a5bc1e69189cce613898b94a5e80a0d62bd39c8910f7c.jpg)
 
 He took another Wand of the Elements and attacked. His Eternal Witness brought back Journey of Discovery. The Pulse evened the score a bit but Nils was basically just playing lands at this point, trying to maximize his Pulse.
 

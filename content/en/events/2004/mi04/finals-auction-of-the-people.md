@@ -122,4 +122,4 @@ Maher 2 - Jorstedt 1
 
 On to *Mirrodin* Block Constructed…
 
-![](https://www.wizards.com/sideboard/images/mi04/fin1.jpg)
+![](https://i.ormos.uk/96/0e/960e9e8758be28adb3be444e44de4bcfe40081c11c25d3077a86453a3fb29ac7.jpg)

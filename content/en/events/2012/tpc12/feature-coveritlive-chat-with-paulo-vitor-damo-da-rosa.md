@@ -68,7 +68,7 @@ archive_source:
   sha256: ca8d74e8763bd443b5d5923daa48a145e83e01f057cb79bff47af32cc8bae9b3
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/cilpv.jpg)
+![](https://i.ormos.uk/8a/85/8a85ea31a3de19a9aab6173121cf85b5099f74bb7da2bd72d61276f05da9232a.jpg)
 
 On Wednesday, Hall of Fame elect Paulo Vitor Damo da Rosa joined us on CoverItLive to participate in an interview where viewers at home asked all the questions. Below, you can find the transcript of that interview.
 

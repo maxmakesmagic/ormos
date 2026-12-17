@@ -157,7 +157,7 @@ The American used Thoughtcast. He played a Ravager and then another. He passed t
 
 Kuroda played another Solemn Simulacrum and sent the play back to the American. Time was called and Ben tried to talk his way through the situation. He had three attackers and Kuroda had two blockers with only one card in hand. "Why would you attack unless you had an answer? Unless you didn't think I would Scale your guy. I know you have a Fireball left somewhere so I think I have to go for it."
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r12fm2_2.jpg)
+![](https://i.ormos.uk/e1/ae/e1ae06699011a93b87af6ffaee53bb2598d24b42ac0726c479452feb0e637fb2.jpg)
 
 Ben played out a bunch of artifacts and ran through the permutations, "Definitely lethal."
 

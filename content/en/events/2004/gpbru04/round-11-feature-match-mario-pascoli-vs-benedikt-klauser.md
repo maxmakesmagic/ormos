@@ -64,7 +64,7 @@ render_recovery:
   - Duplicant
   occurrences: 18
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm14_1.jpg) Going into this round, Benedikt has a loss and two draws while Mario has two losses. They are both running Elf and Nail, and apparently are both majoring in law.
+![](https://i.ormos.uk/6d/05/6d05ee14d208635f8c0de5727318ad0f59e9287d3c88c88e0150e7830205c739.jpg) Going into this round, Benedikt has a loss and two draws while Mario has two losses. They are both running Elf and Nail, and apparently are both majoring in law.
 
 On the other feature match, Kai and Bevand are whining about having no coverage. Sorry MmmBrahs.
 
@@ -86,7 +86,7 @@ Mario"Lands, lands, lands, lands, lands".
 
 Mario keeps his hand while Benedikt doesnt seem as pleased with his but still keeps anyway.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm14_2.jpg)
+![](https://i.ormos.uk/9a/d3/9ad3707de1a8075f28b3ec5b61d7db8ab7545e8a664a56b651e8c812f7c673b2.jpg)
 
 Mario has a turn one Symbiote and no second turn play while Benedikt only has Skullclamp in play by turn two. Mario has the Wood Elves and a second Symbiote but Benedikt plays a Sharpshooter and Mario can only get one more land on his next turn from his little combo before Benedikt shoots his whole team down. Benedikt has no turn four play and chooses to not sac his Sharpshooter which seems questionnable has Mario now has six land and will have acces to Triskelion and Duplicant on his next turn. Sure enough, Mario has the Triskelion, a new sherif in town, who gets destroyed by Benedikt's Shaman, not before getting shot down itself. Mario then gets to entwine Tooth and Nail and things look pretty grim for Benedikt as his board consists of five lands and a Skullclamp. Mario gets Triskelion and Colossus. Benedikt draws and extends his hand.
 

@@ -76,7 +76,7 @@ render_recovery:
   - Swamp
   occurrences: 48
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/usnat05/qf_manningpatnik2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Patnik, left, from CMU faced off against YMG's Chris Manning.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/92/75/92758c3bb53a101b03969c74564598aa5c5b4f3bdc0fa25f31b6a9db5071abe2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Patnik, left, from CMU faced off against YMG's Chris Manning.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In the past couple of years, Chris Manning has re-invented himself as a New Yorker. The one-time Harvard student is now a floor trader at the same New York firm as Magic standouts Chris "Deadguy" Pikula, Igor "DKLA" Frayman, and Jamie "Sped" Parke. In fact, since moving to the Big Apple, Chris has taken an apartment spitting distance from Neutral Ground, long a Mecca of American **Magic**.
 
@@ -106,7 +106,7 @@ Manning 0, Patnik 1
 
 Both players declared mulligans, but Manning's six-card hand was explosive. Turn-one Sakura-Tribe Elder (off a Chrome Mox) set up a turn-two Kodama's Reach.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/qf_patnik.jpg"></div><div><i>Patnik kept swarming with creatures but Chris had the answers.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/c6/ac/c6ac7ff3f5216dd0e8dc055fc418e72b5c5af42752d50b74723d571d83614e3c.jpg"></div><div><i>Patnik kept swarming with creatures but Chris had the answers.</i></div></td></tr></tbody></table>
 
 Michael created a small army of creatures, but Chris answered with Solemn Simulacrum, digging up more lands to set up a sick Death Cloud. When the dust cleared, Manning had two lands, a Mox, and a card from his Solemn sacrifice, while Michael had an irrelevant Damping Matrix and an irrelevant Glorious Anthem.
 
@@ -146,7 +146,7 @@ Manning 2, Patnik 2
 
 ### Game 5
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat05/qf_manning3.jpg"></div><div><i>Looking for divine intervention, Mr. Manning?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a6/73/a6732b6a5d9b90e13d5f95bf574c66376d613ed0c0ecb60957afa5cdbecea3f9.jpg"></div><div><i>Looking for divine intervention, Mr. Manning?</i></div></td></tr></tbody></table>
 
 In four of these five games, at least one of the players declared a mulligan, with five total mulligans over the course of the match. Once again it was Manning's turn.
 

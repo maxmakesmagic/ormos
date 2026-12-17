@@ -179,7 +179,7 @@ So it turns out that we were one GP off in the numbers we used for our Player of
  9. Mike Hron (37)  
  9. Shuhei Nakamura (37)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/football.jpg">&#10;        </div>&#10;        <div>&#10;          <i>These two level 6 mages are the top league in Magic, and also lead the recreational league of GP football.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/15/fc/15fcc5030c14c55f818c3db00a93698abd73e048f5727bd0f4d879bd47df1775.jpg">&#10;        </div>&#10;        <div>&#10;          <i>These two level 6 mages are the top league in Magic, and also lead the recreational league of GP football.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 That doesn't invalidate anything we said or wrote, though. It only emphasizes Kenji's need to put up a respectable finish soon. With two GPs and Worlds left to go, he has every chance to catch up. But with Saito being on top of his game right now, Kenji will have a hard time to get him. Meanwhile, Shuuhei Nakamura has caught a cold and lost his first round of day one, but he just needs one point anyway to secure level 5 for next season.
 
@@ -200,7 +200,7 @@ On the other side, Patrick Meissner was with Skred Red. His game plan consisted 
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/shouta_meisi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>&quot;Hm... yours is bigger than mine.&quot;</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6a/f6/6af6654fb70498f2d7d3249f3f24dd4b29fac398072b231d44cebc9365d38b1d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>&quot;Hm... yours is bigger than mine.&quot;</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Shouta established a colorful mana base quickly and led with Masked Admirers. Patrick removed the pesky returning engine card with Incinerate and got stuck on two lands and a Coldsteel Heart, while Shouta played Liliana Vess, Garruk Wildspeaker and Call of the Herd. The game looked close to over for his German opponent.
 
@@ -212,7 +212,7 @@ Shouta Yasooka 1 – 0 Patrick Meissner
 
 Patrick slapped himself in the face to drive off the drowsiness of an early morning, and was quick to keep his hand. But Shouta had the first action with Call of the Herd, slapping two foil Manga style elephant representatives into play. The German was not concerned, as he had Martyr of Ashes to kill the two 3/3 beaters. He progressed nicely along his deck's line of operation, with Stuffy Doll next on the list.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/board.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A loaded Garruk, a gorged Liliana, and a number of sexy Manga Goblins spelled doom for Meissner.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/99/b6/99b6ea14e5723a14844cd3d8de319f7aa5e4f55000e8cbc11adf2bc00d658ec7.jpg">&#10;        </div>&#10;        <div>&#10;          <i>A loaded Garruk, a gorged Liliana, and a number of sexy Manga Goblins spelled doom for Meissner.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 But Shouta had the correct answer: Siege-Gang Comander, sacrificing the Commander to deal two damage to Patrick. Then he played Profane Command to kill the Doll and return the Commander to play – bringing three more Goblins with it. Patrick knocked the Commander out with Incinerate, but still faced six Goblins with despair. He knew what was coming. Patrick needed another Martyr of Ashes or something similar, as the six power on the table threatened to make short work of his 14 life. Suspending Detritivore with three counters did nothing to remedy the current situation but wrote a nice big check on the future. But Patrick did not get the time to cash it in: Garruk Wildspeaker joined Shouta's team.
 
@@ -365,13 +365,13 @@ Jelger Wiegersma 1 – 0 Klaus Jöns
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/klaus.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Klaus Jöns was clawing for the second-to-last straw to get his one point.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/23/46/2346dc73a4923e5c5938f5effa712d4a95863b9a55b180dd71afe6d2abb95bbb.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Klaus Jöns was clawing for the second-to-last straw to get his one point.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A one-land hand prompted an angry face and a headshake from Klaus. He really wanted that one Pro Point from a Top 64 finish. A disqualification had prevented him from getting those points at Pro Tour Valencia, and it came back to haunt him now. If he could keep up his game under all that mental anguish, he stood a good chance in this match. His sideboarded Deathmarks were promising, but a mulligan to six slimmed his chances.
 
 And one of them showed up early to kill Jelger's Wren's Run Vanquisher. But Jelger dropped his turn-three bomb: Nath of the Gilt-Leaf. Klaus: "How many do you play? Aargh!" Jelger: "A few." Klaus felt a Bad Moon rising and saw trouble on the way, when Jelger dropped Garruk Wildspeaker. "Good draw," Klaus bitterly commented. He wasn't ready to give up yet. Oona's Prowler and Nekrataal attacked Garruk, and Jelger blocked to save his cardboard comrade.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/jelger.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dutchman Jelger Wiegersma piloted his Elves against Jöns' pitch-black deck.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/59/bf/59bf512f7f9ff210ff0b0787343d164f516b75912fd98ae0e72a3a8e7fcf58ff.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dutchman Jelger Wiegersma piloted his Elves against Jöns' pitch-black deck.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Only then did Klaus show that he had another Deathmark to kill Naht of the Gilt-Leaf. Klaus kept going for Garruk, killed it and knocked the top of his deck. Jelger was well equipped with Treetop Vilalage and two 3/3 tokens, and both players played draw-go for a few turns. Jelger found a second Treetop Village and attacked. Klaus was at 12, Jelger at 11 life.
 
@@ -403,7 +403,7 @@ A seat among the final eight was on the line in this match between two high-prof
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/ruel_2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Profane thoughts lead to Profane Commands for Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/05/5705e59ef2d89e73ef85ec81e3ef0a8ceb8a55ff6c8ce2b12195e79a52cda027.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Profane thoughts lead to Profane Commands for Olivier Ruel.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Paulo looked at his five-card hand and did not agree with what he saw. The four he finally kept seemed fine, with enough land for Paulo to actually play some Magic. Olivier drew first blood with Epochrasite and Faerie Conclave and tried Profane Command on Paulo's Shadowmage Infiltrator, but the Brazilian had Rune Snag to stop the powerful utterance. Finkel fell victim to the Mouth of Ronom, and quick as lightning, Paulo was down to 11 from Epochrasite beats with little defense save for a second Infiltrator.
 
@@ -423,7 +423,7 @@ Paulo Vitor Damo da Rosa 1 – 1 Olivier Ruel
 
 No mulligans! What a surprise. Far less surprising was Oli's turn one play, Epochrasite. Mulldrifter followed once, then Makeshift Mannequin wanted to return the card-drawer to play. That prompted Paulo's first spell in the game, a Rune Snag. Olivier had another Mannequin a turn later. Mulldrifter and Epochrasite nudged Paulo to 14 life, but the Brazilian was biding his time: Teferi and Damnation in his hand made things look better from the inside than from the outside for the Brazilian.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkra07/paulo.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa wanted to pick up points, now all he has is disap-point-ment.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/38/af/38afe1e29297034a4638b0f07813bca0bc94cd1238b0144df2612f314234f18f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Paulo Vitor Damo da Rosa wanted to pick up points, now all he has is disap-point-ment.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Paulo was not letting Olivier get ahead. The Frenchman tried Shadowmage Infiltrator, but a Cryptic Command from Paulo stopped any nonsense. Shriekmaw dealt with Paulo's Teferi, Thoughtseize took Strangling Soot, and suddenly Paulo was down to two Damnations for defense, useless against Olivier's Faerie Conclaves and the ever-returning Epochrasites.
 

@@ -90,7 +90,7 @@ render_recovery:
   - Roar of the Kha
   occurrences: 53
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm10_1.jpg) Gary started off immediately with, "I'd be happy if you'd begin this feature match by saying that my opponent was once suspended for six months, because the rest of it's going to be him tearing me a new (bleep)." This was followed by the usual reminiscing about Bob's wife providing cookies, to which Bob replied, "Cookies didn't make it out of the hotel this time. Just me, Dave, and Neil sitting around the hotel room, eating brownies."
+![](https://i.ormos.uk/48/4d/484dbf535c5f080a33ba7fbe0aa4c6127609856fb57d38af30864e1b1a671e8a.jpg) Gary started off immediately with, "I'd be happy if you'd begin this feature match by saying that my opponent was once suspended for six months, because the rest of it's going to be him tearing me a new (bleep)." This was followed by the usual reminiscing about Bob's wife providing cookies, to which Bob replied, "Cookies didn't make it out of the hotel this time. Just me, Dave, and Neil sitting around the hotel room, eating brownies."
 
 The mention of eating brownies, of course, led to speculation about the percentage of people in the building that were currently stoned. Leading theories placed the number between five and ten percent. Eventually, the competitors and former teammates were done shuffling.
 
@@ -106,7 +106,7 @@ Gary played Pyrite Spellbomb and passed the turn with three mana up. Bob played 
 
 Wise summoned a Soldier Replica with the game looking stabilized. It traded with the Silver Myr and Bob passed the turn back with a lot of lands in play. Gary played Skyhunter Cub, and when Bob again failed to do anything, attacked for two. He added Fireshrieker. Bob untapped and played a seven mana 3/3 Broodstar, then equipped it, but it was promptly Arrested.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm10_2.jpg)
+![](https://i.ormos.uk/01/02/01020e5d3ad7d1ab9e79c7ffcb4a6396c6891694e4652cf57c5a9601a092fb3c.jpg)
 
 Still with only four lands, Gary attacked yet again for two and played Spikeshot Goblin. The turn after that he put Fireshrieker on Skyhunter Cub and attacked for six, holding Electrostatic Bolt as well as a number of more expensive spells like Triskelion. Bob cycled through an Aether Spellbomb, looking for anything, and then Neurok Familiar‘d into a second Aether Spellbomb.
 
@@ -126,7 +126,7 @@ Gary played and sacrificed Pyrite Spellbomb to kill Neurok Spy, then attacked fo
 
 Finally Bob found a Goblin War Wagon. Gary blew it up with Viridian Shaman and attacked for another point. Maher, calling for Barter in Blood off the top, instead drew a Swamp. He was holding a useless Domineer, Terror and another land. Gary added Skyhunter Cub.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm10_3.jpg)
+![](https://i.ormos.uk/17/45/1745c54dc1fddbfc6d3eb2dbcc6da3823d4265fa5b172791d9b7b6cf82e48587.jpg)
 
 Bob drew and played Silver Myr. Skyhunter Cub died to Terror, but the Viridan Shaman got through. On Maher's side, the hits kept coming: Iron Myr arrived to shore up the defenses.
 

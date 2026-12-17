@@ -82,7 +82,7 @@ With this in mind, I was curious to learn more about how some of the top teams o
 
 "The first thing that we did was build a gauntlet featuring all the decks we expected to play against. Mono-Red, Blue-Black Control, Token decks, Ramp decks, and so on. Then we threw them against each other without much bias with regards to what people wanted to play."
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/diverseApproach%20luis_scott-vargas.jpg)
+![](https://i.ormos.uk/f3/53/f3535eae3e2c34751b54f4f7ed1e58029b5268c3072f51c302588c02d31396ec.jpg)
 
 *Luis Scott-Vargas and Team ChannelFireball went through an extensive list of decks before finally narrowing in on a deck choice.*
 
@@ -94,7 +94,7 @@ Being able to eliminate options is very useful, and allowed them to make rapid p
 
 While they didn't have [Tempered Steel](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) in their initial gauntlet (because the deck hadn't been making many waves in any of the Standard tournaments leading up to Worlds), Pro Tour Philadelphia finalist Josh Utter-Leyton insisted that he thought the deck was still good.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/diverseApproach%20Josh_Utter-Leyton.jpg)
+![](https://i.ormos.uk/e7/08/e7083c618875406c531328cdeb8dde4ded25ca94d221344c5e883164e1fe5e3f.jpg)
 
 *Josh Utter-Leyton felt that [Tempered Steel](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel) was a good choice going into the Standard portion of Worlds.* 
 
@@ -106,7 +106,7 @@ While most of the team was skeptical about [Tempered Steel](https://web.archive.
 
 Sam Black, one of the core members of Team StarCityGames, began by explaining that there was simply no way for him to learn the ins and outs of every deck in Standard even while working with an extremely large team.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/diverseApproach%20Sam_Black.jpg)
+![](https://i.ormos.uk/20/e6/20e6c650758d68c2a2d1a1daefb40eeee7a65cf7ded575dce151574b851d4fbf.jpg)
 
 *Pro Tour Philadelphia Top 4 competitor Sam Black is hoping for another Top 8 this weekend.*
 
@@ -120,7 +120,7 @@ Sam drew attention to [Desperate Ravings](https://web.archive.org/web/2011111700
 
 "When your hand is really bad (all lands, or all spells), [Desperate Ravings](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) gives you an amazing ability to fix things, and if your hand is already really good, you can wait to cast it."
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/diverseApproach%20Patrick_Chapin.jpg)
+![](https://i.ormos.uk/66/10/6610065d4972b468815104992ecf2138b36874579289b25be39848482a2fa9c8.jpg)
 
 *Patrick Chapin was particularly impressed by [Desperate Ravings](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) as a means of improving the quality of your hand.* 
 

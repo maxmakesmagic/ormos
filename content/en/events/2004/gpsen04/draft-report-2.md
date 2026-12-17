@@ -84,7 +84,7 @@ render_recovery:
   - Arcbound Bruiser
   occurrences: 42
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/db4_1.jpg) In Japan, Jin Okamoto is practically Magic royalty. Labeled "The Last Emperor" due to being the last APAC champion, Okamoto has made a career of great finishes on the Pro Tour and Grand Prix circuits, culminating with a finals appearance at Worlds this past summer in Berlin. Coming into this draft, all the emperor needed was one more win to make Top 8 and add another accomplishment to his legacy.
+![](https://i.ormos.uk/e8/a0/e8a0044c718676b86351fb187a173ce9bd259a0ae3c74a3436effc85427e9a08.jpg) In Japan, Jin Okamoto is practically Magic royalty. Labeled "The Last Emperor" due to being the last APAC champion, Okamoto has made a career of great finishes on the Pro Tour and Grand Prix circuits, culminating with a finals appearance at Worlds this past summer in Berlin. Coming into this draft, all the emperor needed was one more win to make Top 8 and add another accomplishment to his legacy.
 
 The first pack was almost as good as it gets, giving Okamoto a clear first pick, as he took Pentavus while passing Looming Hoverguard and Terror. He was shipped yet another bomb rare, taking Solar Tide and passing Spikeshot Goblin and Blinding Beam. He couldn't have been too happy about passing a good white card, but that was likely a minor concern. In the third pack he interestingly took Skyhunter Cub over Taj-Nar Swordsmith, and followed up with Silver Myr and Thoughtcast, going into blue. The affinity plan seemed to be coming together, as he got Frogmites ninth and tenth pick.
 

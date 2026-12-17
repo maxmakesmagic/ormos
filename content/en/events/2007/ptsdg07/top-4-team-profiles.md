@@ -52,7 +52,7 @@ archive_source:
   sha256: fe94b604e8efd249e86b7d5dffecbd67ef5dffa8c005181252a482eee857aade
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/sideboard/images/ptsdg07/yamamoto_takahashi.jpg)
+![](https://i.ormos.uk/90/03/90035e7d0502ece732ed9f1526262be6a62e83052eca7cc2deefe1f6b1f70c43.jpg)
 
 ### 
 
@@ -120,7 +120,7 @@ Number of GP/PT Top 8s: 0
 
 * * *
 
-![](http://media.wizards.com/legacy/sideboard/images/ptsdg07/fiorillo_harvey.jpg)
+![](https://i.ormos.uk/17/e3/17e35370e5027a19853d386d3adcc896c1144339a8673dff2a13454b81e7b0e9.jpg)
 
 ### Eugene Harvey
 
@@ -190,7 +190,7 @@ Essence Warden, Whitemane Lion, and anything with Storm. Also Smallpox was huge 
 
 * * *
 
-![](http://media.wizards.com/legacy/sideboard/images/ptsdg07/lachmann_vanlunen.jpg)
+![](https://i.ormos.uk/a5/69/a56926ee6e3dbf4855cbc1b14237a8df2d7767bb53661d0e21ebc661a31f1811.jpg)
 
 ### Jacob Van Lunen
 
@@ -258,7 +258,7 @@ Virulent Sliver
 
 * * *
 
-![](http://media.wizards.com/legacy/sideboard/images/ptsdg07/taru_kaneko.jpg)
+![](https://i.ormos.uk/b2/f9/b2f95a79d33e570489e58374babecef643e574f90be4420dd66eaf29d43b5894.jpg)
 
 ### Genki Taru
 

@@ -100,7 +100,7 @@ render_recovery:
   - Darksteel Citadel
   occurrences: 54
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/dr4_1.jpg) Both players 2-1'd their first pod and are still in contention for top 8 even though it will be way easier for Mattias who only needs a win out of the two first rounds to be able to ID into top 8 will Jose probably needs to win both first rounds.
+![](https://i.ormos.uk/9b/fb/9bfb5854fb06870cc637eacfe432650276cbb7ae4dc3d2bcb74c06319e662503.jpg) Both players 2-1'd their first pod and are still in contention for top 8 even though it will be way easier for Mattias who only needs a win out of the two first rounds to be able to ID into top 8 will Jose probably needs to win both first rounds.
 
 Mattias, who was feeding Jose, opened a no-brainer and quickly picked Neurok Spy out of a crappy pack. Jose had to choose between Broodstar and Viridian Shaman. He hesitated way more then I would have before taking the Shaman. Green seems really under-drafted and you really need things to go well to make a Broodstar effective. Unfortunately for him, Mattias second pack was another no-brainer as One Dozen Eyes was the only really good card left and unfortunately for both, those first bunch of packs were some of the worst I witnessed and Mattias picks after this were in order: Banshee's Blade, Cobalt Golem, Thoughtcast, Banshee's Blade, Tower of Eons, Yotian Soldier and Lifespark Spellbomb.
 

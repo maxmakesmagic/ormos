@@ -186,7 +186,7 @@ render_recovery:
   - Whirlpool Whelm
   occurrences: 228
 ---
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/winner.jpg) A frequent finalist, Anatoli Lightfoot has finally broken his curse and won an Australian Grand Prix. Sweeping the rest of the Top 8 aside with his very aggressive Elves and Giants draft deck, he didn't even drop a game in the playoffs, battering his opponents repeatedly with Incremental Growth and Elvish Handservant. Anatoli told us before this weekend that he hoped to gain approximately 20 ratings points here to qualify him for the World Championships in New York, because he'd be over in that neck of the woods anyway. I think we can safely say he won't have a problem there. 
+![](https://i.ormos.uk/59/51/5951aef30c20aee75403e80bcc2d69cc5a3b13412fef178cc403515d091e07b7.jpg) A frequent finalist, Anatoli Lightfoot has finally broken his curse and won an Australian Grand Prix. Sweeping the rest of the Top 8 aside with his very aggressive Elves and Giants draft deck, he didn't even drop a game in the playoffs, battering his opponents repeatedly with Incremental Growth and Elvish Handservant. Anatoli told us before this weekend that he hoped to gain approximately 20 ratings points here to qualify him for the World Championships in New York, because he'd be over in that neck of the woods anyway. I think we can safely say he won't have a problem there. 
 
   
   
@@ -209,7 +209,7 @@ render_recovery:
 
     *by Ray "blisterguy" Walkinshaw*
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_coimbra_draft.jpg)
+![](https://i.ormos.uk/66/00/6600ec2eef52885f99a43cec97ad8101130e58d59d7ca2734a48a3960f8c5493.jpg)
 
 Looking at the Top 8, I decided to stand behind André Coimbra again, figuring that he would at least know what he's doing. Not that the rest of the players in the Top 8 have no idea, they've all wrestled their way through to the playoffs too. 
 
@@ -236,11 +236,11 @@ Not wanting to waste any time, or spare our poor reporter any breathing room, th
 
 First finished was Shawn Rayson, who beat down on Norman Macpherson with a pair of Cenn's Heirs and some Kithkin brethren in Game 1, and then three Heirs and a Changeling Titan in the second. Hot on their heels was André Coimbra, whose double Pestermite draw held Chris Ninnes at bay long enough that he didn't have a chance to get into the first game. Game 2 saw Chris getting in the early beats with his Faeries, but André's Ethereal Whiskergill soon came online and took it home to also finish their match 2-0.
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_01.jpg) 
+![](https://i.ormos.uk/c1/ec/c1ecc912f1381deb40689bc1c01f896562df7e589c0d2e3b6d11629d9af7bc3d.jpg) 
 
 Anatoli Lightfoot came through next. He was concerned his Elves and Giants wouldn't work especially well together, but they were certainly larger than Andrew Eckermann's 2/2's, who were all swept aside by an Incendiary Command. Game 2, Anatoli's Elvish Handservent got the ball rolling, and a turn five Incremental Growth blew Andrew out of the water. All he could do was grin and offer his hand.
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_02.jpg) 
+![](https://i.ormos.uk/6a/77/6a771ccc2122c5d257834224a5d939e884fe896c28f3b294f7baed1ad99985cf.jpg) 
 
 Finally, Hassan Kamel bested David Zhao in three, succumbing in the first to David's Cloudgoat Ranger in the first game but breaking through at the last minute in Game 2 with a Profane Command for five. The last game looked like it might become a stalemate, but David's draws seemed lackluster, and Hassan managed to finally overpower him for the win. 
 
@@ -257,7 +257,7 @@ In following with the blistering fast quarterfinals, the semis were promising to
 
 Hassan Kamel's Red/Black aggro deck had the nut draw, with Glarewielder pushing a Nova Chaser through for an incredible amount of damage. But Shawn Rayson's Kithkin were racing back just as effectively, and he busted a Pollen Lullaby all over Hassan's game plan, beating him to the finish line to take Game 1. Game 2 Hassan was forced to keep a slow hand off the back of a mulligan. His draws were kind enough to him, but couldn't trump the turn two Knight of Meadowgrain from Shaun, who never deviated from his plan of making a bunch of guys and turning them sideways to win the match 2-0. 
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T4_01.jpg) 
+![](https://i.ormos.uk/ea/6f/ea6ffaa8bf03c249d358489246432301a7d4ccb07d5762353bdded607517bb13.jpg) 
 
 Over on the other Table, Anatoli Lightfoot was again forcing himself into another Australian Limited Grand Prix finals appearance with his aggressive Elves and Giants concoction. André Coimbra tried valiantly to stand in his way, but Anatoli's trusty Incremental Growth showed up to break a stare down in Game 1. Game 2 was much more entertaining, with Anatoni again blowing André out of the water with Incremental Growth, but this time he surprised André and onlookers alike when he whipped it out from under his Mosswort Bridge. 
 
@@ -686,13 +686,13 @@ Shawn Rayson and Anatoli Lightfoot practically raced each other to the finals th
 
 Shawn was the newcomer here today, but nobody could doubt his skill as the results speak for themselves. Anatoli is an old hand when it comes to showing up in the finals for Limited Australian Grand Prix events, finishing second last year and again in 2004. 
 
- ![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_lightfoot.jpg)
+ ![](https://i.ormos.uk/09/8d/098ddfb6f6e34efc52dd24f77a0b559faeef45071a17af54c399e3610bb919b6.jpg)
 
  Anatoli won the roll and lead with a Forest and his Mosswort Bridge, hiding a Blades of Velis Vel. "Ten power?" Shawn asked incredulously. "It's happened twice already" Anatoli replied with a grin, adding a Elvish Branchbender to the table. Shawn answered with a Woodland Changeling and a Kithkin Healer, but lost the Changeling when a Gilt-Leaf Ambush tripled the number Elves in play and allowed Anatoli to turn one of his Forests into a 3/3 for the turn. Shawn replaced the fallen 2/2 with a Kinsbaile Balloonist and passed the turn back. 
 
 The Branchbender woke up another Forest (I admit, I wasn't paying enough attention, it could have been the same one) and sent it in along with the two Elves to wrestle with the Balloonist, who naturally blocked one of the 1/1s. Blades of Velis Vel pumped the Blocked Elf and the Forest, conveniently giving Anatoli eleven power in play, and allowing him to play the other Blades from under his Mosswort Bridge. Everyone lost count of just how much damage Shawn was taking that turn (imagine the spectators counting on their fingers, their lips moving silently) it was frankly ridiculous. 
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_rayson.jpg)
+![](https://i.ormos.uk/42/e7/42e7eff9a20c1f006073a9e5adc4a2bf61ad6b4f906cb43b6194b7de3698ccc9.jpg)
 
 Shaun bounced back with a Knight of the Meadowgrain and an Oblivion Ring for Anatoli's Giant Harbinger, before championing the Knight to a Changeling Titan. Sure enough, Anatoli again found his back-breaker, playing Incremental Growth on his many weenies. Shaun delayed the inevitable with a his Pollen Lullaby for a turn, but was soon packing it in for Game 2. 
 
@@ -700,4 +700,4 @@ Anatoli lead the second game with one of his three Elvish Handservants and a Fer
 
 Anatoli Lightfoot sweeps the Top 8, 2-0, 2-0, 2-0, finally turning his regular finals appearances into a win.
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/T8_lightfoot_wins.jpg)
+![](https://i.ormos.uk/ec/72/ec7284ea999cf2a401e8a9310d2cf4f9624f83d6e53a87780bb7d112580f3438.jpg)

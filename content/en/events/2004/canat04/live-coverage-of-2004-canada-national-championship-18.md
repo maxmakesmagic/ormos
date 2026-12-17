@@ -85,7 +85,7 @@ render_recovery:
   - Echoing Truth
   occurrences: 38
 ---
-![](https://www.wizards.com/sideboard/images/canat04/fm2_1.jpg) This is the part of Canadian Nationals that internet writer Geordie Tait can't stand: The obligatory writer-as-player Feature Match. Ideally the cameras would be turned on him as he completed a 6-0 run on Day 1. He's already on his way with a first-round win. His usually impeccable fashion sense has been shelved in favor of a T-shirt lampooning fellow competitor and the Maritimes' best kept secret.
+![](https://i.ormos.uk/c7/4d/c74d65eae7df447204c656864229a1f47a7c88a1a2f939a071a84a82193e7e6c.jpg) This is the part of Canadian Nationals that internet writer Geordie Tait can't stand: The obligatory writer-as-player Feature Match. Ideally the cameras would be turned on him as he completed a 6-0 run on Day 1. He's already on his way with a first-round win. His usually impeccable fashion sense has been shelved in favor of a T-shirt lampooning fellow competitor and the Maritimes' best kept secret.
 
 "Interesting Story: Phil Samms once played a Stalking Stones in a deck with Fangren Firstborn, Flamebreak and Spire Golem." - Geordie Tait
 
@@ -111,7 +111,7 @@ Tait 1 - Page 1
 
 Page's start was an explosive cascade of two land, Talisman, then Ingot and Pendant. Tait accelerated with Bauble and they both played out lands. The waiting game did not favor Tait. Fortunately Page hadn't found an Obliterate, and he was able to hit ten mana. He cycled Decree of Justice and paused, wondering if he should make seven soldiers or just three and wait on Rewind. He went for the full amount, and Page showed him Echoing Truth.
 
-![](https://www.wizards.com/sideboard/images/canat04/fm2_2.jpg)
+![](https://i.ormos.uk/66/ea/66ea4f85449d8df8422389cef011c9da487c9ff350100280c1b8a0cb1b37e69a.jpg)
 
 Tait, drawing an excess of Stifles, started the mediocre beatdown with Weathered Wayfarer. Page continued to dig. Eventually Tait found a second one to increase his "clock", but by then Page was ready to leave a Pendanted card on top of his library. He untapped and Obliterated.
 

@@ -185,7 +185,7 @@ render_recovery:
 
 As Anton Jonsson and Antoine Ruel were walking over to the feature match table, they chatted about their matchup. Anton was smiling grimly, knowing he was about to face an anti-control deck metagamed to the teeth against the black-white-green control deck he and his beach house cohorts were sporting. Anton sat down and immediately extended his hand to offer an intentional draw. The smile on Anton's face clearly conveyed how well he knew his opponent would be declining.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm2_rueljonsson.jpg"><br><i>Two of Europe's finest met in Round 2</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/7d/8b7d42a7ad2eabc6783c5705776fc88cf4eaf2c1421af3737590d72fdf48d339.jpg"><br><i>Two of Europe's finest met in Round 2</i></td></tr></tbody></table>
 
 Anton ruminated a bit. "Well, since I will clearly lose Game 1, that means at least I'll have a small chance Game 2, since going first is probably my only chance. But even if I win that, then there's Game 3, and I don't think I can win that."
 
@@ -211,7 +211,7 @@ Anton summoned a couple Loxodon Hierarchs to try and get some life back, but kne
 
 Ruel passed the turn, and on Anton's upkeep Ruel sent the deathblow: Gigadrowse everything the Swede had in play, plus boomerang a land, and that was that for Game 1 as the Ebony Owl Netsuke team overwhelmed Anton's meager life total. . 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm2_ruel.jpg"><br><i>Antoine's Howling Mines provided plenty of gas</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/99/de/99debbb238463c244ffe5135d70702955107cbf97df67a69e31d718bd94f6799.jpg"><br><i>Antoine's Howling Mines provided plenty of gas</i></td></tr></tbody></table>
 
 ### Game 2
 

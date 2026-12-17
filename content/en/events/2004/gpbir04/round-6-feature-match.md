@@ -87,7 +87,7 @@ render_recovery:
   - Darksteel Gargoyle
   occurrences: 43
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm4_1.jpg)
+![](https://i.ormos.uk/0c/a5/0ca53798e1aacecb3b7d30aa0a60eb1ad09784ef2951f97c0eb2fea5256dfe40.jpg)
 
 ### Game 1
 
@@ -121,7 +121,7 @@ Following the pattern of the first game, Olivier again made a Vulshok Morningsta
 
 His turn spent, Wenzel passed and Olivier immediately sent in his team. Wenzel blocked the Solemn Simulacrum, but didn't have enough mana to use the Soldier Replica's Ability, and dropped to 7 from the Den-Guard and Spy. Olivier followed up with a Quicksilver Behemoth, which solicited an unhappy grunt from Wensel.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm4_2.jpg)
+![](https://i.ormos.uk/55/07/5507c690e71f6738c6fdd77df1ddc841855d1a55298e298fb6f8e5a12972f7c4.jpg)
 
 The Hybrid dropped Olivier to six, and Wenzel played out a lowly Leaden Myr, this time leaving 1W open for his Solider Replica's ability, Olivier thought some, and untapped. His strong four-card grip included an Arrest which swiftly made it's way onto the Soldier Replica. Wenzel looked on glumly as again Olivier's entire team came crashing in. Wenzel was forced to chump the Bohemoth with his Myr. Olivier passed and Wenzel untapped and drew only to find another Myr, this one Copper, to join the redundant Razor Golem and Darksteel Gargoyle in his hand. Out of options, Wenzel extended the hand.
 

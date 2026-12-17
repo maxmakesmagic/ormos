@@ -82,7 +82,7 @@ Ik bedoel.
 
 Postema then asked me to give a shout out to his sponsor, ManaMaze. I told him only if he buys me dinner. I think he agreed, but how should I know? I don't speak Dutch!
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm17_karstenpostema.jpg"></div><div><i>Postema and Karsten share a laugh. Paul is left out of the joke.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/26/bb/26bbe9ff50d7f6a9c807dd8633fefadf237671186c473584d324f1a341a389c6.jpg"></div><div><i>Postema and Karsten share a laugh. Paul is left out of the joke.</i></div></td></tr></tbody></table>
 
 Karsten is playing the awesome CAL (Confinement/Assault/Life) concoction, while Postema has brought Boros Deck Wins, and they are both in great shape to make Top 8.
 
@@ -92,7 +92,7 @@ Karsten started off with the turn-one Birds of Paradise and Postema happily pick
 
 Postema's creatures crashed in and the Elder blocked Savannah Lions, with Putrefy being aimed at Silver Knight. Karsten fell to 18. He searched up a Mountain, with his mana base now having one each of four different land types. Postema tapped three for Pillage and paused, shaking his head. Karsten just grinned. Postema took down the Forest, correctly worrying about Life from the Loam.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm17_karsten.jpg"></div><div><i>You sure you want to keep playing?</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/fb/98/fb9833a265b067bf6e94c1218ed2abf6516063b2db8893b6a1729ae41db7170e.jpg"></div><div><i>You sure you want to keep playing?</i></div></td></tr></tbody></table>
 
 I might have floated a mana, flashed back Lava Dart to clear out the Elder, and then Pillaged before attacking so as to attack for four and keep an extra creature, but what do I know? To be fair, he didn't have another land in his hand. And anyway, he owes me dinner.
 

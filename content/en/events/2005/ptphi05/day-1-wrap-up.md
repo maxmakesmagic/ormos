@@ -53,7 +53,7 @@ render_recovery:
   - Tallowisp
   occurrences: 2
 ---
-![](https://www.wizards.com/sideboard/images/ptphi05/d1_end.jpg) 
+![](https://i.ormos.uk/b1/87/b187da2005f367835079fa58bf18a3bb1efc4d7ca925664e72ddd664bd8710d7.jpg) 
 
   
 

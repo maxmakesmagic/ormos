@@ -91,10 +91,10 @@ Depraz, on the play in the second game, kept the following opening hand:
 Pascal Vieren, on the draw, kept the following opening hand:
 
 *   [![Opt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opt)
-*   [![Serum Visions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
+*   [![Serum Visions](https://i.ormos.uk/78/6c/786c06da3c3d00994d5917e7f9ea1bbe9ba7267687e95222c6e7e0c6dce663a2.jpg)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Visions)
 *   [![Young Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Young+Pyromancer)
 *   [![Snapcaster Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage)
-*   [![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
+*   [![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)
 *   [![Snow-covered Mountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-covered+Mountain)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-covered+Mountain)
 *   [![Spirebluff Canal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirebluff+Canal)](https://web.archive.org/web/20180203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirebluff+Canal)
 

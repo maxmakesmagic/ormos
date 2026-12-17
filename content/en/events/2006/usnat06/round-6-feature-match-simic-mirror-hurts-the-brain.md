@@ -89,7 +89,7 @@ Antonino and Paul knew they would be playing each other this round since they're
 
 Antonino won the die roll, and chose to keep his opening hand, Paul kept as well. Antonino thought for a while on his first turn deciding what to do with his Utopia Sprawl, before playing it and naming Blue. The first creature on board was Antonino's turn-two Gristleback. He added an Ogre Gatecrasher, before Paul got on board with a Carven Caryatid. Antonino could do nothing but pass the turn back on turn four. It's a shame he didn't save the Gatecrasher. A Plaxcaster Frogling for Paul and the players settled into what looked it was going to be a long grind. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm7_rietzlderosa.jpg"></div><div><i>A mirror mage with Simic meant there would be some serious thinking involved.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/e8/30/e830748ad1e1feb13bd19493c2d5d97565118ad7287350f7289fe157aff0b2d2.jpg"></div><div><i>A mirror mage with Simic meant there would be some serious thinking involved.</i></div></td></tr></tbody></table>
 
 Paul played a Selesnya Guildmage, but didn't have a fifth land with which to activate it (each player had a bounceland in play by this point). Interestingly, he didn't move a counter from his Frogling to the Guildmage to protect it from any potential removal from Antonino. Paul complained about Antonino's pace of play and brought up the topic of ice cream to distract Antonino further. Antonino ended up playing a Minister of Impediments and Farseek before passing the turn back to Paul, who Scattered the Seeds.
 
@@ -131,7 +131,7 @@ Bioplasm came down again after combat. Antonino had a Pollenbright Wings for his
 
 Paul ripped a Steamcore Weird which dealt with the Pollenbright Wings, and had an Ocular Halo for his Frogling which gave him an unstoppable card-drawing engine. Antonino attacked with the Ogre Gatecrasher he played on the previous turn and cast Transluminant before passing to Paul, who said "Draw a card" three times within five seconds. Antonino topdecked Tolsimir Wolfblood and sent in his team of three saprolings, a Gatecrasher, Starfletcher, and Transluminant. Paul made the best blocks he could with only two creatures, and then conceded, and asked himself if he could have won had he played differently. Antonino claimed he played poorly, but I was very impressed by how he played that game.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/fm7_rietzl.jpg"></div><div><i>Rietzl was left without options in Game 2.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/b5/38/b538c8d43c6f8d1bb0cea1596416a3c7f8df504a8ab8f886c3e723990558881d.jpg"></div><div><i>Rietzl was left without options in Game 2.</i></div></td></tr></tbody></table>
 
 ### Game 3
 

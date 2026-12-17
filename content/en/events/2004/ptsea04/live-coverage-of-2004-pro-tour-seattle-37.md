@@ -94,7 +94,7 @@ render_recovery:
   - Arcbound Bruiser
   occurrences: 57
 ---
-![](http://www.wizards.com/sideboard/images/ptsea04/fin1_1.jpg) As Jeroen Remie sat down for his match, he patted down his pocket and found a toothpick. When asked if he was paying homage to Neil Reeves, he grunted, "I am a big fan of Neil Reeves but I am honoring myself. I have been doing this for a long time now."
+![](https://i.ormos.uk/1d/15/1d151a51ad732dfef85e83371cf5cc56e3b7516cea12b8e07c1c3aeb7025636a.jpg) As Jeroen Remie sat down for his match, he patted down his pocket and found a toothpick. When asked if he was paying homage to Neil Reeves, he grunted, "I am a big fan of Neil Reeves but I am honoring myself. I have been doing this for a long time now."
 
 Remie was playing a nearly mono-red deck. He left cards such as Chittering Rats in the board to get maximum efficiency out of his Slith Firewalker and two Oxidda Golems. He is just touching black for Terror, Echoing Decay, and Lose Hope. These are just a few of the spells he can imprint on his Isochron Scepter -- a card he anticipated would be very good in this matchup.
 
@@ -118,7 +118,7 @@ Jeroen could not keep up with the equipped Hoverguard and drew Cranial Plating w
 
 "Jelger?" Wiergesma gave him the thumbs up as he won the first game. When Jelger inquired as to how Jeroen was doing he sighed, "Mask of Memory on untargetable flyer."
 
-![](http://www.wizards.com/sideboard/images/ptsea04/fin1_2.jpg)
+![](https://i.ormos.uk/20/48/20485f1900c0b2eb1f9c713ce5b0f28c6f9cf79ed5ec7a7208a6b5fbebcbae95.jpg)
 
 Jelger nodded sympathetically as a touch of sweat began to bead on Remie's temples. He craned his neck to get a read on Kamiel's match. All he could see was a hand full of good stuff in Jin's grip -- two Electrostatic Bolts, Tornado Elemental, and Mirror Golem.
 
@@ -144,7 +144,7 @@ Ishida played Vedalken Mastermind and left all of his men back. Jeroen played Sl
 
 Jeroen replayed the Plating but there was a growing supply of tokens to clog up the ground, and with his Condor gone he could not fight his way through. Ishida on the other hand was bashing for four in the air with his Replica. He fortified a turn later with an Arcbound Bruiser. 
 
-![](http://www.wizards.com/sideboard/images/ptsea04/fin1_3.jpg)
+![](https://i.ormos.uk/54/9c/549c739a8b26d164bb8d5b4aef311cb69864c2416a3bbc4a6420ef34fa3953fe.jpg)
 
 Jeroen could find no way to attack. Ishida swung in with the Bruiser and the Replica, and the Dutch player fell to 8. Next turn he had to block the Bruiser with the plated Myr and dropped to 4. The counters went onto the flyer and Jeroen had one draw to find an answer. He cast Lose Hope on a token in search of some of his own. He pushed both cards to the bottom of his deck and tried to peel an answer.
 

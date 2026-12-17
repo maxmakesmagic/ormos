@@ -73,7 +73,7 @@ render_recovery:
 ---
 edt doesn't make that many feature matches these days, but he is among the most famous Magic writers of all time, and still slings the spells from time to time, particularly in Constructed formats. Antonino de Rosa is a Florida native and longtime pro who has had a very successful year. In his own words, "I'm playing for thousands of dollars today due to the end-of-year payout. Now I just wish I was a little less hung over."
 
-![](https://www.wizards.com/sideboard/images/gporl04/fm9_1.jpg)
+![](https://i.ormos.uk/2b/c0/2bc0f50746c473f561bb69cc0a514d50f11f47ce91819d69abcd5b3016e2acf9.jpg)
 
 This early morning feature is an Affinity mirror match with very different sideboard plans. edt is playing the Mantle Affinity deck with Pentad Prisms and Furnace Dragon in the sideboard, while de Rosa is running a modified version of Karsten Affinity with Electrostatic Bolt and Shatters in his sideboard.
 

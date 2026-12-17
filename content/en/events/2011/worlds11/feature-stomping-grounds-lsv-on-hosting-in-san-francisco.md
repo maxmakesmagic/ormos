@@ -80,7 +80,7 @@ When you turn around, you're greeted by the smiling face of one of the biggest n
 
 For those of you that don't know, Luis Scott-Vargas is from right across the Bay, Oakland-side. In the days leading up to the event he has played unofficial host (though he will laughingly insist that it was pretty official) to a large group of *Magic* players, descending on his home to prepare for the tournament to come, at an event site that you can almost see from his house. He isn't the only high-profile player to hail from this area. David Ochoa lives around here, too, and Joshua Utter-Leyton live a little drive down the coast in San Jose. This cradle of cities in Santa Clara county is the epicenter of west-coast *Magic*, and home to one of the driving forces in the competitive *Magic* community: ChannelFireball. To test for this ultimate event on the *Magic* calendar, the core members of the team descended into the venue's backyard from all over the world, from the Midwest of the US to Brazil, from Japan to Las Vegas.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/lsv.jpg)
+![](https://i.ormos.uk/78/c1/78c159404082d22f0f3b73b9c6d3138c49f3206b21d5b7b914165b7ac1edcd46.jpg)
 
 *With Worlds in his backyard, Luis Scott-Vargas relishes the role of host.* 
 
@@ -102,7 +102,7 @@ It was interesting for him to be sharing space with so many players with whom he
 
 "I mean, obviously, I want to win. But that's not saying I don't want Owen to win. I'm really rooting for him as well—I just wish he hadn't built up such a strong lead! Honestly, I would be very happy if any of my friends won, either Juza, Owen, Ben \[Stark\], PV...even Shuhei and Yuuya \[Watanabe\], though they've already won. It's someone else's turn!"
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/paulo.jpg)
+![](https://i.ormos.uk/87/b9/87b92a61a023290106d583a9af93bba7ead4ced48f5547a55f31f494446151b3.jpg)
 
 *Paulo Vitor Damo da Rosa* 
 

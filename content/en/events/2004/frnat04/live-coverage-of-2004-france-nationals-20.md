@@ -75,7 +75,7 @@ render_recovery:
   - Eternal Witness
   occurrences: 27
 ---
-![](https://www.wizards.com/sideboard/images/frnat04/fm3_1.jpg) Round three sees a clash between two of the high-profile players here this weekend. Farid has not shown as strongly on the Pro Tour this season, while Antoine has a top 8 in San Diego. Antoine is playing Tooth and Nail and Farid has a March of the Machines deck, with Obliterate.
+![](https://i.ormos.uk/b7/ae/b7aeacc0d581212fc65c79aec1b8f89cb85cdd98d7f5ae436c80dce95b2bb45f.jpg) Round three sees a clash between two of the high-profile players here this weekend. Farid has not shown as strongly on the Pro Tour this season, while Antoine has a top 8 in San Diego. Antoine is playing Tooth and Nail and Farid has a March of the Machines deck, with Obliterate.
 
 ### Game 1
 
@@ -91,7 +91,7 @@ There was more action in the early turns of this game, Antoine played a couple o
 
 Farid cast a few more mana artifacts, a March of the Machines and started to attack with two Ingots and a Pendant. Ruel drew a Triskelion which stopped one of the Ingots, but was facing lethal damage on the next turn. His potentially final draw produced a Tooth and Nail, he fetched a Sundering Titan and an Eternal Witness, the Witness returned Tooth and Nail to his hand. He had sided out one Colossus so the second Tooth also fetched a Xantid Swarm. Farid had seven toughness of indestructible cards so it would take a while to kill him.
 
-![](https://www.wizards.com/sideboard/images/frnat04/fm3_2.jpg)
+![](https://i.ormos.uk/08/e6/08e67c566de2b5979728f34b78beac2e24137c75ab850fd320327233c17bdc9c.jpg)
 
 Farid had Obliterate in hand but was short the mana to cast it - he had five lands and two Darksteel Ingots, but the Pendant served one up at the first opportunity. This left the way open for Farid's pendant to attack for the final two damage.
 

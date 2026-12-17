@@ -77,7 +77,7 @@ render_recovery:
   - Consume Spirit
   occurrences: 22
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/dr7_1.jpg) The team Von Dutch boasts Dutch powerhouses with oodles of top 8 appearances between them. Jeroen Remie, Jelger Wiegersma, and Kamiel Cornelissen came into this match needing one more win to guarantee a spot on the final day. So far they were 3-0 in drafts using a strategy of having base-White in the middle seat (seat B), base-Green on the left (seat C), and Black/Red on the right (seat A).
+![](https://i.ormos.uk/34/22/342276902e14b539744d435293a34aa8ee911a4f93d8d2c009e9951f8704520a.jpg) The team Von Dutch boasts Dutch powerhouses with oodles of top 8 appearances between them. Jeroen Remie, Jelger Wiegersma, and Kamiel Cornelissen came into this match needing one more win to guarantee a spot on the final day. So far they were 3-0 in drafts using a strategy of having base-White in the middle seat (seat B), base-Green on the left (seat C), and Black/Red on the right (seat A).
 
 Make Fetch Happen are a team of local Seattle Pros who finished sixth at Grand Prix: Washington D.C. They also came into this draft at 3-0 on the day, and are on a seven-match winning streak after starting the tournament 0-2. Their draft strategy on the day has been to put a base-Black deck on the right, base-Green with probable sunburst on the left, and W/U in the middle seat. Since they started out 0-2 though, their tiebreakers are awful, so a loss here would be a deathblow to their chances of making the final day.
 

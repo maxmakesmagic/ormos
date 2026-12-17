@@ -209,7 +209,7 @@ render_recovery:
   - Lava Axe
   occurrences: 496
 ---
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/trophy.jpg) 
+![](https://i.ormos.uk/b2/98/b298f195a82ff62b38bc4b49375dcf9f2c3a525956e0f21d370bb03f47b88623.jpg) 
 
   
 
@@ -821,7 +821,7 @@ Day 1 Coverage](http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/e
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_boychuk.JPG)
+ ![](https://i.ormos.uk/8c/36/8c36c97b698f40ac82f109492c0a48c0bbd0508ef05ce083d6114ee9d79c1caf.jpg)
 
 ### Brady Eric Boychuk
 
@@ -864,7 +864,7 @@ Trent's (almost) MBC
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_wilson.JPG)
+ ![](https://i.ormos.uk/51/29/5129f2a3f720b05fdc2480f9b8ee8d0d65f94e9eeed10aa90750256cc212bb13.jpg)
 
 ### Jacob Wilson
 
@@ -906,7 +906,7 @@ Nothing, predicted the metagame fortunately
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_laforest.JPG)
+ ![](https://i.ormos.uk/bc/c5/bcc5079d4748dcd344358994035850a6a8275495c0efafe4b79e1338eff3c754.jpg)
 
 ### Adam Laforest
 
@@ -954,7 +954,7 @@ Nothing, predicted the metagame fortunately
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_hayne.JPG)
+ ![](https://i.ormos.uk/c0/0c/c00cca27a29c2d26924254847f0e3e8f48d4c9119f4a0d9fa6a5a357b43a34cb.jpg)
 
 ### Alexander Hayne
 
@@ -997,7 +997,7 @@ Tyler Blum playing Demonic Rising dot deck. I raced Bant Hexproof by giving my t
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_douglas.JPG)
+ ![](https://i.ormos.uk/f3/6a/f36a1341ceb650c4f3bd9328f3821166678eef6a16c4b2fe40ae170ddb7ad2d7.jpg)
 
 ### Trent Douglas
 
@@ -1039,7 +1039,7 @@ Rogues Passage with a 6/6 beast made with Bounty—Abrupt Decay my Liliana to ma
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_bennett.JPG)
+ ![](https://i.ormos.uk/c3/25/c325dff8ff393c268baed0e6c48e9df330cdb2c8353016f9bdd14fe2c279041f.jpg)
 
 ### Gavin Bennett
 
@@ -1087,7 +1087,7 @@ I only got my enchantments Ray of Revelationed Once all day.
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_zawalsky.JPG)
+ ![](https://i.ormos.uk/ee/49/ee49f0ad95e40057bd503f79068190e5fd118940ba161ffa6520a641db468beb.jpg)
 
 ### Ryan Zawalsky
 
@@ -1130,7 +1130,7 @@ BONFIRE!!!! Yeaaaaaaaahhhhhh
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpcal13/t8_gerard.JPG)
+ ![](https://i.ormos.uk/c0/08/c008a2a55bc6e8fab9d3823a0b571fa99b80ffcd896f470b8b74402e972bf8f3.jpg)
 
 ### Stephane Gerard
 
@@ -1202,7 +1202,7 @@ Helped by a bit of mana trouble from Laforest and a constant narration from Gera
 
 His play may have had something to do with it as well.
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_gerard.jpg)  
+![](https://i.ormos.uk/c2/ba/c2ba3a9ccb9ca96420b74460bebe0518ff9e2239eb99a6b5ada3e629665364e0.jpg)  
  *Stephane Gerard* 
 
   
@@ -1221,7 +1221,7 @@ The second game was all about Golgari Charm, but not the way you think.
 
 Burning Earth didn't make an appearance in Game 2, instead, Golgari Charm kept two wolves and a Ravager of the Fells from dying to a Miracled Bonfire of the Damned. The resulting attack was enough to put Laforest too far under the gun to come back. Even a Blasphemous Act that cleared the board wasn't enough to keep him alive. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_laforest.jpg)  
+![](https://i.ormos.uk/f4/f0/f4f00ebbc7f211cfc2d43beb8145746d9c1b93c0282a344bab7871923aaeec77.jpg)  
  *Adam Laforest* 
 
   
@@ -1263,7 +1263,7 @@ Across from them, Alexander Hayne (playing Blue-White-Red Control) and Jacob Wil
 
 Gavin Bennett (playing Bant Hexproof, or "Bantalones" if you can stomach puns) did not celebrate Ryan Zawalsky (Jund) going down to six cards, and a good thing too. He'd have looked foolish when Zawalsky rolled of turn one Arbor Elf, turn two Farseek, turn three Garruk, Primal Hunter. Worse, Bennett had failed to draw any enchantments, so his anemic beaters couldn't get through the beast token. Zawalsky all but put it away with a follow-up Thragtusk and draw five off Garruk. It was over shortly thereafter, Douglas/Boychuk, with the big Demon ending things in a hurry. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_bennett.jpg)  
+![](https://i.ormos.uk/50/2b/502b05c5be690f7838efdff97570f84cf40618aeee29d75ce53e82e1ee39df33.jpg)  
  *Gavin Bennett* 
 
   
@@ -1276,7 +1276,7 @@ Hayne/Wilson: No score, but a knife-edge of tension.
 
 Boychuk's started the second game with a late turn-three Strangleroot Geist. Douglas had the turn-three Lifebane Zombie, but again he missed, seeing two Domri Rade, a Hellrider and a Thundermaw Hellkite. Boychuk was free to play Domri, fight the zombie with his Strangleroot Geist and hit for three. Douglas drew but found no fourth land. He had to settle for Liliana of the Veil, forcing Boychuk to sacrifice his Geist. Boychuk dropped Hellrider, pinging Liliana to send her packing and hitting for three. Douglas was in a pinch. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_douglas.jpg)  
+![](https://i.ormos.uk/18/82/18823d1b6b6f5f6ca297ece01a78028f94cdfdad490e6a5d6019b28345142543.jpg)  
  *Trent Douglas* 
 
   
@@ -1285,7 +1285,7 @@ Meanwhile it was Bennett's turn to go down to six cards, but his deck refused to
 
 ### Ryan Zawalsky defeats Gavin Bennett 2-0
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_zawalsky.jpg)  
+![](https://i.ormos.uk/7f/37/7f37ae97ea4938c68324a6058558dc34348ce1fafc52469bbde506291b10deaa.jpg)  
  *Ryan Zawalsky* 
 
   
@@ -1298,7 +1298,7 @@ Hayne/Wilson: Still no score, but now Hayne has managed to keep an Angel on the 
 
 Apparently Douglas's deck was so despondent that it gave up entirely. For game three it only gave him a pair of lands, and Boychuk's beaters gave it no time to change its mind.
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_boychuk.jpg)  
+![](https://i.ormos.uk/3f/8c/3f8c4d1eab7d900402e5dae1e69964b6e1f0ab1dbab11df1391c002d4e15e20d.jpg)  
  *Brady Boychuk* 
 
   
@@ -1311,7 +1311,7 @@ Hayne 1 - Wilson 0
 
 Now all eyes were or Hayne vs Wilson. They jockeyed with Think Twice and Augur of Bolas in the early turns, but Hayne was unable to stop a turn-four Jace, Architect of Thought, who grew to five loyalty. Hayne played a mainphase Restoration Angel, flickering his Augur for a Think Twice, but Wilson had Supreme Verdict to reset the board. Jace went up to six. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_hayne.jpg)  
+![](https://i.ormos.uk/d0/4e/d04e418d49e68f38d4221c2d4860e58507ff10bf236bd24e1f1c6c9ab2a7ddaf.jpg)  
  *Alexander Hayne* 
 
   
@@ -1326,7 +1326,7 @@ Hayne thought briefly before keeping his opening hand. The problem was that it w
 
 Wilson took the opportunity to play his Jace, Memory Adept and upped it to five loyalty. Hayne played Thundermaw Hellkite and hit it for four. He had no sixth land. Wilson played Supreme Verdict to keep Jace around with two loyalty and passed. Hayne finished it off on his turn with Burn, then played Think Twice and a sixth land. They each spent a turn playing out lands. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/qf_wilson.jpg)  
+![](https://i.ormos.uk/0c/40/0c40b937ac908331fe7d7fbffd18f76785ba17873b2e52d6b43d8139da2a7d66.jpg)  
  *Jacob Wilson* 
 
   
@@ -1360,7 +1360,7 @@ Gerard has no problem talking relevant strategy before a match, even as Boychuk 
 
 "I will endeavor to stay jocular, because I enjoy **Magic** and having fun." 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/sf_gerard.jpg)  
+![](https://i.ormos.uk/ff/fb/fffb7b5fa242100bdff41655e0ef0ba68f7589622497d4e1add6d4db84abaf73.jpg)  
  *Stephane Gerard* 
 
   
@@ -1377,7 +1377,7 @@ All the while, Gerard was happy to talk out loud at every juncture, including re
 
 During all of the talking, Boychuk was throwing haymakers left and right, Hellriders, Thundermaw Hellkite, and even an overloaded Mizzium Mortars. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/sf_boychuk.jpg)  
+![](https://i.ormos.uk/c0/87/c087fd1f9db676ed5ad1bf92fac374f6c75bd5b46e2663432b60440306485e3c.jpg)  
  *Brady Boychuk* 
 
   
@@ -1411,7 +1411,7 @@ Donning a white Stetson hat all weekend, Hayne's 2-0 win over Ryan Zawalsky's Ju
 
 Hayne, the 2011-12 Rookie of the Year who took second at Grand Prix Montreal in 2011, has deftly piloted his UWR Flash deck all weekend, carving through the field like a knife through warm maple syrup.
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/sf_hayne.jpg)  
+![](https://i.ormos.uk/5a/15/5a15479f698db1167f7c354519ae0a13a02a7df95a0e9539851c75336e122630.jpg)  
  *Alexander Hayne* 
 
   
@@ -1440,7 +1440,7 @@ Zawalsky's start was slower, but more robust. Scavenging Ooze gave way to Olivia
 
 Hayne made an interesting play early in the second game. Facing both Olivia and Scavenging Ooze, he elected to attack with Augur of Bolas. With both Restoration Angel and Azorius Charm in hand, it was a free attack to try and bait an Olivia block. Zawalsky didn't take the bait, but in the end it wouldn't matter. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/sf_zawalsky.jpg)  
+![](https://i.ormos.uk/94/6d/946df61790924909daa635d3ffd294bf8e92be3d3e2aaf9bddfb4fb53ab49870.jpg)  
  *Ryan Zawalsky* 
 
   
@@ -1478,7 +1478,7 @@ Before the match began, the two contenders studied each others' decklists. As I 
 
 Hayne smiled. "It's been great. It's won me some games. It often trades for a spell, which is great."
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/finals_hayne.jpg)  
+![](https://i.ormos.uk/8d/dd/8ddd283bc6a89ea77ea60476dfba250fd06260e5e7153fd3f5a2cdc7daea0654.jpg)  
  *Alexander Hayne* 
 
   
@@ -1503,7 +1503,7 @@ Hayne showed two land, Counterflux, Sphinx's Revelation, Snapcaster Mage, Augur 
 
 "See... your trade is QUITE tempting, but I think I will take one."
 
-![](http://www.wizards.com/mtg/images/daily/events/gpcal13/finals_gerard.jpg)  
+![](https://i.ormos.uk/fe/f4/fef490d524e6dc1bae8ac6bd53eba6facb25004fcbd8e045e819dfd1f462c679.jpg)  
  *Stephane Gerard* 
 
   

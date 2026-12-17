@@ -373,7 +373,7 @@ After a draft marked by tons of fliers and only a few playable rares, grizzled v
 
 His first lifetime Pro Tour Top 8 shows the payoff of his steady climb to the top. Hüttenberger represents the exact opposite, playing in his first individual Pro Tour of all time. Following a single team PT performance, Hüttenberger has gotten all the way to the Top 8 his first time out. The stage is set for a battle of battle-hardened experience vs. sudden new talent.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_huttenbergermartin.jpg"><br><i>Hüttenberger, left, and Martin were Top 8 newcomers.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2b/4a/2b4acefd101da12e701a0fb2506d57ff208c9f40ca5f4c47d3a0b3c2c51e5fb6.jpg"><br><i>Hüttenberger, left, and Martin were Top 8 newcomers.</i></td></tr></tbody></table>
 
 Hüttenberger followed a WBR draft strategy that offered Boros in set 1, his favorite guild Orzhov in set 2, and Rakdos in set 3. His deck included three first-pick quality Ravnica cards: Faith's Fetters, Viashino Fangtail, and a Doubling Season that somehow circled the table to 8th pick…then wound up in Hüttenberger's sideboard. Only middling in triple Ravnica draft, Doubling Season has skyrocketed in value due to its astounding interactions with the Graft mechanic unveiled in *Dissension*. In fact, Finkel was quoted as saying it was the single card he most hoped to open in the set, but for this final table they clearly didn't realize what they had on their hands. 
 
@@ -411,7 +411,7 @@ Hüttenberger's sketchy 4-color mana base finally caught up to him as he held an
 
 Martin mulliganed and commented "I just haven't drawn my good spells yet…I think you've drawn far more of your good spells than I have….or maybe your deck's just better than mine!" Inspired by Geoffrey Siron's waking up the entire hotel room this morning with a 6 a.m. howl of "ONE TIME!" Martin continuously whispered "One time!" and chuckled good-naturedly as he shuffled or when he needed to topdeck out of a jam.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_martin.jpg"><br><i>Quentin's mana did him no favors in Game 3.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/24/18/24189bd3814122255738054e471d3520c65ddb4cda3b32fec9160c7cca9f331e.jpg"><br><i>Quentin's mana did him no favors in Game 3.</i></td></tr></tbody></table>
 
 Ironically, it was Martin's tighter 2-color-and-a-splash manabase that broke down this game, producing 5 swamps as the only lands for the whole game, while Hüttenberger karoo'ed into all four colors of lands by turn 4. Hüttenberger's Drekavac, Dimir House Guard, Aurora Eidolon, and Fists of Ironwood made short work of Martin's measly single-Ostiary-Thrull-with-no-white-mana defense.
 
@@ -425,7 +425,7 @@ Hüttenberger deployed 3 colors of mana in the first 3 turns, usually a sign tha
 
 All the games up until now had been relaxed and casual, while the cameras focused on the close De Rosa vs. Nakamura match. But for the fifth and deciding game, Hüttenberger and Martin advanced to the center table. With bright lights shining off the cards, a spotter naming every card played for the commentators, and another spotter murmuring every life total change for the A/V crew, the atmosphere got a little more intense. Quentin lamented "2 great games, and two terrible games." And Christian responded "Yes, let's hope for a good last game." Martin grinned "I'm hoping you mulligan to 3….but failing that I just want a good close game. I want to go out in style…..or win in fashion."
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/qf_huttenberger.jpg"><br><i>Hüttenberger's Game 5 strategy revolved around Savage Twister.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b4/b4/b4b4ef7d222f7bf49dc5f088a85e0b5f429fea48f2c2e964383083bd47065471.jpg"><br><i>Hüttenberger's Game 5 strategy revolved around Savage Twister.</i></td></tr></tbody></table>
 
 This time they both held good grips. Martin held a reasonable if slow Swamp x2, Mountain x2, Demon's Jester, Sandstorm Eidolon, and Slaughterhouse Bouncer. Hüttenberger mulliganed into a pretty hot Plains, Swamp, Orzhov Signet, Benevolent Ancestor, Fists of Ironwood, Faith's Fetters. Splashing Savage Twister off of six red sources and three green sources is one thing, but adding Fists of Ironwood as a second green card off of the same three green sources seems a possibly greedy color stretch, especially with fists of ironwood being only ok and not great as a card. Perhaps Hüttenberger was entranced by the mild combo of Fists of Ironwood and Necromancer's Magemark?
 

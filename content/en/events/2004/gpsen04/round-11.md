@@ -74,7 +74,7 @@ render_recovery:
   - Platinum Angel
   occurrences: 20
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/r11fm2_2.jpg) Akira Asahara is one of Japan's top players at the moment. He won Grand Prix Kyoto, had back-to-back Top 16's at Extended Pro Tours, and won the traditional end of the year tournament in Japan. He's also extremely influential as a deckbuilder, and heads up a team that has been named the "Union of Asahara" by the younger players on it. His opponent this round, Koichiro Maki, is one of Japan's true veterans. Despite being the editor in chief of Sideboard Japan, he still has the time and motivation to be active in competitive Magic, and is able to put up strong tournament finishes.
+![](https://i.ormos.uk/a7/a3/a7a3314d37cd82be034408f5f4644d21e03731abf6c55ff485394a32bbd47a86.jpg) Akira Asahara is one of Japan's top players at the moment. He won Grand Prix Kyoto, had back-to-back Top 16's at Extended Pro Tours, and won the traditional end of the year tournament in Japan. He's also extremely influential as a deckbuilder, and heads up a team that has been named the "Union of Asahara" by the younger players on it. His opponent this round, Koichiro Maki, is one of Japan's true veterans. Despite being the editor in chief of Sideboard Japan, he still has the time and motivation to be active in competitive Magic, and is able to put up strong tournament finishes.
 
 ### Game 1
 
@@ -84,7 +84,7 @@ Maki- 0 Asahara- 1
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/gpsen04/r11fm2_1.jpg)
+![](https://i.ormos.uk/0d/c3/0dc32953b1627136a068ab962fe12549cc11e3f75919ba05a0cfdc5624f02a38.jpg)
 
 Maki played Alpha Myr, and Asahara had Gold Myr. Maki summoned Skyhunter Cub, and Asahara missed his third land drop, but was in good shape regardless. In one turn he played a Talisman and a Spellbomb, then a Frogmite and Tooth for free, leading up to a Quicksilver Behemoth to top it all off. All Maki had was a second Alpha Myr. The Behemoth dealt four damage and came back out, along with a Myr Enforcer. Maki was stuck at three land, and the second time the Behemoth attacked, he put his whole team in front of it. The 4/5 died, along with Maki's Myr and Cub. Asahara had threats left, playing Drill-Skimmer. Maki played a Razor Golem, and leaned forward on the table with an expression and body language of accepting inevitable defeat. Asahara played Neurok Familiar and Somber Hoverguard, and Maki could only stare at the Platinum Angel in his hand, and the five lands he had in play the turn before losing.
 

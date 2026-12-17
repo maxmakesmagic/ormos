@@ -80,7 +80,7 @@ render_recovery:
   - Damnations
   occurrences: 41
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r2_mcdaniel.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris McDaniel is prepared to be embarrassed by Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/eb/bb/ebbbd5b123fa21bb1b8a648c19cd641396cb9bbdeeeed10d4fe5cc77fb6553d2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Chris McDaniel is prepared to be embarrassed by Faeries.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Chris McDaniel sat down across from Luis Scott-Vargas and immediately bemoaned his fate, claiming Faeries as his worst matchup.
 
@@ -110,7 +110,7 @@ Vargas managed to find a Sunken Ruins and Secluded Glen over the next two turns 
 
 The remaining Beseech the Queen the following turn found a Korlash for McDaniel, even as he shook his head while searching. A resolved Korlash in this matchup could go a long way toward taking the game, but it would more likely run right into the Remove Soul revealed earlier to Thoughtseize. Meanwhile, McDaniel sat on four lands, while Vargas built up to five after resolving his Ancestral Visions.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r2_scott-vargas.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas, last year's national champion, is happy to oblige.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/03/d5/03d5e08c54877a50e7e264eefdd815b2e1071dbf941f42168e631aefb2ee72c9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Luis Scott-Vargas, last year's national champion, is happy to oblige.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 A lonely Spellstutter Sprite flew in for 1, then got championed by Mistbind Clique on McDaniel's upkeep, after a second Sprite countered the attempted Terror.
 

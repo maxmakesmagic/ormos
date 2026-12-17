@@ -107,7 +107,7 @@ render_recovery:
 
 That's the first thing that comes to mind when you see him at this table. Losing what by all accounts was an amazing match against Shu Komuro (where Anton was paired down), his entire demeanor now sags with frustration and baggage. Formerly undefeated at 9-0, and then joking about [the curse](/en/events/2005/ptnag05/event-coverage-daily-mtg-magic-the-gathering#5) Osyp had laid on him earlier in the day, he's lost an amazing four times since, while only picking up one more win in the process. With just this round and one more to go, the winner of this one is likely to make Top 8, while the loser will probably need to win out **and** hope on tie-breaks. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fm14_2.jpg"><br><i> Karsten drives a hard bargain with his red-white deck.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/52/39/523970c5e78134345dafdcc88dbd88eb4ea5bc03d5056fd190309c65b539675e.jpg"><br><i> Karsten drives a hard bargain with his red-white deck.</i></td></tr></tbody></table>
 
 And right now, Anton isn't exactly oozing hope. 
 

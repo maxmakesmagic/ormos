@@ -81,7 +81,7 @@ The following are my picks for things to remember from this Grand Prix.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
+[![](https://i.ormos.uk/99/ca/99cac9ee67609bb9e3450e1885f2c8683499a0eff8b94a47f1070a1bb363a2f5.jpg)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower)
 
 The name "Tron" refers to assembling all three Urza lands, originally dubbed as the "Urzatron". When [Urza's Tower](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower), Urza’s Power Plant, and Urza’s Mine are all on the battlefield together, they tap for extra mana, allowing [Karn Liberated](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn+Liberated) to be cast as early as turn three.
 
@@ -115,7 +115,7 @@ Modern had always been a brewer's paradise, and the turnout of wacky designs did
 
 *   [![Soulflayer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulflayer)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulflayer)
 *   [![Zetalpa, Primal Dawn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zetalpa%2C+Primal+Dawn)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zetalpa%2C+Primal+Dawn)
-*   [![Spark Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark+Elemental)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental)
+*   [![Spark Elemental](https://i.ormos.uk/93/7a/937a6e9263116a5848400561f9dc7db95977325d960042a156008e3341709bc8.jpg)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spark+Elemental)
 *   [![Sylvan Caryatid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid)
 
 [Soulflayer](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulflayer) had made a new friend with the recent release of *Rivals of Ixalan*. When asked what he thought upon seeing [Zetalpa, Primal Dawn](https://web.archive.org/web/20180218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zetalpa%2C+Primal+Dawn) for the first time, Schulte said, "I knew I would put it in my deck. It's such a good card; I had to put it in as a four-of."

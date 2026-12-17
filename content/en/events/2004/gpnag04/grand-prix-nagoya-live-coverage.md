@@ -267,7 +267,7 @@ Both Takesita and Kobayashi were amateurs coming into this event so they will be
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/Day1Undefeated.JPG)
+![](https://i.ormos.uk/68/a0/68a0ddbbf2a7f23ddd685748cea3e828d2e50db33f2e3080637c1492de3a6bd2.jpg)
 
 Satoshi Imura took his first loss on the day in the ninth round to fellow Osakan Tooru Takeshita. Takeshita was playing Affinity and took down the zombie player in two quick and brutal games. It was actually the only time that Tooru had faced Affinity all day long--although he expects that to change tomorrow when he is anticipating a field full of Goblins and Affinity. 
 
@@ -281,7 +281,7 @@ Tooru was not afraid of anything the format could throw his way though. He has p
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r5_kuroda.JPG)
+![](https://i.ormos.uk/e8/15/e8157f61636acf663635f99fffc1e3109cf8d1a3a77fafe71963b9d4c7ed0096.jpg)
 
 He has a raging fever and is taking massive doses of medication.
 
@@ -363,7 +363,7 @@ Both players were 4-1 coming into the round. If the early matches were any indic
 
 ### Game One
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r6_oiso.JPG)
+![](https://i.ormos.uk/4e/7c/4e7cfdf8474b31d26c1c2e3f13c9ca904a1003b8590f764da4fc0cbcdf2b000d.jpg)
 
 Oiso mulliganed but seemed none the worse for wear as both players went straight to four lands. Jin had a Trellis to commemorate the turn while Oiso played a Simulacrum. Jin cast Sylvan Scrying on the next turn and then Witnessed it back. Oiso attempted a little recursion of his own when he played Astral Slide and cycled targeting his Jens. Jin responded with Oxidize.
 
@@ -371,7 +371,7 @@ Jin played a Tower on the next turn and was able to cast and activate Mindslaver
 
 ### Game two
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r6_okamoto.JPG)
+![](https://i.ormos.uk/49/ba/49bac3be8a86df568266057c82b863b350439a8202062190306a8f222513363f.jpg)
 
 This game was Jin's turn to mulligan and he frowned at his next hand of six lands but decided to keep it. The first spell that Jin cast other than a Sylvan Scrying for a Tranquil Thicket was a Sundering Titan that took down two of Oiso's land. Oiso was in okay position to deal with it with Jens and Slide on his side of the table. He simply avoided putting any Plains into play to minimize the damage. In the meanwhile he was able to block the Titan and fetch a land each turn. 
 
@@ -409,33 +409,33 @@ Japan is famous for manga, but it's generally not sold in the medium most Americ
 
 The illustrated rectangular cardboard counters with a round counter on them are commonly found at dealer's rooms in North America and Europe. It's easy to replace the front by slapping a sticker on it. 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/lifec1.jpg) 
+![](https://i.ormos.uk/41/7b/417b8db837d980e4619783944495ca21774b63ed661d97d63f59809b3a1a2e86.jpg) 
 
 One popular series of life counters released by Hudson is made of durable plastic and has two counters, one for you and one for your opponent. The two released in Japan sport art by Ron Spencer and Rebecca Guay.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpnag04/lifec3.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpnag04/lifec3a.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e6/ec/e6eca5028018cd04f2bdaeff429cf4e856b8c24633f6d87e29064f40ccfc3056.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cb/d3/cbd3f5031d3ca344a86138cd295c275bcc52819ad3dffbc1ea9e34d06fac94b4.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 However, many Japanese fans take these solid, handy life counters and make them one of a kind.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpnag04/lifec5a.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpnag04/lifec5b.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <img src="http://www.wizards.com/sideboard/images/gpnag04/lifec5d.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f6/81/f681e8754af3785944504c887b9d91c937a61e9610c2f7e409ba40c9df909215.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f1/e2/f1e22b91d1b38e522a23615d0c21c24bc47a5a70978183966973522b69c488d3.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="2">&#10;      <img src="https://i.ormos.uk/86/45/86453098a432377b060af6449eecbc292cd88ae8deec5998feb3057417648930.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Japan's most charismatic judge, Yoshiya Shindo, had his personalized by the Japanese artist Ittoku.
 
-![](http://www.wizards.com/sideboard/images/gpnag04/lifec5c.jpg) 
+![](https://i.ormos.uk/77/30/7730f285ffcf7b7ef53764bf3f62f34048cb59bfcf6af7899d379cd4825decd8.jpg) 
 
 And, just to be rogue, one creative individual took a minimalist approach.
 
-![](http://www.wizards.com/sideboard/images/gpnag04/lifec4.jpg) 
+![](https://i.ormos.uk/78/23/782370d0d052f65ef3d4ce96f60856bc5e4039bf1e7788434c9ee1a6d5ab6eef.jpg) 
 
 But that's not the only type of cool thing you'll see at Japanese tournaments. Hand-made and painted dice, anyone?
 
-![](http://www.wizards.com/sideboard/images/gpnag04/lifec2.jpg) 
+![](https://i.ormos.uk/a6/21/a62160ae209ee3610895df6ceb98fc40c73f94ec4af1fdf9f3972e99fe12bdb4.jpg) 
 
 (All Japanese six-sided dice have the one dot painted red. A dark, ominous red. An evil, solitary eye that spells doom for all that roll it.)
 
 Or perhaps kung-fu dinosaurs?
 
-![](http://www.wizards.com/sideboard/images/gpnag04/token1.jpg) 
+![](https://i.ormos.uk/0c/e4/0ce49034508a2488c1623f06221315d9beb06deecd4c353c3b2f6dffc0e460b3.jpg) 
 
 God, I love Japan.
 
@@ -447,7 +447,7 @@ God, I love Japan.
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r4_Okamoto.jpg)
+![](https://i.ormos.uk/83/d1/83d1a7123e0a0e862e95b4ffc7b380466881dccf602d5b1773b6c65e0bc013c2.jpg)
 
 Round four marked the dramatic debut of all the pros Japan has thrust into the limelight over the past couple of years. I wandered about the tables to get an idea of what people were playing and look for interesting decks.
 
@@ -455,7 +455,7 @@ In the feature match area we had Jin Okamoto facing off with former Japanese Nat
 
 Both Jin and his opponent are from the Nagoya area and there was tremendous interest in the match between the two popular players. They were both playing the mono-green Urzatron deck--or Tron Deck as the Japanese prefer--that has become tremendously popular in the wake of Shigehara's MTGO World's Qualifier triumph. 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r4_Otsuka.jpg)
+![](https://i.ormos.uk/a7/d4/a7d4a4891791dc1418cf04e87999b9dad168740c4642ec4d1fc8173755367ac1.jpg)
 
 Both players opened with identical draws; two lands, Trellis and Oblivion Stone but Jin broke parity when he stumbled on his land drops. They eventually traded Stones and walls when Otsuka went to put a fate counter on His Trellis but Otsuka was ahead on mana and he eventually took the match from his mentor two games to zero.
 
@@ -507,7 +507,7 @@ Two local foreigners have won their first three matches. Loys Le Goff lives in O
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/blueblack.jpg)
+![](https://i.ormos.uk/0f/22/0f22c4bc28de094bdc0f3776bc8e565b96b7c98a843f7c47c7b3f26e30ccb9f2.jpg)
 
 Japan is sooooo much better than Canada. I have complained in previous coverage about the decaffeinated Mountain Dew in Josh Bennett's homeland. While Japan does not offer much in the way of Doing the Dew it does offer canned coffee on seemingly every street corner. Just a few feet from where I am working is a vending machine with un unending supply of iced black coffee. While the Boss is not the Boss of them All at the Nagoya Convention center I am quite happy with my Blues Black Coffee.
 
@@ -537,7 +537,7 @@ Numerous players are running U/W control with counterspells and Wrath of God. Bl
 
 *by Brian David-Marshall* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnag04/gelon.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Gelon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f2/15/f215eba2fcf649aeb2d8b834952156aa39b123c500e3d219582d3f8d768cd611.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Daniel Gelon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The guest artists this weekend are the husband and wife team of Daniel Gelon and Heather Hudson. Daniel's contributions to Magic go all he way back to Alpha--in fact his contributions to Wizards of the Coast go back even farther. He was one of the artists on Ars Magica and Talislanta way back when Wizards was still humbly housed in Peter Adkison's basement. Daniel has not contributed a Magic card to a set since Urza's Legacy.
 
@@ -545,7 +545,7 @@ He has been offered opportunities to contribute new pieces but his job as Senior
 
 Daniel's most famous cards include Savannah Lions, Wheel of Fortune, and the original Stone Rain. Normally he is asked to sign Savannah Lions more than any other card but not today, "Is Sea Monster good?" he asked. Apparently it is the card more people have presented to him so far this afternoon than any other. Not surprising, really, since so many of his cards are highly sought-after collectibles. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpnag04/hudson.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Heather Hudson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5b/59/5b590a5f3ca651ece9656eb5995f6e620313e1dcf6d660d7238b8fc96d465d63.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Heather Hudson</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 His wife Heather Hudson came on board as a regular contributor to Magic during *Legends* with Chains of Mephistopheles. She continued to produce artwork in almost every set and is most proud of her recent work in Champions of Kamigawa. She attributes her work in that set to not only a fondness for manga and anime but the influence of the work of Andrew Loomis. Her husband Daniel recently bought her the out of print 'Creative Illustration' by Loomis for Valentine's Day. "I am very excited about my work on Champions and hope everyone enjoys it as much as I do."
 
@@ -561,7 +561,7 @@ When I popped by their crowded signing area the race for most-signed Heather Hud
 
 We have located the remaining Trial decklists and while Ron Foster was typing them up he pointed at an interesting feature of the constructed deck sheet that was being used. There is a box on the upper right hand side of the deck sheet that has the letters A,B, and C. It turns out that the Japanese High Scholl Championships have qualifiers utilizing the rarely seen Team Constructed format. The Top 16 teams are determined through Team Standard qualifiers throughout the summer (they faced off last weekend in the finals although they played Team Rochester for the big tournament).
 
-![](http://www.wizards.com/sideboard/images/gpnag04/registration_sheet.jpg)
+![](https://i.ormos.uk/4f/3c/4f3c95b49a046d7e8ac39eb219088690a517c01f9327fa0ea7e0d12a502d95d8.jpg)
 
 I asked him if they used unified Standard or if the players were able to all play with the same deck. They utilize the latter but Ron was intrigued by the possibility of the former under which each team of three players is bound by the four-of rule as opposed to each player. Basically you can have four Arcbound Ravagers on the whole team, which would allow only one player to wield an Affinity deck creating a much more diverse field of decks. 
 
@@ -1395,7 +1395,7 @@ Shigehara wasn't in his comfort zone at the Feature Match table, as he was too a
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/Blog3_946players.jpg)
+![](https://i.ormos.uk/86/8d/868d02b1cf7459b1fb877aca40d7cae56f1804c156a8cfd982e3066b21759aee.jpg)
 
 Yesterday, while out to dinner with Ron Foster, Heather Hudson, and Daniel Gelon, our meal was interrupted by a phone call to Ron from the tournament site where they were holding Grand Prix Trials for today. There were actually two separate sites running Trials throughout yesterday and each location was scheduled to hold six thirty-two person events. There was such demand for the events that the call was a plea from the event staff for three additional sanctioning numbers for extra Trials. 
 
@@ -1750,7 +1750,7 @@ Anyway... Here are a few of the deck lists from yesterday's Trials. They were ty
 
 *by Brian David-Marshall* 
 
-![](http://www.wizards.com/sideboard/images/gpnag04/SitePicture.jpg)
+![](https://i.ormos.uk/e0/4e/e04ecb3235e40f2a8c8e00ca8ffde734e6dde847d330d6cae94cfb80b0433ca9.jpg)
 
 There are 940 players in the tournament today which means we will be playing nine rounds today and, after a cut to the top 128 players, six more tomorrow before a cut to the Top 8. The players took up every single seat in the hall including the feature match area as they were all seated for perhaps the only time today (with byes and drops it is highly unlikely that the whole field will ever sit down at the same time) and listened as the judge made their announcements.
 

@@ -86,7 +86,7 @@ Unfortunately, unless he had a [Squadron Hawk](https://web.archive.org/web/20110
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf2_bohny_nakada.jpg"></div>&#10;&#10;			<div><i>Nico Bohny and Naoki Nakada survey a complicated board state.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f1/18/f1186f458e930d4c31ea28d4185fb6a7913b98171bd67a2cfb21ed87f7c76fb0.jpg"></div>&#10;&#10;			<div><i>Nico Bohny and Naoki Nakada survey a complicated board state.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -102,7 +102,7 @@ After untapping, Nakada made a [Sun Titan](https://web.archive.org/web/201102130
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf2_board.jpg"></div>&#10;&#10;			<div><i>That’s a lotta angry birds.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/18/14/1814e7e44a793c4c8da744a4bc92380f52fa3215b10ee014e128f1a68b5a21f2.jpg"></div>&#10;&#10;			<div><i>That’s a lotta angry birds.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -122,7 +122,7 @@ Bohny thought for a minute while searching through his deck before settling on t
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf2_bohny.jpg"></div>&#10;&#10;			<div><i>Bohny blocks the baddies.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/2e/81/2e81639c1561fc8fa30f85447564dcf89539412243d55d0c633fb4b44ef35530.jpg"></div>&#10;&#10;			<div><i>Bohny blocks the baddies.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -156,7 +156,7 @@ His four-card hand held two lands, a [Fauna Shaman](https://web.archive.org/web/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf2_nakada.jpg"></div>&#10;&#10;			<div><i>Nakada makes the (faux?) fur collar work for him.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9c/a5/9ca50f291fd1a50b1968440ac5a6410f6cd4a98b556b6c1667cadaa898036dd6.jpg"></div>&#10;&#10;			<div><i>Nakada makes the (faux?) fur collar work for him.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -180,7 +180,7 @@ Bohny attacked with his team, intent on killing Elspeth. Two of the Soldiers jum
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf2_bohny2.jpg"></div>&#10;&#10;			<div><i>This one’s a brain-buster all right, but is there a way out?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/4e/10/4e100177d6ea00243c4a3280a0a04ada381870a83022edd7bb8f4b3d7b13eaa1.jpg"></div>&#10;&#10;			<div><i>This one’s a brain-buster all right, but is there a way out?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

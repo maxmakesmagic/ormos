@@ -88,7 +88,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 68
 ---
-![Mike Hall](http://www.wizards.com/sideboard/images/usnat04/fm13_1.jpg "Mike Hall") Mike Hall made it into this tournament at the last possible chance: the midnight Constructed Grinder. Since then he's only posted a disappointing 2-3 in Constructed, but his perfect record in the draft rounds means that he has a good chance at Top 8. Alex Melnikow is an excellent player from Syracuse who's been on the Pro Tour for a while but hasn't yet had a high profile finish. He qualified for this tournament based on his rating.
+![Mike Hall](https://i.ormos.uk/56/00/56004e19ff4ba775af91e479b73a03a7440eb827ef50ff7269c42301f916a0b0.jpg "Mike Hall") Mike Hall made it into this tournament at the last possible chance: the midnight Constructed Grinder. Since then he's only posted a disappointing 2-3 in Constructed, but his perfect record in the draft rounds means that he has a good chance at Top 8. Alex Melnikow is an excellent player from Syracuse who's been on the Pro Tour for a while but hasn't yet had a high profile finish. He qualified for this tournament based on his rating.
 
 "Today I knocked two of the people in my room out of contention," mused Alex as he shuffled. "I'll have to apologize to them." He didn't actually know his roommates before this weekend, as him and a friend showed up without any sort of arrangements for a hotel room. Luckily they found some fellow gamers who were willing to share.
 
@@ -137,7 +137,7 @@ Mike: "You drew a Pyroclasm?" Alex: "I did." Mike: "You punk."
 
 Alex cleared the board and drew two for his troubles. Mike still couldn't get anything going, and Alex just ran the first half of Tooth and Nail, fetching Symbiote and Shaman. Mike could only play Great Furnace, shaking his head at his misfortune. Alex hit the Vault with Shaman, then made a Symbiote, then tried to remake the Shaman again but ran right into Mana Leak. He grimaced at his mistake; he should have killed the Seat instead. He tossed the Symbiote into the Clamp to try to salvage the situation.
 
-![Alex Melnikow](http://www.wizards.com/sideboard/images/usnat04/fm13_2.jpg "Alex Melnikow")
+![Alex Melnikow](https://i.ormos.uk/c8/ec/c8ecc0d155ed05872b0af8f65304b63b78b40195986a8cd9c282a81fb38487aa.jpg "Alex Melnikow")
 
 Mike drew and played Ravager, fidgeting with a towel much like the one carried by Gerard Fabiano. Alex found Wirewood Herald and sent it into the Clamp, getting his fourth Shaman to take out the Ravager. A few turns later he entwined Tooth and Nail for Triskelion and Darksteel Colossus.
 

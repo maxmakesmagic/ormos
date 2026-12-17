@@ -67,7 +67,7 @@ The Ben Zoz came in at 7-0-1, with an attractive shade of pinkish sleeves, while
 
 Both players drafted at table 1 alongside luminaries such as Gabe Walls, Billy Moreno, and Day One leader Luis-Scott Vargas, and are eager to 4-0 the table and strengthen their position to make a run at Day 3.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round9_Zoz.jpg"></div><div><i>Ben Zoz sat atop the standings for Round 9.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/24/9a/249abfa2deed57e3e09a1d38b0735a1cf71291897af9de4b2a4eb4b1e23bd0da.jpg"></div><div><i>Ben Zoz sat atop the standings for Round 9.</i></div></td></tr></tbody></table>
 
 ### Game 1
 
@@ -87,7 +87,7 @@ Ben added Phobian Phantasm, which stepped up on the platform and prepared to boa
 
 Owen's Outrider Express started on turn two, and a second came down a turn later, reuniting Butch and Sundance. They jumped into the red area of the playmate, which has earned the nickname "The Red Zone," probably because it's red and it's a zone.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/usnat06/Round9_Turtenwald.jpg"></div><div><i>Turtenwald fought back to send the match to Game 3.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/47/9a/479a8bc25ae29038659f2c0720395536afaa86c189fd9bcff283a31a94eeaf20.jpg"></div><div><i>Turtenwald fought back to send the match to Game 3.</i></div></td></tr></tbody></table>
 
 Krovikan Mist and Blizzard faced off against the Jesse and Frank James, and a "curious" block from Zoz plus Surging Flames did the deal on the Specter, which got Grim Harvest to bring it back to the land of the living. End curiosity. 
 

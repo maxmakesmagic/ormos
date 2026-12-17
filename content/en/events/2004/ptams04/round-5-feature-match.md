@@ -82,7 +82,7 @@ render_recovery:
   - Detonate
   occurrences: 30
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm7_2.jpg) The judge putting up the names on the feature match board asked me who is who, which got a pretty funny response out of Krempels:
+![](https://i.ormos.uk/4f/f9/4ff9138c6e9d54201ce804e0757edec7f0741750bb2224b2a6dc80020aa1b9f7.jpg) The judge putting up the names on the feature match board asked me who is who, which got a pretty funny response out of Krempels:
 
 "How embarrassing! Isn't it obvious who the obnoxious American is?"
 
@@ -104,7 +104,7 @@ Ostrovich sideboarded plenty of cards for Game 2, changing his deck around signi
 
 Game 2-
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm7_3.jpg)
+![](https://i.ormos.uk/cf/31/cf316f19d1afa1b53adf30a55fddfa35934d2f4d816d1dd26b3154068907c2e9.jpg)
 
 This time, Ostrovich opened with Myr Retriever, and Krempels played Silver Myr. Ostrovich summoned Soldier Replica, and as Krempels tapped his mana Ostrovich mockingly asked for a Spikeshot Goblin, but got Tel-Jilad Exile instead. It attacked into Soldier Replica, Shatter took down the Retriever before combat, and Battlegrowth let it take down the Replica in combat. Predator's Strike did likewise for Ostrovich's Yotian Soldier. Vulshok Gauntlets and Titanium Golem gave Ostrovich a little defense, and Taj-Nar Swordsmith searched up Scythe of the Wretched. Now, Ostrovich was able to go on the offensive, and still have a large creature on defense to protect him. This wouldn't last long, as Krempels' Exile was blocked by the Swordsmith holding the Scythe, and Turn to Dust was cast before combat to make it a 2-for-1 exchange. Pyrite Spellbomb gave Krempels another potential answer, and it took down Vedalken Archmage. Ostrovich's Titanium Golem was still a solid resource, and it was chump blocked by a Spikeshot Goblin. Skyhunter Patrol followed, and Ostrovich had enough mana left to give it the Gauntlets. It didn't matter, as Krempels had Detonate to win the match.
 

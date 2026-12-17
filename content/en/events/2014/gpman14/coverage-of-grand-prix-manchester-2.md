@@ -1391,7 +1391,7 @@ What are your thoughts on the *Conspiracy* previews so far?
   
  
 
-![](http://media.wizards.com/images/magic/daily/events/2014/gpman14/Stephen%20&%20Eamonn.JPG) 
+![](https://i.ormos.uk/f8/3b/f83b1c4cb78ff1c02d841ece80dbe29acba74ee6ba72971c0ce34412e30f97e6.jpg) 
 
   
 

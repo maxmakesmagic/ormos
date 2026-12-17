@@ -66,13 +66,13 @@ A late seasonal selection, our appetizer for this menu is created with the hedon
 
 Here, our chefs are being judged on their ability to incorporate one of the following great leaders into a very large 100-card meal. Their Commanders of choice are the following:
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaervek+the+Merciless)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)
+[![](https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
+[![](https://i.ormos.uk/54/be/54be7f3601f6893e4ef5d8d1294f535a7a61d1a43dbb177d33477596fa7d943d.jpg)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saffi+Eriksdotter)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Medomai+the+Ageless)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Medomai+the+Ageless)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radha%2C+Heir+to+Keld)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+to+Keld)
+[![](https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+to+Keld)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramirez+DePietro)](https://web.archive.org/web/20150920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramirez+DePietro)
 

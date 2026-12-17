@@ -91,7 +91,7 @@ render_recovery:
   - Ghostly Prison
   occurrences: 141
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/sf1_szleifer.jpg">&#10;      </div>&#10;      <div>&#10;        <i>That's a lot less hair since last we saw Gadiel in the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/66/c1/66c1f719df2ec8176cd7a757522842032266dacbcbb788322b3e5c986ff01b19.jpg">&#10;      </div>&#10;      <div>&#10;        <i>That's a lot less hair since last we saw Gadiel in the Top 8.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Before this tournament, Gadiel asked the coverage staff to make two things clear. He first explained that he's tired of not getting credit for being a "small child." He just turned 16 on April 30, received his driver's license a week later, and is now in his second Pro Tour Top 8. He also wanted to make it clear that he's *not* one of the bad boys of Magic as he has been previously portrayed. He was only 14 when he wrote a tournament report about Pro Tour-New Orleans (his first), slagging numerous opponents including Nicholas Labarre and his "giant forehead." 
 
@@ -107,7 +107,7 @@ The deck matchup here clearly favors Szleifer's Gifts Ungiven Control deck, sinc
 
 The first game started out like so many others this tournament. Early Sensei's Divining Top for both players plus Sakura-Tribe Elders and Kodama's Reached. In case you missed the memo in this weekend's coverage, the format is all about mana development, and the expulsion of the only two real aggro decks on Sunday during the quarterfinals further confirms the theory that the control decks appear to have a pretty big leg up in this format.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/sf1_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The players were all smiles at the start.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/ef/d6/efd63d96aa88f725ed0cc2e649e9074fc82f0b5417c129960bc5c52cc5f5f16c.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The players were all smiles at the start.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 The first real spell of the game came from Wolfman when he cast a turn-five Yosei, which Gadiel responded to with a Gifts Ungiven for Cranial Extraction, Ethereal Haze, Hana Kami and Soulless Revival. Wolfman chose to send the Kami and the Extraction to the grumper, putting the other two cards in Gadiel's hand. Kodama's Reach splicing Soulless Revival put the Hana Kami in Gadiel's hand and gave him more mana, but he had to discard Meloku at the end of the turn, indicating to Wolfman just how loaded Gadiel's hand actually was.
 
@@ -121,7 +121,7 @@ Szleifer 1, Wolfman 0
 
 Yawn. Land, Top for both players to start Game 2 -- you've seen it all before, folks. Wolfman kicked things off with a pair of Elders, while Gadiel had just one, place him in an interesting position. His hand held two Horobi's Whisper and a Wear Away, while he had one each of Island, Forest, and Swamp on the board -- what land do you get?
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/sf1_2.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The players didn't wilt under the hot lights.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/fa/ee/faee818a9e0ade89e2fdb53e4ece5b05cc2e11f9b0505150537afe7316072d58.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The players didn't wilt under the hot lights.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Time of Need from Wolfman found Yosei, the Morning Star and Gadiel sacrificed his snake to grab a second Swamp from his deck and then passed his turn with no action. Wolfman continued to build his land advantage with Kodama's Reach, always leaving up mana for Hisoka's Defiance to prevent Szleifer from taking away his Extraction defense. 
 
@@ -147,7 +147,7 @@ Hokori, Dust Drinker from Wolfman looked to lock it up after Szleifer had Hazed 
 
 "I'd say I'm in good shape, but I know what happened last round," quipped the Chicago teenager. 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/sf1_wolfman.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wolfman was helped by a top-decked Hisoka's Defiance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/21/46/21467d4a1330de2cdc73923a47676e23c9582de5acbff48196940148d5d6b2ba.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Wolfman was helped by a top-decked Hisoka's Defiance.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "I needed that Defiance a turn earlier to have a chance, but I probably would have lost anyway -- your hand was full the whole game," Wolfman admitted.
 

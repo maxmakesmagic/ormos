@@ -76,7 +76,7 @@ render_recovery:
   - Fireball
   occurrences: 33
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r7fm1_1.jpg) Both players entered this round at 4-2. A win would guarantee them advancement to day two, while a loss would put them in a "win or sleep late tomorrow" situation next round.
+![](https://i.ormos.uk/86/10/861003788bff8e5cc54b616c3205a6dfae45557089d2ac3ca9c6be4124bf630b.jpg) Both players entered this round at 4-2. A win would guarantee them advancement to day two, while a loss would put them in a "win or sleep late tomorrow" situation next round.
 
 ### Game 1
 
@@ -100,7 +100,7 @@ Ostrovich- 1 Berkowitz- 1
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r7fm1_2.jpg)
+![](https://i.ormos.uk/da/f0/daf03833189c0701f2c166cc133caca0c8e9db12e0db3dc6c0d5312124923e36.jpg)
 
 For the third game in a row, Berkowitz mulliganed his opening hand. He played a Talisman and asked "No Viridian Shaman", but that's exactly what Ostrovich had. Electrostatic Bolt killed it, and Ostrovich summoned Viridian Zealot**.** Berkowitz played a Simulacrum, and Ostrovch made a Fangren Firstborn. The Simulacrum got through for two damage, and Berkowitz played Oblivion Stone. Ostrovich's team counterattacked, and the Zealot destroyed the Stone. Berkowitz tried to kill the Firstborn with Fireball, but Ostrovich had Predator's Strike to make the save. It attacked again and grew to 6/4, and was chump blocked by the Simulacrum. Ostrovich added a Chosen to his side, and Berkowitz had the perfect answer for both creatures in Grab the Reins, but was one mana short of being able to entwine it. Instead, he had to settle for casting it before attackers were declared to slow down Ostrovich's offense for a turn. He didn't find an answer, and conceded.
 

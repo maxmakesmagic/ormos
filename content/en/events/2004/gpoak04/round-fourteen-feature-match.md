@@ -711,7 +711,7 @@ render_recovery:
 ---
 ### Phuong Tran vs. Paul Rietzl
 
-![Industrial Strength. Trust us.](http://www.wizards.com/sideboard/images/gpoak04/r14fm1_1.jpg)
+![Industrial Strength. Trust us.](https://i.ormos.uk/59/88/59889fc8914bed44982c54e2f1b7de216f13aaa4a6e0a3d9c095329cf6f39b15.jpg)
 
 Paul had drawn last round with his friend Gabe Walls. He still needed to win this round in order to have a shot at Top 8. It would be his second Grand Prix Top 8 in as many tries. Rietzl's adversary this round was popular San Diego player Phuong Tran. "Everyone calls me ISP though. I don't know why though."
 
@@ -761,7 +761,7 @@ Tran used Journey of Discovery and Paul kidded with his mana choked opponent, "W
 
 Paul attacked for one and played a Skyhunter Patrol. Tran sac'd his Furnace and Shrapnel Blasted it out of the sky. "Man down."
 
-![Rietzl shows everyone what he thinks of Damping Matrix.](http://www.wizards.com/sideboard/images/gpoak04/r14fm1_2.jpg)
+![Rietzl shows everyone what he thinks of Damping Matrix.](https://i.ormos.uk/70/b6/70b66956dcd11a5a68d0b20492d414543d69e2c527bebdaf8b44f1cfad14dc48.jpg)
 
 Tran cast Duplicant on his next turn and removed the Arcbound Bruiser from the game. He shook his head as he realized that Paul had no other artifact creatures. The correct play would have been to blast the Bruiser EOT and then Duplicant the flier. As he played it the Duplicant became a 0/0 when it copied the Bruiser and it promptly died.
 

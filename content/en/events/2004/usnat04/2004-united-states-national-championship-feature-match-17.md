@@ -95,7 +95,7 @@ render_recovery:
   - Etched Oracle
   occurrences: 60
 ---
-![Gerry Thompson](http://www.wizards.com/sideboard/images/usnat04/fm6_3.jpg "Gerry Thompson") Gerry Thompson sat down for the match with a comfortable 3-1-1 record. His opponent, Paul Rietzl, just won the North American Challenge last weekend and took home $2500. He was coming into this match at 3-2.
+![Gerry Thompson](https://i.ormos.uk/42/61/42616bf2329283a72c15238dd1a886b52c4dcc3c771fdf6ff5086a5c41d2eeca.jpg "Gerry Thompson") Gerry Thompson sat down for the match with a comfortable 3-1-1 record. His opponent, Paul Rietzl, just won the North American Challenge last weekend and took home $2500. He was coming into this match at 3-2.
 
 ### Game 1
 
@@ -154,7 +154,7 @@ Rietzl drew Vex.
 
 He managed to survive one more turn, but when Gerry went to enter his attack step on the next, he pleaded with him to cast a spell instead.
 
-![Paul Rietzl](http://www.wizards.com/sideboard/images/usnat04/fm6_4.jpg "Paul Rietzl")
+![Paul Rietzl](https://i.ormos.uk/27/31/2731bfa2fd88c17537ab913501b00575def0aa610674fa718e31579fdbb2a6dd.jpg "Paul Rietzl")
 
 "Fine, I'll play a Sawtooth Thresher."  
  "For how much, do the full amount."  

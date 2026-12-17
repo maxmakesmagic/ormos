@@ -76,7 +76,7 @@ render_recovery:
   - Leonin Skyhunter
   occurrences: 25
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r14fm1_1.jpg)
+![](https://i.ormos.uk/10/a1/10a1fbf74420b5b191e23d6fac1724e893a43f49d1d85a1f5aae62940544c9bf.jpg)
 
 ### Game 1
 
@@ -92,7 +92,7 @@ Raul Mestre 0 - Raphael Levy 1
 
 Raul's explosive start of two Vedalken Engineers, Spire Golem, Cobalt Golem and Nim Devourer had to deal with a Leonin Den Guard equiped with Vulshok Gauntlets.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r14fm1_2.jpg)
+![](https://i.ormos.uk/07/bd/07bdc602e8361706f08091cfebc9ea86ee9a68477ba28bdaeeac6d2e29ba7131.jpg)
 
 They started a race for damage, with Raphael using an Essence Drain on the Cobalt Golem, an Echoing Decay on the Nim and Raul casting a Betrayal of Flesh with entwine on the guard, bringing the Nim back to life.
 

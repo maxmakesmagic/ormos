@@ -95,7 +95,7 @@ In his opening pack, Anton had to choose from Kodama's Might, Teller of Tales, R
 
 When he opened his *Betrayers* pack, his trademark shake of the head had begun by the time he was just over halfway through the pack and hadn't seen one card for his deck, but it stopped when he got to Patron of the Nezumi in the rare slot. The choice was a tough one, because his only black cards at this point were Thief of Hope and Cruel Deceiver, and there hadn't really been any shots at further black in the first pack. With that in mind, this first *Betrayers* pack also offered a Cunning Bandit, if he was willing to switch to red and try to deal with the awkward casting cost. Anton appeared to weigh both options pretty heavily but decided on the Patron. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/anton_draft.jpg"></div><div><i>Anton's reputation as a top drafter is well-deserved.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/5f/6b/5f6b79a6d382d82dc6054c2da5c3b38c6cb731190f04f2e93e7d0a7eca4b820c.jpg"></div><div><i>Anton's reputation as a top drafter is well-deserved.</i></div></td></tr></tbody></table>
 
 His next pack seemed to mock him a bit, now offering a Torrent of Stone. Anton settled for Ninja of the Deep Hours with another shake of the head, and shook his head even more next pack when a *second*Cunning Bandit showed up. Likely too committed to switch at this point, the pack didn't really offer anything else playable in his deck, so he took the Bandit, but the red dried up from there. 
 

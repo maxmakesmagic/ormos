@@ -88,7 +88,7 @@ render_recovery:
 ---
 In David Larsson's very first Pro Tour he has been a phenomenon, tearing his way into the Top 8 in his first attempt. A graduate of **Magic Online** and its endless draft queues, he has successfully made the transition into real-life **Magic**. His opponent in the quarterfinals is fellow Swede Johan Sadeghpour, ensuring that one way or another Sweden will have a player in the top four. The two know each other from the Pro Tour Qualifier circuit level, but any sense of national solidarity will have to be put to one side for this match.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/qf_larsson_sadeghpour.jpg"></div><div><i>Sweden was well represented in the Top 8.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/f9/63/f963df1985c2467a3d5f2d665f3778693f61cfe6ea66ba9bc7a4e6e3467c414c.jpg"></div><div><i>Sweden was well represented in the Top 8.</i></div></td></tr></tbody></table>
 
 Each player has white as his primary colour, with Larsson having gone green to eschew the big fight for black cards that was going on at the draft table, while Sadeghpour chose to wade right on into it, and by all accounts did pretty well, netting himself a very powerful black-white deck sporting double Scuttling Death, a Horobi's Whisper and a couple of Okiba-Gang Shinobi, whose value has rocketed with the inclusion of *Saviors of Kamigawa* to the block. 
 
@@ -124,7 +124,7 @@ Sadeghpour 1, Larsson 0
 
 Larsson was forced to mulligan on the play but looked to have a good draw regardless, as he hit Genju of the Fields on turn one and a Kitsune Blademaster on three. For Sadeghpour it was a Kitsune Diviner and a Moonwing Moth. Equal-opportunity beatings came from each side of the board, as did subsequent creatures, which served to clog up the ground while the Moth merrily flew high. A Cage of Hands on Moonlit Strider allowed Larsson to sneak through a few more beats, which Sadeghpour replied to with moth swings of his own, and a Kitsune Blademaster to match his opponent's. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/qf_larsson.jpg"></div><div><i>David Larsson was competing in his first Pro Tour.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/37/c5/37c5bfe62f58dd39960576754f751b18481c5ee1a0ca8d5dc9c701a07997bf54.jpg"></div><div><i>David Larsson was competing in his first Pro Tour.</i></div></td></tr></tbody></table>
 
 Healers on each side of the board compounded whatever stall had previously been in place, and it became tough to see how either player was going to break through. David Larsson's plan was Eiganjo Free-Riders, whose size seemed a concern, but with Sadeghpour having more creatures on the board (a fact compounded by the big white flier) the race was far from decisively in anyone's favour. Larsson was stuck without green manner thus far, but his powerful white cards seemed to be happy enough on their own. Never one to see his opponent too happy, Sadeghpour played Horobi's Whisper on Larsson's Split-Tail Miko, hoping to win in short order. 
 
@@ -178,7 +178,7 @@ A flying attack came nonetheless, and with a Plow Through Reito returning all bu
 
 Sadeghpour had a look at the top of his library with a Harsh Deceiver prior to his draw, he saw an Indomitable Will, and when he looked again after the draw, there was a Horobi's Whisper. With ample lands in play this was no doubt perfectly fine for the Swede, who was drawing into the sort of gas he would need to break things up within a fairly short space of time. Lantern Kami allowed another Kemuri-Onna casting which hit the Inner Calm, Outer Strength that had killed Johan last game. Clearly there must have been something else in Larsson's hand that was even saucier.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/qf_sadeghpour.jpg"></div><div><i>As Anton Jonsson's playing partner, Sadeghpour is used to playing the best.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/02/40/024057edac4f7f35b49a98e2e480914e349be5f1e6b9755aae782bd22206a187.jpg"></div><div><i>As Anton Jonsson's playing partner, Sadeghpour is used to playing the best.</i></div></td></tr></tbody></table>
 
 When Cage of Hands grabbed Moonwing Moth it became clear what Larsson's plan was. The ground would be uncontested, while the important battles took place in the air. Little did he know that a Horobi's Whisper was waiting for the right time to stop this plan, but given the glut of creatures on the ground, it was certainly a reasonable plan. 
 

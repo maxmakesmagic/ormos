@@ -279,7 +279,7 @@ render_recovery:
 
 One of the best parts about competing on Sunday is that the day's rounds didn't begin until 11, which means the players here had the best shot yet at sleep coming into this morning, if they wanted it.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_bracht.jpg"><br><i>Max Bracht's first Pro Tour Top 8 started against a Level 6 mage</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6c/19/6c19e48e4f83054a15e08dbece5ac0f77a72d81fc03eb4d79f437b7c8e596a8b.jpg"><br><i>Max Bracht's first Pro Tour Top 8 started against a Level 6 mage</i></td></tr></tbody></table>
 
 Well, okay, that's actually not a big deal for the players. I *suppose* competing for loads of cash and the chance at a champion's title *may* be on their mind more than how much bonus sleep they got. 
 
@@ -349,7 +349,7 @@ Olivier 1, Bracht 1
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_ruel.jpg"><br><i>You're not surprising anyone, Olivier</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/27/dc/27dc1eaa7c2bd4fa847fa0960c93aec5078d3e75e3823419690bc650e9fcbb1c.jpg"><br><i>You're not surprising anyone, Olivier</i></td></tr></tbody></table>
 
 This one started with Top for Bracht too. 
 
@@ -375,7 +375,7 @@ For this one Bracht deliberately spread out his opening 7 in a smiley face.
 
 For Game 4, it was Rusalka against just an Island, no Top this time. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_brachtruel.jpg"><br><i>Olivier had to win the next two to advance</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ed/e7/ede7aaf4f721fb57bdf880d2d6cec00aa84c20c9d5465172b4105f01941b9f20.jpg"><br><i>Olivier had to win the next two to advance</i></td></tr></tbody></table>
 
 "Oh!"
 
@@ -407,7 +407,7 @@ Things looked scary when Heartbeat came out and Drift transmuted for Reach, with
 
 The German player agonized terribly on this one, and it was clear as day he'd been all set if he'd just had the chance. With a Top in play, he had the option to move things around a bit to keep a card, if he needed it. Bracht took the longest turn of the match trying to figure out the best move for this decision. He ended up Topping, sending Reach and Heartbeat to the yard, but then Castigate came in too, a wrecking ball that stole the Early Harvest, Bracht's last card, as the German player's shoulders slumped about three inches. Now he was down to just whatever lay under his Top on the top of his deck. Almost an afterthought, with his final two mana, Olivier's Shinobi picked up the Jitte. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/qf_brachtruelend.jpg"><br><i>And more than two hours after they started, Ruel advanced to the semis</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0d/dd/0ddd742dc14e68bb62997fabbea4adf27b239a589e9db3bf93008c70d806281f.jpg"><br><i>And more than two hours after they started, Ruel advanced to the semis</i></td></tr></tbody></table>
 
 Draw, play Top, go. In comes the Shinobi, joined by a Ghost Council, putting the life at 13-17 in favor of Olivier. 
 

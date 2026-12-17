@@ -171,7 +171,7 @@ The players from the States said they had done 12 practice drafts coming into th
 
 Jeroen Remie was railbirding that draft and wondered if De Rosa's opponent was just booster drafting instead of drafting a deck to beat Ant's. It almost looked as if one Portuguese player didn't even order his cards by mana cost or color, or bother to flash his cards to his teammates - it's perhaps the first time I've seen such non-interaction at a Pro Tour. Players aren't allowed to verbally communicate with one another while the draft is going on, so you usually get a lot of pantomiming and sign language in place of that. Here there was nothing.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/draft_portugal.jpg"><br><i>The Portuguese struggled against the U.S. drafters.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7a/91/7a91ab39c820803b233b23c9e407037eb4c2b2a75c369475e2a1a470fa08065a.jpg"><br><i>The Portuguese struggled against the U.S. drafters.</i></td></tr></tbody></table>
 
 Talking to the Portuguese, they felt they got strongly out-opened by the Americans and Marcio Carvalho also stated that the U.S. team was definitely more prepared for the draft. The Portuguese would later change their draft strategy slightly to incorporate the Boros deck in the B seat, realizing that their decks were simply at too great a disadvantage if they weren't drafting red cards.
 

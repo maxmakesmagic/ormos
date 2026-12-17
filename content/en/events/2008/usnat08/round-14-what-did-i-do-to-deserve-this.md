@@ -78,7 +78,7 @@ As always with these bubbles matches, the only pre-game chatter is that of tiebr
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r14dillahay.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carl Dillahay has made it here all the way from the Grinders.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ea/ee/eaeee5a06f326e7fa9fa86d67590c833cd49806ec852e7b8b6842eebcd2e7161.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Carl Dillahay has made it here all the way from the Grinders.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Dual Figure of Destinies started the round, though Tim Aten, going first, used a Plains while Carl Dillahay tapped a Mountain. Tim thought long and hard before laying a Windbrisk Heights revealing – Land, Land, Sunlance, Knight of Meadowgrain. He chose to put the Knight in the hiding spot, and the Figure went 2/2 and got in there. Its newfound stature was short-lived; Tarfire (one of Dillahay's 18 burn spells) took it out leaving Dillahay's Figure of Destiny as the new Avatar in town. Grove of the Burnwillows kept Aten's life a little higher, and after summoning a Knight of Meadowgrain and a third Figure, Aten passed the turn up a point (18-19).
 
@@ -102,7 +102,7 @@ Tarmogoyf, Keldon Marauders, Firespout and Incinerate were good enough for Dilla
 
 Marauders matched against Meadowgrain Knight, but a freshly drawn Tarfire cleared the way for Keldon to deal the full five. Dillahay followed with a Kavu Predator. Aten tapped out for his Spectral Precession, but at 15 life, and a Predator/Burnwillows combo in play, Aten was on the backfoot, and Dillahay's Tarmgoyf just added insult to injury. But Aten's hand held a Thistledown Liege, Aven Riftwatcher, Knight of Meadowgrain and a Wizened Cenn. The Riftwatcher should win back precious time. Or so Aten thought.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/r14aten.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tim Aten does not seem happy about Carl Dillahay's Firespout.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/fb/24/fb24b562d376c2c2d7d021268bf77f04364f0edd41d5e37e95a1b2d86f24cd07.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Tim Aten does not seem happy about Carl Dillahay's Firespout.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Remember the ace in the hole in Dillahay's opening hand? Yeah, me too. I believe Aten summed it up the best: "Your deck has Firespouts in it?! Jeez, what did I do to deserve this?" It didn't even take a draw step for Aten to scoop them up. An ever-growing Kavu Predator and an over-three-toughness ‘Goyf were just too threatening. Tim needed to side some Mana Tithes for that powerhouse.
 

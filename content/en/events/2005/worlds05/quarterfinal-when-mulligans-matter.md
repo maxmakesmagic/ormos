@@ -319,7 +319,7 @@ render_recovery:
 
 It's Sunday at Worlds, and that means time for single-elimination matches, best-of-five style. André Coimbra is playing in his first Pro Tour ever, but he's coming off what had to have been a very frustrating Saturday, where his Portuguese national team started off in second place but lost all four rounds of Team Rochester draft. Coimbra is playing a homebrew blue-black-green aggro-control deck that uses Birds and Elves to power out Specters and Dimir Cutpurses, with removal and countermagic to bring it home.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/qf_kajicoimbra.jpg"><br><i>Kaji and Coimbra were both new to the Top 8 stage.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/34/59/3459b754b24212361c9b54e112fd3ad524cba0b4cf2582a0ba051feb1e3122fd.jpg"><br><i>Kaji and Coimbra were both new to the Top 8 stage.</i></td></tr></tbody></table>
 
 His opponent is Tomohiro Kaji, one of four Japanese players dreaming of a possible Japanese sweep of the Team, Player of the Year, and World Champion titles. Kaji was one of the four players [to go undefeated](/en/events/2005/worlds05/decklists-the-6-0-standard-decks) during the Standard portion of the event, playing the aggressive Japanese green-white Glare of Subdual deck. His opponent only went 3-3 in the Standard day of competition, but he has faced Kaji's deck once before, in the hands of Morita, where Coimbra was able to take the match 2-1. 
 
@@ -349,7 +349,7 @@ He thought about this one a bit, then threw it back. Peeking, the next card was 
 
 This one got thrown back after more agonizing. Once he declared the mulligan he peeled back the top card of his deck, revealing a Watery Grave.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/qf_coimbra.jpg"><br><i>Coimbra destroyed Kaji in Game 2.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/71/f6/71f6cc6ea0e8fd141da2b31e0a32d36b8f3e077029bc3df0134bd67fe7422a51.jpg"><br><i>Coimbra destroyed Kaji in Game 2.</i></td></tr></tbody></table>
 
 Though he was clearly frustrated, this is the part where everything started going right. First off, Kaji took a mulligan as well. Then, Coimbra destroyed his opponent with the following sequence of plays.
 
@@ -388,7 +388,7 @@ Kaji 2, Coimbra 1
 
 This one too began with a troubling draw for Coimbra. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/qf_kaji.jpg"><br><i>Kaji continued Japan's amazing weekend by making the semifinals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/64/e3/64e3a3f4a9b0905b48906e53bc28964f519ce589f0fc0c65565a5f6e391812ec.jpg"><br><i>Kaji continued Japan's amazing weekend by making the semifinals.</i></td></tr></tbody></table>
 
 *   Okina, Temple to the Grandfathers, Mana Leak, Threads of Disloyalty, Specter, Putrefy, Hinder, Birds of Paradise
 

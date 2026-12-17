@@ -109,7 +109,7 @@ When Cornelissen mounted his own air force and Kuroda failed to draw green mana 
 
 This game was truly epic. Both players amassed an army for the first eight turns, until Cornelissen blinked first and attacked with his Dimir House Guard. With Boros Guildmage backing up a team of huge men, Kuroda was confident enough to alpha strike back, but a Putrefy in response to Rally the Righteous wrecked him. With Pollenbright Wings stranded in his hand yet again, he was in a lot of trouble.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/worlds05/fm8_kamiels.jpg"></div><div><i>The board was full of tiny Kamiels.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/ac/e3/ace3ce4c5e4312062ba63374e7f0e42475ebe210e6e52b14a4682dd45875c739.jpg"></div><div><i>The board was full of tiny Kamiels.</i></div></td></tr></tbody></table>
 
 Then a timely Terrarion enabled the Wings to get into play and suddenly he had a plethora of Saprolings (represented by Kamiel Cornelissen player cards - at this point there were nine on the board all told, between the two players). When he attacked on the next turn, Cornelissen showed him a devastating topdeck of Devouring Light and managed to stabilize the board, with seven Saprolings dying in combat. 
 

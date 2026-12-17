@@ -305,7 +305,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/f_mori.jpg"><br><i>Katsuhiro Mori wanted to complete the Japanese sweep.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4b/48/4b48cdc1cb7afa684a816b698dffeb2bdd38eb12145a4833c519421fac498865.jpg"><br><i>Katsuhiro Mori wanted to complete the Japanese sweep.</i></td></tr></tbody></table>
 
 After five days and 26 rounds of competition, we're left with two men standing. Frank Karsten of the Netherlands continues his swath of destruction through opponents that face his Gifts/Dragons/Greater Good combo-control deck. One of four undefeated players on Day One, Karsten has now pushed that streak to 8-0, leaving two defeated Top 8 competitors in his path.
 
@@ -326,7 +326,7 @@ Karsten then cast Kodama's Reach, splicing on Goryo's Vengeance targeting Yosei,
 
 Mori opened this one with Pithing Needle on Sakura-Tribe Elder, then got a Selesnya Sanctuary into play followed by a Wood Elves. Karsten, not on much of a clock yet, cast Kodama's Reach, setting up step one of his combo ("get mana"). 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/f_karsten.jpg"><br><i>Karsten had a plan.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dd/7e/dd7e2b49d4eb0730bb9d68b48ebcad98ab52e3892c8940476a95809bdac92f39.jpg"><br><i>Karsten had a plan.</i></td></tr></tbody></table>
 
 But now the pressure started. Mori summoned up a Kodama of the North Tree, and next turn followed it up with Yosei as North Tree dropped the Dutch player to 12. Karsten raised his eyebrows at that one, casting Gifts on the end of Mori's turn and, he hoped, kicking off step two of his combo ("do sick things"). 
 
@@ -356,7 +356,7 @@ A visibly excited Mori joked and told the truth all at once. "One more win, and 
 
 Mori 2, Karsten 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/f_judge.jpg"><br><i>Menery discusses his ruling with the players.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/57/23/57239c1b9f507d9d33143dc09a0cd63ae8eb77a4577378c7518527d20846e9c1.jpg"><br><i>Menery discusses his ruling with the players.</i></td></tr></tbody></table>
 
 And then things got strange. As the players were shuffling up for Game 4, Head Judge Sheldon Menery informed the players that it been realized that a mistake may have occurred in Game 2. During that game, Mori had used his Seedborn Muse's ability on a turn when Frank Karsten had to skip his untap step due to a Yosei effect. 
 
@@ -380,7 +380,7 @@ But, thanks to Seedborn Muse, Mori was still getting to untap on Karsten's steps
 
 Powered by the brute force of Greater Good, he found a Yosei of his own, untapped on Karsten's turn with his Muse, then at the end of that turn cast Congregation at Dawn for *triple* Yosei. Mori began locking down his opponent's turns one by one, drawing five cards each time and swinging with the team until it was all over. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/mori_trophy.jpg"><br><i>Katsuhiro Mori, you're the 2005 World Champion.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg"><br><i>Katsuhiro Mori, you're the 2005 World Champion.</i></td></tr></tbody></table>
 
 As it became clear Karsten was done, he grimaced. "When I cast the Death Denied after the third Gifts, I miscounted. I thought I had 8 \[mana\], but I only had 7." 
 

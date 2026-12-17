@@ -172,7 +172,7 @@ Kibler: "Keep getting draws like that. Lack of Skullclamps is clearly a Good Thi
 
 Billy kept a hand of two Ravagers, a Mana Leak, and four land while Kibler kept his hand as well. A second turn Ravager and third turn Enforcer from Billy created a very healthy clock, but Kibler had the Oxidize for the Enforcer. A second Ravager entered play, giving Billy three points of damage on the board, but only land and Mana Leak in his hand. Both Ravagers entered the zone, and Kibler blocked with a Soldier token, staving off some beats for a turn. Thoughtcast drew Billy his first Skullclamp of the game. He then cast the Clamp, Clamped a Ravager, slamming headfirst into a huge Wing Shards from Kibler.
 
-![William Postlethewait](http://www.wizards.com/sideboard/images/usnat04/qf4_2.jpg "William Postlethewait")
+![William Postlethewait](https://i.ormos.uk/9a/4d/9a4d12c2cccc244c6191907b6166fc9d119f1053e2505d5150db7bce86f70a47.jpg "William Postlethewait")
 
 Frogmite and Disciple of the Vault kept a clock on Kibler, as he cycled an Eternal Dragon to get another land. Wrath of God got rid of that clock, but Skullclamp and Billy's draw managed to give Billy another Frogmite, an Arcbound Worker, and a Myr Enforcer. A Clamped Worker revealed another Disciple, which quickly entered play, giving Billy a 5/5 Enforcer, Frogmite, the cleric, Clamp, Welding Jar, and seven land.
 

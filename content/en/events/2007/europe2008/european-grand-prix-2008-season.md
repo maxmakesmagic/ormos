@@ -150,7 +150,7 @@ Each Grand Prix tournament has a prize purse of $30,000, with a first-place priz
 *   26th & 27th July - Casa de Campo fairgrounds - Pabellón de Convenciones
     Sealed deck with day 2 booster draft  
   
- ![](http://www.wizards.com/sideboard/images/gpmad08/winner_small2.jpg)Nørgaard Withers to Victory in Madrid  
+ ![](https://i.ormos.uk/cb/e5/cbe502e834436167f5113eeb0d715a885536913989f38eb98417925932780738.jpg)Nørgaard Withers to Victory in Madrid  
   
   
   

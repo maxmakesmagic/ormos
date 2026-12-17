@@ -455,7 +455,7 @@ render_recovery:
 ---
 * * *
 
-![Antoine Ruel](http://wizards.com/sideboard/images/ptsd04/fm16_1.jpg)
+![Antoine Ruel](https://i.ormos.uk/3a/11/3a11f15aa1351748ce0d987e46abb0c0bb76846721f432d895b8aac240b777a8.jpg)
 
 Antoine Ruel is one half of France's Fabulous Ruel Brothers, two Pro Players who have been ripping up the Tour since their humble beginnings as two-thirds of Team Black Ops. Antoine is currently doing the family name proudest, since he's undefeated after two drafts. The slacking Olivier slouched into Day 2 with a 4-2 record, and will have to put the jets on if he wants to catch his brother.
 
@@ -495,7 +495,7 @@ Fabiano had a first-turn Bonesplitter, but nothing to follow it, while Ruel bust
 
 Fabiano hit for three and played a Clockwork Condor which inherited the axe. Ruel crippled him with Echoing Ruin, busting through for eight, having fed Rusty an artifact land. Fabiano stood at just seven. He did some quick counting, then hit for another three and played a post-combat Vulshok Berserker and put the axe on it.
 
-![Gerard Fabiano](http://wizards.com/sideboard/images/ptsd04/fm16_2.jpg)
+![Gerard Fabiano](https://i.ormos.uk/1d/cb/1dcbbe76a7ba1100bfc3fa3ae1a4f2f9a2275d9966628fc28d0e5b19f444d57e.jpg)
 
 Ruel ate a Myr and hit for six, leaving Fabiano at one. He played a Darksteel Ingot and was done, in a seeming indomitable position. Fabiano untapped, attacked with his creatures and threw down an entwined Savage Beating! Before the spectators had time to calculate how much damage that was, Ruel calmly showed him Electrostatic Bolt.
 

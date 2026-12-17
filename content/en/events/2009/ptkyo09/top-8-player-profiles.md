@@ -52,13 +52,13 @@ archive_source:
   sha256: b07131d805ebedd5a283ac16bfc8d4d0e9d4722672a239902ebeafd4acde591d
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/banner_top8.jpg)
+![](https://i.ormos.uk/b8/ac/b8acc47eb1a8b6adcfcc7042cac9d39bd67b2f0a991d32dd46c7485f14f06134.jpg)
 
 * * *
 
 # Cedric Phillips
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_phillips.jpg)
+![](https://i.ormos.uk/da/67/da6758b1b572a7317e22eb9ef63ff791c9ba2253aba5e3dccdd8d8733d0ce63c.jpg)
 
 **Age:** 22  
 **Hometown:** Strongsville, Ohio  
@@ -90,7 +90,7 @@ render_recovery: []
 
 # Masayasu Tanahashi
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_tanahashi.jpg)
+![](https://i.ormos.uk/11/c0/11c051852597fca7e710d9b11ecd46f07d439ed978a9df5c9b94dacce8930743.jpg)
 
 **Age:** 25  
 **Hometown:** Niigata  
@@ -122,7 +122,7 @@ render_recovery: []
 
 # Brian Robinson
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_robinson.jpg)
+![](https://i.ormos.uk/c2/c6/c2c6841dd1eba8ea651b4b07664283b73ac3fe362e028dcf70bbe83b5e4129c7.jpg)
 
 **Age:** 32  
 **Hometown:** Quincy, MA  
@@ -153,7 +153,7 @@ render_recovery: []
 
 # Matteo Orsini Jones
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_orsinijones.jpg)
+![](https://i.ormos.uk/74/be/74be063a53af79d02e29ec5ee709d9ecbb05cc1dc39f0c10de7bbc74a84c5814.jpg)
 
 **Age:** 18  
 **Hometown:** Coventry, England (not Britain)  
@@ -185,7 +185,7 @@ render_recovery: []
 
 # Luis Scott-Vargas
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_scottvargas.jpg)
+![](https://i.ormos.uk/06/b8/06b86033dff9f3a305d9459a433d96d26efa239d12f91e7771c8a7cca593f5b2.jpg)
 
 **Age:** 26  
 **Hometown:** Oakland, CA  
@@ -217,7 +217,7 @@ render_recovery: []
 
 # Akimasa Yamamoto
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_yamamoto.jpg)
+![](https://i.ormos.uk/4d/a4/4da456a196957cc653b087dd4f28b62f6b566b2a6b3e6045871a81e243f2d223.jpg)
 
 **Age:** 24  
 **Hometown:** Wakayama ken Iwadeshi Kisendai, Japan  
@@ -249,7 +249,7 @@ render_recovery: []
 
 # Jan Ruess
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_ruess.jpg)
+![](https://i.ormos.uk/a4/1a/a41a5ff01697934f8845031b8db452c69c831e217a1193e39b911632988ef0b0.jpg)
 
 **Age:** 29  
 **Hometown:** Hamburg, Germany  
@@ -281,7 +281,7 @@ render_recovery: []
 
 # Gabriel Nassif
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/ptkyo09/top8_nassif.jpg)
+![](https://i.ormos.uk/36/ae/36ae578a439c959e9f2a45c069fae0bd6d79dc4e620151b38dba9baee110fb8b.jpg)
 
 **Age:** 25  
 **Hometown:** Paris, France  

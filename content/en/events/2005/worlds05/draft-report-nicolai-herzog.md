@@ -361,7 +361,7 @@ render_recovery:
 
 Nicolai Herzog is back. After playing just one event earlier in the season, he came Worlds looking to pick up enough points to rejoin the tour. With four Pro Tour Top 8s and two Grand Prix Top 8s to his name, Nicolai is one of the more successful players in the world, and his draft specialty puts him in excellent position Thursday as he left the first day of Constructed at a solid 5-1.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/dr1_herzog.jpg"><br><i>Nicolai Herzog was eager to flex his draft muscles.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/54/ca/54ca004c9823befdb16afcdc2faad572a24a6fbcfc3f62b5fba97c0be54f44fd.jpg"><br><i>Nicolai Herzog was eager to flex his draft muscles.</i></td></tr></tbody></table>
 
 After a near-miss for the 2004 Player of the Year honor, Nicolai decided to spend some time away from the game, but he says he quickly missed coming to the Pro Tour. 
 
@@ -444,7 +444,7 @@ When I spoke with him after the draft he was clearly disappointed that the packs
 
 "It felt like I didn't get as many late cards, and that the packs on our side of the table at least felt pretty low power-wise," he said. "The first pick in particular just seemed awful. I mean, Signet first pick, that's terrible. I think it was right, but still, that's pretty bad." 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/dr1_herzog2.jpg"><br><i>Nico regretted a few picks surrounding Signets.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ab/65/ab65f988e2d6b85b77b3eb42d4f1ca49ae4d6f590549af8fb5646121a7b26d29.jpg"><br><i>Nico regretted a few picks surrounding Signets.</i></td></tr></tbody></table>
 
 At this point Gabriel Nassif (the man who aced Nicolai out of Player of the Year last year) came by and asked what else had been in that pack. He said that he liked the Transluminant better there, since of all the guilds, Selesnya really doesn't want to be playing Signets, they want to be playing early creatures to set up convoke if all goes according to plan. Reigning World Champion Julien Nuijten said that he actually likes the Phalanx there, as it's been pretty good there. After some more discussion Nicolai felt both creatures made more sense than the Signet, but all three agreed that it was a disappointing pack however you picked from it. 
 

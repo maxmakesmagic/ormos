@@ -735,7 +735,7 @@ render_recovery:
 ---
 ### Ben Rubin vs. Nathan Heiss
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm8_1.jpg)
+![](https://i.ormos.uk/8c/25/8c25bd7eeac5c4de3b01f004f9592b58d1d9d9768335d632542f76841e439b90.jpg)
 
 Yesterday we had a pair of feature matches in which the engaged Patrick Sullivan and Kate Stavola played their games side by side. Today we had a pair of cousins. People have been calling this tournament the farewell concert for CMU. Eugene Harvey is moving from Pittsburgh back to Jersey. Mike Turian is moving to Seattle--and retiring from the game. They were playing each other one table away from this round's match with Nate Heiss sitting next to his gregarious cousin Mike. Nate made the finals of Grand Prix Kansas City and is well known as a columnist on Star City and this very site.
 
@@ -780,7 +780,7 @@ Nate attacked and Ben allowed damage to go on the stack without incident. Wail o
 
 Nate dropped Welding Jar, Chromatic Sphere, and Vulshok Gauntlets over the first two turns but had nothing to do with any of it. Ben meanwhile had a Neurok Spy and followed with Neurok Prodigy but missed his fourth land drop.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm8_2.jpg)
+![](https://i.ormos.uk/75/05/750503df6deb5ca57aafc733742e6ddda1277f2a014222e1e3a01ca48a75aa4d.jpg)
 
 Nate had a Flayed Nim on turn four but it looked to be too slow when Ben played Bonesplitter and attacked for six. Nate made some of it back with an Essence Drain on the Spy but Ben kept coming. He equipped the flier and played a Grimclaw Bats. 
 

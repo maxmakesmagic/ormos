@@ -404,7 +404,7 @@ The first comes from Charlie "The Kid" Gindy. Gindy, mostly known as a Team Limi
 </div>
 </section>
 
-![](http://www.wizards.com/sideboard/images/pthol08/Gindy.jpg)
+![](https://i.ormos.uk/57/30/57300aff6b42a3fc9ab39645de1214c2670068c157c9864b60cc476eefe0c057.jpg)
 
 **What is the plan?** "You just want to cast Elves, use good removal to get blockers out of the way, and smash face with either Garruk Wildspeaker or Profane Command. The deck is very Rock-like."
 
@@ -476,7 +476,7 @@ Now compare Gindy’s build with the following deck designed by Jelger Wiegersma
 </div>
 </section>
 
-![](http://www.wizards.com/sideboard/images/pthol08/Warmenhoven.jpg)
+![](https://i.ormos.uk/3c/93/3c93d1d52b8a5859930e588dba8f6ad0b3d54dba5a046370fc32b4d1af93b6b6.jpg)
 
 **What is the Plan?** "Make 2/2s and attack!"
 

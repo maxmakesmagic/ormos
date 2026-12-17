@@ -62,7 +62,7 @@ render_recovery:
   - Fiery Temper
   occurrences: 12
 ---
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_merkel.jpg)
+![](https://i.ormos.uk/82/b0/82b0748dbfcd662bbcd47d650df573984d909ac5cc06371b2e28d841e5c3c64a.jpg)
 
 **Name:** Jan-Moritz Merkel  
 **Age:** 17  
@@ -118,7 +118,7 @@ render_recovery:
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_snepvangers.jpg)
+![](https://i.ormos.uk/d1/b3/d1b3f30a326b96ae39f809e481418bcecbe16f10457818ff47e4523e89e6d31d.jpg)
 
 **Name:** Bram Snepvangers  
 **Age:** 30  
@@ -169,7 +169,7 @@ Psionic Blast
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_didierjean.jpg)
+![](https://i.ormos.uk/4f/75/4f7502934a681d236d3fda523f9890ccfe1146d627cc437365df3aff38b26e06.jpg)
 
 **Name:** Thomas Didierjean  
 **Age:** 32  
@@ -222,7 +222,7 @@ Mystic Enforcer
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_perez.jpg)
+![](https://i.ormos.uk/30/c1/30c151c681c6499599e13b9a1d69f0c0c6dbc4a09733d7ab9f2d8b5c3d228793.jpg)
 
 **Name:** Bastien Perez  
 **Age:** 19  
@@ -276,7 +276,7 @@ Giant Oyster
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_edel.jpg)
+![](https://i.ormos.uk/94/c5/94c55648e544f50b769a708f78480ba0a02861af105d9760be4a32abdf415634.jpg)
 
 **Name:** Willy Edel  
 **Age:** 27  
@@ -329,7 +329,7 @@ Disintegrate
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_tsumura.jpg)
+![](https://i.ormos.uk/43/18/43188717adc0202bf7c46775469cee3e930057c9886281a5155888c2e83418a4.jpg)
 
 **Name:** Kenji Tsumura  
 **Age:** 20  
@@ -440,7 +440,7 @@ White Blue or White Green
 * * *
 
   
-![](http://www.wizards.com/sideboard/images/ptkob06/top8_saito.jpg)
+![](https://i.ormos.uk/dc/07/dc07e1b99450e5be4356d8260825627a3a23554697b54154dc798323901a2cdf.jpg)
 
 **Name:** Tomoharu Saito  
 **Age:** 22  

@@ -229,7 +229,7 @@ While shuffling up, Martin asked Aten what he thought of the pod.
 
 "I could have gotten a better matchup. I can't believe you actually drafted Dampen starting that late," Aten said. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/fm1.jpg"><br><i>Tim Aten, the semi-self-proclaimed future of American Magic.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/02/d4/02d42aacd933aab59a060a012f4376a9ff76fd848db3028f6bf1763624f4605e.jpg"><br><i>Tim Aten, the semi-self-proclaimed future of American Magic.</i></td></tr></tbody></table>
 
 Quentin replied, "I can't help it. I love it." Old habits die hard.
 

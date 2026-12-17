@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### Todd Lockwood
 
-![](http://www.wizards.com/sideboard/images/gpmats05/b_lockwood.jpg)
+![](https://i.ormos.uk/55/dd/55dd17a1d441b65d1b99fdbfba91ca55a195a7a50e8a272579f5d9ce23f06c95.jpg)
 
 When Todd Lockwood attended his first Sci Fi and Fantasy convention, a door was opened that led to a staff position at TSR. With an impressive body of fantasy images, Todd helped to redefine the look of the popular Dungeons and Dragons game for the Third Edition release. 
 

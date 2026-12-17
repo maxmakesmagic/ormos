@@ -75,7 +75,7 @@ render_recovery:
   - Krark-Clan Stoker
   occurrences: 28
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm13_1.jpg) For years, Japanese players had found many appearances in Pro Tour top 8s, but had failed to bring the big trophy home. Masahiro Kuroda changed all that. As the first Japanese Pro Tour winner, a lot is expected of him today. His performance so far has been excellent. But his fortunes turned foul as he faced his fellow Team PS2 partner, Masahiko Morita, himself one of Japan's long time greats. Neither player was happy to face his teammate this early in the tournament.
+![](https://i.ormos.uk/aa/23/aa23dbb9bcf104c7a16df2b7d209153981608c756e4439c4e4e69956b1846c60.jpg) For years, Japanese players had found many appearances in Pro Tour top 8s, but had failed to bring the big trophy home. Masahiro Kuroda changed all that. As the first Japanese Pro Tour winner, a lot is expected of him today. His performance so far has been excellent. But his fortunes turned foul as he faced his fellow Team PS2 partner, Masahiko Morita, himself one of Japan's long time greats. Neither player was happy to face his teammate this early in the tournament.
 
 ### Game 1
 
@@ -97,7 +97,7 @@ Masahiro Kuroda - 1 Masahiko Morita - 1
 
 Both players soberly shuffled up. Morita kicked the game off with a second turn Leonin Squire. In the tempo-driven format of MD5, his Grizzly Bear was nothing to sneeze at. Kuroda followed up with a Talisman of Impulse. Morita kept the offense up by playing a Soldier Replica on his third turn and attacked with the Squire, putting Kuroda at 18. Kuroda made a Chittering Rat, but that didn't slow down Morita in the least as he played a Cranial Plate and equipped the Soldier Replica. The Squire and Replica attacked. Kuroda was willing to let the Chittering Rat trade with the Leonin Squire, but an Awe Strike kept the cats on the table. Undaunted, Kuroda played another Chittering Rat and a Myr Retriever. The equipped Replica knocked Kuroda down to 13. Kuroda responded by dropping an Emissary of Despair and a Goblin Brawler, and allowed the Brawler and the second Rat to trade with the Soldier Replica. Kuroda then attacked for 6 in the air with his Emissary. 
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm13_2.jpg)
+![](https://i.ormos.uk/4e/54/4e54ad6814271ad416936a042570bcdf3e69a825966a21dff8a87d8175974384.jpg)
 
 Morita would not be denied. He made an Oxidda Golem and attacked into the Emissary of Despair. Kuroda played a 2 counter Baton of Courage and killed the Oxidda Golem with his Emissary. Morita just played a Krark-Clan Stoker and equipped it with the Cranial Plate. Kuroda's hand was out of creatures, and his deck refused to offer him any more. Morita dropped his Leonin Sun Standard and started to swing for large numbers. A Myr Servitor attempted to stop the bleeding, but Morita's attack could not be stopped.
 

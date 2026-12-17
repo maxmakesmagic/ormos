@@ -268,7 +268,7 @@ Kenji Tsumura and Paulo Vitor Damo da Rosa are both at 7-3, and the winner of th
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/r11_tsumura.jpg"><br><i>Kenji Tsumura is smiling... What else is new?</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d4/38/d438fd8083db2885678e43314fdf79ced788a2437faf3e2235c43a7b2b46845d.jpg"><br><i>Kenji Tsumura is smiling... What else is new?</i></td></tr></tbody></table>
 
 PVD won the roll and elected to keep his opener, while Kenji threw his back after what seemed to be a difficult decision. His six were fine and the game began. PVD’s Underground River suspended Ancestral Vision. Kenji called with a Secluded Glen revealing Scion of Oona, suspending his own Ancestral Vision.
 
@@ -298,7 +298,7 @@ Kenji sided in two handfuls of cards, bringing in 4 Thoughtseize, 3 Fledgling Ma
 
 Kenji immediately decided to go fish, caught nothing, and went down to five cards. A small nod expressed that he was keeping. Paulo, perhaps catching mulligan fever, went down to six and kept.
 
-![Paulo Vitor Damo da Rosa orchestrates his moves.](http://www.wizards.com/sideboard/images/pthol08/r11_damo%20da%20rosa.jpg "Paulo Vitor Damo da Rosa orchestrates his moves.")
+![Paulo Vitor Damo da Rosa orchestrates his moves.](https://i.ormos.uk/c5/7e/c57e6024736fe0cc276067b115fd6aa5c0b28aecae98ec5224d6c9a22cf78b43.jpg "Paulo Vitor Damo da Rosa orchestrates his moves.")
 
 Kenji started with Island and Ancestral Vision, while Paulo had Pendelhaven. Kenji’s second turn of "Island, go" was a bad sign, but Paulo could only make Mutavault. Kenji’s third-turn Pendelhaven acted as a faux Raze, destroying both lands via the legend rule.
 

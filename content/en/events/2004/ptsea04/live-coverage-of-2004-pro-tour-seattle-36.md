@@ -93,7 +93,7 @@ render_recovery:
   - Wayfarer's Bauble
   occurrences: 86
 ---
-![](http://www.wizards.com/sideboard/images/ptsea04/fin3_1.jpg) This is it, the showdown for the C chair. This match featured two great players -- Jin Okamoto has a second place from Worlds 2003, and Kamiel Cornelissen has *two* second place PT finishes (back-to-back events at L.A. and Chicago from the 2000-2001 season). So in addition to the team title being on the line, one of these guys is walking away a champion at last.
+![](https://i.ormos.uk/95/a3/95a32962a736bec17ab11127030dc449dbc51fcfea81d79ca26802693f82b1c2.jpg) This is it, the showdown for the C chair. This match featured two great players -- Jin Okamoto has a second place from Worlds 2003, and Kamiel Cornelissen has *two* second place PT finishes (back-to-back events at L.A. and Chicago from the 2000-2001 season). So in addition to the team title being on the line, one of these guys is walking away a champion at last.
 
 These players had actually faced each other once before, at the World Championships in Toronto, Canada, where Jin's Oath deck prevailed over Kamiel's White Weenie deck. Portent of things to come? Let's find out!
 
@@ -105,7 +105,7 @@ Kamiel's turn saw him tap out for Arcbound Wanderer, but again with just two cou
 
 Jin swung in with everything, making it Kamiel 7, Jin 12. Jin followed up by shooting the Qumulox out of the sky with double Electrostatic Bolt. Kamiel's turn saw the return of Arcbound Wanderer to his hand (what a topdeck!) and predictably it came back into play, a new-and-improved model now sporting three counters. Jin swung in yet again, knocking Kamiel to a precarious 6 life, then dropped out an impressive Mirror Golem imprinted on the Qumulox, but it got a lot less impressive when Kamiel slapped his Arrest on it.
 
-![](http://www.wizards.com/sideboard/images/ptsea04/fin3_3.jpg)
+![](https://i.ormos.uk/62/2e/622e3e9af54448bbb86931caf5c6ac3b0e5319cbf4c93ad49ae24bdae0807f06.jpg)
 
 During a very long turn for both players, the results from the table B came in: Jelger Wiegersma had swept his opponent 2-0 to give the Dutch a 1-0 lead in matches. Jin thought long and very hard, and eventually decided to untap his Wagon, which immediately went into the red zone. Silver Myr boldly stepped in front, and Kamiel at last got to cast the Stand Together he'd been trying to set up since before Jin's Rebuking ceremony. 
 
@@ -121,7 +121,7 @@ Jin managed to find his third land (a third Mountain) and played out his Wizard 
 
 Applause from the audience made it clear that Ishida had just taken his match 2-0, so it was all coming down to this match to see who was going home with the $60,000 check. 
 
-![](http://www.wizards.com/sideboard/images/ptsea04/fin3_2.jpg)
+![](https://i.ormos.uk/b8/3a/b83a1b58efe1631400e5187b6c542db7b2d08cac27fb800dba873110b3a269d3.jpg)
 
 Several turns later, somehow Jin was *still* stuck on those same three Mountains, but the result of that was plenty of spells to play with. By the time Jin's third creature hit the table, Kamiel (who was holding little other than land at this point) was forced to blow the Oblivion Stone, leaving just his Neurok Prodigy in play. At last Okamoto found some green mana to keep casting his flood of creatures and suddenly the game was swinging around. With plenty of life on each side of the table and a grip of cards for Jin, now somehow Kamiel was the one struggling to pull out the win in this game. Things got even worse for him next turn when a Tangle Spider ambushed his Neurok Prodigy. Kamiel had Glissa to follow up, but the legend was demolished in combat by a Charging Courage. A third creature on Jin's side to Kamiel's zero creatures meant things were getting desperate. At last, however, Kamiel managed to find his Grab the Reins, wiping out Jin's two best creatures and leaving just a Thermal Navigator in play on the Japanese player's team. 
 
@@ -149,7 +149,7 @@ Mirror Golem and Glissa began trading hits, and Jin had the Echoing Ruin to take
 
 Jin had nothing, however, so Kamiel was able to put a fate counter on Glissa. On Jin's next attack, the stone blew up the world except for Glissa and Jin's potentially game-winning Tornado Elemental ran straight into Kamiel's Condescend. Kamiel sent his Glissa in for yet another three damage, then added a Qumulox to the table to make Jin's position look unwinnable -- never mind the Stand Together Kamiel had just scryed his way into. 
 
-![](http://www.wizards.com/sideboard/images/ptsea04/fin3_4.jpg)
+![](https://i.ormos.uk/46/87/468727ae844039d42dc20c2da42fd7703fcadd53f5a89cbd11944e106c04ad72.jpg)
 
 On Kamiel's next turn he drew the dreaded Grab the Reigns, leaving him a ridiculous number of ways to put Jin all the way out. He opted to Glissa Jin's chump blocker and then cast Stand Together on his monsters, sending Qumulox in for all but the last point, which was taken care of handily by a Magma Jet. A great, exciting ending for what can only be described as an amazing battle!
 

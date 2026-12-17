@@ -349,7 +349,7 @@ render_recovery:
   - Starstorm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat04/fin1_1.jpg)
+![](https://i.ormos.uk/fd/77/fd77cafbec2028e95e5eab4c24cc8deafb65b38b88ccb1eb275609553cd90454.jpg)
 
 Despite appearances by a handful of surprising decks in the Top 8, the tournament has appropriately come down to Goblins vs. Affinity. However, Fujita's Goblin deck is no mere one-dimensional aggressive creation. By splashing green, Fujita has been able to combine the aggressive nature of Goblins with the disruption of efficient artifact removal. Fujita has had a great deal of success with Goblins in major events, including a win at Grand Prix Bangkok where he popularized Goblin Bidding. With the Japanese National Championship on the line, there's probably no other deck he'd rather be playing.
 
@@ -361,7 +361,7 @@ Tsumura- 1 Fujita- 0
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat04/fin1_2.jpg)
+![](https://i.ormos.uk/36/c8/36c8bff698b5a12e1c87685b893a47f46ad1f426cf36198f8e869febf101ea68.jpg)
 
 Fujita had a second turn Sparksmith, and Tsumura's start merely had two lands and a Welding Jar. Viridian Shaman removed the Jar, and Tsumura cast Pyroclasm to clear the board before playing Arcbound Worker. On the following turn he made a Myr Enforcer, which died to Naturalize. Fujita untapped, and destroyed the Worker with a Shaman. A Skullclamp went on the Shaman, and it attacked for three. Tsumura's Frogmite kept the Shaman back, until Fujita played and attacked with a Clickslither. Tsumura played a Welding Jar, and Fujita killed the Frogmite with a Bolt in response. Fujita played a second Skullclamp, and when he tried to give it to the Clickslither, Tsumura responded with Shrapnel Blast. The Shaman attacked for three, and the other Skullclamp went on it to put Fujita far ahead. Goblin Sledder on its own merited a Pyroclasm, and Fujita came back with Goblin Goon. A turn later, Tsumura conceded.
 
@@ -375,7 +375,7 @@ Tsumura- 1 Fujita- 2
 
 ### Game 4
 
-![](http://www.wizards.com/sideboard/images/jpnat04/fin1_3.jpg)
+![](https://i.ormos.uk/a6/64/a66489380d7987d63bc618c7ae899aad5121fc506c3b69351a98eed9a93f8e18.jpg)
 
 Tsumura cycled through a Chromatic Sphere to play a Worker, and missed his second land drop. Fujita had Goblin Sledder and a Sparksmith, but Tsumura wasn't out of the game despite his bad mana draw. He played Welding Jar and a Skullclamp, followed by a free Frogmite. Oxidize destroyed the Skullclamp, and Fujita played one of his own. Welding Jar was sacrificed to save the Frogmite from a Sparksmith shot, and Tsumura played a second Worker. With only one land though, Tsumura was in no position to put up a real fight. The Sparksmith took down creatures as the Skullclamp provided more cards. Thanks to Viridian Shaman destroying Tsumura's only land, Tsumura was left with no permanents. When Fujita played a few more threats, Tsumura conceded to make Tsuyoshi Fujita the Japanese National Champion.
 

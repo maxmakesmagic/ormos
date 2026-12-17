@@ -71,7 +71,7 @@ render_recovery:
   - Slith Firewalker
   occurrences: 14
 ---
-![Ben Seck](https://www.wizards.com/sideboard/images/ptsd04/fm11_1.jpg "Ben Seck") Both players were 5-0 at this point. Seck was sitting to Fabiano's right in the [draft](/en/events/2004/ptsd04/draft-2-report-ben-seck), and both had great decks. They had looked through each other's decks prior to the match, and Seck believe Gerard to be a significant favorite.
+![Ben Seck](https://i.ormos.uk/3f/e1/3fe19ac44d412c6df20b796f8a02cddb1784a850ccde3587d54ccd22f0998dd2.jpg "Ben Seck") Both players were 5-0 at this point. Seck was sitting to Fabiano's right in the [draft](/en/events/2004/ptsd04/draft-2-report-ben-seck), and both had great decks. They had looked through each other's decks prior to the match, and Seck believe Gerard to be a significant favorite.
 
 ### Game 1
 
@@ -87,7 +87,7 @@ Gerard Fabiano 1 - Ben Seck 0
 
 Gerard had a good hand and played Myr on turns two and three. Seck had kept a six-land Electrostatic Bolt hand and needed to draw good cards to win. It didn't happen--Gerard played two Myr and ramped out a quick Rustmouth Ogre, followed by Triskelion and Mirror Golem.
 
-![Gerard Fabiano](https://www.wizards.com/sideboard/images/ptsd04/fm11_2.jpg "Gerard Fabiano")
+![Gerard Fabiano](https://i.ormos.uk/6c/b9/6cb9ae96a4b07793d9a3fdfcaa0771fddd95b3d9d278153ad68ee0b737397056.jpg "Gerard Fabiano")
 
 Seck's poor hand didn't get better… Yotian Soldier chumped-blocked the Ogre, the Bolt took out the Triskelion, but he had nothing after that. Gerard flashed the Warhammer in his hand, and Seck scooped up his cards.
 

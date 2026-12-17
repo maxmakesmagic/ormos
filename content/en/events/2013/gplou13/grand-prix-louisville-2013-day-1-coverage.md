@@ -240,7 +240,7 @@ As the time ticks down to the start of every Constructed Grand Prix, players swi
 
 Here in Louisville, the biggest movers and shakers in the hours leading up to the tournament were nearly unanimously in one group: Monoblack Devotion cards. A fringe outlier at Pro Tour *Theros* last week, Monoblack Devotion found itself unable to continue to hide in the shadows after Kentarou Yamamoto's impressive Top 8 showing. While he ultimately fell to the then 25th ranked Sam Black and his Monoblue Devotion deck, he impressed enough people along the way (myself included) that versions of his deck were soon seen tearing things up on **Magic Online**. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/IMG_1764%20%28640x380%29.jpg) 
+![](https://i.ormos.uk/df/f4/dff411d6188ff721458d4c69325fb7646d7b3a37c8fbc4e91e8d73360ea5ecb7.jpg) 
 
   
 
@@ -250,7 +250,7 @@ Beyond these cards, there have been a smattering of cards from the other major d
 
 One of the interesting things I noticed wandering around was the relative lack of cards being picked up for the Esper Control deck. As Supreme Verdict appears to be one of the important keys to stifling Monoblue's dominance, I expected to see a run on the cards for that deck, as well. Perhaps the fact that the deck is changed fairly little from its previous incarnation is to thank for that. People already have most of the cards needed to build it, so there is less demand for cards like Verdict. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/IMG_1766%20%28640x458%29.jpg) 
+![](https://i.ormos.uk/a9/d4/a9d45934a119bbe93afa35b761b6fd13c65019007a6851a2e60130aefa57cef6.jpg) 
 
   
 
@@ -661,7 +661,7 @@ First, there is the slight change at the top of the standings, with Ben Stark, f
 
 Having come off of a disappointing performance in Dublin, Utter-Leyton is really looking forward to another chance to play what is shaping up to be essentially the same Standard field that he saw at the Pro Tour.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/UL25%20%28480x640%29.jpg) 
+![](https://i.ormos.uk/0c/30/0c308a7685b0b4f2528cd51f441b13bedef486e98586a2913ed2adf03c8ccb48.jpg) 
 
 *Josh Utter-Leyton* 
 
@@ -675,7 +675,7 @@ That's not the only thing on his mind. With currently top-ranked Ben Stark skipp
 
 Speaking with his teammate, 14th ranked David Ochoa, their decision to switch decks this week is likely to a better answer to the challenges ahead of them than last week's Pro Tour did.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/ochoa25%20%28549x640%29.jpg) 
+![](https://i.ormos.uk/5f/2a/5f2a9c13121eadc3ab929806d4acedfb65e5e8020dc954aee3259f4a2bb7f379.jpg) 
 
 *David Ochoa* 
 
@@ -685,7 +685,7 @@ Speaking with his teammate, 14th ranked David Ochoa, their decision to switch de
 
 They weren't the only players to audible to the Esper Control strategy. 4th ranked Reid Duke and 22nd ranked Owen Turtenwald both chose to audible from the Monoblue Devotion strategy that had served them so well in the Pro Tour to the three-color control deck. Again, the ever-shifting metagame led them to search for the deck that they think will give them the best chance to win this event.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/duke25%20%28511x640%29.jpg) 
+![](https://i.ormos.uk/f2/70/f2701a3aa7b4da24d8ee9806f7e913566b51ea73400f21ef6f516818c572efc7.jpg) 
 
 *Reid Duke* 
 
@@ -703,7 +703,7 @@ Both groups of players gave me the same general reasoning for looking towards Es
 
 Unlike Turtenwald and Duke, who audibled away from Monoblue Devotion this week, 13th ranked Sam Black, fresh off of a Top 8 performance at the Pro Tour, stuck to his guns. Though he admitted it might not have been his first choice.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/black25%20%28503x640%29.jpg) 
+![](https://i.ormos.uk/c2/7e/c27e6ac403715d58f3b89c310e4a432ecc84364d450cf9ae8d6edf52db7cb38f.jpg) 
 
 *Sam Black* 
 
@@ -715,7 +715,7 @@ Still, it's hard to argue against the deck, especially given both how powerful i
 
 Craig Wescoe is another player who has stuck to his guns, though he did make a few changes. The 18th ranked player in the world is known for his personal devotion to white, so it was unsurprising to see him sleeving up Boros in Dublin last week. While he didn't perform incredibly well in the Standard portion of the event, he chalked that up mostly to preparation for the wrong decks, something he is looking to avoid here in Louisville.
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/wescoe25%20%28494x640%29.jpg) 
+![](https://i.ormos.uk/c7/66/c7667e2f471bd229c4fbabb9dad54e21f24e5e7a4a315bc3bbeb49327ce8d669.jpg) 
 
 *Craig Wescoe* 
 
@@ -789,7 +789,7 @@ Most of the top players in the tournament had chosen to throw their lot in with 
 
 "It wasn't a good match for me," he told me as he picked up his cards. "I mulliganned to three in the first game, and I didn't have any of my Detention Spheres or Hero's Downfalls in the last one. I got an Ashiok, Nightmare Weaver, out and managed to steal a couple of mana creatures, but the Burning Earth ended up doing too much damage to me, and I didn't have any way to stop it." 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/CalcanoOchoa5%20%28640x597%29.jpg) 
+![](https://i.ormos.uk/de/6f/de6f90b967e41c2338127641461190175981926ff8e3df194b7b92511fcbb958.jpg) 
 
 *David Ochoa (Right Front) and Christian Calcano (Right Back)* 
 
@@ -807,7 +807,7 @@ The final match of the Top 25 showcase round featured 13th ranked Sam Black, in 
 
 With the match on the line, things came down to one crucial turn. Black had opened with a slightly stronger draw than McClure, who had only managed a pair of Judge's Familiars and a Thassa, God of the Sea. Black had managed an early Nightveil Specter, a very key card in this matchup. The situation flipped when McClure stole the Specter with a Domestication, simultaneously stealing Black's biggest threat and putting his own Thassa into devotion. It looked like things had swung firmly in McClure's favor, but Black had a Cyclonic Rift to bounce the Domestication, negating McClure's attack, and returning his Specter to his side. This also gave Black the window he needed to begin attacking with his own Thassa, putting himself ahead in the race, and eventually sealing his win. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/BlackDuke5%20%28640x541%29.jpg) 
+![](https://i.ormos.uk/be/8e/be8ea960e14ea392b5efd7d7a5c13acc7bc552c521fa52d451777de517a722da.jpg) 
 
 *Sam Black (Right Front) and Reid Duke (Right Back)* 
 
@@ -879,7 +879,7 @@ Checking around the top tables up to this point in the tournament, Monoblack Dev
 
 One of the main camera matches for this round of features was 13th ranked Sam Black and his Monoblue Devotion deck squaring off against Todd Anderson and his Monoblack Devotion deck. This match was a long, drawn out affair. Black took the first game in incredibly quick fashion, curving out and overwhelming Anderson's removal-light draw. In the second game, the players took to the skies, with Nightveil Specters fighting on both sides. In the end, Anderson's proved stronger, as he was able to cast some of the spells he stole from Black via a Temple of Deceit. Eventually, he was able to whittle down Black's forces to the point that he was able to pull ahead and win. His life total was never really in question, as being on the play allowed him to stay one step ahead of Black the whole way. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/AndersonSpecters7%20%28480x640%29.jpg) 
+![](https://i.ormos.uk/0f/dd/0fdd0332b5ab53e49be78928def9716337a8e21619eec2cd544b0d62a9e9603f.jpg) 
 
 *Todd Anderson* 
 
@@ -891,7 +891,7 @@ Playing right Anderson was his testing partner Brad Nelson.
 
 "Todd played this deck against me on our video series for StarCity, and he absolutely crushed me," Nelson admitted. "That's why I picked it up and started playing it. I think Monoblack Devotion is probably the best deck in the room right now."
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/BlackNelson7%20%28640x418%29.jpg) 
+![](https://i.ormos.uk/e1/1d/e11dcb33dbb04df97e6cf535995c68a88a6e1c2cffba01112db7925dfd3cf933.jpg) 
 
 *Sam Black (Front Right) and Brad Nelson (Back Right)* 
 
@@ -903,7 +903,7 @@ Unfortunately, he would be the only Monoblack deck to escape this feature round 
 
 The final game saw the players fighting against the clock. With under eight minutes to go, it looked like this match might end in a draw. Both players were playing incredibly fast, trying to avoid a draw, but their decks were less than forthcoming with action. Both players appeared flooded, drawing nothing but lands. To make matters worse, Manfield even had an Erebos, God of the Dead, which he activated a whopping nine times in the final game, each time hitting a land. By the time Freeman was finally able to get a creature to stick (Desecration Demon), Manfield had used the two removal spells he had found in the top half of his deck, and the Demon was able to finish him off in a very anticlimactic final game. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gplou13/UtterLeytonManfield7%20%28640x388%29.jpg) 
+![](https://i.ormos.uk/18/8d/188d7760c636e4961329c77091c53799a5cf12a468ee4ae8149ac5a0a96e0d87.jpg) 
 
 *Josh Utter-Leyton (Back Right) and Seth Manfield (Front Right)* 
 

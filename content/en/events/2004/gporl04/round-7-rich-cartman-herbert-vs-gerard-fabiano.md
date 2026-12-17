@@ -68,7 +68,7 @@ render_recovery:
   - Arcbound Worker
   occurrences: 16
 ---
-![Rich 'Cartman' Herbert](https://www.wizards.com/sideboard/images/gporl04/fm3_1.jpg "Rich 'Cartman' Herbert")
+![Rich 'Cartman' Herbert](https://i.ormos.uk/0f/72/0f7234fa3bd9037f1206e98c303792c902017e1df017af4d40e62f2496dc67b5.jpg "Rich 'Cartman' Herbert")
 
 Rich "Cartman" Herbert is a seventeen year-old Magic player from Baltimore, Maryland who has started out this Block Grand Prix and impressive 6-0 after finishing in the top 4 of Star City's Power 9 Type 1 tournament last weekend. To say seeing a kid who's considered a "Type 1" player sitting at the top of the standings is a surprise to most fans would be an understatement. Gerard Fabiano is a long-time New Jersey pro who has had a very solid year thus far and is guaranteed to finish in the money for the end-of-the-year Pro Tour payout. Both players played nearly identical Affinity decks, with Aether Vials in the main and Moriok Riggers plus Electrostatic Bolts in the sideboard. Games 1 and 3 in this match were closely contested battles that Cartman managed to win thanks to Arcbound Ravager and Disciple of the Vault superiority, while the second game was a just a savage beating administered from Fabiano's deck.
 
@@ -80,7 +80,7 @@ After the deliberate pace of game 1, Game 2 seemed to go by in a flash. Another 
 
 For game 3, the tempo once again slowed, as both players got off to slow starts, eeking out damage and card advantage where they could. Gerard put through fourteen points of damage in the air, as Cartman could not find a blocker to another Nexus wearing a Nim hat. Unfortunately for Fabiano, Cartman again found the mini-combo of Arcbound Ravager, except this time it was escorted by two Disciples, putting Gerard in a position where he had to draw a Ravager or an Atog in order to win, or Cartman would use the stack during Gerard's upkeep to burn him out with Disciple effects. Gerard drew his last card, grimaced and played a Frogmite before passing the turn back to Cartman, who simply played a land and passed the turn back, killing Gerard before he could draw again.
 
-![Gerard Fabiano](https://www.wizards.com/sideboard/images/gporl04/fm3_2.jpg "Gerard Fabiano")
+![Gerard Fabiano](https://i.ormos.uk/4d/55/4d55f850a8099b9b1a83b28d4699b2d071ad61fba35f84dc4d0134e45208cb59.jpg "Gerard Fabiano")
 
 Cartman 2 - Fabiano 1
 

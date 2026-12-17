@@ -74,7 +74,7 @@ render_recovery:
 ---
 The last time Antoine Ruel played Standard at a premiere event, he went 6-0 with Critical Mass at Worlds, a deck he said he was underwhelmed by in spite of his exceptional performance in Yokohama. His new deck, however, is anything but underwhelming. Dubbed Owling Mine by most of the players running it (who seem to be either French or Japanese), it relies on keeping its opponent's hand full and then using both Ebony Owl Netsuke and Sudden Impact to erase their life total.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm7_hoaenruel.jpg"></div><div><i>Rich didn't like his chances against Antoine</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/72/60/7260fb6ec986524efba3f16ab37a1cf971745780101f5e4c59a85bca639a5fe4.jpg"></div><div><i>Rich didn't like his chances against Antoine</i></div></td></tr></tbody></table>
 
 "I don't know why you are covering *this* one," lamented Rich Hoaen, "I can't possibly win." 
 
@@ -92,7 +92,7 @@ Ruel 1 - Hoaen 0
 
 Hoaen mulliganned to four on the play in Game 2, while Ruel also took a mulligan, noting that if there were any deck where Hoaen had a decent chance of winning after a mulligan to four, it's against Owling Mine. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/pthon06/fm7_ruel.jpg"></div><div><i>Antoine's Exhaustions were the difference</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/53/7d/537d8b6b13a4a29971b6f743793978be27231c27e9aa939f335f0d811e62ec26.jpg"></div><div><i>Antoine's Exhaustions were the difference</i></div></td></tr></tbody></table>
 
 It looked like that prediction would prove fortuitous, with Ruel stalling on two lands, while Hoaen just played lands and Signets until he could cast a Loxodon Hierarch. Ruel had a Netsuke on the board from the start, but Hoaen was hardly in danger of having seven cards in his hand. However, a well-timed Exhaustion plus a Howling Mine made that more of a danger, and suddenly Hoaen looked like he could be in danger.
 

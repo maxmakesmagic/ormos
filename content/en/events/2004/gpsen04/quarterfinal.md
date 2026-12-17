@@ -86,7 +86,7 @@ render_recovery:
   - Wurmskin Forger
   occurrences: 50
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/sogabe.jpg)
+![](https://i.ormos.uk/1b/12/1b125725aa2ca969e992817f0435ab0bc63b701c7b4910d1adbb58bfc9aa0532.jpg)
 
 Sogabe is one of three amateurs in the Top 8, and this round he's against the only "gaijin" (foreigner), Antoine Ruel. If you're Sogabe, you don't really want to play against a Pro Tour veteran in your first major Top 8. Ruel has been globetrotting this season, hitting practically every Grand Prix, so he knows this format quite well by now. He barely missed Top 8 at Madrid and Hong Kong, and is looking to make the most of it now that he's finally reached it on the third try.
 
@@ -106,7 +106,7 @@ Sogabe- 0 Ruel- 1
 
 Sogabe had an incredibly fast start, playing Arcbound Stinger and equipping it with two Bonesplitters. It got through for five damage, and died to Creeping Mold. Sogabe played Iron Myr and gave it one of the axes, but Ruel stopped that plan cold with Tel-Jilad Outrider. Sogabe played a second Myr and gave it the other Bonesplitter, but couldn't do much otherwise. Ruel's Outrider attacked for three, and Sogabe played a very threatening Goblin Dirigible. The Outrider dealt three more damage, and Ruel said go, sitting back on six lands and telegraphing Murderous Spoils. Sogabe decided to play it safe, not putting any Bonesplitters on the Dirigible.
 
-![](https://www.wizards.com/sideboard/images/gpsen04/ruel.jpg)
+![](https://i.ormos.uk/07/6b/076b6b89352d2f4366d152a740861404ffa7b9ff3585595c5981461c659274c6.jpg)
 
 Indeed, Ruel had the Spoils, and used it to kill the 4/4 flier. Sogabe played an Auriok Siege Sled, and took three more damage from the Outrider. Ruel played a Frogmite, and braced to take some damage. Both Bonesplitters went on the Sled, which activated twice to ensure that Ruel couldn't block. On end step, Battlegrowth made the Outrider bigger, and Ruel attacked with it on his turn, along with Copper Myr to deal five damage. Moriok Scavenger came out, bringing back nothing but providing a badly needed non-artifact body to block the Sled. It seemed that Ruel was well on his way to winning the match, but then Sogabe dropped Platinum Angel on the board. It took one Bonesplitter in each hand, and then donned Whispersilk Cloak: Ruel smiled as he scooped.
 

@@ -71,7 +71,7 @@ render_recovery:
   - Glimmervoid
   occurrences: 20
 ---
-![Billy Postlethwait](http://www.wizards.com/sideboard/images/gpnj04/fm12_1.jpg "Billy Postlethwait") This matchup of National Team alternates (David Rood is Canadian, while Postlethwait is American) featured two of the bigger deck stories this weekend. Postlethwait was playing Vial Affinity, the most popular deck in the environment and one that still manages to post strong finishes in spite of all the hate directed at it by other decks. Rood was playing a Gabriel Nassif-designed Tooth and Nail deck that splashes red only for Electrostatic Bolts. Thus far, it has served the Frenchies running it very well.
+![Billy Postlethwait](https://i.ormos.uk/67/26/67269bb7b144ec388a176dda23e61eb5060a326e7edc7ac6526af05eee1d92d5.jpg "Billy Postlethwait") This matchup of National Team alternates (David Rood is Canadian, while Postlethwait is American) featured two of the bigger deck stories this weekend. Postlethwait was playing Vial Affinity, the most popular deck in the environment and one that still manages to post strong finishes in spite of all the hate directed at it by other decks. Rood was playing a Gabriel Nassif-designed Tooth and Nail deck that splashes red only for Electrostatic Bolts. Thus far, it has served the Frenchies running it very well.
 
 "I'm 100% Frenchie this weekend," explained Rood, a French Canadian. "I wouldn't be here if it weren't for Gabriel Nassif. He convinced me to come and gave me a decklist. I'm awful and yet I'm still 9-2, so something must be going right."
 
@@ -83,7 +83,7 @@ Jeroen Remie came up after game 2 and informed Rood that his deck was awful. "Fi
 
 "Okay David, if you say so. Jeff Garza certainly didn't do very well with it when he played me," was Remie's retort.
 
-![David Rood](http://www.wizards.com/sideboard/images/gpnj04/fm12_2.jpg "David Rood")
+![David Rood](https://i.ormos.uk/34/2e/342ec2e491d2ca94634b9ee1cd005d4b2f453cafc1c48db64e9320e6fc68285c.jpg "David Rood")
 
 Five removal spells in the first four turns for Rood (including three Oxidizes) cleared Postlethwait's board, and earned some mutters from BillyP. Tel-Jilad Justice on turn 5 did it again. Eternal Witness plus another Justice killed a Chromatic Sphere and a Glimmervoid, and Postlethwait died with no permanents on the board, lamenting Rood's amazing draw.
 

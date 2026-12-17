@@ -82,7 +82,7 @@ The hitch was, of course, that the Grand Prix schedule was announced well ahead 
 
 It wasn’t until later that Larabee and Ron Foster, who manages the Grand Prix circuit for Wizards, took Shields off to the side and described the product that would headline the return to Las Vegas.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/Judges1.jpg)  
+![](https://i.ormos.uk/59/e0/59e0838e1d66fc72b5557788a6199f81c4ec5cd618a126d78ce40cc1f1d98d62.jpg)  
 *Toby Elliot, left, and Scott Larabee, center right in the black shirt, were two of the many people who made Grand Prix Vegas 2013 a success.*
 
 Now, the rise in Grand Prix attendance over the years had triggered some attendance sixth sense, and various people started lodging guesses as to the attendance. It was, after all, Las Vegas, a destination city in its own right. So people involved with the tournament planning started guessing. Many thought they’d break the previous record and hit close to 3,000. The floor of the guesses was around 1,800.
@@ -173,7 +173,7 @@ Still, it was a long, long day for the staff.
 
 And it did end. As did the second day. And all of the side events and artist signings and casual pickup games and trading and celebrating of *Modern Masters*. And, eventually, Neal Oliver raised his trophy and made *Magic* history as the winner of the largest Grand Prix held to that point.
 
-![](http://archive.wizards.com/mtg/images/daily/events/gpveg13/trophy.jpg)
+![](https://i.ormos.uk/cc/86/cc86b71c9e63832138da3bba319710c52a97f7c09d51ad2c6d1f1d3f32d37154.jpg)
 
 And when it ended, the people who made it happen took stock.
 

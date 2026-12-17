@@ -134,13 +134,13 @@ render_recovery:
 
     *by Ray "blisterguy" Walkinshaw*
 
-![](https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_brisbane.jpg)
+![](https://i.ormos.uk/d1/e9/d1e9396917802177f958142227ab72d75928988205d554707349663deeba3a23.jpg)
 
 The early rounds of any Grand Prix can seem somewhat uneventful for you all at home. The players you're tuning in to see are often sitting in the sidelines, letting their Awarded Byes do all of the hard work for them. I set out to find where these sidelines might be, but with Brisbane being as beautiful as it is, some of these guys are a little hard to find. 
 
 However, I did find Olivier Ruel lurking around the back tables instead of checking out the markets in South Bank or chilling in a cafe. Olivier seemed less than pleased with what his sealed pool had given him, his face a picture of scowls under that pink hat. Curious, I cornered him to ask what went wrong. Apparently the pool sucker-punched him somewhat, showing a Dread and a Jace Beleren, giving him hope of opening the saucy Faerie deck he had wanted. But sadly, all he was left with was a passable Red/Black aggro deck, loosely based around Goblins, with such stars as Boggart Loggers and another Boggart Loggers. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_saitou_ruel.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Seating players alphabetically to build decks had Olivier Ruel next to Tomoharu Saito</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b6/8e/b68e3d1e068781b095747c3d799cdfd37ef060ebf77c14ad116dd45906fe9434.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Seating players alphabetically to build decks had Olivier Ruel next to Tomoharu Saito</td>&#10;    </tr>&#10;  </tbody></table>
 
 "Not the kind of thing you want to fly halfway around the world to see" Oliver grinned, repeatedly Goldfishing his deck to check it's consistency. Apparently he has a great transformation sideboard of around half a dozen islandwalkers, but agreed that his only chance to grab the two plus wins he needs for day two is to stay on target and preserve the decks focus, even against opponents with Islands.
 
@@ -157,7 +157,7 @@ Fresh off the bench with two byes each, Rob Nadebaum and Jeremy Neeman were the 
 
 After fetching myself a chair, I sat down to see Rob holding off Jeremy's Green and White army with a sole Mudbutton Torchrunner. If you'd blinked, you would have missed what happened next, but thankfully I am the unwavering sort and so on. Rob swung in with the Torchrunner, then cleared the table with an Incendiary Command and shuffled their hands back in for a new selection. Rob's freshly drawn Inner-Flame Acolyte and Warren Pilferers soon finished Game 1, as the Command only delivered Jeremy a grip of lands.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_R3_nadebaum_neeman.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Rob takes Jeremy's Crib Swap token to the face</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2b/56/2b563c10c6ad548cac082706e6c82232294f3d408dc7995745b27928856425f0.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Rob takes Jeremy's Crib Swap token to the face</td>&#10;    </tr>&#10;  </tbody></table>
 
 Jeremy rallied back in Game 2 by promptly offering his Leaf Gilder to a Changeling Hero. Backed up by a Veteran of the Depths, Rob was soon thrashed into Game 3.
 
@@ -181,7 +181,7 @@ To begin with, both players gummed up the ground with Green guys. Aaron backed h
 
 A Cloudcrown Oak followed up with a Timber Protector and a Changeling Titan looked like a done deal for Aaron in Game 2. Cole managed to burn down the Protector with a Consuming Bonfire, but was forced to trade too many resources to take out the Titan. Aaron managed to pull even further ahead with a Fathom Trawl and a Mulldrifter, so Cole picked up his cards to save time for Game 3.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_R4_swannack_nicastri.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Twice as tall, somehow Cole Swannack still looks like he did when we last saw him a few years ago.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/55/d3/55d3ae5d9d30fe76809eed0e088e11d5a9e36085ac99ee2fa1d53a563b74e758.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Twice as tall, somehow Cole Swannack still looks like he did when we last saw him a few years ago.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Cole lead Game 3 with a turn two Wren's Run Vanquisher followed by the Woodland Changeling that enabled it. They were joined by a Tar Pitcher, who quickly threw a Stinkdrinker Daredevil at a Silvergill Douser to force Aaron to champion his Cloudcrown Oak to his Changeling Titan instead. The Titan traded with Vanquisher to buy Aaron enough time to Ponder and Fathom Trawl his way through a glut of lands waiting for him on top of his deck. With help from the Tar Pitcher, the Woodland Changeling then traded with the Oak, just back from its vacation in the Removed from the Game zone.
 
@@ -218,7 +218,7 @@ Olivier struck back with a Mournwhelk, but only nabbing a pair of Mountains for 
 
 He played a Spiderwig Boggart, giving his Facevaulter fear and feeding his two new Goblins to it to reduce Shingou to zero life exactly.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_R6_ruel_kurihara.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel and Kurihara came to Brisbane hunting for Pro Points.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/03/01/030163498fd07a93cb8d572a7afb609d0adb202b493f8ddd06281a06fc6ae18c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel and Kurihara came to Brisbane hunting for Pro Points.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Shingou strangely chose to draw, probably because he was splashing both black and blue with his red and white cards. Thankfully, Olivier didn't come out of the gate fast enough to punish him for wanting extra cards before getting to stabilize with a Brigid, Hero of Kinsbaile. However, Olivier then dropped a Dread, who threatened to demolish Shingou in short order. Shingou passed the turn back with his four mana open, and Olivier declined to attack into the potential Neck Snap he was representing, deciding that being on 20 life would give him enough room to set up a kill instead of losing his bomb so rashly.
 
@@ -243,7 +243,7 @@ And we end the day on the typical "which one of these players will finish the da
 
 David's draw for Game 1 was too slow to withstand André's faerie assault, which was crowned by a turn four "during your upkeep" Mistbind Clique. A Nameless Inversion cleared out David's only hope at defense, and he was very quickly packing up for Game 2.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpbri07/01_R7_coimbra_zhao.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Which player would finish the day with a perfect record?</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d8/f0/d8f095a2efb964d2e59c0a5bfe08eafa7be5fcf70c740ad456a377bb907363b1.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Which player would finish the day with a perfect record?</td>&#10;    </tr>&#10;  </tbody></table>
 
 Garruk Wildspeaker came down in Game 2 to defend David. In fact, not just defend but summon an army to fight for him. André sent his Merrow Harbinger through David's Island to neutralize the Plainswalker and passed the turn back with four mana open. David attacked back with his Beasts and a Mulldrifter, losing one Beast to a Whirlpool Whelm, but dropping a huge elbow on André when he tried to Nameless Inversion the other one.
 

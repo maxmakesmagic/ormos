@@ -82,7 +82,7 @@ render_recovery:
   - Razor Golem
   occurrences: 39
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fm6_1.jpg) We sat down with Gab and Reinhard to hand out the first real loss for either of the teams: both haven't had a major point drop so far with Les Plus Nas on 6-0 and Unusual Suspects on 5-0-1.
+![](https://i.ormos.uk/bb/b0/bbb08035405f58bdaec22a34aad3802f9c7237afa7a207669337e3850bec7f76.jpg) We sat down with Gab and Reinhard to hand out the first real loss for either of the teams: both haven't had a major point drop so far with Les Plus Nas on 6-0 and Unusual Suspects on 5-0-1.
 
 Reinhard won the toss and chose to play. No worries about mulligans, so we start the game with Reinhard playing a Viridian Longbow off of a plains. Gabriel responded in his next two turns with two swamps and a Slith Bloodletter, while Reinhard tried an Arcbound Stinger and equipped it to finish the Bloodletter quick. Gabriel thought a long time about playing the Slith, knowing Reinhard could equip and shoot, but tempo was the more important thing according to the French maestro.
 
@@ -117,7 +117,7 @@ Reinhard's 4th turn play gave him a Hoverguard Overseer, but Gabriel was not imp
 
 Battlemage was kept small or tapped by Reinhard's Mystic and so the German was able to attack for 6 with his 3/3's; Mystic and Condor. Gab tried to block and kill the Mystic, but Reinhard had Razor Barrier to save his tapper. An impressive Razor Golem got equipped with a Leonin Bola and Reinhard thought he was in a good shape, only to be disappointed when Gabriel's next play was Pristine Angel.
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm6_2.jpg)
+![](https://i.ormos.uk/f2/96/f296849b7ef8881fc02242613b110200c25bf0c3a0ebe1ed9d70328e123db560.jpg)
 
 Reinhard thought long about alpha striking with his team and putting Gabriel to 2 with the help of Roar of the Ka and with Longbow still in play on the Razor Golem. Eventually he did, but Gabriel had Altars Light for the Longbow and stabilized the board on 1 life. That seemed not too good, but he still had Leonin Battlemage and Pristine Angel in play and those guys untapped each time he played a spell…
 

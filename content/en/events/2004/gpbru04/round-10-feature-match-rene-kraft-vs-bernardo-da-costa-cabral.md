@@ -75,7 +75,7 @@ render_recovery:
   - Coastal Tower
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/gpbru04/fm13_1.jpg) Rene Kraft is a German player who's found success on the GP circuit in recent times, just missing out on taking the title back in Birmingham earlier this year. Bernardo da Costa Cabral is one of the host nation's finest and came close to a GP title himself before falling to the Juggernaut in Madrid at the start of the year.
+![](https://i.ormos.uk/66/21/66214d281c77e9b48ba86ee41c7de6e3a6a24d067c794b420590c79dc2e14c33.jpg) Rene Kraft is a German player who's found success on the GP circuit in recent times, just missing out on taking the title back in Birmingham earlier this year. Bernardo da Costa Cabral is one of the host nation's finest and came close to a GP title himself before falling to the Juggernaut in Madrid at the start of the year.
 
 I joined this game a few turns in. For a lot of games that might be too late but as Bernardo is one of the crazy few to try running blue-white control the game was actually just getting going. It didn't look to rosy for the Belgian player as Kraft's Elf and Nail deck had just bust out Vernal Bloom and had the Empath/Symbiote combo to fetch whatever fatty it wanted.
 
@@ -105,7 +105,7 @@ A second Wood Elves appeared and it looked like Kraft wouldn't need to worry abo
 
 Da Costa Cabral found a second island, but had no Bribery. Not that it mattered, Kraft had the Colossus and even after casting the enormous monster still had mana to replay some Wood Elves.
 
-![](http://www.wizards.com/sideboard/images/gpbru04/fm13_2.jpg)
+![](https://i.ormos.uk/7b/27/7b275da03938f13abade096ae916a897ffe5ea00be4f4c02f7cadec0e6add5d1.jpg)
 
 Unconcerned Bernardo cycled Decree for 3 soldiers and removed the Colossus from the game with a Duplicant. Sometimes indestructible just isn't quite enough. This did leave Bernado effectively tapped out. Kraft dropped a Vernal Bloom to double his already ludicrous mana and then cast an entwined Tooth and Nail to fetch Kamahl and a Triskelion. Three of Bernado's plains found themselves "up against the wall." A Viridian Shaman for the Duplicant topped off a fairly ridiculous turn.
 

@@ -661,7 +661,7 @@ Chan animated his [Celestial Colonnade](https://web.archive.org/web/201301200000
 
 Jonas Kostler 1 – 0 Tiago Chan
 
-![Birds of Paradise](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+![Birds of Paradise](https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg)
 
 The players shuffled and sideboarded carefully for the second game. While Chan was on the play, it was unsurprising that Kostler had the first play of the game, in [Birds of Paradise](https://web.archive.org/web/20130120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise). Chan's deck is more reactive than Kostler's, and he was quite happy to begin taking the passive role. A turn two [Wall of Omens](https://web.archive.org/web/20130120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) was joined by a second [Noble Hierarch](https://web.archive.org/web/20130120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Hierarch), putting Kostler well ahead in the mana development race in spite of being on the draw.
 

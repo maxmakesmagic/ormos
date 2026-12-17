@@ -56,7 +56,7 @@ render_recovery:
   - Ichor Slick
   occurrences: 7
 ---
-![](https://www.wizards.com/sideboard/images/usnat07/top8_drake.jpg)
+![](https://i.ormos.uk/02/f5/02f5d379d865a205ddd8a3da60318289ba28994b61a9ec8e2fe81c9fc688db7a.jpg)
 
 ### Thomas Drake
 
@@ -94,7 +94,7 @@ render_recovery:
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/usnat07/top8_krempels.jpg)
+ ![](https://i.ormos.uk/1a/2b/1a2bccf99f584e4b266a02b163001396ef2c6201522f5453d05afb8277ef74e9.jpg)
 
 ### Craig Krempels
 
@@ -132,7 +132,7 @@ render_recovery:
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/usnat07/top8_bennett.jpg)
+ ![](https://i.ormos.uk/b3/99/b3993063e859a53d4ee32f3116337d51ae098caa92f7981669178ed917b9862c.jpg)
 
 ### Michael Bennett
 
@@ -170,7 +170,7 @@ render_recovery:
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/usnat07/top8_kolos.jpg)
+ ![](https://i.ormos.uk/2f/02/2f023fb91e8137e1ead68f6ca020ec39e8f46e70495fd1f697931ac29797fc28.jpg)
 
 ### Conrad Kolos
 
@@ -207,7 +207,7 @@ render_recovery:
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/usnat07/top8_huteson.jpg)
+ ![](https://i.ormos.uk/6c/f7/6cf7618e39e76b58452eb947d3aed5bb7b88c39b9fcedc4b25c65eaa5f6c7270.jpg)
 
 ### Thomas Huteson
 
@@ -245,7 +245,7 @@ render_recovery:
 * * *
 
   
- ![](https://www.wizards.com/sideboard/images/usnat07/top8_scottvargas.jpg)
+ ![](https://i.ormos.uk/5b/f1/5bf1302bc21374176b1af1aa9e7c07f43b3b082bbe2cfbc9f34c3e33e5c363aa.jpg)
 
 ### Luis Scott-Vargas
 
@@ -286,7 +286,7 @@ Testing on **Magic Online** with Paul Cheon, David Ochoa, and Gerry Thompson.
 * * *
 
   
-![](https://www.wizards.com/sideboard/images/usnat07/top8_derosa.jpg)
+![](https://i.ormos.uk/ef/42/ef42c16da084a77a9292386765716272a759460badc46375c7a5bed6cb0901b0.jpg)
 
 ### Antonino De Rosa
 
@@ -329,7 +329,7 @@ Did four 4-3-2-2- drafts. Played lots of Standard with Ben Rubin.
 * * *
 
   
-![](https://www.wizards.com/sideboard/images/usnat07/top8_jacob.jpg)
+![](https://i.ormos.uk/86/ca/86cad68f54d77c9b03055739fb5db62e74bd75ec65b8383124eeeebf7dbfb75c.jpg)
 
 ### Michael Jacob
 

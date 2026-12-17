@@ -445,7 +445,7 @@ Quick quiz: What do Thief of Hope, Plagued Rusalka, and Ghost Council of Orzhova
 
 After Godless Shrine, the most common dual land to be played across you is Stomping Ground. Given their legs by the return of Kird Ape in Ninth Edition *and* the Gruul, green-red and three- (or even four-) color Zoo decks have come out in force. Last year's Resident Genius, and probably the best deck designer in the world, Tsuyoshi Fujita came out with another of his aggressive Red Decks. This time the right formula was 20 creatures, 20 burn spells, and 20 lands. Eschewing flashy new threats like Rumbling Slum and Burning Tree Shaman, Tsuyoshi ran 16 one-drops and four copies of Watchwolf. Ignoring the debate over Volcanic Hammer and Lightning Helix, he just played them both! Support staff in other aggressive decks include Flames of the Blood Hand, Moldervine Cloak, and Bathe in Light! Like I said before: This format is all about diversity. City-Tree or no? Scab-Clan Mauler or no? Jitte main or side? In Honolulu, even if you play the same archetype more than once, don't expect every opponent to have all the same specific bench, or even philosophy on how he plans to beat you.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/ff_saitou.jpg"><br><i>Saitou combined Zoo with Ninjas for a ticket to Day Two</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b0/89/b0894045c4d65a6c3b733d1a9c8b0ebd655615d3fd3e48e51230e172fcf8c765.jpg"><br><i>Saitou combined Zoo with Ninjas for a ticket to Day Two</i></td></tr></tbody></table>
 
 A common sentiment among American pros is the fear that Japanese will "just take our two best decks and play them in one deck." One Spin's Tomoharu Saitou made an amazing hybridization… Zoo with Ninjas! Never before has Rumbling Slum crashed through the Red Zone alongside Ninja of the Deep Hours. Wondering what to do with that Birds of Paradise on turn two when you don't have a three drop? Why not make an Ophidian? 
 
@@ -455,7 +455,7 @@ Anticipating a heavily control-oriented field, many top players have elected tow
 
 Little innovations make big splashes in known decks, too. Many Japanese players have added Selesnya Sanctuary to their Karsten Greater Gifts decks, for instance. Why would they want to do that? To discard Yosei on the second turn, of course! Disadvantage or no?
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/ff_osyp.jpg"><br><i>Osyp was the only player to go 8-0 on Day One</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/56/d356309b3fe2548bf8ad59f056e546982395503509e0e9f2fba1b08004ac9864.jpg"><br><i>Osyp was the only player to go 8-0 on Day One</i></td></tr></tbody></table>
 
 At the end of the day, there is only one undefeated 8-0 player. Defeating Franck Canu's three-color Orzhov at the 7-0 table is PT Venice Champion Osyp Lebedowicz. Osyp is playing a blue-red UrzaTron deck designed by yours truly with Andrew Cuneo and Josh Ravitz. Many deck designers prefer a relatively small, or at least somewhat fixed, metagame in which to build their decks. For example, back in Philadelphia last year, as much as players complained about Umezawa's Jitte, that Legendary Equipment provided a baseline. Decks played four copies, great designers like Tsuyoshi Fujita figured out how to win the Jitte war, and ultimately Gifts Ungiven decks were able to prey upon their aggressors. 
 

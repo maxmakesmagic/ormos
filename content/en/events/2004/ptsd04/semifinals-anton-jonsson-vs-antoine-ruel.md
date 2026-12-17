@@ -735,7 +735,7 @@ render_recovery:
 ---
 * * *
 
-![Anton Jonsson](http://www.wizards.com/sideboard/images/ptsd04/sf2_1.jpg)
+![Anton Jonsson](https://i.ormos.uk/37/c5/37c55780471af73a845aaccd4aa09265afc8193bb4d2f3b89071b86b16ae8eb8.jpg)
 
 Jonsson and Ruel are no strangers to the Top 8, but neither has ever won the whole thing. This is particularly significant for Jonsson, who is now playing in the Top 8 for the fourth time in his career. Another interesting aspect of this match-up is the level of effort both players have put in. Jonsson is notorious for practicing quite a bit, especially on Magic Online. Ruel visited practically every Grand Prix during the *Mirrodin* Block draft season, going on a two month tour of the world and perfecting his understanding of the format in the process. Obviously, the practice has paid off since they both made it to this point, although two more wins would mean a lot more for either player.
 
@@ -751,7 +751,7 @@ Jonsson played Slagwurm Armor, and Ruel had Bonesplitter. It was more of the sam
 
 Jonsson was now waiting to draw any creature, while Ruel's creatures continued to attack unimpeded. The Sun Droplet was stalling things a little, but Jonsson would need to draw something to protect him soon. Eventually, Myr Enforcer showed up, and took the Slagwurm Armor. It was given the Longbow once it became active, and Ruel drew into Vulshok Gauntlets. He activated them to go onto the Ghost, and Jonsson shot it in response. This left his blocker tapped, and Ruel put the Gauntlets on his Golem, which allowed him to attack for eight. Jonsson played Slith Bloodletter, and it now seemed that Ruel had run out steam. The massive Enforcer was holding everyone back thanks to the Armor, and with every passing turn the Longbow was dealing another point to Ruel. Eventually the Sun Droplet even ran out of counters, as Jonsson went back to sixteen life. He drew into a Quicksilver Behemoth and gave it the Armor, which allowed it to get through for damage. 
 
-![](http://www.wizards.com/sideboard/images/ptsd04/sf2_2.jpg)
+![](https://i.ormos.uk/21/5f/215f29645720542c3719f2f4e57990ca490e9b4969ee3179bbfd169163441835.jpg)
 
 It seemed that the ending was a foregone conclusion, but Ruel started to build a little momentum. He used Purge to kill the Enforcer, and played Alpha, Leaden and Gold Myrs. He was still far behind, but the potential for a miracle draw along with a Blinding Beam provided a faint glimmer of hope. Jonsson played Myr Retriever and Silver Myr to provide some chump blockers if that scenario were to happen. Indeed, Ruel drew and played Blinding Beam, and attacked with all his creatures. Still, Jonsson was at seventeen life, and with a Sun Droplet in play he wasn't going to be in danger anytime soon. The Retriever also blocked to bring back the Enforcer. It came out on Jonsson's turn, along with an Engineer. Jonsson asked out loud if Ruel had one more Beam, but he had drawn into Leonin Shikari instead. At this point, even the Sword of Fire and Ice he drew a turn later wasn't enough, as Jonsson had a far better board, and his Longbow did the rest. 
 
@@ -773,7 +773,7 @@ Jonsson- 2 Ruel- 2
 
 ### Game 5
 
-![Antoine Ruel](http://www.wizards.com/sideboard/images/ptsd04/sf2_3.jpg)
+![Antoine Ruel](https://i.ormos.uk/79/bd/79bd790568a116f2fb9b4b2407a50638013267d700c9910b8c4d4b261d6e6845.jpg)
 
 Jonsson played a Longbow, and Ruel had a Scimitar. This was followed by a Leaden Myr on turn two, which Jonsson decided to kill with Consume Spirit. Ruel played a Soldier Replica, and Jonsson had a Nim Shrieker. The Replica took the Scimitar and attacked for two, before being joined by Razor Golem. Jonsson got some badly needed defense in the form of Myr Enforcer, as his Shrieker attacked for three. Ruel untapped and played a Bonesplitter and a Scimitar, putting the Scimitar on the Golem and attacking with both his creatures. Jonsson didn't block and took six, going down to thirteen. Jonsson sent his Shrieker over again, and played Quicksilver Behemoth. Ruel put all the equipment on the Razor Golem and attacked. The Behemoth and Enforcer ganged up on it, and the Soldier made everyone die, leaving Nim Shrieker as the only creature on the table. Ruel played Pteron Ghost on the following turn, giving it all the equipment. Sword of Fire and Ice made it a massive threat, and Jonsson just shook his head as that decided the match.
 

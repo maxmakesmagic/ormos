@@ -77,7 +77,7 @@ They had been sitting next to each other while drafting, and each had similar ta
 
 Antoine led with a Veteran Armorer off a pair of Plains, while a turn-two Coiling Oracle from Gary found Bramble Elemental. Justin followed up with the "hat rack" (Vigean Hydropon), then another Coiled Oracle, that plopped a Forest into play. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm1_aruel.jpg"></div><div><i>Antoine hoped to make it three PT Top 8s in his last four events.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/a1/11/a111beb339ba520f55dad83dbd073ca35771d07ebd837dc2edf58cc72db5c567.jpg"></div><div><i>Antoine hoped to make it three PT Top 8s in his last four events.</i></div></td></tr></tbody></table>
 
 Antoine's draw seemed a little sub par, as he was forced to beat with just the Armorer, without any access to a second colour. Gary continued to bring the beats, in the form of a Bramble Elemental, who got a hat from the Hydropon, and proceeded to smash a little face. 
 
@@ -91,7 +91,7 @@ Antoine's start was a little better in Game 2, as he played out an Armorer follo
 
 Not to be outdone on the hasty men, Ruel went to the air with a Skyknight Legionnaire, knocking Gary down a little further. Justin had a Streetbreaker Wurm to try to stay ahead of the pace of this very quick game, but a Faith's Fetters put Antoine way ahead on tempo, with the little plinks from Mourning Thrull also helping. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm1_ruelgary.jpg"></div><div><i>The battle of former Pro Tour winners featured quick beats.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/19/16/19166640e6015a65ab51bab09dfdb8df1f3848d15e8e0f5ee32cb35f063e70b3.jpg"></div><div><i>The battle of former Pro Tour winners featured quick beats.</i></div></td></tr></tbody></table>
 
 Justin made a Bramble Elemental, but was very much on the back foot, down to 5 to his opponent's 15, and without any defence in the air. The champion of Houston stared down the champion of Los Angeles and shook his head, mumbling an oath to himself. It turned out to be an oath of snake elf druids as he cast Coiled Oracle, getting another Bramble Elemental, and swung with both his first Brambles, and his Scrapper.  
 Wildsize kept his Scrapper about, and took Antoine to six. Ruel's swings back in the air with Legionnaire and Mourning Thrull made it 7 to 2 in Antoine's favour. What was slightly less positive was his board position, facing down an army of beaters. He made a 3/3 blocker, but it wasn't enough, as Gary showed Cytoshape to turn it into a 0/0 hat-rack, which promptly died. Antoine had a Withstand, but still dropped to negative digits.

@@ -91,7 +91,7 @@ Former U.S. National Champion Craig Krempels and Chris 'StrWrsKid' McDaniel are 
 
 Chris led with a Terrarion, which meant that he could play a Boros Garrison on turn two without having to discard. 
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm5_mcdanielkrempels.jpg"></div><div><i>Each player claimed his deck was bad. Someone had to be round.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/2f/b7/2fb7d4ec60a885f636c5ceb329d4bac88d1ecab897bb46b0adbfa2de4fbddce4.jpg"></div><div><i>Each player claimed his deck was bad. Someone had to be round.</i></div></td></tr></tbody></table>
 
 "Your deck has something going for it," remarked Craig dryly, as he played a third land and Freewind Equenaut. Chris just played a land and said go. 
 
@@ -129,7 +129,7 @@ An Izzet Chronarch got Chris back his Demonfire, but it wasn't an immediate answ
 
 There was a suspended moment of disgust as Chris looked at his 6. He went down to five on the play.
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/ptpra06/fm5_krempels.jpg"></div><div><i>Krempels had options. Was he really happy? We'll see.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/37/a3/37a30ea49781f6547837712a7dd1f0e7fc9c3150c92f1ef39388dc5534c89cf3.jpg"></div><div><i>Krempels had options. Was he really happy? We'll see.</i></div></td></tr></tbody></table>
 
 Chris did have plays though, as he got a turn-three Starfletcher out set at blue, setting him up on four colours. All that was left was for him to do something with them. He attacked with the Starfletcher and then played out a Scab-Clan Mauler with bloodthirst. 
 

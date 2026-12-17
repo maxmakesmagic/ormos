@@ -122,7 +122,7 @@ But it turned out they went one level too far. If the field had been more combo-
 
 Turtenwald even very publicly moaned over his deck for Modern over Twitter.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/owen_tweet.jpg)
+![](https://i.ormos.uk/d1/b7/d1b77a4c8472a8f3f9e876bca6e1351a8c625327ad2c542885dde69ddd64d59b.jpg)
 
 In other words, *Magic* pros are just like us! They do laundry and misread the metagame, even when it's their friends and colleagues playing in a tournament. It happens to the best of us.
 

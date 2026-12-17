@@ -73,7 +73,7 @@ render_recovery:
 ---
 Antoine Ruel sat down for his feature match with a Sway the Stars deck and ridiculous pink hat. Despite solid performances by both Antoine and Olivier Ruel, the supersquad members were unaware of precisely what deck Antoine was playing. They could not help but take notice of his headgear, though. Gabe Walls leaned over and teased, "Nice hat, Frenchie."
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm5_aruel.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A nice hat indeed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d4/d4/d4d4111c3ef2b2d7c3f54055af73349a62dbb9c5425d45183e309d160cbd46f0.jpg">&#10;      </div>&#10;      <div>&#10;        <i>A nice hat indeed.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 "Thank you," Antoine preened. 
 
@@ -160,7 +160,7 @@ Rich was also rigging his deck with Top and he conjured up Final *Judgment*. Ant
 
 Antoine took it down with Hero's Demise and Kodama rumbled over for six. Rich played and equipped Meloku - he had a free turn thanks to the Yosei effect. The score was nine to six in Antoine's favor and the game would have been gaining traction in his favor as he thinned his deck and spun his Top if not for Meloku. He ended up making a somewhat defensive Sway the Stars with two green floating.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptphi05/fm5_hoaen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hoaen hoped for a 4-2 finish Friday.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/34/b4/34b4e71a856e7c20feac4cf62bbe4a0010c0904e9605378e8d4567fa05df8c60.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hoaen hoped for a 4-2 finish Friday.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 At this point he was hoping to find an Elder, Sustainer, or in a best-case scenario play a land and Kodama's Reach. Instead his only possible play for the turn was a land and Heartbeat of Spring, which would give Rich first crack at the mana advantage every turn. He passed the turn and burned down to five from the floating mana. 
 

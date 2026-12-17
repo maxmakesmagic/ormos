@@ -106,7 +106,7 @@ Then came [ChannelFireball](http://store.channelfireball.com/landing), based aro
 
 **Team Doge:** Top 25–ranked Christian Calcano headlines a new team, looking to mix it with the big boys. They have the numbers—there's ten of them to test—but outside Calcano there's a lot to prove.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds10/Christian%20Calcano.jpg)
+![](https://i.ormos.uk/5f/f8/5ff87a353e33a8dfa3fd0b30c0d963403bce19769e7f07fe7ac3a247ef8cd7f3.jpg)
 
 *Christian Calcano*
 
@@ -198,7 +198,7 @@ As the ten rounds of Modern unfold, we'll begin to get a sense of the new Modern
 
 Randy knows a thing or two about **Magic**, and Modern, and **Magic** coverage, and it's great that he'll be part of the broadcast once again in Valencia. He'll be bringing all his Hall of Famer experience to bear as we break down the new Modern format for you, and giving us his expert in-game analysis in the booth. Pro Tour Historian Brian David-Marshall and Limited Information columnist Marshall Sutcliffe anchor our play-by-play team, with a cast of casters that also includes Zac Hill, Tim Willoughby, and Rashad Miller. As usual, I'll be anchoring the newsdesk coverage, bringing you all the scores, standings, hot stories, interviews, deck techs, guests, and more, across sixteen rounds of live **Magic** action.
 
-![](http://archive.wizards.com/mtg/images/daily/events/ptavr12/coverage2.jpg)  
+![](https://i.ormos.uk/d0/a4/d0a413932381f11930508ec314aee6b7fdfd5aee7b340681a369a715ddab0ef4.jpg)  
   
   
 
@@ -231,7 +231,7 @@ R.
   
 ![](http://media.wizards.com/images/magic/daily/footers/slice1.jpg)![](http://media.wizards.com/images/magic/daily/footers/slice2.jpg)
 
-![Rich Hagon](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_richhagon.jpg)**Rich Hagon**  
+![Rich Hagon](https://i.ormos.uk/77/1e/771e6aefb64ef06d54885d6abef35f0d879dff4ddba1b1e1e8fd8aef788aa520.jpg)**Rich Hagon**  
 [@MTGRich](https://twitter.com/MTGRich)  
 [Email Rich](https://web.archive.org/web/20140217000000/https://magic.wizards.com/company/emailtoauthor.asp?author=Rich%20Hagonamp;amp;headline=%5BSix%20of%20the%20Best:%20A%20Pro%20Tour%20Born%20of%20the%20Gods%20Preview%5D "Click to send email to the author.")[Author Archive](https://web.archive.org/web/20140217000000/https://magic.wizards.com/Magic/Magazine/Archive.aspx?author=Rich%20Hagon)  
   

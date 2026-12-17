@@ -116,7 +116,7 @@ Levy, with no more lands, could only summon Viridian Shaman. Masashiro had the u
 
 The top of his deck was again kind to Levy as he found a Simulacrum of his own, fetching a sixth land and bringing him closer to the all-important Tooth and Nail mana.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r8fm2_2.jpg)
+![](https://i.ormos.uk/b3/31/b331b8ccccbd344137333c2119bc3c903656a7132a418921237034c60a3ade62.jpg)
 
 Electrostatic Bolt again took down the blocker and Kuroda's Simulacrum stepped into the red zone. Oxidize removed it and the board was again clear. Levy's mana hungry deck still wasn't geared up as he could only play a Talisman. On end step, Kuroda hit him for four with Pulse of the Forge, then again with another, taking Levy down to three.
 

@@ -94,7 +94,7 @@ Owen won the roll and kept an opening hand of two Polluted Delta, Underground Se
 
 Owen was quick to Mystical Tutor for an Ancestral Recall while his opponent played Strategic Planning. The *Portal Three Kingdoms* common allowed him to look at the top three cards of his library, place one into his hand and the other two in his graveyard, and cost just ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). An Engineered Explosives for one mana from Turtenwald was able to clear most of McCarthy’s board, which featured a Goblin Welder and Mana Vault.
 
-![](http://www.wizards.com/sideboard/images/usnat08/vr4_mccarthy.jpg)
+![](https://i.ormos.uk/92/ac/92ac606307a3560755d144d1f911749315e31c689abf4fb33e93ef7cb12f3a51.jpg)
 
 , align=left, cap= "McCarthy passes it back."\]The two players traded card draw in the form of Thirsts for Knowledge and Gifts Ungiven leading to flurries of Force of Wills to prevent shenanigans. A Sensei’s Divining Top from Owen was calmly answered with a Gorilla Shaman from McCarthy. The 1/1 *Alliances* common could assist in keeping the Top in line, but Owen had a techy answer. He played a Painter’s Servant set to blue, then used a Red Elemental Blast to blow up his opponent’s (now) blue-red Gorilla Shaman.
 
@@ -108,7 +108,7 @@ Neither player needed a mulligan to start off their second game and Jimmy McCart
 
 McCarthy tried a Thirst for Knowledge on his opponent’s first turn, but Turtenwald had opened on the Volcanic Island and had a Pyroblast ready to go. Jimmy’s second copy of the card resolved, though Owen managed to get one of his own off as well. A Strategic Planning for McCarthy started stalking the graveyard for an eventual Goblin Welder and Turtenwald used a Time Walk to Trinket Mage up a Grindstone.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/usnat08/vr4_turtenwald.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Owen returns fire.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a1/90/a19041c16f53a9cea252a95f818a0965c201c0622c03f85ff9a4d46f8703640d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Owen returns fire.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 The match was clearly demonstrating the falsity of the belief that the Vintage format is simply about the first turn of play, and for the second time in the match the game started dragging on. The frenetic pace of the two competitors, however, made time feel like it was flying by. McCarthy used a Demonic Tutor to find Tinker, likely threatening to plop a Darksteel Colossus into play. Owen seemed unfazed and bashed with his Trinket Mage. His Grindstone, however, met a Mana Drain from Jimmy.
 

@@ -241,7 +241,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpdfw">Tweets about #gpdfw</a></div><div><a href="http://twitter.com/#search?q=%23gpdfw"><img alt="Join the Conversation" src="http://luna/mtg/images/widgets/twitter/footer.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div><div><img alt="What's being said about us..." src="http://luna/mtg/images/widgets/twitter/header.png"></div><div><a href="https://twitter.com/search?q=#gpdfw">Tweets about #gpdfw</a></div><div><a href="http://twitter.com/#search?q=%23gpdfw"><img alt="Join the Conversation" src="https://i.ormos.uk/3c/f2/3cf2cadb0a9b6400cca44acbba01f8f56535b9fdfb72681e1321ecfc281a51ae.png" title="Join the Conversation"></a></div></div><div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
   
 
@@ -1244,7 +1244,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/jensen_top8.jpg)
+ ![](https://i.ormos.uk/96/27/962713fd4942418874c641fc565bbf0076f378404635b614842703939e9908e5.jpg)
 
 ### William Jensen
 
@@ -1267,7 +1267,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/stark_top8.jpg)
+ ![](https://i.ormos.uk/a1/8a/a18adb394179d2bdb954b128a2625eda8c4be3623d853f8f48b8bfb69cc1e978.jpg)
 
 ### Benjamin Stark
 
@@ -1290,7 +1290,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/minard_top8.jpg)
+ ![](https://i.ormos.uk/fa/22/fa2208830e267560cd33ee5d904c0aa9c374c9978a819f28d6f41524760cc38b.jpg)
 
 ### Darin Minard
 
@@ -1313,7 +1313,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/manfield_top8.jpg)
+ ![](https://i.ormos.uk/d8/66/d86618073639692429a068e205be52a2b6c940e4fbf6f2d46041843cd5ec0d43.jpg)
 
 ### Seth Manfield
 
@@ -1336,7 +1336,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/hu_top8.jpg)
+ ![](https://i.ormos.uk/4d/e6/4de692a57c50d2970c4c8f85ef598e67c69045d4870a6ccd36524d5c881e84c0.jpg)
 
 ### Haibing Hu
 
@@ -1359,7 +1359,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/reyes_top8.jpg)
+ ![](https://i.ormos.uk/08/3b/083b596d29f98367fc08945fdf99f1f2a25f5660afa9a9b2a1028aa6a50d14a7.jpg)
 
 ### Carlos Becerra Reyes
 
@@ -1382,7 +1382,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/gutierrez_top8.jpg)
+ ![](https://i.ormos.uk/ba/a7/baa794794ce2c9c65be30706db7d39d82957a8e04abaa3f8ca709d879318de53.jpg)
 
 ### Marlon Jacob Avila Gutierrez
 
@@ -1405,7 +1405,7 @@ Congratulations to Marlon Jacob Avila Gutierrez, Champion of Grand Prix Dallas/F
   
 
   
- ![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/centauri_top8.jpg)
+ ![](https://i.ormos.uk/bf/61/bf611b10bb3526d2bc48ed59e7fe4bf906ced72b17e67abe163611efc3ca2cfc.jpg)
 
 ### Eric Orion Centauri
 
@@ -1450,7 +1450,7 @@ The match began with a plethora of mulligans, with Stark going to six and Centau
 
 However, recovering from a mulligan to four for a mana-hungry control deck is difficult, and for Centauri, it proved to be insurmountable when he had no Supreme Verdict when Stark flooded the battlefield after his attacks on the third and fourth turn. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_stark.jpg) 
+![](https://i.ormos.uk/b2/58/b25826e76cfd1c2e7ace5f89c7017ac8075351f67831cf39234b77f002268f45.jpg) 
 
   
  *No. 1 Ranked Player Ben Stark* 
@@ -1461,7 +1461,7 @@ In the second game, Stark led with Dryad Militant, which was hit with Azorius Ch
 
 Wary of a Spear of Heliod (which Stark had waiting in hand), Centauri passed the turn with four open rather than playing Jace, only to see Xathrid Necromancer resolve from Stark on the next turn. "That was pretty good there," Centauri said, taking 3 from Stark's creatures after Celestial Flare bought Centauri some life. The sacrificed Soldier of the Pantheon, which was sacrificed to Celestial Flare, was replaced with a zombie token, and Stark passed back. Centauri again passed with five open, and was helpless to Stark's Spear of Heliod on the next turn. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_centauri.jpg) 
+![](https://i.ormos.uk/03/dd/03dd5dde97d24fdde5f6ea43e1a2caec7ceaa8ecf14ce1f6828b4ffabd47abed.jpg) 
 
   
  *Eric Centauri* 
@@ -1491,7 +1491,7 @@ Early plays from both players, with Reyes filling his board with Ash Zealot, Bor
 
 From here, Hu went big with his threats, taking to the skies with a pair of Desecration Demons. These Demons were kept at bay initially through some timely sacrifices, but they soon broke through. A Gray Merchant of Asphodel dropped Reyes to four life, clearing the way for one attack from a lone Demon to finish things off. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_hu.jpg) 
+![](https://i.ormos.uk/bf/48/bf482129b503edb5a2188a8353e431b4ae5d26562a5c0178a44ba5c3e84d3e35.jpg) 
 
   
  *Haibing Hu* 
@@ -1500,7 +1500,7 @@ From here, Hu went big with his threats, taking to the skies with a pair of Dese
 
 Game 2 opened as a game of point-counterpoint, as Reyes played creatures only to have them destroyed by Hu. This trend ended abruptly when Reyes resolved a Xenagos, the Reveler, on his fourth turn, spewing out the first in a string of hasty Satyrs. This stream of creatures proved to be quite a problem for Hu, who was lacking a Hero's Downfall to deal with the Planeswalker. He tried to set up the beginnings of a token army of his own with a Pack Rat, but it didn't even get to activate once before Hu conceded to the hole he was in. Xenagos, three Satyrs, two Boros Reckoners, and an Ash Zealot were a significant upgrade over the lone Rat. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_reyes.jpg) 
+![](https://i.ormos.uk/c1/4b/c14b7d98bdfd3afbaba4d754b03ffc8a497fcb4269de2d185d80f3d4f67dad67.jpg) 
 
   
  *Carlos Becerra Reyes* 
@@ -1513,7 +1513,7 @@ A first-turn Thoughtseize remedied the problem of the third game, stripping a Xe
 
 Gutierrez mentioned in his player profile how good he thought his massive number of discard spells were in this event, and the first game of this match was the perfect indicator of why. A Duress and a pair of Thoughtseizes ravaged Manfield's hand, leaving him with just an Essence Scatter and two Revelations in his hand. Still, when a flurry of discard still leaves a Revelation in hand, the cards lost become moot. Manfield simply used his remaining copies of Revelation to dig through his deck. This eventually found him a Supreme Verdict to clear away the Baron, though it had dealt him quite a bit of damage, dropping him all the way to nine life. A follow-up Desecration Demon was also locked in a Detention Sphere, providing yet a bit more protection for the imperiled Manfield. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_manfield.jpg) 
+![](https://i.ormos.uk/25/72/2572fbe75de3ed961c0dd33708bb5bbaad507888a8c77a9a9312741ffa48aa23.jpg) 
 
   
  *Seth Manfield* 
@@ -1534,7 +1534,7 @@ Fortunately for him, his deck was kind, providing a Detention Sphere. Interestin
 
 That illusion of control was quickly shattered. Gutierrez put Manfield to some difficult decisions. A Pack Rat forced Manfield to eventually throw his Jace away looking for cards. Later, he was forced to make a difficult decision on Pithing Needle opting to lock out Mutavault, as opposed to the Pack Rat. When a Desecration Demon came down soon thereafter (off of the top of the deck), Manfield was bitten by his own Needle, unable to activate his own Mutavault to defend for a turn. This rapid shift in fortunes sent Manfield reaching for his sideboard for the final game. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/qf_gutierrez.jpg) 
+![](https://i.ormos.uk/84/ea/84eae3598d7c8011f179feb89a67128a4c153713a53a8bd62d9bea70f3923a4c.jpg) 
 
   
  *Marlon Jacob Avila Gutierrez* 
@@ -1599,7 +1599,7 @@ Needless to say, the Blood Barons were going to make No. 1 Ranked Player Ben Sta
 
 Gutierrez led with a first-turn Thoughtseize, disposing Stark of Xathrid Necromancer and leaving him with Imposing Sovereign, Boros Elite, Godless Shrine, and three Plains. Stark led with his one mana creature, and then added the Sovereign to his board on the next turn, unable to attack with Boros Elite due to Gutierrez's untapped Mutavault. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/sf_gutierrez.jpg) 
+![](https://i.ormos.uk/ef/22/ef22a1abd438625fb1a5160dce02051f54d3061fefc5b2c9481b6d991884d5cd.jpg) 
 
   
  *Marlon Gutierrez* 
@@ -1614,7 +1614,7 @@ Eventually, Gutierrez reached five mana, and Blood Baron of Vizkopa was more tha
 
 Gutierrez again led with Thoughtseize in the second game, seeing a hand of Banisher Preist, Orzhov Charm, Precinct Captain, Dark Betrayal, and two Mutavaults. He chose to discard Stark's Dark Betrayal, leaving Stark to cast Daring Skyjek from off the top on the next turn. Devour Flesh immediately disposed of the 3/1 creature, and Stark replaced it with Precinct Captain on the next turn. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/sf_stark.jpg) 
+![](https://i.ormos.uk/dd/83/dd8354c6fcf5c60bc5c1de557df334bd4370088e40e204f9e3e279b739938b67.jpg) 
 
   
  *No. 1 Ranked Player Ben Stark* 
@@ -1666,7 +1666,7 @@ Both players were effectively playing off of the tops of their decks at this poi
 
 Gutierrez was faced with an interesting decision on the second turn of the final game. A Thoughtseize had the chance to strip a Pithing Needle, Elspeth, Supreme Verdict, Dissolve, or the Divination that Jensen needed to draw into more lands. He ended up denying the card drawing spell, and a Sin Collector denied him the Supreme Verdict as well. A second Thoughtseize denied Jensen his other defensive card, Detention Sphere, and things looked decidedly in Gutierrez's favor. He added a Lifebane Zombie to his side of the board, giving himself a fast clock. 
 
-![](http://www.wizards.com/mtg/images/daily/events/gpdfw13/f_gutierrez.jpg) 
+![](https://i.ormos.uk/5b/fb/5bfb109b783eccebbe5257ee18b6217724557b612c74d2eb8f7429bae326a68d.jpg) 
 
   
  *Marlon Jacob Avila Gutierrez* 

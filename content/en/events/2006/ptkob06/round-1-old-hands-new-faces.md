@@ -81,7 +81,7 @@ render_recovery:
   - Fledgling Mawcor
   occurrences: 37
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round1_Hovi_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Tommi Hovi squares off against relative newcomer Steve Sadin.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c1/2c/c12c3eb6d3cead3886a7084e552d85ec56ee0cc9240078a4486f21f6c691e636.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hall of Famer Tommi Hovi squares off against relative newcomer Steve Sadin.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tommi Hovi is fresh off a Top 32 appearance in Athens, one that was not good enough to qualify him for the next Pro Tour. Thankfully he's got that whole Hall of Fame thing on his side, allowing him to attend whatever effin' Pro Tour he wants. When asked what he's been up to recently in terms of work, he shrugged noncommittally. Apparently he got in some solid practice before Athens, though, and is looking to continue his run back to the top of the game. Sitting across the table from the Hall of Famer is teenager Steve Sadin. Sadin is a regular StarCityGames.com columnist and a sometime intern for Brian David-Marshall in New York City. Sadin has never made it big in Magic, but he's hoping to take his shot here in Kobe.
 
@@ -91,7 +91,7 @@ Gaze of Justice removed one Might Sliver from play, but Sadin reloaded with anot
 
 Sadin 1 - Hovi 0
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round1_Sadin.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hail Sadin!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/20/63/20632ab269f28276d2ad55f7a32b732f165ef8378d3aa5125dae6aa6a837df1a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Hail Sadin!</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Sadin led off game 2 in exactly the same fashion as game 1 (suspending a Baloth), while Hovi started a bit faster, tossing Knight of the Holy Nimbus onto the board and getting a beat in. A turn later, Hovi suspended Riftwing Cloudskate, revealing that he was, in fact, playing a second color, while Sadin cast Yavimaya Dryad and tutored up an extra Forest from his deck. A pair of Might Slivers for Sadin again made for an imposing force, but the Knight proved an able blocker for one, and Cloudskate returned the second to Sadin's hand when it hit play. This let Hovi go aggressive, with Evangelize stealing Might Sliver as well, earning a fifteen-yard penalty for piling on. Sadin used Lightning Axe to kill his own Sliver, with another Might and Durkwood Baloth on the board.
 
@@ -101,7 +101,7 @@ Sadin 1 - Hovi 1
 
 Sadin Parised to start game 3 but kept the six-card hand, while Hovi opened with Benalish Cavalry. Zealot *il*-Vec threatened to kill Sadin's Two-Headed Sliver, but Conflagrate killed the Zealot, only to see a second Zealot step forward from Hovi's rear guard. Sadin just flashed back the Conflagrate in his graveyard, trading a Strength in Numbers for a second kill. Hovi one-upped him there, casting a pair of Amrou Scouts this time, while Sadin tried to maintain parity with Might Sliver.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Round1_Hovi.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tommi strikes a pose.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/44/e7/44e73473189a8d66b58913e9ceb8ff6c812a4f99d026d706b51d9fba77a8c5b8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Tommi strikes a pose.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Hovi had to pass the turn back to Sadin with no action, giving Steve a chance to get dirty by adding Bonesplitter Sliver to the board as well, sending only Two-Head into the red zone. Hovi searched up Outrider en-Kor and doubleblocked with a Scout and the Outrider. The game then paused for a judge call about *en*-Kor damage and whether it is redirected as single events or whether it happens all at one time. The Head Judge then upheld the ruling that it occurs at the same time when the combat damage resolved, leaving Hovi trading just his Scout for the Two-Headed Sliver. Evangelize put Hovi way ahead on the board, stealing Bonesplitter Sliver from Sadin, but Sadin came right back, emptying his hand of Spinneret Sliver and a suspended Nantuko Shaman.
 

@@ -371,7 +371,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptla05/blog_floresfm.jpg"><br><i>Michael J took a spin as a player in LA.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/95/6a/956aad87057160f2be58f89cf1daf83225cf0be3a02d0542ecbcb10d604112c1.jpg"><br><i>Michael J took a spin as a player in LA.</i></td></tr></tbody></table>
 
 One of the main differences between a Constructed Pro Tour and a PTQ (or Regional Championships, or other local event) is the degree to which the field is established. For example, after the conclusion of *this* tournament, you will have a much better idea of what decks are good, what new ideas should never be heard from again, what you should prepare for, and maybe what you should play yourself if you want to win a Qualifier… but the players who are establishing that metagame did not have the same luxury.
 
@@ -469,7 +469,7 @@ Here are some problems with my deck:
 
 You can do basically the same thing, but better, by playing the new cards. How much better is Eternal Dragon in concert with Temple Garden? Doesn't that allow for a Life from the Loam engine in place of Undead Gladiator?
 
-<figure class="card-frame"><a><img alt="Sphere of law" src="http://www.wizards.com/global/images/magic/general/Sphere_of_law.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Sphere of law" src="https://i.ormos.uk/a8/64/a8649da5f3a706ffe1d2ccf202bb7e0b965d5dd948afb634b5c91f0298fcaee3.jpg"></a></figure>
 
 I actually think the concept of my deck was solid, and if the PTQs are all Boros Deck Wins and Affinity to start, some sort of White Control deck with life gain and board-removal elements is probably a decent idea. However, for this tournament, it wasn't an optimal choice.
 

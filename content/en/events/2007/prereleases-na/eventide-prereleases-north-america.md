@@ -58,7 +58,7 @@ render_recovery: []
 **When**  
  All Tournaments will be held on the weekend of July 12th, 2008
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2008/prerelease_eventide.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Yours for participating, while supplies last.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/62/81/6281090e29934660f3e931f7e8f06538d3b4dd8d2c5bda884ece0feb3834a9d6.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Yours for participating, while supplies last.</td>&#10;    </tr>&#10;  </tbody></table>
 
 **Entry Fee & Product Mix**  
 

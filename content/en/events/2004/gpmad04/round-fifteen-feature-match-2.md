@@ -81,7 +81,7 @@ render_recovery:
   - Needlebug
   occurrences: 38
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r15fm2_1.jpg) Never give up, never surrender. Veteran French player Xavier Petit finished the first day in the magical 128th place. Today he swept his first five rounds to reach this final round still in contention. It's not easy, but he kept believing and working for the Top 8.
+![](https://i.ormos.uk/40/f1/40f13183191895b67fa7c53260305e34518d732423fe883d300f0e989392e46f.jpg) Never give up, never surrender. Veteran French player Xavier Petit finished the first day in the magical 128th place. Today he swept his first five rounds to reach this final round still in contention. It's not easy, but he kept believing and working for the Top 8.
 
 Jaime may not have made a Rocky-like recovery today but he still had to work hard to reach this final round within reach of the Top 8. The round started with a rather long deck check, earning them an extra twenty minutes to play.
 
@@ -129,7 +129,7 @@ The French dropped Skeleton Shard and returned his Arcbound Bruiser. He sacrific
 
 He was sure his Gargoyle could sneak in nine of the thirteen damage and the rest of the swarm could ensure the remaining for points if Jaime Marrero didn't have any tricks in hand (with three White and three Black mana open).
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r15fm2_2.jpg)
+![](https://i.ormos.uk/40/32/4032565344792226ef1ab673b738f44740d376f1b9e92914d3a50bf4b4e68a11.jpg)
 
 He sent everyone in and the Spanish dropped Needlebug (the third card in his hand, along with Reiver Demon and Solar Tide). When the bloodbath ended Jaime was at one and Petit was down to five creatures.
 

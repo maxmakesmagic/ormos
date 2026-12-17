@@ -68,7 +68,7 @@ archive_source:
   sha256: 9c9c909b1ba97d797e3e48f9ef1942dce863e55270b0d303e6610d4523b26c7d
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/tpc12/cillsv.jpg)
+![](https://i.ormos.uk/bf/99/bf9918bb644419a619c6db7873bcff7e8e9f2933c029295e33cb59596c8f2c39.jpg)
 
 On Thursday, Pro Tour Berlin champion Luis Scott-Vargas joined us on CoverItLive to participate in an interview where viewers at home asked all the questions. Below, you can find the transcript of that interview.
 

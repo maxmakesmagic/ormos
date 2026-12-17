@@ -81,7 +81,7 @@ Speaking of Dredge...
 
 # A Bit Chilly this Weekend in Atlanta
 
-*   [![Life from the Loam](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
+*   [![Life from the Loam](https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)
 *   [![Creeping Chill](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creeping+Chill)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Chill)
 *   [![Faithless Looting](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)
 *   [![Prized Amalgam](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prized+Amalgam)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prized+Amalgam)
@@ -97,7 +97,7 @@ To learn more about what [Creeping Chill](https://web.archive.org/web/2018110300
 # Going for the Trophy
 
 *   [![Thoughtseize](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)
-*   [![Tarmogoyf](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+*   [![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 *   [![Assassin's Trophy](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assassin%27s+Trophy)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assassin%27s+Trophy)
 *   [![Bloodbraid Elf](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodbraid+Elf)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf)
 
@@ -114,7 +114,7 @@ Another factor, as Michael Bonde pointed out to me, is that Assassin's Trophy ma
 *   [![Faithless Looting](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting)
 *   [![Thing in the Ice](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thing+in+the+Ice)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thing+in+the+Ice)
 *   [![Arclight Phoenix](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arclight+Phoenix)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix)
-*   [![Lightning Bolt](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+*   [![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
 The final *Guilds of Ravnica*-enabled deck that I would like to highlight was made possible by [Arclight Phoenix](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arclight+Phoenix). Ideally, it is discarded to [Faithless Looting](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting) on turn 1, followed by [Manamorphose](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) and two [Lightning Bolt](https://web.archive.org/web/20181103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) on turn 2 to get a hasty 3/2 for free. When it works, it's incredible, and several different builds had been making the rounds on *Magic Online*.
 

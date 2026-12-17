@@ -98,7 +98,7 @@ The prevalence of aggressive strategies and Red decks had previously prevented [
 Finalist Jackson Cunningham used [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) to dominate games. In the second game of the finals, Cunningham's [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) turned less than stellar creatures into formidable monsters that could win the game on their own. In the Semifinals, Jackson Cunningham drew [Ajani, Caller of the Pride](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani%2C+Caller+of+the+Pride) off the top of his deck at the end of the third game to take out Pierre Mondon in one tremendous attack step.
 
   
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicken)
+![](https://i.ormos.uk/5d/b0/5db074cf2a850a52b0dcdd2a507193c83e9cd9a41a65cd9dcb378c03cedbbca7.jpg)
 
 ### 1\. [Quicken](https://web.archive.org/web/20140803000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicken)
 

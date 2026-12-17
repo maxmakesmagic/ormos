@@ -78,7 +78,7 @@ render_recovery:
   - Kagemaro, First to Suffer
   occurrences: 53
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptlon05/dr2_hoaen.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich looked to continue his winning ways after starting 3-0.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/71/88/7188e1a7d8beaa1c2614c2a472624a6e0e8f87860e7de3776379772fbc892b05.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Rich looked to continue his winning ways after starting 3-0.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 For Friday's second draft, Richard Hoaen found himself at table number two, having won his previous table. His competition to do the same included a few names that might make that task a little trickier.
 

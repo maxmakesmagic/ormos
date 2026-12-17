@@ -327,7 +327,7 @@ render_recovery:
 ---
 * * *
 
-![Rubin at the 2000 World's](http://wizards.com/sideboard/images/ptsd04/dr9_1.jpg)
+![Rubin at the 2000 World's](https://i.ormos.uk/e8/2e/e82ef3ef3036ba514fcc4103c172c1856daafa3212d7dd35caf4bf9ba9d27057.jpg)
 
 Ben Rubin is a true veteran in Magic, despite his young age. He made his first Pro Tour Top 8 back during the 1997-1998 season, losing in the finals to Dave Price. Since then, he's been to the Top 8 stage three other times. Aside from that, he also won two individual Masters events, which added quite a bit to his lifetime winnings. He came to this pod in contention for Top 8, but would likely need a 3-0 record to pull it off.
 

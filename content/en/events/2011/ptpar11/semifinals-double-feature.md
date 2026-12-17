@@ -78,7 +78,7 @@ render_recovery: []
 ---
 Paul Rietzl sat down in the feature match arena for the semifinals of Pro Tour Paris and the 15th round of Grand Prix Paris. Yes, in a *Magic* first, Rietzl would be playing in both a Pro Tour and a Grand Prix match at the same time.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_rietzl.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl battles for Pro Tour glory and Grand Prix success ... at the same time.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/01/1c/011c62a6a90fc84df8c1b794d3ed526078478b68fca954999c8182ea8fe7254f.jpg"></div>&#10;&#10;			<div><i>Paul Rietzl battles for Pro Tour glory and Grand Prix success ... at the same time.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Vincent Lemoine took a mulligan on his opening hand. He had finished top of the Swiss with his Boros deck, and as such was on the play for the first game, which would be a huge advantage in this aggro mirror. Whether it would make up for starting on six cards we would soon see.
 
@@ -94,7 +94,7 @@ Paul got stuck in for 8, keeping one fetch land up. He cast a [Stoneforge Mystic
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_lemoine2.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine of Belgium faces an opponent whose mind may not be entirely on this match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/41/b0/41b0f21799265c115c126132f7cff85626e9f10e241506e61f4c8a31c1d83a91.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine of Belgium faces an opponent whose mind may not be entirely on this match.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -106,7 +106,7 @@ Grand Prix Round 15
 
 At this point, Paul's Grand Prix match started while the other semifinal ran for the webcast cameras. Rietzl's opponent, Herve Gazard-Maurel of France, sat down for their match in the second draft of Grand Prix Paris. Gazard-Maurel won the roll and chose to play, and was quickly shuffling back his first seven in a mulligan. In his haste to get things going, Gazard-Maurel accidentally drew seven cards, and was forced into a mulligan to five.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_gazard-maurel.jpg"></div>&#10;&#10;			<div><i>Herve Gazard-Maurel starts of a rather unusual Grand Prix feature match with a frustrating mulligan.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/fb/4f/fb4ffe767ccf8dbacb6e4c881317258eb785a254c6839cf3f04165e4ea100879.jpg"></div>&#10;&#10;			<div><i>Herve Gazard-Maurel starts of a rather unusual Grand Prix feature match with a frustrating mulligan.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 With just one land in hand, a [Mountain](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain), there was not much action from the Frenchman, who by turn four only had a single land and a [Vector Asp](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp). Rietzl, in the same space of time had [Mortarpod](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) and [Tangle Mantis](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Mantis). A [Blisterstick Shaman](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blisterstick+Shaman) shot down the 1/1, and Rietzl followed up with [Clone Shell](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone+Shell). It was not long before Gazard-Maurel was scooping up his cards, having only played two [Mountain](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s and a [Vector Asp](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) the entire game.
 
@@ -118,7 +118,7 @@ Gazard-Maurel was aggressive with his play, getting stuck into the red zone, and
 
 Rietzl cast a [Mortarpod](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod), and used it to off [Vector Asp](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vector+Asp) before equipping it to his [Blight Mamba](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight+Mamba). The [Mortarpod](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod) was [Shatter](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)ed midcombat by Gazard-Maurel, but Rietzl still held off much of the Frenchman's attack, and when he followed up with first [Melira's Keepers](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%27s+Keepers) and then [Koth of the Hammer](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Koth+of+the+Hammer), the Frenchman smiled. His quick start looked like it could have trouble keeping pace with the mythic rare. Rietzl sent a [Mountain](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) in, and passed back to Gazard-Maurel, who had nothing.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_rietzl.jpg"></div>&#10;&#10;			<div><i>With today's power play, Rietzl has established himself as the consummate gamer.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/01/1c/011c62a6a90fc84df8c1b794d3ed526078478b68fca954999c8182ea8fe7254f.jpg"></div>&#10;&#10;			<div><i>With today's power play, Rietzl has established himself as the consummate gamer.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 For his next trick, Rietzl cast [Bellowing Tanglewurm](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Tanglewurm) to let his [Melira's Keepers](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%27s+Keepers) attack unmolested. He attacked Gazard-Maurel down to 12, and the following turn went ultimate with Koth. This was more than enough to end things.
 
@@ -148,7 +148,7 @@ Paul Rietzl 1, Vincent Lemoine 1
 
 Both players had hands chock full of lands, and went down to six cards for the third game. This would be the first game of the entire Top 8 where Rietzl would be on the play, his winning streak in games of Pro Tour Top 8s (that started in the quarterfinals in Amsterdam) now ended. Had the spell been shattered? He took a second mulligan, and then a third. The last high-profile game won on four cards was his friend Gabriel Nassif in the semifinals of Worlds in New York. That had been one of the most dramatic games ever played. Could he match it?
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_crowd.jpg"></div>&#10;&#10;			<div><i>A sizeable crowd gathers to watch the semifinals unfold.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6f/bb/6fbba5b73fff6a88241c667a5f521ae6504437da20487f2bd843a9ef6f268f54.jpg"></div>&#10;&#10;			<div><i>A sizeable crowd gathers to watch the semifinals unfold.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 On four cards, he led with a [Mountain](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain). There was no one-drop from Lemoine, and indeed nothing on two, as Lemoine was the one without red mana this game. Rietzl cast a [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), immediately giving him a more respectably sized hand. Lemoine played a [Scalding Tarn](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Tarn), and for the third straight turn passed without a play. He finally blinked when [Squadron Hawk](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) number two came down. Now he could extract full value from an [Arc Trail](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Trail), killing both creatures, which was sort of a 2 for one, but for the fact that he knew there were 2 more coming.
 
@@ -182,7 +182,7 @@ Now up to three lands, Reitzl's hand was very much live, with a [Cunning Sparkma
 
 A second [Cunning Sparkmage](https://web.archive.org/web/20110213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Sparkmage) came from Reitzl, along with a fetch land to power up Rietzl's cats. This was enough to elicit a scoop from Lemoine. This match would go to a fifth game.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_cheers.jpg"></div>&#10;&#10;			<div><i>Corey Baumeister and friends cheer on the action.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/77/23/772371babe098d07c696fdf3880ae0d959999d7e89c63d8f992adc7ba1cf468a.jpg"></div>&#10;&#10;			<div><i>Corey Baumeister and friends cheer on the action.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Paul Rietzl 2, Vincent Lemoine 2
 
@@ -202,7 +202,7 @@ Reitzl had the first play of the game, in [Steppe Lynx](https://web.archive.org/
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/gppar11/sf2_lemoine2.jpg"></div>&#10;&#10;			<div><i>Lemoine works to squeeze out a victory.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/41/b0/41b0f21799265c115c126132f7cff85626e9f10e241506e61f4c8a31c1d83a91.jpg"></div>&#10;&#10;			<div><i>Lemoine works to squeeze out a victory.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

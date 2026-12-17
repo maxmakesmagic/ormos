@@ -87,7 +87,7 @@ render_recovery:
   - Vulshok Berserker
   occurrences: 48
 ---
-![](https://www.wizards.com/sideboard/images/canat04/fm5_1.jpg) Milton's Boyd Hardie is probably best known as "that guy who took his shirt off". Two years ago in this very venue, Hardie won a make-or-break match to put him in the Top 8, and in celebration bared his ample carriage. All photographic evidence was destroyed. Today he's at 2-2 and staring down Gab Tsang, once one of Canada's best, who now wears a goatee, possibly because he is evil. Hardie is with a five-color special loaded with goodies (two Bringers!), and Tsang is a more traditional green-black.
+![](https://i.ormos.uk/19/2d/192dd0c9affa406ecc81c81d2e64cbb9127333a3bf5208a6f2a4154a206123c0.jpg) Milton's Boyd Hardie is probably best known as "that guy who took his shirt off". Two years ago in this very venue, Hardie won a make-or-break match to put him in the Top 8, and in celebration bared his ample carriage. All photographic evidence was destroyed. Today he's at 2-2 and staring down Gab Tsang, once one of Canada's best, who now wears a goatee, possibly because he is evil. Hardie is with a five-color special loaded with goodies (two Bringers!), and Tsang is a more traditional green-black.
 
 Hardie kicked off with Skullclamp and then Thermal Navigator, which Tsang wasted no time in dispatching with Echoing Decay. Tsang started to hit with Clockwork Condor. Hardie busted out Auriok Salvagers. Tsang made a 2/2 Suntouched Myr and noticed a suspicious pile of gold coins on the table.
 
@@ -125,7 +125,7 @@ Hardie led with Tel-Jilad Chosen but was outclassed by Blind Creeper. He let his
 
 Tsang swung in with the Creeper again and traded with the Soldier Replica. Hardie knocked for a Bringer off the top, but was denied. He put down Aether Spellbomb, took three, and watched Tsang play the Big Monitor. Hardie sent off his Spellbomb and got a Vulshok Berserker into play. Tsang Bashed and did nothing.
 
-![](https://www.wizards.com/sideboard/images/canat04/fm5_2.jpg)
+![](https://i.ormos.uk/e8/a4/e8a4bdc26fa0f7dd39dca939d8e9de15ebbd847d823d19eb4b17742fa92d530b.jpg)
 
 Finally Hardie's deck did him a favor. Bringer of the Black dawn came into play on his side. Tsang continued to swing, showing that he had Echoing Courage in hand. Hardie took it. He tutored up Clearwater Goblet and played it for four. His Berserker soaked up the next monitor hit. He was down to just six.
 

@@ -70,7 +70,7 @@ render_recovery: []
 ---
 ### Jörg Unfried / ponza
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_unfried.jpg)
+![](https://i.ormos.uk/7d/f8/7df88b3aae43ac8d8255a9c4cfcea1be40756577b465267922bdffff88545a10.jpg)
 
 Season 1 winner  
  Masters Edition IV Sealed
@@ -141,7 +141,7 @@ Season 2 winner
 
 ### Florian Pils / flying man
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_pils.jpg)
+![](https://i.ormos.uk/ac/47/ac47bf5952bb7d8a70dfed7706dd8e72b268fcc3829e0a4845a98c9ab0c02b2c.jpg)
 
 Season 3 winner  
  SOM Block Sealed
@@ -212,7 +212,7 @@ Season 4 winner
 
 ### Yuki Yoshioka / yoshidora
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_yoshioka.jpg)
+![](https://i.ormos.uk/cb/ab/cbabb3580a79e82f26791b51eb4b96d8dc40944bc206fd55eb005127b41e984f.jpg)
 
 Season 5 winner  
  Urza's Block Sealed
@@ -244,7 +244,7 @@ Season 5 winner
 
 ### David Caplan / Goobafish
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_caplan.jpg)
+![](https://i.ormos.uk/0f/ab/0fabaed3dadd5c2343621a4e3ea298866f017b7c5e9ea4ddce4af081a7241aff.jpg)
 
 Season 6 winner  
 *Scars of Mirrodin* Block Sealed
@@ -281,7 +281,7 @@ Season 6 winner
 
 ### Ricky Sidher / \_\_SipItHolla
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_sidher.jpg)
+![](https://i.ormos.uk/63/bc/63bc8f82d06f8324a88183ca3ca21663e94c3f51569bba95e46fb3b277becf23.jpg)
 
 Season 7 winner  
 *Scars of Mirrodin* Block Constructed
@@ -318,7 +318,7 @@ Season 7 winner
 
 ### Thoralf Severin /Toffel
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_severin.jpg)
+![](https://i.ormos.uk/d7/39/d739d17584e78bc0f3f4c953e0faaed50837f03f13daa84237f6e4e5157716a0.jpg)
 
 Season 8 winner  
  Legacy
@@ -354,7 +354,7 @@ Season 8 winner
 
 ### Benny Soewanda / HeavenX
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_soewanda.jpg)
+![](https://i.ormos.uk/a9/3b/a93b87f4d706b4798d3ce9cabc05336842689004684d02aa172bccf72706e81d.jpg)
 
 Season 9 winner  
 *Magic* 2012 Sealed
@@ -391,7 +391,7 @@ Season 9 winner
 
 ### Andrew Cuneo / Gainsay
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_cuneo.jpg)
+![](https://i.ormos.uk/2f/26/2f2668ddab1cf27781a19c011b8bd496fe60989cbbf6b499013fd9f805175248.jpg)
 
 Season 10 winner  
  Standard
@@ -424,7 +424,7 @@ Season 10 winner
 
 ### Reid Duke / reiderrabbit
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/mocs_duke.jpg)
+![](https://i.ormos.uk/02/25/02256ac98ed368ac66db7e2f4f6587667f1549f6102c168a1aa66e01b0bc1147.jpg)
 
 Player of the Year  
  Standard

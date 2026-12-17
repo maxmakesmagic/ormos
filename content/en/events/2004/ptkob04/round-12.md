@@ -73,7 +73,7 @@ render_recovery:
   - Detonate
   occurrences: 34
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r12fm1_1.jpg) As soon as I sat down, Dirk mentioned that Ikeda was his eighth red opponent, and that he had only played against Affinity once.
+![](https://i.ormos.uk/ef/14/ef149eca8bd675a25767d84a930f14c971262d1eb9ac0ec16e0e45c34f015b01.jpg) As soon as I sat down, Dirk mentioned that Ikeda was his eighth red opponent, and that he had only played against Affinity once.
 
 "That's my good matchup, in case you were wondering."
 

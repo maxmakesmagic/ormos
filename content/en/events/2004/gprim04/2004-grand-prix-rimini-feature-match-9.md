@@ -75,7 +75,7 @@ render_recovery:
   - Pulse of the Grid
   occurrences: 46
 ---
-![](http://www.wizards.com/sideboard/images/gprim04/fm4_1.jpg) Matteo Di Tomaso is a former national champion from a couple of years back. Stephano Fiori was one of the trio of Italian players that reached the quarter-finals at Pro Tour Kobe earlier this year. This time Fiori is running blue-green control over big red while his opponent has Tooth and Nail with a red splash.
+![](https://i.ormos.uk/d7/2c/d72ca010faf6cd8bc940813352a6a8ee0b2db57456feda7183e5c18785dcb0fa.jpg) Matteo Di Tomaso is a former national champion from a couple of years back. Stephano Fiori was one of the trio of Italian players that reached the quarter-finals at Pro Tour Kobe earlier this year. This time Fiori is running blue-green control over big red while his opponent has Tooth and Nail with a red splash.
 
 Di Tomaso went first and got to watch as Fiori shipped his cards back, again and again. Fiori elected to stick with four and was looking none too healthy. Di Tomaso tipped off he was playing Tooth and Nail as he opened with a Cloudpost and used subsequent Sylvan Scryings to fetch two more from his deck. Fiori had managed to find land with his four card land, but he also had a Viridian Shaman that looked like nothing more than a Grey Ogre in this matchup.
 
@@ -93,7 +93,7 @@ Di Tomaso used Sylvan Scrying to fetch a third Cloudpost and then bust out a Min
 
 The slaver went off giving Di Tomaso a Karstoderm, Echoing Truth, Eternal Witness and Last Word with which to sabotage Fiori. It got very gruesome for Fiori as he was forced to first cast the Karstoderm and then counter it with his Last Word. Then his Karstoderm in play went on a suicide mission into the red zone. Di Tomaso blocked it with a Duplicant and Witness and then forced Fiori to save his Witness with an Echoing Truth.
 
-![](http://www.wizards.com/sideboard/images/gprim04/fm4_2.jpg)
+![](https://i.ormos.uk/c7/32/c7321ab92610f6fe7613c9c3efa850a7a1c240178aa1dd2ed6eaeb6a6ea216bc.jpg)
 
 A pretty bad turn, but worse was to come. Back in his turn Di Tomaso THEN fetched back the Mindslaver with his Witness and stole Fiori's next turn as well. Effectively he could repeat this for as long as he liked by using Fiori's turn to fetch the Echoing Truth back with the Witness in his hand. The Echoing Truth could then return all Witnesses to owner's hands. This would allow Di Tomaso to use the Witness in his hand to get back the Mindslaver and take over Fiori's next turn. Then he could make Fiori cast his Witness to fetch back Echoing Truth and return all Witnesses to owner's hands. Then in his turn he could recast his Witness and fetch back the Mindslaver…
 

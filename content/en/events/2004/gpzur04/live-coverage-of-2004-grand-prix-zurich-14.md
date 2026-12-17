@@ -76,7 +76,7 @@ render_recovery:
   - Duplicant
   occurrences: 29
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm2_1.jpg) The byes are over. The Pro Tour big names finally get to shuffle up their decks. To start things off the always silent Mattias against the always loud Andre Mueller.
+![](https://i.ormos.uk/b5/a1/b5a1f19c8bf28478c80633ce1db333876bd5a9beffef19c885e80a6db4b96734.jpg) The byes are over. The Pro Tour big names finally get to shuffle up their decks. To start things off the always silent Mattias against the always loud Andre Mueller.
 
 ### Game 1
 
@@ -116,7 +116,7 @@ The German was slowly regaining control of the table, and played a second Ingot.
 
 Mueller sent his artifact-turned-creature crew in... sneaking three damage past the Trolls. His opponent stared at the table nervously and fired a Tooth and Nail.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm2_2.jpg)
+![](https://i.ormos.uk/83/b1/83b1dd9db85d623a053e67816218b96c7897b9d74a00ec93ccf94461563d5c79.jpg)
 
 The German thought about it... and allowed it with a smile. Out came Duplicant and Eternal Witness. The Duplicant took out a Darksteel Ingot, dying in the process, to Mattias' surprise.
 

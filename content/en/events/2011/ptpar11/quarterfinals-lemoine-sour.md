@@ -82,7 +82,7 @@ Though neither Japan’s Shinatro Ishimura or Belgium’s Vincent Lemoine have s
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf3_lemoine.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine of Belgium.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e8/4d/e84d0da85f1037bfc8d6a318fe29fce66c77e81ab8c465702b8b2e646211b333.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine of Belgium.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -112,7 +112,7 @@ The first counterspell did its job, stopping the second [Squadron Hawk](https://
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf3_ishimura2.jpg"></div>&#10;&#10;			<div><i>Shintaro Ishimura of Japan.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/a1/68/a168a3431c69bc3ba2b262a904fa0b1d8ca5d432d5c1a4ebe6c98c1e3029a55d.jpg"></div>&#10;&#10;			<div><i>Shintaro Ishimura of Japan.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -134,7 +134,7 @@ The Bomb sat at two, looming. The Crusader double-struck Lemoine down to 13. [St
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf3_lemoine2.jpg"></div>&#10;&#10;			<div><i>Wait ... What?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f6/1e/f61e34d56fd100577e2dbf777c9e5d9d6cd612c41abef5ba6fa75e263dc40510.jpg"></div>&#10;&#10;			<div><i>Wait ... What?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -160,7 +160,7 @@ While searching for Hawk buddies, Lemoine said, “It’s like I never mulligane
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf3_ishimura.jpg"></div>&#10;&#10;			<div><i>Ishimura makes sure he’s got things straight.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6c/36/6c362f22eb029ed818cca074cb8b890b6419da9db1b184143fd275e221d4fc0b.jpg"></div>&#10;&#10;			<div><i>Ishimura makes sure he’s got things straight.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -182,7 +182,7 @@ Ishimura kept a great-looking hand on the draw with only one problem—there was
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/ptpar11/qf3_lemoine3.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine fights to the bitter end.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/46/7f/467fed7e4b6985aff3ccd4af2a3942e5f3bbbeeb746d6fd504799f1c62e7df7c.jpg"></div>&#10;&#10;			<div><i>Vincent Lemoine fights to the bitter end.</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

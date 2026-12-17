@@ -60,7 +60,7 @@ Before the first game, Maki played Jan-Ken-Po (Rock-Paper-Scissors) against the 
 
 This happened twice, so we have two sets of fifteen questions created by Rich Hagon. Enjoy! And remember, they get harder as you go along.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/maki_gameshow.jpg)  
+![](https://i.ormos.uk/0e/af/0eaf0d77ac4aafc10808c9d7e41bb51a365dd1b147260b0ed6abba632dcd34dd.jpg)  
 *Koichiro Maki runs the Magic Game Show*
 
 ### Round One

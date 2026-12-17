@@ -78,7 +78,7 @@ render_recovery:
 ---
 Those were the words of Dave Williams after the match, who was in good spirits Friday. This is as it should be; given all of his exploits in this and other games; he has earned himself the right to kick back and have some fun.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm6_williamspacifico.jpg"></div><div><i>Williams and Pacifico faced with elimination on the line.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/dc/f9/dcf96f81c42b8f48859084e50bf6024739e7f2d994a57afb32d13d3316814941.jpg"></div><div><i>Williams and Pacifico faced with elimination on the line.</i></div></td></tr></tbody></table>
 
 Andrew Pacifico also had a good outlook. I may have covered consummate professionals in [Round 3](/en/events/2005/ptla05/round-3-silence-marks-the-match), but this is my kind of **Magic**: Everyone cracking jokes, smiling, chatting about previous rounds. At the end of day, we have to remember that we're here getting paid to play a game and we forget it at our own peril. 
 
@@ -100,7 +100,7 @@ Williams 1, Pacifico 0
 
 During shuffling Dave took the opportunity to get an update on **Magic**'s latest and oldest formats as I gave him and Pacifico the rundown on Legacy and Vintage. Other information would not come to him as cheap: After Pacifico played a first-turn Sparksmith off a Chrome Mox, Dave used a fetch land to get an Overgrown Tomb to cast Duress, only to find a Goblin Matron and Goblin Piledriver but no spells he could take away. As he said, he just wanted to know what was up. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm6_pacifico.jpg"></div><div><i>Pacifico's Goblins turned the tide in Game 2.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/8d/54/8d54af73612c3b3fc737886666edfa5f1db681e4ad5b99ba3187d9fa803d7b2e.jpg"></div><div><i>Pacifico's Goblins turned the tide in Game 2.</i></div></td></tr></tbody></table>
 
 A second-turn Gerrard's Verdict out of the sideboard emptied Pacifico's hand, leaving behind the Sparksmith and Piledriver. Watchwolf contained the ground while Pithing Needle stopped Sparksmith from clearing a path and Vindicate contained Goblin Warchief. Another Vindicate stopped a topdecked second Piledriver, despite Pacifico's protests that it has Protection from Blue. Which it does. 
 
@@ -118,7 +118,7 @@ Williams 1, Pacifico 1
 
 Williams opened the game at seventeen in order to get a first-turn Kird Ape and red mana - you can get your color, but that doesn't mean it is cheap. Pacifico paid just one life for his Mountain and Skirk Prospector, after which Williams played the Forest to enlarge his Kird Ape and slapped down an Umezawa's Jitte. It seemed that in such creature matchups, this is a rather good artifact to have on your side. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptla05/fm6_williams.jpg"></div><div><i>Williams' Jitte made life difficult for Pacifico.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/1a/cf/1acfc0adef29a0b8af0cd6cad59a1302d20351cbde16391e903c3ef404c337d4.jpg"></div><div><i>Williams' Jitte made life difficult for Pacifico.</i></div></td></tr></tbody></table>
 
 "Oh, there's a Jitte?" joked an overlooking Rudd Warmenhoven.
 

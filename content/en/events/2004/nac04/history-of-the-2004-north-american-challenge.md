@@ -45,7 +45,7 @@ archive_source:
   sha256: d303ff1e7f4962dfd7623079b4746111d732991961c697f586a76d242ed442e0
 render_recovery: []
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/nac04/aawardwinner.jpg"><br><i>Tom Shea presents the trophy to the 2004 North American Challenge winner, Paul Rietzl</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/67/a467c1eaf36172c042c08d07da8e35786ae52972744bb88aad979e3c2bffa64e.jpg"><br><i>Tom Shea presents the trophy to the 2004 North American Challenge winner, Paul Rietzl</i></td></tr></tbody></table>
 
 Three years ago while visiting a local distributor I, Tom Shea, met with area store owners: Michelle Cove/Andrew Stokinger (Academy Games). The three of us were brainstorming about running a big money tournament that summer. I went back to my store, brainstormed for a week and came up with the New England Challenge.
 

@@ -319,7 +319,7 @@ render_recovery:
 
 In the all-German side of the semifinal bracket, Aaron Brackmann faced off against Christian Huttenberger in order to determine who will be facing a Japanese drafter in the finals.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/sf2_huttenberger.jpg"><br><i>Christian Huttenberger was in the semifinals of his first Pro Tour.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/36/44/36443404e96149fe741c035abe6cc8587662be689ed8a33ad1e64152641d6744.jpg"><br><i>Christian Huttenberger was in the semifinals of his first Pro Tour.</i></td></tr></tbody></table>
 
 ### Game 1
 
@@ -343,7 +343,7 @@ Christian played a Scatter the Seeds at the end of turn in order to get up to fi
 
 Christian chose to play first, and each player kept for Game 2. The first threat of the game came from Christian in the form of Freewind Equenaut, which was met with one of the three Silhana Starfletchers in Brackmann's deck. The Equenaut would not be getting in just yet.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/sf2_brackmann.jpg"><br><i>Brackmann had reason to smile after taking an early lead.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/da/8f/da8f26814db1fda9804bf697c88f23c4f0b5d608a31fd644af1a7271a8c50dd1.jpg"><br><i>Brackmann had reason to smile after taking an early lead.</i></td></tr></tbody></table>
 
 Christian followed up with a Stinkweed Imp and passed to Aaron, who had to use his Starfletcher to help power out a Bramble Elemental. He took a flying attack from the Equenaut, before Steamcore Weird shot Stinkweed Imp out of the sky, and allowed for an uncontested attack. Christian dredged it back and played it, only to have it hit by a Seal of Fire, allowing for more beatings.
 

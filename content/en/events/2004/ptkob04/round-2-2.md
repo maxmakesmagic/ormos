@@ -71,7 +71,7 @@ render_recovery:
   - Promise of Power
   occurrences: 14
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r2fm2_1.jpg) Tuomo Niemenan wore the expression of a man who couldn't help but feel he was making a mistake. He was shuffling up a mono-black Death Cloud deck, but it seemed like his heart wasn't in it. His opponent, Ben Stark, was his usual bundle of nervous energy. He was playing Affinity.
+![](https://i.ormos.uk/a5/5c/a55cfe4de07e8cbaeaa1951e8c50b29a26e32ddc72621a735fceaf888a82dff0.jpg) Tuomo Niemenan wore the expression of a man who couldn't help but feel he was making a mistake. He was shuffling up a mono-black Death Cloud deck, but it seemed like his heart wasn't in it. His opponent, Ben Stark, was his usual bundle of nervous energy. He was playing Affinity.
 
 Stark won the roll and led with Vault of Whispers and Ornithopter. He answered Niemenan's swamp with a Seat of the Synod, Arcbound Ravager and Frogmite. Niemenan made another swamp and a Talisman. Stark had barely begun. He untapped, played Glimmervoid, Skullclamp, then a one-mana Enforcer and a free one. He Clamped up his Ornithopter and ate it for cards, then swung in for five after eating a land.
 
@@ -83,7 +83,7 @@ Niemenan dropped Barter in Blood. Stark was left with his two Enforcers, one 7/7
 
 Stark 1 - Niemenan 0
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r2fm2_2.jpg)
+![](https://i.ormos.uk/16/d7/16d75458be4458c021bdc8e69cac26fe3ef1ac39babb944a6ec9e34ddded77ef.jpg)
 
 Niemenan had the advantage of going first in the second game, but Stark was ready to stunt his growth with Oxidize on a Talisman. Then the usual Affinity explosiveness showed itself, this time with Disciple of the Vault. Niemenan's Promise of Power made him a 4/4 flier, but again Stark had the Arcbound Ravager to take the game immediately.
 

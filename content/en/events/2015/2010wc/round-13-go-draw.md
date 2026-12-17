@@ -67,12 +67,12 @@ Coming into the first round of individual competition on Saturday, both Paulo Vi
 
 Damo da Rosa rolled well to start the game, but Wafo-Tapa trumped his 10 with an 11, and rushed a main phase [Esper Charm](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Charm) through while only one of Damo da Rosa’s lands were untapped. Five-Color Control decks being notably mana hungry, keeping up a continuous flow of extra card is important to the deck, and especially important in the mirror.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r13_damodarosa_wafo-tapa.jpg)  
+![](https://i.ormos.uk/e3/e2/e3e27d546756abd7661c55bfb01e2f07c83e7c435b068155523c212a463e9248.jpg)  
 *Guillaume Wafo-Tapa and Paulo Vitor Damo da Rosa settle in for a well-spectated control-on-control match-up.*
 
 A few turns later, Wafo-Tapa landed a [Jace, the Mind Sculptor](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor), after baiting Damo da Rosa with a [Cryptic Command](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) during his end of turn step. The players traded Jaces for a few turns, but Wafo-Tapa had drawn three of them to Damo da Rosa’s two, and after checking the top of his deck once, to take the planeswalker out of [Lightning Bolt](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) range, he [Brainstorm](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)ed repeatedly, until Damo da Rosa was but a speck of dust in his rear view mirror. From there, he began fatesealing Damo da Rosa to ensure he wasn’t going to find a way back into the game.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r13_wafo-tapa.jpg)  
+![](https://i.ormos.uk/ea/b6/eab6d356e6f4252158939466cc40a70aacab3e85532b9a658d0a048ab5d65a99.jpg)  
 *Wafo-Tapa’s name has become synonymous with control.*
 
 As Jace neared his Ultimate, Damo da Rosa finally summoned a [Wurmcoil Engine](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wurmcoil+Engine), and after a [Volcanic Fallout](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Fallout) during Wafo-Tapa’s upkeep, and another later in his turn, the board was suddenly clear of the many copies of [Wall of Omens](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) that had congregated around the middle of the table. The Engine dropped Jace to 5 loyalty, but Jace simply bounced it during Wafo-Tapa’s turn, who followed it up with a [Cruel Ultimatum](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Ultimatum) with [Cryptic Command](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) back up, to clear out Damo da Rosa’s hand. Wafo-Tapa then summoned a [Sunblast Angel](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunblast+Angel) and started attacking. A few turns later, they were done with Game 1 ....
@@ -81,7 +81,7 @@ Wafo-Tapa 1, Damo da Rosa 0
 
 ...Which had taken nearly 28 of the 50 minutes allocated to a round, and as they sideboarded, Damo da Rosa set a timer on his trademarked trusty timepiece with a frown.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/r13_damodarosa.jpg)  
+![](https://i.ormos.uk/a4/35/a435999b7c4c4f6e744cc9fb12268a40fa446fe38170f8cb4d4aae27aaebd805.jpg)  
 *Paulo Vitor keeps an eye on the clock.*
 
 **Game 2**

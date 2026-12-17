@@ -68,7 +68,7 @@ archive_source:
   sha256: d2d424c8a936a32c2a48a7de2c8634022973c36ac093e3004ba62f2da8bbe221
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tflegacy)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tflegacy)
 
   
 [Fujimoto Tomoya  
@@ -83,7 +83,7 @@ Makihito Mihara
 Sveinung Bjørnerud  
 (NOR) 
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfstandard)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfstandard)
 
   
 [Ryuichiro Ishida  
@@ -98,7 +98,7 @@ To those who have followed *Magic* for some time, Makihito Mihara needs no intro
 
 His opponent, Sveinung Bj?rnerud is no stranger to the Pro Tour, having moneyed in Nagoya and made a Grand Prix Top 8. He had opted for the consistency of a Naya-colored Zoo deck that eschewed the blue and [Tribal Flames](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Flames) package others had played for a better mana base and the [Punishing Fire](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) combo.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/team_mahara_bjornerud.jpg)
+![](https://i.ormos.uk/76/83/7683e57429eb7a0464a1031356a4300a04ef89d4ed04c8b0a9b368fb5bd9ed82.jpg)
 
 *Both decks had their respective game plans, but they could also be a little more "punishing" if they wanted to be.* 
 
@@ -150,7 +150,7 @@ Bjørnerud sacrificed a [Knight of the Reliquary](https://web.archive.org/web/20
 
 But there's a reason Mihara has been able to stay at the top of the international scene for so long. He used a [Relic of Progenitus](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+of+Progenitus) to permanently exile one of Bjørnerud's [Punishing Fire](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire)s and started to pull ahead, only to fall behind again when his opponent plucked a second [Grove of the Burnwillows](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grove+of+the+Burnwillows) from the top of his deck.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/team_bjornerud.jpg)
+![](https://i.ormos.uk/b2/f5/b2f582a4474ee7b7dc8f2abe4b216699da8c82f415faadeaa60629bc3e9026fe.jpg)
 
 *Who's up for a fiery game of tennis?* 
 
@@ -166,7 +166,7 @@ Mihara played [Deceiver Exarch](https://web.archive.org/web/20111119000000/https
 
 The two continued to trade tiny [Punishing Fire](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) jabs until Mihara drew his second [Spellskite](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellskite) and played out both. [Ancient Grudge](https://web.archive.org/web/20111119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Grudge) killed one, but the other one was able to keep Mihara alive, barely, at three life for at least one turn. Any more and he'd likely lose.
 
-![](http://archive.wizards.com/mtg/images/daily/events/worlds11/team_mahara.jpg)
+![](https://i.ormos.uk/02/59/02596f42de177f7f7e5ec7d65fa895820690053e3776edb507ce86dbb47f50c0.jpg)
 
 *Makihito Mihara didn't start the fire, but he certainly finished with it.* 
 

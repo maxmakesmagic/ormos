@@ -68,7 +68,7 @@ Standard: Tomek Pedrakowski (Valakut Ramp) vs. Ian Wood (Eldrazi Green) 
  Extended: Piotr Andrys (Elves) vs. Jeremy Neeman (Pyromancer Ascension)   
  Legacy: Mikolaj Wyspianski (Zoo) vs. Adam Witton (Legacy)
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_australia_poland.jpg)  
+![](https://i.ormos.uk/5b/e1/5be107432e30c222f9fbf174a3d2bea366ec0d2a9b5f41e2d13fac8214ac18ee.jpg)  
 *Team Australia vs. Team Poland in the team feature match area.*
 
 All three matches took place simultaneously, but we're going to describe them in a way that is hopefully more dramatically pleasing.
@@ -77,7 +77,7 @@ All three matches took place simultaneously, but we're going to describe them in
 
 Wyspianski came roaring out of the gate with a [Wild Nacatl](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl), while Witton was committed to a more long-term strategy, basing his hopes on a pair of [Æther Vial](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Vial)s and a pair of [Silvergill Adept](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept)s. He added a [Coralhelm Commander](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coralhelm+Commander), and even got a couple of level counters on it before Wyspianski killed it with a [Lightning Bolt](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and improved his army to the tune of one [Steppe Lynx](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx).
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_witton.jpg)  
+![](https://i.ormos.uk/40/4b/404bf0e3bd6d3c58ffe5e4b67c2a46d2f2189484a4a0d177ced58d719b754868.jpg)  
 *Adam Witton brings Merfolk to the Legacy table.*
 
 The two players traded attacks until each of them was at 6 life. Wyspianski waited until Witton had only one untapped [Silvergill Adept](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) as a blocker, then used [Path to Exile](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to get it out of the way. The [Wild Nacatl](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl) attacked, and a [Lightning Helix](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) finished the job.
@@ -86,7 +86,7 @@ Wyspianski (Poland) 1, Witton (Australia) 0
 
 In the second game of their match, Witton declared an [Engineered Plague](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Plague) on Cats. This was bad news for Wyspianski's [Steppe Lynx](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx), although the [Wild Nacatl](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)s were able to survive. It was also bad news for Witton's own [Mutavault](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutavault), which was doomed if it ever took on the form of a creature.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_wyspianski.jpg)  
+![](https://i.ormos.uk/7f/26/7f26806d772f1e9ad88ed8ee8a608bb21f409265b7d7303316683d1e053cf568.jpg)  
 *Mikolaj Wyspianski, piloting Zoo.*
 
 Wyspianski tried to add a [Grim Lavamancer](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer) to his recruits, but Witton was willing to lose a [Lord of Atlantis](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) in order to [Force of Will](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) it. Wyspianski hit a living [Lord of Atlantis](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) with [Chain Lightning](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning), and had enough [Lightning Bolt](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s in hand to finish the job.
@@ -102,7 +102,7 @@ Wood (Australia) 1, Pedrakowski (Poland) 0
 
 In their second game, Wood started slower, with a Forest and an [Arbor Elf](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf). Pedrakowski had already played a [Raging Ravine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine), and on his second turn, he killed the [Arbor Elf](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf) with a [Lightning Bolt](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and added a [Valakut, the Molten Pinnacle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle). After that, he ignored Wood's development (Khalni Garden, [Arbor Elf](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf)) in favor of playing a Forest, then promptly sacrificing it to [Harrow](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow) for a Forest and a Mountain.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_pedrakowski.jpg)  
+![](https://i.ormos.uk/70/dd/70ddfd527f18a702dcd5dbfbdf3f9b3abf7b27d711fc68bc6facef8894689225.jpg)  
 *Tomek Pedrakowski: green sleeves, green vest, and a classic (red-)green archetype in Valakut Ramp.*
 
 But when Wood cast a [Vengevine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine), Pedrakowski had to start paying attention to the other side of the board again. At 11 life, he had a Forest, a Mountain, a [Raging Ravine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine), and two [Valakut, the Molten Pinnacle](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle)s against a [Nest Invader](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nest+Invader), two Plant tokens, an [Arbor Elf](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf), and a [Vengevine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine). But was he worried? Well, maybe. But the point is that he didn't panic. He just played a [Primeval Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) for a couple of Mountains. And on his next turn, he added an [Avenger of Zendikar](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) and his third Valakut. Rather than doing all the math, Wood conceded, and they were on to their third game.
@@ -111,7 +111,7 @@ Wood (Australia) 1, Pedrakowski (Poland) 1
 
 In their third game, Wood had a [Lotus Cobra](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), a [Llanowar Elves](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), a [Vengevine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) and [Garruk Wildspeaker](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Wildspeaker) out when Pedrakowski dropped an [Inferno Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) on the table, killing the snake, the elf, and severely impeding Garruk's plans. Wood wasn't intimidated by the 6/6 monster and calmly cast [Eldrazi Monument](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Monument), raising his [Vengevine](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine) to Status: Awesome. He attacked Pedrakowski down to 1, then made a Beast with Garruk.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_wood.jpg)  
+![](https://i.ormos.uk/88/dd/88dde87aebfb8e00d6075f814c38ecd96648d983373125823e88232a7e6c8417.jpg)  
 *Ian Wood plays greener-than-thou with Eldrazi Green.*
 
 Pedrakowski attacked back with the [Inferno Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan), and got rid of the pesky [Eldrazi Monument](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Monument) with [Nature's Claim](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nature%27s+Claim). A turn later, he added [Primeval Titan](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan), and had sewn up the match for Poland.
@@ -123,7 +123,7 @@ Pedrakowski (Poland) 2, Wood (Australia) 1
 
 Andrys won the roll and chose to go first. But he was immediately overruled by his teammate Mikolaj Wyspianski, who told him to draw. Incidentally, Wyspianski went on to play first in his own match, so it probably wasn't based on some sort of all-consuming hatred for playing as opposed to drawing.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_australia_poland.jpg)  
+![](https://i.ormos.uk/5b/e1/5be107432e30c222f9fbf174a3d2bea366ec0d2a9b5f41e2d13fac8214ac18ee.jpg)  
 *With Australia down a match, Jeremy Neeman and Piotr Andrys square off at the far end of a reduced table.*
 
 Neeman started by filtering through a [Manamorphose](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose) before casting [Pyromancer Ascension](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension). The threat of burn was not enough to keep Andrys from flooding the table with Elves: [Nettle Sentinel](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettle+Sentinel), [Elvish Archdruid](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archdruid), [Arbor Elf](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Elf), two [Llanowar Elves](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and [Ezuri, Renegade Leader](https://web.archive.org/web/20101209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ezuri%2C+Renegade+Leader) presented a formidable force indeed, and an alpha strike soon finished the job in the Poles' favor.
@@ -140,7 +140,7 @@ By this point, the match had already been decided in Poland's favor. However, it
 
 Poland 2, Australia 1
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds10/tr2_poland.jpg)  
+![](https://i.ormos.uk/8f/cb/8fcbff620843342e4baf846893de8d562ee80aaa1e90743accc302022ff104d4.jpg)  
 *victorious!*
 
 **AUSTRALIA**

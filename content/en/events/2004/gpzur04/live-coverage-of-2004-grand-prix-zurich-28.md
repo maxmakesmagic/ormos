@@ -82,7 +82,7 @@ render_recovery:
   - Glissa Sunseeker
   occurrences: 55
 ---
-![](http://www.wizards.com/sideboard/images/gpzur04/fm7_1.jpg) They finished very near the top of the standings and this match might be decisive. The classic clash between Affinity.dec and GreenArtifactHate.dec might simply come down to how long Frank spend celebrating his country's football victory last night.
+![](https://i.ormos.uk/e4/9f/e49f022fee858378fb573c9bbe1bf64bf01c5c3152caff381cacddeead13e84b.jpg) They finished very near the top of the standings and this match might be decisive. The classic clash between Affinity.dec and GreenArtifactHate.dec might simply come down to how long Frank spend celebrating his country's football victory last night.
 
 We had a few minutes to walk around the tournament area while Lauriol changed his sleeves.
 
@@ -160,7 +160,7 @@ Sylvain took his time to think out and used Oxidize and Viridian Shaman to blow 
 
 The Dutch rebuilt with Disciple of the Vault, Aether Vial and another Cranial Plating. The Shaman chumped the Atog and Lauriol tapped out to play Glissa Sunseeker.
 
-![](http://www.wizards.com/sideboard/images/gpzur04/fm7_2.jpg)
+![](https://i.ormos.uk/a0/ac/a0ac09cef1af8108788dae074884acf2589749ee4ba00d90de8d2ac18969ef8b.jpg)
 
 Karsten's Nexus grabbed Cranial Plating and smacked Lauriol down to eleven. He wasn't happy about that. He played Eternal Witness and made the right blocks, Karsten couldn't sneak the final damage points in with Glissa killing Disciple of the Vault with first strike damage before icing the double-Plating carrying Nexus.
 

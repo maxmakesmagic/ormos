@@ -73,7 +73,7 @@ render_recovery:
   - Furnace Dragon
   occurrences: 17
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r16fm2_1.jpg) Both of these players are looking a little frazzled. Fifteen rounds of top-level competition will do that to you. Now they've got to play one more with everything on the line. The winner of this match will most likely get to play on Sunday. Jelger Wiegersma of the Netherlands is playing Affinity. His opponent, Norway's Lovre Crnobori, is with Big Red, a deck designed with the death of Affinity in mind.
+![](https://i.ormos.uk/30/13/3013bec62f9b3d4d74cbd5fc6914f54d09112d6ac93b920c73d16753e51c5a8f.jpg) Both of these players are looking a little frazzled. Fifteen rounds of top-level competition will do that to you. Now they've got to play one more with everything on the line. The winner of this match will most likely get to play on Sunday. Jelger Wiegersma of the Netherlands is playing Affinity. His opponent, Norway's Lovre Crnobori, is with Big Red, a deck designed with the death of Affinity in mind.
 
 ### Game 1
 
@@ -87,7 +87,7 @@ Crnobori led with Pyrite Spellbomb and a Talisman opposite a board of Skullclamp
 
 Unfortunately for Crnobori, Wiegersma drew a second Skullclamp. He ate the Retriever, getting back the other Clamp, and then the Worker. The other Worker traded with Jens. Crnobori played another Talisman and could only swing for one with his Blinkmoth Nexus. Electrostatic Bolt kept Wiegersma from drawing cards with his Clamp, but only for a turn. Then Arc-Slogger hit play.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r16fm2_2.jpg)
+![](https://i.ormos.uk/bb/9d/bb9d7ca60233d4a4a588faead0dd972f5f3fd311afb92ba56f41b8fca3336b2a.jpg)
 
 Crnobori had to spend a lot of his library keeping Wiegersma off cards. It was only temporary, as soon Wiegersma was drawing with impunity. He had a Ravager, but didn't like risking it against Crnobori's hand. He dug for a third Disciple. He drew ten cards, then ten more. Still nothing. Crnobori had to get his the hard way, but still no Furnace Dragon to wreck Wiegersma's face. Finally, Wiegersma hit the bottom of his library. The third Disciple was the second-last card. The fourth was the last. He chowed down on ten or so artifacts, and won the match.
 

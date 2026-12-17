@@ -70,7 +70,7 @@ render_recovery: []
 ---
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm2)
 
   
 [Singapore  
@@ -85,7 +85,7 @@ United States
 
  
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm1)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm1)
 
   
 [Scotland  
@@ -97,7 +97,7 @@ This match was more pivotal for the USA than Greece. With a 1–1 finish, USA wa
 
 "We had to ask," smiled Luis Scott-Vargas, who seemed happy with the Greek response and was eager to get the match started.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Grc-USA1.jpg)
+![](https://i.ormos.uk/ec/fd/ecfdb09f838db9eab4579e884a2773a209c169c6f880aff64b96f114460cc47f.jpg)
 
 *The flags of Greece and the United States stand ready to mark their teams in the Team Sealed competition on Day Two.* 
 
@@ -123,7 +123,7 @@ Binek just burst out laughing along with his team, as he cast [Predatory Rampage
 
 Vangelis Pelekanos looked to the team's fourth man, who was just making the "scoop them up" motion. US National Champion Kibler applauded his input.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Grc-USA2.jpg)
+![](https://i.ormos.uk/22/68/2268af4fd6d377911da7c8aa92575eb81f4a2a8539be88236479e09a4b44ffce.jpg)
 
 *Greece and USA deep in concentration, with their coach-players looking on.* 
 
@@ -137,7 +137,7 @@ Kibler 1, Papadatos 1
 
 In Seat A, for the second time in the match, both players took a mulligan. This time, though, it was the Greek player who came powering out of the gates, eventually setting up a situation where, while busily jamming in to the red zone with [Bladetusk Boar](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bladetusk+Boar), he was able to use [Mwonvoli Beast Tracker](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvoli+Beast+Tracker) to find [Elderscale Wurm](https://web.archive.org/web/20120818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elderscale+Wurm). Traditionally a difficult card for mono-green to deal with, this was enough to prompt the scoop from Alex Binek of the USA. Another match would go to a deciding game.
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Grc-USA3.jpg)
+![](https://i.ormos.uk/68/75/68755dadfa7628924da36395f630a90137f964cf1e8353c2a62f02c4d82a8a24.jpg)
 
 *LSV disapproves!* 
 
@@ -151,7 +151,7 @@ One plan from Kibler wasn't working, so he went a different way. Two copies of [
 
 Papadatos 2, Kibler 1
 
-![](http://archive.wizards.com/mtg/images/daily/events/wmc12/Grc-USA4.jpg)
+![](https://i.ormos.uk/c6/9d/c69daab277654dc7dfe2334e976e8a41310ce7cb042edac67e385f2837944451.jpg)
 
 *Greek player Vangelis Pelekanos in his match against USA's Alex Binek.* 
 

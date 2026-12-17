@@ -289,7 +289,7 @@ render_recovery:
 
 With*Saviors* being relatively new to the format, there's been a lot of talk this event about all the players that tested online in countless drafts for hours on end day in and day out. Not Eugene Harvey. When I asked him about his online preparation for this Pro Tour he smiled almost embarrassedly and said that he hadn't done a single draft on **Magic Online** this time around. Instead he'd been getting his practice in person, but hadn't had the time to do as many drafts as he would have liked.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/dr3_eugene_oiso.jpg"><br><i>Eugene Harvey found himself next to Masashi Oiso in Pod 3.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cb/71/cb71512fed41d509a6fbb52ce88a8f354fd31553dfbb8ea5b20b8cd428ef6418.jpg"><br><i>Eugene Harvey found himself next to Masashi Oiso in Pod 3.</i></td></tr></tbody></table>
 
 But even when he's perhaps under prepared, there's always a plan for the one they call the Eugenius. Because he knew he wasn't going to be able to get as much practice in as he wanted, he made a conscious effort to focus on green and become an expert on the archetypes that used the color. Feeling that green was underappreciated by many pros, Eugene was able to get a lot more done in the time he has by becoming a specialist by just practicing drafts focused on that color. It's not an ideal strategy for someone with the time to test more extensively, but when time's limited it can be very effective. Eugene has so much talent that he's still going to be perfectly fine drafting other colors when needed, particularly since in those situations the presumption is that there are good enough cards coming to sway him from his preferred color. 
 
@@ -305,7 +305,7 @@ When the players were called to the tables for the third draft, it was time to h
 
 Players settled into chairs, announcements were made, and then it was officially time to draft. For his first pack Eugene was greeted by several mediocre cards accompanied by Soratami Rainmaker, Nezumi Cutthroat, and Kodama's Might. So far, so good. He scooped up the green card instantly, took a second look at the remaining cards, and quickly sent the pack off to his neighbor. When you watch Eugene play **Magic**, there's a nervous, intense energy to him, and it's no different when he's drafting. He rips through the cards at lightning pace, so quickly that it can be difficult to even follow what he's doing. His movements are rapid but deliberate. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/dr3_eugene.jpg"><br><i>Might makes right for Eugene.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/39/76/397634c0c9cf5e686118c487e5e8ee42e379e5cc1ae4378bb0d9b27e3394cd4c.jpg"><br><i>Might makes right for Eugene.</i></td></tr></tbody></table>
 
 For the second pack there wasn't anything reasonable in green, so it was time to start contemplating color No. 2 (assuming more green came later). The best options were Rend Spirit, Kitsune Blademaster, and Gibbering Kami. While a lot of drafters prefer to avoid green-white (and probably would have jumped at the Rend Spirit), Eugene stayed true to course, skipping the black cards and taking the Blademaster. The next choice was Soratami Rainmaker or Kodama's Reach, but by "choice" I mean he noted the presence of the other card and then promptly put the green card onto his pile. 
 
@@ -366,7 +366,7 @@ After that the black dried up completely, which didn't seem to bother Eugene in 
 
 When I first sat down with him after deck building to talk about the draft, the first thing he said, before I'd even asked a question was that he didn't mind at all that he had ended up green-white. He was perfectly happy to go green-white if the cards broke that way, an archetype that many other pros have only discussed this weekend when listing the archetypes they are going out of their way to avoid. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptlon05/dr3_eugenebuild.jpg"><br><i>Harvey believed green would be undervalued at PT London.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/c8/efc8dd84e7064598aaa7d2f914ebe9469ddc0d29eb8fd69d8217e220d6d8ca1a.jpg"><br><i>Harvey believed green would be undervalued at PT London.</i></td></tr></tbody></table>
 
 > "I'm actually happy with green-white when I end up with it. I'm not going to force it if the cards aren't there, but when they are the deck can be great. You've got great aggressive creatures and some very good tricks for finishing the game. The only thing with green-white is that you have to hope not to run into the really broken cards, because those can be more difficult to deal with for that color combination. Also, it can be tough getting through healer-type effects, so hopefully I won't be running into too many of those over the next three rounds."
 

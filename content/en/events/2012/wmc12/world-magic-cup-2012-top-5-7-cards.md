@@ -131,7 +131,7 @@ These days, it's hard to write a Top Cards feature without including the ubiquit
 
   
 
-![Rancor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
+![Rancor](https://i.ormos.uk/27/2f/272f8d2eb526299086c65cb312c5711a87298ccf5ac3a2af92bad1e573401445.jpg)
 
   
   

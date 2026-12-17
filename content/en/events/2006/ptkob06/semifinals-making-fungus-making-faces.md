@@ -84,7 +84,7 @@ Didierjean: "I can't imagine what those are for." Oh, those subtle Pro Tour play
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/SF_Edel_Didierjean.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Thomas Didierjean watches as Willy's Edel's Grapeshotdoes its work.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/bd/e1/bde1f1ea0d8c9ac500db8cecad73680c9fe4a0e29c68a1c766397d5b9e8356d5.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Thomas Didierjean watches as Willy's Edel's Grapeshotdoes its work.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Willy started off mono-green this match, playing four Forests into the powerful Penumbra Spider. Willy finally found a Mountain on turn six and used it to playone Ironclaw Buzzardiers, then a second one. Thomas had a great start to his opponent's weak one: Foriysian Totem helped helped him cast his fifth-turn Fury Sliver. Next turn Thomas played Coal Stoker and used the mana to activate the Totem, attacking for a whopping 10 points. The Buzzardiers had to stay out of the way, so the Spider absorbed 6 of the points for the turn. Faceless Devourer gave Thomas yet another source of pressure. Double Grapeshot from Willy killed the Fury Sliver, but he still couldn't stop the Totem and shadow guy. Tendrils of Corruption on the Spider token earned the concession and gave Thomas the opening lead.
 
@@ -104,7 +104,7 @@ Didierjean 1 - Edel 1
 
 Thomas started to groan when his opponent tapped a Forest and put a card aside, but caught himself when he saw it was just a Search for Tomorrow. The land fetcher played pretty well with Willy though, as it enabled him a turn-three Sporesower Thallid. The Sporesower came in for four points but died the next turn as Thomas Assassinated the Fungus, nipping the problem in the bud. Willy wasn't done playing threats, as a Thallid Germinator came into play. Thomas tapped out for a Totem and a Basal Sliver, which gave Edel the opportunity to play Verdant Embrace on his Germinator and attack for 5.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/Banner7.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The many faces of Thomas Didierjean.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/d8/a3/d8a3ec1fff9deaf698d7e2e828e90a231c283654e3b2cc7d9b1d3d4d1cf40085.jpg">&#10;      </div>&#10;      <div>&#10;        <i>The many faces of Thomas Didierjean.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

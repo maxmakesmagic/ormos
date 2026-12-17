@@ -102,6 +102,6 @@ While the Ravnica dual lands are no longer available, [Murmuring Bosk](https://w
 
 ![Treefolk Harbinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treefolk+Harbinger)
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 So what can you expect from the world of Extended? Early reports indicate it is a thriving, healthy format with lots of archetypes and cool interactions brought to you by the world's very best players. You'll be able to find deck techs and updates throughout the weekend as we examine just what it is exactly that players are playing at the event, but rest assured that while Extended has changed, the fact it is a fun, dynamic, entertaining format has stayed the same.

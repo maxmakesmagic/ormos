@@ -94,7 +94,7 @@ render_recovery:
   - Arcbound Bruiser
   occurrences: 60
 ---
-![Oh, c'mere and gimmie a hug, you!](https://www.wizards.com/sideboard/images/gpoak04/turian.jpg "Oh, c'mere and gimmie a hug, you!") Mike Turian has failed.
+![Oh, c'mere and gimmie a hug, you!](https://i.ormos.uk/53/85/538519e9a01f503a4826f12cddca64c21f8fc18a491b17f43ec555f5bbe92ca1.jpg "Oh, c'mere and gimmie a hug, you!") Mike Turian has failed.
 
 How has he failed?
 

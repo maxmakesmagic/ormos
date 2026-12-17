@@ -81,7 +81,7 @@ render_recovery:
   - Luminous Angel
   occurrences: 40
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm5_1.jpg) Former World Champion Carlos Romao has one of the Pro Tour's biggest smiles. Despite his usually jolly appearance, he plays the game with a quiet intensity. That's just fine with Jin Okamoto, one of Japan's most lettered players. He plays a very careful game. These two clashed at 2-1, and Romao was not optimistic about the matchup.
+![](https://i.ormos.uk/79/cd/79cd50db841d70e17a5ca67e7766c0356d7b49b3755d87a68a76af9e72b1a820.jpg) Former World Champion Carlos Romao has one of the Pro Tour's biggest smiles. Despite his usually jolly appearance, he plays the game with a quiet intensity. That's just fine with Jin Okamoto, one of Japan's most lettered players. He plays a very careful game. These two clashed at 2-1, and Romao was not optimistic about the matchup.
 
 Romao couldn't contain a smile as he kept his opening hand. It turned out it was a smile of resignation. While his first play was a Skeleton Shard on turn three, Okamoto was firing with Aether Spellbomb, Copper Myr and Tel-Jilad Exile. Irradiate took care of the Myr, complicating Okamoto's mana, but he had Chromatic Sphere at the ready. It let him bounce Romao's next play of Pewter Golem and send for more damage. Next came Mask of Memory, and Romao was in serious trouble.
 
@@ -91,7 +91,7 @@ It was a silent slaughter.
 
 Okamoto 1 - Romao 0
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm5_2.jpg)
+![](https://i.ormos.uk/92/49/9249f9cbccd7ccd098b0ac5ecf7f2bef029b696d51d01ace01cb1be331d377cb.jpg)
 
 This time around, Romao had a second-turn Myr while Okamoto had nothing to do. However, all Romao could accelerate into was Thoughtcast. Okamoto's third turn came and went with three untapped mana. Romao played a Soldier Replica and held back for fear of Raise the Alarm sabotaging his Myr.
 
@@ -103,7 +103,7 @@ Okamoto 1 - Romao 1
 
 Okamoto used a Talisman of Unity to fire out an early Skyhunter Patrol, making Romao's turn-three Thoughtcast off Leaden Myr somewhat underwhelming. Okamoto hit, then dropped Den Guard and fetched blue mana with Journey of Discovery. Romao bought a Frogmite for three and passed it back.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm5_3.jpg)
+![](https://i.ormos.uk/45/f6/45f6abaaa92fae14c086049c56507cf2f6501cafb4342edfd01c077b448c2fff.jpg)
 
 Okamoto was short on action. He popped a Chromatic Sphere but drew nothing, and burned for one before swinging for two in the air. Romao started with his heavy hitters. Malachite Golem fell to Creeping Mold, but Pewter Golem got to stay. Okamoto cycled a Spellbomb, but just turned up more land. Irradiate cleared away the Patrol and let Pewter Golem start bashing.
 

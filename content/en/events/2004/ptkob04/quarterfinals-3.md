@@ -279,7 +279,7 @@ render_recovery:
 ---
 ### Alexandre Peset vs. Stefano Fiori
 
-![](http://www.wizards.com/sideboard/images/ptkob04/qf3_1.jpg)
+![](https://i.ormos.uk/f5/83/f58398e19c4ea469c0137db278bcc0a70aa9a828de204da423c72e18c641ea9b.jpg)
 
 One of the wonderful things about the Pro Tour is that you can arrive full of expectations about what you are going to see and still be surprised in the end. Sitting across from each other in the Top 8 are two very different mono-red Control decks. Alex Peset of France was piloting the version that was most similar to what most playgroups throughout the world had come to: Turbo-Dragon. In Turbo-Dragon, the Talismans and the Artifact Lands would both count as double-mana towards a Dragon, and Alex's version also tossed in some Seething Songs to push out early an Arc-Slogger or Dragon on the likely chance that the artifact mana would get attacked. Packing burn and artifact kill, Peset's deck has all of the things that we would expect in a competitive mono-red Control deck.
 

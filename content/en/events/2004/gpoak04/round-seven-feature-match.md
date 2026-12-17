@@ -1127,7 +1127,7 @@ render_recovery:
 ---
 ### Jon Sonne vs. Nate Heiss
 
-![He really doesn't have any Islands. Or DOES he?!](http://www.wizards.com/sideboard/images/gpoak04/r7fm1_1.jpg)
+![He really doesn't have any Islands. Or DOES he?!](https://i.ormos.uk/34/87/3487d7e61ea76fe32546fac61d590bbef9c9af9011dd622fe80f417cc743877c.jpg)
 
 Nate Heiss and his teammate Jon Sonne were both sitting on a single loss. Another loss would drop the recipient perilously close to elimination. Nate was not the picture of optimism as he asked, "Do you want help with Feature matches tomorrow?"
 
@@ -1200,7 +1200,7 @@ Jon killed the Ram with an entwined Barbed Lightning and attacked for two with h
 
 Nate sent the Golem into battle to eat a Myr on the next turn. Nate equipped his Engineer with a Leonin Bola. Nate had no response and allowed the Myr to attack for one. Nate fell to five. Jon Domineered the Hematite Golem, "I was thinking about that card."
 
-![He knows what lurks in the hearts of men.](http://www.wizards.com/sideboard/images/gpoak04/r7fm1_2.jpg)
+![He knows what lurks in the hearts of men.](https://i.ormos.uk/70/78/70784b7c92f99b59d112b57b21b0a8e443c857190a2fc1c12c78395c1ccd8b1f.jpg)
 
 Nate dug for cards with Thirst for Knowledge and discarded a Stinger. He Arrested the stolen Golem and this time when Jon announced attackers he tapped the Silver Myr. Jon played his own Hematite Golem during the second main phase and Nate put it on top of the library with a Looming Hoverguard. 
 

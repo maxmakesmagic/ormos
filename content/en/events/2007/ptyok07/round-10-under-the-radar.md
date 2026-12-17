@@ -84,7 +84,7 @@ Chilean native José Luis Echeverria Paredes has found himself as the lone undef
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R10_Paredes.jpg">&#10;      </div>&#10;      <div>&#10;        <i>José Luis Echeverria Paredes is attending his third Pro Tour.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/81/ac/81ac8f687bb0f2705b9ff10c8878e8128ad113ef91982cd9ca4ad1e5c9d2bb88.jpg">&#10;      </div>&#10;      <div>&#10;        <i>José Luis Echeverria Paredes is attending his third Pro Tour.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players were running black-blue control, although Mark's version touched white for additional Mystical Teachings options. Pull From Eternity had been an all-star Teachings target all weekend, according to the players running that configuration. This game started out as most control mirrors do, with a series of land drops and passes. The occasional Lens or Totem resolved, but for the most part it was a spell-free interaction. Who would cast first?
 
@@ -108,7 +108,7 @@ With time running out, both played at a very clipped pace. José started strong 
 
 All of a sudden, the game was put on hold. A spectator had noticed the incremental life loss and pulled an English Plague Sliver out of his binder to show the table. Unexpectedly, the Plague Sliver said it dealt damage instead of life loss, and thus Temporal Isolation would prevent it all. That was nice for José to know, but what about the four points already lost? After a brief judge consultation, it was ruled that the life loss would stand as it was both players responsibility to know what their cards do. A stinging lesson on the use of foreign cards at a Pro Tour.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://www.wizards.com/sideboard/images/ptyok07/R10_Herberholz.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Herberholz, Pro Tour winner</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/dd/28/dd2832a465e680087080537dbb2bc503ff4e0c790c406442fac1de296666a169.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Mark Herberholz, Pro Tour winner</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 With that resolved, the players got on with the business of winning the match. Quickly Herberholz pulled ahead, using a well-timed Extirpate to Coercion a Teachings' taught Dismal Failure out of José's hand, library, and grave. With incremental but quickly mounting edge, Mark continued to gain advantage with cards and life totals. A Teferi's Moat set to black shut down another Plague Sliver. José's facedown Shapeshifter was Tendriled, and soon after, Urza's Factory came back online. With multiple Mystical Teachings at the ready, Mark would overwhelm his opponent in time.
 

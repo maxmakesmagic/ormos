@@ -121,7 +121,7 @@ There were plenty of teams mired in the 0-2 muck at the bottom of the standings 
 
 TOGIT, a New Jersey-based store that is home to Osyp Lebedowicz, Harvey, and reigning National Champion Craig Krempels (among countless others) has played host to Kai and the Dutch for the past week in preparation for this event. After non-stop playtesting Team Rochester, to say that Patrick Sullivan's team would be disappointed to not have an opportunity to put that knowledge to the test would be a gross understatement. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/db_gwalls.jpg"></div><div><i>An 0-2 hole isn't insurmountable…</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/25/4f/254f958818b27272a5082e3e4b19be54f19cfa93a2814e6532b4fb71aac60eec.jpg"></div><div><i>An 0-2 hole isn't insurmountable…</i></div></td></tr></tbody></table>
 
 "Seriously, if we can get to tomorrow…" explained Sullivan, rising from his chair for emphasis. "I think it is safe to say that with the exception of maybe six or seven teams, we can embarrass any other team in the room."
 

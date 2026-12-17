@@ -137,7 +137,7 @@ render_recovery:
 
 Olivier Ruel tried to muster his best game face as he sat down to face Germany's Michael Diezel for Round 14. Was there some kind of history between the two? It is kind of hard to imagine since this was Diezel's first Pro Tour. He does attend European Grand Prix events so perhaps he could have run afoul of the Road Warrior at one of his many Grand Prix visits.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm14_olivier.jpg"><br><i>Olivier swore vengeance. Very politely</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/31/f3/31f32991ad1561b0611e5c0517c6760a25e812c1155f956a81494a1db16fc32e.jpg"><br><i>Olivier swore vengeance. Very politely</i></td></tr></tbody></table>
 
 "He beat my bro. He is trying to keep us both out of the Top 8," sneered Ruel. 
 
@@ -195,7 +195,7 @@ The players knocked into each other for two which prompted Olivier to get up fro
 
 Diezel added Plagued Rusalka, who was fast becoming the breakout star this weekend. There were three distinctly different-looking decks sporting the one-drop in the feature match area alone. The German attacked with Bob and had a second main phase Castigate. He saw some lands, two Ravenous Rats, and two Jitte. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthon06/fm14_diezel.jpg"><br><i>Diezel kept up with the Road Warrior's banter</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/64/18/6418f1bcbd2317b5206a213924584fa1b187424ab67ea8b758c886837f3bcc2c.jpg"><br><i>Diezel kept up with the Road Warrior's banter</i></td></tr></tbody></table>
 
 "They always have two Jitte," sighed Diezel.
 

@@ -151,7 +151,7 @@ Huang's Blue Red deck looks pretty sweet actually, with a lot of good fliers and
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Fury)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Fury)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
+[![](https://i.ormos.uk/08/b1/08b11db9938589388de5a798b7700cf85f5dbfc8e6f5055be5e01c336b6207da.jpg)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)
 
 "I only have 4 spells! [Turn to Frog](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+to+Frog) and three pieces of equipment. The rest is a bunch of creatures! Haha! I think I will need to trade very aggressively and hope that my opponents never find out that I have actually no tricks in my deck!" 
 

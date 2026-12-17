@@ -81,7 +81,7 @@ render_recovery:
 ---
 Tsuyoshi Fujita is a legend of Japanese **Magic**. He's the current Japanese National Champion and is widely regarded as the best Constructed deckbuilder in the world, but for someone with "legend" status, you would think he would have a few more Pro Tour Top 8 appearances. In fact, the last appearance of the name Fujita on the list comes from Tsuyoshi's cousin Osamu - the Resident Genius himself hasn't been to a Top 8 since he broke Japan's curse at Pro Tour-Tokyo back in 2001. All of that changed this weekend and did so in unexpected style, as Fujita showed that his cousin isn't the only player with drafting skills in the family.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/sf_fujita_malin.jpg"></div><div><i>Malin and Fujita survived tough matches to make it to the semifinals.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d8/7e/d87e09009a6420c6230162a87a0c4b69003fb5881e0120707bfde382677424d4.jpg"></div><div><i>Malin and Fujita survived tough matches to make it to the semifinals.</i></div></td></tr></tbody></table>
 
 Sitting across from the Japanese master is 22-year-old Finnish student Antti Malin. Prior to this weekend, Malin had posted a string of solid finishes at Pro Tours, but never put in a strong enough performance to earn high regard among his peers. In order to reach the semifinals this weekend, Malin had to take out countryman Tomi Walamies in four very well-played games while Fujita mounted an incredible comeback against Arnost Zidek, clawing his way back from an 0-2 deficit to take the match.
 
@@ -91,7 +91,7 @@ Malin won the die roll and chose to play first, dropping an O-Naginata onto the 
 
 "Oh no…" coupled with a grim shake of his head was Malin's reaction when Fujita cast Phantom Wings on his Slave, taking the damage dealt by his own black two-drop to 12 and dropping his life to 7. Shockingly enough, Malin recast it once again on his own turn dropping himself to 4 and then dying when Fujita attacked with the Mindsweeper and pumped it with Inner Calm, Outer Strength.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/sf_malin.jpg"></div><div><i>Malin was done in by his own Raving Oni-Slave.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4c/ee/4cee6b3277b06a3bc8efed96f57467eb73da7a0cae5ee50cf9614828a7e7b32a.jpg"></div><div><i>Malin was done in by his own Raving Oni-Slave.</i></div></td></tr></tbody></table>
 
 It seems a bit easier to kill people in **Magic** when they only start at 8 (or even 5) life, though Malin's deck failed to cough up a single Plains to go along with the five white cards left in his hand, leaving him few options.
 
@@ -109,7 +109,7 @@ Fujita 2, Malin 0
 
 ### Game 3
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptlon05/sf_fujita.jpg"></div><div><i>Swing for the win!</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/75/5d/755d9bd15cf2c677889c14b6eac041aed1a4ed8d529e425c4eb2c5c3062402af.jpg"></div><div><i>Swing for the win!</i></div></td></tr></tbody></table>
 
 Malin kept a two Swamp, five-card hand and cast the first spell of the game on turn three with Hired Muscle. Fujita matched that on his own turn three with Kami of Twisted Reflection and they were off. Waking Nightmare from Malin on turn four stripped two lands from Fujita's hand and added a counter to the Muscle, but Malin missed his land drop and now he had a stack of white cards and expensive black creatures in his hand with no where to go. 
 

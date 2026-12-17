@@ -719,7 +719,7 @@ render_recovery:
 ---
 ### Ben Rubin vs. Alex Alepin
 
-![What extra half chin are you referring to?](http://www.wizards.com/sideboard/images/gpoak04/r9fm1_1.jpg)
+![What extra half chin are you referring to?](https://i.ormos.uk/f3/78/f37842f3db5096bfbbaa5ebba8fc3c3470a312df82b785c6d06e75f15d941652.jpg)
 
 Alex Alepin was not happy with how his deck turned out. He had many solid black-green cards but was worried about getting run over. "I was looking for Myr and I just did not get them. My deck is kind of slow."
 
@@ -773,7 +773,7 @@ Alex agreed that it was bad on his part as well. "I could have untapped the Arch
 
 Both players tried to shake off their misplays and got the game underway. Ben's deck yielded a turn two Frogmite off of two artifact lands. Alex played a Sword of Light and Dark on his next turn and a Skeleton Shard the turn after that. He had only four swamps in play. Ben played a Spire Golem. 
 
-![Alepin nods off while Rubin ponders his move.](http://www.wizards.com/sideboard/images/gpoak04/r9fm1_2.jpg)
+![Alepin nods off while Rubin ponders his move.](https://i.ormos.uk/e9/e4/e9e49f4124b1d4959b33dd5dc84b2ff4bf0d0f89cafe89a59737f9724ace65ce.jpg)
 
 Alex was still stuck on lands but drew an Arcbound Hybrid that kept the Frogmite at bay. A Wizard Replica threatened to complicate things for the mana screwed Alepin. He tried to get Ben to sac it when he Consumed the Frogmite's Spirit for two. Ben used Echoing Truth to save it. 
 

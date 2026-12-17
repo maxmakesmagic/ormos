@@ -91,7 +91,7 @@ render_recovery:
   - Betrayal of Flesh
   occurrences: 66
 ---
-![](https://www.wizards.com/sideboard/images/gpbir04/fm12_1.jpg) The players got to the feature match area nice and early and exchanged some friendly banter. Herzog was expecting to get slaughtered at the hands of Olivier. "If I do anything before turn six it's a miracle!" declared the Norwegian.
+![](https://i.ormos.uk/43/a1/43a13d479e84d73a31288cc982965971af9b2ce90633a64360747cdde2b4cbfb.jpg) The players got to the feature match area nice and early and exchanged some friendly banter. Herzog was expecting to get slaughtered at the hands of Olivier. "If I do anything before turn six it's a miracle!" declared the Norwegian.
 
 ### Game 1
 
@@ -127,7 +127,7 @@ Olivier made a turn one Transfixer, then both players just laid lands for a coup
 
 The next then Nicolai Bladetrapped the incoming Transfixer, but Olivier has Razor Barrier, de-equipping his Bonesplitter.
 
-![](https://www.wizards.com/sideboard/images/gpbir04/fm12_2.jpg)
+![](https://i.ormos.uk/fd/72/fd729ddf19d56ec503dccaf917ea30b5a4755dd3e16df7dd01a62533f3f3be2d.jpg)
 
 Olivier was still stuck on three land but had an Iron Myr. Nicolai made an Auriok Siege Sled, and killed Olivier's Iron Myr with a Wail of the Nim! Nicolai made an Auriok Scavanger, and swung in.
 

@@ -84,7 +84,7 @@ The two non-teenaged Europeans were facing off for this Top 8 match. Thomas Didi
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Didierjean_Snepvangers.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Newcomer Thomas Didierjean faces off against the well-established Bram Snepvangers.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/c5/8d/c58d140b180757e32a8b6e23c6abce8b309e5d2a7a55533848ab5b8a5306393a.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Newcomer Thomas Didierjean faces off against the well-established Bram Snepvangers.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Thomas and Bram each began with a third-turn creature. Thomas went with Flowstone Channeler, while Bram cast a Zhalfirin Commander. Thomas had to read the purple flanker; rather ironic given that he had passed the Commander in pack one, pick one. Channeler hit once while Bram simply continued to play lands and keep the Commander home on defense. 
 
@@ -108,7 +108,7 @@ On his own turn, Bram attempted a Firemaw Kavu on the remaining 2/2. In response
 
 Snepvangers 1 - Didierjean 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Snepvangers.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bram sees a Stoker.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/b5/76/b576900aef8fa42915148bae97c769c62787a1d976fa48a55fdc44344d25daa1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Bram sees a Stoker.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 As Thomas was reviewing his deck for third game, he paused for a moment over his copy of Stuffy Doll. With an invulnerability to Desolation Giant and an adequate defense against Evangelize, Thomas knew the Stuffy Doll could be a major player in the rest of the series.
 
@@ -124,7 +124,7 @@ Snepvangers 2 - Didierjean 1
 
 Both players started off with creatures in the beginning of this fourth game. Bram suspended an Ivory Giant and played a third-turn morph. Thomas's Flowstone Channeler was excellent against either of Bram's face-up morph guys, but face-down, the morph was a credible threat. A Mana Skimmer from Thomas gave him some evasion to work with. Bram decided to give his creature a Fire Whip, and after everything attacked on the next turn, used both cards to trade with both of Thomas's.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Didierjean.jpg">&#10;      </div>&#10;      <div>&#10;        <i>For a moment, Thomas seems to doubt his chances.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/98/b7/98b7046f27ab43136c2b34e466acf0cd31c29ddd3a26a8ba6b19ce595edcb9ca.jpg">&#10;      </div>&#10;      <div>&#10;        <i>For a moment, Thomas seems to doubt his chances.</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Didierjean replaced his depleted board with Coal Stoker into Phyrexian Totem. Bram merely passed the turn, allowing both of the creatures to hit for 8 life. The turn before Ivory Giant was set to hit, Bram played his big timeshifted special, the Desolation Giant. It didn't stop the Totem problem though, and after the Wrath-man went down to Strangling Soot, the Totem slammed in for another 5. Things slowed down a bit after that, although Bram was at a precarious life total. He started trying to equalize that problem with Venser's Sliver, while Thomas remained uninterested in using his graveyard Soot to kill it. Finally the artifact creature fell to an Assassinate from Thomas, and he played another damage source in Faceless Devourer.
 

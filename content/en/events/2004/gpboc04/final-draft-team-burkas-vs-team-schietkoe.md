@@ -1623,7 +1623,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/gpboc04/fin2_1.jpg)
+![](https://i.ormos.uk/18/41/18419c8207fbd0c061fb56aa375a17bebba80227bc4c16daf6678708ec80cc25.jpg)
 
 This is it, the final draft of the tournament. Dutch team Schietkoe kept their early lead from yesterday and after overcoming French team NPC All Stars in the Semi's find themselves with a tough final against the highly experienced Scandinavian team of Nicolai Herzog, Anton Jonsson and Tuomo Nieminen.
 
@@ -1643,7 +1643,7 @@ By now Burkas had resigned themselves to sharing green between Anton and Nicolai
 
 Anton got two Razor Golem, many pro's favourite out of Darksteel but at the cost of letting his opponent, Tom van de Logt get hold of two Test of Faith. Jesse continued to find fat black rares with a Greater Harvester while Tuomo ended up having to ditch black completely in favour of a Barbed Lightning and Dismantle. In the end the Scandinavian's ended up playing only one black card, the splashed Terror in Nicolai's deck.
 
-![](http://www.wizards.com/sideboard/images/gpboc04/fin2_2.jpg)
+![](https://i.ormos.uk/a5/e8/a5e8623b614dd00ab0f50e43b05b2b5d811747ad7233086ffc4ecf3a0a6bc291.jpg)
 
 Afterwards they debated about whether Anton should have took the Slug as it bent them out of shape a little. As it is the matches should be fairly close. Jesse is playing blue-black, but with few cheap artefacts it could hardly be called affinity. Tuomo might just have the speed and evasion to be two quick for him. Tom has a useful looking red-white deck including a Spikeshot Goblin that just lacks the really standout equipment to make it fantastic. Jonsson has a similarly useful white-green deck with Molder Slug. Lastly Nicolai and Stijn will be bouning massive green monsters off each other in the red zone. It should be a close final.
 

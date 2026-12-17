@@ -92,7 +92,7 @@ render_recovery:
 ---
 Yoshitaka Nakano was sporting color-coordinated hair for this Top 8, with a shock of green against the black to match his Rock deck. He apparently played a red-black deck last year at Worlds with similarly matched hair. The Fujita protégé was not thinking about his hair this morning though, as he felt that this was a very tight match-up that could very well be determined by the very first play of the game. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_nakano_hair.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yoshitaka Nakano is running green-black.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/dc/a4/dca45f09f094e7da3768737ea04b4c26529fbe946cebcbce2dfa042e9fbbd9fe.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Yoshitaka Nakano is running green-black.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 It was Nakano's belief that he would win or lose this match based on how often Patrick Chapin led off the game with Spinerock Knoll and could power out a quick and nasty Dragonstorm.
 
@@ -118,7 +118,7 @@ Chapin 1, Nakano 0
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_chapin_nakano.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakano faces off against Pat Chapin's Mountains.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/56/a1/56a10fb9bbb4b90a2db9de75faffee6037211ba72b9b86bd804549530f46b963.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakano faces off against Pat Chapin's Mountains.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Chapin went back to the well for a fresh bucketful of cards. Once again Chapin elected not to suspend Lotus Bloom on the first turn and had two ready to go on the next. Meanwhile, Nakano came out fast with Wren's Run Vanquisher into Imperious Perfect—essentially a Ravenous Baloth on turn two. Patrick smoked the Elf lord with Rift Bolt and fell to 13 on Nakano's next attack. The post-combat Tarmogoyf warranted another Rift Bolt.
 
@@ -146,7 +146,7 @@ Once again Patrick held onto the Lotus Bloom but this time he lost it to Thought
 
 Patrick agonized about whether or not to send the turn but finally decided to Shock the other Elves against a mana-light Nakano, who still only had two lands. Patrick had led off with Knoll and played another while amassing counters on his Fungal Reaches. He was at 11 with less than two turns to live. Imperious Perfect did nothing to accelerate the clock, and Chapin was at 4. Could he win this turn? Maybe not but he could buy some time. He had just enough mana to hit a Dragonstorm for two, killing the two Elves and doing 5 to Nakano.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/qf3_Nakano.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakano makes his play.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3f/fd/3ffdcad77ce6437dc6ca56ce01e21c557176a0d358391f343780e1cd2a954a20.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Nakano makes his play.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Nakano killed both Dragons—one with Eyeblight's Ending and another with Slaughter Pact. Troll Ascetic took Chapin to 1.
 
@@ -178,6 +178,6 @@ Rite of Flame powered out Bogardan Hellkite and the Knoll revealed another. Naka
 
 Nakano looked at the next card of his library before extending his hand in congratulations.
 
-![](https://www.wizards.com/sideboard/images/worlds07/qf3_shake.jpg) 
+![](https://i.ormos.uk/19/1d/191dc969ce8db72679d7cf20fa59a332984cd13e5fab521a8249dfcaab27f43e.jpg) 
 
 Patrick Chapin wins 3-2 and advances to the Semifinals, where he'll be up against Gabriel Nassif with a Dragonstorm Update mirror match.

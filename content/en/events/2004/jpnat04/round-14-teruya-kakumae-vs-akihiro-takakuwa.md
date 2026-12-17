@@ -70,7 +70,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 19
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm20_1.jpg) Akihiro Takakuwa is a Limited specialist out of Tokyo, whose draft skills are highly acclaimed. In fact, he will be teaming with Koichiro Maki and Akira Asahara at the next team Pro Tour, which should speak volumes about how well respected his talents are. A win here would guarantee him a spot in the Top 8, while a win will only put Kakumae in contention via tiebreakers.
+![](https://i.ormos.uk/3c/81/3c819b0cf4c469c99d013a249394fb70a972ab3a5efae663f706345990144029.jpg) Akihiro Takakuwa is a Limited specialist out of Tokyo, whose draft skills are highly acclaimed. In fact, he will be teaming with Koichiro Maki and Akira Asahara at the next team Pro Tour, which should speak volumes about how well respected his talents are. A win here would guarantee him a spot in the Top 8, while a win will only put Kakumae in contention via tiebreakers.
 
 ### Game 1
 
@@ -80,7 +80,7 @@ Kakumae- 1 Takakuwa- 0
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm20_2.jpg)
+![](https://i.ormos.uk/28/5a/285a0df5a886b96dcb96ee52d129cb7035ec655f6e9dba0f35becdcffbdc39b2.jpg)
 
 Takakuwa mulliganed his opening hand. Both players had Talismans, and Kakumae used Molten Rain to destroy Takakuwa's forest. On the following turn he played Solemn Simulacrum, and Takukawa's morph creature (Nantuko Vigilante) was killed by Electrostatic Bolt. The Simulacrum attacked for two, and Takakuwa played Ravenous Rats, then drew cards off it thanks to Skullclamp. Kakumae surprisingly decided to Shatter a Talisman instead of Skullclamp, and Takakuwa played Siege Gang Commander. It blocked the Simulacrum, and after damage went on the stack, Kakumae sacrificed it to Shrapnel Blast, bringing Takakuwa down to nine. Takakuwa cycled through his Goblin tokens with Skullclamp, and played Ravenous Rats, causing Kakumae to discard a Great Furnace. On end step, Kakumae had another Shrapnel Blast to bring Takakuwa down to four, but this left him with no cards in hand. Pulse of the Forge was waiting on top of the library, and when Kakumae cast it, the crowd around the table reacted with a tone that describes "How lucky!" no mater what language you speak. 
 

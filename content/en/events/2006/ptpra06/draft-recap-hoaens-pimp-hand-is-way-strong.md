@@ -551,7 +551,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptpra06/draft1_hoaen.jpg"><br><i>Hoaen entered Prague with a draft reputation matched by few other competitors.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1d/00/1d00773f0b87e1735e050e81303b943a1be053955fb0be63663ff6db7b2e25c1.jpg"><br><i>Hoaen entered Prague with a draft reputation matched by few other competitors.</i></td></tr></tbody></table>
 
 The Ho is a pimp when it comes to Limited formats. Underrated for his Constructed skills, Rich Hoaen is widely regarded as one of the very best Limited players in the game by virtually every Magician on the planet. The Japanese speak of him in hushed, reverent tones, and people up and leave ***Magic Online*** draft queues in droves when rhoaen deigns to speak in one. Therefore the choice to follow his first draft in this unique and fascinating full block was an obvious one.
 

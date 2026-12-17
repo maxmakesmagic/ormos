@@ -79,7 +79,7 @@ render_recovery:
   - Barbed Lightning
   occurrences: 27
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/r10fm2_1.jpg) Norway's Lovre Crnobori is easy with a smile away from the table, but as soon as he sits down, he's all business. Osamu Fujita takes that concept of the game face one step farther, rarely shedding his trademark scowl. Crnobori is best known as one third of the Original Slackers and is looking to give himself a big individual finish. That goes double for Fujita, who just missed becoming Japan's first Pro Tour Champion at Amsterdam.
+![](https://i.ormos.uk/85/03/8503ea52b559d00b9931a6c133f547312c4fc25d0f97f2c703c405c40255cfac.jpg) Norway's Lovre Crnobori is easy with a smile away from the table, but as soon as he sits down, he's all business. Osamu Fujita takes that concept of the game face one step farther, rarely shedding his trademark scowl. Crnobori is best known as one third of the Original Slackers and is looking to give himself a big individual finish. That goes double for Fujita, who just missed becoming Japan's first Pro Tour Champion at Amsterdam.
 
 ### Game 1
 
@@ -101,7 +101,7 @@ After some thought, Fujita decided to get in with Arc-Slogger. Crnobori cracked 
 
 Fujita showed him another Slogger. Crnobori couldn't untap fast enough. Great Furnace made six mana and Duplicant let him reach across the table and steal himself a 4/5 body. Fujita dropped a Simulacrum and Echoing Ruin disposed of the Duplicant. Their robots traded in combat and Crnobori tried a real Slogger, but Fujita had the Shrapnel Blast to waste it. Sitting on three cards, Crnobori swung with his Nexuses. Barbed Lightning took down one and dealt three.
 
-![](https://www.wizards.com/sideboard/images/ptkob04/r10fm2_2.jpg)
+![](https://i.ormos.uk/66/14/6614db8f3e7f749d483ad01268623cfe2a92732b5cb0c325c1963b3b92443aa1.jpg)
 
 Fujita untapped an played another Simulacrum. Crnobori went one better with a Slogger. Fujita had no play. Another Duplicant stripped his lone defender and he fell to thirteen. Crnobori's Slogger got rid of a Blinkmoth that tried to stand in the way and with the Duplicant knocked Fujita to seven. Two Slogger activations and a Fireball finished it.
 

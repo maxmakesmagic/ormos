@@ -86,7 +86,7 @@ render_recovery:
 ---
 With just two rounds to go before the Finals of the team competition, we see a repeat of the Finals of the 2006 World Teams competition. Last year, a Dutch team of Julien Nuijten, Kamiel Cornelisson, and Robert van Medevoort emerged the victors, and this year just Robert is back to defend the title. For this match, Roel van Heeswijk joined van Medevoort against Naoki Nakada and Masaya Kitayama, while his teammates battled Shuu Komuro and Takashi Akiyama one table over. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tr5_kitayama_nakada.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Naoki Nakada and Masaya Kitayama walk in the footsteps of last year's Japanese team.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9f/b1/9fb13df8ee20a9c61a0a9e37d388ae20d7470fe3836c673774a497364539fe07.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Naoki Nakada and Masaya Kitayama walk in the footsteps of last year's Japanese team.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Japan won the roll and chose to go first, with one mulligan, which was mirrored by the Dutch. With the initiative, Japan accelerated out a Moonglove Winnower with Leaf Gilder, and had a Judge of Currents to begin gaining life. The Dutch had some acceleration of their own in Stinkdrinker Daredevil, but looked in awkward shape when Sygg, River Guide came down to help the Japanese—all they could muster in return was another Stinkdrinker Daredevil.
 
@@ -102,7 +102,7 @@ A Gilt-Leaf Ambush from the Japanese lost on the clash, and the first attacks of
 
 Attacks finally got Japan below 30 life, and left them with just Mad Auntie, Streambed Aquitects and Judge of Currents left. The Dutch were all about building a board position though, with a veritable menagerie of monsters springing from Robert's deck. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/worlds07/tr5_vanheeswijk_vanmedevoort.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Robert van Medevoort is on his second national team in as many years, this time joined by Roel van Heeswijk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/0e/570e55a7c833515529a81ae02b7072bd85a36eb93019edc1215a38e866b61346.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Robert van Medevoort is on his second national team in as many years, this time joined by Roel van Heeswijk.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 An Elvish Harbinger from Japan revealed Imperious Perfect, who the Japanese would have to hope survived long enough to let them back in the game. The Japanese replayed Surgespanner, but it seemed to little good effect when Shapesharer copied it and then bounced Japan's Streambed Aquitects.
 

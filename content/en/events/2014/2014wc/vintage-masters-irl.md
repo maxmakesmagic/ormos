@@ -66,7 +66,7 @@ The second is that there are certain cards that were rarity shifted from old set
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin%20General)
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black%20Lotus)
+![](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)
 
 Finally, for ease of play and coverage, every card needed to have the same art across all copies. That meant every [Brainstorm](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), every [Hymn to Tourach](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hymn+to+Tourach), every [High Tide](https://web.archive.org/web/20141202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Tide), needed to look exactly the same. Across *Magic*'s long history, that can be a challenge. 
 

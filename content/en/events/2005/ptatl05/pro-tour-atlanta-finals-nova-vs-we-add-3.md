@@ -73,7 +73,7 @@ render_recovery:
 ---
 Shuffle shuffle shuffle. Exchange decks. Shuffle shuffle. It is a ritual that has happened many times this weekend but these riffle shuffles have a little more snap. A lot of pride is on the line. Don Smith would join a very short list of players who won at their very first Pro Tour. Gab Tsang would show why he was the original Juggernaut on the **Magic** Pro Tour.
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/finals_smith.jpg"></div><div><i>Smith's return to the game proved fruitful.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/d6/fd/d6fd652d9544737fef5cefafc3c42e15a3d00b49093853ef03873861eecaf347.jpg"></div><div><i>Smith's return to the game proved fruitful.</i></div></td></tr></tbody></table>
 
 Smith's road to the Top 4 started back in 1995 when teammate Andrew Pacifico invited him to a local tournament in Florida. Pacifico won the tournament with a deck featuring a Sol Ring and a Dragon Whelp. Pacifico would later win a J.S.S. championship while Smith's involvement in the game wavered. Sunday, 10 years later, they are teamed trying to claim the title of Pro Tour Champions. Opportunities like this are what makes the Team Pro Tour so special.
 
@@ -107,7 +107,7 @@ Smith played first again Game 2. He didn't have a one- or two-mana play but neit
 
 Smith then played out a second Bleeder. His deck seemed to love to give out multiples of the same creature, last game with the Shinka Gatekeeper and this game the Takenuma Bleeder. 
 
-<table><tbody><tr><td><div><img src="https://www.wizards.com/sideboard/images/ptatl05/finals_tsang.jpg"></div><div><i>Tsang can hardly control his excitement.</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/41/f3/41f36daa74892b5d3f05d1d079c23bb4ee9bdd0e3fcfd6a833a05dff1f717d63.jpg"></div><div><i>Tsang can hardly control his excitement.</i></div></td></tr></tbody></table>
 
 Tsang dropped out one of his bombs, Yakora, the Prisoner. With Yakora out as a 5/5 it would certainly cause a large threat to Smith. Smith played out a Kami of Fire's Roar before passing the turn.
 

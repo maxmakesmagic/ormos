@@ -89,7 +89,7 @@ render_recovery:
   - Plains
   occurrences: 53
 ---
-![](https://www.wizards.com/sideboard/images/gpmad04/r12fm1_1.jpg) These two players are still very much in the race. Dirk Hein is a veteran German player with some good results including a Top 8 in the Grand Prix Munich a few months ago. Emilio Campos Lopez is trying hard to defend his country in this Spanish Grand Prix.
+![](https://i.ormos.uk/06/04/0604598b69ea55975577b35403c90fa203c73f9429c07a36b9cfee8dc2b8a1a4.jpg) These two players are still very much in the race. Dirk Hein is a veteran German player with some good results including a Top 8 in the Grand Prix Munich a few months ago. Emilio Campos Lopez is trying hard to defend his country in this Spanish Grand Prix.
 
 ### Game 1
 
@@ -156,7 +156,7 @@ Campos pressed on with Raise the Alarm and used Echoing Ruin on Hein's artifact 
 
 The Spanish screamed for his fourth land to unleash his Vulshok Berserker but got no help from his deck and was forced to discard Pentavus. Hein's Bloodletter grew at a scary pace but the Spanish finally found his fourth land.
 
-![](https://www.wizards.com/sideboard/images/gpmad04/r12fm1_2.jpg)
+![](https://i.ormos.uk/fd/c4/fdc4d705495226868d24a48aab62e883c8079b0636ca5d672f138ef2dcff8173.jpg)
 
 Out came the Berserker and the race was on. Hein played Mirror Golem imprinting Pentavus and Emilio answered with Goblin Charblecher. The German sent his crew in and dropped Myr Enforcer. Campos was down to one blocker and Charbelcher, facing three huge creatures.
 

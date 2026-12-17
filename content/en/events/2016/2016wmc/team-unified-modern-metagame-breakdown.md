@@ -56,7 +56,7 @@ Team Unified Modern, the format for most of the rounds here at the 2016 World *M
 
 # Dealing with Overlap Is a Challenge
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)
+[![](https://i.ormos.uk/b7/3e/b73e172e4466b28bfba6617d5c277a3e7e445395090016e1c411e417395492b1.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)
 
@@ -108,7 +108,7 @@ Slightly less than half the teams had an Infect deck in their lineup. The deck a
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Grave-Troll)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
+[![](https://i.ormos.uk/3a/e7/3ae7fc5fb7be1f509db982ba359694c8cd7d9a01f80a4e821f3b679927a16d56.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Narcomoeba)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodghast)
 
@@ -118,9 +118,9 @@ The second-most popular deck is all about abusing the graveyard. The first step 
 
 **Affinity (8.7%**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
+[![](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
+[![](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inkmoth+Nexus)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inkmoth+Nexus)
 
@@ -132,7 +132,7 @@ Affinity is an artifact-based aggro deck. It aims to dump a bunch of artifacts o
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
+[![](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smuggler%27s+Copter)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smuggler%27s+Copter)
 
@@ -180,7 +180,7 @@ The dream of this deck is to play turn-one [Noble Hierarch](https://web.archive.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
   
  At [Grand Prix Indianapolis](/en/articles/event-coverage/undated/grand-prix-indianapolis-2016) earlier this year, Brandon Burton won the title in the following fashion: turn-one [Goblin Guide](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide); turn-two double [Lava Spike](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike); turn-three triple [Lightning Bolt](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). That describes the deck clearly enough. Important overlap cards include [Lightning Bolt](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) and [Stomping Ground](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground).
@@ -189,9 +189,9 @@ The dream of this deck is to play turn-one [Noble Hierarch](https://web.archive.
 
 **Jund (3.7%)**
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
+[![](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
+[![](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)
 
@@ -215,7 +215,7 @@ The deck aims to get to six mana and then cast [Angel's Grace](https://web.archi
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merrow+Reejerey)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
+[![](https://i.ormos.uk/7d/2f/7d2f52a185898e1ccf20f0163fc795fef2d5330ac6137856f0c89ffc0c49110f.jpg)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis)
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+the+Pearl+Trident)](https://web.archive.org/web/20161118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+the+Pearl+Trident)
 

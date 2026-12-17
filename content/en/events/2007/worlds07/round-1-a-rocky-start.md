@@ -80,7 +80,7 @@ Of course, Kai is always news, especially this weekend on the occasion of his in
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds07/r1_budde_summersberger.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Helmut Summersberger and Kai Budde play out one of many big-name pairings in Round 1 of this year's star-studded World Championships.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/95/8e/958ec42653ab5d518acd6cad7a5b88d91ad2c32283f35663b531955235ba2ab2.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Helmut Summersberger and Kai Budde play out one of many big-name pairings in Round 1 of this year's star-studded World Championships.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Summersberger opened with a suspended Riftwing Cloudskate and then Shadowmage Infiltrator. Budde made a face. He did not have the Incinerate to dispatch Finkel. What he did have was triple Wall of Roots and no third land.
 

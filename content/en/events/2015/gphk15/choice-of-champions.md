@@ -77,9 +77,9 @@ When asked about his Planeswalker of choice, his first instinct was [Liliana, He
 
 "Having [Liliana, Heretical Healer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+Heretical+Healer) on the board can put your opponent into awkward positions where they can neither trade or race. But in terms of making my Sealed Deck better, I'd opt for [Jace, Vryn's Prodigy](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) instead."
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Looter)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)
+[![](https://i.ormos.uk/36/c9/36c92bca6d3cb3d2a8a42540a8538ba6eebc849741f9b62fb3b3ddb73a8ff3f8.jpg)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Looter)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter)
+[![](https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg)](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Looter)
 
 "Looters" have traditionally been awesome in Limited formats, allowing you to ditch poor cards such as excess lands and outclassed "bears" in exchange for better upgrades.
 

@@ -91,7 +91,7 @@ render_recovery:
   - Incite War
   occurrences: 76
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_1.jpg) As Farid and Nicolai passed passed each other after the draft, Farid muttered, "So lucky!" The Norweigen's draft had started strong with Molder Slug, and he followed it up with Icy Manipulator, Spikeshot Goblin, two Electrostatic Bolts, and Solemn Simulacrum. His seven-drops - two Trolls of Tel-Jilad and a Wormskin Forager - also promised to be powerful in the green-on-green matchup.
+![](https://i.ormos.uk/7c/0c/7c0caa55c76f73a4561b37f25d05bb355eaa05638a15bcc4b4201c5d9dbc21bb.jpg) As Farid and Nicolai passed passed each other after the draft, Farid muttered, "So lucky!" The Norweigen's draft had started strong with Molder Slug, and he followed it up with Icy Manipulator, Spikeshot Goblin, two Electrostatic Bolts, and Solemn Simulacrum. His seven-drops - two Trolls of Tel-Jilad and a Wormskin Forager - also promised to be powerful in the green-on-green matchup.
 
 Farid, on the other hand, didn't have much firepower to bring to the battle. To win, Farid would need to rely on his Living Hive, Slith Ascendant, Arrests, and the combat tricks Soul Nova and Awe Strike. His two Viridian Shamans, while powerful, were probably worse in this matchup than they would be anywhere else.
 
@@ -116,7 +116,7 @@ Instead of immediately using the Icy to keep Farid off white mana, Herzog opted 
 
 Herzog, speculating on Farid's probable holdings, guessed the double-white-requiring Slith Ascendant - a guess that was proven correct as Farid dropped the dangerous flier on his next turn, when he finally drew a Plains. At this point, Herzog must have lost track of things, as he decided to target the Ascendant with Electrostatic Bolt while Pearl Shard was untapped. On his next turn, his error was somewhat mitigated by a topdecked Pyrite Spellbomb, but Nicolai still muttered, "So bad," as he passed the turn - clearly frustrated about his lapses.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_2.jpg)
+![](https://i.ormos.uk/42/cb/42cb0b6ac87841278ee213b6afc78dd7abd163380d4dff305f19f7889ea4d0ad.jpg)
 
 Neither player had very good attacking prospects, so they both began marshalling their forces. Nicolai's board improved to Leaden Myr, Viridian Joiner, Iron Myr, Tel-Jilad Exile, Krark-Clan Grunt, Solemn Simulacrum, and Goblin Replica, while Farid held him off with Copper Myr, Tel-Jilad Archers, Leonin Den-Guard, Vulshock Guantlets, and Pearl Shard. It would take something large to break things up. Herzog's solution was Trolls of Tel-Jilad, but Farid had the immediate reply of Arrest. 
 
@@ -132,7 +132,7 @@ In contrast to the previous two games, this one was a fast-paced race to twenty 
 
 For the first time in the match, Farid came out to a fast start this game while Herzog stumbled. Farid began the assault with a third turn Creeping Mold, and followed it up with Vulshok Guantlets on Leonin Den-Guard. Herzog was forced to wager the game on Meraghni having no Viridian Shaman, as he had to tap out for it on his fifth turn. With two Shamans in his opponent's deck, this wasn't a good gamble, but facing six damage a turn, he was out of options. Remarkably, Farid didn't have the Shaman, and Nicolai's Icy took over the board, stabilizing him at seven life.
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm16ja_3.jpg)
+![](https://i.ormos.uk/a0/72/a072dd149b1ccd067ac939c6214ac0771e9fb5206f24c03b0a0f865e1894a3b3.jpg)
 
 Nicolai got out Tel-Jilad Exile and Spikeshot Goblin and got to work evening the life totals. A Deconstruct on Vulshok Guantlets signalled the begininning of the end, and two Goblin Replicas joined the Exile to hasten Farid's demise. Despite Soul Nova on Exile and Viridian Shaman on Icy Manipulator, he couldn't stop the assault, and he scooped facing lethal damage on the next turn.
 

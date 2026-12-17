@@ -429,7 +429,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf2_nakamura.jpg"><br><i>Five-time Top 8 player Shuhei Nakamura.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c6/ad/c6ad4644b0b9448a5b3706a81223e09799ef072e1587f6aeea08309d2a1943df.jpg"><br><i>Five-time Top 8 player Shuhei Nakamura.</i></td></tr></tbody></table>
 
 Japan’s Shuhei Nakamura is really hoping the fifth time will be the charm. Not that making that many Pro Tour Top 8s is a tough gig, mind you, but he really wants to hoist that trophy. While waiting for his opponent to show up, he methodically shuffled his deck, showing his usual calm focus. When Germany’s Jan Ruess did arrive, he looked similarly at ease. Neither showed any ill effects from the hard fight to the final four.
 
@@ -469,7 +469,7 @@ Jan Ruess 2, Shuhei Nakamura 0
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf2_reuss_play.jpg"><br><i>That... is a lot of Elves.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/23/c0/23c08b038e793a8660255b873fed964a16c6052b784f7b235cd720ce9940179a.jpg"><br><i>That... is a lot of Elves.</i></td></tr></tbody></table>
 
 Ruess had Sunlance for a second-turn Wren’s Run Vanquisher but nothing to add to the board until a lonely Merrow Reejerey on the third turn. Nakamura had made a pair of Elves and missed his third land drop, but he plucked it when it counted, dropping Shriekmaw.
 
@@ -487,7 +487,7 @@ Another swing from Sygg, and then a Banneret. Nakamura had four lands but nothin
 
 Nakamura’s own growth was slow. He brought out Vanquisher, revealing Boreal Druid, and then when Ruess passed on six untapped lands, played it and a Wayfinder. Now Ruess played Silvergill Adept, showing Reejerey, who hit play immediately. Tideshaper Mystic worked his magic, and Reuss islandwalked for 5 with Sygg and Banneret.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthol08/sf2_shake_nakamura_reuss.jpg"><br><i>Shuhei Nakamura packs it in, sending Jan Reuss to the Finals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d9/68/d968653cfa4ac5568b544934d5384459d0a5dc5056249880af05170480974bec.jpg"><br><i>Shuhei Nakamura packs it in, sending Jan Reuss to the Finals.</i></td></tr></tbody></table>
 
 Nakamura’s removal in hand was doing him no good, and now Ruess was working the slow blade against his shield. Nakamura swung with Vanquisher and traded for the Adept, Ruess unwilling to surrender the protection his four open mana offered. Nakamura offered him Garruk Wildspeaker, and Ruess let it in. Nakamura made an Elf and a Beast and passed it back.
 

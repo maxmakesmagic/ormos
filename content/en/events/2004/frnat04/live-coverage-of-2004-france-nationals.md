@@ -395,7 +395,7 @@ Olivier brought in COP : Red and Sacred Ground, and Gabriel sided in Culling Sca
 
 Olivier made the spectacular decision to go second in Game 2. Nassif played a morph on turn three (a Blastminer), and started to attack. Marmet tapped out on turn five to play a Circle of Protection : Red, and a face-down ExaltedAngel. Tapping out was an opportunity for Nassif to play his Flashfires, which reduced the rookie to three islands as his only mana-sources. He played a Culling Scales which was sure to kill the Angel before it could be unmorphed.
 
-![](http://www.wizards.com/sideboard/images/frnat04/fm1_2.jpg)
+![](https://i.ormos.uk/9d/35/9d357eec2729b8d1ba4cc63128b1320ddbc9678b5213106070a35393d06bd7b7.jpg)
 
 When a Stalking Stones joined the attack, Olivier needed to find an answer quickly, but he was unable to draw any more white mana after the Flashfires. Nassif made sure of the match with an Arc Slogger.
 

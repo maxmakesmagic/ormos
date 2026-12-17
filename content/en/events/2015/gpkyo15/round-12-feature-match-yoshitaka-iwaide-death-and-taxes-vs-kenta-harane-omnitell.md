@@ -93,7 +93,7 @@ Yoshitaka tried to jam up all future cantrips with [Chalice of the Void](https:/
 
 Now that [Chalice of the Void](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void) was out of the way, it allowed Harane to use [Brainstorm](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) to put [Omniscience](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Omniscience) on top of his deck, which in turn enabled him to cast [Release the Ants](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Ants) enough times for Iwaide to extend the hand .
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Release+the+Ants)](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Ants)
+[![](https://i.ormos.uk/10/9a/109a709ef0a6ce998e47ffbce84148b5a8f51ee873f9758406adba4771e289c0.jpg)](https://web.archive.org/web/20150419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Release+the+Ants)
 
   
 *Pew pew pew!*

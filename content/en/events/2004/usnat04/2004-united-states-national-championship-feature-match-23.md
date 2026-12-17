@@ -75,7 +75,7 @@ render_recovery:
   - Great Furnace
   occurrences: 27
 ---
-![Phimus Pan](http://www.wizards.com/sideboard/images/usnat04/fm14b_1.jpg "Phimus Pan") Phimus qualified for Nationals from the Southwest Regionals in New Mexico. He came into the match with four losses, and would need some crazy things to happen in order to actually make the top 8. Tony Goodson was only planning being in a single grinder on Thursday and then going home to St. Louis, since he was scheduled to work Friday, Saturday, and Sunday. However, since he currently had two losses and two draws in the main event, he was guaranteed to make the top 8 with a win.
+![Phimus Pan](https://i.ormos.uk/54/15/5415c0106d531907a7c8f54ab0922b1bdf827f53e47b74f7e32e5e249fa1a8ef.jpg "Phimus Pan") Phimus qualified for Nationals from the Southwest Regionals in New Mexico. He came into the match with four losses, and would need some crazy things to happen in order to actually make the top 8. Tony Goodson was only planning being in a single grinder on Thursday and then going home to St. Louis, since he was scheduled to work Friday, Saturday, and Sunday. However, since he currently had two losses and two draws in the main event, he was guaranteed to make the top 8 with a win.
 
 Tony: "There's a good chance I will get fired if I make the final day. I'm a dealer at a casino, and they aren't too happy that I've already called off back to back days."
 
@@ -94,7 +94,7 @@ Phimus: "So (Adam) Prosak told me to put Sulfuric Vortex in my Affinity sideboar
 Tony: In - 3 Naturalize, 2 Viridian Shaman, 4 Detonate Out: Weenies  
  Phimus: In - 4 Pyroclasm, Glimmervoid. Out - 4 Disciple of the Vault, 1 Vault of Whispers
 
-![Tony Goodson](http://www.wizards.com/sideboard/images/usnat04/fm14b_2.jpg "Tony Goodson")
+![Tony Goodson](https://i.ormos.uk/90/e2/90e2ea8ee9e0240e8948b8eb205f91e5af2e6183c17399d847ca6fc84980ebc0.jpg "Tony Goodson")
 
 Phimus started by tossing back his seven cards for a better six, and then casting an Arcbound Worker. Goodson Detonated a Great Furnace, and then cast Goblin Warchief, but it didn't stop Phimus from playing two more Seats of the Synod, Frogmite, and Skullclamp on subsequent turns. Arcbound Ravager entered the game, along with another Clamp and another Frogmite, and the subsequent attack dropped Tony to eight. "I'm sure I'm perfectly safe," quipped Tony.
 

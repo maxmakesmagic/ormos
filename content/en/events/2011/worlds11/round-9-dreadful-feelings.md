@@ -68,7 +68,7 @@ archive_source:
   sha256: 6f42ecf5e292cca4797acd3a1ece4f3dad0f4f3b5d7daf3f09044b908afc82b0
 render_recovery: []
 ---
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowL.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm8)
 
   
 [Brian Kibler  
@@ -81,7 +81,7 @@ vs.
 Anton Jonsson  
 (Draft)
 
-[![](http://archive.wizards.com/mtg/images/daily/events/arrowR.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm10)
 
   
 [Nico Bohny  
@@ -95,7 +95,7 @@ Jonsson is a member of the trio of recently inducted Hall of Famers, known for h
 
 Floch is no slouch, either. In addition to representing the Slovak Republic in the Team portion of Worlds last year, Floch has had a number of consistent finishes, including a Top 64 finish at Pro Tour Paris and Top 16 at Pro Tour Nagoya earlier this year.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r9_floch_vs_jonsson.jpg)
+![](https://i.ormos.uk/ed/c9/edc9aa71b878d103f2b9d79fcfac4c3421c93fcbfbae16c43766bb06ffac4c5b.jpg)
 
 *Ivan Floch's got some good finishes this year, but his opponent this round is decent Hall of Fame inductee Anton Jonsson!*
 
@@ -109,7 +109,7 @@ Jonsson finally found his fourth land, but it was a three-drop he played, a [Lab
 
 Jonsson decided to keep whittling the life totals away, even though he was on the losing end of the race. His team crashed into the lone [Ghoulraiser](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghoulraiser) on Floch's side. The [Doomed Traveler](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomed+Traveler) finally lived up to his name, dying and leaving his [Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit) behind. After combat, Jonsson made yet another flier, this time a [Voiceless Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voiceless+Spirit). The [Voiceless Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voiceless+Spirit) didn't last long before a [Geistcatcher's Rig](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistcatcher%27s+Rig) came down for Floch. The Rig busted that [Voiceless Spirit](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voiceless+Spirit), returning the advantage firmly to Floch. The [Abattoir Ghoul](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abattoir+Ghoul) maintained his attacks, cleaving further into Jonsson's life total.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r9_floch.jpg)
+![](https://i.ormos.uk/ad/d5/add5834e1c73502a3b14c93bbd9185540c66b78bc52061ebe20280ca50143851.jpg)
 
 *[Geistcatcher's Rig](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geistcatcher%27s+Rig) catches one of Jonsson's ghosts, swinging the first game into the favor of Floch.* 
 
@@ -137,7 +137,7 @@ Floch 1, Jonsson 1
 
 Despite being on the draw, Jonsson was once again first on the board with an [Avacynian Priest](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacynian+Priest). Floch did get a [Screeching Bat](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Bat) down immediately thereafter, followed by an [Abattoir Ghoul](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abattoir+Ghoul), but he was facing some trouble. Jonsson had followed his Priest with a [Deranged Assistant](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Assistant), which milled a [Laboratory Maniac](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laboratory+Maniac) on the following turn, allowing Jonsson to play a [Makeshift Mauler](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mauler). With the Mauler in play, Jonsson controlled the board. Floch attacked with his Bat and passed the turn with five mana up.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/worlds11/r9_jonsson.jpg)
+![](https://i.ormos.uk/ee/09/ee0998833f11af3347f3b089662609de8de3094bf46be80e7a75d248d6893e95.jpg)
 
 *Jonsson gives some zombies an uncharacteristic [Feeling of Dread](https://web.archive.org/web/20111118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feeling+of+Dread), locking up the third game and the match!* 
 

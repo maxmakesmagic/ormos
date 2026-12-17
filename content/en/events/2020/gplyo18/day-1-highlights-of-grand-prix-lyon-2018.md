@@ -169,7 +169,7 @@ Dan Ward's victory at Grand Prix Toronto last weekend caused a resurgence of dis
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vizier+of+Remedies)](https://web.archive.org/web/20180217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vizier+of+Remedies)
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)](https://web.archive.org/web/20180217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
+[![](https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg)](https://web.archive.org/web/20180217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)
 
 When you are able to trigger [Kitchen Finks](https://web.archive.org/web/20180217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks) an arbitrarily large amount of times, you can gain as much life as you want. But you still have to pick a number. In his Round 5 feature match, Toni Ramis Pascual gained 200 trillion life, prompting viewers in the Twitch chat to share their favorite amounts of life to gain.
 

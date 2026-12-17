@@ -62,7 +62,7 @@ render_recovery:
   - Moldervine Cloak
   occurrences: 11
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/gphass06/fm8_1.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel is somewhere in there, honest</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/60/cd/60cd87cf5617a3912d39664c6d08fc07699ac0f5fb2943617339ad5469019013.jpg">&#10;      </div>&#10;      <div>&#10;        <i>Olivier Ruel is somewhere in there, honest</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Both players are good friends of each other and so we should be in for a fun match here.  
  We decided to cover Olivier again because both him and Quention are such clowns so we couldn't let this one pass.
@@ -83,7 +83,7 @@ During sideboarding we played hangman with dutch words but I must be honest by s
 
 ### Game 2
 
-<table><tbody><tr><td><div><img src="http://www.wizards.com/sideboard/images/gphass06/fm8_2.jpg"></div><div><i>This is Quentin Martin's 'Olivier owns me' face</i></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><img src="https://i.ormos.uk/4c/87/4c871537ae8e9a4faccebe433159f409f16c44ee033d28fda61e6f04ed143ae5.jpg"></div><div><i>This is Quentin Martin's 'Olivier owns me' face</i></div></td></tr></tbody></table>
 
 Quentin makes Olivier go first and Olivier has to mulligan his first 7. It doesn't seem to hurt Oli at all as he comes out very strong with a Roofstalker Wright and a Shambling Shell.  
  Meanwhile Quentin only has a Golgari Signet in his first 3 turns. 

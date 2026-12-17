@@ -823,7 +823,7 @@ render_recovery:
 ---
 ### David Williams vs. Jonathan Becker
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm11_1.jpg)
+![](https://i.ormos.uk/2b/89/2b897770c7aae9350aed5b5aab859638a1658f7cb79dcb3558358a2df613fe5a.jpg)
 
 David Williams has a number of tournament successes, most notably in team events, where he has two team Grand Prix wins. He is currently teaming with Bob Maher and Neil Reeves, and is trying to pick up a couple of pro points today to get invitations to the next individual Pro Tours. Jonathan Becker has been playing tournament Magic basically since its inception, and was a member of Tongo Nation, one of the first teams of Magic pros. He is also known for his internet writings. Dave and Jon chatted a bit about playing in the feature match area - both seemed to prefer normal matches to ones in the spotlight, but neither seemed particularly uncomfortable.
 
@@ -847,7 +847,7 @@ Dave led with a Swamp, answered by Jon's Mountain. Dave followed up with a Great
 
 Jon played another Island, a Lifespark Spellbomb and a Somber Hoverguard. The Hoverguard, at least, Dave could deal with, as Terror sent it to the graveyard. Dave missed another two land drops, though, and watched as Jon drew a card with the Spellbomb, played a Needlebug, and then drew with the Spyglass and played a Leaden Myr.
 
-![](http://www.wizards.com/sideboard/images/gpcol04/fm11_2.jpg)
+![](https://i.ormos.uk/c1/1e/c11e5afcf8a2e37656c3a600533abff1fe4fde3ee8280a68a741c24993961d95.jpg)
 
 Dave found a third Swamp for a Chittering Rats, but Jon was unfazed, drawing another card with the Spyglass and dropping a Myr Enforcer. A fourth Swamp from Dave enabled both Whispersilk Cloak and Dross Golem, but Jon sent the Golem back to Dave's library with a Looming Hoverguard. His attack took Dave to fourteen.
 
